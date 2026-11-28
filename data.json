@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-28T17:46:17.449875+00:00",
+ "aktualisiert": "2026-11-28T18:01:46.669148+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.444 $",
-   "delta": -0.1845888663945774
+   "wert": "59.370 $",
+   "delta": -0.6866666423979458
   },
   {
    "name": "Ethereum",
-   "wert": "1.649 $",
-   "delta": -0.6573268041866156
+   "wert": "1.643 $",
+   "delta": -1.605615217972652
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.444 $",
-   "delta": -0.1845888663945774
+   "wert": "59.370 $",
+   "delta": -0.6866666423979458
   },
   {
    "name": "Ethereum",
-   "wert": "1.649 $",
-   "delta": -0.6573268041866156
+   "wert": "1.643 $",
+   "delta": -1.605615217972652
   },
   {
    "name": "Solana",
    "wert": "70 $",
-   "delta": -1.4421183241322333
+   "delta": -2.3159313117178284
   },
   {
    "name": "Rohöl WTI",
@@ -537,20 +537,6 @@
    "quelle": "FAZ Finanzen",
    "zeit": "2026-11-26T18:42:53+00:00",
    "tag": null
-  },
-  {
-   "id": "13b7e76cd66f9fbc",
-   "k": "finanzen",
-   "titel": "Diese Zahlen offenbaren den unglaublichen Aufstieg von Heckler & Koch",
-   "t": "Vor acht Jahren stand die Existenz von Heckler & Koch infrage. Heute knackt der Auftragsbestand die Milliardenmarke, Umsatz und Gewinn springen kräftig. Und wichtige neue Großaufträge sind in diesem R",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.welt.de/wirtschaft/plus6b08518909772de3718501e6/ruestung-diese-zahlen-offenbaren-den-unglaublichen-aufstieg-von-heckler-koch.html",
-   "quelle": "Welt Wirtschaft",
-   "zeit": "2026-11-26T17:56:19+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -568,12 +554,12 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 15
+    "n": 16
    },
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 15
+    "n": 16
    },
    {
     "name": "Welt",
@@ -583,7 +569,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "FAZ",
@@ -608,7 +594,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 26
+    "n": 25
    },
    {
     "name": "CNBC Politik",
@@ -618,7 +604,7 @@
    {
     "name": "CNBC Finance",
     "ok": true,
-    "n": 3
+    "n": 2
    },
    {
     "name": "MarketWatch",
@@ -628,7 +614,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "WSJ USA",
@@ -679,7 +665,7 @@
    {
     "name": "CNBC Investing",
     "ok": true,
-    "n": 2
+    "n": 1
    },
    {
     "name": "MarketWatch Market Pulse",
@@ -704,13 +690,14 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 4
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 28
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -740,10 +727,10 @@
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 40
+    "n": 28
    }
   ],
   "markt": [],
-  "briefing": "Slot 12: keine Punkte erhalten"
+  "briefing": "Slot 19: keine Punkte erhalten"
  }
 }
