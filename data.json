@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-28T13:01:45.372598+00:00",
+ "aktualisiert": "2026-11-28T13:17:25.228635+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.169 $",
-   "delta": -3.8735475702717173
+   "wert": "59.192 $",
+   "delta": -3.632820422840921
   },
   {
    "name": "Ethereum",
-   "wert": "1.646 $",
-   "delta": -4.469829721466742
+   "wert": "1.647 $",
+   "delta": -4.230969451489154
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.169 $",
-   "delta": -3.8735475702717173
+   "wert": "59.192 $",
+   "delta": -3.632820422840921
   },
   {
    "name": "Ethereum",
-   "wert": "1.646 $",
-   "delta": -4.469829721466742
+   "wert": "1.647 $",
+   "delta": -4.230969451489154
   },
   {
    "name": "Solana",
    "wert": "71 $",
-   "delta": -3.0697423540478166
+   "delta": -3.2151891404688
   },
   {
    "name": "Rohöl WTI",
@@ -621,20 +621,6 @@
    "quelle": "Tagesschau Ausland",
    "zeit": "2026-11-26T13:51:28+00:00",
    "tag": null
-  },
-  {
-   "id": "e87ec37ef435893e",
-   "k": "welt",
-   "titel": "Israel: Staatsanwältin im Netanjahu-Prozess vor Dilemma",
-   "t": "Im Korruptionsprozess gegen Israels Premier Netanjahu haben die Richter empfohlen, den Vorwurf wegen Bestechlichkeit fallen zu lassen. Netanjahus Lager feiert das als Triumph - und die Staatsanwaltsch",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-prozess-bestechungsvorwurf-100.html",
-   "quelle": "Tagesschau Ausland",
-   "zeit": "2026-11-26T13:02:45+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -647,12 +633,12 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 16
+    "n": 15
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -667,7 +653,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 29
+    "n": 30
    },
    {
     "name": "FAZ",
@@ -722,7 +708,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "New York Post Politik",
@@ -732,7 +718,7 @@
    {
     "name": "CoinDesk",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "Cointelegraph",
@@ -742,7 +728,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "The Block",
@@ -778,50 +764,57 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": false,
     "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": false,
     "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 11
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
