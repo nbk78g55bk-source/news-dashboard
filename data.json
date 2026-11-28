@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-28T12:46:18.481331+00:00",
+ "aktualisiert": "2026-11-28T13:01:45.372598+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.180 $",
-   "delta": -3.762057960770145
+   "wert": "59.169 $",
+   "delta": -3.8735475702717173
   },
   {
    "name": "Ethereum",
-   "wert": "1.648 $",
-   "delta": -4.264585098931889
+   "wert": "1.646 $",
+   "delta": -4.469829721466742
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.180 $",
-   "delta": -3.762057960770145
+   "wert": "59.169 $",
+   "delta": -3.8735475702717173
   },
   {
    "name": "Ethereum",
-   "wert": "1.648 $",
-   "delta": -4.264585098931889
+   "wert": "1.646 $",
+   "delta": -4.469829721466742
   },
   {
    "name": "Solana",
    "wert": "71 $",
-   "delta": -3.0093830958008794
+   "delta": -3.0697423540478166
   },
   {
    "name": "Rohöl WTI",
@@ -667,7 +667,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 30
+    "n": 29
    },
    {
     "name": "FAZ",
@@ -692,7 +692,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 26
+    "n": 25
    },
    {
     "name": "CNBC Politik",
@@ -722,7 +722,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "New York Post Politik",
@@ -758,7 +758,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "CNBC Investing",
@@ -788,8 +788,9 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 6
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -803,8 +804,9 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 18
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -823,8 +825,9 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 27
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
