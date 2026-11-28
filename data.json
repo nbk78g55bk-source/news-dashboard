@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-28T13:17:25.228635+00:00",
+ "aktualisiert": "2026-11-28T13:31:32.550552+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.192 $",
-   "delta": -3.632820422840921
+   "wert": "59.172 $",
+   "delta": -3.6136531236888842
   },
   {
    "name": "Ethereum",
-   "wert": "1.647 $",
-   "delta": -4.230969451489154
+   "wert": "1.645 $",
+   "delta": -4.21025879996976
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.192 $",
-   "delta": -3.632820422840921
+   "wert": "59.172 $",
+   "delta": -3.6136531236888842
   },
   {
    "name": "Ethereum",
-   "wert": "1.647 $",
-   "delta": -4.230969451489154
+   "wert": "1.645 $",
+   "delta": -4.21025879996976
   },
   {
    "name": "Solana",
    "wert": "71 $",
-   "delta": -3.2151891404688
+   "delta": -3.4419624100992743
   },
   {
    "name": "Rohöl WTI",
@@ -643,7 +643,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "Welt",
@@ -708,7 +708,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "New York Post Politik",
@@ -723,7 +723,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 30
+    "n": 29
    },
    {
     "name": "Decrypt",
@@ -733,7 +733,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 11
+    "n": 10
    },
    {
     "name": "Yahoo Finance",
@@ -764,63 +764,53 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
+    "ok": true,
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
+    "ok": true,
+    "n": 17
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 11
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
   "markt": [],
