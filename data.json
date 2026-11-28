@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-28T16:46:25.793844+00:00",
+ "aktualisiert": "2026-11-28T17:01:45.849356+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.426 $",
-   "delta": -1.3447264151485834
+   "wert": "59.540 $",
+   "delta": -0.6304368402756428
   },
   {
    "name": "Ethereum",
-   "wert": "1.648 $",
-   "delta": -1.9334066140282855
+   "wert": "1.653 $",
+   "delta": -0.9646847028857671
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.426 $",
-   "delta": -1.3447264151485834
+   "wert": "59.540 $",
+   "delta": -0.6304368402756428
   },
   {
    "name": "Ethereum",
-   "wert": "1.648 $",
-   "delta": -1.9334066140282855
+   "wert": "1.653 $",
+   "delta": -0.9646847028857671
   },
   {
    "name": "Solana",
-   "wert": "70 $",
-   "delta": -2.4185499196053484
+   "wert": "71 $",
+   "delta": -1.7879814665280607
   },
   {
    "name": "Rohöl WTI",
@@ -551,20 +551,6 @@
    "quelle": "Welt Wirtschaft",
    "zeit": "2026-11-26T17:56:19+00:00",
    "tag": null
-  },
-  {
-   "id": "541f36ee151271c7",
-   "k": "trading",
-   "titel": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
-   "t": "NVIDIA Corporation (NVDA) stock price, news, quote and history Yahoo Finance UK",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
-   "quelle": "Yahoo Finance UK",
-   "zeit": "2026-11-26T16:54:52+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -657,12 +643,12 @@
    {
     "name": "New York Post Politik",
     "ok": true,
-    "n": 19
+    "n": 18
    },
    {
     "name": "CoinDesk",
     "ok": true,
-    "n": 19
+    "n": 18
    },
    {
     "name": "Cointelegraph",
@@ -713,18 +699,19 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 4
+    "n": 8
    },
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 40
+    "n": 29
    },
    {
     "name": "Google News Iserlohn",
@@ -738,13 +725,14 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 36
+    "n": 40
    },
    {
     "name": "Google News USA",
