@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-28T17:01:45.849356+00:00",
+ "aktualisiert": "2026-11-28T17:16:17.359902+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.540 $",
-   "delta": -0.6304368402756428
+   "wert": "59.583 $",
+   "delta": -0.5995467031565691
   },
   {
    "name": "Ethereum",
-   "wert": "1.653 $",
-   "delta": -0.9646847028857671
+   "wert": "1.654 $",
+   "delta": -0.9964103692650335
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.540 $",
-   "delta": -0.6304368402756428
+   "wert": "59.583 $",
+   "delta": -0.5995467031565691
   },
   {
    "name": "Ethereum",
-   "wert": "1.653 $",
-   "delta": -0.9646847028857671
+   "wert": "1.654 $",
+   "delta": -0.9964103692650335
   },
   {
    "name": "Solana",
    "wert": "71 $",
-   "delta": -1.7879814665280607
+   "delta": -1.9177007949830758
   },
   {
    "name": "Rohöl WTI",
@@ -593,7 +593,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 15
+    "n": 14
    },
    {
     "name": "NZZ",
@@ -628,7 +628,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 28
+    "n": 27
    },
    {
     "name": "WSJ USA",
@@ -643,7 +643,7 @@
    {
     "name": "New York Post Politik",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "CoinDesk",
@@ -658,7 +658,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "The Block",
@@ -699,19 +699,18 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 8
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "Google News Iserlohn",
@@ -725,9 +724,8 @@
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
@@ -742,7 +740,7 @@
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 40
+    "n": 28
    }
   ],
   "markt": [],
