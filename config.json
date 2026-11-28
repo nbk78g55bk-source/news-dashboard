@@ -16,12 +16,44 @@
   "push_max_pro_tag": 8,
   "push_min_score_watchlist": 8,
   "watchlist": [
-    {"ticker": "NVDA", "namen": ["nvidia", "jensen huang"]},
-    {"ticker": "TSLA", "namen": ["tesla", "elon musk"]},
-    {"ticker": "AAPL", "namen": ["apple"]},
-    {"ticker": "MSFT", "namen": ["microsoft"]},
-    {"ticker": "BTC", "namen": ["bitcoin"]},
-    {"ticker": "ETH", "namen": ["ethereum"]}
+    {
+      "ticker": "NVDA",
+      "namen": [
+        "nvidia",
+        "jensen huang"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "namen": [
+        "tesla",
+        "elon musk"
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "namen": [
+        "apple"
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "namen": [
+        "microsoft"
+      ]
+    },
+    {
+      "ticker": "BTC",
+      "namen": [
+        "bitcoin"
+      ]
+    },
+    {
+      "ticker": "ETH",
+      "namen": [
+        "ethereum"
+      ]
+    }
   ],
   "ruhezeit": {
     "von": 23,
@@ -352,5 +384,6 @@
       "hint": "deutschland",
       "tag": "Andere Sicht"
     }
-  ]
+  ],
+  "bewerte_paket": 30
 }

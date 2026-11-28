@@ -125,9 +125,21 @@ def call_claude(system, user, api_key, max_tokens):
 
 def parse_json_part(text, open_ch, close_ch):
     a, b = text.find(open_ch), text.rfind(close_ch)
-    if a < 0 or b < a:
+    if a < 0:
         raise ValueError("kein JSON in der Antwort")
-    return json.loads(text[a:b + 1])
+    try:
+        if b < a:
+            raise ValueError("kein JSON in der Antwort")
+        return json.loads(text[a:b + 1])
+    except (ValueError, json.JSONDecodeError):
+        if open_ch == "[":  # abgeschnittene Antwort retten: bis zum letzten vollstaendigen Objekt
+            c = text.rfind("}")
+            if c > a:
+                try:
+                    return json.loads(text[a:c + 1] + "]")
+                except Exception:
+                    pass
+        raise ValueError("kein JSON in der Antwort")
 
 def build_prompt(cfg, items, bekannt):
     orte = ", ".join(cfg.get("orte", []))
@@ -177,9 +189,34 @@ def build_prompt(cfg, items, bekannt):
     return system, user
 
 def ask_claude(cfg, items, bekannt, api_key):
-    system, user = build_prompt(cfg, items, bekannt)
-    text = call_claude(system, user, api_key, 9000)
-    return parse_json_part(text, "[", "]")
+    """Bewertet in kleinen Paketen, damit eine kaputte Antwort nicht alles blockiert."""
+    n = cfg.get("bewerte_paket", 30)
+    out, fehl = [], 0
+    for start in range(0, len(items), n):
+        chunk = items[start:start + n]
+        rated, text = None, ""
+        for versuch in range(2):
+            try:
+                system, user = build_prompt(cfg, chunk, bekannt)
+                text = call_claude(system, user, api_key, 6000)
+                rated = parse_json_part(text, "[", "]")
+                break
+            except ApiError:
+                raise
+            except Exception as ex:
+                log(f"Paket {start // n + 1} Versuch {versuch + 1} fehlgeschlagen: {ex} | Antwort beginnt mit: {text[:150]!r}")
+        if rated is None:
+            fehl += 1
+            rated = fallback_rate(chunk)  # lieber ungeprueft anzeigen als gar nichts
+        for r in rated:
+            try:
+                r["i"] = int(r["i"]) + start
+            except Exception:
+                continue
+            out.append(r)
+    if fehl:
+        log(f"WARNUNG: {fehl} Paket(e) ohne KI-Bewertung (Fallback)")
+    return out
 
 def titel_passt(a, titel):
     """Prueft, ob die Bewertung wirklich zur Meldung gehoert (Schutz vor verrutschten Nummern)."""
