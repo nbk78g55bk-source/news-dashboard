@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-28T18:46:21.088151+00:00",
+ "aktualisiert": "2026-11-28T18:53:23.609308+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.443 $",
-   "delta": -0.523082933176556
+   "wert": "59.455 $",
+   "delta": -0.6528237452802245
   },
   {
    "name": "Ethereum",
    "wert": "1.648 $",
-   "delta": -1.1275289390200716
+   "delta": -1.1993736247551967
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.443 $",
-   "delta": -0.523082933176556
+   "wert": "59.455 $",
+   "delta": -0.6528237452802245
   },
   {
    "name": "Ethereum",
    "wert": "1.648 $",
-   "delta": -1.1275289390200716
+   "delta": -1.1993736247551967
   },
   {
    "name": "Solana",
-   "wert": "71 $",
-   "delta": -1.7452887205637362
+   "wert": "70 $",
+   "delta": -1.9329734303324846
   },
   {
    "name": "Rohöl WTI",
@@ -107,31 +107,875 @@
  "basiszins_seit": "01.07.2026",
  "briefing": {
   "slot": 19,
-  "stand": "2026-11-27T18:01:52.857636+00:00",
+  "stand": "2026-11-28T18:53:23.609288+00:00",
   "punkte": [
    {
     "k": "finanzen",
-    "t": "Die EZB Zins liegt bei 2,50 %, die Fed Funds bei 3,88 %. Die Marktdaten nennen keine Veränderungen gegenüber früheren Werten."
+    "t": "Die Verluste von Nvidia und anderen Technologiewerten belasten die Börse, und der Nasdaq-Index liegt seit Jahresbeginn im Minus. Der Deka Nasdaq-100 notiert bei 172,16 €, der Deka DAX bei 222,30 €. Ob es zu einem richtigen Absturz kommt, wird laut Bericht diskutiert."
+   },
+   {
+    "k": "finanzen",
+    "t": "Der EZB-Zins liegt bei 2,50 %, der Fed Funds Rate bei 3,88 %. S&P hat den Ausblick für Frankreichs Kreditrating von stabil auf negativ gesenkt, eine Herabstufung wird damit wahrscheinlicher."
    },
    {
     "k": "welt",
-    "t": "Vor der Parlamentswahl am Wochenende hat die konservative Volkspartei PP laut Meldung gute Aussichten, stärkste Kraft zu werden. Sie verspricht tiefgreifende Änderungen nach der Ära Sánchez."
+    "t": "Im Iran-Krieg beschießt das US-Militär laut Meldung einen Frachter im Golf von Oman. Das US-Zentralkommando weist iranische Behauptungen zurück, den Flugzeugträger USS Abraham Lincoln getroffen zu haben."
+   },
+   {
+    "k": "deutschland",
+    "t": "Der Rentenentwurf von Arbeitsminister Schweitzer stößt auf geteilte Reaktionen. DGB-Chefin Fahimi kritisiert höhere Abschläge für Frührentner, lobt aber den Erhalt der Rente mit 63."
+   },
+   {
+    "k": "usa",
+    "t": "Trump hat Stephen Miller als neuen Stabschef benannt. Miller gilt als einer der einflussreichsten Berater im Weißen Haus."
    },
    {
     "k": "finanzen",
-    "t": "Deka DAX 222,30 €, iShares MSCI World 127,20 € und iShares MSCI EM 43,49 €. Diese Werte sind Kurse der ETFs bzw. Preise, keine Indexstände."
-   },
-   {
-    "k": "finanzen",
-    "t": "Deka S&P 500 138,47 € und Deka Nasdaq-100 172,16 €. Auch hier handelt es sich um ETF-Kurse, nicht um Indexstände."
-   },
-   {
-    "k": "finanzen",
-    "t": "Bitcoin kostet 59.761 $, Ethereum 1.668 $ und Gold 3.663 $."
+    "t": "Bitcoin wird mit 59.455 $ und Gold mit 3.668 $ bewertet. Die Ölpreise sind im November gefallen, weil Anleger eine Erholung der Exporte aus dem Nahen Osten erwarten."
    }
   ]
  },
  "items": [
+  {
+   "id": "94836a7696decf7b",
+   "k": "welt",
+   "titel": "LIVE-TICKER - Krieg in der Ukraine: Kiew meldet Angriffe und Opfer – Selenski weitet Zensur aus",
+   "t": "Kiew meldet neue Angriffe und Opfer, Präsident Selenski weitet die Zensur aus. Russland führt seit über vier Jahren Krieg gegen die Ukraine.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.nzz.ch/international/krieg-in-der-ukraine-zugverkehr-ueber-krim-bruecke-nach-erneutem-angriff-eingestellt-ld.10021245",
+   "quelle": "NZZ",
+   "zeit": "2026-11-28T18:47:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "18a35447f068bced",
+   "k": "welt",
+   "titel": "„Daher haben die Russen alle Hemmungen verloren“ – Militärexperte Reisner warnt vor hartem Winter",
+   "t": "Militärexperte Reisner sieht die Ukraine mit zunehmend aggressiver Kriegsführung russischer Soldaten konfrontiert. Zudem warnt er vor Schwachstellen der europäischen Streitkräfte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.welt.de/politik/ausland/article6b0b1aafd6d8a1d6fd2ebe1d/ukraine-krieg-daher-haben-die-russen-alle-hemmungen-verloren-militaerexperte-reisner-warnt-vor-hartem-winter.html",
+   "quelle": "Welt",
+   "zeit": "2026-11-28T18:39:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "1e6f2312d6a243e3",
+   "k": "welt",
+   "titel": "Nach Kollision: „Mein Schiff 3“ geht wieder auf Kreuzfahrt",
+   "t": "Die Mein Schiff 3 ist nach einer Kollision im Oktober wieder auf Kreuzfahrt. Die Reparatur ist laut Bericht noch nicht abgeschlossen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.faz.net/aktuell/gesellschaft/mein-schiff-3-startet-nach-kollision-wieder-in-bremerhaven-201726469.html",
+   "quelle": "FAZ",
+   "zeit": "2026-11-28T18:31:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "817261e70caf6616",
+   "k": "welt",
+   "titel": "US-Militär soll Drohnen über britischem Luftwaffenstützpunkt abgewehrt haben",
+   "t": "US-Soldaten sollen im November mehrere Drohnen über einem britischen Luftwaffenstützpunkt abgewehrt haben. Geborgen wurde keine davon, der Verdacht richtet sich laut Bericht gegen den Iran.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.welt.de/politik/ausland/article6b0b13c1741a4ef94784ba89/verdacht-gegen-iran-us-militaer-soll-drohnen-ueber-britischem-luftwaffenstuetzpunkt-abgewehrt-haben.html",
+   "quelle": "Welt",
+   "zeit": "2026-11-28T18:22:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "11ed1b0d92c68a6a",
+   "k": "trading",
+   "titel": "Redcare Pharmacy Aktie: Erst minus acht Prozent, dann zweimal plus vier – was die Online-Apotheke in dieser Woche so durchgeschüttelt hat - AktienCheck.de",
+   "t": "Die Aktie der Online-Apotheke Redcare Pharmacy fiel in dieser Woche zunächst um acht Prozent und legte danach zweimal um vier Prozent zu.",
+   "e": "",
+   "tk": "AOX",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUpVU3BNYUlxOEVIZWM0RFdZakRnRzkwNEgxc1BlYmh5VVlSNXRfZFpOTk94TkNoTTNEOWpETlhYbWNYSmJkTEE2ZHJkOFVwWUx3NUp4Ynlwb3luaHJ4S1ZGTmN2dHZmLXN1Z2kwdWRHRWZZOFVTcXRUblQwbVBIZlFYVWZNaTlkZllUVnlZREx0MWRYMzNsMnZRMnRUVm9WaEk0Y2JmN0MxdUw2?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-11-28T18:20:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "a82d75685697de1a",
+   "k": "trading",
+   "titel": "Adobe Aktie: Neuer Chef am 1. Dezember, Zahlen am 9. Dezember – und ein Drittel des Börsenwerts ist seit Januar weg - AktienCheck.de",
+   "t": "Adobe bekommt am 1. Dezember einen neuen Chef, die Quartalszahlen folgen am 9. Dezember. Seit Jahresbeginn hat die Aktie laut Bericht rund ein Drittel ihres Börsenwerts verloren.",
+   "e": "",
+   "tk": "ADBE",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVHJCSmZabzk0RG9YSzFvTlNfSGY4X20xbTBQSjNRcjJwU0lXOEpYNkh5d3phUjVtNFZHR0IwSldxOEI1QlJ0MkJUZTRjSGdCQ1JkRTA5M2Rzd1FHRXBJcTB3R1JPNkZGLW84LTUxZkhUdXpXMjJvT1hqM2JEMUwwaVgtVHhRM2djN1IzeWlDamdjYXJBVm1QYWl3Nmd2SjZXSWVyRzhfRm4wNHJ2?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-11-28T18:20:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "1b3f7715ab669e65",
+   "k": "trading",
+   "titel": "Hewlett Packard Enterprise Aktie: 50 Prozent mehr Umsatz, Prognose rauf – und trotzdem der schwärzeste Tag seit dem Börsengang - AktienCheck.de",
+   "t": "Hewlett Packard Enterprise meldete rund 50 Prozent mehr Umsatz und hob die Prognose an. Die Aktie verzeichnete trotzdem ihren schwächsten Handelstag seit dem Börsengang.",
+   "e": "Die Reaktion zeigt, dass der Markt offenbar mehr erwartet hatte als Zahlen und Prognoseanhebung hergaben.",
+   "tk": "HPE",
+   "p": false,
+   "s": 7,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTF6TW11REphYjV2QXRxamwtUWVLN194UW1jemxRc2RnVjdpQ25zYVpsV3U2MlktNjdsVGhhWU5RNjVoUG1XcGFnU1A4ZFdNQlhtS2dUbExzZW85Skx2UVVJZTNoTzlxdExzSXVFbVFBcndjdFR3T1c4V3c3YzRsTmFTRHZYUUVxbjZLNXdlMEhxOGN0QlRCVUhNU25pU0I2eEY3Zm5USQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-11-28T18:20:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "d730e9f78627361a",
+   "k": "deutschland",
+   "titel": "1.000 Polizisten bei Razzia gegen Dynamo-Ultras in Dresden - drei Haftbefehle vollstreckt",
+   "t": "Die Polizei hat in Dresden bei einer Razzia gegen Angehörige der Fangruppierung Ultras Dynamo drei Haftbefehle vollstreckt. Den Beschuldigten wird die Bildung einer kriminellen Vereinigung vorgeworfen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/polizei-straftaten-kriminelle-vereinigung,razzia-ultras-dynamo-dresden-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-11-28T18:12:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "97b44e90e858146e",
+   "k": "nrw",
+   "titel": "News, Nordrhein-Westfalen, Regional: Drei Verletzte nach Verkehrsunfall in Essen-Rüttenscheid - tixio - Nachrichten",
+   "t": "Bei einem Verkehrsunfall in Essen-Rüttenscheid wurden drei Menschen verletzt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTllNXJxMk8zQ1p3NWhEcmd3RlZsTTFHQ2xnWHRPclV2SDRNNUJOcUZHc0dHek1KWmJ1ZmxjNTRkUHZJOXZyaUh3THdmdGVTTDhrOWRHSnQ2dko5dm1ZOGNTbjBDYVJYVzFlY0Z2Tmd2NmVQVzJEYnhmRG5ud2I5WW9OTks3RnBDdjlmLW1PeHg3YUJ3VHc?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2026-11-28T18:11:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "ab5daa708f72a0fe",
+   "k": "finanzen",
+   "titel": "Federal Reserve Flags Nearly $1 Trillion in U.S. Bank AI Exposure - www.tokenpost.com",
+   "t": "Die Federal Reserve sieht laut Bericht einen KI-bezogenen Risikoumfang von rund 1 Billion US-Dollar bei US-Banken.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmWDkxYl93QWJGSVZzRUFtaXg5a09Gc0hqVkF0bXpzcnU1VlE4Wlk3S2x0TVplY1ZEeXViRC0zLWxLNDRLemVzdDNPSWozWVdna1NtVzJiRzJWOHc?oc=5",
+   "quelle": "www.tokenpost.com",
+   "zeit": "2026-11-28T18:10:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "1b5f07be193dc929",
+   "k": "welt",
+   "titel": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
+   "t": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Russland meldet zwei Tote in den besetzten Gebieten und über 1.200 abgefangene ukrainische Drohnen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-11-28T18:08:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "d0029cfd3439cec1",
+   "k": "welt",
+   "titel": "+++ Iran-Krieg +++: Netanjahu bietet Eisenkot abwechselnde Regierungsführung an",
+   "t": "Netanjahu bietet Oppositionsführer Eisenkot eine abwechselnde Regierungsführung an. Das US-Militär beschießt zudem einen Frachter im Golf von Oman.",
+   "e": "Die Eskalation im Golf betrifft Schifffahrt und Energiepreise in Europa.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-netanjahu-bietet-eisenkot-abwechselnde-regierungsfuehrung-an/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-28T18:08:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "791f4611386a13a6",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Wohnungsnot in Münster: Besetztes Haus von der Polizei geräumt - tagesschau.de",
+   "t": "In Münster hat die Polizei ein besetztes Haus geräumt. Hintergrund ist die angespannte Wohnungssituation in der Stadt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVmhOZkpoWnNZMmQzXzJfSXBQeTFXTUVmNnJ1QWlwZ3lzcVVPX09pbEdobDdyWk9PMjBiUHozTENEMTdMVGRnYWhpVWlUaGRqOE51azRZYm43MVN6TU1IQ3B4WlhxUUxFU2VuOVAxQl9RaHNyT3ZabHRlSGFzWGxhaHdLSzEtUzVHMmIxa1R5dF9xeHlRMXdSNWNvbDJuRFpJdFNxTEJRc2dqeVF1X3VONDI3cTk1SWtIOW9qcUpQU1NiQ2wtQjNKVXk5WnFCRkVwcTdV?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-11-28T18:07:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "ef1cb3f847f39da4",
+   "k": "trading",
+   "titel": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+   "t": "Die bezahlte Nutzung von KI-Diensten auf OpenRouter ist stark gestiegen, während die Ausgaben seit Oktober kaum noch zulegen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+   "quelle": "Decrypt",
+   "zeit": "2026-11-28T18:01:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "0e3e342b076ec6cf",
+   "k": "welt",
+   "titel": "Regierungsbildung in Israel: Netanjahu: Eisenkot kann als Erster Regierungschef werden",
+   "t": "Netanjahu bietet Eisenkot an, als Erster Regierungschef zu werden. Eisenkot wirft dem Likud vor, Zeit zu schinden und eine Neuwahl anzustreben, seine Antwort steht noch aus.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.handelsblatt.com/politik/international/regierungsbildung-in-israel-netanjahu-eisenkot-kann-als-erster-regierungschef-werden/100273460.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-28T17:54:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "ec2c5867cb1544f1",
+   "k": "trading",
+   "titel": "Ethereum Kurs bei 1.510,76 Euro – 0,18 % gestiegen - tixio - Nachrichten",
+   "t": "Ethereum notiert bei 1.510,76 Euro und ist um 0,18 Prozent gestiegen.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmt6eTl2MjV6TDhrZUJob19QX3U2ODF4NENWaTNqWlZwYTZaWWZBaUd1Z19URlp6OTBFUmxWRkZYeFZYSDYtTDdFVC1walBDSDBHSG5TVVZ2Uk1NeWd6aWNHdUlXdlItZnl3MzRaeUhIUmJVLWd4WW1XMTlTTTFDRC1iMXE?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2026-11-28T17:42:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "7b2e2f7114359f8e",
+   "k": "trading",
+   "titel": "Bitcoin Kurs bei 54.410,00 Euro – 0,61 % gestiegen - tixio - Nachrichten",
+   "t": "Bitcoin notiert bei 54.410 Euro und hat damit 0,61 Prozent gewonnen.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY3JRNlFoUXVkcEVid0gyTXFudDBPdVppV0otWDlOTWhBTlhjS3c4SS1oUG1OLWl6X0ZhZUh4RlJLM056Vnl5SDZMT0wtTzhpbzlISmZ4WHlxOHhpbkNPUVRWaDB2V3BNYkpHTmpoa1pGVlg1NlF6Y296dVFQZjdpY2pGYms?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2026-11-28T17:30:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "7f7ec8b707675566",
+   "k": "usa",
+   "titel": "AOC leads DSA voting for party’s 2028 endorsement — as closest ‘Squad’ rival trails far behind",
+   "t": "Alexandria Ocasio-Cortez erhält bei der Abstimmung der Democratic Socialists of America rund 73 Prozent der bisherigen Stimmen für eine Präsidentschaftskandidatur 2028.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://nypost.com/2026/11/28/us-news/aoc-leads-dsa-voting-for-partys-2028-endorsement-as-closest-squad-rival-trails-far-behind/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-11-28T17:13:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "2131d4eae239416d",
+   "k": "trading",
+   "titel": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+   "t": "Die Bank of Japan prüft, wie blockchainbasiertes Geld und tokenisierte Finanzprodukte mit klassischen Zahlungssystemen verbunden werden können. Dabei werden auch die Risiken von Stablecoins abgewogen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+   "quelle": "Decrypt",
+   "zeit": "2026-11-28T17:01:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "0fadcee0c6bef307",
+   "k": "finanzen",
+   "titel": "Daniel Lacalle Says December Fed Hike Would Ignore Inflation Signals - www.tokenpost.com",
+   "t": "Ökonom Daniel Lacalle äußert sich dazu, dass eine Zinserhöhung der Fed im Dezember die Inflationssignale ignorieren würde.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IczNHZlp6R1dGYmhST1huWTlRUlY3V2VZZm9XblZHWkdHclRTcjJlT2toaEsySnhjakJqRzNoN1lGUWpSencwbGVMQjAtUGM3eWotd2tiRks?oc=5",
+   "quelle": "www.tokenpost.com",
+   "zeit": "2026-11-28T16:58:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "1626625472a7aa8e",
+   "k": "trading",
+   "titel": "Nasdaq Turns Red For The Year - WSJ",
+   "t": "Der Nasdaq-Index liegt seit Jahresbeginn im Minus.",
+   "e": "",
+   "tk": "NDX",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RaUhWLVdDQi05aHVLU1hiMkdFRnIyYmNObm9fNV93R3Z5ZEt1b0QzTHdUSmVJOWZaNGlheDdnckJWNWNKcW5zNkMtOUJHWmg3Q1hNUkFyTUwxSFNlMUVacV95dGllbkM1MlUxV2FlUVl3YmRMdXpjdWxWemV1Zw?oc=5",
+   "quelle": "WSJ",
+   "zeit": "2026-11-28T16:30:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "28ba82f0fcb5b2a6",
+   "k": "trading",
+   "titel": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+   "t": "Tether hat Aktien des Bitcoin-Miners Bitdeer im Wert von 10 Millionen US-Dollar nachgekauft, nachdem der Kurs zuvor um 87 Prozent gefallen war.",
+   "e": "",
+   "tk": "BTDR",
+   "p": false,
+   "s": 5,
+   "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+   "quelle": "CoinDesk",
+   "zeit": "2026-11-28T16:01:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "7eac6c559baa2e27",
+   "k": "trading",
+   "titel": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill - Investor's Business Daily",
+   "t": "Nach einer starken Marktbewegung gibt es neue Dow-Jones-Futures-Kurse. Nvidia-Chef Jensen Huang reist zudem zum Kapitol nach Washington.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
+   "quelle": "Investor's Business Daily",
+   "zeit": "2026-11-28T16:01:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "8a90c1e54b1e63e9",
+   "k": "finanzen",
+   "titel": "Bargeld abgeschlagen: Neue EZB-Studie zeigt Wendepunkt - Börse Online",
+   "t": "Eine neue EZB-Studie zeigt, dass Bargeld im Zahlungsverhalten an Bedeutung verliert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUDN3QndzckpGMTF5S1ZwUkk3Z0NXbWZCZmctZXZMbHhhbjVUUHhaN1hEVkJlTUNEa09jdUVVaXNkZDBsVk5COUF4V2lvWFdoNk1TS0hvRVIyMFBnbEJibG11ZzQybWY3OEF0LUI4QTdQbFA2RHotVk1uWjV3Y1U5ZmNSekhDdlN5Zm1BVlBPc0lQYnpzcTREWWZ0dzB2WUtjWmNjenpVRDJiNFdqbThuZjNRN2ZxSHlGTGpJTnRaSFdfQQ?oc=5",
+   "quelle": "Börse Online",
+   "zeit": "2026-11-28T16:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "7e539743506822f8",
+   "k": "trading",
+   "titel": "Elring Klinger: Die Wende nimmt Fahrt auf",
+   "t": "Elring Klinger legt bessere Zahlen vor und hebt den Umsatzausblick an. Fortschritte beim Konzernumbau sollen den Kurs stützen.",
+   "e": "",
+   "tk": "ZIL2",
+   "p": false,
+   "s": 5,
+   "link": "https://www.faz.net/aktuell/finanzen/finanzmarkt/e-mobilitaet-die-wende-bei-elringklinger-nimmt-fahrt-auf-accg-201710936.html",
+   "quelle": "FAZ Finanzen",
+   "zeit": "2026-11-28T15:45:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "dd78c79bef9be9ef",
+   "k": "usa",
+   "titel": "ICE agent faces six years in prison in case that could open 'floodgates' for prosecutions, lawyers warn",
+   "t": "Der ICE-Beamte Gregory Morgan muss sich wegen zweier Angriffsvorwürfe bei einer Verkehrskontrolle in Minnesota verantworten. Seine Anwälte suchen den Weg vor ein Bundesgericht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.foxnews.com/politics/ice-agent-faces-six-years-prison-case-could-open-floodgates-prosecutions-lawyers-warn",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-11-28T14:47:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "3b3680091ae224bc",
+   "k": "welt",
+   "titel": "Taiwans Hauptstadt Taipeh bleibt in konservativer Hand – zur Freude Pekings",
+   "t": "Bei den Lokalwahlen in Taiwan bleibt Taipeh in konservativer Hand. Bürger wollen laut Bericht auch wieder auf Atomkraft setzen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.nzz.ch/international/taiwans-hauptstadt-taipeh-bleibt-in-konservativer-hand-zur-freude-pekings-ld.10077154",
+   "quelle": "NZZ",
+   "zeit": "2026-11-28T14:36:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "a83f2825b8c0cb9d",
+   "k": "finanzen",
+   "titel": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+   "t": "Die Ölpreise sind im November gefallen, weil Anleger eine Erholung der Exporte aus dem Nahen Osten erwarten. Dadurch könnte es erstmals seit Kriegsbeginn zu einem Überangebot kommen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+   "quelle": "CNBC",
+   "zeit": "2026-11-28T14:34:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "e4566371f24bcacc",
+   "k": "welt",
+   "titel": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+   "t": "Das US-Zentralkommando weist die Behauptung des iranischen Marinechefs zurück, die iranischen Streitkräfte hätten den Flugzeugträger USS Abraham Lincoln getroffen. Auch Iran-Angaben zu Gebühren in der Straße von Hormus werden bestritten.",
+   "e": "Der Streit um Angriffe und Schifffahrt in der Straße von Hormus berührt die Ölversorgung.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+   "quelle": "CNBC Politik",
+   "zeit": "2026-11-28T14:06:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "4313ae38c2bc6179",
+   "k": "finanzen",
+   "titel": "AI data center boom strains construction labor across the U.S.",
+   "t": "Der Bauboom für KI-Rechenzentren belastet den Arbeitsmarkt im Bau in den USA, etwa in Abilene, Texas, positiv wie negativ.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+   "quelle": "CNBC",
+   "zeit": "2026-11-28T14:00:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "201a8598655310f3",
+   "k": "trading",
+   "titel": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+   "t": "Die Nachbetrachtung zum Hack bei Bybit über 1,4 Milliarden US-Dollar ist fertig, wird aber nicht veröffentlicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+   "quelle": "CoinDesk",
+   "zeit": "2026-11-28T14:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "49e41405c1e0a155",
+   "k": "usa",
+   "titel": "Nvidia CEO Jensen Huang faces Capitol Hill grilling over affairs, China chip sales after reinstatement",
+   "t": "Nvidia-Chef Jensen Huang muss sich nach seiner Rückkehr in den Vorstand im Kongress zu Affären und zu Chipverkäufen nach China äußern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://nypost.com/2026/11/28/us-news/nvidia-ceo-jensen-huang-faces-capitol-hill-grilling-over-affairs-china-chip-sales/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-11-28T13:56:55+00:00",
+   "tag": null
+  },
+  {
+   "id": "a5161740d5e9d238",
+   "k": "trading",
+   "titel": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+   "t": "Justin Sun fordert die Auslistung des mit der Trump-Familie verbundenen Tokens WLFI und ruft Börsen zu Warnungen und Einzahlungsbeschränkungen auf.",
+   "e": "",
+   "tk": "WLFI",
+   "p": false,
+   "s": 5,
+   "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-11-28T13:28:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "7139b79a0e7fcad9",
+   "k": "deutschland",
+   "titel": "Jetzt entscheidet sich, was das Reformversprechen der Union wert ist",
+   "t": "Ein Rentenentwurf aus dem SPD-geführten Arbeitsministerium wird kritisiert, weil er das Reformversprechen der Union für mehr Generationengerechtigkeit nicht einlösen könnte.",
+   "e": "Die Rentenpolitik entscheidet über die Glaubwürdigkeit der Koalition bei einem zentralen Reformziel.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.welt.de/wirtschaft/plus6b099fc8741a4ef94784a2b2/rente-mit-63-jetzt-entscheidet-sich-was-das-reformversprechen-der-union-wert-ist.html",
+   "quelle": "Welt Wirtschaft",
+   "zeit": "2026-11-28T13:24:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "56598e5dcdab75a4",
+   "k": "deutschland",
+   "titel": "Ansturm auf Jobs in der Rüstungsbranche – 100.000 Bewerber melden sich bei KNDS",
+   "t": "Der Rüstungskonzern KNDS verzeichnet rund 100.000 Bewerbungen. Eingestellt werden soll davon nur ein Bruchteil.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.welt.de/wirtschaft/article6b0aca1aaf2fc70dadfffea0/panzer-haben-eine-zukunft-ansturm-auf-jobs-in-der-ruestungsbranche-100-000-bewerber-melden-sich-bei-knds.html",
+   "quelle": "Welt Wirtschaft",
+   "zeit": "2026-11-28T13:10:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "3a2fa252dc25edaf",
+   "k": "trading",
+   "titel": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+   "t": "Ein Krypto-Veteran stellt in einem Kommentar den Wert von Bitcoin im aktuellen Bärenmarkt infrage.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+   "quelle": "CoinDesk",
+   "zeit": "2026-11-28T13:02:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "94608fe76bf6e3ff",
+   "k": "usa",
+   "titel": "Mamdani eyes 2028 kingmaker role as expert warns socialist movement could gain power even in defeat",
+   "t": "Zohran Mamdani trifft laut Berichten Gewerkschaftsvertreter, um eine sozialistische Koalition für die Präsidentschaftswahl 2028 aufzubauen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.foxnews.com/politics/mamdani-eyes-2028-kingmaker-role-expert-warns-socialist-movement-could-gain-power-even-defeat",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-11-28T13:00:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "0a56450a6312ef83",
+   "k": "deutschland",
+   "titel": "Deutschland: Beginn der Ski-Saison - mit Neuschnee und höheren Preisen",
+   "t": "In Bayern, im Sauerland und im Schwarzwald hat die Ski-Saison begonnen, nach ausreichend Neuschnee. Wintersportler müssen allerdings mit höheren Preisen rechnen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.tagesschau.de/inland/gesellschaft/ski-saison-deutschland-100.html",
+   "quelle": "Tagesschau Inland",
+   "zeit": "2026-11-28T12:48:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "46694f47a5887412",
+   "k": "usa",
+   "titel": "Wer ist Trumps neuer Stabschef Stephen Miller? - FAZ",
+   "t": "Trump hat Stephen Miller als neuen Stabschef benannt. Miller gilt als einer der einflussreichsten Berater im Weißen Haus.",
+   "e": "Der Stabschef koordiniert die Arbeit des Weißen Hauses und hat großen Einfluss auf die Regierungspolitik.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHk4QUI4M1ZBSEFEazJuNGwtNFVUV1o2bXdxejNsd3I3djBHUjhMWGRMclduck9CS3NJT1gtWU5yQ3NVdUQtenJMVWlKWENwRHN2QmRCbGszR1dyY1A0U1A5Q3FNaW1EcFJCSEljOENkZzNHLWJUZnJXcHFhQXd6cnJhVG9FVkNlaGhXM2VtcF9ZR3JkWVRta0RBSzViWGRtWjZTckJCZWRaT1V4RjB4TndxMzd4Rm5n?oc=5",
+   "quelle": "FAZ",
+   "zeit": "2026-11-28T12:28:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "3671a2a796d5d2cc",
+   "k": "deutschland",
+   "titel": "BSW-Chef Fabio de Masi wirbt für Zusammenarbeit mit der AfD",
+   "t": "Das BSW berät in Dresden über seinen künftigen Kurs. BSW-Chef de Masi wirbt dort für mehr Spielraum bei der Zusammenarbeit mit der AfD.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-100.html",
+   "quelle": "Tagesschau Inland",
+   "zeit": "2026-11-28T12:20:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "bc85cc51a7911d9e",
+   "k": "finanzen",
+   "titel": "Americans Have More Riding on the Stock Market Than Ever",
+   "t": "US-Haushalte haben laut Bericht heute mehr Vermögen am Aktienmarkt investiert als je zuvor.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-11-28T12:02:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "ad7c2440f3eb0e42",
+   "k": "nrw",
+   "titel": "Transporter prallt in Iserlohn gegen Baum - Newsflash24",
+   "t": "In Iserlohn ist ein Transporter gegen einen Baum geprallt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaHY5QmZYSk5MTDk1dkxsak9ZN3lrRUpOZ0hxVEd6a29XeXZadFdFZmEwZVh2WUlyc1BzSGtId2xpTms3RlBjWGZleXhfVEtJSUZFbVgxSnVKN3pkcklfaGM2aC1VR2MyM2YzTjN3SGV6MGJtN25OZmlHRk4zMzRGUTlNOTZld1dKblh6c19fS29RYnh6UTUza0lMQQ?oc=5",
+   "quelle": "Newsflash24",
+   "zeit": "2026-11-28T11:18:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "99187efd9efb32e9",
+   "k": "trading",
+   "titel": "Nach dem Kursrutsch: „Ein Crash ist das noch nicht“",
+   "t": "Fondsmanager Jan Ehrhardt äußert sich nach dem Nvidia-Kursrutsch zur Zukunft der KI-Aktien. Er sieht laut Interview keinen Crash.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 5,
+   "link": "https://www.faz.net/aktuell/finanzen/fondsmanager-jan-ehrhardt-ein-crash-ist-das-noch-nicht-accg-201715914.html",
+   "quelle": "FAZ Finanzen",
+   "zeit": "2026-11-28T10:51:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "5a9a23958f8b32af",
+   "k": "trading",
+   "titel": "Geldanlage: Wie heftig ist der Ausverkauf?",
+   "t": "Die Verluste von Nvidia und anderen Technologiewerten belasten die Börse. Ob es zu einem richtigen Absturz kommt, wird diskutiert.",
+   "e": "Die Verluste bei KI-Schwergewichten belasten den Gesamtmarkt.",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "link": "https://www.faz.net/aktuell/finanzen/boersenausverkauf-droht-jetzt-ein-echter-crash-accg-201720163.html",
+   "quelle": "FAZ Finanzen",
+   "zeit": "2026-11-28T10:50:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "d3c29e1bf8ec9bbb",
+   "k": "finanzen",
+   "titel": "S&P Revises Outlook on France’s Credit Rating to Negative From Stable",
+   "t": "S&P hat den Ausblick für Frankreichs Kreditrating von stabil auf negativ gesenkt. Eine Herabstufung wird damit wahrscheinlicher.",
+   "e": "Hohe Staatsverschuldung und politische Unsicherheit belasten die französischen Staatsfinanzen und können die Spreads zu Bundesanleihen erhöhen.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "link": "https://www.wsj.com/world/europe/s-p-revises-outlook-on-french-credit-rating-to-negative-from-stable-eab7384f?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-11-28T10:19:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e551f60712bdd9bb",
+   "k": "trading",
+   "titel": "Binance plans Asia hub in Bhutan, receives preliminary approval",
+   "t": "Binance plant einen Asien-Hub in Bhutan und hat dafür eine vorläufige Genehmigung erhalten. Das Unternehmen baut damit seine Präsenz in dem Land aus.",
+   "e": "",
+   "tk": "BNB",
+   "p": false,
+   "s": 4,
+   "link": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-11-28T07:43:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "49da964b2d1e5e9b",
+   "k": "finanzen",
+   "titel": "Nasdaq 100 Futures Surge 2.5% as Thanksgiving Rally Lifts S&P 500 Above 7,300 - Tekedia",
+   "t": "Nasdaq-100-Futures legten um 2,5 Prozent zu, die Thanksgiving-Rally hob den S&P 500 über 7.300 Punkte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQU5lMVVydVg5aTF3Z1hJWUtNT184WmQwcHVGcG5tWlRzRG1rMXY3dWJ3OXdDQUEtOVlxbUx2akgyeUlEZERDTy12RkxtYzYzLWZrWFdNZWlzRTlRd3RPaDl5OFJza0FwS2tlZHJVQUV3bHFlckZ2M3hrc3dCR3dFa05JczFwcy1lU1M3VDlPZEN4YkFyWmQycFlGUVgzdUVE?oc=5",
+   "quelle": "Tekedia",
+   "zeit": "2026-11-28T05:08:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "5729ca8539557b53",
+   "k": "trading",
+   "titel": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
+   "t": "CryptoQuant sieht eine Bitcoin-Erholung nur mit wachsendem USDT-Angebot. K33 bewertet zudem die wachsende Bedrohung von KI für die Bitcoin-Sicherheit.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
+   "quelle": "The Block",
+   "zeit": "2026-11-28T04:11:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "77a6241653a0b995",
+   "k": "welt",
+   "titel": "Durchsuchung bei Le Pens früherem Bürochef",
+   "t": "In Frankreich wurden die Parteizentrale des Rassemblement National und die Wohnung des früheren Bürochefs von Präsidentschaftskandidatin Marine Le Pen durchsucht. Er soll vertrauliche Informationen aus dem Innenministerium erhalten haben.",
+   "e": "Der Vorgang betrifft die Parteiführung des Rassemblement National und könnte die französische Innenpolitik vor den nächsten Wahlen beschäftigen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.tagesschau.de/ausland/europa/frankreich-durchsuchung-ex-mitarbeiter-le-pen-100.html",
+   "quelle": "Tagesschau Ausland",
+   "zeit": "2026-11-28T01:41:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "35460b7c3efec4a0",
+   "k": "finanzen",
+   "titel": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
+   "t": "US-Verbraucher müssen 2026 höhere Preise für Lebensmittel, Reisen und Geschenke zahlen. Inflation und Energiepreise durch den Iran-Krieg belasten die Weihnachtsbudgets.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
+   "quelle": "CNBC Markets",
+   "zeit": "2026-11-27T21:45:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "04fc7cf2e70b555b",
+   "k": "deutschland",
+   "titel": "Reaktionen auf Rentenpläne: \"Frührentner sollen also Haushaltslöcher stopfen\"",
+   "t": "Der Rentenentwurf von Arbeitsminister Schweitzer stößt auf geteilte Reaktionen. DGB-Chefin Fahimi kritisiert höhere Abschläge für Frührentner, lobt aber den Erhalt der Rente mit 63.",
+   "e": "Die Pläne betreffen die Finanzierung der Rentenkasse und damit auch die Haushaltsplanung des Bundes.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-100.html",
+   "quelle": "Tagesschau Inland",
+   "zeit": "2026-11-27T19:45:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "7c76c8d18f7f7761",
+   "k": "trading",
+   "titel": "Analog Devices Inc Stock (ADI) Moved Up by 3.88% on Nov 27: Key Drivers Unveiled - TradingKey",
+   "t": "Die Aktie von Analog Devices stieg am 27. November um 3,88 Prozent.",
+   "e": "",
+   "tk": "ADI",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObThjaW9sLUt5dDVKMkEtS2o5OE14Zy01Z1RmODhNNHJZa21lMVJwQ1dzMGdla2NBcEZHWEdqQjV0OVZsTmRCWFNqTlFIOGhyNmVmVjhYRnV1Qk9ZTHAxNTJ2TEdfRDlsdUNaY3JCd2dwbHpPU2wyUU9HT1BxNUlYR1p5WE5Db3AzQUE?oc=5",
+   "quelle": "TradingKey",
+   "zeit": "2026-11-27T19:15:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "4ff74dbbccd96ef2",
+   "k": "trading",
+   "titel": "CryptoQuant says bitcoin price recovery needs USDT supply growth",
+   "t": "Laut CryptoQuant braucht eine nachhaltige Erholung des Bitcoin-Kurses wieder wachsende USDT-Bestände.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "link": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
+   "quelle": "The Block",
+   "zeit": "2026-11-27T18:13:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "f02becfa1a30f6dc",
+   "k": "nrw",
+   "titel": "Lüdenscheid: Sperrung auf der Herderstraße in Knapp ab nächste Woche Montag - News.de",
+   "t": "Die Herderstraße in Lüdenscheid wird ab Montag der nächsten Woche gesperrt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQQkpwS1JpaWpENXFvSWkwUkRVMlBuMW1UMTlLc21GT21NSUhrX1pWOUNrakI3eTNCLXdwcjB5UE05Z3FnZEVWbGRKTXQzSkFWZ0l1czgwVU1ZdE1TZDh1eFpTVzFVdTB5VlJlZi15X1JibXhtM0ZwWWRTWTcyNnl3Tl9TT2NVNElNbFotYktkbVlXdU5ONmVDWC12dkc1dS0zSEF0eFlNY181SUZ3Y2g4SFNBREo1dUYzZXBaTDN5MTNZb1dZcWpMNzJtZFdtUXFtSW5IZHJZcXo3dTRES1c5MW4tMFVmVkw1QUdKalM1eXFiLUtLY2UzOGtWUlN2MUlUZ3RIWU9odTdNT19pQ2NMNWZoVHgzR3RCTHlETGdabUdIblZkYmkxa0NGVWRPTTdFNkc2MGNUWXFVa1FndmJMUFVKUnlnSFFUd25xX0pRaGlXMzhTcVBYRHNB?oc=5",
+   "quelle": "News.de",
+   "zeit": "2026-11-27T16:01:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "ec3ada9fefb42b76",
+   "k": "nrw",
+   "titel": "Neuenrade: Straßensperrung auf der K32 ab nächste Woche Montag - News.de",
+   "t": "Die K32 in Neuenrade wird ab kommendem Montag gesperrt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPSVJoWldOMHk0bWNpYmRkT1FROGZMcjNIc1M1a2dsdldMU1VIRHdaNk4xMElFUEU0T0tVZzdaSHYwd0JRS3NwMXZDYzBzQjZsd0tsUGZreEhXWkpCQUpvenZvaVNJdmNncG4zdW9pRERWWURfRXA5aGtvWmFDSVJPM2pmZWhNekV0VGFDUlBVTnF5TzI1Vm1sTGt0dC1TUDNidy1Hc0pEODVaS1NwcFZJdVlILVlGRlB6OVF4TVNyTTd5eURpYllrZXlQYlpMd3l4VWlmekxrR1JUeXY3dU9FOUc2U01fR2U4OWdpY3pxYTBHRGJJVGU3cm5UMlhINkpJY3JycGFxaDU5cnhOLTVMMXhuSVRNN0pDVkdYcEN0UW5CRWVTQW5udGpJRDBwUW4yOExNLTVRd3pZaVFk?oc=5",
+   "quelle": "News.de",
+   "zeit": "2026-11-27T16:01:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "3d676bc5f855016e",
+   "k": "nrw",
+   "titel": "Kierspe: Straßensperrung auf Beckinghausen in Beckinghausen ab heute - News.de",
+   "t": "In Kierspe gibt es ab heute eine Straßensperrung im Ortsteil Beckinghausen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPQnlhRElMOVh2WjY0V3g0eE1nUXhBNVBNV2NSZGNFUlhhT2ZqOXhoR2JncDJWUDI5d0RoWVlRQklGUG1OeHdnR3hqOVQ1cW5NeWlYbl9POFRnU0JOUjJNTnpMUTJoZHkwWTlPNW0tZzVLS0cxUmdsSzRaand0ZzMzaDdpVmJLZVVVZm5seGRKT084UjJ1R3J4dktCUUVBS0pac0JaejhrVHkwWVBBNFJoYjc1N0d6LVVZZS04QjdYWW1HWEM2TVpFRDk4R3dwV0NpQkZRaW80ZGRTZVVlWjBVLXktMlpyQkVGU29VaV8weVVrdEdIYVFvbkg5WE1WVVNtNTQxR3JBeGdpckZmckZqOS1oZDRsUXFMcnJGY0hxLV9XWFRQeHQyRHlNOFJGa3ZmVXZTVmwzcDgyMlZFZXAzNVNhWlVqd1hIVjBzVlFVczZDX1FYNEhmRU1jUmR6QQ?oc=5",
+   "quelle": "News.de",
+   "zeit": "2026-11-27T16:01:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "23fe18cf279d446a",
+   "k": "trading",
+   "titel": "Anthropics wilde erste Börsenwoche",
+   "t": "Der KI-Konzern Anthropic ist mit großen Erwartungen an die New Yorker Börse gegangen. Nach einer Woche fällt die Kursbilanz deutlich schwächer aus als der spektakuläre Start.",
+   "e": "Der Kursverlauf nach dem Börsengang zeigt, wie stark die Erwartungen an KI-Werte schwanken können.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-anthropic-ipo-ki-100.html",
+   "quelle": "Tagesschau Wirtschaft",
+   "zeit": "2026-11-27T13:44:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "f1bf360f2e01df14",
+   "k": "welt",
+   "titel": "Serbiens Studenten nominieren Professor als Staatsoberhaupt",
+   "t": "Die Studentenliste nominiert einen Universitätsprofessor als Kandidaten für das Präsidentenamt. Die Wahl soll Ende Dezember stattfinden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-professor-100.html",
+   "quelle": "Tagesschau Ausland",
+   "zeit": "2026-11-27T13:37:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "5bc3f7c25c7f3ab3",
+   "k": "welt",
+   "titel": "Ursachensuche: EU streitet weiter ums Geld",
+   "t": "Der EU-Sondergipfel zum Haushalt ist gescheitert. Frankreich drängt, Deutschland leistet Widerstand, und der Gastgeber verfolgt eine ungewöhnliche Verhandlungsstrategie.",
+   "e": "Das Scheitern verzögert die Einigung über den EU-Haushalt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.tagesschau.de/ausland/europa/eu-haushalt-gipfel-analyse-100.html",
+   "quelle": "Tagesschau Ausland",
+   "zeit": "2026-11-27T13:18:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "981d7fc3754d03fb",
+   "k": "finanzen",
+   "titel": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
+   "t": "Der Spanier Pablo Hernández de Cos hat die nötige Unterstützung erhalten und soll Christine Lagarde als EZB-Präsident im nächsten Jahr nachfolgen.",
+   "e": "Die Nachfolge an der EZB-Spitze fällt in eine Phase politischer Unsicherheit und schwachen Wachstums in Europa.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
+   "quelle": "CNBC Markets",
+   "zeit": "2026-11-27T06:50:38+00:00",
+   "tag": null
+  },
   {
    "id": "2d8ec74bc2b7eec7",
    "k": "deutschland",
@@ -677,12 +1521,12 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 40
+    "n": 26
    },
    {
     "name": "Google News Iserlohn",
@@ -692,7 +1536,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "Google News NRW",
@@ -702,7 +1546,7 @@
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 32
+    "n": 40
    },
    {
     "name": "Google News USA",
@@ -712,10 +1556,10 @@
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 40
+    "n": 28
    }
   ],
   "markt": [],
-  "briefing": "Slot 19: keine Punkte erhalten"
+  "briefing": null
  }
 }
