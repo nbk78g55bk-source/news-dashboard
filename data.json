@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-29T16:15:58.134503+00:00",
+ "aktualisiert": "2026-11-29T16:31:55.874262+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.873 $",
-   "delta": 0.7252039485185681
+   "wert": "59.989 $",
+   "delta": 1.0265059401318435
   },
   {
    "name": "Ethereum",
-   "wert": "1.656 $",
-   "delta": 0.5166749549914842
+   "wert": "1.662 $",
+   "delta": 0.977042649532029
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.873 $",
-   "delta": 0.7252039485185681
+   "wert": "59.989 $",
+   "delta": 1.0265059401318435
   },
   {
    "name": "Ethereum",
-   "wert": "1.656 $",
-   "delta": 0.5166749549914842
+   "wert": "1.662 $",
+   "delta": 0.977042649532029
   },
   {
    "name": "Solana",
    "wert": "72 $",
-   "delta": 1.9953974243710915
+   "delta": 2.430193942140123
   },
   {
    "name": "Rohöl WTI",
@@ -162,6 +162,20 @@
    "link": "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-hohe-wahlbeteiligung-zeichnet-sich-ab-accg-201728153.html",
    "quelle": "FAZ",
    "zeit": "2026-11-29T16:08:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "d2b43fb542304a34",
+   "k": "deutschland",
+   "titel": "Weniger Mitglieder: Evangelische Landeskirchen arbeiten enger zusammen",
+   "t": "Die evangelischen Landeskirchen in Hessen und der Pfalz wollen enger zusammenarbeiten. In Frankfurt soll ein gemeinsames Theologisches Seminar für angehende Pfarrer entstehen, und auch die Akademien planen eine Fusion.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/evangelische-landeskirchen-arbeiten-enger-zusammen-accg-201724531.html",
+   "quelle": "FAZ",
+   "zeit": "2026-11-29T16:06:00+00:00",
    "tag": null
   },
   {
@@ -5721,20 +5735,6 @@
    "quelle": "WELT",
    "zeit": "2026-11-28T19:39:19+00:00",
    "tag": null
-  },
-  {
-   "id": "98f8073ac39c5fc2",
-   "k": "nrw",
-   "titel": "15-Jähriger soll Wohnungslosen getötet haben – Opfer offenbar in Handyvideo verhöhnt",
-   "t": "In NRW wurde in einem leer stehenden Schulgebäude eine Leiche gefunden. Ein 15-Jähriger ist tatverdächtig. Laut einem Medienbericht kursieren Videos, die die Tat offenbar dokumentieren.",
-   "e": "Es handelt sich um ein mutmaßliches Gewaltverbrechen mit Opfer aus dem Umfeld der Wohnungslosigkeit; die Ermittlungen laufen.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "link": "https://www.welt.de/vermischtes/article6b0b29cbd6d8a1d6fd2ebfa2/nrw-15-jaehriger-soll-wohnungslosen-getoetet-haben-opfer-offenbar-in-handyvideo-verhoehnt.html",
-   "quelle": "Welt",
-   "zeit": "2026-11-28T19:38:02+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5767,7 +5767,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "FAZ",
@@ -5827,7 +5827,7 @@
    {
     "name": "New York Post Politik",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "CoinDesk",
@@ -5842,7 +5842,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 11
+    "n": 10
    },
    {
     "name": "The Block",
@@ -5878,53 +5878,63 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 38
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 2
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 24
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 27
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 8
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 21
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 8
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 26
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [],
