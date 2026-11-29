@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-29T01:45:56.547435+00:00",
+ "aktualisiert": "2026-11-29T02:01:09.250713+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.179 $",
-   "delta": -1.5925995440103524
+   "wert": "59.200 $",
+   "delta": -1.5638672538615241
   },
   {
    "name": "Ethereum",
-   "wert": "1.640 $",
-   "delta": -1.6937183503429611
+   "wert": "1.641 $",
+   "delta": -1.64107824577219
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.179 $",
-   "delta": -1.5925995440103524
+   "wert": "59.200 $",
+   "delta": -1.5638672538615241
   },
   {
    "name": "Ethereum",
-   "wert": "1.640 $",
-   "delta": -1.6937183503429611
+   "wert": "1.641 $",
+   "delta": -1.64107824577219
   },
   {
    "name": "Solana",
    "wert": "70 $",
-   "delta": -2.33048305833235
+   "delta": -2.3923017154059028
   },
   {
    "name": "Rohöl WTI",
@@ -2850,6 +2850,20 @@
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUzFpREs4TXpqQkJCZnB6Y1dIUm5QTld3VDZlY2ZpUnB5N1ZFSV9VYUphSmZvSTlWNVhvVUFacmcwaXZ1cWZxR3h6QjZyME5JX0tBeXB5YzdObHYxdGlFWWlJNXZLSEVhbjVqbGV2QmZ1V0pWVmdJb1dxSUpoclNuZGFZcDlRdnN5bWl5VUt5Vy1oRnhYeVBaT3hQandsLUJYQzNlVVNBdlFjb3EteVU4eXRpM29aM1V3Q2l5MUZESWhuQWdGMDVLQjhvUkRtOGRadEhFajZrU05MVDhhYU5SZ01POUdsaExhOVlZWlBUWmRGaGxFMVNSV1FLeXZKWWRxZGdvRmZR?oc=5",
    "quelle": "Stocktwits",
    "zeit": "2026-11-28T12:13:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "747ee9e6628a3805",
+   "k": "finanzen",
+   "titel": "AI, Fed And 5% Treasury Yield: Three Risks Putting Nasdaq, Dow Futures On Edge Ahead Of Wednesday’s Rate Decision - Stocktwits",
+   "t": "Vor der Zinsentscheidung am Mittwoch nennt Stocktwits drei Risiken für Nasdaq- und Dow-Futures: KI-Werte, die Fed und eine Rendite von 5 Prozent bei US-Staatsanleihen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdXU4d05DbW0takxQVlBJNkVjRHRHYk04MlNRUnBNbm1CVnRVZlFNU2lLb0NFblp5SUFSbzhIT3FXOHJOQTNUVGhnbnc3MHhPUkgwQ3g3aTBnYm9wcjF4VU9pbkhlamxBQlRCdWxqR2MyOXNmdGNVTjJhT0VwY1FRUlRJZ3M3Tl9ZZzloOVpKMWJBT2piWHc5MHF4eWRxUDFVdzZvN25hWnRyeFFJdE9EdFBkd3dfWEtlZmZSSmRYMVczQUcwdWVHamVRMklONExKOTU2V0hwVkVnYzFhdlpsVDJXck1CYUxkQWVXcmhhTzEyTG13eGpRbjhKdw?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2026-11-28T12:10:41+00:00",
    "tag": null
   },
   {
@@ -5721,20 +5735,6 @@
    "quelle": "WSJ Welt",
    "zeit": "2026-11-27T20:31:00+00:00",
    "tag": null
-  },
-  {
-   "id": "03d8c6bfe8d3b8e4",
-   "k": "deutschland",
-   "titel": "Zugang zu Kitas: Unwürdiges Feilschen um die frühe Bildung",
-   "t": "Kinder ohne Deutschkenntnisse finden oft keinen Kita-Platz, während Bund und Länder über ein Qualitätsgesetz streiten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.faz.net/aktuell/politik/inland/kita-plaetze-warum-armutsgefaehrdete-kinder-oft-leer-ausgehen-201719382.html",
-   "quelle": "FAZ",
-   "zeit": "2026-11-27T20:27:27+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5822,7 +5822,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 24
+    "n": 23
    },
    {
     "name": "New York Post Politik",
@@ -5837,7 +5837,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 19
+    "n": 18
    },
    {
     "name": "Decrypt",
@@ -5883,18 +5883,19 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 39
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 8
+    "n": 4
    },
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 36
+    "n": 34
    },
    {
     "name": "Google News Iserlohn",
@@ -5904,7 +5905,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 12
+    "n": 10
    },
    {
     "name": "Google News NRW",
