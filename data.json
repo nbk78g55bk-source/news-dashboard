@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-29T19:45:57.526155+00:00",
+ "aktualisiert": "2026-11-29T20:01:06.163357+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.363 $",
-   "delta": 1.798855640151153
+   "wert": "60.427 $",
+   "delta": 1.877895415072381
   },
   {
    "name": "Ethereum",
-   "wert": "1.666 $",
-   "delta": 1.301440877786223
+   "wert": "1.668 $",
+   "delta": 1.3119231829900002
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.363 $",
-   "delta": 1.798855640151153
+   "wert": "60.427 $",
+   "delta": 1.877895415072381
   },
   {
    "name": "Ethereum",
-   "wert": "1.666 $",
-   "delta": 1.301440877786223
+   "wert": "1.668 $",
+   "delta": 1.3119231829900002
   },
   {
    "name": "Solana",
    "wert": "72 $",
-   "delta": 2.4168547848930335
+   "delta": 2.45489934934738
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,20 @@
   ]
  },
  "items": [
+  {
+   "id": "34899b25de2159fb",
+   "k": "finanzen",
+   "titel": "Klimaschutz: Kommt jetzt die Renaissance von Öl und Gas?",
+   "t": "Nach dem Scheitern der Klimakonferenz halten große Energiekonzerne laut Bericht an ihren Ausbauplänen für Erneuerbare und Netze fest. Zugleich wird diskutiert, ob Öl und Gas eine Renaissance erleben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/cop31-gescheitert-rwe-haelt-an-erneuerbaren-fest-setzt-in-den-usa-auf-gas-201715256.html",
+   "quelle": "FAZ",
+   "zeit": "2026-11-29T19:41:33+00:00",
+   "tag": null
+  },
   {
    "id": "304952a337447365",
    "k": "usa",
@@ -5721,20 +5735,6 @@
    "quelle": "Hindustan Times",
    "zeit": "2026-11-29T03:55:47+00:00",
    "tag": null
-  },
-  {
-   "id": "3972d4d4acc6b250",
-   "k": "finanzen",
-   "titel": "Will the Fed and BOJ raise rates in December? - The Japan Times",
-   "t": "Es wird diskutiert, ob Fed und Bank of Japan im Dezember die Leitzinsen anheben.",
-   "e": "Mögliche Zinsschritte beider Notenbanken würden Liquidität und Kurse an den Weltmärkten direkt beeinflussen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTVRbkprbWJZcU9zTEpkRHl4RmswZFJGQjFKdy05bFdTOXZCRlVkM01QREJLRjRCdXNWRVNhdkljLU1NWmhXX2d0ZHpxcS11N2ZUaDdmSGlQbzNnU016YXRqWWlUXzgxS2NvM0xjeGdBaGpJcFNDRGZmMnA1YmpiWGFLNA?oc=5",
-   "quelle": "The Japan Times",
-   "zeit": "2026-11-29T03:55:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5747,7 +5747,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 19
+    "n": 18
    },
    {
     "name": "Tagesschau Ausland",
@@ -5812,7 +5812,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 15
+    "n": 14
    },
    {
     "name": "WSJ USA",
@@ -5842,12 +5842,12 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 8
+    "n": 7
    },
    {
     "name": "The Block",
     "ok": true,
-    "n": 4
+    "n": 5
    },
    {
     "name": "Yahoo Finance",
@@ -5878,8 +5878,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -5889,17 +5890,17 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 4
+    "n": 3
    },
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 40
+    "n": 29
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 37
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -5914,12 +5915,13 @@
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 40
+    "n": 20
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 10
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
