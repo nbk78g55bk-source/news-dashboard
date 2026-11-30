@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30T20:31:04.814224+00:00",
+ "aktualisiert": "2026-11-30T20:45:57.171511+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "57.957 $",
-   "delta": -3.8507922768411946
+   "wert": "58.147 $",
+   "delta": -3.421099464868487
   },
   {
    "name": "Ethereum",
-   "wert": "1.621 $",
-   "delta": -2.5641632232719704
+   "wert": "1.627 $",
+   "delta": -2.1926665968812897
   },
   {
    "name": "Gold",
-   "wert": "3.654 $",
-   "delta": 0.4093829526311099
+   "wert": "3.653 $",
+   "delta": 0.35992696978399685
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.354",
-   "delta": 0.7724541426512355
+   "wert": "7.363",
+   "delta": 0.8929065135032666
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.076",
-   "delta": 1.3067771847699694
+   "wert": "27.134",
+   "delta": 1.5261670785371884
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,10",
-   "delta": -7.181854280964394
+   "wert": "22,06",
+   "delta": -7.349850924799761
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "57.957 $",
-   "delta": -3.8507922768411946
+   "wert": "58.147 $",
+   "delta": -3.421099464868487
   },
   {
    "name": "Ethereum",
-   "wert": "1.621 $",
-   "delta": -2.5641632232719704
+   "wert": "1.627 $",
+   "delta": -2.1926665968812897
   },
   {
    "name": "Solana",
-   "wert": "70 $",
-   "delta": -2.4129814612943066
+   "wert": "71 $",
+   "delta": -1.7491624673614636
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,78 $",
-   "delta": -0.36109993312800626
+   "wert": "82,76 $",
+   "delta": -0.3851731150721571
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,34 @@
   ]
  },
  "items": [
+  {
+   "id": "539f08d68fd999ff",
+   "k": "trading",
+   "titel": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+   "t": "Der KI-Dienst Claude von Anthropic soll einen bedeutenden Fortschritt in der Kryptografie erzielt haben. Forscher sagen, Bitcoin und Ethereum seien davon nicht gefährdet.",
+   "e": "",
+   "tk": "BTC,ETH",
+   "p": false,
+   "s": 4,
+   "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+   "quelle": "CoinDesk",
+   "zeit": "2026-11-30T20:38:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "6f67f335a1f19507",
+   "k": "welt",
+   "titel": "Kristersson bleibt Regierungschef in Schweden – und verspricht „Wachstum und Wohlstand“",
+   "t": "Ulf Kristersson ist in Schweden erneut zum Ministerpräsidenten gewählt worden. Die Zentrumspartei unterstützt das konservative Lager, die Schwedendemokraten behalten aber eine Schlüsselrolle.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.welt.de/politik/ausland/article6b0dd98c741a4ef94784e9f0/schweden-kristersson-bleibt-regierungschef-und-verspricht-wachstum-und-wohlstand.html",
+   "quelle": "Welt",
+   "zeit": "2026-11-30T20:27:26+00:00",
+   "tag": null
+  },
   {
    "id": "ff78aa2f62724b1f",
    "k": "usa",
@@ -5707,34 +5735,6 @@
    "quelle": "RND.de",
    "zeit": "2026-11-30T12:51:32+00:00",
    "tag": null
-  },
-  {
-   "id": "949f4d35664526fd",
-   "k": "welt",
-   "titel": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
-   "t": "Der frühere philippinische Präsident Duterte hat sich in Den Haag vor dem Internationalen Strafgerichtshof für nicht schuldig erklärt. Ihm werden Verbrechen gegen die Menschlichkeit im Zusammenhang mit dem \"Krieg gegen Drogen\" vorgeworfen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-11-30T12:51:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "d4f67467517ac947",
-   "k": "deutschland",
-   "titel": "„Gerechte unter den Völkern“: Besondere Auszeichnung für Mut während der NS-Diktatur",
-   "t": "Yad Vashem ehrt Annemarie Wolff und ihre Tochter Ursula Heuss als „Gerechte unter den Völkern“ für ihren Mut während der NS-Diktatur.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://www.handelsblatt.com/politik/deutschland/gerechte-unter-den-voelkern-besondere-auszeichnung-fuer-mut-waehrend-der-ns-diktatur/100273749.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T12:49:33+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5822,7 +5822,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "New York Post Politik",
@@ -5832,7 +5832,7 @@
    {
     "name": "CoinDesk",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "Cointelegraph",
@@ -5847,7 +5847,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 13
+    "n": 12
    },
    {
     "name": "Yahoo Finance",
@@ -5889,7 +5889,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 8
+    "n": 5
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -5919,12 +5919,12 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 29
+    "n": 28
    }
   ],
   "markt": [],
