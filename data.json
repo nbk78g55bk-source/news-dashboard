@@ -1,20 +1,20 @@
 {
- "aktualisiert": "2026-11-30T09:31:29.222197+00:00",
+ "aktualisiert": "2026-11-30T09:46:16.280652+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,12 €",
-   "delta": 0.7272036744892407
+   "wert": "128,17 €",
+   "delta": 0.7625810338285577
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,78 €",
-   "delta": 2.9543650986809
+   "wert": "44,80 €",
+   "delta": 3.0003473966258243
   },
   {
    "name": "Deka S&P 500",
-   "wert": "139,60 €",
-   "delta": 0.8196712423565566
+   "wert": "139,62 €",
+   "delta": 0.8341148040115653
   },
   {
    "name": "Deka Nasdaq-100",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.255 $",
-   "delta": 0.9384868368510315
+   "wert": "59.225 $",
+   "delta": 1.246619647737618
   },
   {
    "name": "Ethereum",
-   "wert": "1.653 $",
-   "delta": 1.8354594998826648
+   "wert": "1.651 $",
+   "delta": 1.942688999119056
   },
   {
    "name": "Gold",
-   "wert": "3.684 $",
-   "delta": 1.2336493334161425
+   "wert": "3.683 $",
+   "delta": 1.19793112358213
   },
   {
    "name": "EZB Zins",
@@ -65,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.481",
-   "delta": 0.15690966814998486
+   "wert": "25.476",
+   "delta": 0.13831780723274623
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "23,64",
-   "delta": -0.7139834933030942
+   "wert": "23,54",
+   "delta": -1.1339751028914935
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.255 $",
-   "delta": 0.9384868368510315
+   "wert": "59.225 $",
+   "delta": 1.246619647737618
   },
   {
    "name": "Ethereum",
-   "wert": "1.653 $",
-   "delta": 1.8354594998826648
+   "wert": "1.651 $",
+   "delta": 1.942688999119056
   },
   {
    "name": "Solana",
    "wert": "71 $",
-   "delta": 2.356035887354001
+   "delta": 2.6105904839960488
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,85 $",
-   "delta": 0.9268153008844537
+   "wert": "84,39 $",
+   "delta": 1.5767912133767492
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,48 @@
  },
  "items": [
   {
+   "id": "d6b3121985b7b670",
+   "k": "deutschland",
+   "titel": "BSW will künftig auch mit AfD zusammenarbeiten – Klaus Ernst verlässt Partei",
+   "t": "Das BSW hat auf einem Parteitag den „Magdeburger Weg“ beschlossen, der gemeinsame Anträge, Abstimmungen und schriftliche Vereinbarungen auch mit der AfD vorsieht. Klaus Ernst verlässt die Partei.",
+   "e": "Die Entscheidung verändert die Zusammenarbeit im Bundestag und in den Landesparlamenten und betrifft damit die Mehrheitsverhältnisse.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "link": "https://www.welt.de/politik/video6b0d400a741a4ef94784d816/magdeburger-weg-bsw-will-kuenftig-auch-mit-afd-zusammenarbeiten-klaus-ernst-verlaesst-partei.html",
+   "quelle": "Welt",
+   "zeit": "2026-11-30T09:41:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "062f566498407454",
+   "k": "welt",
+   "titel": "Interpol Meets in Hong Kong Despite Pushback Over City’s Pursuit of Dissidents",
+   "t": "Interpol tagt in Hongkong, trotz Kritik an der Verfolgung von Dissidenten durch die Stadt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.wsj.com/world/china/interpol-meets-in-hong-kong-despite-pushback-over-citys-pursuit-of-dissidents-3535fe4c?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-11-30T09:39:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "0f58cfd8377db705",
+   "k": "welt",
+   "titel": "Justiz: Ex-Präsident Duterte bekräftigt Unschuld",
+   "t": "Der frühere philippinische Präsident Duterte bekräftigt vor Gericht seine Unschuld. Ihm wird der Prozess wegen der Todesschwadronen gemacht, die im Drogenkrieg Tausende Dealer und Süchtige getötet haben sollen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.handelsblatt.com/politik/international/justiz-ex-praesident-duterte-bekraeftigt-unschuld/100273700.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T09:32:04+00:00",
+   "tag": null
+  },
+  {
    "id": "35a7da76e6cc2113",
    "k": "trading",
    "titel": "LayerZero developing hash-based prover to add second post-quantum path",
@@ -148,6 +190,20 @@
    "link": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
    "quelle": "The Block",
    "zeit": "2026-11-30T09:28:48+00:00",
+   "tag": null
+  },
+  {
+   "id": "d84fa9adc6648e61",
+   "k": "finanzen",
+   "titel": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+   "t": "Brent und WTI sind am Montag leicht gestiegen, steuern aber auf einen Monatsverlust von rund 20 Prozent im November zu. Es wäre der erste Monatsrückgang seit Juni, nach vier Monaten mit Gewinnen; auslöser sind Differenzen beim OPEC+-Treffen.",
+   "e": "Uneinigkeit innerhalb der OPEC+ wirkt direkt auf die Ölpreise und damit auf Inflations- und Energiekosten.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+   "quelle": "CNBC",
+   "zeit": "2026-11-30T09:24:57+00:00",
    "tag": null
   },
   {
@@ -5679,62 +5735,6 @@
    "quelle": "Come-on",
    "zeit": "2026-11-29T18:00:59+00:00",
    "tag": null
-  },
-  {
-   "id": "99ab4631046494a0",
-   "k": "deutschland",
-   "titel": "+++ Politik +++: BSW-Fraktion bei Ministerpräsidentenwahl in Sachsen-Anhalt vollständig",
-   "t": "Die BSW-Fraktion ist bei der Ministerpräsidentenwahl in Sachsen-Anhalt vollständig. Der Bundestag hat das Haushaltsbegleitgesetz für 2027 verabschiedet. Klingbeil warnt die Koalition vor einer Blockade bei der Einkommensteuerentlastung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.handelsblatt.com/politik/deutschland/politik-bsw-fraktion-bei-ministerpraesidentenwahl-in-sachsen-anhalt-vollstaendig/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T18:00:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "a230728dc51ccb92",
-   "k": "welt",
-   "titel": "Bürgerkrieg: Opposition meldet mehr als 60 Tote bei Luftangriffen in Myanmar",
-   "t": "Die Opposition in Myanmar meldet mehr als 60 Tote durch Luftangriffe. Nach ihren Angaben richteten sich die Angriffe gegen eine Hochzeit und einen Gottesdienst. Die vom Militär gestützte Regierung widerspricht dieser Darstellung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.handelsblatt.com/politik/international/buergerkrieg-opposition-meldet-mehr-als-60-tote-bei-luftangriffen-in-myanmar/100273565.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T17:59:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "484b608461d76ce9",
-   "k": "finanzen",
-   "titel": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
-   "t": "OPEC und Verbündete verlängern die Überprüfung ihrer Ölfördermengen bis 2027. Die Gruppe ringt dabei um Zusammenhalt, während Mitglieder unterschiedliche wirtschaftliche Prioritäten und ungleiche Förderkapazitäten haben.",
-   "e": "Die Verlängerung bis 2027 erfolgt vor dem Hintergrund des Krieges im Nahen Osten und beeinflusst die Ölpreiserwartungen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-11-29T17:58:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3ccfd8ef6ebe1a5d",
-   "k": "finanzen",
-   "titel": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty - WSJ",
-   "t": "OPEC und Verbündete verlängern die Überprüfung ihrer Fördermengen bis 2027, trotz Streitigkeiten und Unsicherheit durch den Krieg.",
-   "e": "Die Ölförderpolitik des Kartells bleibt damit auf absehbare Zeit ein wichtiger Faktor für den Ölpreis.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5",
-   "quelle": "WSJ",
-   "zeit": "2026-11-29T17:58:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5752,7 +5752,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -5832,7 +5832,7 @@
    {
     "name": "CoinDesk",
     "ok": true,
-    "n": 11
+    "n": 10
    },
    {
     "name": "Cointelegraph",
@@ -5884,12 +5884,12 @@
    {
     "name": "Google News Krypto Kurs",
     "ok": true,
-    "n": 32
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 4
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -5899,7 +5899,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 38
+    "n": 36
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -5914,7 +5914,7 @@
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 40
+    "n": 33
    },
    {
     "name": "Google News USA",
@@ -5924,7 +5924,7 @@
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 32
+    "n": 40
    }
   ],
   "markt": [],
