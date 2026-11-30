@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30T05:45:51.956144+00:00",
+ "aktualisiert": "2026-11-30T06:01:24.048994+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.087 $",
-   "delta": 1.0135541312001772
+   "wert": "60.060 $",
+   "delta": 0.8785825977756277
   },
   {
    "name": "Ethereum",
-   "wert": "1.674 $",
-   "delta": 1.5319209648111811
+   "wert": "1.673 $",
+   "delta": 1.32226401005879
   },
   {
    "name": "Gold",
-   "wert": "3.682 $",
-   "delta": 1.1732031321585845
+   "wert": "3.686 $",
+   "delta": 1.2776102070580109
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.087 $",
-   "delta": 1.0135541312001772
+   "wert": "60.060 $",
+   "delta": 0.8785825977756277
   },
   {
    "name": "Ethereum",
-   "wert": "1.674 $",
-   "delta": 1.5319209648111811
+   "wert": "1.673 $",
+   "delta": 1.32226401005879
   },
   {
    "name": "Solana",
    "wert": "72 $",
-   "delta": 1.7317395282538364
+   "delta": 1.3038862568756098
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,14 $",
-   "delta": 1.2758764390747634
+   "wert": "84,20 $",
+   "delta": 1.3480959849072383
   },
   {
    "name": "EUR/USD",
@@ -106,36 +106,92 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 19,
-  "stand": "2026-11-29T18:01:29.818664+00:00",
+  "slot": 7,
+  "stand": "2026-11-30T06:01:24.048971+00:00",
   "punkte": [
    {
     "k": "finanzen",
-    "t": "S&P 500 ist laut Meldung um 11,6 Prozent gefallen und damit in einer Korrektur; der Nasdaq ist laut Pluang wegen Sorgen um KI-Werte ebenfalls in eine Korrektur gerutscht. Der Dow Jones verlor in einem breiten Ausverkauf 1.101 Punkte."
+    "t": "Die US-Börsen schlossen mit einem Minus von 5,28 Prozent, der Nasdaq fiel im Jahresverlauf ins Minus und der VIX stieg über 35. Der Philadelphia Semiconductor Index verlor 11 Prozent."
    },
    {
     "k": "finanzen",
-    "t": "Bitcoin ist unter 60.000 US-Dollar gefallen (Marktdaten: Bitcoin 60.018 $). US-Spot-Bitcoin-ETFs verzeichneten im November laut Meldung Abflüsse von rund 5,5 Milliarden Dollar, der bisher höchste monatliche Abfluss."
-   },
-   {
-    "k": "finanzen",
-    "t": "Die EZB liegt laut Marktdaten bei 2,50 % und die Fed Funds bei 3,88 %. Eine Marktauswertung sieht die Wahrscheinlichkeit einer Fed-Zinserhöhung bei 99 Prozent, und mehrere Notenbanken kehren laut Meldung angesichts der Energiekrise zu Zinserhöhungen zurück."
+    "t": "Die EZB liegt laut Marktdaten bei 2,50 %, die Fed Funds Rate bei 3,88 %. Laut Marktpreisen ist eine Zinserhöhung der Fed im Dezember nahezu vollständig eingepreist, und der Deka DAX steht bei 222,30 €. Bitcoin kostet 60.060 $, nach einem Monatsminus von 22 Prozent."
    },
    {
     "k": "welt",
-    "t": "Im Iran-Krieg ist ein Gespräch zwischen Eisenkot und Netanjahu nach zwei Stunden ohne Einigung auseinandergegangen. Das US-Militär hat laut Meldung einen Frachter im Golf von Oman beschossen."
-   },
-   {
-    "k": "nrw",
-    "t": "Zu den mutmaßlichen Planern eines Anschlags auf die Kölner Synagoge gibt es neue Details: Einer der beiden Islamisten war seit über zwei Jahren ausreisepflichtig."
+    "t": "Laut den iranischen Revolutionsgarden hat ein dritter Tanker in der Straße von Hormus eine Seemine getroffen. Nach US-Angaben hat der Iran versucht, weitere Seeminen zu verlegen, und das US-Militär hat dies verhindert. Der Schiffsverkehr liegt weiter unter dem Vorkriegsniveau."
    },
    {
     "k": "deutschland",
-    "t": "Die Koalition hat entschieden, dass zum Jahreswechsel eine Preis-Obergrenze an den Zapfsäulen ab dem 4. Januar gelten soll. Sie ist der Nachfolger des Tankrabatts."
+    "t": "Der FDP-Vorstand hat seinen Beschluss zur Brandmauer gegenüber der AfD gekippt. Künftig dürfen Mandatsträger auch mit der AfD abstimmen, Parteichef Kubicki spricht von einer Anpassung an die Wirklichkeit."
+   },
+   {
+    "k": "usa",
+    "t": "Donald Trump macht laut news.de Stephen Miller zum neuen Stabschef im Weißen Haus. Miller gilt als Architekt der restriktiven Migrationspolitik."
+   },
+   {
+    "k": "welt",
+    "t": "Bei der Parlamentswahl in Spanien erreichen die konservative PP und die rechtspopulistische Vox gemeinsam die absolute Mehrheit. Ministerpräsident Sánchez hat seine Niederlage eingeräumt."
    }
   ]
  },
  "items": [
+  {
+   "id": "3caf75e68041f23d",
+   "k": "trading",
+   "titel": "Dow Jones closes at 50,774.94 as futures rise ahead of full trading week - JournalArta",
+   "t": "Der Dow Jones schloss bei 50.774,94 Punkten, die Futures stiegen vor der vollen Handelswoche.",
+   "e": "",
+   "tk": "DJI",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY1dFWnowSFk1b3p6YUpuRExocnJMR2ZGdVZST1BJTW1adGx4b2M0OFdwbFpzaUI1LUVDeVZ1dm9fU2daTEw5amlaTXd5b0YtQUpvQ05fNXIyTHJQYy1UVDREcnZRUmtmZXVPT0VWUTdIVEUyQVFSTnNlby0zeFhwcWRBWUt4WEMxc2lURmRnNTVQZF9qMHk2eXg1bWQ3cTAwV0NBX1prdTdMbUxhalBV?oc=5",
+   "quelle": "JournalArta",
+   "zeit": "2026-11-30T05:54:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "3bc524f24be587d5",
+   "k": "finanzen",
+   "titel": "Börse am 30. November: Fünf Punkte, die für Anleger heute wichtig sind",
+   "t": "Nach dem Feiertag an der Wall Street richtet sich der Blick darauf, wie die Märkte mit dem Auf und Ab bei KI-Aktien weitermachen. Rheinmetall erläutert Investoren zudem seine Strategie.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-fuenf-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T05:50:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "393384b71c80e2f9",
+   "k": "trading",
+   "titel": "Deutsche Pfandbriefbank Aktie: Deutsche Bank Research dreht am Kursziel - Börse Express",
+   "t": "Deutsche Bank Research hat das Kursziel für die Deutsche Pfandbriefbank angepasst.",
+   "e": "",
+   "tk": "PBB",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTnVyTjBPQkxxOC1XVUcxcnNRTV9sZWRidVprMVB0aUFVLTYzZk9nM3hiNUZBRDBIN0NqQnNqT2tON2hYWXQzZkxEOVZXOEJ5aDg3SXJhbW40UWllcnNhLV84WXFGaFkxRVpUMGZDRVBtNHdhRURaQ1pVOUJMOUFRYUFoMzYyZ29rNFRoV2MwdW1WM1BJS1ZFczZEVE5oVkxabVdfc21RNDZlZkNBRFRSUHQxa2I4SXlBYmZuNnh6QQ?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-11-30T05:46:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "100546bbc9cd21bc",
+   "k": "deutschland",
+   "titel": "F.A.Z. Exklusiv: Wer im Verwaltungsrat des ZDF künftig das Sagen haben soll",
+   "t": "Die F.A.Z. berichtet exklusiv, welche Namen auf der Liste für den ZDF-Verwaltungsrat stehen, der sich 2027 neu konstituiert. Der Fernsehrat wählt acht von zwölf Vertretern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/faz-exklusiv-acht-kandidaten-fuer-den-zdf-verwaltungsrat-accg-201728386.html",
+   "quelle": "FAZ",
+   "zeit": "2026-11-30T05:45:23+00:00",
+   "tag": null
+  },
   {
    "id": "1b389225e17413ce",
    "k": "deutschland",
@@ -1771,6 +1827,20 @@
    "s": 3,
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeDZTV2JRVlM2bGRMNy1WZkNzMmJ5RnkzU1ZEWFhRaThpVXkxMTNBT3NPZmp3TTR5TDR6ZWVmMDVHX0ZSdzJtLU9pT1Z4ZUtoZXhETEZmM2lmSXFzLXk3M3VENVQ5Zlp6N1lNYjFjdFNfQWk1TmVucTM0SzJTNV9rejEzWFpRVjIwNlFoMnNqRDZia2E1TlhCTzJkLUtaN3dNZmROMm81Tm1OWDdEeWFDcWhTdFQ1Z25meFp3V25YOXd1ZWt3WnVwMmhMaUZlX3BfUmc?oc=5",
    "quelle": "Neue Westfälische",
+   "zeit": "2026-11-29T23:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "95c062fcc3538f3a",
+   "k": "finanzen",
+   "titel": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say - Bloomberg",
+   "t": "Analysten sehen die Unterstützung des philippinischen Peso durch Zinserhöhungen schwinden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTTJodUtsdURaOEJOdEhfYnppMDJIRW5xbGFvNXlKcnlod2labFhTc3VPODZ1Y3BVWDVBMVpTR2pXcVo3aG9CSmhadjBUSG0zZnB5NGQ4SFVQS0VPeVVSa0hUT0xnZ2J6bjFUemY5X3p2amtBdXc3ZWFBOC04bzFObUVUdnBIWjlUQzQwb1U3empCQVhSTHhxMTBoUzFqQnZxb0VjVG92X2NvdjBHRkVVWUpwQQ?oc=5",
+   "quelle": "Bloomberg",
    "zeit": "2026-11-29T23:00:00+00:00",
    "tag": null
   },
@@ -5665,76 +5735,6 @@
    "quelle": "T-Online",
    "zeit": "2026-11-29T11:05:36+00:00",
    "tag": null
-  },
-  {
-   "id": "2dc2c0ae83eaf506",
-   "k": "finanzen",
-   "titel": "Fed paper reveals big AI spending but limited p... - Pluang",
-   "t": "Ein Papier der US-Notenbank Fed zeigt hohe Ausgaben für KI-Investitionen, deren Produktivitätseffekte bisher aber begrenzt sind.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0ptR0xrOGRsS0tkUXFTcEVXTk5wbk1ERHI1eTJIbVNYY0p6aEI0cnByb2JmZGl0LTZiM01oMElsOXpiMXplZm5NXzNTaFRpYTI5UUxwb25WWkJDNGhTcXBHTldnNzM1Uk1DYnpINW8tdmVPdnFFWVBzZ3VvUUwwYWlZZUtuSjM5QXJjVmxJd2d1QQ?oc=5",
-   "quelle": "Pluang",
-   "zeit": "2026-11-29T11:05:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "146d5754767fe248",
-   "k": "trading",
-   "titel": "Rebound flips Nomura's trend signal to buy as Goldman sees $100 billion more systematic selling - CEO Economy",
-   "t": "Nach einer Erholung hat Nomura sein Trendsignal für den Markt auf Kaufen gedreht. Goldman Sachs erwartet laut Bericht zusätzliche systematische Verkäufe im Volumen von 100 Milliarden Dollar.",
-   "e": "",
-   "tk": "SPX",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeEJxeG5idDRmS3NxaGRDOHdub2JZcEttX09mTDBWRUlQajJ0NXZhNmNFQl9HV1dfcFJZQ0R4bS1yNjBSc3FhMVZyQlJlX2lSMXRxYk8yajl3akppMEpqaks3cTRIbjA0eGdmOGtOZTJQRUZOTWFhTVk3UUFiaDJRYlBFeDJrXzBGbHEyRE1NRXJmeEk?oc=5",
-   "quelle": "CEO Economy",
-   "zeit": "2026-11-29T11:05:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ebef036d9ad5f557",
-   "k": "welt",
-   "titel": "Kommentar: Ein Machtwechsel in Spanien wäre für die EU eine schlechte Nachricht",
-   "t": "Umfragen sehen in Madrid eine Mehrheit für Konservative und Rechtspopulisten. Ein Regierungswechsel in Spanien hätte nach Einschätzung des Kommentators schwerwiegende Folgen für die EU.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-ein-machtwechsel-in-spanien-waere-fuer-die-eu-eine-schlechte-nachricht/100273279.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T11:01:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "0d6d60d7efc29e53",
-   "k": "welt",
-   "titel": "Mélenchon in Berlin: „Notfalls mit dem Knüppel“",
-   "t": "Der linkspopulistische französische Präsidentschaftskandidat Jean-Luc Mélenchon besucht Berlin. Im Fokus stehen seine Vorstellungen für eine neue Weltordnung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/jean-luc-melenchon-zu-besuch-in-berlin-accg-201726634.html",
-   "quelle": "FAZ",
-   "zeit": "2026-11-29T11:01:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "37ff53721011e845",
-   "k": "usa",
-   "titel": "Pritzker and an unlikely group of allies fueled one of the biggest political flips of 2026: disclosures",
-   "t": "Wahlkampf-Finanzangaben zeigen, dass J.B. Pritzker, Miriam Adelson und Gewerkschaften den historischen Sieg der Demokraten in Texas unterstützt haben. Der Einfluss der Geldgeber wird kritisch diskutiert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.foxnews.com/politics/pritzker-unlikely-group-allies-fueled-biggest-political-flips-2026-disclosures",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-11-29T11:00:52+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5772,7 +5772,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 33
+    "n": 30
    },
    {
     "name": "FAZ Finanzen",
@@ -5792,7 +5792,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 23
+    "n": 21
    },
    {
     "name": "CNBC Politik",
@@ -5858,7 +5858,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 2
+    "n": 1
    },
    {
     "name": "CNBC Investing",
@@ -5884,22 +5884,22 @@
    {
     "name": "Google News Krypto Kurs",
     "ok": true,
-    "n": 39
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 3
+    "n": 2
    },
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 40
+    "n": 26
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 36
+    "n": 35
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -5914,7 +5914,7 @@
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 40
+    "n": 27
    },
    {
     "name": "Google News USA",
@@ -5924,7 +5924,7 @@
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 40
+    "n": 27
    }
   ],
   "markt": [],
