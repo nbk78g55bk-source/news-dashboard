@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30T01:45:52.981108+00:00",
+ "aktualisiert": "2026-11-30T02:01:04.533494+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.844 $",
-   "delta": 1.1260587580839274
+   "wert": "59.870 $",
+   "delta": 1.107529719384289
   },
   {
    "name": "Ethereum",
-   "wert": "1.651 $",
-   "delta": 0.7023801566724647
+   "wert": "1.653 $",
+   "delta": 0.6774648214416841
   },
   {
    "name": "Gold",
-   "wert": "3.707 $",
-   "delta": 1.8545966736075448
+   "wert": "3.700 $",
+   "delta": 1.6512776330138923
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.844 $",
-   "delta": 1.1260587580839274
+   "wert": "59.870 $",
+   "delta": 1.107529719384289
   },
   {
    "name": "Ethereum",
-   "wert": "1.651 $",
-   "delta": 0.7023801566724647
+   "wert": "1.653 $",
+   "delta": 0.6774648214416841
   },
   {
    "name": "Solana",
    "wert": "71 $",
-   "delta": 1.165781364914451
+   "delta": 1.1537995803538543
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,25 $",
-   "delta": 0.20461984255970567
+   "wert": "83,49 $",
+   "delta": 0.4934980258896049
   },
   {
    "name": "EUR/USD",
@@ -5817,7 +5817,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "Fox News Politik",
@@ -5878,13 +5878,14 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
     "ok": true,
-    "n": 40
+    "n": 38
    },
    {
     "name": "Google News Premarket Movers",
@@ -5893,13 +5894,14 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 35
+    "n": 33
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -5913,8 +5915,9 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
@@ -5923,8 +5926,9 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
