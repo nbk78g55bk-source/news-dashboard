@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-11-30T06:45:55.505763+00:00",
+ "aktualisiert": "2026-11-30T07:01:18.405530+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.061 $",
-   "delta": 0.9771729309385891
+   "wert": "60.022 $",
+   "delta": 1.020251002333664
   },
   {
    "name": "Ethereum",
    "wert": "1.672 $",
-   "delta": 1.3535106258108511
+   "delta": 1.433656478838776
   },
   {
    "name": "Gold",
-   "wert": "3.682 $",
-   "delta": 1.1622129137481174
+   "wert": "3.688 $",
+   "delta": 1.3160759714946568
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.061 $",
-   "delta": 0.9771729309385891
+   "wert": "60.022 $",
+   "delta": 1.020251002333664
   },
   {
    "name": "Ethereum",
    "wert": "1.672 $",
-   "delta": 1.3535106258108511
+   "delta": 1.433656478838776
   },
   {
    "name": "Solana",
    "wert": "72 $",
-   "delta": 1.6182936225369946
+   "delta": 1.8718866618101904
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,32 $",
-   "delta": 1.4925350765721879
+   "wert": "84,40 $",
+   "delta": 1.5888278043488357
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,104 @@
  },
  "items": [
   {
+   "id": "2b79fb48064735ae",
+   "k": "deutschland",
+   "titel": "„Die Stadt wird sicherer – Frau Eralp und den Landesvorsitzenden vertraue ich da“",
+   "t": "Der Berliner SPD-Fraktionsvorsitzende Steffen Krach verteidigt die Koalitionsverhandlungen mit Linken und Grünen und verspricht eine sichere Stadt sowie eine stärkere Polizei.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.welt.de/politik/video6b0d1578741a4ef94784d457/berlin-die-stadt-wird-sicherer-frau-eralp-und-den-landesvorsitzenden-vertraue-ich-da.html",
+   "quelle": "Welt",
+   "zeit": "2026-11-30T06:56:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "1d373833474e69f1",
+   "k": "finanzen",
+   "titel": "Marktbericht: DAX dürfte Erholungskurs fortsetzen",
+   "t": "Nach dem KI-Crash haben sich die Aktienmärkte in der vergangenen Woche wieder erholt, viele Marktbeobachter bleiben jedoch skeptisch. Vor den heutigen Inflationsdaten herrscht Optimismus.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
+   "quelle": "Tagesschau Wirtschaft",
+   "zeit": "2026-11-30T06:53:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "5e5880b03725cffc",
+   "k": "welt",
+   "titel": "Regierungswechsel: Ohne die Rechtspopulisten geht in Spanien gar nichts",
+   "t": "In Spanien überholt das rechte Lager das linke Lager von Ministerpräsident Pedro Sánchez. Die Rechtspopulisten von Vox stellen Bedingungen für eine Zusammenarbeit.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-ohne-die-rechtspopulisten-koennen-die-konservativen-nicht-regieren-accg-201728895.html",
+   "quelle": "FAZ",
+   "zeit": "2026-11-30T06:47:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "d0aeb7a9e858c4c4",
+   "k": "trading",
+   "titel": "Chemie: Clariant kauft Ashland für Milliardensumme",
+   "t": "Der Chemiekonzern Clariant kauft die US-Firma Ashland für eine Milliardensumme. Ein neuer Großinvestor unterstützt die Finanzierung, und Clariant will sich außerdem von einer Sparte trennen.",
+   "e": "Eine Übernahme in dieser Größenordnung mit neuem Großaktionär ist für beide Titel kursrelevant, die Meldung nennt jedoch keinen Kaufpreis je Aktie.",
+   "tk": "CLN, ASH",
+   "p": true,
+   "s": 8,
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/chemie-clariant-kauft-ashland-fuer-milliardensumme/100273638.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T06:45:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "f096ec23ebd3836b",
+   "k": "deutschland",
+   "titel": "14-Jähriger tot in Wasserrutsche gefunden – Freizeitbad zeigt sich bestürzt",
+   "t": "Ein 14-Jähriger ist nach einem Unfall in einer Wasserrutsche eines Freizeitbads in Albstadt gestorben. Trotz Reanimationsversuchen kam jede Hilfe zu spät.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.welt.de/vermischtes/article6b0d125c741a4ef94784d403/baden-wuerttemberg-14-jaehriger-tot-in-wasserrutsche-gefunden-freizeitbad-zeigt-sich-bestuerzt.html",
+   "quelle": "Welt",
+   "zeit": "2026-11-30T06:44:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "b27160d853b83eab",
+   "k": "welt",
+   "titel": "Israel: Handelsblatt-Korrespondent von israelischen Siedlern attackiert",
+   "t": "Der Handelsblatt-Korrespondent Leonardo Kahn wurde von israelischen Siedlern mit einem Schlagstock angegriffen und verletzt. Auch eine Spiegel-Kollegin, die ihn begleitete, wurde getroffen. Israel verurteilt die Tat.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.handelsblatt.com/politik/international/israel-handelsblatt-korrespondent-von-israelischen-siedlern-attackiert/100273639.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T06:41:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "1db76aa90d646aed",
+   "k": "deutschland",
+   "titel": "Migrantische Straftäter: „Integration ist auch eine Bringschuld“",
+   "t": "Hessens Innenminister Roman Poseck spricht im Interview über eine polarisierte Gesellschaft, hybride Angriffe und die Frage, wie Integration besser gelingen kann.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.faz.net/aktuell/rhein-main/frankfurt/innenminister-roman-poseck-aeussert-sich-im-interview-zu-migrantischen-straftaetern-accg-201716207.html",
+   "quelle": "FAZ",
+   "zeit": "2026-11-30T06:40:00+00:00",
+   "tag": null
+  },
+  {
    "id": "f55554af0f71e37f",
    "k": "trading",
    "titel": "Sivers Semiconductors Aktie: Sivers hat den Zahlen-Termin verschoben - Finanztrends",
@@ -162,6 +260,20 @@
    "link": "https://www.welt.de/politik/ausland/article6b0d130ba31ad7ed7343e2bf/sergej-lawrow-gibt-europa-alleinige-schuld-am-ukraine-krieg-das-ist-voelliger-wahnsinn.html",
    "quelle": "Welt",
    "zeit": "2026-11-30T06:37:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "709fb7886f5fb6be",
+   "k": "nrw",
+   "titel": "Glatte Straßen in Iserlohn und Letmathe: Mehrere Unfälle am frühen Morgen - IKZ-Online",
+   "t": "In Iserlohn und Letmathe kam es am frühen Morgen wegen glatter Straßen zu mehreren Unfällen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZnM2enRpNlhOR01tdkJPM2ZzRXY5eTdhbnl6TGhsaWNrQTJiNXpFRXNGd1d6ZDVmVVVBV0dMM2FXMmczSVNJZDJabWN1d1hfM01XdC1SYjY0Vm9zVkFVNFdrUjNzQ284THpEYmMtNExqM1RUVUE0cGZNSEJBS1ZvRWdod1NCR1JGa3NoV3psOWRrVDNSZEstWTlLTTlvYW9NczR0ZWNoWU5HUVI1NW5jS2xjRWI5SDhhUk9Ga28waFZSU21hNlFIbmZZa0Q0SmNXRnk3bjM5UQ?oc=5",
+   "quelle": "IKZ-Online",
+   "zeit": "2026-11-30T06:37:21+00:00",
    "tag": null
   },
   {
@@ -417,6 +529,20 @@
    "tag": null
   },
   {
+   "id": "3b65d2fcf9ffcd9d",
+   "k": "nrw",
+   "titel": "„Ganz tolle Atmosphäre“: „Adventszauber“ auf Gut Nordhausen in Iserlohn - IKZ-Online",
+   "t": "Auf Gut Nordhausen in Iserlohn fand der Adventszauber statt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX2UzM0NiS1FlYWRNMHRiN0M3dFdzelpqWWwwTjdGZG9wU0xOdjVhdGxDS1RoTlUtQ2ZsOFpheTVJNHY4ZDNfdHJBaUhvellNN252Q2o0c19lbzdSMEdfalQzZldnUWdkNFVjenBwMWdrdlk1UUQ0V2JBeUcyTjZGMFZjWDJwY1AzMUdCMnp6emUtVFdxdHdWY1hyb1BRUi0xOFlKNDh3Njh2MTU3RHo5TXRlMl93TEFzV3J2UVVkQk5pRVNnNEF1ckJ2MDI?oc=5",
+   "quelle": "IKZ-Online",
+   "zeit": "2026-11-30T06:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "3caf75e68041f23d",
    "k": "trading",
    "titel": "Dow Jones closes at 50,774.94 as futures rise ahead of full trading week - JournalArta",
@@ -428,6 +554,20 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY1dFWnowSFk1b3p6YUpuRExocnJMR2ZGdVZST1BJTW1adGx4b2M0OFdwbFpzaUI1LUVDeVZ1dm9fU2daTEw5amlaTXd5b0YtQUpvQ05fNXIyTHJQYy1UVDREcnZRUmtmZXVPT0VWUTdIVEUyQVFSTnNlby0zeFhwcWRBWUt4WEMxc2lURmRnNTVQZF9qMHk2eXg1bWQ3cTAwV0NBX1prdTdMbUxhalBV?oc=5",
    "quelle": "JournalArta",
    "zeit": "2026-11-30T05:54:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "c168adcdf6ede444",
+   "k": "finanzen",
+   "titel": "TD Securities Says Stock Selloff Has Only Modestly Tightened Financial Conditions - www.tokenpost.com",
+   "t": "TD Securities erklärt, dass der Aktienausverkauf die Finanzierungsbedingungen nur moderat verschärft hat.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yR04xa25KMV8wSWVnRVlzMXhVdGdTRTF6TlBKREZjc092eUdRQTJjWlVxUnpiS2ZDR2xjdmpLZlFNWThPTjIyb3V3WDlaemZGbmlNempVeVZPUQ?oc=5",
+   "quelle": "www.tokenpost.com",
+   "zeit": "2026-11-30T05:52:05+00:00",
    "tag": null
   },
   {
@@ -918,6 +1058,20 @@
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOajktRUZZSjBjdUQ0dElnVkFqXy1VUmc2TmFBb0l5VnNQTjRFZWdLSDFWdE9qcTJvQVlWLWtuS0NnYUlreVM1Zi1JNkNWZmtMZXpab1lGaXV1c2h5OGlNTFZkTmNhaGJsQXhOODc2Sk9qWkJwaThYQlhPa044SXg3cDluQl9tbjI1UWxIN19FWUhyQ0VxdHd5R3RLUl9qRTNwYkM5VXpKRVM4b1FuMElFeEdOQnIxVkozLTVybEpXQjNTV0thNDJwazFaalZJNnlmN2VJeVhsVjZ0UDdKM1hoN3VVaGt0Tmw2bVZDWg?oc=5",
    "quelle": "DE.COM",
    "zeit": "2026-11-30T04:31:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "cff7bce806e09b9a",
+   "k": "finanzen",
+   "titel": "Gold scheitert nahe 3.700 USD, da Wetten auf eine Zinserhöhung der Fed und geopolitische Risiken den USD stützen - TradingView",
+   "t": "Gold scheitert nahe 3.700 USD, da Wetten auf eine Zinserhöhung der Fed und geopolitische Risiken den US-Dollar stützen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZQ19aU25rTVJ2TElLU0V0V1pEbHNHaDVXU1N1NVdaSkxWLTNsRFB5bUdheS1xeWNmYl9URk1HUURsdDJCejA1dE5EZFRROXFTS1pZeEFGTHktRGxJdFh2SVdnRmNhbHZhMlE?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-11-30T04:31:00+00:00",
    "tag": null
   },
   {
@@ -5581,160 +5735,6 @@
    "quelle": "ad-hoc-news.de",
    "zeit": "2026-11-29T12:10:36+00:00",
    "tag": null
-  },
-  {
-   "id": "0d4046b8f63f06c9",
-   "k": "nrw",
-   "titel": "News, Nordrhein-Westfalen, Regional: Pkw-Fahrer auf A57 bei Neuss schwer verletzt - tixio - Nachrichten",
-   "t": "Auf der A57 bei Neuss wurde ein Pkw-Fahrer schwer verletzt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmpSZVlJVURXRU9ZZm9fWWd0RnBKSWdJdHprWlJCeDl1aDkzc19nOUpzM19yY2psNHhBYnp1cjIzanpHMTZxUzZ3Mk1pWWxVNldETER0a05ET05TZkhKSFF5V25FVFY0UFd2S29NWjk5ZUtVZ2ZjN1o5ZzV2dFdOX3NsUlI?oc=5",
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-11-29T12:10:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "2b2b7689fa81e150",
-   "k": "trading",
-   "titel": "Wie entwickelt sich die Nvidia-Aktie, wenn Jensen Huang diese Woche vor dem US-Kongress aussagt? - BeInCrypto",
-   "t": "Nvidia-Chef Jensen Huang sagt diese Woche vor dem US-Kongress aus. Die Nvidia-Aktie steht damit im Fokus.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wRU1ON3lkVGs1LVJhN25XNzdzcWRSczVXdWcxN002SjFEN0V2Q0pRUm9OeWgtWVYyNm11dnhRenpzbnd3VlBTWHMtbER5eHl6aDMxX0lUS0FSSXJmb0lsbTF4d0FWR2hFdUlyb1ZJZnI?oc=5",
-   "quelle": "BeInCrypto",
-   "zeit": "2026-11-29T12:09:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "03c1c664f77279f3",
-   "k": "trading",
-   "titel": "Ethereum-Kurs: Aave V4 erreicht Rekord bei USDC-Einlagen - ad-hoc-news.de",
-   "t": "Das Aave-V4-Protokoll auf Ethereum verzeichnet einen Rekord bei USDC-Einlagen.",
-   "e": "",
-   "tk": "ETH",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX0NDTUJqc3djWUI3Q0JUTzdoTkVqbGtfWXdHZnpaN1J3dHdpZVVVaTZ5RlhkelNSTkNUUnc4YnNKRjBYZi1PaUhFRGlIQmFjWFhlVHkweTdfY0UwbkNkQWtSOFBNVmFFazJxaTMwUHU5YUt4XzREcjZCcXRybFZtQUVQcFRiSDNRSkZoM2JOc3J6VzRlMFRIUjFGdjg2QVJFN2dzX1NBcnF1anJOSkRROWQtbWg1U2Ft?oc=5",
-   "quelle": "ad-hoc-news.de",
-   "zeit": "2026-11-29T12:08:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "744adea0bab183e5",
-   "k": "finanzen",
-   "titel": "Dow, S&P 500, Nasdaq Futures Slip As Global Bond Rout Catches Up With Markets: LUNR, MSTR, WYFI, AMLX Stocks In Focus - Stocktwits",
-   "t": "US-Index-Futures geben nach, weil die globale Anleihen-Verkaufswelle nun auch die Aktienmärkte erreicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQQzF2VEYzX3F5VWswOWdIMk9uWHJ6elE5SjZBeVJKeGdMaDZkMS1nNFVLOEhzbXJhMXkxcFUtUkxGT0NrY2RtVU4ybXRVOEpfamxOb1AzNVV3ek5aY3hvMi1yQmdtZEVKWXgtNU14MDUyM1RaU2ZnVGNzOWlVSmgyVERrSlZYRjRXSHYzU09FbGdEY1NESHR1Z2pzV0hGNkUtT0lvbVktWkowOGpNcUtjV1ZSUWJoVHFoWk92UDVFVjhPcnBPMmdxMnNZeG9CWmJjc1NIalpiVlJyS3NzaGkycGRtalpfR1hrTE43WGswMkE3SThBdFBoc3VFY0xmQnFHYWdYYnhKNnVjejA?oc=5",
-   "quelle": "Stocktwits",
-   "zeit": "2026-11-29T12:07:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "78197d50376e1a06",
-   "k": "finanzen",
-   "titel": "How Are Dow, S&P 500, Nasdaq Futures Reacting Ahead Of Key Federal Reserve Rate Decision? - Stocktwits",
-   "t": "Dow Jones, S&P 500 und Nasdaq-Futures reagieren vor der anstehenden Zinsentscheidung der Federal Reserve.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNY2lIZGFzQ1Z4di01ZENub2hKSmNsSjg0aE1oTmhnYmJnbTd1SUhPN0R6ekEtNXZ0U3N2TzdXMWptSG5wTXQ1V3hKTVRuYVhXRzdCcXptbUN5emN3UlFVS1AxQVhYdGF2cW5JZFFCeVUtR0Y5VWFjVXE0aFR0Y3l1QmFmQmNmSURCVVFCZDBKSmlyVDVVenR3R2NvNUlGMmxvanFfVnh1WHc2MVFqaDRrSDBWQ0l5eWxNNDZpUVFBd2RrSVp6cFlaSVdrU3k5NmgzY0pjV01RZXU0eXVWSzh3cm52R1M0V1pRZ1E5YWtPQ0VmWTlmY2FHZEVOeFpOZ0VmcXNaemVDbXM0YlpEMThOVFhtRXhMLUxTdzhBOHd0QQ?oc=5",
-   "quelle": "Stocktwits",
-   "zeit": "2026-11-29T12:07:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "45f4b42de68bd58c",
-   "k": "usa",
-   "titel": "U.S. Federal Reserve Cancels Money-Saving Perk For Canadian Snowbirds On December 4: Global Affairs Canada Update - TheTravel",
-   "t": "Laut Bericht wird ein Sparvorteil für kanadische Winterurlauber in den USA zum 4. Dezember gestrichen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSThXNmF6d0lIaTdKNFlhSV9DQ1RabXp2MWZ3V1RrVUpUaG44UF9zWEYyTVE2Tzlta2Rla3NoV1p1b2ZtU0FaOFUtNWxMbTduaTBabEYzRWZZb3piU1J2aTF2cHl6U2VCRXppUDVURjRzM25oZXpqMWNPanJybDdhZ2hzMjNOZ01VNHlYQUp1Y04xYV9zbFdLUEZ6c2gzSThuUVBrR0VLWi03ODUwWnhGT1BKM1dBVFlpZzdFVWtmODRvaUNTamtoZDZB?oc=5",
-   "quelle": "TheTravel",
-   "zeit": "2026-11-29T12:05:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "7c958b58a7f42997",
-   "k": "trading",
-   "titel": "The Week Ahead: Jensen Huang Attends Congressional Hearing, Nvidia GTC Washington and AWS Kick Off, US November Nonfarm Payrolls Take Center Stage - TradingKey",
-   "t": "Die Woche steht unter anderem im Zeichen einer Kongressanhörung von Nvidia-Chef Jensen Huang, der Nvidia GTC Washington und des AWS-Starts sowie der US-Arbeitsmarktdaten (Nonfarm Payrolls).",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdVZiS3VQdVJxWnIxZ3NMQmU4eXAyWGtjWThSa0VJRVhlYUNDSnUyWEFIRG5sS1JWYlZoSF9uNnhFQkZxVEtpbUs5X0pGSzEycG5oblprREdjU3p0d1dTVWFkdThMOEpKcHRPNGMyZWlHWVVEeVBaU0t3M2RzVzZUNHFuZmFXRVZ6Z1c2OUE3bmxITlZBelZnaXE0TUZHMG5HM20wb09ueTMxZ3hXckhUdWUwenRZUUJrRDhveHBpTzhudUFEUWt5ZnV1N1c?oc=5",
-   "quelle": "TradingKey",
-   "zeit": "2026-11-29T12:04:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "68e9a773d520f225",
-   "k": "trading",
-   "titel": "Bitcoin-Cash-Kurs: BLAZE-Abstimmung für Gemeinschaftspreis geschlossen - ad-hoc-news.de",
-   "t": "Die Community-Abstimmung um den BLAZE-Gemeinschaftspreis im Bitcoin-Cash-Umfeld ist beendet.",
-   "e": "",
-   "tk": "BCH",
-   "p": false,
-   "s": 2,
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMFlJeU9GNEhRZElaT1lUeGZGdXlnNWRKcnNidmItNWxaOFo2R0VYc3dJVVQ2WW9udnVlMzFBMDlGLU53cER5bFAzeXNtQjdhS3hPTFdqamxROE1ZQUFXSllkdW9PN2hHTGkwcEV4aEdHWFpyb25EZ0p6WXJsZ01UdC02eWFWc2d6VGRyalZodldUSERkaUh4QzdpQ2pfY1ljelk2Mzl1WWF2MjlFaWtJMHFWaUNnUGc3elY2VVVfa2prdUVvR0YwUjVhVHI?oc=5",
-   "quelle": "ad-hoc-news.de",
-   "zeit": "2026-11-29T12:02:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "70c3cb884a596693",
-   "k": "nrw",
-   "titel": "Suche nach Weltkriegsbomben soll schneller werden - Aachener Zeitung",
-   "t": "In Aachen soll die Suche nach Weltkriegsbomben beschleunigt werden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWjlKa3UxamU4TUpYek5QVkVBZTNaQ2Z4SmpZQlJnMVh6bkJPdERSYlZoSkJOaVZpd0oxRUd6LXktcnl2S0VPWC1PYUtaN1ZuVGVYS0ZJeVNUdTdaTHBwMnpSNUhvY0c5VzdQQlVadWl3MDlUNDAwT3JwelI0alp1MzQ1Y2ZVREhHVC1VaGdnOGNWM3BCTnFyT3FSbFMwN2JkM09tWGlEVTlmaDg?oc=5",
-   "quelle": "Aachener Zeitung",
-   "zeit": "2026-11-29T12:00:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "38efeecb500313ec",
-   "k": "trading",
-   "titel": "On-chain stock futures: KORU trades 5.32% above cash close - www.tokenpost.com",
-   "t": "Der On-Chain-Future auf den KORU-Kurs notiert 5,32 Prozent über dem Schlusskurs des Kassamarktes.",
-   "e": "",
-   "tk": "KORU",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PQWdUY1RWcGItdTZLU0pnaFd0QkxpTHJQWFo5RVhNd2hmdmhkSGhsU1RoWmdWenpJSXZmXzRPWGRHMF9mWU1iRWF6MGxjd1Axdy1JNHFpWktCUQ?oc=5",
-   "quelle": "www.tokenpost.com",
-   "zeit": "2026-11-29T12:00:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "3b0a121d57f27071",
-   "k": "usa",
-   "titel": "Veteran who fought to preserve America's history warns of growing fight over how it's remembered",
-   "t": "Ein Veteran des Golfkriegs warnt vor wachsendem Streit darüber, wie die US-Geschichte erinnert wird. Sein Desert-Storm-Denkmal wird an der National Mall eröffnet, inmitten von Debatten um das Smithsonian und Vandalismus-Sorgen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://www.foxnews.com/politics/veteran-who-fought-preserve-americas-history-warns-growing-fight-over-how-its-remembered",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-11-29T12:00:31+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5757,7 +5757,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 3
+    "n": 4
    },
    {
     "name": "Welt",
@@ -5772,7 +5772,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 30
+    "n": 29
    },
    {
     "name": "FAZ Finanzen",
@@ -5878,8 +5878,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -5889,17 +5890,17 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 4
+    "n": 2
    },
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 33
+    "n": 35
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -5908,8 +5909,9 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -5924,7 +5926,7 @@
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 40
+    "n": 29
    }
   ],
   "markt": [],
