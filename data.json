@@ -1,45 +1,45 @@
 {
- "aktualisiert": "2026-11-30T16:46:08.430400+00:00",
+ "aktualisiert": "2026-11-30T17:01:28.573971+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,55 €",
-   "delta": 1.061323179360718
+   "wert": "128,70 €",
+   "delta": 1.1792477104918042
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,00 €",
-   "delta": 3.4509739164860775
+   "wert": "45,07 €",
+   "delta": 3.614211074190532
   },
   {
    "name": "Deka S&P 500",
-   "wert": "140,32 €",
-   "delta": 1.339639461936759
+   "wert": "140,29 €",
+   "delta": 1.3179741194542682
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "176,36 €",
-   "delta": 2.4395888990184966
+   "wert": "176,04 €",
+   "delta": 2.253715297024339
   },
   {
    "name": "Deka DAX",
-   "wert": "221,95 €",
-   "delta": -0.1574462649361008
+   "wert": "221,85 €",
+   "delta": -0.20243051982912208
   },
   {
    "name": "Bitcoin",
-   "wert": "58.753 $",
-   "delta": -2.037283423954583
+   "wert": "58.904 $",
+   "delta": -1.9808052449144826
   },
   {
    "name": "Ethereum",
-   "wert": "1.631 $",
-   "delta": -1.8595677876158747
+   "wert": "1.635 $",
+   "delta": -1.7857573547991814
   },
   {
    "name": "Gold",
-   "wert": "3.655 $",
-   "delta": 0.4286158348494329
+   "wert": "3.654 $",
+   "delta": 0.39289762501542036
   },
   {
    "name": "EZB Zins",
@@ -55,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.320",
-   "delta": 0.31531067375207833
+   "wert": "7.335",
+   "delta": 0.5186682600369696
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.939",
-   "delta": 0.7959525024715086
+   "wert": "27.020",
+   "delta": 1.0975383062972188
   },
   {
    "name": "DAX",
-   "wert": "25.362",
-   "delta": -0.31295736230430027
+   "wert": "25.374",
+   "delta": -0.2655540129042788
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "23,01",
-   "delta": -3.3599306337099843
+   "wert": "23,10",
+   "delta": -2.981938185080424
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "58.753 $",
-   "delta": -2.037283423954583
+   "wert": "58.904 $",
+   "delta": -1.9808052449144826
   },
   {
    "name": "Ethereum",
-   "wert": "1.631 $",
-   "delta": -1.8595677876158747
+   "wert": "1.635 $",
+   "delta": -1.7857573547991814
   },
   {
    "name": "Solana",
    "wert": "71 $",
-   "delta": -1.9771217140810422
+   "delta": -1.8184232753945688
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,68 $",
-   "delta": 0.7221932543591381
+   "wert": "83,86 $",
+   "delta": 0.9388518918565403
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,62 @@
  },
  "items": [
   {
+   "id": "518cebf8668e27ca",
+   "k": "finanzen",
+   "titel": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+   "t": "Der saudische Energieminister erklärt, die OPEC zerfalle nicht, nachdem Berichte aufkamen, der Irak erwäge einen Austritt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+   "quelle": "CNBC",
+   "zeit": "2026-11-30T16:50:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "9d957103bc4a7088",
+   "k": "trading",
+   "titel": "Trump-backed World Liberty owed $100 million to a pool where it held 54% of deposits",
+   "t": "World Liberty, das Trump nahesteht, schuldet einem Pool 100 Millionen Dollar, in dem der Krypto-Projekt 54 Prozent der Einlagen hielt.",
+   "e": "",
+   "tk": "WLFI",
+   "p": false,
+   "s": 5,
+   "link": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
+   "quelle": "CoinDesk",
+   "zeit": "2026-11-30T16:50:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "32b422e72c461711",
+   "k": "deutschland",
+   "titel": "Hessen: Gewerkschaft der Polizei kritisiert Innenminister Poseck",
+   "t": "Die Gewerkschaft der Polizei kritisiert Hessens Innenminister Roman Poseck wegen Integrations- und Sicherheitsfragen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-polizeigewerkschaft-kritisiert-innenminister-poseck-201730803.html",
+   "quelle": "FAZ",
+   "zeit": "2026-11-30T16:43:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "8ce6ddf9778b68f0",
+   "k": "deutschland",
+   "titel": "„Der Rechtsstaat wird attackiert von völlig rechtsfreien Gegnern. Das ist das Problem“",
+   "t": "Der CDU-Politiker Marc Henrichmann sieht Russland, China und Iran als zentrale Akteure hinter Spionage- und Sabotageaktionen in Deutschland und fordert nachzuschärfen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.welt.de/politik/deutschland/video6b0d8637f34ccb2b1eb4d268/dobrindt-warnt-vor-schattenfront-der-rechtsstaat-wird-attackiert-von-voellig-rechtsfreien-gegnern-das-ist-das-problem.html",
+   "quelle": "Welt",
+   "zeit": "2026-11-30T16:42:21+00:00",
+   "tag": null
+  },
+  {
    "id": "cf2502feed83fd8f",
    "k": "finanzen",
    "titel": "Markus Gürne, HR, zur Inflationsratensenkung im November",
@@ -148,6 +204,20 @@
    "link": "https://www.tagesschau.de/video/video-1692678.html",
    "quelle": "Tagesschau",
    "zeit": "2026-11-30T16:41:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "9665e2734b0cdc54",
+   "k": "trading",
+   "titel": "Chip-Kontroverse: Vor Anhörungen: Nvidia verspricht bessere Exportkontrollen",
+   "t": "Nvidia kündigt vor den Anhörungen von Konzernchef Jensen Huang im US-Kongress strengere Exportkontrollen an.",
+   "e": "Huang muss sich in dieser Woche im Kongress zu Chip-Exporten rechtfertigen, die Maßnahmen des Konzerns könnten die Debatte entschärfen.",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "link": "https://www.handelsblatt.com/technik/it-internet/chip-kontroverse-vor-anhoerungen-nvidia-verspricht-bessere-exportkontrollen/100273875.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T16:39:46+00:00",
    "tag": null
   },
   {
@@ -711,6 +781,20 @@
    "tag": null
   },
   {
+   "id": "da92a91fbb1ba24a",
+   "k": "trading",
+   "titel": "Krypto-Angstindikator erreicht Rekordserie, während sich KI-Verschlüsselungsgerüchte verbreiten - CoinMarketCap",
+   "t": "Der Krypto-Angstindikator verzeichnet eine Rekordserie, während sich Gerüchte über einen KI-Verschlüsselungsdurchbruch verbreiten.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN1poQTNtX3RJY0syTDdsSjdCMWU1RHBha0hXSFU3VnFkUTZGRVI0V3YzN0JBdS1ZX0U5T3FTM2IwcE81UXI4UUFrRHpPTWI1TTc0anBmWmw4LUlVbHNVS1ZCaVZfY0xhU3haUDhJTjdIRHRQbmRGSDNoRmZFOVBsdFlHclZJTnpFVjNMMWZiVUk?oc=5",
+   "quelle": "CoinMarketCap",
+   "zeit": "2026-11-30T15:48:10+00:00",
+   "tag": null
+  },
+  {
    "id": "406b5d7b85666d3c",
    "k": "trading",
    "titel": "Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.",
@@ -1058,6 +1142,20 @@
    "link": "https://www.nzz.ch/wirtschaft/wirtschaft-die-neuesten-meldungen-ld.10075772",
    "quelle": "NZZ",
    "zeit": "2026-11-30T15:18:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "46a1d3db14341915",
+   "k": "usa",
+   "titel": "Trump nach den Midterms: Texas und die neue Macht der Latinos - SZ.de",
+   "t": "Die SZ analysiert nach den Midterms die wachsende politische Bedeutung der Latinos in Texas.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeTNFaVNmX2RvQXYxdEU2SzBLNEVtZUptZVpxeEJMT0NyTHdIOXBMVHJYY2ptMHo1S3NyeWxSaHVCTG5rWWxkX1g0U01OZFo4MjJPZzZzQUN6ZFVmMVJsUy1KUk5WNDdlME5VYnRIaEs0TUYwSm9hSElGTEFKSGxrNzd6Y19CNGlndl9ZTg?oc=5",
+   "quelle": "SZ.de",
+   "zeit": "2026-11-30T15:18:18+00:00",
    "tag": null
   },
   {
@@ -2626,6 +2724,20 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTGl0SWpRZXBvQS1CelN5ckZmZHFZM0VUUEN5cFNrYlJkOUJtelBnYUpCb3c3aG5fOG5iZ0RHSUk1U2ExY2JKWUwxVFVnaU1zaVloUm9qblBlR1E5ZjBJallwTVJiUFAyN2VHVllPempiUlFwazg2NmgweG52RENpMEtHTUJsV1g3cUJfeG5DZ21mRmRDM0hTcEZ2U3EzNW14ZTNDM2VNNnludEE?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-11-30T13:40:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "92919922438db5dd",
+   "k": "trading",
+   "titel": "US futures rise as Nvidia’s Jensen Huang heads to the Hill - Daily Breeze",
+   "t": "US-Futures legen zu, während Nvidia-Chef Jensen Huang auf dem Weg zum Kongress ist.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oQ204dEJCRUtWWHEyaWpoTTNNc05pN2pLcjNvQUxiNGkxYTdEdXZ6aDRXWU92cmJFOWlMSndGelEzNm8zbUltdklXWUhIUmx4NDgzaVRfandxZDRHSlFwSi1tUmd5VzA0VmJSQlU4enRsOEVLWVZaODd1WnBxZw?oc=5",
+   "quelle": "Daily Breeze",
+   "zeit": "2026-11-30T13:39:38+00:00",
    "tag": null
   },
   {
@@ -5485,6 +5597,20 @@
    "tag": null
   },
   {
+   "id": "253a35bc84577003",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Keine Angst vor KI - tagesschau.de",
+   "t": "Ein Bericht von tagesschau.de befasst sich mit dem Umgang Nordrhein-Westfalens mit Künstlicher Intelligenz.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcm9uWk5GZ2JDMzU3TzJkX1FsaHV5dVltZGpPTEFPTnVyTlA0YWwyV3l6YW9YMk10MTBndnVmWnhrUEdjbkVPWkV1SWplUUFqSllvcDYwUjh6ZXZpTlQ0Y1NpRGxSSElTRnA4Qk1SSkFDajBTcFk5YjZDaFFIei1aeFZDeFUyVWVnU3pMR2xBdllBazFWczdqanpJdHlNcDd0YVo5a29zT2loTThUN19YSw?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-11-30T10:38:00+00:00",
+   "tag": null
+  },
+  {
    "id": "7bb6537c79807774",
    "k": "finanzen",
    "titel": "India’s economy expands 7.9% in the second quarter, beating estimates",
@@ -5609,132 +5735,6 @@
    "quelle": "Benzinga",
    "zeit": "2026-11-30T10:31:03+00:00",
    "tag": null
-  },
-  {
-   "id": "dc2ee63d6156510e",
-   "k": "usa",
-   "titel": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-   "t": "Nvidia-Chef Jensen Huang muss sich diese Woche vor dem US-Kongress verantworten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-   "quelle": "CNBC",
-   "zeit": "2026-11-30T10:30:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "28a67bcff7b2a97f",
-   "k": "trading",
-   "titel": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
-   "t": "Der von Trump unterstützte Token WLFI hat am Wochenende etwa die Hälfte seines Werts verloren. World Liberty führt den Absturz auf die automatische Schließung von WLFI-Futures-Positionen bei Binance zurück.",
-   "e": "Der Kurseinbruch wird unterschiedlich erklärt, Justin Sun wirft Insidern vor, ihre Anteile verkauft zu haben.",
-   "tk": "WLFI",
-   "p": false,
-   "s": 6,
-   "link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
-   "quelle": "Decrypt",
-   "zeit": "2026-11-30T10:29:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "b4a44368acd7386e",
-   "k": "welt",
-   "titel": "Machtkampf in der SVP: Was hat Christoph Blocher noch zu sagen?",
-   "t": "In der Schweizer SVP wollen Christoph Blocher und Roger Köppel die Bundesratskandidatur von Thomas Aeschi verhindern.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://www.nzz.ch/schweiz/machtkampf-in-der-svp-was-hat-christoph-blocher-noch-zu-sagen-ld.10077675",
-   "quelle": "NZZ",
-   "zeit": "2026-11-30T10:28:48+00:00",
-   "tag": null
-  },
-  {
-   "id": "9b91893a3c2aeacf",
-   "k": "deutschland",
-   "titel": "Privataudienz im Vatikan: Merz lädt Papst nach Deutschland ein",
-   "t": "Kanzler Merz hat Papst Leo XIV. nach einer Privataudienz im Vatikan zu einem Besuch in Deutschland eingeladen. Ein Termin steht noch nicht fest.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.handelsblatt.com/politik/international/privataudienz-im-vatikan-merz-laedt-papst-nach-deutschland-ein/100273603.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T10:28:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "5739e8ca81630b19",
-   "k": "trading",
-   "titel": "Nokia Aktie Prognose: JPMorgan bleibt bei 18 Euro - KI-Gewinner mit den Schwankungen eines Chipwerts? - AktienCheck.de",
-   "t": "JPMorgan bleibt bei seinem Kursziel von 18 Euro für die Nokia-Aktie.",
-   "e": "",
-   "tk": "NOK",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZkVBakhmYVF0VmRZOFB0amZaN2xaODRNcHBwNWVNRmF3cnFxM1ZaX2gyNU1aNUZQUXc4MlkxRmVpV1lMZ2N1VmVsS3BiYmdVUm9BaEw0M2FhdE5HeGpFazNJQVJ1ZTZ0NjRLaThFZ3Z0S2laTV9QUlo4YXptNThLOWhEMF9BUlU2OWlHd2JycDJqUmtCekJJamk4VmhDdEhZ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-11-30T10:28:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "ba0c8767900ec822",
-   "k": "deutschland",
-   "titel": "NRW und Sachsen warnen: „Der Bund versagt im Kampf gegen die Mafia“ - WAZ | Westdeutsche Allgemeine Zeitung",
-   "t": "NRW und Sachsen werfen dem Bund vor, im Kampf gegen die Mafia zu versagen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHRVWFE0X1BuaXYwemlLVk1CTzdndC1lX25pWER0eXE0RTJIaEtXVXZ4VmUzRHk5Y1dLNXEwZE9TMVItaUZsZTRqcVprMFdSbGNQRmV3cnlxTnFoN2M2U0VXbEwyQkdpc1VTakpPcVBlcG5fUDZ2U01rSEFER19pVXMxVlM0TnJ3R0Fudkw1VTBRaUpJbWN2dXpGV3d6RkFwZmhYSXFJTlNPZTNhUG1ScUw2dw?oc=5",
-   "quelle": "WAZ | Westdeutsche Allgemeine Zeitung",
-   "zeit": "2026-11-30T10:26:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "95131d33319107e8",
-   "k": "nrw",
-   "titel": "K11n ist noch immer gesperrt: Das sagt der Märkische Kreis zu den Gründen - WP | Westfalenpost",
-   "t": "Die Kreisstraße K11n im Märkischen Kreis bleibt gesperrt. Der Kreis hat seine Gründe dafür genannt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzJNYU92NUFKZDVmSmFYVEJUYlZsU0F2eDJiVE9KMjlWVWRPOUVIMWdmWEp3RTJxNUN3ZDlEekIxTkw1M3pWaVN6ZEg4b29YdjUybjBmaF9rdEw2Rk5KeWU5aHV2M0I0WU50cEdkX0dnOEhzQjVheHNibUdHdzFpTldtdk94dnRiV0ZHR3dwcWR5d3Q2WGdpOFZwb3pobTNSTkp2VnR6Z3phZVpsT1ZTN0V2blVfWm96N1d2alhIRERlQjBYak9N?oc=5",
-   "quelle": "WP | Westfalenpost",
-   "zeit": "2026-11-30T10:25:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "a7241cce97c47bea",
-   "k": "trading",
-   "titel": "Gerresheimer Aktie: Umsatz im dritten Quartal plus 8 Prozent – das Geschäftsjahr endet heute - AktienCheck.de",
-   "t": "Gerresheimer hat im dritten Quartal einen Umsatzanstieg von 8 Prozent erzielt. Das Geschäftsjahr endet heute.",
-   "e": "",
-   "tk": "GXI",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOUtodW9aRGhZWFpnX2cxSjN4cnZ5WFE2N2swOGdHeThwbU50QXgtYm5YV3hxVDA0NE5KOW44RHREdFJDMXJ4NHBzZGJQVE5JcmxzckNIMzE3Uk9IdXRkcDBCNDBNa3kyOUJPbVREbWRpZGxLaThCM1kzWTZDTXU2SXE5V0R4WWJvWU9Wdnp2Z3htZVQ3c1B3UnN5akFsODR2VndVUnI4TTJrRDVnWWc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-11-30T10:25:10+00:00",
-   "tag": null
-  },
-  {
-   "id": "ddcd50490b326517",
-   "k": "trading",
-   "titel": "Aktientausch statt Milliardenüberweisung an der NASDAQ: Musk stellt die Tesla-Aktie vor eine neue Situation - Finanzen.net",
-   "t": "Tesla und Elon Musk setzen bei einer Transaktion auf einen Aktientausch statt einer Milliardenüberweisung an der Nasdaq.",
-   "e": "",
-   "tk": "TSLA",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNjBwdjY2cmpPMzNhTnZQQ0FxbWJaeGc0NERpYjVnZ1AwbzdxOU1pbVhfR1VEeTVCSFAtc1FYSUtSRVFVNlp1SjVpYnVkRTlYUnJ0dnhNZEFBcGZEWWp2c3poQnh4X1VVYTN4LWU1LWp3cThFQnh2bjl0NnExSWd6YVk3NHFJRkIwTEFGOFM0aXhxVzRJWWFZaDUtWERMeHhRWmRSb1QxQkRwOEhNZWZNclFoYWpfcFpJSUhER0d0dEpGQzk0VjdJVjlFbHA1dlRLUm1MYk9jcUR5VWhBS1Y0S2RGeUlLVzBMVFE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T10:25:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5792,7 +5792,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "CNBC Politik",
@@ -5832,7 +5832,7 @@
    {
     "name": "CoinDesk",
     "ok": true,
-    "n": 15
+    "n": 17
    },
    {
     "name": "Cointelegraph",
@@ -5913,18 +5913,20 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 28
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
