@@ -1,45 +1,45 @@
 {
- "aktualisiert": "2026-11-30T16:31:21.968720+00:00",
+ "aktualisiert": "2026-11-30T16:46:08.430400+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,76 €",
-   "delta": 1.2264175229442564
+   "wert": "128,55 €",
+   "delta": 1.061323179360718
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,04 €",
-   "delta": 3.5475367421703874
+   "wert": "45,00 €",
+   "delta": 3.4509739164860775
   },
   {
    "name": "Deka S&P 500",
-   "wert": "140,16 €",
-   "delta": 1.2240909686967116
+   "wert": "140,32 €",
+   "delta": 1.339639461936759
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "175,32 €",
-   "delta": 1.8354996925375344
+   "wert": "176,36 €",
+   "delta": 2.4395888990184966
   },
   {
    "name": "Deka DAX",
-   "wert": "222,00 €",
-   "delta": -0.13495413748958462
+   "wert": "221,95 €",
+   "delta": -0.1574462649361008
   },
   {
    "name": "Bitcoin",
-   "wert": "58.913 $",
-   "delta": -1.7942516819009033
+   "wert": "58.753 $",
+   "delta": -2.037283423954583
   },
   {
    "name": "Ethereum",
-   "wert": "1.634 $",
-   "delta": -1.6762574724641999
+   "wert": "1.631 $",
+   "delta": -1.8595677876158747
   },
   {
    "name": "Gold",
-   "wert": "3.663 $",
-   "delta": 0.640177539250919
+   "wert": "3.655 $",
+   "delta": 0.4286158348494329
   },
   {
    "name": "EZB Zins",
@@ -55,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.330",
-   "delta": 0.4480960518585819
+   "wert": "7.320",
+   "delta": 0.31531067375207833
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.989",
-   "delta": 0.9836359076264012
+   "wert": "26.939",
+   "delta": 0.7959525024715086
   },
   {
    "name": "DAX",
-   "wert": "25.424",
-   "delta": -0.06776491325177769
+   "wert": "25.362",
+   "delta": -0.31295736230430027
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,79",
-   "delta": -4.283912174804461
+   "wert": "23,01",
+   "delta": -3.3599306337099843
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "58.913 $",
-   "delta": -1.7942516819009033
+   "wert": "58.753 $",
+   "delta": -2.037283423954583
   },
   {
    "name": "Ethereum",
-   "wert": "1.634 $",
-   "delta": -1.6762574724641999
+   "wert": "1.631 $",
+   "delta": -1.8595677876158747
   },
   {
    "name": "Solana",
    "wert": "71 $",
-   "delta": -1.8696903255730706
+   "delta": -1.9771217140810422
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,07 $",
-   "delta": 1.191620302270202
+   "wert": "83,68 $",
+   "delta": 0.7221932543591381
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,90 @@
  },
  "items": [
   {
+   "id": "cf2502feed83fd8f",
+   "k": "finanzen",
+   "titel": "Markus Gürne, HR, zur Inflationsratensenkung im November",
+   "t": "HR-Kommentar von Markus Gürne zur Inflationssenkung im November.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.tagesschau.de/video/video-1692678.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-11-30T16:41:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "32d43d81f38a1474",
+   "k": "deutschland",
+   "titel": "Benzin: Finanzministerium will Preisdeckel auch für Autobahntankstellen",
+   "t": "Das Finanzministerium will den Spritpreisdeckel auch auf Autobahntankstellen ausweiten, in der Bundesregierung ist das noch umstritten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.handelsblatt.com/politik/deutschland/benzin-finanzministerium-will-preisdeckel-auch-fuer-autobahntankstellen/100273822.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T16:37:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "3fd47d47470a72a1",
+   "k": "trading",
+   "titel": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
+   "t": "Ein Kryptograf bestätigt ein Kryptoanalyse-Ergebnis von Anthropic, betont aber, dass es RSA nicht betrifft und Bitcoin und Ethereum in ihrer heutigen Form nicht gefährdet.",
+   "e": "",
+   "tk": "BTC, ETH",
+   "p": false,
+   "s": 5,
+   "link": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+   "quelle": "Decrypt",
+   "zeit": "2026-11-30T16:36:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "3b008c894e8b5e7d",
+   "k": "welt",
+   "titel": "Björn Dake, ARD Tel Aviv, zu erstmaliger Stationierung von Friedenstruppe im Gazastreifen",
+   "t": "Im Gazastreifen wird erstmals eine internationale Friedenstruppe stationiert.",
+   "e": "Die erstmalige Stationierung ist ein Schritt in der Umsetzung des Gaza-Friedensplans.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.tagesschau.de/video/video-1692664.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-11-30T16:35:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "2e40e3d56c05fecf",
+   "k": "welt",
+   "titel": "„Habe keine Menschen getötet“ – Österreichs Ex-Ministerin kritisiert drohenden Passentzug",
+   "t": "Österreichs Ex-Außenministerin Karin Kneissl wehrt sich gegen einen drohenden Entzug ihrer Staatsbürgerschaft.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.welt.de/politik/ausland/article6b0d93b739eb86163fa23f13/oesterreich-habe-keine-menschen-getoetet-ex-ministerin-kritisiert-drohenden-passentzug.html",
+   "quelle": "Welt",
+   "zeit": "2026-11-30T16:35:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "8b20da9c0e9949ca",
+   "k": "trading",
+   "titel": "We're booking profits in an industrial stock hovering near record highs",
+   "t": "Ein Analyst meldet Gewinnmitnahmen bei einem Industriewert nahe seinem Rekordhoch, es ist der dritte Teilverkauf dieses Monats.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.cnbc.com/investingclub/2026/11/30/were-booking-profits-in-an-industrial-stock-hovering-near-record-highs-.html",
+   "quelle": "CNBC",
+   "zeit": "2026-11-30T16:33:45+00:00",
+   "tag": null
+  },
+  {
    "id": "4dcec03cd14de5c5",
    "k": "trading",
    "titel": "Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool",
@@ -148,6 +232,62 @@
    "link": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105",
    "quelle": "The Block",
    "zeit": "2026-11-30T16:30:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "880cb86eab7cd46e",
+   "k": "trading",
+   "titel": "Kryptomarkt 30. November 2026: Bitcoin bei 59.600 Dollar, Strategy kauft 1.195 BTC, MSCI-Ausschluss um 22 Uhr - Finanzen.net",
+   "t": "Bitcoin notiert bei rund 59.600 Dollar, Strategy hat 1.195 BTC gekauft, und der MSCI-Ausschluss steht um 22 Uhr an.",
+   "e": "Der angekündigte MSCI-Ausschluss von Strategy kann die Nachfrage nach dem Unternehmen als Bitcoin-Proxy beeinflussen.",
+   "tk": "BTC, MSTR",
+   "p": false,
+   "s": 6,
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOOTlBSEZDcFNpZ2tLa1ZST2N1ZG9veHVLNXFRZEZQMVZHX1VWdmZvalNnbWdDN3N5ZWp6SUVGa0QwQ3BSZS1qeWdRQzB3aGtWejJOZ0VMWlZtb0EtREpDR3J4ZjlwaVctOVMzclZnbXB4MUJZcTEyMlBUYXJUOU1fZEtxMG5iVzNYdlpqaFMtNmZMZ3E3a1V2TEVNTHk4NDBxVmlfM2hxdlpiUUVRemVuRGVFMWNOVjFQRU5RWUo3SGlhZVA2ZlZQcllaTTNxa3J6ZzVTVjFaTjA0cGNDR2MyU21IRkZmQk5lN1NjVkZjNTJGdlBtWnJMeEN3?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-11-30T16:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "f8ffe49bd037d765",
+   "k": "finanzen",
+   "titel": "EZB-Chefin Lagarde fordert Regierungen auf, mehr Frauen an die Spitze von Zentralbanken zu berufen - MarketScreener Schweiz",
+   "t": "EZB-Chefin Lagarde fordert Regierungen auf, mehr Frauen an die Spitze von Zentralbanken zu berufen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZ3VadGZaY1NZZ1lGRjVSOWF4SmExU0ZxcHFuXzRTQzJ1VkY4N1ZhLXVJNUtwOFFyelBzeXNUMTVpSTZrQkRLV0c0M3lENTdEbFpTbEdvd3pybjFBTWU0SFBMUTQ5d0RtUHMyMV90N2h3bzhYM09tczBnSV94QjFiV1RjY1lLekV2V3ZpbUxDQTdjQURlTDExX2NJWUNrVjM2Wl9za0VhejNIMFQ3RkZRSlZhbWFLa3VhUGJzcEZUS3V6em1JeG1qOTFjMzdmZ0ZmcGVOck1rWE5QZ2N5dkk0c0dudWtGaTU1Q0d0aWhGR1NVdVNnY3c?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-11-30T16:29:37+00:00",
+   "tag": null
+  },
+  {
+   "id": "e577f1f530fd06d4",
+   "k": "welt",
+   "titel": "Kim Jong Un makes rare diplomatic move with top US rival weeks before major summit in Trump's backyard",
+   "t": "Kim Jong Un reist auf Einladung von Xi Jinping nach China, wenige Tage nach Trumps Besuch dort.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.foxnews.com/politics/kim-jong-un-makes-rare-diplomatic-move-top-us-rival-weeks-before-major-summit-trumps-backyard",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-11-30T16:29:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "daa7c17c8cac52be",
+   "k": "nrw",
+   "titel": "„Das schwarz-grüne Abschiebechaos ist ein Sicherheitsrisiko“",
+   "t": "Die NRW-Flüchtlingsministerin gerät nach dem Desaster um den syrischen Solingen-Attentäter unter Druck wegen einer ihrer Aussagen zur Abschiebung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.welt.de/politik/deutschland/plus6b06e5717fa00ffe65bf3124/rueckfuehrung-krimineller-auslaender-in-nrw-das-schwarz-gruene-abschiebechaos-ist-ein-sicherheitsrisiko.html",
+   "quelle": "Welt",
+   "zeit": "2026-11-30T16:26:43+00:00",
    "tag": null
   },
   {
@@ -627,6 +767,20 @@
    "tag": null
   },
   {
+   "id": "16a6319ccf93d599",
+   "k": "finanzen",
+   "titel": "Three more Federal Reserve rate hikes expected - Deutsche Bank - www.tmgm.com",
+   "t": "Deutsche Bank erwartet drei weitere Zinserhöhungen der Federal Reserve.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMUFuSVNkXzNEUUUtMEw1NVVqZ2g0eTM0MHVvTXVRbE1OUl8yVlJRbi1UX2tNQU9kcnNyY1NLZ0pCUEpqV0JBVS0zRmlBM0tDTEVFcUZHNXBDM29zT2UzaG5jODNtTmk5S3Z4a1g4anJIX1ZEeXpIN211QmNzQ0FUelhuTkZKNGNDb09LWU1jdnY0SlFob05YWU50b1RUOGZidU45d3pRV0hzVUpjUmcwbTl4VEJxTjlqX1hWR01HTktsWk0?oc=5",
+   "quelle": "www.tmgm.com",
+   "zeit": "2026-11-30T15:41:39+00:00",
+   "tag": null
+  },
+  {
    "id": "f15f7bfbc11eb372",
    "k": "finanzen",
    "titel": "Fed’s Latest Beige Book Finds Modest Gains, Rising Costs in Arkansas Region - Arkansas Business",
@@ -834,6 +988,20 @@
    "link": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
    "quelle": "Tagesschau",
    "zeit": "2026-11-30T15:23:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "9dfefce8dc1bb02c",
+   "k": "trading",
+   "titel": "Deutsche Börse Aktie News: Deutsche Börse am Nachmittag in Rot - Finanzen.net",
+   "t": "Die Deutsche-Börse-Aktie notiert am Nachmittag im Minus.",
+   "e": "",
+   "tk": "DB1",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORTJJalBzMTJvY3ZuMnN5LTNhMFM2cTZOUFR2RUZYbWJ4ZFJILTgwaGhtaHBiYjJtczEtdUFDd3MxVGl4V25WMWlBS2J0RlhZTGhUNms4bjVoT2lUc2wxUGZxeUplRHFHbGVfaWltZ0w5THpxZmFPQ2l3cUEtaTJuOExjMUZOTkNiUGtvWV9VR3M3T0lIUHJpcTVrTlQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-11-30T15:22:30+00:00",
    "tag": null
   },
   {
@@ -1352,6 +1520,20 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV2ozdkM2T2lCVDctdC1XQlI0bFBWNDJBR1Y3ZGFnSkRqWnlGNEpYbUVNdnJWdTlPQW1JVjl5X3dyMkpwWXk2X2p6LXZZQXhpWEo4dlphRzlXbldaLXhFRkxJSUZmQzAxTE9ydkVjdXNNRXhOX1VPR0NFNTZkcVBMRkdUaGlNUFpvbjhTWFBDb1hxeHd5UjU4Q0RKQkZERGlwWFFvd3JFbDRIcGlKOTBldmlzNUVHV09ZUjhFX3lWYVo1ZHJNUnRHVHVaQzBGQQ?oc=5",
    "quelle": "tagesschau.de",
    "zeit": "2026-11-30T15:03:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "2e45c284cd07ea36",
+   "k": "finanzen",
+   "titel": "Lagarde : Wachstum 2026 bisher stärker als von der EZB erwartet - MarketScreener Schweiz",
+   "t": "Lagarde sagt, das Wachstum im Euroraum 2026 sei bisher stärker als von der EZB erwartet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS1d6UlI1M3o0OXRZbjZsT0NLYW1wVGRpUTd1QldaZlN1MWx2UGIyNU5hOGhOMWhlNzVKZjBzb1k2VjNCM0c4c01hU0xRQmxDMFpqZThTZVdXc2d6cUYtSzJfVXljSFpnSGVqUER5Uk5jMC1rdDFUTXlYWnR6ZVRNZzVNTkxJSG9KMTlvUGUtVzRKdGRpMGp3SzJiemExMUl1YmFIcDZQSWtIVWplcFFUdmxpYV9YRjg3aWZLU0ZtRWNjdGZRbU1v?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-11-30T15:01:23+00:00",
    "tag": null
   },
   {
@@ -3086,6 +3268,20 @@
    "p": false,
    "s": 7,
    "link": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-preise-in-deutschland-steigen-im-herbst-langsamer/100271251.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T13:03:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "b764100f56b0dde8",
+   "k": "finanzen",
+   "titel": "EZB: Kaum noch Zweifel an Leitzinserhöhung – trotz sinkender Inflation - Handelsblatt",
+   "t": "Trotz sinkender Inflation gibt es kaum noch Zweifel an einer Leitzinserhöhung der EZB.",
+   "e": "Eine Zinserhöhung trotz fallender Inflation wäre für Kredit- und Anleihemärkte ein relevanter Kurstreiber.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdjY4b3VOa3JlcXJiWVFkcWtwdEJhcUNhaVUydFJTZUZ0dDNJOVNtS0NxSm0zMlNENFgyRm1MdnQ0R3dDYy1HZks4a2wtdl9sWnE0Y3kyY1lSOWR5REJYaUVhT2tBYlBqU3JBZlRLMFM4N1Y5ekhSWEFzMER1VHd1N1VoTlpwX1ZmSjlVazM3SUk1NjkwTGc1UkpNc1AxNURtOUhxdjNnMTFMNVdIaEtJVnVmSGx6SVNRUkVESWt5N3lGSE5VeVNqYi02NnEzQQ?oc=5",
    "quelle": "Handelsblatt",
    "zeit": "2026-11-30T13:03:12+00:00",
    "tag": null
@@ -5539,202 +5735,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-11-30T10:25:00+00:00",
    "tag": null
-  },
-  {
-   "id": "f1324d120945e958",
-   "k": "finanzen",
-   "titel": "EUR/USD Wochenausblick: Arbeitsmarktbericht, Inflation und Fed im Fokus - FOREX.com",
-   "t": "Ein Wochenausblick nennt Arbeitsmarktbericht, Inflation und Fed als wichtige Themen für den Euro-Dollar-Kurs.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXZ4XzZtNXNHMVN3aWgxTElnamp0WGZYek4xWWhMMnJVMDNxbzU4a21OUXBzNWVyLWx3SWVPRkx4TUVfUDloOUJ5RHJvSkJ5eGh6aUFDSEJVNTZjU3VDNFE4dFp4djJwcUNfTUZKVWlwcGZlcGo3clhJYmxwQy1KRzBFYUZ3M3JNa1ppeVhhNVpnSjE1Nk14Z1pZZEU2TU8yV0ROZUtvdE5PcGVPYmdxMExHUVF1bkVyWk0yUDU4OGw5dE3SAcMBQVVfeXFMTXF2eF82bTVzRzFTd2loMUxJZ2pqdFhmWHpOMVloTDJyVTAzcW81OGttTlFwczVlci1sd0llT0ZMeE1FX1A5aDlCeURyb0pCeXhoemlBQ0hCVTU2Y1N1QzRROHRaeHYycHFDX01GSlVpcHBmZXBqN3JYSWJscEMtSkcwRWFGdzNyTWtaaXlYYTVaZ0oxNTZNeGdaWWRFNk1PMldETmVLb3ROT3BlT2JncTBMR1FRdW5FclpNMlA1ODhsOXRN?oc=5",
-   "quelle": "FOREX.com",
-   "zeit": "2026-11-30T10:25:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "175fd144e1e6471d",
-   "k": "trading",
-   "titel": "Dax aktuell: Dax startet mit leichtem Plus in die neue Woche",
-   "t": "Der Dax startet mit leichtem Plus in die neue Woche, die Richtung ist zunächst offen.",
-   "e": "",
-   "tk": "DAX",
-   "p": false,
-   "s": 4,
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-eroeffnet-im-plus-und-gibt-gewinne-schnell-wieder-ab/100273645.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T10:24:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "539ff3ec22f7d471",
-   "k": "finanzen",
-   "titel": "Fed-Zinsentscheid am 9. Dezember: Warsh schweigt bis 20:30 Uhr - wie unabhängig ist die Notenbank nach dem Supreme-Court-Urteil? - AktienCheck.de",
-   "t": "Die US-Notenbank Fed entscheidet am 9. Dezember über den Leitzins. Vorab wird die Unabhängigkeit der Fed nach einem Urteil des Supreme Court diskutiert.",
-   "e": "Das Supreme-Court-Urteil wirft die Frage auf, wie unabhängig die Fed von politischem Einfluss bleibt.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObkI1cWsxV2YtYWpVRzNNd3JCc3RGX2dscDdtZkxHLU5WRE01VGlDMTZxbnB6MHVvZlp3dTd1Rl9LNVBiTkJqRUVrcWkyQi1zMm9namlfa2I4MF82bHJoRDJwRXVSM09zcUNxNTZRaGt5RFNESTBrTnNER1RQejJ0bURneHhTQzJwSmszY19sNTl5VE1kUDljRHB4Vlg1T1p6MGtocHJyMGw5bFhfMXN3?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-11-30T10:22:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "04443bd02d42a8d8",
-   "k": "trading",
-   "titel": "Volkswagen-Aktie unter Druck: Scharfe Kritik an Sparplänen und Kündigung der Tarifverträge - Finanzen.net",
-   "t": "Die Volkswagen-Aktie gerät unter Druck, nachdem scharfe Kritik an den Sparplänen laut wurde und die Tarifverträge gekündigt wurden.",
-   "e": "Die Kündigung der Tarifverträge verschärft den Konflikt um die Sparpläne des Konzerns.",
-   "tk": "VOW3",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2FFSWJCMEJMeF9RUUVyNkFSWFY4aHFWanNsREZyU2pETXFfZXBBb2ljRl9lRWRiSmJXdGxOYXNScGxaaHlqUDNmcXI5QlgzVUMwV3JkQU1ORFBySndEOGdGekRZdXRDU1hjV082ZjhSdHZVUjYxd0VlX3JaTGhyVUxOdXRxZ0tta0p6cE01enQ5YWpybWYyMnVkQmV4TVpRaDhfWU9KRENwdw?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T10:22:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "8e48870d5bf75745",
-   "k": "nrw",
-   "titel": "Arbeitslosigkeit in Iserlohn: Zahl sinkt im November, steigt im Jahresvergleich - IKZ-Online",
-   "t": "Die Zahl der Arbeitslosen in Iserlohn ist im November gesunken, im Jahresvergleich liegt sie aber höher.",
-   "e": "Der Monatsrückgang gegenüber dem Jahresvergleich zeigt, dass der Arbeitsmarkt vor Ort weiterhin unter Druck steht.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTE1mOGZPUldFVmUtQkp6RGRlS0FqWTQxQ1ZKZXhQcmpnUFAxV1JfSTlSdW9BZjl4cVhGRkxZY3lCSFB6T0dHNGpnQnN4N1pqWWtxZmJLTjQ0MnVFcHFUeDJzc0t6d0FXYlQtbnpqYVBHUUVXV0dFc3psSlAwMWlKdEpxSzlhRzJ0V0wtMjZOdzl5SU9OMlhwOTVqb2FOLVJjN0p1WFVQdVlUMzBSN28yajBxaHNiVzNzNEM0LVpwanJNZHFXQ1RrTTM5alE0VzdwaHNaZG1hOVdGZw?oc=5",
-   "quelle": "IKZ-Online",
-   "zeit": "2026-11-30T10:20:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "613f8be8155f065c",
-   "k": "welt",
-   "titel": "+++ Iran-Krieg +++: US-Militär zerstört iranische Seedrohne in der Straße von Hormus",
-   "t": "Das US-Militär hat in der Straße von Hormus eine iranische Seedrohne zerstört. Zudem wurde ein Gespräch zwischen Eisenkot und Netanjahu abgebrochen.",
-   "e": "Die Lage in der Straße von Hormus ist für die Ölversorgung und damit für die Rohstoffmärkte relevant.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-will-us-seeblockade-durchbrechen/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T10:20:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "44e96afb6034934c",
-   "k": "deutschland",
-   "titel": "Rentenreform könnte Abgeordnete mehr als 72 Prozent ihrer Pension kosten – Diäten könnten steigen",
-   "t": "Eine geplante Rentenreform könnte die Altersversorgung der Bundestagsabgeordneten laut einer Berechnung um fast 72 Prozent mindern. Diäten könnten steigen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.welt.de/politik/deutschland/article6b0d39c739eb86163fa22f7e/rente-reform-koennte-bundestagsabgeordnete-70-prozent-ihrer-pension-kosten.html",
-   "quelle": "Welt",
-   "zeit": "2026-11-30T10:20:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "f7518f3b4694a0fb",
-   "k": "nrw",
-   "titel": "Polizei Krefeld sucht Zeugen: Falsche Zählerableser erbeuten Schmuck von Seniorin - RP Online",
-   "t": "Die Polizei Krefeld sucht Zeugen: Falsche Zählerableser haben Schmuck von einer Seniorin erbeutet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ0t0Nmxub1Y5WFlibVhpN1NDbUZlbW9xblItdlFodFdaTnJqMEd1UWoxQk1zdVJRMWk3cGY4VnlhdXNqcUlDaVBvXzdzangzYWI4VnFjNVJsZ0MzbS0tNEVIZ01zVlRpNW1jUzBKRHZNTzN1bVBZYmEzOXhLd0NaQ0NqUEZjZVNaWW4zTzNVZXM1Q0FvRFk4dDE2MzhqaTdicmpVU0JQUjRpSHdfVzAxSjlzY01fUQ?oc=5",
-   "quelle": "RP Online",
-   "zeit": "2026-11-30T10:20:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "2ac96f07e578ddb4",
-   "k": "trading",
-   "titel": "Worst November since 2018: Three things to know in Bitcoin this week",
-   "t": "Bitcoin hat im November rund 23 Prozent verloren, der schwächste Monat seit 2018. In dieser Woche stehen US-Arbeitsmarktdaten und Anhörungen von Nvidia-Chef Jensen Huang an.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-11-30T10:19:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "c98122c94c0879fe",
-   "k": "deutschland",
-   "titel": "Jetzt muss die Deutsche Bahn auf uralte Züge zurückgreifen",
-   "t": "Weil der Hersteller Alstom neue Regionalzüge nicht rechtzeitig liefert, setzt die Deutsche Bahn ältere Züge ein, die etwa keine Klimaanlage haben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.welt.de/wirtschaft/article6b0d405739eb86163fa23083/pendelverkehr-jetzt-muss-die-deutsche-bahn-auf-uralte-zuege-zurueckgreifen.html",
-   "quelle": "Welt",
-   "zeit": "2026-11-30T10:19:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "91d5e1d4a1a5de7b",
-   "k": "finanzen",
-   "titel": "Pablo Hernández de Cos soll die EZB führen: Das ist der designierte Nachfolger von Christine Lagarde - Frankfurter Rundschau",
-   "t": "Pablo Hernández de Cos soll als Nachfolger von Christine Lagarde die Europäische Zentralbank führen.",
-   "e": "Mit dem Wechsel an der EZB-Spitze steht ein Personalwechsel bei der wichtigsten Notenbank des Euroraums an.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNejlvSzYtaklwOWpyaFk1cmFwZVNocjJmb202MVAzTV9zbUdfMV9rQThUcjFQV2QwOF9jekhSMmc5cG1lN3F2U1pXTDM1amN1b1YySVQ3bmZPUHhIdTZjc25XVUdMbzVWZGFiYlBZUTBNaXJYdHdZRzlHYmk1c0k1XzlkT1VzVFNWODBvQUdQMVctbDBrRUhoZGNPTDd2cmtOc1NV?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "zeit": "2026-11-30T10:17:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "7abb90a3d8c06409",
-   "k": "welt",
-   "titel": "Raumfahrt: Isar Aerospace weitet Produktion massiv aus – und will eine 100 Meter große Rakete bauen",
-   "t": "Isar Aerospace eröffnet am Montag ein Werk bei München und erhöht die Produktionskapazitäten. Das Start-up plant zudem eine 100 Meter große Rakete.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-100-meter-hohe-rakete-bauen/100272343.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T10:16:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "5401c0156f55d387",
-   "k": "deutschland",
-   "titel": "Umgang mit der AfD: FDP verteidigt Brandmauer-Beschluss",
-   "t": "Der FDP-Vorstand hat die Parteilinie zum Umgang mit der AfD geändert. Bisher durfte die FDP in Parlamenten nicht gemeinsam mit der AfD stimmen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.handelsblatt.com/politik/deutschland/umgang-mit-der-afd-fdp-verteidigt-brandmauer-beschluss/100273650.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T10:09:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "b5823348ac741166",
-   "k": "deutschland",
-   "titel": "Experten warnen: See zugefroren? Warum Sie besser nicht aufs Eis gehen",
-   "t": "Experten warnen davor, sich auf zugefrorenen Seen zu verlassen, weil Eisdicken oft überschätzt werden. Zuletzt brach ein 11-Jähriger in Bayern ins Eis ein.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "link": "https://www.handelsblatt.com/technik/medizin/experten-warnen-see-zugefroren-warum-sie-besser-nicht-aufs-eis-gehen/100273715.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T10:07:40+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5822,7 +5822,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 21
+    "n": 22
    },
    {
     "name": "New York Post Politik",
@@ -5842,7 +5842,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 10
+    "n": 11
    },
    {
     "name": "The Block",
@@ -5919,12 +5919,12 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 18
+    "n": 20
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 40
+    "n": 28
    }
   ],
   "markt": [],
