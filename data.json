@@ -1,20 +1,20 @@
 {
- "aktualisiert": "2026-11-30T16:01:27.730193+00:00",
+ "aktualisiert": "2026-11-30T16:16:12.841826+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,48 €",
-   "delta": 1.006291731499509
+   "wert": "128,49 €",
+   "delta": 1.0102225492039096
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,91 €",
-   "delta": 3.2532500353228855
+   "wert": "45,06 €",
+   "delta": 3.605014614601565
   },
   {
    "name": "Deka S&P 500",
-   "wert": "139,54 €",
-   "delta": 0.7727296669777894
+   "wert": "140,16 €",
+   "delta": 1.2240909686967116
   },
   {
    "name": "Deka Nasdaq-100",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "58.854 $",
-   "delta": -1.8313539288467435
+   "wert": "59.070 $",
+   "delta": -1.324614368018026
   },
   {
    "name": "Ethereum",
-   "wert": "1.634 $",
-   "delta": -1.553243230900963
+   "wert": "1.637 $",
+   "delta": -1.1283121289337479
   },
   {
    "name": "Gold",
-   "wert": "3.665 $",
-   "delta": 0.7006237405084992
+   "wert": "3.664 $",
+   "delta": 0.6758957490849316
   },
   {
    "name": "EZB Zins",
@@ -55,18 +55,18 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.321",
-   "delta": 0.3212031105514379
+   "wert": "7.339",
+   "delta": 0.5634781863948835
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.953",
-   "delta": 0.8495325021090405
+   "wert": "27.025",
+   "delta": 1.1168001665020855
   },
   {
    "name": "DAX",
-   "wert": "25.413",
-   "delta": -0.10994053008943627
+   "wert": "25.385",
+   "delta": -0.22035181405681836
   },
   {
    "name": "VIX (Angstbarometer)",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "58.854 $",
-   "delta": -1.8313539288467435
+   "wert": "59.070 $",
+   "delta": -1.324614368018026
   },
   {
    "name": "Ethereum",
-   "wert": "1.634 $",
-   "delta": -1.553243230900963
+   "wert": "1.637 $",
+   "delta": -1.1283121289337479
   },
   {
    "name": "Solana",
    "wert": "71 $",
-   "delta": -1.8276443835350253
+   "delta": -1.3741160941131947
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,25 $",
-   "delta": 1.4082789397676487
+   "wert": "84,04 $",
+   "delta": 1.155510529353987
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,146 @@
  },
  "items": [
   {
+   "id": "b1ddee2536016489",
+   "k": "welt",
+   "titel": "Iran’s hardliner security boss reveals why he ignored Vance’s push to reignite talks",
+   "t": "Irans Sicherheitschef Mohsen Rezaei hat erklärt, warum er Vances Vorstoß zur Wiederaufnahme der Gespräche ignoriert hat. Zugleich drohte er Präsident Trump mit der 'größten Wirtschaftskrise des Jahrhunderts', falls der Krieg wieder aufgenommen wird.",
+   "e": "Die Drohung verweist auf die anhaltende Spannungslage am Persischen Golf, die auch Energiepreise und Märkte beeinflussen kann.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://nypost.com/2026/11/30/us-news/irans-hardliner-security-boss-reveals-why-he-ignored-vances-push-to-reignite-talks/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-11-30T16:15:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "c71a7ccae523b22c",
+   "k": "deutschland",
+   "titel": "Polizei räumt Weihnachtsmarkt in Bühl wegen verdächtigen Gegenstands",
+   "t": "Die Polizei hat den Weihnachtsmarkt in Bühl bei Offenburg geräumt, nachdem in einer öffentlichen Toilette ein verdächtiger Gegenstand gefunden wurde. Spezialisten prüfen das Fundstück.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.welt.de/vermischtes/article6b0d9d168ded4969bbad5e33/baden-wuerttemberg-polizei-raeumt-weihnachtsmarkt-in-buehl-wegen-verdaechtigen-gegenstands.html",
+   "quelle": "Welt",
+   "zeit": "2026-11-30T16:04:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "b05a5a06d36bf42f",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Neuen Mann der Ex-Frau erschossen - Lebenslange Haft - n-tv.de",
+   "t": "Ein Mann wurde in Nordrhein-Westfalen erschossen, weil er der neue Partner der Ex-Frau des Täters war. Der Täter wurde zu lebenslanger Haft verurteilt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMGRvT0I1YWNfZDNycmRoMk12SlhKam9KWHRWWmp4THlISmE1UGZneXBfVVhvVmxSa09nRW41dEpnVzA4TG40TWVKenVZZm1UNlZHZ3g0aGdqZE9XNEpqcldDeTMyUUo1UU1ueTM1b3luZUZ4WXd1WENKUWZCRVBiR2taTDhSRnJmVDdPMUJFTHN2bHgyMDB4eTl1NkNPODdVU2VBVFpkb08tbHJaemh6UDRoRzY4VVE5?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-11-30T16:04:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "0d44ffbed4021e29",
+   "k": "usa",
+   "titel": "Ro Khanna, Pelosi on notice as Republican pushes harshest possible punishment for insider trading in Congress",
+   "t": "Der Republikaner Randy Fine fordert für Insiderhandel im Kongress die härtesten Strafen, bis hin zur Todesstrafe oder lebenslanger Haft. Das Repräsentantenhaus will über Beschränkungen für Aktienhandel von Abgeordneten abstimmen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.foxnews.com/politics/ro-khanna-pelosi-notice-republican-pushes-harshest-possible-punishment-insider-trading-congress",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-11-30T16:00:55+00:00",
+   "tag": null
+  },
+  {
+   "id": "f84002baaca966bc",
+   "k": "welt",
+   "titel": "Chamäleon mit Selbstironie: Spaniens designierter Regierungschef Feijóo steht für Strategie und Effizienz",
+   "t": "Spaniens designierter Regierungschef Feijóo wird als strategisch und effizient beschrieben. Der Abtritt seines Vorgängers Pedro Sánchez könnte seinen Handlungsspielraum erweitern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.nzz.ch/international/chamaeleon-mit-selbstironie-spaniens-designierter-regierungschef-feijoo-steht-fuer-strategie-und-effizienz-ld.10078661",
+   "quelle": "NZZ",
+   "zeit": "2026-11-30T16:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "50d0c33a15cb4a6c",
+   "k": "nrw",
+   "titel": "Acht Jahre nach Antrag: Wann die Iserlohner „Poller-Saga“ am Markt enden soll - IKZ-Online",
+   "t": "In Iserlohn ist die sogenannte Poller-Saga seit einem Antrag vor acht Jahren noch nicht beendet. Es geht um die Frage, wann der Vorgang am Markt enden soll.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYzgzaDBnNURXX0JoNkY0VnFQYXBFUkM2dVVKR3ppZlVMQXotSjJORmN2Q0pWRjlac3BZaFZBRnEyTkJwOExRdzdRRndReVZGVDdfbU5NbzdpN2RIZ3hxc3U4T3cteXRnR09oQ3VnRERCNng1TkxnT2piSkRQMVVKR1dLSHcxdHNOcHFkNV84aWxOTlFlckdCUzZjYm1UOTk2OVhyYkpOOTE3TWEzV1dRUGt0ak91RW1BVE4tenduR2hCOE52TEhid01BMEFRbGRyTU53WE9B?oc=5",
+   "quelle": "IKZ-Online",
+   "zeit": "2026-11-30T16:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "535b2f1937502d74",
+   "k": "nrw",
+   "titel": "Lüdenscheid: Straßensperrung auf der Herderstraße in Knapp ab heute - News.de",
+   "t": "In Lüdenscheid-Knapp wird die Herderstraße ab heute gesperrt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQSVp4WUlibkVGZU10aHpJcHJTWjRKbG9RbFdiVUdpTmVlaVhrR2ZMQVB0TjIzdUdMZWZHZ2oycTZiRTZDT3BNXzRrYng1d3I0MmRCRDNUUDZFbXBCUWlGMWRpcTcxVjUyaEI5cnRaZjJtSVN5SmdZNkJqQ1VmaHRGRGVSTzlSRWtITzhuNVdMaVhRRE1SV3N2U180Z3BYb3lTaDBjd1JKckY1OXhHbFl2bHRTVGNBTU1wek9vUFpXZDlyamN1NGk2NnUzVGhYNnprWnBGRXhxdmpuRU82OGNCVFZoTGstMFpWY2wwR0lpdDV4WlBsSHdPcUJQN2xqWG1md1Q4LS1pUVBaUUo4a0d0aC1rbFl0NXVFWGpDV3lNUG52OUxDLU52SkFvbHR3TmtTMXFENDdDMzJ1dU04SGdrZzZiUFI5UDB3bld1cFhkYzlKSUhGa0VQcnRuWQ?oc=5",
+   "quelle": "News.de",
+   "zeit": "2026-11-30T16:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "a855c1c3b3605022",
+   "k": "nrw",
+   "titel": "Lüdenscheid: Straßensperrung am Rathaustunnel in Knapp ab diesen Donnerstag - News.de",
+   "t": "In Lüdenscheid wird der Rathaustunnel ab Donnerstag gesperrt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPXzBsZE9JeVJGSDc5MHZBT3VsMV9EdFNlMWN0Y3dSM0lVS2xpc3J3czQxZnpUVk1SZHQzTkR5RTFRMFhGVlpYMVpWaExqaGFaTkhVeHpQOVBQNThVUVRPcGlCTG02XzNUZUhhZDNhaXZOeGdUMjE4RXJiMENhV0F3T1h0SGFkMWtxRzJremRJcnJkZTNhNzFZdEtJY3Z1WG5VWXE2alBQQTVoVVZkWjJaSmYyc2hiVmpXb0VzdktFUVRuTldKZC1TRk1rbUd6ZVBodXlCQTVqYVFDQzF5Q0UwQk1IcUN0TjZLbks5dEVjaXRPRmI5ME5UWXU1YWIyRVV5cjdPcXVwRTQtZGJxTTQybEVmMzQ4cFVfRmdKQWZBS0VHQUNZeF9FMUJmWW5tcVpPQllLdnoyMzlHaXo0Q1BkZWc3YnVVeEhhempKM212bWR3ZDFKZ20yZnJBOA?oc=5",
+   "quelle": "News.de",
+   "zeit": "2026-11-30T16:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "10f4cd10737df1c1",
+   "k": "deutschland",
+   "titel": "Familienministerin Prien und weitere Politiker fordern Prüfung von AfD-Verbot",
+   "t": "Familienministerin Prien und weitere Politiker fordern die Prüfung eines AfD-Verbotsverfahrens. Kurz vor der Wahl von Ulrich Siegmund zum Ministerpräsidenten wächst der Druck.",
+   "e": "Die mögliche Wahl eines AfD-Ministerpräsidenten in Deutschland wäre ein politischer Präzedenzfall auf Landesebene.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "link": "https://www.welt.de/politik/deutschland/article6b0d8a43741a4ef94784e3d1/afd-familienministerin-prien-und-weitere-politiker-fordern-pruefung-von-verbot.html",
+   "quelle": "Welt",
+   "zeit": "2026-11-30T15:59:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "9d1bdc429db02a7e",
+   "k": "nrw",
+   "titel": "Neuenrade: Straßensperrung auf der K32 ab heute - News.de",
+   "t": "In Neuenrade wird die K32 ab heute gesperrt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNNm5KLTNoRDhXRW1GbDYzT25jN3NJZXl4M1pzYk1icG1TV1NWNGNncnVDODllNGJVdWxrRHRBbkFZTU1jdmIzUFV3clJsWEw0VUZHaVZScl80cHE3ajBLWUNqM21LR2xnXzNfazgzLXJXdV96U3NtbXJEejEybnEzLTBib2RocjJpd3FzeTBiX1BYaEVXZmpPQUpvc2QyeWRfNVhBbEV6Q2RhT0U2aXppbE5RRUUwdkQ3YkRSaFA0cks0VU9qQ25CeWNzT0d0TjZjTzRZQTBzbDZwd0hEaDkyTGNTai1WTldkb2NaZjBKUmdfd1JFdzEyYWFRckd4RV9xUWVsWDViY1otY2tpdjFGZGtheC1jVmZpTm9JWVN2M0FLSV9pWFpxVXljQThiR3hLeU13N1A5S3VMM1VyTUE?oc=5",
+   "quelle": "News.de",
+   "zeit": "2026-11-30T15:59:00+00:00",
+   "tag": null
+  },
+  {
    "id": "9a409556b36f403d",
    "k": "trading",
    "titel": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
@@ -151,6 +291,20 @@
    "tag": null
   },
   {
+   "id": "38c32d07bc2e1608",
+   "k": "finanzen",
+   "titel": "Fitch: Bank of England wird im Dezember 'höchstwahrscheinlich' Leitzins anheben - MarketScreener Deutschland",
+   "t": "Die Ratingagentur Fitch erwartet, dass die Bank of England im Dezember den Leitzins 'höchstwahrscheinlich' anhebt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeFItUklMUk1RVVpjMEJKMzJDT2lpRDZySHlMdDEwN1VmNVRVMHVMTXNIeDY2eERNaXhJM1dYbHREOTZBX002UWRTNE1nM05maktYVnJWOEdfOWY2Rk1oMHFZM1dOWFFlRGFTS3BTNWtGZlFQWmdYeGgzX0JtZkxFR1NlVHBKdXFtcHRRdjRrUkt6c2ZqX21IUFczODRpWnMwYW4zOHRJRkI1MDQzcTZtVTM1WmttVFVhS0Q1MmJPM19ySEs5ZGtkVjNzZkc3dHZ3U3ZyTEZNc1FMNFk?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-11-30T15:55:14+00:00",
+   "tag": null
+  },
+  {
    "id": "6aa5a11bc22ae587",
    "k": "deutschland",
    "titel": "Energiewende: Neue Reservekraftwerke ohne Netzanschluss: Reiche droht ein neues Gas-Desaster",
@@ -162,6 +316,20 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/energie-reservekraftwerke-ohne-netzanschluss-reiche-droht-neues-gas-desaster/100272611.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-11-30T15:54:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "376531d61d54b6b7",
+   "k": "deutschland",
+   "titel": "Energie: Berichte: Förderung für kleine Solaranlagen soll weitergehen",
+   "t": "Berichten zufolge soll die Förderung für kleine Solaranlagen weitergehen. In der Koalition gibt es dazu nun offenbar eine Einigung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.handelsblatt.com/politik/deutschland/energie-berichte-foerderung-fuer-kleine-solaranlagen-soll-weitergehen/100273862.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T15:54:21+00:00",
    "tag": null
   },
   {
@@ -235,6 +403,20 @@
    "tag": null
   },
   {
+   "id": "8e9ff77337372ab7",
+   "k": "deutschland",
+   "titel": "Umgang mit der AfD: FDP verteidigt Anti-Brandmauer-Beschluss",
+   "t": "Der FDP-Vorstand hat die Parteilinie geändert: Abgeordnete dürfen in Parlamenten nun gemeinsam mit der AfD abstimmen. Die Partei verteidigt den Beschluss.",
+   "e": "Die Änderung betrifft das bisherige Abstimmungsverbot mit der AfD und könnte die Koalitionsdebatte beeinflussen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.handelsblatt.com/politik/deutschland/umgang-mit-der-afd-fdp-verteidigt-anti-brandmauer-beschluss/100273650.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T15:49:11+00:00",
+   "tag": null
+  },
+  {
    "id": "406b5d7b85666d3c",
    "k": "trading",
    "titel": "Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.",
@@ -246,6 +428,48 @@
    "link": "https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories",
    "quelle": "MarketWatch",
    "zeit": "2026-11-30T15:48:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "0fce4abbab959790",
+   "k": "trading",
+   "titel": "Henkel vz Aktie News: Henkel vz steigt am Montagnachmittag - Finanzen.net",
+   "t": "Die Henkel-Vorzugsaktie steigt am Montagnachmittag im Handel.",
+   "e": "",
+   "tk": "HEN3",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0pUV0ZfVmsweFhsdTdoYjJyeFFzWDVyWmE5MlFUTDl3TmVOSlZwbTVZTDJELTdYMWdTMGtEWFhBVGprcVR0Q25uMTdpMUZ3bGs4UkZXQjJZRkNVWDhjR1FjbXIzLXBYei1TZk44UEdVVEg3ZElNLVZjaV9vcC1ULUpVTC0xX2h0TGlDdktDSUhrOHFn?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-11-30T15:45:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "59a87f83e382454a",
+   "k": "nrw",
+   "titel": "Aktionstag in Lüdenscheid: Zeichen gegen die Todesstrafe - Radio MK",
+   "t": "In Lüdenscheid findet ein Aktionstag gegen die Todesstrafe statt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUjFpQVRjNk01Qk5LQi1NdTZYSGc4NWpURWtVcGVUR0VBMnlWUFR4Q3k0N05xbnp0MDRTMUozSXNlYmR2S0R6bkI4SEtHUE9YNi14N2gzQy0xRTQxRXRtdlVKbHpCRnNxdnl5ZlVHMERNYW5zYnlUMmFRclo1VWxNdE9sbldhWXI5WWpLMzFKc2Y?oc=5",
+   "quelle": "Radio MK",
+   "zeit": "2026-11-30T15:43:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "a9349d8f9291036d",
+   "k": "finanzen",
+   "titel": "Dallas-Fed-Index für das verarbeitende Gewerbe sinkt im November stärker als erwartet - MarketScreener Schweiz",
+   "t": "Der Dallas-Fed-Index für das verarbeitende Gewerbe ist im November stärker gesunken als erwartet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc2VxYmJiRWZxSHZnYkJIU3EwOEF0a2ZldTdUVmdodVVJMkFnS0ZpdjAtTzRpcjYyU1V3RnI0RmRaMGVsVnhvRlFMVTI3ZEFQaE9HeC1JQXZuNGx0cXRPbGRfVFhjUHVCdUtnQVFBOWZQM21POHpBS1pNNzBCdUZFcWYzbjNvUktGN0pQdUwycHdzSUpkZDNCSDhiZGJjclZSMnAzZk5QOHR5MlNFOExsY1hJT2dFNElrdWpoalNEWnpFaUpnRDNyZU9GamQ3Uk5FQm45bnJ1ZUVIaUZ3YW5Cc2FoYjBfY3o5?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-11-30T15:42:14+00:00",
    "tag": null
   },
   {
@@ -748,6 +972,34 @@
    "p": false,
    "s": 3,
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLVlnNFVRbkVWOUw4bWRMNktUV0U3TzFfVlpVbjZ1bGZ1dVY3WEpONC1ZZzQ3WlJSNXpWUFU0bGVNZVZiVmxvMjJWZWloTGNtUE95T2NHR2h0eHBJZzhxc0VZS3FOLWN2cGFZc2ZzWVAyS0NwaXFuUVloMmhTSjhObEdNckFyZWpRUkJIUHZrRTB4ZDJs?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-11-30T15:15:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "58961ab72fef641c",
+   "k": "trading",
+   "titel": "Fresenius Medical Care (FMC) St Aktie News: Fresenius Medical Care (FMC) St büßt am Montagnachmittag ein - Finanzen.net",
+   "t": "Die Aktie von Fresenius Medical Care verliert am Montagnachmittag an Wert.",
+   "e": "",
+   "tk": "FME",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHVOTzhRRUFhZFBxUXd4U3kwRVlObW9tTVVzY3JZVGFoX3BOSzY2cUFPc1lQVGZ6UEN6SGQ5d1JuSTVJdjMxWkNUeFp6Y01kMVlKZTdIdXFzYV9FRU1uaHBta1VFQU5QNkRNcXZPZ240VnNmVHRPYWJnVHh1UlF0RzhZRHBlTzhNaUprNVVmMXFuWHZ5bTVvak5kV0NnbzNTS1lGWndn?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-11-30T15:15:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "a6cfa8fcc700a2c1",
+   "k": "trading",
+   "titel": "Johnson Johnson Aktie News: Johnson Johnson tendiert am Nachmittag auf rotem Terrain - Finanzen.net",
+   "t": "Die Johnson-&-Johnson-Aktie notiert am Nachmittag im Minus.",
+   "e": "",
+   "tk": "JNJ",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdGxMU1dzdm00Tzlpb0VnRmZJMFZFTW5VNmEwVDNETW5HNm85TGhpMjI1bXJPcmJTUHBJOUluVGRYd3QxWll2MjlablEwWmFSRHVvcXVuQ3BldGt0TEdja1Npa2lieUZLOHBmLVFsTjdkNWVuX3VxS0diNnRaMWMtcWJocXUyTzh2ekdDcHZ5U2Vwc2xpN3ZlTzNWa0Y?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-11-30T15:15:24+00:00",
    "tag": null
@@ -1338,6 +1590,20 @@
    "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-anleger-kaufen-ki-aktien-zurueck-anthropic-legt-zu/100273765.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-11-30T14:33:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "2fd2d23a80dfcafb",
+   "k": "nrw",
+   "titel": "Bundeswehr: NRW gibt 21 Militärstandorte für zivile Nutzung frei - STERN.de",
+   "t": "Nordrhein-Westfalen gibt 21 Militärstandorte für die zivile Nutzung frei.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa0VNalRSbHFYcEx3OE9MMG5vV0ZYZWI4VWg2SktfMklCTmVMdjV3a1NIc1lVYWtBMHpyY1VaRXFiLUpNTW5EdlNUSG5NZzZabk1VOW04Ulh2RFNMNFRXellfZTdLMGVvU0N3VktCcUxDcnF6ZVJDVVlNWTVLa2NBSTFqV3R5dHkza3lJcERIdTB2Umpkd1NnS2dKZXVDTV9nUnIyNVFLMm1DdDRIc0o5ak9TRHRHcWFoRE5GVXRZa013cWJjOFhmX1FkT1Z0WU1oT2duOU9TOW1uaGM?oc=5",
+   "quelle": "STERN.de",
+   "zeit": "2026-11-30T14:33:34+00:00",
    "tag": null
   },
   {
@@ -2097,6 +2363,34 @@
    "tag": null
   },
   {
+   "id": "fc1f630c9400cd86",
+   "k": "trading",
+   "titel": "Heidelberg Materials Aktie News: Heidelberg Materials gewinnt am Montagmittag an Fahrt - Finanzen.net",
+   "t": "Die Heidelberg-Materials-Aktie legt am Montagmittag zu. Einen konkreten Auslöser nennt die Meldung nicht.",
+   "e": "",
+   "tk": "HEI",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSF84UUlDQXZrdEpTMXFwWU5xN3h3c3VfVDg0ZXFNT2FtYTlsZWMteHNaeWlRY0FMRHRwZHp5eER0c01JSzhnQjVFMW1iNWt6QlJnZTVtWDNxcWJoRDQ3cTJiTkdWMTRTQ1hFUGlxYTRDSUZZN3hYa21OX1l3QnM4M19MMEd6bUs2T3ZNcWNQMU9IbFlIZGdOeWdOb1cyd18teWpN?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-11-30T13:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "fc08e77e97df7453",
+   "k": "finanzen",
+   "titel": "Federal Reserve: Policy divisions cloud December decision - Rabobank - tmgm.com",
+   "t": "Laut einer Einschätzung der Rabobank überschatten interne Meinungsunterschiede innerhalb der Fed die anstehende Zinsentscheidung im Dezember.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQkNHUHlodHJKSExZd2Myb3F4VzltTW9RZnEwejRtU0dlaXdFdEVGZFppVGhqVG9vcjlJNjk3TXkwZjlvTEFjdk8xS1JnVXFxMERBUEtOTXZPN1JDZ3JFQzRUdU9hTTBoaU5DYzN6d25PdmpXUUlEaDBVWmp5ZUdjZVBfMDE0cEloX3ZSdDhJNTZHdTlNR0lOanZOVkx3NHVNQ09fQ1Z0WG9YNXdDZThjRV9XNV9kMkVZVS1RbVZvSkFWZ1VMU2dZclRpQQ?oc=5",
+   "quelle": "tmgm.com",
+   "zeit": "2026-11-30T13:28:12+00:00",
+   "tag": null
+  },
+  {
    "id": "645a5002546ba8ac",
    "k": "finanzen",
    "titel": "Dollar Index Rises 0.3% as Investors Price Possible December Fed Hike - www.tokenpost.com",
@@ -2346,6 +2640,20 @@
    "link": "https://www.faz.net/aktuell/politik/ausland/drogenkrieg-duterte-plaediert-in-den-haag-auf-nicht-schuldig-201729962.html",
    "quelle": "FAZ",
    "zeit": "2026-11-30T13:20:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "fe1128a600ea5a8d",
+   "k": "deutschland",
+   "titel": "Hannover: Brand in Studierendenwohnheim – Schaden in Millionenhöhe",
+   "t": "In einem Studierendenwohnheim in Hannover ist ein Brand ausgebrochen. Der Schaden beläuft sich auf eine Million Euro.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.tagesschau.de/video/video-1692518.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-11-30T13:20:04+00:00",
    "tag": null
   },
   {
@@ -2601,6 +2909,20 @@
    "tag": null
   },
   {
+   "id": "58d283850538fb0c",
+   "k": "finanzen",
+   "titel": "S&P 500 futures edge up as AI shares rebound while traders price a Fed rate increase - PrimeXBT",
+   "t": "S&P-500-Futures legen leicht zu, nachdem KI-Werte sich erholt haben. Händler preisen zugleich eine Zinserhöhung der Fed ein.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU3gtQ1NtZDRKcHVDck4zR0YxT01DMmxiMTMxYlc3Z2JSdmE2QU9LZmNKcE84cVA0SzVmOXVLWDJXRHAwaTY1ZVF3TXpmdWpvOXR4R2VfNXhQZ3BQYVphWUZzeUMtVHphMXMtb1ZSMXR6d3NVbi1VVWtfWmZrYWVkbE5oSk1EU1QxY1RFZlIwd3l4Y3NWWV9iamVnLWk5YXA0MFhhR2xlZzR3WU0?oc=5",
+   "quelle": "PrimeXBT",
+   "zeit": "2026-11-30T13:02:19+00:00",
+   "tag": null
+  },
+  {
    "id": "20e7b5c1482f1a98",
    "k": "nrw",
    "titel": "Autounfall am Ende der A46: Autobahnabfahrt Hemer gesperrt - IKZ-Online",
@@ -2766,6 +3088,20 @@
    "link": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html",
    "quelle": "Tagesschau",
    "zeit": "2026-11-30T12:49:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "7a4c572d336b99b3",
+   "k": "deutschland",
+   "titel": "Software-Update verursachte wohl Störung im Online-Banking - FinanzBusiness",
+   "t": "Eine Störung im Online-Banking geht nach Angaben aus der Meldung wahrscheinlich auf ein Software-Update zurück.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xNjZVNVJmSHBBQ3NHMFEzZ2JaME1ud0hUWmctQVhsZ1VHakxNQlJoX3FTakFueEstTjY1clJwa3BvMTF6ZGpkRjg3d0NRdGJBQUpHWFVwVHZlRGFhdVowanowY1ByR0xEX1k0NHhtSlBqdw?oc=5",
+   "quelle": "FinanzBusiness",
+   "zeit": "2026-11-30T12:49:21+00:00",
    "tag": null
   },
   {
@@ -5399,342 +5735,6 @@
    "quelle": "n-tv.de",
    "zeit": "2026-11-30T09:53:21+00:00",
    "tag": null
-  },
-  {
-   "id": "40008771656bee49",
-   "k": "deutschland",
-   "titel": "Migration: Warum wandern immer mehr Deutsche nach Polen aus?",
-   "t": "Polen zieht derzeit so viele Deutsche an wie seit Langem nicht mehr. Ein Bericht geht den Gründen nach und fragt, was Deutschland von Polen lernen kann.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://www.handelsblatt.com/politik/international/migration-welche-wirtschaftlichen-vorteile-viele-deutsche-nach-polen-ziehen/100249315.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T09:53:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "f5017a21c85d3a93",
-   "k": "deutschland",
-   "titel": "„Enttäuschung ist riesig“ – Unternehmen stellen Bundesregierung desaströses Zeugnis aus",
-   "t": "Laut einer Umfrage unter Unternehmen hat sich die wirtschaftliche Attraktivität des Standorts unter der Bundesregierung aus Sicht knapp der Hälfte verschlechtert. Genannt werden Bürokratie, Standort und Kosten.",
-   "e": "Die Umfrage zeigt, wie stark die Wirtschaft die Standortpolitik der Merz-Regierung kritisch sieht.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.welt.de/wirtschaft/article6b0d3e4a39eb86163fa23036/kritik-an-koalition-enttaeuschung-ist-riesig-unternehmen-stellen-bundesregierung-desastroeses-zeugnis-aus.html",
-   "quelle": "Welt",
-   "zeit": "2026-11-30T09:51:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "9010dddd228f1c7a",
-   "k": "trading",
-   "titel": "Cooper-Aktie legt vorbörslich 5,5 Prozent zu – Kontaktlinsen-Spezialist vor den Zahlen unter den S&P 500 Gewinnern - AktienCheck.de",
-   "t": "Die Cooper-Aktie steigt vorbörslich um 5,5 Prozent vor den Quartalszahlen des Kontaktlinsen-Spezialisten. Das Papier gehört zu den S&P-500-Gewinnern.",
-   "e": "",
-   "tk": "COO",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOW1MUjRSMVBLTnkxZGxqQ1F5OTJfelhUS3cwSWRBTFFHX0JsY1BKNTU1NGc5VkdOQnhzOTlxcTRsblhURFhGQTF1bHZnQUhOWXgxOTVjMGJjRHl3alZyWkl1X1AxNWVPOU1HM3dVZjZ1MFBCNzVYVjM0c0dQV2lpdE9qbjA4UjlJNFAwMHk2Zjg5NE9w?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-11-30T09:51:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "9a48a7d94826dd04",
-   "k": "deutschland",
-   "titel": "Deep Read: Wie die Unis sinkenden Studienzahlen mit Auslandsstudierenden trotzen",
-   "t": "Hochschulen gleichen sinkende Studierendenzahlen durch Studierende aus dem Ausland aus. Der Steuerzahler finanziert diese Plätze, der wirtschaftliche Nutzen ist umstritten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://www.handelsblatt.com/politik/deutschland/deutschland-warum-unis-sich-mit-internationalen-studenten-ins-abseits-fuehren/100272092.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T09:51:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "48bbec01f973bd08",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Großeinsatz der Polizei in Düsseldorf - tagesschau.de",
-   "t": "Die Polizei ist in Düsseldorf mit einem Großeinsatz im Einsatz.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPT2xQc2dLSUZ4LU5XQWZ2TUlWSHNTMnJja1hjcWZDWmRqM2V6TS00WU9ENzVKeVQySnVoSnBYLUJBMzdfenlNeE9UeVZxYWE4dm9XTE1xaFI1R0dnS2xyaUxYYTJkTklhVmt6SWc0MXlsM3o1el9fYXFqYlltdWY5VkxfeWJ5VWpkbTUyM3lRRmVoSW5aMF9xdTBKWWRlWlFmU0tST1UtR0ktSGZWX29IcDF0aVdkcWJqZEVtQTIxQjBTd3RRNldtS0g4MmJ5VThldTQ1OVFzcUtnZV9NYXh0Ug?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-11-30T09:50:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c30fb224f42ac477",
-   "k": "finanzen",
-   "titel": "RWE-Chef Krebber warnt vor möglichen Preissteigerungen",
-   "t": "RWE-Chef Markus Krebber warnt vor steigenden Gaspreisen, falls ein besonders kalter Winter kommt oder Lieferungen unterbrochen werden. Die deutschen Gasspeicher liegen derzeit unter den Vorgaben der Bundesregierung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.welt.de/politik/video6b0d391f7855beb71c5343a1/gasspeicher-rwe-chef-krebber-warnt-vor-moeglichen-preissteigerungen.html",
-   "quelle": "Welt",
-   "zeit": "2026-11-30T09:49:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "751d787cb5577693",
-   "k": "welt",
-   "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
-   "t": "Nordkoreas Machthaber Kim reist zu einem offiziellen Staatsbesuch nach China und trifft dort erneut Staatschef Xi.",
-   "e": "Der Besuch ist nach Angaben der Berichterstattung ein Zeichen besonderer Wertschätzung zwischen beiden Staaten.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-11-30T09:47:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "de2f007f118fd63a",
-   "k": "deutschland",
-   "titel": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl",
-   "t": "SPD, Linke und Grüne wollen am 8. Dezember gegen die mögliche Wahl eines AfD-Ministerpräsidenten in Sachsen-Anhalt protestieren.",
-   "e": "Bei der Wahl könnte erstmals ein AfD-Politiker Ministerpräsident eines Bundeslandes werden.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-11-30T09:45:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "30c7254e377be1e8",
-   "k": "nrw",
-   "titel": "POL-E: Essen: Pkw überschlägt sich nach Verkehrsunfall in Rüttenscheid - Presseportal",
-   "t": "In Essen-Rüttenscheid hat sich nach einem Verkehrsunfall ein Pkw überschlagen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54VlhmWk1YNFpkSk4yOXF2WGwxQXBjWnFUYmxxM1pvbTNJMTNHclV4OWdnNUJWTWV1YzJqbGtqNlp6MmxhdUNTMHlCWmxCQ1BrLVh3ZHhiT204UjlmeFdmTEtzZjg?oc=5",
-   "quelle": "Presseportal",
-   "zeit": "2026-11-30T09:45:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ac4b6cd14a4f7c48",
-   "k": "deutschland",
-   "titel": "Natalie Pawlik: „Es geht um persönliche Interessen von Männern“",
-   "t": "Staatsministerin Natalie Pawlik spricht im Interview über ihren schnellen Wiedereinstieg nach der Geburt ihres Kindes und den Personalstreit in ihrem Ressort.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/natalie-pawlik-der-streit-um-mansoori-und-schwenke-schadet-der-spd-accg-201720338.html",
-   "quelle": "FAZ",
-   "zeit": "2026-11-30T09:43:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "a191661cf3d96118",
-   "k": "trading",
-   "titel": "Nokia Aktie +3,4%: KI-Gewinner mit den Kursschwankungen eines Chipwerts? - AktienCheck.de",
-   "t": "Die Nokia-Aktie legt um 3,4 Prozent zu. Anleger vergleichen die Schwankungen des Papiers mit denen eines Chipwerts.",
-   "e": "",
-   "tk": "NOK",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaHRBSmVhUEtJWi1rcVdCTUNsMmNsa3ZPVHFkYWdieTUtaWpDcjdHYTA4bm1ZQXp3WjZSOTFILTFHMjUzUDlmb2VLc1pXVkZiQUVUVXFhMm5FazBuM0RtQnVJSDBhNVA1QmdUNndOeTVlYU1uSWJmVDJEcU05RG5NeTduYU5ZX0RiU05mWVg0cU8zRGU3RDB1b2NzZw?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-11-30T09:42:42+00:00",
-   "tag": null
-  },
-  {
-   "id": "d6b3121985b7b670",
-   "k": "deutschland",
-   "titel": "BSW will künftig auch mit AfD zusammenarbeiten – Klaus Ernst verlässt Partei",
-   "t": "Das BSW hat auf einem Parteitag den „Magdeburger Weg“ beschlossen, der gemeinsame Anträge, Abstimmungen und schriftliche Vereinbarungen auch mit der AfD vorsieht. Klaus Ernst verlässt die Partei.",
-   "e": "Die Entscheidung verändert die Zusammenarbeit im Bundestag und in den Landesparlamenten und betrifft damit die Mehrheitsverhältnisse.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "link": "https://www.welt.de/politik/video6b0d400a741a4ef94784d816/magdeburger-weg-bsw-will-kuenftig-auch-mit-afd-zusammenarbeiten-klaus-ernst-verlaesst-partei.html",
-   "quelle": "Welt",
-   "zeit": "2026-11-30T09:41:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "650a03e0bc9da857",
-   "k": "trading",
-   "titel": "Salesforce-Aktie ist Dow Jones Gewinner: Zwei Tage vor den Zahlen im Plus - AktienCheck.de",
-   "t": "Die Salesforce-Aktie gehört zwei Tage vor den Zahlen zu den Gewinnern im Dow Jones.",
-   "e": "",
-   "tk": "CRM",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORTFzZFdMSFdwQUdGOE5WQjNpMEJYY2E1d05iZVAwVlNmQVFfTWlUX0E5U05BZGRuOEFaOFFaTU9HYXZSemdFNFJNWUJwdlZGUTdxM1VpOFNid3hsNWFyc1BBRlR0azRHMzdGaGlPNy1UVE5sZTk3Rmd4NmhVMGVKZjlzaTBOYXl0SWk2M0x5Q3I3UUVFVXRwMTlMSjkzLW1nTXlNYmt3?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-11-30T09:39:10+00:00",
-   "tag": null
-  },
-  {
-   "id": "062f566498407454",
-   "k": "welt",
-   "titel": "Interpol Meets in Hong Kong Despite Pushback Over City’s Pursuit of Dissidents",
-   "t": "Interpol tagt in Hongkong, trotz Kritik an der Verfolgung von Dissidenten durch die Stadt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://www.wsj.com/world/china/interpol-meets-in-hong-kong-despite-pushback-over-citys-pursuit-of-dissidents-3535fe4c?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-11-30T09:39:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "bf830c033db6395b",
-   "k": "welt",
-   "titel": "Myanmar: Schulbus stürzt in Schlucht – mindestens 24 Tote",
-   "t": "In Myanmar ist ein Schulbus in eine Schlucht gestürzt. Mindestens 24 Menschen kamen ums Leben, 14 wurden zum Teil lebensgefährlich verletzt.",
-   "e": "Die Schulgruppe war auf dem Rückweg von einer buddhistischen Zeremonie.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/schulbus-stuerzt-in-myanmar-in-schlucht-mindestens-24-tote-accg-201729760.html",
-   "quelle": "FAZ",
-   "zeit": "2026-11-30T09:37:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "32a03bb7373c4a1b",
-   "k": "nrw",
-   "titel": "Meterhohe Flammen: Kirche in NRW brennt lichterloh - Yahoo Nachrichten",
-   "t": "Eine Kirche in Nordrhein-Westfalen brennt lichterloh, meterhohe Flammen schlagen auf.",
-   "e": "Ein Großbrand mit Gefahr für Umgebung und Einsatzkräfte ist nach der Meldung zu erwarten.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMUVvT08tcmpKYjB4SnJ4OXhYelBjb1gwYUZlU2VTa0xCTnhRQWVmZ0ZpQzFpOVY2WS1zakl2Sl92djVmOTBTQ2N3SUI1cFlqYXRrRW9wbHk4UFlFVkhZeUpqX2JEWXRjWF9IYXF4Znc2eEh0dmxDS1dOTHd4dmdRLXE0aDlCRmlvbnAw?oc=5",
-   "quelle": "Yahoo Nachrichten",
-   "zeit": "2026-11-30T09:36:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "13667effecfc90fd",
-   "k": "nrw",
-   "titel": "Statistik: Mehr Menschen in NRW sind pflegebedürftig - STERN.de",
-   "t": "Laut Statistik ist die Zahl der pflegebedürftigen Menschen in Nordrhein-Westfalen gestiegen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZWRyTWRxdS1HNWlSQmt2NkQ3dDg3V0dvb2JTeVUtUHhWSUsyazY2M2Y2RzAzUnBlSXJ2NW5KWEp6U1RVRUVLM1lHazJDRnhnLWxGVjBFX0thSXhZTjRFR3FxcnJOVUgwanpWQWMtekcwak5DV2lGeXhxVUNuUTFZUXgzS1FxZnNXNUNJTGU4bWtHdHRnSUlwczd3SnVKTVcteVNpOUFPeXFrYzMxSUYtSXRaS1llRkQybmE0elhya2dlSkJ6Mm9RcjlB?oc=5",
-   "quelle": "STERN.de",
-   "zeit": "2026-11-30T09:33:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "0f58cfd8377db705",
-   "k": "welt",
-   "titel": "Justiz: Ex-Präsident Duterte bekräftigt Unschuld",
-   "t": "Der frühere philippinische Präsident Duterte bekräftigt vor Gericht seine Unschuld. Ihm wird der Prozess wegen der Todesschwadronen gemacht, die im Drogenkrieg Tausende Dealer und Süchtige getötet haben sollen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.handelsblatt.com/politik/international/justiz-ex-praesident-duterte-bekraeftigt-unschuld/100273700.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T09:32:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "35a7da76e6cc2113",
-   "k": "trading",
-   "titel": "LayerZero developing hash-based prover to add second post-quantum path",
-   "t": "LayerZero entwickelt einen hashbasierten Prover als zweiten Weg zu post-quantensicheren Beweisen für das Zero-Netzwerk.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
-   "quelle": "The Block",
-   "zeit": "2026-11-30T09:28:48+00:00",
-   "tag": null
-  },
-  {
-   "id": "a7a03da6e5e35545",
-   "k": "welt",
-   "titel": "„Was Spanien braucht, ist Reparatur und Wiederaufbau“",
-   "t": "Bei historisch hoher Wahlbeteiligung hat Spanien eine der letzten linken Regierungen der EU abgewählt; die Volkspartei unter Feijóo steht vor einer Regierungsbildung.",
-   "e": "Der Machtwechsel in einer großen EU-Volkswirtschaft verschiebt das politische Gewicht in Europa Richtung national-konservativer Kräfte.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.welt.de/politik/ausland/plus6b0c9464741a4ef94784cff4/wahlsieg-fuer-rechtsbuendnis-was-spanien-braucht-ist-reparatur-und-wiederaufbau.html",
-   "quelle": "Welt",
-   "zeit": "2026-11-30T09:26:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "d84fa9adc6648e61",
-   "k": "finanzen",
-   "titel": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-   "t": "Brent und WTI sind am Montag leicht gestiegen, steuern aber auf einen Monatsverlust von rund 20 Prozent im November zu. Es wäre der erste Monatsrückgang seit Juni, nach vier Monaten mit Gewinnen; auslöser sind Differenzen beim OPEC+-Treffen.",
-   "e": "Uneinigkeit innerhalb der OPEC+ wirkt direkt auf die Ölpreise und damit auf Inflations- und Energiekosten.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-   "quelle": "CNBC",
-   "zeit": "2026-11-30T09:24:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "062af0221ae1aa48",
-   "k": "trading",
-   "titel": "Deals: SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
-   "t": "SpaceX und Tesla nähern sich laut Bericht einer Fusion, die als größte Transaktion aller Zeiten gelten würde und noch vor Jahresende kommen könnte.",
-   "e": "Eine Fusion innerhalb von Musks Konzernen wäre für Tesla-Aktionäre ein zentrales Ereignis, ist aber bislang nur ein Verhandlungsstand.",
-   "tk": "TSLA",
-   "p": false,
-   "s": 7,
-   "link": "https://www.faz.net/aktuell/wall-street-journal/spacex-and-tesla-are-discussing-an-all-stock-merger-201729787.html",
-   "quelle": "FAZ",
-   "zeit": "2026-11-30T09:22:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "157b7f9f0788e282",
-   "k": "trading",
-   "titel": "Rheinmetall-Aktie: Das Rating von UBS AG sorgt für Gesprächsstoff - Finanzen.net",
-   "t": "Eine Einschätzung der UBS zur Rheinmetall-Aktie sorgt für Diskussionen am Markt.",
-   "e": "",
-   "tk": "RHM",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSm5MbnpkTTlLejVUaHdHbFpUazlmeHdnaW9oOTlLaGhpZnliUWdJT280M1Q3dDUxNDFqY3F6aFAxTXk0cEJZVmxFUXVIdE4zUThlMzRxVmVGbXdodV9YN1QtT3BjRnJCckRQdkktZFJ6a0lmLV9femVxZnllNnZIWm8yNTFLemRadmhfMkdrRVRWQjN0d3hMaE94eWpsc3ZXUFUtenRPbmY?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T09:22:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "cfbc2bc3a2f2d2b2",
-   "k": "trading",
-   "titel": "Henkel: Klares Plus beim Kursziel der Aktie - 4investors.de",
-   "t": "Beim Kursziel der Henkel-Aktie gibt es ein deutliches Plus.",
-   "e": "",
-   "tk": "HEN3",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kcmRZdm9RWmVtUm9IeldCXzhlLXZ4WC13ZExqMlNlTXM0cnNTZGRpaEVmZTR5dnpMd2RjV3JOUkFuaXo3Y0YwNzg1M1REOGJPX2hPdmtWRmRodEhzQlNfb2xtWTQtd1JfUHF5WVhMMVpiSUJaQmNnd0hnbnM?oc=5",
-   "quelle": "4investors.de",
-   "zeit": "2026-11-30T09:22:23+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5747,7 +5747,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 16
+    "n": 15
    },
    {
     "name": "Tagesschau Ausland",
@@ -5772,7 +5772,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 30
+    "n": 32
    },
    {
     "name": "FAZ Finanzen",
@@ -5782,7 +5782,7 @@
    {
     "name": "NZZ",
     "ok": true,
-    "n": 16
+    "n": 15
    },
    {
     "name": "Handelsblatt",
@@ -5822,17 +5822,17 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "New York Post Politik",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "CoinDesk",
     "ok": true,
-    "n": 16
+    "n": 15
    },
    {
     "name": "Cointelegraph",
@@ -5842,7 +5842,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 9
+    "n": 10
    },
    {
     "name": "The Block",
@@ -5878,9 +5878,8 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
@@ -5890,7 +5889,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 5
+    "n": 4
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -5905,7 +5904,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 14
+    "n": 18
    },
    {
     "name": "Google News NRW",
@@ -5914,15 +5913,13 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 19
    },
    {
     "name": "Google News Fed",
