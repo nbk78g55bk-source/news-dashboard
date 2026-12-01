@@ -1,45 +1,45 @@
 {
- "aktualisiert": "2026-12-01T16:46:02.121665+00:00",
+ "aktualisiert": "2026-12-01T17:01:25.736466+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
    "wert": "129,97 €",
-   "delta": 0.9867933814081908
+   "delta": 0.9906783853853129
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,64 €",
-   "delta": 1.266999445744399
+   "wert": "45,67 €",
+   "delta": 1.338004835600759
   },
   {
    "name": "Deka S&P 500",
-   "wert": "141,25 €",
-   "delta": 0.680709821104708
+   "wert": "141,75 €",
+   "delta": 1.0406656332084818
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "178,32 €",
-   "delta": 1.2951640540915577
+   "wert": "179,12 €",
+   "delta": 1.7496062436568094
   },
   {
    "name": "Deka DAX",
-   "wert": "223,30 €",
-   "delta": 0.6535920020700026
+   "wert": "223,35 €",
+   "delta": 0.6761297521824083
   },
   {
    "name": "Bitcoin",
-   "wert": "60.718 $",
-   "delta": 3.4279328988658415
+   "wert": "60.737 $",
+   "delta": 3.121319988502374
   },
   {
    "name": "Ethereum",
    "wert": "1.687 $",
-   "delta": 3.458006178846637
+   "delta": 3.2295466976563976
   },
   {
    "name": "Gold",
-   "wert": "3.630 $",
-   "delta": -0.9875074566518593
+   "wert": "3.633 $",
+   "delta": -0.9056699325086903
   },
   {
    "name": "EZB Zins",
@@ -56,22 +56,22 @@
   {
    "name": "S&P 500",
    "wert": "7.396",
-   "delta": 0.7028171174232378
+   "delta": 0.7044509419521061
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.406",
-   "delta": 1.2594047699801658
+   "wert": "27.398",
+   "delta": 1.2287346491069773
   },
   {
    "name": "DAX",
-   "wert": "25.578",
-   "delta": 0.8044962930645161
+   "wert": "25.559",
+   "delta": 0.7295761386599153
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "19,91",
-   "delta": -9.33515104707886
+   "wert": "19,96",
+   "delta": -9.107464334489901
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.718 $",
-   "delta": 3.4279328988658415
+   "wert": "60.737 $",
+   "delta": 3.121319988502374
   },
   {
    "name": "Ethereum",
    "wert": "1.687 $",
-   "delta": 3.458006178846637
+   "delta": 3.2295466976563976
   },
   {
    "name": "Solana",
    "wert": "73 $",
-   "delta": 3.932963013165905
+   "delta": 3.3984418488677814
   },
   {
    "name": "Rohöl WTI",
-   "wert": "86,95 $",
-   "delta": 5.521842706146196
+   "wert": "86,66 $",
+   "delta": 5.169900965090601
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,104 @@
   ]
  },
  "items": [
+  {
+   "id": "e08627a06a0c5c9f",
+   "k": "trading",
+   "titel": "Konflikt beendet: Lufthansa und Flugbegleiter schließen Frieden",
+   "t": "Lufthansa und die Flugbegleiter-Gewerkschaft UFO haben eine Einigung erzielt. Sie soll mehrere Jahre gelten und sieht 2,5 Prozent mehr Gehalt sowie eine Bonusoption vor.",
+   "e": "",
+   "tk": "LHA",
+   "p": false,
+   "s": 5,
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/lufthansa-einigt-sich-mit-ufo-tarifvertrag-fuer-20-000-flugbegleiter-201733506.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-01T16:54:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "8f20bbdae2394c76",
+   "k": "finanzen",
+   "titel": "Managerhaftpflicht: Markus Braun will mehr Geld von Managerversicherung",
+   "t": "Der frühere Wirecard-Chef Markus Braun streitet weiter mit Versicherern über die Übernahme seiner Anwaltskosten und geht nun in die letzte Instanz.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.faz.net/aktuell/wirtschaft/do-streit-von-markus-braun-ex-chef-von-wirecard-erreicht-den-bgh-201733578.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-01T16:53:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "e6d769cf49c653a5",
+   "k": "welt",
+   "titel": "Sorgen um Verschlüsselung: Wie lange sind unsere Daten noch sicher?",
+   "t": "Der RSA-Standard, lange als Goldstandard der sicheren Kommunikation geltend, gilt durch KI und Quantencomputer als gefährdet. Ein erfolgreiches Knacken ist bisher nicht belegt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/sorge-um-rsa-wie-lange-sind-unsere-daten-noch-sicher-201733512.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-01T16:52:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "44b8edaf04ec1a2f",
+   "k": "trading",
+   "titel": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+   "t": "SpaceX und CoreWeave nutzen laut CNBC strukturierte Finanzierungen über Zweckgesellschaften und chipgesicherte Kredite. Damit weiten sich die KI-Finanzierungen über klassische Unternehmensanleihen hinaus aus.",
+   "e": "",
+   "tk": "CRWV",
+   "p": false,
+   "s": 4,
+   "link": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-01T16:51:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "b9dfbbf03e2add72",
+   "k": "welt",
+   "titel": "Schisma: Vatikan bestätigt die Exkommunikation der Piusbruderschaft",
+   "t": "Der Vatikan bestätigt die Exkommunikation der Piusbruderschaft nach der illegitimen Weihe von vier Bischöfen in diesem Jahr. Damit gelten alle Priester der Gemeinschaft als offiziell exkommuniziert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.faz.net/aktuell/politik/ausland/vatikan-bestaetigt-die-exkommunikation-der-piusbruderschaft-201735289.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-01T16:50:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "f94669306c423e95",
+   "k": "trading",
+   "titel": "Verpackungskonzern: Gerresheimer ernennt neuen Vorstandsvorsitzenden",
+   "t": "Der Verpackungshersteller Gerresheimer aus Düsseldorf bekommt zum Jahreswechsel einen neuen Vorstandsvorsitzenden. Der Posten war seit August unbesetzt, die Aktie legte deutlich zu.",
+   "e": "",
+   "tk": "GXI",
+   "p": false,
+   "s": 5,
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/verpackungskonzern-gerresheimer-ernennt-neuen-vorstandsvorsitzenden/100274229.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T16:47:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "71233c6b6736e7e1",
+   "k": "trading",
+   "titel": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
+   "t": "World Liberty Financial tilgt laut The Block seine restlichen Dolomite-Kreditschulden von 7,43 Millionen USD1. Der WLFI-Token erholte sich daraufhin um 33 Prozent.",
+   "e": "Die Entschuldung ist der klare Auslöser des Kursanstiegs, das Unternehmen plant keine künftige Nutzung von WLFI als Sicherheit.",
+   "tk": "WLFI",
+   "p": false,
+   "s": 7,
+   "link": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
+   "quelle": "The Block",
+   "zeit": "2026-12-01T16:45:47+00:00",
+   "tag": null
+  },
   {
    "id": "e5530ea4c2183c76",
    "k": "finanzen",
@@ -190,6 +288,20 @@
    "link": "https://www.welt.de/politik/ausland/plus6afc0579bfa018bfcc989c93/ukrainischer-kommandeur-mi-auf-cl-abc-russland-wird-die-art-seines-vorgehens-aendern.html",
    "quelle": "Welt",
    "zeit": "2026-12-01T16:38:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "54bcf4534b283b83",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Prozess um Mordversuch mit Auto: Freispruch für Ex-Verlobten - n-tv.de",
+   "t": "Im Prozess um einen Mordversuch mit einem Auto wurde der frühere Verlobte freigesprochen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWU5JcGpLMmlOd3NIdTBqRW9EbHBHNk1lVFZjVWU2a2NEM0RoZEhEZkZXU0Y1aGhMbEhKRUQ1ZkRTenFTYnV1Ymo2WGlNTkNhZk9pYnlVMXQzV1JQbE5YTU5JZlNMTmVzcmxpdFc1WDdGd1FjVjE2SGtaekFfa0liSUJ1bHNKUkFwa3JneGtxQThSUnR0TGhhRVhaTE5Eby1HVHRROGlYUW5lS0RfUlRfcmptZUVyZVprendJOHB5dmNnZ29aS3c?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-01T16:34:22+00:00",
    "tag": null
   },
   {
@@ -358,6 +470,20 @@
    "link": "https://www.foxnews.com/politics/trumps-immigration-crackdown-puts-us-brink-historic-population-reversal-study",
    "quelle": "Fox News Politik",
    "zeit": "2026-12-01T16:18:33+00:00",
+   "tag": null
+  },
+  {
+   "id": "8eeec5495acecd70",
+   "k": "finanzen",
+   "titel": "Euro gibt Gewinne wieder ab, da starke US-Wirtschaftsdaten die Erwartungen auf Zinserhöhungen der Fed verstärken - TradingView",
+   "t": "Der Euro gibt seine Gewinne wieder ab, nachdem starke US-Wirtschaftsdaten die Erwartungen auf Zinserhöhungen der Fed verstärkt haben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBralNfOGRRdjZUU2lSZ2phcGFqRFQyRmdiUXFxOTJzY0ZVZXBuXzVHZzRKcWgydTdlQjR3bzNaTjRRR2xtUlNFOUZUcnhOQjc1YzNIMTFLdUxyekJFUkN2N3NpOVk4R2JF?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-01T16:18:02+00:00",
    "tag": null
   },
   {
@@ -1705,6 +1831,20 @@
    "tag": null
   },
   {
+   "id": "0e6548d06566b291",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Erntehelfer bestreitet Tötungsabsicht - tagesschau.de",
+   "t": "Ein Erntehelfer bestreitet vor Gericht, die Tötung eines Menschen beabsichtigt zu haben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ3U2MUFVdXN6RjNOZVRMUVprd1Nxd3JOOUQ1WHpvY2VCUzlKNkVrSzZQM1RCc0FKbnBDR3E0NEVndVNzTEthWThTSEdjdGpnNk1NYmlvVXBERlNlLWp1N1pmakF4QlQ0dDhiXzFWeFJ1OC1FbW9SNkFtZkJianNGMDdDREpmVFVTWlh6bXZob3hTNWx1QlBOdkphSWUxWmRZeTFIWDFqczBsU3d5ZEFzX0hsSDZPNHRDU3FfWVczU3VGd2JFbGlnUG1jRWdCYUF2LWlWVmFRWGtEdVZ3SlZJVQ?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-01T15:09:00+00:00",
+   "tag": null
+  },
+  {
    "id": "f2c4d72d66122742",
    "k": "deutschland",
    "titel": "„Das zeigt, wo wir uns gerade befinden“ – Polizei ermittelt wegen Morddrohungen gegen BSW-Politiker",
@@ -2583,6 +2723,20 @@
    "s": 6,
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWUJGcGJyd3BGTzlzbTVrZGF2bkdQdzVkUzcxZ0JtSUladExfd2J3dGhfSjJrMWI1TjU4U25JVEoxeHBIX0tQaEQ1QkM0UVZxdzNKa2dCWmdBRnBBcUNOd2RpV1FtZXhHaUNNcEpGNmtpZFAxMzQ0azBiQTFYMU9nN2lDanJvc1h0dG9TY1RuWm1OQWc5U0FkT05qaWYxMDh1V2pjRDZBSDhnbjQ?oc=5",
    "quelle": "Merkur",
+   "zeit": "2026-12-01T14:05:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "d73202c697ae0164",
+   "k": "usa",
+   "titel": "Nur Tage nach Xi-Gipfel: Trump-Regierung warnt US-Firmen plötzlich vor Geschäften in China - 24rhein",
+   "t": "Die Trump-Regierung warnt US-Firmen wenige Tage nach dem Xi-Gipfel plötzlich vor Geschäften in China.",
+   "e": "Die Warnung steht im Widerspruch zu den Gesprächen auf dem Gipfel und betrifft die Handelsbeziehungen zwischen den USA und China.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTdkcWVYZ2ZUelNnUXlTMkloYVNydmJRbDJ4NnIwZnpnRkZJX0pybXpRNGcwblJZX2RERU90b0VaVFBUUU4wYW94azI5RFJvX2IwbWhHdGJjX2lyeFJrZXBJQzBseWZiR3hoeGYtUDg5SHJYNmJtQkRZUFFWX2JJU1ljT1dRa25BMlRBbG1HMDlIWEdlcFdic1U5MUU1N194TFgxSEI1dV9RbWdq?oc=5",
+   "quelle": "24rhein",
    "zeit": "2026-12-01T14:05:00+00:00",
    "tag": null
   },
@@ -4589,6 +4743,20 @@
    "tag": null
   },
   {
+   "id": "fca53feb544883fd",
+   "k": "trading",
+   "titel": "Wall St futures climb amid report Trump mulling Nvidia stake By Investing.com - Investing.com South Africa",
+   "t": "US-Index-Futures steigen laut Investing.com nach einem Bericht, wonach Präsident Trump eine Beteiligung an Nvidia erwägt.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcml2T3lyMmhEX05aZEtPR1J1bTNLak5icjUybGlEdTVwcnNEbExwa1hDeHlZMURSOElELWphQlJTTFNxWkNEM1Ewd0lrVWFqOEFlQzJKMG42bEVwVnNFeVVDVmxqT3ZTMWoyZDJ1S0hCMEIzNDdtU0JJVF9DZjNERDYxelVqd1NSRGlIZVRMWTRsOFRPWDIwWHk1Sl9kRWlQTms0eFpnU0xOTm4xbnFVNGRGSHdNTE9RSU9IYXk3Y3JmTjdTSG1B?oc=5",
+   "quelle": "Investing.com South Africa",
+   "zeit": "2026-12-01T11:59:32+00:00",
+   "tag": null
+  },
+  {
    "id": "0a0d1a5bca1b1d9c",
    "k": "trading",
    "titel": "Wall St futures climb amid report Trump mulling Nvidia stake By Investing.com - Investing.com Australia",
@@ -5567,174 +5735,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-01T11:07:09+00:00",
    "tag": null
-  },
-  {
-   "id": "72a48a3233a9d3ae",
-   "k": "deutschland",
-   "titel": "Ärzte sollen Firmen künftig Auskunft über ihre Patienten geben. Die Ärzteschaft ist schockiert",
-   "t": "Das Parlament will Missbrauch bei Arztzeugnissen unterbinden und dafür das Arztgeheimnis lockern, sodass Ärzte Firmen Auskunft über Patienten geben müssten. Die Ärzteschaft reagiert mit scharfer Kritik.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.nzz.ch/schweiz/aerzte-sollen-firmen-kuenftig-auskunft-ueber-ihre-patienten-geben-die-aerzteschaft-ist-schockiert-ld.10078530",
-   "quelle": "NZZ",
-   "zeit": "2026-12-01T11:06:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "0c63f682b04a4060",
-   "k": "welt",
-   "titel": "Ausreiseverbote, Beschlagnahmungen, Geldstrafen: Washington warnt US-Firmen vor einer «signifikanten Verschlechterung» des Geschäftsklimas in China",
-   "t": "Washington warnt US-Unternehmen vor einer signifikanten Verschlechterung des Geschäftsklimas in China. Peking schränkt laut Bericht mit neuen Dekreten die Spielräume ausländischer Firmen ein.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.nzz.ch/wirtschaft/ausreiseverbote-beschlagnahmungen-geldstrafen-washington-warnt-us-firmen-vor-einer-signifikanten-verschlechterung-des-geschaeftsklimas-in-china-ld.10079401",
-   "quelle": "NZZ",
-   "zeit": "2026-12-01T11:05:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "6a5614e8977afcec",
-   "k": "finanzen",
-   "titel": "Christine Lagarde soll WEF-Chefin werden - St. Galler Tagblatt",
-   "t": "Die EZB-Präsidentin Christine Lagarde soll künftig das World Economic Forum leiten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTFNYM2R5LTlYMkxnQUlJN2xiMTZoVGdiVU1CVV9KY2U4dTFvTjBMVGVQZmJvTllWblVVRk9fNWFmZjVjeS1rWGFHZHdsOC1xVUZoNEpjdTNWQnJuV1JmUDRxY3JjYkYwNC1qRU1lRUJRSVNXYzZMa1JEekJ1dUVLWFdUTXBlV1d0d2xydE9fNA?oc=5",
-   "quelle": "St. Galler Tagblatt",
-   "zeit": "2026-12-01T11:05:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "0c53549ca85926e2",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Kabelklau? Züge und Internet im Ruhrgebiet fallen aus - n-tv.de",
-   "t": "Im Ruhrgebiet fallen Zugverkehr und Internet aus. Vermutet wird Kabeldiebstahl.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY01KZ2k0d1VwblZRUUg1QWNRQTVHNzFqdFZLRFNYcW4wOGtHQVJtb21BVjRNaFFISlYyOEZ4ZkpWcmYxQ1NxRWl1VGFnc3E4S2JGQldBeHlwTTY4a1RnNHRKRm40RWdyRHphd0t4OTRMQ2dhUVlxbmRpYlRBZlk4djBHMXpUOFBQTjVYaS1VekVTRXdzam9nUEFvbXowLWhBNHY3S2NtcUVQY3hnMGpsVm05aEZza0dpWVJBbg?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-01T11:04:44+00:00",
-   "tag": null
-  },
-  {
-   "id": "3439a1106b8575d8",
-   "k": "welt",
-   "titel": "Reisen: Deutsche dürfen bis Ende 2028 weiter ohne Visum nach China reisen",
-   "t": "China verlängert die visafreie Einreise für Deutsche bis Ende 2028, um den Tourismus anzukurbeln.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.handelsblatt.com/politik/international/reisen-deutsche-duerfen-bis-ende-2028-weiter-ohne-visum-nach-china-reisen/100274090.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T11:04:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "f628824ad6593884",
-   "k": "deutschland",
-   "titel": "Mittlerweile große Mehrheit der Deutschen für bundesweites Böllerverbot",
-   "t": "Laut einer Umfrage sprechen sich 69 Prozent der Deutschen für ein bundesweites Böllerverbot aus. Kurz vor der Innenministerkonferenz in Hamburg steigt der Druck auf die Politik.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.welt.de/regionales/hamburg/article6b0ea4b0741a4ef947855fe1/innenminister-beraten-mittlerweile-grosse-mehrheit-der-deutschen-fuer-bundesweites-boellerverbot.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-01T11:04:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "23e4f09d67ec7169",
-   "k": "trading",
-   "titel": "Nvidia-Chips: Nvidia-Chips gegen Milliarden – Dokumente werfen Fragen zu Exportkontrollen auf",
-   "t": "Dokumente zeigen, dass Megaspeed KI-Hardware im Wert von 13,3 Milliarden Dollar verbucht hat, obwohl der Export nach China beschränkt ist. Wohin die Chips tatsächlich gelangten, bleibt offen.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 5,
-   "link": "https://www.handelsblatt.com/technik/ki/nvidia-chips-nvidia-affaere-dokumente-werfen-fragen-zu-exportkontrollen-auf/100274095.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T11:03:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "7b4945a6978332ba",
-   "k": "trading",
-   "titel": "NIO-Aktie überrascht mit starken Quartalszahlen: Analysten hatten weniger vom NYSE-Konzern erwartet - Finanzen.net",
-   "t": "NIO hat Quartalszahlen vorgelegt, die über den Erwartungen der Analysten lagen.",
-   "e": "Die Zahlen lagen laut Meldung über den Analystenerwartungen, Details zur Abweichung fehlen.",
-   "tk": "NIO",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSVN4ZGZ0UTJDYzE3dXpFZUZfMXdHZVV4NFFLdk1RN0kwd0h4MkZJMW9kNVZ6X05BYWs0bTU0OU90dHotUUFvdE4yNW9sNW9zUHRYM1k2Mi1aMnpQZEU3OXZ4aWFQSmRhYWxmaEt3bV9YZUtrSUJDS2RYUTBHZko0Nm01bUFULTJFdUctdWxHUGlwOHJQYmJWc1FLN3dwNjVoME9SbEZiOTJZdk9rN25NQmh5aHUzZmxpWGQzSS14UTdIUE8wVjF4Qmo1OURaNVZja0xQQVJvbEdTV1kxWXZGRWV4YlJhbzV5?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-01T11:03:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "f6de3156243ddb07",
-   "k": "finanzen",
-   "titel": "Konjunktur: Inflationsrate in der Eurozone sinkt im November auf 3,7 Prozent - Manager Magazin",
-   "t": "Die Inflationsrate im Euroraum sinkt im November auf 3,7 Prozent.",
-   "e": "Der Rückgang der Teuerung ist für die Zinspolitik der EZB relevant.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYS1QRGFUOGc0QjZEamIwaC02eXExX2UxeWk4Z25fZG1kRnBKbkdfYUl0S1dfYmxHUXRpLU1yTU5UWGRCSXdSemVad2lwc1l2bmRGV2RZSTg4Y0daYUQ2dU16Vlptdlp6NFBfQUg4YXplWHNNMlNfNmJQcWF3dHlENWs4QzV6ME1Cak1idGxLVTFXX1dLRTdoSzVvYTYwUkZZay1oaUZSaGFhS2QxdzJ6aHlGVlNRTzVVa3lKU3p6UFB3U0NCQmdnQjJLWXBlcE5MTkc4UUxFMzRZQXZIMkNPZjFFZG1KbWRkOFlyNWpKaDNYQQ?oc=5",
-   "quelle": "Manager Magazin",
-   "zeit": "2026-12-01T11:03:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d7c1724359a1fce3",
-   "k": "finanzen",
-   "titel": "Ahead of the non-farm payrolls report and the Federal Reserve's decision, dollar bulls have pulled back: options traders no longer believe the rally is sustainable. - Moomoo",
-   "t": "Vor den US-Arbeitsmarktdaten und der Zinsentscheidung der Fed haben Dollar-Optimisten nachgelassen. Optionshändler glauben nicht mehr an eine nachhaltige Erholung des Dollars.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYmpZakxCWjBwRVMtUDgxd09vdkIxNkhOREZQVGk3ekdFYklwd1I2TndVbnh0M0V1NW9kdmQ0TTdhRThlRWhfaWRvQXc4NkpHdkFVMDZpWnBuMjhyVlR6UVRGV2dnWnVvYzFMTGVfTHQyMURLZHBlZHROc3hObU56alpwYjNjRHJVeU1Za2djNFNyQmZ6OUc1VXJRZE1WZw?oc=5",
-   "quelle": "Moomoo",
-   "zeit": "2026-12-01T11:02:42+00:00",
-   "tag": null
-  },
-  {
-   "id": "d8cc86d2b5aa77f6",
-   "k": "deutschland",
-   "titel": "Milliardärssteuer, Arbeitszeit, „Recht zum Widerstand“ – Das steht in den 111 Thesen der SPD",
-   "t": "Die SPD stellt ihren Mitgliedern 111 Thesen vor, unter anderem zu einer Milliardärssteuer und zur Arbeitszeit. Manche Vorschläge widersprechen sich.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.welt.de/politik/deutschland/plus6b0e87b9741a4ef947854d7b/spd-grundsatzprogramm-milliardaerssteuer-arbeitszeit-recht-zum-widerstand-das-steht-in-den-111-thesen-der-spd.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-01T11:01:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "80d7e42d68638756",
-   "k": "usa",
-   "titel": "Congress turns up heat as Huang heads to the Hill with questions swirling over Trump's Nvidia assurances",
-   "t": "Jensen Huang, CEO von Nvidia, wird diese Woche vor Kongressausschüssen befragt. Hintergrund sind mutmaßliche Chipumleitungen nach China und Verbindungen zu chinesischen Geheimdiensten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.foxnews.com/politics/congress-turns-up-heat-huang-heads-hill-questions-swirling-over-trumps-nvidia-assurances",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-01T11:00:24+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5747,7 +5747,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "Tagesschau Ausland",
@@ -5767,12 +5767,12 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 28
+    "n": 30
    },
    {
     "name": "FAZ",
     "ok": true,
-    "n": 37
+    "n": 36
    },
    {
     "name": "FAZ Finanzen",
@@ -5863,7 +5863,7 @@
    {
     "name": "CNBC Investing",
     "ok": true,
-    "n": 3
+    "n": 4
    },
    {
     "name": "MarketWatch Market Pulse",
@@ -5878,8 +5878,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -5889,7 +5890,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 24
+    "n": 19
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -5903,8 +5904,9 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 30
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
