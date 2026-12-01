@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01T03:45:55.544191+00:00",
+ "aktualisiert": "2026-12-01T04:01:10.710381+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.464 $",
-   "delta": 0.1623509930835245
+   "wert": "60.449 $",
+   "delta": 0.06867891103980958
   },
   {
    "name": "Ethereum",
-   "wert": "1.703 $",
-   "delta": 1.9975773648158734
+   "wert": "1.704 $",
+   "delta": 1.7805689272243728
   },
   {
    "name": "Gold",
-   "wert": "3.644 $",
-   "delta": -0.5892315058217745
+   "wert": "3.655 $",
+   "delta": -0.29461641890635715
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.464 $",
-   "delta": 0.1623509930835245
+   "wert": "60.449 $",
+   "delta": 0.06867891103980958
   },
   {
    "name": "Ethereum",
-   "wert": "1.703 $",
-   "delta": 1.9975773648158734
+   "wert": "1.704 $",
+   "delta": 1.7805689272243728
   },
   {
    "name": "Solana",
    "wert": "74 $",
-   "delta": 2.634866573240901
+   "delta": 2.517452787457691
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,71 $",
-   "delta": 1.5898039440080058
+   "wert": "83,76 $",
+   "delta": 1.650483554534854
   },
   {
    "name": "EUR/USD",
@@ -5888,13 +5888,15 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 7
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
@@ -5908,8 +5910,9 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -5919,12 +5922,13 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 23
+    "n": 20
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
