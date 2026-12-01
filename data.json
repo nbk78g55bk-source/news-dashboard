@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-01T14:02:07.186221+00:00",
+ "aktualisiert": "2026-12-01T14:16:21.841380+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "129,18 €",
-   "delta": 0.3690777490451991
+   "wert": "129,21 €",
+   "delta": 0.3923877729079539
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,40 €",
-   "delta": 0.730021184955798
+   "wert": "45,41 €",
+   "delta": 0.7499914508529049
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.606 $",
-   "delta": 2.6089762783552213
+   "wert": "60.405 $",
+   "delta": 2.487252048689494
   },
   {
    "name": "Ethereum",
-   "wert": "1.702 $",
-   "delta": 3.9299830371581344
+   "wert": "1.696 $",
+   "delta": 4.009399783017827
   },
   {
    "name": "Gold",
-   "wert": "3.676 $",
-   "delta": 0.28915791998158635
+   "wert": "3.665 $",
+   "delta": -0.030008424176786175
   },
   {
    "name": "EZB Zins",
@@ -65,38 +65,38 @@
   },
   {
    "name": "DAX",
-   "wert": "25.506",
-   "delta": 0.5234570394826665
+   "wert": "25.522",
+   "delta": 0.5850563037300915
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,96",
-   "delta": -4.553730082710839
+   "wert": "20,99",
+   "delta": -4.417118055157476
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,01 %",
+   "wert": "5,00 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "60.606 $",
-   "delta": 2.6089762783552213
+   "wert": "60.405 $",
+   "delta": 2.487252048689494
   },
   {
    "name": "Ethereum",
-   "wert": "1.702 $",
-   "delta": 3.9299830371581344
+   "wert": "1.696 $",
+   "delta": 4.009399783017827
   },
   {
    "name": "Solana",
    "wert": "73 $",
-   "delta": 3.717158199271748
+   "delta": 3.521565951657989
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,89 $",
-   "delta": 3.021842752441062
+   "wert": "85,63 $",
+   "delta": 3.9199009882380453
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,118 @@
  },
  "items": [
   {
+   "id": "a3950b5a36f7429c",
+   "k": "trading",
+   "titel": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+   "t": "Jensen Huang äußert sich vor seiner nichtöffentlichen Aussage vor Ausschüssen des US-Repräsentantenhauses zu Alice Huang und dem Spionage-Vorwurf.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 5,
+   "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-01T14:11:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "ee3c716fda4af558",
+   "k": "welt",
+   "titel": "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
+   "t": "Kim Jong Un hat in Peking Xi Jinping getroffen, bei seinem ersten Staatsbesuch in China.",
+   "e": "Es ist der erste Besuch eines nordkoreanischen Machthabers in China seit Kim Il Sungs Reise 1982.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "link": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-01T14:10:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "c46d7a54a351a4e8",
+   "k": "usa",
+   "titel": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+   "t": "Ein Betrüger wurde in Las Vegas zu zwölf Jahren Haft verurteilt, nachdem er mit einem angeblichen KI-Krypto-Mining-Modell rund 24 Millionen Dollar eingesammelt hatte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+   "quelle": "CoinDesk",
+   "zeit": "2026-12-01T14:05:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "ab5d535978c27270",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Kabelklau? Züge und Internet im Ruhrgebiet ausgefallen - n-tv.de",
+   "t": "Im Ruhrgebiet sind Zugverkehr und Internet ausgefallen, als Ursache wird ein möglicher Kabeldiebstahl geprüft.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdEJXLW0tRXpTM3NuQUNod3N1RHc2RlhhZTNjUnd5ZFR2aHJEQkFuNFBnTVB0aTdKSEFjUlc0SElrRTFhR2VOTmhLeEkta1hVUTlMNmpGNmw0T1BLX0duMnFjWi1jV21NVDdQMTNOekNFbkdtaldaTEtKellEcVhzckt6WEpjMmtvYTJtZkRzckk2V0dyMVlmM0xOZGNNc0N1TzNmcmFaZUhiTlQ1UE5EaUkwVTdvQ0ZZQXVtUl93?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-01T14:05:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "54023064d3f33b1e",
+   "k": "trading",
+   "titel": "Rubrik: Die Aussicht auf weniger Umsatz belastet die Aktie - Onvista",
+   "t": "Die Aktie von Rubrik gerät unter Druck, nachdem das Unternehmen einen geringeren Umsatz in Aussicht gestellt hat.",
+   "e": "",
+   "tk": "RBRK",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMnpydnZXSHItR0FaQnR4Z1ZFeWRmanRKNHlPSDRYNjB6dGU5X3VCMkVKZlVMb2J4VW0xWVZsanl4VEZXWlhTSTNWYVVkUmtrUjgyelVLcktnOGxlUU9YMm1NandWSWRMNm5Ia1I0RGs1T01KVzFfUXhfb29VTm5zaHZiT2R4V2lxbHBWSlBpdlc0Mkt3QUUwMTlWU3U5WUVGTGZkTQ?oc=5",
+   "quelle": "Onvista",
+   "zeit": "2026-12-01T14:05:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "d547245ec3a6b90b",
+   "k": "deutschland",
+   "titel": "„Einschüchterungsversuche und regelrecht Morddrohungen gegen Abgeordnete des BSW“",
+   "t": "BSW-Fraktionschef Thomas Schulze beschreibt die Lage vor der Ministerpräsidentenwahl in Sachsen-Anhalt als angespannt. Die Sicherheitsbehörden sind eingeschaltet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.welt.de/politik/deutschland/video6b0ecdb7886684c1f15f0472/ministerpraesidentenwahl-in-sachsen-anhalt-bsw-fraktionschef-thomas-schulze-berichtet-von-bedrohungen-gegen-abgeordnete-und-ihre-familien.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-01T14:02:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "1aaa6d325be8aa04",
+   "k": "deutschland",
+   "titel": "Verstoß gegen EU-Grundwerte: Rassismusvorwürfe: AfD-Bündnis droht Förderstopp durch EU",
+   "t": "Rassistische Äußerungen von Mitgliedern bringen die europäische Parteienfamilie der AfD unter Druck. Eine EU-Behörde muss über den Status entscheiden, ein AfD-Vertreter hat Überprüfungen zugesagt.",
+   "e": "Mögliche Förderstopps betreffen die Finanzierung einer europäischen Parteienfamilie und prüfen, ob sie gegen EU-Grundwerte verstößt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.handelsblatt.com/politik/international/verstoss-gegen-eu-grundwerte-rassismusvorwuerfe-afd-buendnis-droht-foerderstopp-durch-eu/100273941.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T14:02:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "f0091c8d38404dd5",
+   "k": "usa",
+   "titel": "Gavin Newsom faces growing takedown blitz before he's even entered the 2028 race",
+   "t": "Ein GOP-Berater startet eine Kampagne mit Oppositionsrecherche gegen den demokratischen Gouverneur Kalifornien Gavin Newsom vor einer möglichen Präsidentschaftskandidatur 2028.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.foxnews.com/politics/gavin-newsom-faces-growing-takedown-blitz-before-hes-even-entered-2028-race",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-01T14:00:40+00:00",
+   "tag": null
+  },
+  {
    "id": "84a8b5b84a50d985",
    "k": "trading",
    "titel": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research",
@@ -148,6 +260,48 @@
    "link": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
    "quelle": "The Block",
    "zeit": "2026-12-01T14:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "26b9fce2a48a67da",
+   "k": "nrw",
+   "titel": "Natursprinter für Schulklassen in Iserlohn: Kreistag entscheidet über das Aus - IKZ-Online",
+   "t": "Der Kreistag des Märkischen Kreises entscheidet über das Aus des Natursprinters für Schulklassen in Iserlohn.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOalh2NlR3Z2FKZWR1eVByOGVkU0V5blFrcEVjM3M1WUU4NFkzXzZmNUhDTXFMVWtwMHRINWVveGNfMzZ0TU9tTGRQVllTYTJUWjVEaE5QUkx3UENkZ0dpR1FnQXJRdnU5ZnFfNG5CVHN2NEx5RnJDUVVnZll1VVE2M3BwSUh0ODkzMTRXazZsNldDeEVvZ3RqR0w0LXYzdjNJSWllMDZmZTZURnFHY19tVzlVbjh4UDZPSmtYSDI5T21raWlvX2tyTUZCTHJtS2RjcTJCVFNsMmo2eUU?oc=5",
+   "quelle": "IKZ-Online",
+   "zeit": "2026-12-01T14:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "347a6f9f0e232ad4",
+   "k": "nrw",
+   "titel": "Zahlungsverzug in NRW steigt auf 7,3 Tage - WIR | Wirtschaft Regional",
+   "t": "Der durchschnittliche Zahlungsverzug in Nordrhein-Westfalen ist auf 7,3 Tage gestiegen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdmNESGg2RkFIRlIwc0JOcE92NGNPVUpGbGNYT3JjcWlaWThTU2JHbGhYelpERHRZVmJkbUhoV0dxUU43T1NWVUdVNVl5bU96M0R3YVRiU3dTekpKamZIM2w0bm9KS2hWZERIOXhmT0RUQXluMzFxbFNsWFhlMGUxLVU0Mzc1M2owNjhsNmlB?oc=5",
+   "quelle": "WIR | Wirtschaft Regional",
+   "zeit": "2026-12-01T14:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "dbdf58eabd9b1088",
+   "k": "trading",
+   "titel": "Vaxcyte readies VAX-31 Phase 3 as 4 serotypes miss infant benchmark - MLQ.ai",
+   "t": "Vaxcyte bereitet die Phase-3-Studie für VAX-31 vor, nachdem vier Serotypen im Vorlauf den Benchmark für Säuglinge verfehlten.",
+   "e": "",
+   "tk": "VAX",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2xtZ0RkSWtDSGd2UU5EYjVvclluRUJCWWtnTGo3Ym02azY2Ym1SZ3ZlS0FFWnlCdExYSWpJUmIzQjJxOEdwRWYzS1p3cS01WTlESS03c05XVmprOExRV3dLMjRiMUxOV3hLWFRhRnRQN2ZsX3g0N0daYWpUUm1id2Y3bUxhbHlfODd5eklTeWRoUQ?oc=5",
+   "quelle": "MLQ.ai",
+   "zeit": "2026-12-01T13:57:43+00:00",
    "tag": null
   },
   {
@@ -179,6 +333,20 @@
    "tag": null
   },
   {
+   "id": "bbcc9608517c9cfd",
+   "k": "deutschland",
+   "titel": "NS-Raubkunst: Durchwachsene Bilanz für neue Schiedsgerichte",
+   "t": "Ein Jahr nach dem Start der neuen Schiedsgerichtsbarkeit für NS-Raubgut laufen erste Verfahren. Offen bleibt, ob das System Erben von NS-Verfolgten zu mehr Gerechtigkeit verhilft.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.tagesschau.de/kultur/ein-jahr-schiedsgericht-ns-raubkunst-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-01T13:55:30+00:00",
+   "tag": null
+  },
+  {
    "id": "bbea0ab40c8207b9",
    "k": "deutschland",
    "titel": "F.A.Z. exklusiv: Wie die FDP wieder in die Offensive kommen will",
@@ -204,6 +372,20 @@
    "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "quelle": "Cointelegraph",
    "zeit": "2026-12-01T13:53:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "c51a242d407ba809",
+   "k": "deutschland",
+   "titel": "Koalition: Wo es hakt – und was Schwarz-Rot 2026 noch erreichen will",
+   "t": "Zahlreiche Gesetze mit Digitalbezug stecken vor dem Jahresende noch im Bundestag fest. Die Koalition hat einen Zwischenstand vorgelegt und Kabinettsvorhaben bis Weihnachten benannt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.handelsblatt.com/technik/medizin/background-digitalisierung-und-ki/koalition-wo-es-hakt-und-was-schwarz-rot-2026-noch-erreichen-will/100274134.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T13:52:56+00:00",
    "tag": null
   },
   {
@@ -316,6 +498,20 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd2tFNzJUS3VZQV9INXBNYmFmNzhodzhyZzUwYmlxcGFTRW5vMFZEU0xhZmxFeDIxUF9oUnptTnZEX09vRnRyVEpadksxXzl5Z2RSc3RiTXhpUUdsanQ5dTJuaURvNlVGNjdycGlrbzk0SGJDWjVQbkM5YXRtM0pjMTM1bjVXdkNOR0NqRVZ6SlFMNmY4TGFMVk1OT19sSnViUXlrQ0F1ZFNTTkhOQTlR?oc=5",
    "quelle": "tmgm.com",
    "zeit": "2026-12-01T13:44:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "9c144362157d94f0",
+   "k": "trading",
+   "titel": "Today's Market Movers: Nvidia, Bloom Energy, Rubrik: What Is Driving Tuesday's Premarket Moves? - Blockonomi",
+   "t": "Im vorbörslichen Handel bewegen sich Nvidia, Bloom Energy und Rubrik, Auslöser sind Unternehmensmeldungen und Marktstimmung.",
+   "e": "",
+   "tk": "NVDA,BE,RBRK",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY1JqWWFUN1c5NDR5dG9oRTFjZG91WHZlTWcwdndYZlV3aDVVLWdNd2Rma29ueGZhU09GU0hGN19HSTJGemRkUmhjUElsa0NYQU1JczFoU1IxaFpOalFOQVRkLTRhbGVrSVlwbTIyVmczMDVUejZacmthSWVjZW5qbExXX3Z5RGhZb2JRRFhBT0VicnBVbUJKak5aSTJubWZMX2tqeXI0MGx1T3c1Ny1sQy1R?oc=5",
+   "quelle": "Blockonomi",
+   "zeit": "2026-12-01T13:43:01+00:00",
    "tag": null
   },
   {
@@ -445,6 +641,20 @@
    "tag": null
   },
   {
+   "id": "8895c27c0446d240",
+   "k": "trading",
+   "titel": "MicroStrategy-Aktie legt trotz MSCI-Ausstieg um 10% zu: Das steckt dahinter - Yahoo Finanzen Deutschland",
+   "t": "Die MicroStrategy-Aktie legte nach dem Ausschluss aus dem MSCI-Index um rund 10 Prozent zu.",
+   "e": "Ein Indexausschluss führt in der Regel zu passiven Verkäufen, die Kursreaktion fiel hier gegenteilig aus.",
+   "tk": "MSTR",
+   "p": true,
+   "s": 8,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNFg3MWY4aFR5SDF1dmNTWVNpNGlIR0U1ZTQ4R1ROc0pFdzFMbkU1Z3gwam9mQ0N4bjZlN0RnbDdlbGl0TWNHZlJ6YmViS01NcllQZDBoRnkzcnNWX2YxRzlGRWo3QWpzOGo3YnhZM2tPSFloaURZRWdCS3hBM2NxTTlTVlo4QlFrN1l0YU4tQ2ZYbHhlcFE?oc=5",
+   "quelle": "Yahoo Finanzen Deutschland",
+   "zeit": "2026-12-01T13:29:44+00:00",
+   "tag": null
+  },
+  {
    "id": "e32586463e244b7a",
    "k": "deutschland",
    "titel": "Jan-Peter Bartels, ARD Berlin, zur Einigung der Koalition in der Rentenreform",
@@ -484,6 +694,20 @@
    "link": "https://www.welt.de/vermischtes/kriminalitaet/article6b0ec39adc1375407706a86f/frankfurt-schlaege-ins-gesicht-verfolgung-unschuldiger-staatsanwalt-klagt-acht-polizisten-an.html",
    "quelle": "Welt",
    "zeit": "2026-12-01T13:26:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "7e51c1c98acdb37b",
+   "k": "finanzen",
+   "titel": "U.S. Stock Rebound Faces Treasury Yield and Fed Policy Tests - www.tokenpost.com",
+   "t": "Der Erholung an der US-Börse stehen Entwicklungen bei den Renditen der Staatsanleihen und der Fed-Politik gegenüber.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKS0V5M29HOGJkd3FlbFFIOEI0WEdUajU1UGFkSjBmMVRYT08tZDE0d0RhOVhiWkFVSENZYVdld1phYXRzQnNkWGlxbkZIR3NSZ1RjZllEMVgyQQ?oc=5",
+   "quelle": "www.tokenpost.com",
+   "zeit": "2026-12-01T13:26:13+00:00",
    "tag": null
   },
   {
@@ -5511,230 +5735,6 @@
    "quelle": "tagesschau.de",
    "zeit": "2026-12-01T07:31:26+00:00",
    "tag": null
-  },
-  {
-   "id": "93e00c5da004685c",
-   "k": "trading",
-   "titel": "Talanx-Aktie: JPMorgan erhöht Ziel auf 150 Euro – Kurs auf Jahreshoch - Investing.com Deutsch",
-   "t": "JPMorgan hat das Kursziel für die Talanx-Aktie auf 150 Euro angehoben, die Aktie nähert sich ihrem Jahreshoch.",
-   "e": "",
-   "tk": "TLX",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY1FqWUxlQ3VYYTNjOU9yVHNvS1MxOEhqWjFfNDk2bTRJQVg4Vm4xX3RkT01LUk81c1gtZmNpVm1EOGRDcnBCTnVldWJkU2piN2xySGVpckFyX2tQYVpIb2c5Z25OajRDZ3B2ZXAxTlRLNHo3N3dLV19wSFFnUUpzLVhhNTdlX05tbnl0RWVpRTdRbS1RWndobmNpQ2tkZGd3eHhqTXEzY0ZBWWNYR2RNRDlib0VVZFlPNjByMy1waw?oc=5",
-   "quelle": "Investing.com Deutsch",
-   "zeit": "2026-12-01T07:31:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "61062b6c32bcead2",
-   "k": "welt",
-   "titel": "Abstimmung zu neuen Euro-Scheinen: Fast zehn Millionen Menschen stimmen ab – Bayern-Designs weiter im Rennen - Augsburger Allgemeine",
-   "t": "Knapp zehn Millionen Menschen haben sich an der Abstimmung über die Gestaltung der neuen Euro-Scheine beteiligt. Entwürfe aus Bayern sind weiter im Rennen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUURzQnpPVG1wYXVrWXVSenpaX3VoSDBsUFZrQmF2WmtESDVtY1hibTJQLWE3eGJRWllfb3BCbklQY2l2cVQ0Vk41UkFqQlJKbDNERzVncG1wcHlwQm1nQThsU0FINnJuNWlzVHp1XzVTbVVCa2VpdmdIYmFxWG9QejJEbmVkcWEyemJsQnU2UTRFWEN6NGZkbVlORDZKczZTOVJEbVRaWGY1YUdCYTh1LXA4aHU2cWpRNk4xOFI4QU5KVjhtYmNGc2Mwd1NxR3c5dDhDdF9IUzZETnRvX3c?oc=5",
-   "quelle": "Augsburger Allgemeine",
-   "zeit": "2026-12-01T07:29:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "418b60d7c9f629e8",
-   "k": "trading",
-   "titel": "Salesforce-Aktie vor den Zahlen: Analysten rechnen mit 11,46 Mrd. Dollar - Investing.com Deutsch",
-   "t": "Vor den Quartalszahlen erwarten Analysten bei Salesforce einen Umsatz von rund 11,46 Mrd. Dollar.",
-   "e": "",
-   "tk": "CRM",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUU5GZktOTF90REptbXRjbHU1Y01uWldFOFVIZ2RLeERJQjZ1UDRjbmI5UElWODIyZ2E3N1hPRjA1QzZhSE1ObnhHWUpRVFFkRVZ5VS11WGFnRDZISnJySXVMbklKcUJkYzFDTmxKMWhRTV9OdHZRa0p4d1JJdl92WUM4bmxQOEZuTFdnenlYUnJIcW5uWEVCandkcGZDRHBrN0dtYjE0TlhHTG9sMG1YSlBhUVZRdl9CN0xZTGxqVmZOZw?oc=5",
-   "quelle": "Investing.com Deutsch",
-   "zeit": "2026-12-01T07:27:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "2c7d2f169441ca82",
-   "k": "deutschland",
-   "titel": "„Die SPD ist wieder auf Kurs Richtung DDR“",
-   "t": "SPD-Generalsekretär Tim Klüssendorf will 111 Thesen für ein neues Grundsatzprogramm vorstellen. Die Debatte über den Kurs der Partei läuft.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.welt.de/mediathek/talk/meine-welt-meine-meinung/video6b0e6e9a39eb86163fa272fa/111-thesen-die-spd-ist-wieder-auf-kurs-richtung-ddr.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-01T07:25:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "59b855d671b0bf59",
-   "k": "trading",
-   "titel": "Software: Nach Absturz an der Börse: Teamviewer baut den Vorstand um",
-   "t": "Teamviewer baut nach dem Kursabsturz an der Börse den Vorstand um. Oliver Steil übernimmt die Verantwortung für den Vertrieb.",
-   "e": "",
-   "tk": "TMV",
-   "p": false,
-   "s": 5,
-   "link": "https://www.handelsblatt.com/technik/it-internet/software-nach-absturz-an-der-boerse-teamviewer-baut-den-vorstand-um/100273915.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T07:25:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "fe61cbf51d2cfb15",
-   "k": "trading",
-   "titel": "Stocks are bouncing after a recent rout. Some investors already see a Santa rally ahead. - Business Insider",
-   "t": "Nach einem jüngsten Ausverkauf erholen sich die Aktienmärkte. Einige Anleger rechnen mit einer Weihnachtsrally.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWpJY2pXWUVPVW9KY1kxb0J2NTcyQnVnU1pwb2VRX0RQMG5QOE1XaC01eU5KNjNCMUNqRzd4V0FidXY3VEc2LVcxenNDWWE2b0RrYThUQW50TnJqdXFmdjEyUm5lVGhWcDBzS1lQUnRUTHhLb1laQ3BoMFM4VzhiU2hmeGFyZ0Nhd2Q3NFUtTmZTRURFSVVOY25mZkluU2RUUkoyWEZyeWg?oc=5",
-   "quelle": "Business Insider",
-   "zeit": "2026-12-01T07:23:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5149ad41e6013955",
-   "k": "deutschland",
-   "titel": "Junge Intensivtäter: Wenn Kinder zu Gewalttätern werden",
-   "t": "In Dresden bekämpft die Soko Iuventus Jugendgewalt. Immer häufiger werden Kinder straffällig, Sachsens Justizministerin will eigene Wege erproben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.faz.net/aktuell/politik/inland/soko-iuventus-in-dresden-wenn-kinder-zu-gewalttaetern-werden-accg-201707173.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-01T07:21:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "dbc96b88d8e979c2",
-   "k": "trading",
-   "titel": "XRP Kurs: Ripple gibt 1 Milliarde XRP frei, ETFs holen 6,98 Millionen Dollar – wer nimmt das Angebot bei 0,95 Dollar auf? - AktienCheck.de",
-   "t": "Ripple gibt 1 Milliarde XRP frei, gleichzeitig verzeichnen XRP-ETFs laut Bericht Zuflüsse von 6,98 Millionen Dollar. Der Kurs wird um 0,95 Dollar gehandelt.",
-   "e": "",
-   "tk": "XRP",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYVVFbHc1b3h6bFExN1h5bm9kLW5Gc2xyenJIeUNBaGRRZDdRbW9Xa1dBbFhZTWtsSEozVmMxblJURTBEZloxTUNLa2hGQ3REZURKV1R0YndITUl5TmJ6dV9FdW9oalN6RENBNEgzMXo0YWV1NlpfOVV3dUZrSm9fR0FjQi02VnFKbkh6cDJ2YWY5U3FCdEZRYzQ3SHJFWDNJUjhlMC1YSVlmQzZE?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-01T07:20:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "a7cb58854d3bb606",
-   "k": "welt",
-   "titel": "Klimaschutz: EU weitet CO2-Abgabe ab 2028 auf 417 weitere Importgüter aus",
-   "t": "Die EU will die CO2-Abgabe ab 2028 auf 417 weitere Importgüter ausweiten. Die formelle Zustimmung steht noch aus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.handelsblatt.com/politik/international/co2-grenzausgleich-eu-weitet-abgabe-ab-2028-auf-417-weitere-importgueter-aus/100273995.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T07:19:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "9c2319e7246b0e36",
-   "k": "welt",
-   "titel": "Staatsbesuch: Nordkoreas Machthaber Kim in Peking eingetroffen",
-   "t": "Nordkoreas Machthaber Kim Jong Un ist zu einem Staatsbesuch in Peking eingetroffen. Es ist sein erster offizieller Staatsbesuch in China.",
-   "e": "Bei den Gesprächen dürfte auch das Verhältnis zu den USA eine Rolle spielen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.handelsblatt.com/politik/international/staatsbesuch-nordkoreas-machthaber-kim-in-peking-eingetroffen/100273928.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T07:17:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "32253e8273d31d96",
-   "k": "finanzen",
-   "titel": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations - WSJ",
-   "t": "US-Staatsanleiherenditen steigen, unterstützt durch Optimismus an der Wall Street und Erwartungen an Fed-Zinserhöhungen.",
-   "e": "Steigende Renditen am langen Ende verteuern Finanzierungen und können Aktienkurse belasten.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
-   "quelle": "WSJ",
-   "zeit": "2026-12-01T07:17:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "29da9fa9daf50462",
-   "k": "trading",
-   "titel": "Ethereum Kurs: 26 Prozent Minus im November - CryptoTicker.io",
-   "t": "Ethereum hat im November rund 26 Prozent an Wert verloren.",
-   "e": "",
-   "tk": "ETH",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HVldmYW1Cd3JvOHIyN1pTYy05QmdKWHBCQ1ZiekQxS2d2YzRmVVpiWENxcXFZN3hrWUFyVkdjZWZtbjVzOWNWY1ZPdGRod0RtOXdBNGsxaUotRDJGVV9PSWZnRTNxdVM3RC16Y2p2aVJhMzlKN05R?oc=5",
-   "quelle": "CryptoTicker.io",
-   "zeit": "2026-12-01T07:16:45+00:00",
-   "tag": null
-  },
-  {
-   "id": "3a35ecbdf2da80c8",
-   "k": "deutschland",
-   "titel": "„Man kann nur den Kopf schütteln, wie unzureichend die Innenminister vorbereitet sind“, warnen Grüne",
-   "t": "Die Grünen kritisieren vor der Innenministerkonferenz die Vorbereitung der Innenminister auf eine mögliche AfD-Regierungsübernahme. Sie befürchten einen Datenabfluss nach Russland und fordern Schutzmaßnahmen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.welt.de/politik/deutschland/article6b0e6a2139eb86163fa2606b/warnung-vor-afd-regierung-man-kann-nur-den-kopf-schuetteln-wie-unzureichend-die-innenminister-vorbereitet-sind-warnen-gruene.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-01T07:11:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "1333d88340672155",
-   "k": "trading",
-   "titel": "Mehr als die Hälfte aller Bitcoin im Minus – kommt jetzt die Wende? - BTC-ECHO",
-   "t": "Mehr als die Hälfte aller Bitcoin liegt derzeit im Minus. Ob sich die Lage dreht, ist offen.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOGVQN2NfWTZnazl6MEEyY196aF81bWVoOGRQN2U2YkxpTktQOHlTeDBEVm9BNlVPYUUwWDVKLXpCVXJKNFdWOXNpYWlYUWtrRHpJWXBaQUR5RlJZWEEwRmNSaHlqWVo1YWFZYTk1TlZkMzVTalU0V29NR2VFU0xVOU05RGlqcy1OMjJsSDJ5T1NKd3ZU?oc=5",
-   "quelle": "BTC-ECHO",
-   "zeit": "2026-12-01T07:09:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "1ce112a86ca78efb",
-   "k": "trading",
-   "titel": "Infineon Aktie erholt sich: Nach Kurs-Halbierung nun Wende voraus? - 4investors.de",
-   "t": "Die Infineon-Aktie erholt sich nach einem starken Kursverlust. Analysten und Anleger diskutieren, ob eine Trendwende bevorsteht.",
-   "e": "",
-   "tk": "IFX",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBseWw0RWExMFRzLXpaX3c0aWN3cUZJX0o0WkduY2U0STMtaklMaTlQSXJEQ1lKTG9EVkhiZnhyWlVUNnV1QXVWRTZCQ3EtYkhUVzBQeWdVWngxOS1SWS1XQWRxdWJCZXRQbi12VkVhVVh3andod0xqTmkzdWk?oc=5",
-   "quelle": "4investors.de",
-   "zeit": "2026-12-01T07:09:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "ad69155ea0e81d4e",
-   "k": "deutschland",
-   "titel": "Deutschland Liveblog: Berliner SPD-Mitglieder werben mit offenem Brief für Rot-Grün-Rot",
-   "t": "Berliner SPD-Mitglieder werben in einem offenen Brief für ein rot-grün-rotes Bündnis. Außerdem gibt es Berichte zur Rentenrunde im Kanzleramt und zu einem Gegenkandidaten der Grünen gegen den AfD-Politiker Siegmund.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-berliner-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-faz-110093143.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-01T07:08:22+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5747,7 +5747,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Tagesschau Ausland",
@@ -5797,7 +5797,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "CNBC Finance",
@@ -5842,7 +5842,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "The Block",
@@ -5889,7 +5889,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 18
+    "n": 15
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -5904,7 +5904,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 27
+    "n": 29
    },
    {
     "name": "Google News NRW",
@@ -5919,12 +5919,12 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 15
+    "n": 17
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 40
+    "n": 34
    }
   ],
   "markt": [],
