@@ -1,45 +1,35 @@
 {
- "aktualisiert": "2026-12-01T09:31:09.689329+00:00",
+ "aktualisiert": "2026-12-01T09:46:07.748580+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,93 €",
-   "delta": 1.3561345071885
+   "wert": "128,91 €",
+   "delta": 0.15928753428040565
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,28 €",
-   "delta": 4.106221662201204
+   "wert": "45,27 €",
+   "delta": 0.4393428702313962
   },
   {
    "name": "Deka S&P 500",
    "wert": "140,37 €",
-   "delta": 1.3685265852467987
+   "delta": 0.04989617019017789
   },
   {
    "name": "Deka Nasdaq-100",
    "wert": "176,32 €",
-   "delta": 2.4163546987691964
+   "delta": 0.15905858017846164
   },
   {
    "name": "Deka DAX",
    "wert": "222,60 €",
-   "delta": 0.134951391868543
-  },
-  {
-   "name": "Bitcoin",
-   "wert": "60.868 $",
-   "delta": 2.7144088987287858
-  },
-  {
-   "name": "Ethereum",
-   "wert": "1.703 $",
-   "delta": 3.0114971875640704
+   "delta": 0.3380635004960997
   },
   {
    "name": "Gold",
-   "wert": "3.680 $",
-   "delta": 0.39009086642480817
+   "wert": "3.683 $",
+   "delta": 0.46920047309655377
   },
   {
    "name": "EZB Zins",
@@ -65,13 +55,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.567",
-   "delta": 0.7634695278171844
+   "wert": "25.550",
+   "delta": 0.6948945311501697
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,23",
-   "delta": -3.3242218347304897
+   "wert": "21,19",
+   "delta": -3.5063712048016504
   },
   {
    "name": "US 10J Rendite",
@@ -79,24 +69,9 @@
    "delta": null
   },
   {
-   "name": "Bitcoin",
-   "wert": "60.868 $",
-   "delta": 2.7144088987287858
-  },
-  {
-   "name": "Ethereum",
-   "wert": "1.703 $",
-   "delta": 3.0114971875640704
-  },
-  {
-   "name": "Solana",
-   "wert": "73 $",
-   "delta": 2.6485899721521853
-  },
-  {
    "name": "Rohöl WTI",
-   "wert": "82,94 $",
-   "delta": 0.6553379418949401
+   "wert": "83,21 $",
+   "delta": 0.9830078387397689
   },
   {
    "name": "EUR/USD",
@@ -137,6 +112,48 @@
  },
  "items": [
   {
+   "id": "49e88a82f0297fe3",
+   "k": "welt",
+   "titel": "Selenskyj macht den USA Vorwürfe – der Ukraine gehen die Patriot-Raketen aus - Merkur",
+   "t": "Selenskyj wirft den USA Vorwürfe vor, während der Ukraine die Patriot-Raketen ausgehen.",
+   "e": "Der Mangel an Patriot-Raketen betrifft die Luftverteidigung der Ukraine direkt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW9kQ2I4VmpydEhKOFU5QXh3a3gwZ0l6OEdNb3lRbjQtTktBUDFPR3NsLVc3UUFpRmZRRXQtZkFEd0RzRldqN0xlMUotWVZMOVdLVGZnWHplYTd6dG1pTzM0RE9Tb3loOVl3eXFJb1RMVjJEMXpBZGI1dnNQX0pSMmp1ckQ1UWhRN0RDVDlNTzZDMFhydzBRakdINFBqLWpYVkZxLTNuREJwd29MNzJROWRkYWVUVzZUODVYQ1pxOA?oc=5",
+   "quelle": "Merkur",
+   "zeit": "2026-12-01T09:40:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "11f3356ea20d640f",
+   "k": "finanzen",
+   "titel": "Autobauer: Lieferzeit 14 bis 21 Monate: Der E-Auto-Boom überfordert deutsche Hersteller",
+   "t": "VW, Mercedes und BMW lassen Kunden bei E-Autos derzeit 14 bis 21 Monate warten. Kunden wechseln zunehmend zur Konkurrenz.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-wie-der-elektro-boom-deutsche-hersteller-ueberfordert/100268727.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T09:33:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "50ff2c209f12dd8e",
+   "k": "welt",
+   "titel": "+++ Iran-Krieg +++: UN wirft Israel Kriegsverbrechen im Libanon vor",
+   "t": "Iran meldet erneut Explosionen an Öltankern. Die UN werfen Israel Kriegsverbrechen im Libanon vor.",
+   "e": "Explosionen an Öltankern können Ölpreis und Schifffahrt in der Region belasten.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-un-wirft-israel-kriegsverbrechen-im-libanon-vor/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T09:30:18+00:00",
+   "tag": null
+  },
+  {
    "id": "2d49d20650685d29",
    "k": "nrw",
    "titel": "Werk Köln: Ford stoppt Fahrzeugbau in Köln",
@@ -151,6 +168,34 @@
    "tag": null
   },
   {
+   "id": "b3b391399214bab5",
+   "k": "trading",
+   "titel": "Bitcoin verpfändet, um Schulden aus Bitcoin-Käufen zu tilgen - wallstreetONLINE",
+   "t": "Ein Unternehmen hat Bitcoin verpfändet, um Schulden aus früheren Bitcoin-Käufen zu tilgen.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT3N0enBWNjBzSkI4VUFDMElDRzYtVUF5dlc1V0JJdVlTWDJQU0NmYlpabDBXektMdFE1WGdNMl9YMnFTXy04T1dZZjNZMkJhMGEtSWV0N05PVUpqX1F6NDF0TkREMU1QaXFpdGdqZGJsbEhIOVV5aDJOYkpRc2YyOEptOXo0ME44aFhUTnJlOHBGQ2dkTDd4SkMxMWpMYWhZZkFIM3JtUHNPTXVLcEl4dENrZEZPdnByT0lEaVgyeThqY1BMNi1SMUp3?oc=5",
+   "quelle": "wallstreetONLINE",
+   "zeit": "2026-12-01T09:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "fd36f7b081f2d274",
+   "k": "trading",
+   "titel": "Ethereums schwächster November seit 2018: Wale kaufen, doch die Historie warnt - BeInCrypto",
+   "t": "Ethereum hat den schwächsten November seit 2018 verzeichnet, während Wale zukaufen.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rU3ZDekltS1JxLTd4NjI5dk9GUjdjNjkwZzJkbmFrZ2RDemdkbERBUFVKYzNucFNEWkFGVHp4ZlBNUWhuODgtMGNtR29Yb1NRRXg3UmphdGJza0xITTFkWnZIcmRTdGJlLW5BN0RrcEVfQmdhMzUzRzRsQmQ0UQ?oc=5",
+   "quelle": "BeInCrypto",
+   "zeit": "2026-12-01T09:29:00+00:00",
+   "tag": null
+  },
+  {
    "id": "b444ea4c3bdbe593",
    "k": "deutschland",
    "titel": "Union und SPD einigen sich auf Energiepaket",
@@ -162,6 +207,48 @@
    "link": "https://www.welt.de/politik/video6b0e8f7739eb86163fa2b29d/oekostrom-foerderung-union-und-spd-einigen-sich-auf-energiepaket.html",
    "quelle": "Welt",
    "zeit": "2026-12-01T09:28:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "e11de8a5e1a46d6c",
+   "k": "finanzen",
+   "titel": "Aktien starten im Dezember fester, Dollar gibt nach, Fed und KI im Fokus - MarketScreener Schweiz",
+   "t": "Die Aktienmärkte starten fester in den Dezember, der Dollar gibt nach. Im Fokus stehen die Fed und Entwicklungen rund um KI.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdUNjY0dSS25la0E0bUtSaDN1Ym9ublIwOXRRblVBNkEzQmFKN3FVdTcwakpRMWRSR05oZm8xY3lLejE0dDFBOFVSM2JzLVYtMmM3TkFvejluRktiM1Q2ekRjOG13Mnd0Ql9mcWttajdILUFJZ0RVYXRVcldrY0NpcXB0YWpUc2tpTUlEQjV4ZGdwMk52c2U1S3hENHFKQmU3MVFMRUhrTWNidGg1REFSbVVyVF9NZmtLN1JQYVdNR0pLTHA3WVBFaUZpcEl2NUVJd3c?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-01T09:26:33+00:00",
+   "tag": null
+  },
+  {
+   "id": "7205eb40e8613bcf",
+   "k": "nrw",
+   "titel": "Iserlohn startet wieder Online-Adventskalender - Radio MK",
+   "t": "In Iserlohn startet wieder der Online-Adventskalender der Stadt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbGxSMUtoSWtHLURoa2lzazRiRmdDQ1dOVUVySzNsaDdHZENWb1UtR1ZRSWhiTlZRRTFMS1RpcG04dUl2a0JRQzgtUVFvZFJubWNMdVVrZ24xY0xhWEltZjJTaTlzSzNsVlJ6RENJTEZZb04yV1FNOXp6ekxtQ3ZqeTZ6azlJMlVPTDczX253?oc=5",
+   "quelle": "Radio MK",
+   "zeit": "2026-12-01T09:26:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "840fc798f940797c",
+   "k": "trading",
+   "titel": "World Liberty Financial: Kurs von Trumps Kryptowährung stürzt ab",
+   "t": "Der Kurs von Trumps Kryptowährung WLFI ist im Zuge der Kursrückgänge im Kryptomarkt stark gefallen. Anleger verlieren nach Angaben des Berichts Milliardenbeträge.",
+   "e": "Das Projekt steht im Zusammenhang mit der Familie des US-Präsidenten, weshalb die Kursentwicklung politisch beobachtet wird.",
+   "tk": "WLFI",
+   "p": false,
+   "s": 6,
+   "link": "https://www.faz.net/aktuell/finanzen/world-liberty-kryptowaehrung-von-donald-trump-stuerzt-ab-accg-201732955.html",
+   "quelle": "FAZ Finanzen",
+   "zeit": "2026-12-01T09:25:08+00:00",
    "tag": null
   },
   {
@@ -221,6 +308,20 @@
    "tag": null
   },
   {
+   "id": "b653e6bb742d7fbb",
+   "k": "finanzen",
+   "titel": "AI Stock Rally Fizzles as Nasdaq Futures Erase Gains; 10-Year Treasury Yield Nears 5% - BigGo Finance",
+   "t": "Die Rally bei KI-Aktien verliert an Schwung, Nasdaq-Futures haben ihre Zugewinne abgegeben. Die Rendite zehnjähriger US-Staatsanleihen nähert sich 5 Prozent.",
+   "e": "Die Nähe der Zehnjahresrendite zu 5 Prozent belastet Aktienbewertungen, insbesondere bei Wachstumswerten wie KI-Titeln.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qV3NzQUYySkgwMGFJbDNqSU9iamJJTFBzMnlvelVtV2wyNDd3dkk3Q3EwUzJpQXdpYVBhZ1hPM3dadUgtYTQ3UHJCYjFaajNOUHNUUGxUX0JHMkhkNmFmYlg3U2txWmhjU01ZQW9GV0E0bjhVTWc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-01T09:15:00+00:00",
+   "tag": null
+  },
+  {
    "id": "72dd9578cf2c0db4",
    "k": "trading",
    "titel": "Anthropic Aktie Prognose: Modell-Verzögerung, trotzdem über 100 Dollar - Wie nachhaltig ist der ANT-Sprung nach dem IPO? - AktienCheck.de",
@@ -274,6 +375,20 @@
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42NUkxc0dGUTdPcE50TTVjU2V0QzdtbzE0QnE2Sk42aEhiWG9YQXFaaGVPUU9PYlZPTVJLekpHUGp3ZGVGb3ZjczFtSzBtTTBGcXZ1SEJvNmJ4VDc1Y2ZkUU95cTgtQU9KMEc1aEdhck5XYWNsZm41SQ?oc=5",
    "quelle": "ZDFheute",
    "zeit": "2026-12-01T09:08:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "27c5089a25422d79",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Störung der Linie 66: Stadtbahn steckte fest und Menschenmassen warten - tagesschau.de",
+   "t": "Auf der Linie 66 ist eine Stadtbahn stecken geblieben, Fahrgäste warten in großen Menschenmassen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSEdTYmpsb3N2X0JSZXFjM1dZbzNTdFpvUlpiaXhBcjNvc3VDbE1fTWxHNzFqVlY4V1FuWUhFVlkyd1JKOUF6V0NZcURsVE1KNXdWWEU1SkozRzExMlNTRW1KNmZDckxmN0xtaTVEd3NRTmZlWDdBRXQwTUVuX3ZEUEhtOUNXeVBuOW04aFRDaTVXT2hUTmdIN2JtS2ppM3lRcTQ0Y2F2Q01QeHY5ZHJqbmVxX2hhMDdLX092QXVhM3RBTkVwX3NDRWZvQjBOUlJCZFZrMm5SSmpYbE0?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-01T09:06:36+00:00",
    "tag": null
   },
   {
@@ -5595,146 +5710,6 @@
    "quelle": "Cointelegraph",
    "zeit": "2026-11-30T19:26:45+00:00",
    "tag": null
-  },
-  {
-   "id": "6c46596d6277fb8b",
-   "k": "finanzen",
-   "titel": "Federal Reserve forecast reform debate centers on rolling outlooks, not guidance cuts - Traders Union",
-   "t": "In der Debatte über eine Reform der Fed-Prognosen geht es um rollierende Ausblicke statt um Guidance-Kürzungen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdGtNVDFmVGhVMTM3LUladzV2cUVHU0owTVUyaXJPWjU3VVRyUjRlZE9VT0JodTRZZ1JyVlQyQzZOaVJJSDM2cUY2bHQxUWVNUHpLSDJqVGxFUGNVWk9kVjRZZ0JHZ0pxbGR1bVRzZENCMktlQzJmLTdoUHZhZFVDM1VmdDhsamdTaXlqdmJMRFVZUUhDNlZUYw?oc=5",
-   "quelle": "Traders Union",
-   "zeit": "2026-11-30T19:26:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "cc5736bd2688acf9",
-   "k": "trading",
-   "titel": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
-   "t": "Cybersecurity-Aktien legen zu, und Chipwerte erholen sich weiter. CNBC nennt dies in seinem Nachmittagsupdate.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
-   "quelle": "CNBC",
-   "zeit": "2026-11-30T19:25:53+00:00",
-   "tag": null
-  },
-  {
-   "id": "4ce168105c3d5bc7",
-   "k": "trading",
-   "titel": "Circle Internet Group Aktie News: Anleger trennen sich am Montagabend vermehrt von Circle Internet Group - Finanzen.net",
-   "t": "Anleger verkaufen am Montagabend vermehrt Circle-Internet-Group-Aktien.",
-   "e": "",
-   "tk": "CRCL",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQmQtaVhRTmRGLWQ2X05zWTU2QnpqMjhGenBxaXVwVHZqaUcyMHd2aU5ubm1ieDlxZ0JjX0hWeDhTZTA4T2hGMkRRcDEzeFlza21WMTV4WnphRk1kSmhtRWtIZTlqeUVTR1hPVi1HNWpEdk5QWkpTS0N6WFl5X3lsVFdxcDE5S29USkx6bzU0dVBMSm9kQjg5SWJSelZWMnVoczhWRQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T19:25:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "c736ae961d8cc8e8",
-   "k": "trading",
-   "titel": "Arm Aktie News: Arm tendiert am Montagabend fester - Finanzen.net",
-   "t": "Die Arm-Aktie legt am Montagabend zu.",
-   "e": "",
-   "tk": "ARM",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGE0ZnVRX2xNN2xiNDVQMTdNYjJBUDRkRFNNTFZzX1U2UE5tYTd1WWFvdV9KMXJoRjJGSWVrdUJIZXpONlhGbEhYMUhnRkJQeWJ1WWI2WkVyUmZvTWZsOUxPcTJBQjc1bjRNTTJyVEp0LURTSTcxX0tTcTA1OGdXX2JQaEE3cGFpS2JoenVJWVN6bVhhUjdoZA?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T19:25:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "440b982cbdac6b3b",
-   "k": "trading",
-   "titel": "D-Wave Quantum Aktie News: D-Wave Quantum springt am Montagabend hoch - Finanzen.net",
-   "t": "Die D-Wave-Quantum-Aktie ist am Montagabend deutlich gestiegen.",
-   "e": "",
-   "tk": "QBTS",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPckY3X2xvTDBZb1hJQ2V2b1VDRVdON190WDBBc3YzR29mNjFYSk1lLUU0RXJGQUxKWUEwUjRjSzExZzVlTGR1WklaTERmcDNoc0EwT3VCTkJYQkxhWHZhQTBPNWJ5aWJKQVNwOHRRbUhLR2VxM0RLaTRKUXVkejBJcDd5QlJfTFExWlBXSl8zSndwQU15Q0d1MEVwUQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T19:25:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "c84011225c510d81",
-   "k": "trading",
-   "titel": "Super Micro Computer Aktie News: Super Micro Computer am Abend im Aufwind - Finanzen.net",
-   "t": "Die Aktie von Super Micro Computer notiert am Abend im Plus.",
-   "e": "",
-   "tk": "SMCI",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTG1QcDVRc09QaDNfVnZxUm1OVUZxbWxQMTFaVGVYM1l5TGpwWEMxbW83aF9vMnhqeUJkY3hTcHJXaXZWdDZTR1ZKWlBHbDZLSzJhemZVYU94ODJqdnpYNGRaaEE4czRhaG10a1k1bGlWTHBtRXFQOGdtU2gzZnFiWVpoQzJlNjhPUTZReW04MHVTRlVVeGVF?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T19:25:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "49dd3da616f850d6",
-   "k": "trading",
-   "titel": "T-Mobile US Aktie News: T-Mobile US am Montagabend mit Kursabschlägen - Finanzen.net",
-   "t": "Die T-Mobile-US-Aktie schloss am Montagabend mit Kursabschlaegen.",
-   "e": "",
-   "tk": "TMUS",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNkNRVE4yU2V0ajJaQjdMYlktbzZGVXFFMXZNVndndlF2aGVydkVQWDBhRW14VnJIYlBZRzd3UlRmM3UxQW9IdmJmd09CbjhsN0I0VDl5NzdOVmdrUEFzeWlXOUNDX0dDUEEtMG9Td194V1E3X2Rra1hDRDNVSmF6cUtJdkRYZmpuc0RRaDNiOTdTeU4wcWU0?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T19:25:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "cebc9b7c228727db",
-   "k": "trading",
-   "titel": "Gilead Sciences Aktie News: Gilead Sciences tendiert am Abend tiefer - Finanzen.net",
-   "t": "Die Gilead-Sciences-Aktie notiert am Abend etwas tiefer.",
-   "e": "",
-   "tk": "GILD",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaUhnaHpYMll1YUxPblFoWFZKX25BQ0std1U5TUppazNnenA5RENJalVsSzZaLXJDN1J1V040VUxHSTRzZ0huTWtEcjZwWEM3UDd1b0FvSlVWOEk2bTJfUHdlOXgxUTVlRWk4TE1MVTdlSWM4THNNYnhRTHVWRHlIZjBWbjUtUGJvd3pqZVhvdGRaZV9EbjJRRWZ5VTI?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T19:25:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "f7b72b1f39ab254f",
-   "k": "trading",
-   "titel": "Hims Hers Health Aktie News: Hims Hers Health reagiert am Montagabend positiv - Finanzen.net",
-   "t": "Die Aktie von Hims Hers Health reagiert am Montagabend positiv.",
-   "e": "",
-   "tk": "HIMS",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUEtTcnVVQUw3aV96b3I2VVNtMmxyQWN4OHl0LWw2dHFzcVNOLTF0QlA2YTZrSk9HR3dUQzN0LTBqMVM1QXRER0NOYmNaVjk5MS12eGVnWmtXVXNmVmdOeV9RQ0RyVWczVjBDaDRqcElPRm44S3pNYmdSNVZxZFU2ZVp0ZlFlU2RMYnIzcDRGSlJNQm9NbXFKWVN2NTk?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T19:25:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "4af30019fc62e50a",
-   "k": "trading",
-   "titel": "GE Aerospace (ex General Electric) Aktie News: GE Aerospace (ex General Electric) macht am Abend Boden gut - Finanzen.net",
-   "t": "GE Aerospace erholt sich am Abend im Handel.",
-   "e": "",
-   "tk": "GE",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXZaT01zZ3NYb3RKYWtsY3NBUVFLSUFscF9PbHpTZ2docy1zbEdlbloyczdIdlp4RGJFRGhsUERuM0w2WmhUY084RDI4czNLVS0wM0YzVUo0ZjNQT2pxeUdwZjIzQ1RmNk1rejZQNFpleVh2ZUJ2bHhqRlhIaXBBNDRTRFZHZFpZOTZ2eUdUWGhYa0gyOWpESA?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T19:25:50+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5767,17 +5742,17 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "FAZ",
     "ok": true,
-    "n": 35
+    "n": 36
    },
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 9
+    "n": 10
    },
    {
     "name": "NZZ",
@@ -5889,7 +5864,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 8
+    "n": 10
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -5919,7 +5894,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 28
+    "n": 20
    },
    {
     "name": "Google News Fed",
@@ -5927,7 +5902,13 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "Bitcoin: 'bitcoin'",
+   "Ethereum: 'ethereum'",
+   "Bitcoin: 'bitcoin'",
+   "Ethereum: 'ethereum'",
+   "Solana: 'solana'"
+  ],
   "briefing": null
  }
 }
