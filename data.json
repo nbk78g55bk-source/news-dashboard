@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01T05:01:13.672606+00:00",
+ "aktualisiert": "2026-12-01T05:16:00.677976+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.495 $",
-   "delta": 0.3335201247346668
+   "wert": "60.492 $",
+   "delta": 0.21509426882886165
   },
   {
    "name": "Ethereum",
-   "wert": "1.699 $",
-   "delta": 1.2636349352412735
+   "wert": "1.697 $",
+   "delta": 0.9535619565375479
   },
   {
    "name": "Gold",
-   "wert": "3.667 $",
-   "delta": 0.7555748325608347
+   "wert": "3.662 $",
+   "delta": -0.10639011337706394
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.495 $",
-   "delta": 0.3335201247346668
+   "wert": "60.492 $",
+   "delta": 0.21509426882886165
   },
   {
    "name": "Ethereum",
-   "wert": "1.699 $",
-   "delta": 1.2636349352412735
+   "wert": "1.697 $",
+   "delta": 0.9535619565375479
   },
   {
    "name": "Solana",
    "wert": "73 $",
-   "delta": 2.1988387210609055
+   "delta": 2.0031113628718837
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,69 $",
-   "delta": 0.7342298453312024
+   "wert": "83,72 $",
+   "delta": 1.6019398661133888
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,90 @@
  },
  "items": [
   {
+   "id": "45754e0089a9c0c7",
+   "k": "deutschland",
+   "titel": "Rüstungsausgaben: Kaum Wachstum, aber viel mehr Schulden",
+   "t": "Deutschland kann für die Ertüchtigung der Bundeswehr bis zu 700 Milliarden Euro ausgeben. Auch die EU hat ihre Schuldenregeln für Rüstungsausgaben gelockert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.faz.net/aktuell/wirtschaft/ruestungsausgaben-in-der-eu-kaum-wachstum-aber-steigende-schulden-accg-201729932.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-01T05:12:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "4e9be0847a46521e",
+   "k": "welt",
+   "titel": "Tausende Migranten kommen in kurzer Zeit auf Kreta an – Unterkünfte überfüllt",
+   "t": "Auf Kreta sind binnen vier Tagen mehr als 3200 Migranten angekommen. Die provisorischen Unterkünfte sind laut der Zeitung Kathimerini überfüllt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.welt.de/politik/ausland/video6b0e54f039eb86163fa247d7/griechenland-tausende-migranten-kommen-in-kurzer-zeit-auf-kreta-an-unterkuenfte-ueberfuellt.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-01T05:08:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "869c8fa36ece866d",
+   "k": "trading",
+   "titel": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+   "t": "Spot-Bitcoin-ETFs verzeichneten im November Abflüsse von 6,2 Milliarden US-Dollar. Analysten nennen die makroökonomische Lage und Erwartungen an eine Zinserhöhung der Fed im Dezember als Gründe.",
+   "e": "Der Monat ist laut Bericht der schwächste seit Auflage dieser ETFs, was auf eine vorsichtige Stimmung bei institutionellen Anlegern hindeutet.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+   "quelle": "The Block",
+   "zeit": "2026-12-01T05:08:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "cb95a498df4cf8f4",
+   "k": "usa",
+   "titel": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
+   "t": "Das US-Militär hat in der Karibik erneut ein Schnellboot angegriffen. Dabei sollen sechs Menschen getötet worden sein. Laut US-Angaben handelte es sich um Drogenschmuggler.",
+   "e": "Es ist ein weiterer Angriff dieser Art in der Karibik, und die Opferzahl ist in den Berichten noch nicht unabhängig überprüft.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
+   "quelle": "Tagesschau Ausland",
+   "zeit": "2026-12-01T05:06:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "1c7c05044d46988b",
+   "k": "finanzen",
+   "titel": "U.S. Federal Reserve to End Canadian Cheque Processing Service December 4, Ottawa Warns - Culture Alberta",
+   "t": "Die US-Notenbank Fed stellt ihren Dienst zur Verarbeitung kanadischer Schecks ein. Ottawa hat die Änderung zum 4. Dezember angekündigt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYXh6bEhoT2IwQ3dBdVFkUjBXWFhHMElNMGVWLU5iRE1KZjd1OGoyaFBPOXdQNlJtenF5RnRfVUswR09YU0hxX2J5Q1RCbUNUalBpSW5UVjVSUVh1aTN0SXAteHZsWEswZDcxU2dTZVNfNmdud0JYbjFhNU5MeVVwQWdzS21SemF4a2ZWZWpfaFRhaURlNnFsSzlySThiTjRBVlZZMU1oVFhxUlN0cTV1UHRndWFQZnRJNTBGU1lrMUpSQQ?oc=5",
+   "quelle": "Culture Alberta",
+   "zeit": "2026-12-01T05:04:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "f3deeab0df9b2d6f",
+   "k": "finanzen",
+   "titel": "ING: Abflauende deutsche Inflation stellt EZB-Zinserhöhungsszenario über Dezember hinaus infrage - MarketScreener Deutschland",
+   "t": "Die ING sieht wegen der nachlassenden Inflation in Deutschland das Szenario weiterer EZB-Zinserhöhungen über Dezember hinaus infrage gestellt.",
+   "e": "Die EZB-Zinspolitik hängt stark von der Inflationsentwicklung ab, und sinkende Teuerungsraten verändern die Erwartungen an den weiteren Zinspfad.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPb0VGVC0waUxBREhXQWlRQ1hqcTVKbzk0a3JxQk9iNEdQekJkcXppUVJnUnFhREtDQlltUTI3blpzZXo3RmJZVjQyUEZyQXRwRkpCNXN0LUd4RDFhbFNTelNLbG1RcTkzWXFQekxBQS04MnZuS3poamY2TVA0cDNLQXZQdGFhMkx5WTBZcl9yOFQwRFpnd1V6Vnl1amh6WW8ybDNTQWZIZ2dGb1RLZkw0QThuN2tIUVg5dU01ZEdmd3hCVzBOenN4aFlyS21GWEh3OUtiYTJhc2JzS3R1UkRDUDNoS0VITER0U00ycVdNeW1lYzAzWGc?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-12-01T05:04:18+00:00",
+   "tag": null
+  },
+  {
    "id": "0655dae4116cd0c4",
    "k": "finanzen",
    "titel": "Gold prices slip as strong dollar, Fed hike bets weigh - CNBC",
@@ -176,6 +260,20 @@
    "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-hang-seng-asiens-boersen-trotz-wall-street-gewinnen-uneinheitlich/100273952.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-01T04:49:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "1c78219e1101d51a",
+   "k": "trading",
+   "titel": "BlackRock-Krypto-Chef: Ausbau von KI belastet Bitcoin-Kurs - BeInCrypto",
+   "t": "Der Krypto-Chef von BlackRock sieht den Ausbau der KI als Belastung für den Bitcoin-Kurs. Details zur Begründung werden im Bericht genannt.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51T3N3VVFUbUdCRmlXVGpJV1AwVW1kMjFvMzhQV2ljUk51SEJrNzVXcmVHTVNTNFdNRXo0enBVYnFJVVh2aGZhbmM3dkhQcTZXZElfY3VsdVhONE13QWdINVJ1bHQ?oc=5",
+   "quelle": "BeInCrypto",
+   "zeit": "2026-12-01T04:49:00+00:00",
    "tag": null
   },
   {
@@ -876,6 +974,20 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tWVNzaVVLNVBLNUJUR2Q1em1ZdGs0eVVmTzhGdmIyU2RaMFc1Q3lsLTNOSjRBUUlHSlZKUWNEU1A1MkNxTGhxcC15OFY3cVdrR1k1N2ViS1l3ejdjcVRVOHhBNEdGajA5NVJyREU4X2NiZ2ZfdGc?oc=5",
    "quelle": "BigGo Finance",
    "zeit": "2026-12-01T02:05:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "a52a38395d5dbce7",
+   "k": "trading",
+   "titel": "December Seasonality: DAX Tops S&P 500, Nasdaq Lags, Health Care Is the Fittest - FOREX.com",
+   "t": "Eine saisonale Auswertung für Dezember zeigt, dass der DAX den S&P 500 übertrifft, der Nasdaq hinterherhinkt und der Gesundheitssektor am stärksten ist.",
+   "e": "",
+   "tk": "DAX",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPakJ1aElBSVlmcUZJUTFKN1hPQ2tyUDZhaHdJU2hOYV9rTEQ3aGQ1a2NPdWF4aDVyNGk2azNDRDBGZ1lYeG5XeUdpYU5NZ29fYXZHZk5Za0c2aUtzXzJDNU5DMmNnR2Rxckp1b045OFdyTDZPLXJMN2xQdmF5clVZU0h1ZUJBWVQ5LTJFLURDazlrbXg5Ym80UzNIc0NYNWMyd2pvNlNlZzlITUQycXB3NnRwc1NIX3g5SU9tUVV5ZGVIa3BuNzI4VTRWWFFSUG_SAc8BQVVfeXFMT2pCdWhJQUlZZnFGSVExSjdYT0NrclA2YWh3SVNoTmFfa0xEN2hkNWtjT3VheGg1cjRpNmszQ0QwRmdZWHhuV3lHaWFOTWdvX2F2R2ZOWWtHNmlLc18yQzVOQzJjZ0dkcXJKdW9OOThXckw2Ty1yTDdsUHZheXJVWVNIdWVCQVlUOS0yRS1EQ2s5a214OWJvNFMzSHNDWDVjMndqbzZTZWc5SE1EMnFwdzZ0cHNTSF94OUlPbVFVeWRlSGtwbjcyOFU0VlhRUlBv?oc=5",
+   "quelle": "FOREX.com",
+   "zeit": "2026-12-01T02:04:16+00:00",
    "tag": null
   },
   {
@@ -5623,118 +5735,6 @@
    "quelle": "SZ.de",
    "zeit": "2026-11-30T15:18:18+00:00",
    "tag": null
-  },
-  {
-   "id": "ebb859c350bd6b72",
-   "k": "trading",
-   "titel": "BigBearai Aktie News: BigBearai zieht am Montagnachmittag an - Finanzen.net",
-   "t": "Die Aktie von BigBear.ai legte am Montagnachmittag zu.",
-   "e": "",
-   "tk": "BBAI",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUTM4WFc1M21pSHFyczJkR1l3TF9fZWxQUkwxclpFUDl0VXFCWE5EbUxEaXN4WmZnWC1CWlg4bnA1ZnVwZnBNSTRJdkhIb0lubzlsTnluOXpVUjVqT1FZY0diSDRPaVRreG43ZG1NdDZvT0cyUFY2bWFzZC0yRGFmMjVNYUo0UWFHNHFNZE9NVG54UU9CVEE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T15:15:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "6b5b2b9a44810381",
-   "k": "trading",
-   "titel": "Arm Aktie News: Arm am Nachmittag gesucht - Finanzen.net",
-   "t": "Die Arm-Aktie notiert am Nachmittag mit Kursbewegung nach oben. Ein konkreter Auslöser wird im Bericht nicht genannt.",
-   "e": "",
-   "tk": "ARM",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUVJ2VTAxRTBSajNQYnF1QzEyZGdrMW8yUDhSQ1A2MGpKU0lxVGZEYTRnamp3cjNZYlJVbkpMOFJGT25icl9RMzhIeWdTdlJpTHhOOG9kQXlWLWdhU2o1aDl2T0ZSQnlrbXp3SzgydWFLbzRDb0J4Wk95N09LQnNwenEyaHdnbVVfaVBVbkdzWDc5RTRsRjVsbQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T15:15:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "e8434b2e0b328c4a",
-   "k": "trading",
-   "titel": "Circle Internet Group Aktie News: Circle Internet Group schiebt sich am Montagnachmittag vor - Finanzen.net",
-   "t": "Die Aktie der Circle Internet Group legt am Montagnachmittag zu. Ein konkreter Auslöser wird nicht genannt.",
-   "e": "",
-   "tk": "CRCL",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUkJWWjkybWczRnBSMTBRaGpHQjFmQUZLNHoxaUNMbVd4NlQ2MXl4WWhPa19BdkdUTnpkcVdmZzI2ZmlGV0RrLWZBVzRzSVpnZEtWZ0dOaHM3bGE3LTFlYnBlNTFQeDE3TExtRFFCczRnSjA5VzR0ckhrWElyM3R0dFh4NUE1cTE1dXFjb1lPSkZvd3Z4d2FhQzFNWnpaaDhhOXhESw?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T15:15:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "49311d076331037e",
-   "k": "trading",
-   "titel": "Steyr Motors Aktie News: Steyr Motors am Nachmittag mit Kursplus - Finanzen.net",
-   "t": "Die Steyr-Motors-Aktie notiert am Nachmittag mit Kursplus. Ein konkreter Auslöser wird nicht genannt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNVdvelljYW9ncWlTSWpya3F3dE1wczE2Slp4YlRmaGZjUVlZWVlSRkZYMTZDUUdfTUt3Zk5ENWlkTFk4bno4TzFlVlNmUkNucWhaX2loUGxyTjZLdzlncWlRdDFpSy1fTVBuM2VfaXROei1NWmw2ZTdkMV82akliNlNLLTJoSVJEU1JWeHdWR2ZrZFlBSlJZYw?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T15:15:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "bb5cf2375715ea4e",
-   "k": "trading",
-   "titel": "D-Wave Quantum Aktie News: D-Wave Quantum am Nachmittag höher - Finanzen.net",
-   "t": "Die D-Wave-Quantum-Aktie notiert am Nachmittag höher. Ein konkreter Auslöser wird nicht genannt.",
-   "e": "",
-   "tk": "QBTS",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzc2QkpBbjhjRExMbzZYTFVsdzVmTlBRZFgwYnBlRWwycEFFTVJYc3doZzRVY05GaVNYZDdxOUgyYU9xN1AzYzRkWktyZHgtcnRBcmo0a1BBRHJ6cXF1S2E5R2JRa3RDYXlQYnJiY0dTZTJRMDJzUUQ5U1JEZFc2RDZESDh1UzgxRklZSmNCMUM4dlVSVjdKVzVyQQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T15:15:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "4f5daf36c02e13cd",
-   "k": "trading",
-   "titel": "SCHOTT Pharma Aktie News: SCHOTT Pharma am Nachmittag mit Verlusten - Finanzen.net",
-   "t": "Die SCHOTT-Pharma-Aktie notiert am Nachmittag mit Verlusten. Ein konkreter Auslöser wird nicht genannt.",
-   "e": "",
-   "tk": "SHP",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaEdUWDl5b3Q5T0ZQdEpWSWUwRlJUVElfZERQR0lHdHNEeVlTSUNHUkFfZ3owR01BU3VQdWhGTGphQjVCc1hsSFc1NFllZV9zdmxTYjJRWFBjRXBWYkhvWDNEUGs3bFpSWDZrM09KS21rR0dfcGJqckczOVV3dk50LTg3RWxFTGVTTlVnd1FubXYtN0lPOHVGOUVR?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T15:15:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "96e70c48942f11fe",
-   "k": "trading",
-   "titel": "Volatus Aerospace Aktie News: Volatus Aerospace am Nachmittag nahe Nulllinie - Finanzen.net",
-   "t": "Die Volatus-Aerospace-Aktie bewegt sich am Nachmittag nahe der Nulllinie.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXVtNHdOVVM4cmlFRGdBcHEwdy12X1FxUFNKTzI4WDlGeHcxOFJ1QXJ0N2JYU1FrenNrMU5iT0p1UEUyY2tvMDlGc2FMRU11TFYzZl9TMFZCV0xjY0p3c1lCVXFKRXZ0T2hNRkVEWE15Ul81Q3kweHZURzBUa2JUbEtDamtaeU1qUldLMVdfR2V5UlpsYXg3a2VkTXE4VE0?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T15:15:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "c040ae7196d9f9bf",
-   "k": "trading",
-   "titel": "Porsche vz Aktie News: Porsche vz tendiert am Nachmittag südwärts - Finanzen.net",
-   "t": "Die Porsche-Vorzugsaktie tendiert am Nachmittag abwärts. Ein konkreter Auslöser wird nicht genannt.",
-   "e": "",
-   "tk": "P911",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS3Rqd0piQ3dlSG1aZFN5a3pNb191a0dwUWlYVkh1T0JTWHVwWHJCeVRWVzNzMnNyendVRUctU1pXcU8xYmY0Y1M4REdqZUhrMFI2bExUSmhRcFd4SlQwQWlJaTY2YUtTcjFXbDFMdjVPVjVPNHcxanFkWWNqYnRhYWFpYVJsWkFFVmM0YlJDUTZ5TFhpbk4xRUpmbDJfdlZF?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-11-30T15:15:25+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5847,7 +5847,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Yahoo Finance",
@@ -5919,7 +5919,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 21
+    "n": 20
    },
    {
     "name": "Google News Fed",
