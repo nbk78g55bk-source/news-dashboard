@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01T20:15:59.480211+00:00",
+ "aktualisiert": "2026-12-01T20:31:16.854574+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.506 $",
-   "delta": 4.367093398231602
+   "wert": "60.535 $",
+   "delta": 4.615965191017869
   },
   {
    "name": "Ethereum",
-   "wert": "1.687 $",
-   "delta": 4.057271973086515
+   "wert": "1.686 $",
+   "delta": 4.102145469470807
   },
   {
    "name": "Gold",
-   "wert": "3.644 $",
-   "delta": -0.5946873407646436
+   "wert": "3.638 $",
+   "delta": -0.7529065541081126
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.409",
-   "delta": 0.8736879327339686
+   "wert": "7.410",
+   "delta": 0.8866223769208537
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.516",
-   "delta": 1.6637766985386993
+   "wert": "27.545",
+   "delta": 1.7731560815442915
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "19,31",
-   "delta": -12.067391598146305
+   "wert": "19,30",
+   "delta": -12.11292894066408
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.506 $",
-   "delta": 4.367093398231602
+   "wert": "60.535 $",
+   "delta": 4.615965191017869
   },
   {
    "name": "Ethereum",
-   "wert": "1.687 $",
-   "delta": 4.057271973086515
+   "wert": "1.686 $",
+   "delta": 4.102145469470807
   },
   {
    "name": "Solana",
-   "wert": "73 $",
-   "delta": 4.528592463423763
+   "wert": "74 $",
+   "delta": 4.694927442022959
   },
   {
    "name": "Rohöl WTI",
-   "wert": "86,22 $",
-   "delta": 4.635920392454573
+   "wert": "86,24 $",
+   "delta": 4.660192236665295
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,76 @@
  },
  "items": [
   {
+   "id": "e12b2624c0648142",
+   "k": "welt",
+   "titel": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
+   "t": "Vor der Küste Mauretaniens wird nach einem Bootsunglück mit vielen Toten gerechnet, Medien berichten von mindestens 100 Vermissten. Die Zahl der Migranten auf der Westafrika-Route zu den Kanaren ist zuletzt stark gestiegen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
+   "quelle": "Tagesschau Ausland",
+   "zeit": "2026-12-01T20:25:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "5647983348780ce7",
+   "k": "trading",
+   "titel": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+   "t": "Zwei Kandidaten, die an US-Krypto-Gesetzgebung mitgearbeitet haben, könnten die Führung der CFTC überparteilich besetzen. Die Behörde steht weiter vor regulatorischen und personellen Herausforderungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-01T20:23:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "0388c3af6caa0018",
+   "k": "nrw",
+   "titel": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\"",
+   "t": "Ford will die Produktion am Standort Köln einstellen. NRW-Wirtschaftsministerin Neubaur appellierte an die Verantwortung des Unternehmens und sicherte den Beschäftigten Unterstützung zu.",
+   "e": "Der Stopp trifft einen der großen Industriestandorte in NRW und berührt damit auch Zulieferer in der Region.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "link": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-01T20:21:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "aaf4a1c244e55d97",
+   "k": "finanzen",
+   "titel": "Banks Just Pulled $65 Billion From the Fed’s Standing Repo Facility in 2 Days - 24/7 Wall St.",
+   "t": "Banken haben innerhalb von zwei Tagen rund 65 Milliarden Dollar aus der Standing Repo Facility der Fed abgezogen.",
+   "e": "Die Nutzung der Fazilität gilt als Indikator für die Liquiditätslage am US-Geldmarkt und ist für die Zinsentwicklung relevant.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUkJvZGZOTUMyVnhhZmFvM011TFlXNnh3eUppUnhXM1pNb29qck5tOHBlSy02cVBMYXljYlJQS1lOVzRlVnRoZGlqZ3Vva3lkUFhlSl9pQkgtaDBmZmcyQUxvdW5jYXN6UE42Y2E4UkZVeVg3WHRueUZ3NEF4LVFJSm56TktjRjA1LWdEUllSNFZvTW5yVlFQQmtTZ1N5QldITHJsVDRzU3hpQnFrN1BZaXpPSXFKOThQZWlB?oc=5",
+   "quelle": "24/7 Wall St.",
+   "zeit": "2026-12-01T20:17:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "51c48834351df648",
+   "k": "usa",
+   "titel": "Vance declares GOP lawmakers 'should have listened to the American people' on key issue",
+   "t": "US-Vizepräsident JD Vance sagt, die Republikaner hätten nach den Midterms auf die Wähler hören sollen, und fordert, Gesundheitspolitik nicht als reines Demokraten-Thema abzutun.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.foxnews.com/politics/vance-declares-gop-lawmakers-should-have-listened-american-people-key-issue",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-01T20:15:20+00:00",
+   "tag": null
+  },
+  {
    "id": "d5557fa4a31df9c0",
    "k": "trading",
    "titel": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
@@ -148,6 +218,20 @@
    "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
    "quelle": "MarketWatch",
    "zeit": "2026-12-01T20:11:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "501917d8677f6d1d",
+   "k": "deutschland",
+   "titel": "Fachleute kritisieren Schwarz-Rot: Chefin der Wirtschaftsweisen: Kompromiss zur „Rente mit 63“ ist eine „Bankrotterklärung“",
+   "t": "Union und SPD wollen die Rente mit 63 nicht abschaffen, sondern schrittweise reduzieren. Mitglieder der Rentenkommission, darunter die Vorsitzende des Sachverständigenrats, kritisieren den Kompromiss scharf.",
+   "e": "Die Kritik aus Wirtschaftsexperten betrifft die Finanzierbarkeit der Rente und damit auch die Beitragsentwicklung.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.faz.net/aktuell/wirtschaft/schnitzer-nennt-reform-der-rente-mit-63-eine-bankrotterklaerung-201733982.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-01T20:09:21+00:00",
    "tag": null
   },
   {
@@ -174,6 +258,20 @@
    "p": false,
    "s": 6,
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHVfY3laMTVpem0zaXpEOTJyOVBCTnpxWGhoVmtNLTBlN0JYSmc0RVFRYl81dFRma2VQSUVseC1iTWVsak82QkVTbVloRUNMLU54N1Fwc1dfc3ZsTm9JQXBzQlNEWEpmMVpXU1M3LVhVMHQzWnFVSzJXNnZaZk5JUmxnY2Mwc29ZanlEdkJ4M2V0ZGphMF82OUNsUk9VajdSVG9HVGt3?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-01T20:01:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "451f4251a15bfefa",
+   "k": "trading",
+   "titel": "American Bitcoin Aktie: Bis zu 460 Millionen Dollar von Hut 8 für den Auszug aus vier Mining-Standorten – wie viel bleibt vom Bitcoin-Miner? - AktienCheck.de",
+   "t": "Hut 8 zahlt laut Bericht bis zu 460 Millionen Dollar für den Auszug aus vier Mining-Standorten des Bitcoin-Miners American Bitcoin.",
+   "e": "",
+   "tk": "ABTC,HUT",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYnJpM0ZManA2R0tvQlEtV2JaLXRlbFp5UXdiVEk2aHpiNEJMV0dHaHMxVy1IZUU1Q3V6SWpWWEN0c3prZ0U2aFNlNks5R3U3U3BTZ0RVVW5VRHo1Rlo0RVIxS0N5dUhsckRBYUtUelFqYTEwUTYyVEE4TU9VOV9oQkIya2dMWWF3R0lBQXQ4cGNUNEEtZ1RyUENUZ0lKbHJ5eXVJV19SZUM3dE5pa1F5Ng?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-01T20:01:38+00:00",
    "tag": null
@@ -232,6 +330,20 @@
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX1hLUFpuTU53aG5vbF9xRnJVS0plOC05eEItT3YyZ2k0Q0ZxZzlpU1ZBYTNjVXFoSzZhNldaMm1TM2FleGtzTUIwdE93aU9INTh2SzJqR2NEUVc5ZDI5YTQ1a19yMVR3c1NoODVGVmJtUC1sc0xoMkc5QlpBTmV4UTNqV1ZadldGckNEbzFoZjdLQzZpUkl4T3BheF9IcXZpaDU5Vy03cUYzcnhXX0E?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-01T20:01:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "c27a16621d83a7fc",
+   "k": "trading",
+   "titel": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+   "t": "Nach dem Absturz des Trump-Tokens wird betont, dass der Kryptomarkt trotz zunehmender Reife weiterhin stark schwankungsanfällig ist.",
+   "e": "",
+   "tk": "TRUMP",
+   "p": false,
+   "s": 5,
+   "link": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-01T20:00:22+00:00",
    "tag": null
   },
   {
@@ -594,6 +706,20 @@
    "p": false,
    "s": 3,
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzQtd0I1MVZDeHo2SnhMbUd2TG5RcEhRRHFCZm5ianJ3YmNmR1lnUzJ4Yk5LOGZuV1BLbEcyWUp2bGVtMjdnM1kxbFQ3c005S2pEallMVGRBc29GaWdRTUhtZ05VZnViWkxvZk8tNVhQaDdRYi1KeFZrcWVkbXhOWXRnWXpwUkhyVS1pTVl3SFVzeXluSnZ3?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-01T19:24:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "4541babbc2fb4e21",
+   "k": "trading",
+   "titel": "Johnson Johnson Aktie News: Johnson Johnson am Abend auf rotem Terrain - Finanzen.net",
+   "t": "Die Johnson & Johnson-Aktie notiert am Abend im Minus.",
+   "e": "",
+   "tk": "JNJ",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV1RMN21hdWpueURPc2F0djN4Z205M3NyNlg1eWF0REE1bE00eUVmYkphM0ItMUxvMjBJOXN1TVNuZnZ2VnplS004VGFxMzk5cUd2X05kVkNUYXBjZlVrOTQ3MkQ3eHJ3RXM1ZUphbjNqWE9ITGhaeUdvY3N6cGlaR1g3SGxFV3NyOEx6ZVhYY0FYcmE0WE1JOXZJT0g?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-01T19:24:44+00:00",
    "tag": null
@@ -3455,6 +3581,20 @@
    "tag": null
   },
   {
+   "id": "8978636c675be02c",
+   "k": "trading",
+   "titel": "Eli Lilly Aktie News: Eli Lilly am Nachmittag mit grünen Vorzeichen - Finanzen.net",
+   "t": "Die Eli-Lilly-Aktie notiert am Nachmittag im Plus.",
+   "e": "",
+   "tk": "LLY",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFRLUDZGZkNxNFVaWWNST0dIRml6YTdwNTFjazlzdjBWdGg5bW1LdE1pTW9MR0d0cXU1bmJveWFWYlVwM0w3QVZmR1h4eFB3M2U2QVRMbmZpWXNsOGUtQ0JndldWcmlGX3hFN0pBanB4blZ2LWpPSk5XVzlOYmpXNDRqZUhLdDBFekhwNFlOMWE4REk3?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-01T15:10:13+00:00",
+   "tag": null
+  },
+  {
    "id": "c2bf7dab2c8f303e",
    "k": "trading",
    "titel": "Siemens Energy Aktie News: Siemens Energy schiebt sich am Dienstagnachmittag vor - Finanzen.net",
@@ -5595,146 +5735,6 @@
    "quelle": "Hersfelder Zeitung",
    "zeit": "2026-12-01T13:05:00+00:00",
    "tag": null
-  },
-  {
-   "id": "8a5aa32af046cc59",
-   "k": "finanzen",
-   "titel": "Federal Reserve to finalize Basel III, GSIB surcharge framework soon, vice chair says (JPM:NYSE) - Seeking Alpha",
-   "t": "Der Vize-Vorsitzende der Federal Reserve sagt, Basel III und das Rahmenwerk für GSIB-Aufschläge sollen bald finalisiert werden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNm14RkhSbTAyME5zdEJma1NYc3F1akdlX0VRUFA5eFBYWjRZWXNXcVp6ZVV3Mkl5R2p2cHJaazFEbEcwdGFTMVVJY0ZUZzhoMVdoa0cyQlh4UkJjcFNTZ1MyR2RUd19va0VrdE1IU2N4U28tM1ptTS1LcWg2LUZNbTF4Um0tbF83REx1TTNTZThmNnVTTUp4X2RDQnNsOXlsdmVOTTZxMThOOG5kWW12NEgzTEZKM3ZJblZfWGYwWFVLbUszYlRWcmpiZThrbFUyQzVYN0tDUQ?oc=5",
-   "quelle": "Seeking Alpha",
-   "zeit": "2026-12-01T13:04:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "5d8eb147c74a38a9",
-   "k": "trading",
-   "titel": "Stock futures rise after the S&P 500 posts a 3.1% loss for November - Quartz",
-   "t": "Die S&P-500-Futures steigen, nachdem der Index im November 3,1 Prozent verloren hat.",
-   "e": "",
-   "tk": "SPX",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUktfMmc2anpJWmtqR2pkRW4yRWNWOEVFV0N4eFFDbGhDVmxucWZQNVhWb204bTFRRGlvYVp6OGZwNmFmNEhMcTJDMUVoNmlsZ04yRWhXTmZLY0p1aVBmNVlPYlEzLTNpbkkxRVZR?oc=5",
-   "quelle": "Quartz",
-   "zeit": "2026-12-01T13:04:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "4d2061c662e73c15",
-   "k": "welt",
-   "titel": "Xi schließt Golfklubs: Letzter Abschlag in Peking",
-   "t": "In Peking müssen Golfklubs schließen. Die Maßnahme richtet sich gegen Korruption und informelle Treffpunkte im Funktionärsviertel Haidian.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.faz.net/aktuell/politik/ausland/china-xi-laesst-golfklubs-schliessen-accg-201733700.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-01T13:04:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "28821fa2cacab26e",
-   "k": "trading",
-   "titel": "The Devil Wears… ‘1913 Group’? Prada fashion group changes its name",
-   "t": "Die Prada Group benennt sich nach der Übernahme von Versace in 1913 Group um, um die Muttergesellschaft von der wachsenden Luxusmarkengruppe zu trennen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-01T13:04:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "b77bd1890a9119b8",
-   "k": "welt",
-   "titel": "Regierungsbildung in Israel: Eisenkots Bündnis einigt sich auf Koalitionsvereinbarungen",
-   "t": "Gadi Eisenkots Bündnis hat sich mit allen Parteien seines Blocks auf Koalitionsvereinbarungen geeinigt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.handelsblatt.com/politik/international/regierungsbildung-in-israel-eisenkots-buendnis-einigt-sich-auf-koalitionsvereinbarungen/100274144.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T13:02:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "cc919424a19ca38b",
-   "k": "finanzen",
-   "titel": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
-   "t": "Die Gebote für gewerbliche Immobilien schwächen sich trotz reichlich verfügbarer Kredite ab. Zwei Indizes von JLL messen Bietintensität und Kreditintensität.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-01T13:00:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "bc6b6da0d8141e69",
-   "k": "trading",
-   "titel": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-   "t": "Die Plattform Uphold übernimmt DLT Finance, um im regulierten Markt für tokenisierte Wertpapiere in Europa auszubauen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-   "quelle": "CoinDesk",
-   "zeit": "2026-12-01T13:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "8eab270f988782d0",
-   "k": "trading",
-   "titel": "Bitcoin-Kurs zum Dezemberstart: Rekordabflüsse bei ETFs, Fed-Zinserhöhung, Ethereum und Solana im Überblick - Finanzen.net",
-   "t": "Zum Dezemberstart verzeichnen Bitcoin-ETFs Rekordabflüsse; daneben werden Fed-Zinserhöhung, Ethereum und Solana thematisiert.",
-   "e": "Anhaltende ETF-Abflüsse sind ein wichtiger Belastungsfaktor für den Bitcoin-Kurs.",
-   "tk": "BTC,ETH,SOL",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZXZkSnZ4aFY1eFVnMzdPNkFpZEJsWVBaS3FZSGlCNHM5VTlnNFZCWENRVFFpaWFlTzlLYm03cjhQUnZnSHNJaUFOVGtJVzRrYnRQMEFRQXBYQUFIQnA5ZktOSGdBQmM0SGtHZDgtbl9ucTk2SjhsT2xjX3JvVncycTZLT3ZwSG91VUJUbkhrMUg2RDBPRU0zd2lMYnEyMFZ5dFJiYVJ2YnZZLUJ5SXVHaF92N2FPUkR1SXg3YU5mMkkxZHZ3RFoxbkh6Y3BNZmZNVGRERUJ2Z2h6TGIzMEUzanZ3?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-01T13:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5318535e0e2bef7b",
-   "k": "trading",
-   "titel": "Nach Entwarnung für Bitcoin: Zcash nimmt 900 Dollar ins Visier - BTC-ECHO",
-   "t": "Zcash visiert nach der Entwarnung für Bitcoin die Marke von 900 Dollar an.",
-   "e": "",
-   "tk": "ZEC,BTC",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWRsT0VDTWdhc0I5Z3p1cEVmQklsMzc0VHppcXhZYXJfUkE3ZldXSnhrMlZ2SkJVSTc2UEF3cXZDakNuR3BjR2VnT0lGZ2ZTYS1qa2ZYYjRyejkyX1pSbWJxb0lhTTh5clY0Q1dPM21NZUVjaVBzcjVTNFdHRmVPY1hWY1docVBqRFVRcERn?oc=5",
-   "quelle": "BTC-ECHO",
-   "zeit": "2026-12-01T13:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5ed8c1697f1fbb7d",
-   "k": "nrw",
-   "titel": "Container an Iserlohner Gymnasien: Fertigstellung wohl erst in den Sommerferien - IKZ-Online",
-   "t": "Die Container an den Iserlohner Gymnasien werden wohl erst in den Sommerferien fertiggestellt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRzR2T3JZNjVNUWxCbG5Tb2dMUHhmSXRadmY0VFFDSmFwWGlRVmkyVVVzWVdITkdzOUp2ZXlxaUZra0hTbnc2VkpYUDJWWlV3WHVWQWZNNjh5XzNsVU93ZGZDb2gxZHl2NXktd2pFbkNtb3VBOWFnYUZNem1VSllfcG5ROE4yM2I1TzNsWnoxQnA4bjAtMi1DYko5QUxsU0VDZjJUMThCZHk1SHFFZXpJUnFuSU1NdFdySENDQUZXUS1CeERib2FyQ2MzenhIZnowclVVbllLbTJCbEk?oc=5",
-   "quelle": "IKZ-Online",
-   "zeit": "2026-12-01T13:00:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5747,12 +5747,12 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 27
+    "n": 28
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -5772,7 +5772,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 38
+    "n": 39
    },
    {
     "name": "FAZ Finanzen",
@@ -5812,7 +5812,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 25
+    "n": 26
    },
    {
     "name": "WSJ USA",
@@ -5842,7 +5842,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 25
+    "n": 26
    },
    {
     "name": "The Block",
@@ -5889,7 +5889,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 19
+    "n": 22
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -5899,12 +5899,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 37
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "Google News NRW",
@@ -5919,7 +5919,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 37
+    "n": 19
    },
    {
     "name": "Google News Fed",
