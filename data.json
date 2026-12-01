@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01T19:31:23.067504+00:00",
+ "aktualisiert": "2026-12-01T19:45:58.974315+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.718 $",
-   "delta": 4.361173553406772
+   "wert": "60.737 $",
+   "delta": 4.534492955293519
   },
   {
    "name": "Ethereum",
-   "wert": "1.690 $",
-   "delta": 3.8410447991394245
+   "wert": "1.692 $",
+   "delta": 4.123514870538704
   },
   {
    "name": "Gold",
-   "wert": "3.636 $",
-   "delta": -0.8047369860654352
+   "wert": "3.638 $",
+   "delta": -0.7501786366366558
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.405",
-   "delta": 0.8230393723390739
+   "wert": "7.406",
+   "delta": 0.829166214322341
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.506",
-   "delta": 1.6260717734079
+   "wert": "27.512",
+   "delta": 1.6502834710445669
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "19,46",
-   "delta": -11.384331460379427
+   "wert": "19,43",
+   "delta": -11.520943487932811
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "60.718 $",
-   "delta": 4.361173553406772
+   "wert": "60.737 $",
+   "delta": 4.534492955293519
   },
   {
    "name": "Ethereum",
-   "wert": "1.690 $",
-   "delta": 3.8410447991394245
+   "wert": "1.692 $",
+   "delta": 4.123514870538704
   },
   {
    "name": "Solana",
    "wert": "74 $",
-   "delta": 4.3769107859429255
+   "delta": 4.915604791720795
   },
   {
    "name": "Rohöl WTI",
-   "wert": "86,30 $",
-   "delta": 4.7330077692974815
+   "wert": "86,25 $",
+   "delta": 4.6723281587706555
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,90 @@
  },
  "items": [
   {
+   "id": "744c3d0ae08d47b1",
+   "k": "trading",
+   "titel": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
+   "t": "Coinbase und Bitget reagieren auf Anthropics Forschung zu Quantencomputern und Lattice-Kryptografie. Coinbase sieht laut Mitteilung keine praktische Gefahr für Bitcoin oder Ethereum, fordert aber Tests der kryptografischen Abwehr.",
+   "e": "",
+   "tk": "BTC,ETH",
+   "p": false,
+   "s": 4,
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+   "quelle": "The Block",
+   "zeit": "2026-12-01T19:38:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "034016675248e041",
+   "k": "welt",
+   "titel": "Authorities Probe Suspicious Package at U.K. Air Base After Positive Test",
+   "t": "Die Behörden untersuchen ein verdächtiges Paket auf der britischen Luftwaffenbasis RAF Molesworth nach einem positiven Test. Der Vorfall folgt auf Drohungen gegen mehrere britische Stützpunkte, die von den USA genutzt werden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.wsj.com/world/europe/authorities-probe-suspicious-package-at-u-k-air-base-after-positive-test-267542e1?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-01T19:37:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6299044e3caa31fe",
+   "k": "welt",
+   "titel": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
+   "t": "Kanada hat mutmaßliche KI-gestützte Cyberangriffe auf Regierungsnetze entdeckt und bestätigt Datendiebstahl. Öffentliche Dienste könnten vorübergehend abgeschaltet werden, um Sicherheitslücken zu schließen.",
+   "e": "KI-gestützte Angriffe auf staatliche Netze sind ein neues Bedrohungsfeld für westliche Verwaltungen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-01T19:36:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "4c0bbc19cf124e03",
+   "k": "welt",
+   "titel": "US-Zölle: Von einer Ausnahmemaßnahme zur „neuen Normalität“ - Vietnam.vn",
+   "t": "US-Zölle werden laut einem Bericht von Vietnam.vn von einer Ausnahmemaßnahme zur neuen Normalität. Der Beitrag beschreibt die Auswirkungen auf Exporteure in Asien.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTF9fM3QyVmNndXh5alBDZXZneUFhQmlLcjdBTE9mYUNIbUtqT0ZselFudlNtRGZLa25ITHpSbll4VWlRZ0NSY1FXZC1GNVd2OGtMU0ctTUZaU1ZtSVIxM2dZSnlGVEZXSEhXb09xckJvXzBqOVF3M3JCdFl5ZC1IbmItRW9oaUxoTWZjdTFiUDM3bUdOdGpRR1lEMmlsQQ?oc=5",
+   "quelle": "Vietnam.vn",
+   "zeit": "2026-12-01T19:33:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "d5c0d6e8668dfee1",
+   "k": "deutschland",
+   "titel": "„Hier sind jetzt beim Vollzug die Länder an der Reihe“",
+   "t": "Diskutiert werden Führerscheinentzug, Fußfessel und Präventivhaft als Maßnahmen gegen Gefährder. CSU-Innenpolitiker Thomas Silberhorn fordert einen konsequenteren Vollzug durch die Länder.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.welt.de/politik/deutschland/video6b0f1dc4b5685c9f05cfcdf8/csu-innenpolitiker-thomas-silberhorn-fordert-die-bundeslaender-zu-einem-konsequenteren-vorgehen-gegen-islamistische-gefaehrder-auf.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-01T19:29:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "055bc3133ba1a7f3",
+   "k": "trading",
+   "titel": "Disney shares are nearing a once-improbable milestone",
+   "t": "Disney-Aktien steigen auf den höchsten Stand seit vier Jahren.",
+   "e": "",
+   "tk": "DIS",
+   "p": false,
+   "s": 4,
+   "link": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-01T19:27:27+00:00",
+   "tag": null
+  },
+  {
    "id": "1814421da69582a4",
    "k": "trading",
    "titel": "Cypherpunk brings Zcash mining home with $8M data center deal",
@@ -162,6 +246,20 @@
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5NeU0xaXc4UFc3Z0U4enZkRUtjLVVuSjJfQlQ2TkFuTlZMVk1GUnBwN191VVBsM2c3X2pSTjRFblgwSVhCNEE?oc=5",
    "quelle": "Land.NRW",
    "zeit": "2026-12-01T19:24:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "960bb592f6ee6400",
+   "k": "usa",
+   "titel": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+   "t": "Ein Bericht geht davon aus, dass Trumps härtere Einwanderungspolitik das US-Wirtschaftswachstum dieses Jahr um etwa 0,2 Prozentpunkte dämpft. Weniger Zuzug und mehr Abwanderung schrumpfen die Bevölkerung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-01T19:24:52+00:00",
    "tag": null
   },
   {
@@ -263,6 +361,20 @@
    "tag": null
   },
   {
+   "id": "8824dcdf75d61f84",
+   "k": "trading",
+   "titel": "T-Mobile US Aktie News: T-Mobile US tendiert am Dienstagabend schwächer - Finanzen.net",
+   "t": "Die T-Mobile-US-Aktie tendiert am Dienstagabend schwächer. Gründe nennt die Meldung nicht.",
+   "e": "",
+   "tk": "TMUS",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzQtd0I1MVZDeHo2SnhMbUd2TG5RcEhRRHFCZm5ianJ3YmNmR1lnUzJ4Yk5LOGZuV1BLbEcyWUp2bGVtMjdnM1kxbFQ3c005S2pEallMVGRBc29GaWdRTUhtZ05VZnViWkxvZk8tNVhQaDdRYi1KeFZrcWVkbXhOWXRnWXpwUkhyVS1pTVl3SFVzeXluSnZ3?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-01T19:24:44+00:00",
+   "tag": null
+  },
+  {
    "id": "dc1c3302ea36adca",
    "k": "trading",
    "titel": "Alphabet A (ex Google) Aktie News: Alphabet A (ex Google) am Dienstagabend mit Kursplus - Finanzen.net",
@@ -302,6 +414,20 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVNMSFRLVkR6NklFN3pqNmphLU5zdzVTcVdiUFZ1b1V2Q0Npd3NKQmZla2dFLVdvY3B2VXN0bnFsYjFVN29Da055QVZ5YXhfbDlhM3FBOUo4NWtveTVJcm1FMFp6aDl1RGpORFNXSFFmSGtDeGF6N0RhRUhGcU1CZWxkNktSWGVnWFBCY3ZYODBTcFhnWElYNHNmRUZKaHBGZ2pPbEpneFFOM2pxU2NrSkI1el83eVlXaTFTdERsTDFrUGxi?oc=5",
    "quelle": "n-tv.de",
    "zeit": "2026-12-01T19:16:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "9105a017bd40fba4",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Abgelöste Brückenteile: B224 in Bottrop auf unbestimmte Zeit gesperrt - tagesschau.de",
+   "t": "Die Bundesstraße B224 in Bottrop ist nach abgelösten Brückenteilen auf unbestimmte Zeit gesperrt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObjA3b0l6MG5SZENzOTZHSGo3Rnlia1V4LXFrTnB2UkVJckFpSjRlRkRDeDlHVVpJSzdCdFkxUUg5OUlFZGQ1NFB6dW84b0w3SU9qZnVZZjJTNmVOc040STdNWGFESi1UWUlTa2xmdl8zeFdjZXp0M0E0STJIR01OUGlGeTYwZll6czFaTkRUenVSSzk5UVZhdEN3SWhpXzExWkkyLUtoZllfOVBYM3VxNXhZTEdSOGMzbnVQVVBWcy12NEFqekRrWFBTZVdnSHNRbFpUanY0eGw4S0dR?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-01T19:16:13+00:00",
    "tag": null
   },
   {
@@ -568,6 +694,20 @@
    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-01T18:26:56+00:00",
+   "tag": null
+  },
+  {
+   "id": "77a16d792fd21c51",
+   "k": "finanzen",
+   "titel": "EZB sagt, digitaler Euro könnte 2029 eingeführt werden, wenn das Gesetz bis Jahresende verabschiedet wird - CoinMarketCap",
+   "t": "Die EZB hält eine Einführung des digitalen Euro im Jahr 2029 für möglich, sofern das Gesetz bis Jahresende verabschiedet wird.",
+   "e": "Der Zeitplan hängt vom Gesetzgebungsverfahren ab, die EZB treibt das Projekt als Zahlungsinfrastruktur voran.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS0h3V0RYeDI0UmdZRUdFUmhSVzM5bFRqdEZLZHN3RFZXdkpZejg0TUY1Mmp1bWlOSmRnWGZZMjFNVEFibWh2OGlCWGdWVW8wcVZmWjN4ZUZ6b2Jsa094eDY0R3RFTy1mUVNNMFFTamVvVUh6MU1BMjZ5R2pxQzFJNmx3ZmxBX0V1Y0swaEI4andYRFdtTENoTg?oc=5",
+   "quelle": "CoinMarketCap",
+   "zeit": "2026-12-01T18:26:54+00:00",
    "tag": null
   },
   {
@@ -3030,6 +3170,20 @@
    "p": false,
    "s": 3,
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZkZUVUJUMGxab2JOY3FRZll5amQtakNrc2pIRkgxS0ZZVkZsaHVOVUFGSWNtdzJicXF1MnVJZlUyWlZ0Q0hGRWtkZ01pVFVwWlk0TWd4WjFYQ3BqUmhnbUR2czI5NWxMUGhpRk82VzJIU2hpNGlBV1BKMXJhOGk3R2tDeW82SEtKWmMtNVBkMWRPYms?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-01T15:10:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "cd98d13ebda0b095",
+   "k": "trading",
+   "titel": "United Internet Aktie News: United Internet am Nachmittag im Aufwind - Finanzen.net",
+   "t": "Die United-Internet-Aktie legt am Nachmittag zu. Gründe nennt die Meldung nicht.",
+   "e": "",
+   "tk": "UTDI",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWkt2ZWJwU1pIcEZFeXFRa1NGTnBRN3VKX1pudmdHdWVDV3ZBdDVoRXpCMUNYcU54WFdyWTB2OE5OYy1acTRqQjZhUUMwZkhmYUlNd1ZyU3gydGt0M1B4ODRCcFdWcDNOZXg5Nm1lTFdlc3hjUWFqcGgzaHJTYmR4X3o4ZmF5VVZqd0hYVHFhNFZib3Q0MUhjeDFTSUI?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-01T15:10:13+00:00",
    "tag": null
@@ -5581,160 +5735,6 @@
    "quelle": "The Block",
    "zeit": "2026-12-01T12:33:31+00:00",
    "tag": null
-  },
-  {
-   "id": "b2225ec3344a0bb4",
-   "k": "welt",
-   "titel": "Spain's right-wing victory could reshape ties with Trump after years of clashes over NATO, Iran",
-   "t": "Nach dem Wahlsieg der Rechten in Spanien ist Ministerpräsident Pedro Sánchez abgelöst. Unklar ist, ob die neue Regierung den US-Zugang zu den Stützpunkten Rota und Morón wiederherstellt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.foxnews.com/politics/spain-right-wing-victory-reshape-ties-trump-years-clashes-nato-iran",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-01T12:30:08+00:00",
-   "tag": null
-  },
-  {
-   "id": "99c4e1cf203d3165",
-   "k": "trading",
-   "titel": "S&P 500 Futures Climb in Premarket Trading; Cerebras Systems, Vicor Lead - Barron's",
-   "t": "S&P-500-Futures steigen im vorbörslichen Handel, Cerebras Systems und Vicor führen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSlB5b3JpVmd4S3pXeVh2em8zTzNCU1dGalVJMzd3b25xZU9ab2JRVXp0YV9scm51ZDk4eG5JWDJYTFVzQ3hqcE9zUGVKRmlnZ1JlLU1Yd3ByTGtacGZBS0VkN3puSDdsV2h4ZVV1M3VoMkIzVk5ISjVRdElhdVhhVWlBSUhhQnVMajJndDJ2YkdPWDM4bGNqQjFwMURoZWpFbGNXY0xOV1dfREx0WGxwT0Z3?oc=5",
-   "quelle": "Barron's",
-   "zeit": "2026-12-01T12:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "f56f2a6968dc60eb",
-   "k": "trading",
-   "titel": "CBRS Stock Jumps On Nvidia Deal: Chipmaker Also Unveils SpaceX Space Computer At GTC Washington - TradingView",
-   "t": "Die CBRS-Aktie steigt nach einer Nvidia-Vereinbarung. Der Chiphersteller stellte zudem auf der GTC Washington einen Weltraumcomputer mit SpaceX vor.",
-   "e": "",
-   "tk": "CBRS, NVDA",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQM25FM0dBSDNtVDlNMGNoRkZFUk5Ra1NQVzR3RE5MRFM1anppQzg2SFA2OVkyMkQxaFUxMUZDOGZLM0NxcEVDYzlwZkl3NHZ6NjFFV2tra0tBTlhQSVpyUVpGNW1WamtRWVcwWE1JdjJ0M3ZwX1VJQVRtalBHZXV1MllYQUV1bmJoR0t4Vk56TjFvcUF2SGdLanRHMVNwRV9OOF9UZEZPd0tKUWpCQ0xRX1JpU3ZCeGExaUVlcVM2ZkV0b1pSX19BOFItdmY0cW83VnZPTnRDQ0NFUlB2VFBkOGJyYmJhQlhFaXlV?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-01T12:29:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "aa24abad022fec27",
-   "k": "deutschland",
-   "titel": "Terrorverdacht in Trier: Viel Aufregung um wenig",
-   "t": "Nach der Ankündigung eines Anschlags durch einen 22-jährigen Jordanier war Trier bis zu seiner Ergreifung im Ausnahmezustand. Laut Bericht bestand offenbar keine reale Gefahr.",
-   "e": "Zeigt, wie stark Behörden und Öffentlichkeit auf Terrordrohungen vor Weihnachtsmärkten reagieren.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.tagesschau.de/inland/innenpolitik/terrorwarnung-trier-100.html",
-   "quelle": "Tagesschau Inland",
-   "zeit": "2026-12-01T12:29:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "af1cceb10a0e0521",
-   "k": "trading",
-   "titel": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
-   "t": "Ein Bitcoin-Investor plant in der Karibik ein Gebiet, in dem nur kryptofokussierte Banken zugelassen wären.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 3,
-   "link": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
-   "quelle": "CoinDesk",
-   "zeit": "2026-12-01T12:29:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "c58326e855351e95",
-   "k": "trading",
-   "titel": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
-   "t": "Nvidia erweitert Programme zu nationaler Sicherheit und Exportkontroll-Compliance. Außerdem verschicken Händler laut WSJ wieder größere Mengen Kupfer aus den USA nach China.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 3,
-   "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-01T12:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c16370f221a9340d",
-   "k": "nrw",
-   "titel": "Aus für Kölner Werk: Vom Fiesta zum Capri –wie Ford Köln mein Leben begleitet hat",
-   "t": "Ford beendet die Fahrzeugproduktion im Kölner Werk. Das Werk baut derzeit zwei E-Autos in einer Schicht.",
-   "e": "Der Abbau des Standorts Köln betrifft Beschäftigte und Zulieferer in NRW und ist ein Beispiel für den Umbruch in der Autoindustrie.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/aus-fuer-ford-in-koeln-vom-fiesta-zum-capri-wie-ford-mein-leben-begleitet-hat-accg-201733527.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-01T12:28:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "c44203fdc547bbd0",
-   "k": "trading",
-   "titel": "Bitcoin-Erholung auf der Kippe: Bestandsaufbau bei Unternehmen stockt, ETFs verzeichnen Abflüsse - CoinDesk",
-   "t": "Die Bitcoin-Erholung gerät ins Stocken: Unternehmen bauen ihre Bestände langsamer auf, und Bitcoin-ETFs verzeichnen Abflüsse.",
-   "e": "Abflüsse aus ETFs und schwächerer Bestandsaufbau bei Firmen sind zwei zentrale Nachfragequellen für Bitcoin, die beide zugleich nachlassen.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU3E1RHlGaWlKR0ZWT21qUTJhMU9kUFlYUEg0bTIzRlBiLVpXQ0dRd2pOaUQ4R2F5M1J0c2xlRktrWm5nSno2YXRzaW5ZeHE0ZHdtTnpxRXY2SExsTnYyeTNPNGxJdGRtU0dzRWZiUFpwLUREMzJsWmdOVzBiN2ViaTZ6RUgwZll3WTBkR1dYZktNMG40bm1KM0V3N1VES3NzR01LVE14ckpaal9NV2pDdFVLdXhsSTJPbUxXVkFB?oc=5",
-   "quelle": "CoinDesk",
-   "zeit": "2026-12-01T12:28:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "6c473e3ecc8ded79",
-   "k": "nrw",
-   "titel": "Iserlohn: Reifen an weiteren 22 Autos zerstochen - IKZ-Online",
-   "t": "In Iserlohn wurden die Reifen an weiteren 22 Autos zerstochen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM3dBaE1MZjIzQTdjSnE5cmVmNmlXY2lXbVF0Tk9TOHdBaDN0cTBpbE9PMHAyR3NZeUlLV1dLdGpLYm1sTk1tdlhjVmlUMmJIMGw1MWpBM0ZCQVAwTUZWRHlBSnBNRDhOUktBbXk4bnZKSkRGaUloYlRKTWotRTRhNGltSzdHcWV2Y2dScjFaT3g3cEs0TEk0RFo0MkpJdDRXNHNFRzN2SXlQS1hJZTN6TWtn?oc=5",
-   "quelle": "IKZ-Online",
-   "zeit": "2026-12-01T12:28:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "135f24f35b6ae769",
-   "k": "finanzen",
-   "titel": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Wichita Eagle",
-   "t": "Wall-Street-Häuser erwarten laut Factbox, dass die Fed 2027 die Zinsen erhöht, weil die Inflation anhält.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDU3lIRW5HSk1ndUo0dTIwdHkyVVI3cHpCbnQyeHYwZ0RMeUIyaGdCLWJGNkc2dDRvTF8tTEtkbmczQTBEZVBtdFBOV2VqZzVUMExUSjJDYXVJZnYxZlVzdTNjTEIxWUV2andWNEJodHV1N3hmLW5IQWs1VQ?oc=5",
-   "quelle": "Wichita Eagle",
-   "zeit": "2026-12-01T12:28:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "107a98baf5b8c91a",
-   "k": "trading",
-   "titel": "Trump setzt alles auf Huang: Warum der Nvidia-Chef zum Risiko werden könnte - T-Online",
-   "t": "Ein Bericht beleuchtet die starke Abhängigkeit der Trump-Politik von Nvidia-Chef Jensen Huang und mögliche Risiken.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3ZpcmVZVDZnTlh6a2JONEtDZ1l4UFRyU2lGemR6LXU4OHlhVVNRazhZazJlLUZoM3B1SVRJd0JmUzhxRG9mREd3cDhnV1EyMnd2NjlPaVNPV243T2dlbVZUS3R4VGZ4Q1FPcGdZek1CektIdVFrTmNyUjRvc1AzMnNvQk0yd05iazJUaFRmNjM5MklKWkFFdDlqbWFmX3BNTE5SbVhoTEx2Q2VZREtLR1RWSGx5em1mSEIyckR3akdFS1FmWml0aw?oc=5",
-   "quelle": "T-Online",
-   "zeit": "2026-12-01T12:27:16+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5752,7 +5752,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -5812,7 +5812,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 26
+    "n": 25
    },
    {
     "name": "WSJ USA",
@@ -5842,7 +5842,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "The Block",
@@ -5858,7 +5858,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 6
+    "n": 7
    },
    {
     "name": "CNBC Investing",
@@ -5889,7 +5889,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 24
+    "n": 23
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -5899,7 +5899,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 38
+    "n": 37
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -5919,7 +5919,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "Google News Fed",
