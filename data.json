@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01T02:15:55.550607+00:00",
+ "aktualisiert": "2026-12-01T02:31:04.925960+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.547 $",
-   "delta": -0.6237145357450135
+   "wert": "60.240 $",
+   "delta": 0.34484227344830737
   },
   {
    "name": "Ethereum",
-   "wert": "1.667 $",
-   "delta": 0.8628613828816554
+   "wert": "1.686 $",
+   "delta": 1.6505226219621285
   },
   {
    "name": "Gold",
-   "wert": "3.620 $",
-   "delta": -1.2521154513814303
+   "wert": "3.628 $",
+   "delta": -1.0420658060806387
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.547 $",
-   "delta": -0.6237145357450135
+   "wert": "60.240 $",
+   "delta": 0.34484227344830737
   },
   {
    "name": "Ethereum",
-   "wert": "1.667 $",
-   "delta": 0.8628613828816554
+   "wert": "1.686 $",
+   "delta": 1.6505226219621285
   },
   {
    "name": "Solana",
    "wert": "73 $",
-   "delta": 2.0225019363992294
+   "delta": 2.957151434116305
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,63 $",
-   "delta": 0.2791243566286239
+   "wert": "82,93 $",
+   "delta": 0.6432020197895794
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,34 @@
   ]
  },
  "items": [
+  {
+   "id": "919c9e6b663bdbc4",
+   "k": "welt",
+   "titel": "INTERVIEW - Thomas Aeschi: «Rückblickend war mein damaliges Verhalten auf der Bundeshaustreppe nicht angemessen»",
+   "t": "Der SVP-Nationalrat Thomas Aeschi entschuldigt sich in einem NZZ-Interview für seine Rangelei auf der Bundeshaustreppe. Er hatte als Favorit für die Bundesratswahl gegolten, bis die SVP-Fraktion zusätzlich Michael Graber nominierte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.nzz.ch/schweiz/thomas-aeschi-rueckblickend-war-mein-damaliges-verhalten-auf-der-bundeshaustreppe-nicht-angemessen-ld.10076694",
+   "quelle": "NZZ",
+   "zeit": "2026-12-01T02:27:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "0befe3fe8b9243d3",
+   "k": "finanzen",
+   "titel": "Southeast Asian Stocks’ Focus Shifting to Borrowing Costs",
+   "t": "Laut Citi belasten derzeit steigende Zinsen stärker die südostasiatischen Aktienmärkte als der Ölpreis.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-01T02:21:00+00:00",
+   "tag": null
+  },
   {
    "id": "93b9922c61a2e667",
    "k": "usa",
@@ -5707,34 +5735,6 @@
    "quelle": "The Block",
    "zeit": "2026-11-30T14:47:51+00:00",
    "tag": null
-  },
-  {
-   "id": "60503bcd8bcdf77d",
-   "k": "finanzen",
-   "titel": "E-Commerce: Viele Händler ziehen ernüchternde Bilanz des Black Friday",
-   "t": "Trotz hoher Rabatte blieben die Umsatzsteigerungen beim Black Friday hinter den Erwartungen zurück. Besonders der stationäre Handel hat laut Bericht Probleme.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/e-commerce-viele-haendler-ziehen-ernuechternde-bilanz-des-black-friday/100272309.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T14:47:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "8b7b15fdb39aac62",
-   "k": "welt",
-   "titel": "Raumfahrt: Isar Aerospace will neue Rakete bauen – so groß wie die „New Glenn“",
-   "t": "Das Start-up Isar Aerospace eröffnet ein Werk bei München und plant eine neue, größere Rakete. Die hohe Nachfrage treibt laut Bericht das Wachstum.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-101-meter-hohe-rakete-bauen/100272343.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T14:47:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5812,7 +5812,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "WSJ USA",
@@ -5889,7 +5889,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 6
+    "n": 7
    },
    {
     "name": "Google News Nasdaq Futures",
