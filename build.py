@@ -151,9 +151,13 @@ def build_prompt(cfg, items, bekannt):
         '"p": true NUR bei einer echten Eilmeldung fuer Trader, sonst false (Regeln unten), '
         '"a": "die ersten drei Woerter der Ueberschrift der Meldung, woertlich abgeschrieben", '
         '"t": "Kurzfassung, sachlich, deutsch, ohne Clickbait und ohne Wertung: 1-2 Saetze, bei Wichtigkeit ab 7 gern 3", '
-        '"e": "Einordnung in einem Satz (warum wichtig, Zusammenhang, Zahlen-Kontext), nur bei Wichtigkeit ab 6, sonst leerer String. '
+        '"e": "Einordnung in einem Satz (warum wichtig, Zusammenhang, Zahlen-Kontext), nur bei Wichtigkeit ab 6 und nicht bei trading-Meldungen mit x, sonst leerer String. '
         'Keine Prognosen, keine Kursziele, keine Anlageempfehlung", '
         '"tk": "nur bei trading: Ticker bzw. Kuerzel der betroffenen Aktien/Coins, z.B. NVDA oder BTC, mehrere mit Komma getrennt (max. 3), sonst leerer String", '
+        '"x": "nur bei trading UND Wichtigkeit ab 7, sonst leerer String: KI-Einschaetzung in 3-4 Saetzen. Erst WARUM sich der Kurs bewegt (belegte Ausloeser aus der Meldung, sonst klar sagen, dass der Grund unklar ist). '
+        'Dann wie die kurzfristige Lage einzuordnen ist: welches Szenario wahrscheinlicher wirkt (Fortsetzung oder Gegenbewegung), was dafuer und dagegen spricht, welche Marken, Termine oder Daten als naechstes zaehlen. '
+        'Nenne Kursmarken nur, wenn sie in der Meldung stehen. Keine Garantie und keine Kauf- oder Verkaufsempfehlung, Unsicherheit offen benennen. Bei hohem Hebel kurz auf das Risiko schneller Ausschlaege hinweisen", '
+        '"r": "nur wenn x gefuellt ist: bullisch, baerisch oder neutral (kurzfristige Tendenz laut deiner Einschaetzung)", '
         '"s": Wichtigkeit 1-10}.\n'
         "Kategorien: finanzen = Zinsen, Notenbanken, Konjunktur, Rohstoffe, Waehrungen und allgemeine Boersenlage weltweit. "
         "trading = Aktien und Krypto aus Sicht eines kurzfristigen Traders: Kursbewegungen und Kursausloeser bei Einzelwerten, Indizes und Coins "
@@ -168,7 +172,7 @@ def build_prompt(cfg, items, bekannt):
         "Bei trading gilt: lieber zu viel als zu wenig behalten. Auch normale Marktmeldungen (Kursbewegungen, Analystenurteile, Firmennews, Krypto-Entwicklungen, Marktueberblicke) behalten, nicht nur Spektakulaeres; sie bekommen dann Score 3-6. Nur Werbung, Tipps und echte Dubletten weglassen.\n"
         "Dubletten (gleiches Ereignis) nur einmal, die beste Meldung. Auch Themen aus 'Bereits gemeldet' weglassen, "
         "ausser es gibt eine wesentliche Neuigkeit.\n"
-        "Score: 9-10 nur bei aussergewoehnlichem Ereignis (Grossunglueck, Anschlag, Boersencrash, ueberraschender Zinsentscheid, "
+        "Score: 9-10 nur bei aussergewoehnlichem Ereignis (Grossunglueck, Anschlag, Boersencrash, ueberraschender Zinsentscheid, Tod oder Ruecktritt weltbekannter Wirtschaftsgroessen (z.B. Warren Buffett), "
         "schwere Lage in Iserlohn/Maerkischer Kreis). 7-8 wichtig (z.B. Notenbank-Entscheidungen, grosse Politik, grosse Marktbewegungen). "
         "4-6 normal. 1-3 kaum relevant. Bei trading: 7-8 = grosse Bewegung bei Einzelwert oder Coin mit klarem Ausloeser, Zahlen grosser Konzerne, "
         "Regulierung oder ETF-Entscheidungen, grosse Hacks oder Liquidationswellen; 9-10 nur bei marktweitem Schock oder Crash.\n"
@@ -459,6 +463,56 @@ def push(topic, tg, title, message, link=None, prio=4):
     if tg:
         telegram(tg[0], tg[1], title, message, link)
 
+# ---------------------------------------------------------------- Dubletten
+_STOP = set("der die das den dem des ein eine einer und oder mit von fuer für auf im in am an zu zum zur ist sind wird werden wurde nach bei als auch nicht the and for with from after its has have will says said".split())
+
+def _tok(s):
+    s = re.sub(r"\s[-–|]\s[^-–|]{2,40}$", "", str(s or ""))  # ' - Quelle' am Ende weg
+    return frozenset(w for w in re.findall(r"\w+", s.lower()) if len(w) > 2 and w not in _STOP)
+
+def aehnlich(a, b, schwelle=0.5):
+    ta, tb = _tok(a), _tok(b)
+    if len(ta) < 3 or len(tb) < 3:
+        return False
+    inter = len(ta & tb)
+    kl = min(len(ta), len(tb))
+    return (kl >= 4 and inter / kl >= 0.75) or inter / len(ta | tb) >= schwelle
+
+def ist_dublette(x, y):
+    """Gleiches Ereignis? Vergleicht Ueberschrift und KI-Kurzfassung (die ist immer deutsch)."""
+    if aehnlich(x.get("titel"), y.get("titel"), 0.55):
+        return True
+    if aehnlich(x.get("t"), y.get("t"), 0.42):
+        return True
+    tx = {a.strip() for a in str(x.get("tk") or "").upper().split(",") if a.strip()}
+    ty = {a.strip() for a in str(y.get("tk") or "").upper().split(",") if a.strip()}
+    if tx & ty and aehnlich(x.get("t"), y.get("t"), 0.28):
+        return True
+    return False
+
+def entdoppeln(items, neu_ids=()):
+    """Behaelt pro Ereignis nur eine Meldung (die wichtigste; bei Gleichstand die bereits vorhandene)."""
+    rang = sorted(items, key=lambda i: (-(i.get("s", 1) + (0 if i["id"] in neu_ids else 1)), 0 if i.get("x") else 1, i["zeit"]))
+    keep = []
+    for it in rang:
+        for k in keep:
+            if abs(_zeit(it) - _zeit(k)) < 36 * 3600 and ist_dublette(it, k):
+                auch = k.setdefault("auch", [])
+                if it["quelle"] != k["quelle"] and it["quelle"] not in auch and len(auch) < 4:
+                    auch.append(it["quelle"])
+                if it.get("p") and k.get("k") == "trading":
+                    k["p"] = True
+                break
+        else:
+            keep.append(it)
+    return keep
+
+def _zeit(i):
+    try:
+        return dt.datetime.fromisoformat(i["zeit"]).timestamp()
+    except Exception:
+        return 0
+
 # ---------------------------------------------------------------- Main
 def main():
     cfg = load_json(CFG_PATH, {})
@@ -473,7 +527,7 @@ def main():
     now = time.time()
     heute = now_dt.strftime("%Y-%m-%d")
     if state.get("push", {}).get("datum") != heute:
-        state["push"] = {"datum": heute, "anzahl": 0, "fehler_gemeldet": ""}
+        state["push"] = {"datum": heute, "anzahl": 0, "tg_anzahl": 0, "fehler_gemeldet": ""}
 
     seen = state.setdefault("seen", {})
     per_feed, feed_status = fetch_items(cfg)
@@ -487,12 +541,23 @@ def main():
                 ids.add(it["id"])
                 keep.append(it)
         dedup.append(keep)
+    # offensichtliche Dubletten (fast gleiche Ueberschrift wie schon vorhanden) gar nicht erst bewerten
+    vorhanden = [i["titel"] for i in data.get("items", [])]
+    for f in dedup:
+        keep = []
+        for it in f:
+            if any(aehnlich(it["titel"], v, 0.6) for v in vorhanden):
+                seen[it["id"]] = now
+                continue
+            vorhanden.append(it["titel"])
+            keep.append(it)
+        f[:] = keep
     batch = round_robin(dedup, cfg.get("max_items_pro_lauf", 60))
     log(f"{len(batch)} neue Meldungen")
 
     neue_items = []
     if batch:
-        bekannt = [i["titel"] for i in sorted(data.get("items", []), key=lambda x: x["zeit"], reverse=True)[:30]]
+        bekannt = [i["titel"] for i in sorted(data.get("items", []), key=lambda x: x["zeit"], reverse=True)[:60]]
         try:
             if api_key:
                 rated = ask_claude(cfg, batch, bekannt, api_key)
@@ -508,15 +573,20 @@ def main():
                     e = str(r.get("e") or "").strip() if s >= 6 else ""
                     tk = str(r.get("tk") or "").strip()[:40] if k == "trading" else ""
                     p = bool(r.get("p")) and k == "trading"
+                    x = str(r.get("x") or "").strip()[:900] if (k == "trading" and s >= 7) else ""
+                    rr = str(r.get("r") or "").strip().lower() if x else ""
+                    rr = rr if rr in ("bullisch", "baerisch", "neutral") else ""
+                    if x:
+                        e = ""
                     if not titel_passt(r.get("a"), it["titel"]):
                         log("Zuordnung unsicher, nutze Feed-Text:", it["titel"][:60])
                         k = it["hint"] if it["hint"] in CATS else "welt"
-                        s, e, tk, p = 4, "", "", False
+                        s, e, tk, p, x, rr = 4, "", "", False, "", ""
                         t = (it["text"][:200] or it["titel"]).strip()
                 except Exception:
                     continue
                 neue_items.append({
-                    "id": it["id"], "k": k, "titel": it["titel"], "t": t, "e": e, "tk": tk, "p": p, "s": s,
+                    "id": it["id"], "k": k, "titel": it["titel"], "t": t, "e": e, "tk": tk, "p": p, "s": s, "x": x, "r": rr,
                     "link": it["link"], "quelle": it["quelle"],
                     "zeit": dt.datetime.fromtimestamp(it["zeit"], dt.timezone.utc).isoformat(),
                     "tag": it["tag"],
@@ -543,6 +613,13 @@ def main():
                 behalten.append(i)
         except Exception:
             pass
+    neu_ids = {i["id"] for i in neue_items}
+    vorher = len(behalten)
+    behalten = entdoppeln(behalten, neu_ids)
+    if vorher != len(behalten):
+        log(f"{vorher - len(behalten)} Dubletten entfernt")
+    ids_da = {i["id"] for i in behalten}
+    neue_items = [i for i in neue_items if i["id"] in ids_da]
     behalten.sort(key=lambda x: x["zeit"], reverse=True)
     behalten = behalten[:400]
 
@@ -557,6 +634,8 @@ def main():
         max_n = cfg.get("push_max_pro_tag", 5)
         min_eil = cfg.get("push_min_score_eil", 7)
         min_w = cfg.get("push_min_score_watchlist", 8)
+        tg_min = cfg.get("telegram_min_score", 9)
+        tg_max = cfg.get("telegram_max_pro_tag", 3)
         kandidaten = []
         for i in neue_items:
             w = watch_hit(cfg, i)
@@ -570,8 +649,13 @@ def main():
                 continue
             try:
                 kopf = ("WATCHLIST " + w) if w else (("AKTIEN/KRYPTO" + (" " + i["tk"] if i.get("tk") else "")) if i["k"] == "trading" else i["k"].upper())
-                push(topic, tg, f"{kopf}: {i['titel']}", i["t"], i["link"])
+                tg_ok = bool(tg) and i["s"] >= tg_min and state["push"].get("tg_anzahl", 0) < tg_max
+                if not topic and not tg_ok:
+                    continue
+                push(topic, tg if tg_ok else None, f"{kopf}: {i['titel']}", i["t"], i["link"])
                 state["push"]["anzahl"] += 1
+                if tg_ok:
+                    state["push"]["tg_anzahl"] = state["push"].get("tg_anzahl", 0) + 1
             except Exception as ex:
                 log("Push fehlgeschlagen:", ex)
 
@@ -607,7 +691,7 @@ def main():
     # Archiv fuer "Frag dein Dashboard" und den Trading-Berater: Meldungen 7 Tage aufbewahren (liegt in state.json)
     archiv = state.get("archiv") or {}
     for i in behalten:
-        archiv[i["id"]] = {k: i.get(k) for k in ("id", "k", "titel", "t", "e", "tk", "s", "quelle", "zeit", "link")}
+        archiv[i["id"]] = {k: i.get(k) for k in ("id", "k", "titel", "t", "e", "tk", "x", "r", "s", "quelle", "zeit", "link")}
     arch_grenze = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=cfg.get("archiv_tage", 7))
     def _jung(x):
         try:
