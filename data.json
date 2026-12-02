@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-02T10:01:26.365280+00:00",
+ "aktualisiert": "2026-12-02T10:16:14.731601+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "129,74 €",
-   "delta": -0.18080868819383422
+   "wert": "129,75 €",
+   "delta": -0.1731149012883515
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,02 €",
-   "delta": -1.4188705822763548
+   "wert": "45,03 €",
+   "delta": -1.4013536120097703
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "223,50 €",
-   "delta": 0.06715643267762861
+   "wert": "223,30 €",
+   "delta": -0.022389121177113225
   },
   {
    "name": "Bitcoin",
-   "wert": "59.643 $",
-   "delta": -2.101415146724573
+   "wert": "59.599 $",
+   "delta": -2.269125366469551
   },
   {
    "name": "Ethereum",
    "wert": "1.666 $",
-   "delta": -2.107240916946905
+   "delta": -2.317910726168922
   },
   {
    "name": "Gold",
    "wert": "3.649 $",
-   "delta": 0.595419938772701
+   "delta": 0.5871502360950354
   },
   {
    "name": "EZB Zins",
@@ -65,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.580",
-   "delta": 0.08212129719873396
+   "wert": "25.581",
+   "delta": 0.0884596227479717
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "19,81",
-   "delta": 2.855658175400211
+   "wert": "19,83",
+   "delta": 2.9595003340830983
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.643 $",
-   "delta": -2.101415146724573
+   "wert": "59.599 $",
+   "delta": -2.269125366469551
   },
   {
    "name": "Ethereum",
    "wert": "1.666 $",
-   "delta": -2.107240916946905
+   "delta": -2.317910726168922
   },
   {
    "name": "Solana",
    "wert": "72 $",
-   "delta": -1.5017063492857003
+   "delta": -1.4185986937699244
   },
   {
    "name": "Rohöl WTI",
-   "wert": "87,44 $",
-   "delta": 1.1919873790518842
+   "wert": "87,73 $",
+   "delta": 1.5275966693072185
   },
   {
    "name": "EUR/USD",
@@ -133,6 +133,216 @@
  },
  "items": [
   {
+   "id": "7b0cbf25ac182fd7",
+   "k": "trading",
+   "titel": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+   "t": "Laut Aussagen von Abgeordneten hat Nvidia-Chef Jensen Huang eingeräumt, dass Nvidia-Chips nach China umgeleitet wurden. Huang sagte, Nvidia habe keine eingeschränkten Chips an Kunden verkauft, von denen es glaubte, sie würden Chips nach China umleiten.",
+   "e": "Die Aussage kann Fragen zu Exportkontrollen und Nvidias China-Geschäft aufwerfen und damit die Nvidia-Aktie beeinflussen.",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-02T10:11:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "3a5b2a6130de198c",
+   "k": "usa",
+   "titel": "Trump-Schwiegersohn steht heftig in der Kritik – wegen Putin - RUHR24",
+   "t": "Trumps Schwiegersohn steht wegen seines Verhältnisses zu Putin in der Kritik.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQVNWakF2V1I0dGlEUkJscGZkVTlJTE00RjlMaERKa0xycF9kVXUwRXZaVDV4LWk4TWJiZXloTm9VVUkwNTNmSFp4T3A4dXI1ZTJpTVlOVzNNbU1UMkVhWnRaS0ktUnlWcER2SU42dGpsT29IejUxSXpSR3llbTJacDdIa3N1YnRkVXBnZG90eDZVcExQaFRNQlJJLXJKV3BQUUdBUUZMeEgyUlJPakJ5RFF0bVRlZVBBUjFHeXEzRmdMcHc?oc=5",
+   "quelle": "RUHR24",
+   "zeit": "2026-12-02T10:05:56+00:00",
+   "tag": null
+  },
+  {
+   "id": "d570fe2d4668292e",
+   "k": "nrw",
+   "titel": "Fast 10.000 Lehrkräfte mehr im Schuldienst als zu Beginn der Legislaturperiode - Land.NRW",
+   "t": "Im NRW-Schuldienst sind fast 10.000 Lehrkräfte mehr tätig als zu Beginn der Legislaturperiode.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXJVT2xWYTR2RDNRdE9QTWhrMktQZnhLNnlvNjBuLVgyeXJIQUg1UnR0eDlkTkFzbEYwVngxTUhLdTBOblRqSEtUYnh3eDRaWnFOcGlFeGJXby1CU2lHTk1aNlBBNWlma3pSeHdNa3gwbVpWN0lqdVpiZ3NoRU5aUGw2RlRMYTFNYlYzdDB0Z2NDd2FVV2w0eWxyQTBXS01lbEtJWU5sU1R2U0JKVjNFTjR4TVNJSzQ?oc=5",
+   "quelle": "Land.NRW",
+   "zeit": "2026-12-02T10:05:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "6fafc75f5680ac2e",
+   "k": "trading",
+   "titel": "Industrie: 30 Prozent schneller – Mercedes will Produktion und Entwicklung radikal verändern",
+   "t": "Mercedes will neue Fahrzeuge mithilfe von KI in 40 statt 57 Monaten entwickeln und setzt dabei trotz Sparprogramm auf den Standort Deutschland.",
+   "e": "",
+   "tk": "MBG",
+   "p": false,
+   "s": 5,
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/industrie-mercedes-will-produktion-und-entwicklung-radikal-veraendern/100266577.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T10:05:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "022694dbb353577a",
+   "k": "welt",
+   "titel": "Die Sonde «Gaia» hat den Blick auf die Milchstrasse revolutioniert – nun wird ihr bisher grösster Datensatz publik",
+   "t": "Die europäische Raumfahrtbehörde veröffentlicht den bisher größten Datensatz der Sonde Gaia mit 1,5 Billionen Beobachtungen von 2,8 Milliarden Himmelsobjekten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.nzz.ch/panorama/die-sonde-gaia-hat-den-blick-auf-die-milchstrasse-revolutioniert-nun-wird-ihr-bisher-groesster-datenschatz-publik-ld.10080836",
+   "quelle": "NZZ",
+   "zeit": "2026-12-02T10:03:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "0ea887ff2858aa76",
+   "k": "deutschland",
+   "titel": "Koalition einigt sich auf Spritpreisdeckel – auch Autobahntankstellen betroffen",
+   "t": "Die Koalition hat sich auf einen Spritpreisdeckel geeinigt, der ab Januar gilt und auch Autobahntankstellen betrifft.",
+   "e": "Ob der Treibstoff dadurch tatsächlich günstiger wird, ist wegen einer anderen gesetzlichen Regelung offen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.welt.de/politik/deutschland/article6b0fe38739eb86163fa33c5e/spritpreisdeckel-koalition-einigt-sich-auf-regelung-auch-autobahntankstellen-betroffen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-02T10:02:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "c8e517d8212361ff",
+   "k": "nrw",
+   "titel": "Humboldt-Ranking 2026: Nordrhein-Westfalen Spitzenreiter bei Gastaufenthalten - Land.NRW",
+   "t": "Nordrhein-Westfalen liegt im Humboldt-Ranking 2026 bei Gastaufenthalten von Forschenden an der Spitze.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOEFjVmdTTkstbEVZVGxGUTk4THpWUGo2R2VseXVZRmRETUNYZElOTGtFMjBMdnBqZEc3R3JzdE04UVA0N1VPM0V0V0dLSnhQdFdrUU1sNlVid3JGWGVGSWRzSlhMenlqUXpVYmpVTDhDcUdlXzFRU2lPaVJQOWtxdG85TXVfbjVDclpLN0hoQzcxcTk3MV9pVXc3dXNZa2E3TUgxR2NObmdZaWotajIyQ3pHb00?oc=5",
+   "quelle": "Land.NRW",
+   "zeit": "2026-12-02T10:01:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "889bb2b452324372",
+   "k": "trading",
+   "titel": "Stock Futures Turn Mixed As AI Stocks Retreat — MU, MRVL, NVDA, AMD In Focus - TradingView",
+   "t": "US-Aktienfutures tendieren uneinheitlich, nachdem KI-Werte nachgaben. Im Fokus stehen Micron, Marvell, Nvidia und AMD.",
+   "e": "",
+   "tk": "MU, MRVL, NVDA, AMD",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMXV1dHBfRTNLV1RCVFVtcktJUVdfTGs5UFo3OGpkdVJHcWdUR3FXTUp6OUhnbTRObVl4YVFMZ3VZVkJJeVZwMG9QZlVIU0tVR1ZETHJkSS1fNDZOMXlSWnRvMUQya1NFY0E1bU9jZjlrOXNUTEltSGpVcHdWa0l0YnJmd2hrb05zVXE1YUhDV1dEMmpTQ212ck9tNFoxeldMRW1UQTA3VjUyQW9YRnJSYjFpaHJaMXFVXzRZb21VZjEySnh2LXBlSFpOLUE?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-02T10:01:11+00:00",
+   "tag": null
+  },
+  {
+   "id": "94dbadc80f1ab28b",
+   "k": "trading",
+   "titel": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed as Trump Hails ‘Most Significant Bipartisan Vi - Benzinga",
+   "t": "Dow-Jones- und S&P-500-Futures tendieren uneinheitlich, nachdem Trump ein parteiübergreifendes Gesetzesvorhaben gelobt hat.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPeThyZzJiV1k3U2UweG5fZElzY0JDNkVxc2gtbU50bHBkdHFUZUd2azZ4ZnJObW9XdURsWnZQMF81azdfVVVxWlR1cnRiU3J5ODM0d2FlSnNmMDlTaWdmV09VVmx4aU1CaWJsczFXcDlRX3A2MFd1eE4wSWhOdTBWbUpzV0hPMUFLNC12NUoyR1N5aFpSVThra2VNUkNFSERMVW9GdzMyQ2xTSFNpQnRwQ05xSEFQX005dU9GMWxJbGVNaFpFc0NtZmhmTlpBbk1McjVMYy1MU3g4cXMyc2g0U0d5b2w0YmdJMG5VMkVEb2VTWVJRY2hQQXRtX0g4QnkzYzVIamdqWTg2d1lqcldaRjJWWThaejBGM3JqcEFmVV9pMjB2YnFCSEtUZVJXajh4bjl3amV3UmJjdWVk?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-02T10:01:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "0f71569485e8561e",
+   "k": "trading",
+   "titel": "Asia Techonomics: China verschärft Exportregeln für Roboter – Aktien der Firmen fallen",
+   "t": "China verschärft die Exportregeln für Roboter, darunter Vierbeiner, Komponenten und Software. Die Aktien betroffener Firmen gaben nach.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.handelsblatt.com/meinung/kolumnen/asia-techonomics-china-ruestet-mit-robotern-im-handelsstreit-auf/100274129.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T10:00:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "edb1f1605d429881",
+   "k": "usa",
+   "titel": "Red-state AGs plot new legal strategy to challenge Democratic Congress after Texas flips blue",
+   "t": "Republikanische Generalstaatsanwälte planen nach dem Machtwechsel im Kongress neue rechtliche Schritte gegen die Biden-Umweltbehörde EPA und gegen PBMs.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.foxnews.com/politics/red-state-ags-plot-new-legal-strategy-challenge-democratic-congress-texas-flips-blue",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-02T10:00:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "ad402dc45c3e79fb",
+   "k": "usa",
+   "titel": "Supreme Court takes on make-or-break gun test, pitting ‘common use’ against ‘unusually dangerous’ for AR-15s",
+   "t": "Der Supreme Court verhandelt über Verbote des AR-15 in Cook County und Connecticut und prüft, wie weit das Bruen-Urteil von 2022 reicht.",
+   "e": "Das Urteil könnte die Reichweite des US-Waffenrechts grundsätzlich bestimmen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.foxnews.com/politics/supreme-court-takes-make-or-break-gun-test-pitting-common-use-against-unusually-dangerous-ar-15s",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-02T10:00:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "fe4584b71cb3ed2d",
+   "k": "nrw",
+   "titel": "Feuer in Nordrhein-Westfalen: Familie wohl im Schlaf überrascht – Mutter und Tochter sterben bei Hausbrand - swp.de",
+   "t": "Bei einem Hausbrand in Nordrhein-Westfalen sind Mutter und Tochter gestorben. Die Familie wurde vermutlich im Schlaf überrascht.",
+   "e": "Tödliche Brände in der Nacht betreffen oft Schlafende, die kaum Zeit zur Flucht haben.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc04xcG1DWmZrWG56czlZYm5OOU9MMWowS2FaeFc5ZGhnUERmZW9vS1dmNFRvWDg2bktwMkdIQm4zWm04VHh4ejd1OEJKQUdSUUd1YTJYX3NBR0FZcmltU0VUa05CRTYyMzhrS1RqM0psa29zWElGbnpKQ0dndVNTcVNaVWxlM1c4WFE4ZnF4UW9LaElXUm9PX1hWTG11SEFPUEhDZ2JrcmNERzByR3JmUkdxTFNKTjdRUnctNUZNaldDMHEwLU5mVm5zdEtUYXFCTXl0SnRuelRZbWhxMDFZ?oc=5",
+   "quelle": "swp.de",
+   "zeit": "2026-12-02T10:00:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "d00f432cf4f91d0d",
+   "k": "finanzen",
+   "titel": "EZB teilt bei siebentägigem Dollar-Tender 107 Millionen zu - MarketScreener Schweiz",
+   "t": "Bei dem siebentägigen Dollar-Tender der EZB wurden 107 Millionen Euro zugeteilt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUnh1bjhmRWdtZWRPSWgwS0t4dHlYOEVSUzZBU2dTSVFMZXNhNjhIaEJlelp2VnM2bDU5RXRjbUdrRkc1azZWNVNIM01jbEpJQ1kxbmN3bkk4WmZNZ21PYkV1UDRaWTltRGdhRkphUHJiUjdtYmNMV2tHOU1hTnZ0VnZENmZyZWJ0WGtkcU9iWWNsNjZBMFEzaDhzZjJ6ZmRGZzUxZWtzRV9mTkdGNXlhWXYxa1NrcDM4X21Qc3dWRlUzQXM?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-02T09:58:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "169c002d00395e95",
+   "k": "deutschland",
+   "titel": "„Den Babyboomern mutet man gar nichts zu“ – Ökonomen kritisieren Rentenkompromiss",
+   "t": "Die Koalition will den Streit um die abschlagsfreie Frührente mit langen Übergangsfristen entschärfen. Ökonomen wie Bernd Raffelhüschen kritisieren den Kompromiss als Schonung der Babyboomer zulasten der Jüngeren.",
+   "e": "Die Debatte betrifft die künftige Finanzierung der Rentenkasse und die Lastenverteilung zwischen Generationen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.welt.de/wirtschaft/article6b0fb1d1741a4ef94785ba7f/rente-den-babyboomern-mutet-man-gar-nichts-zu-heftige-kritik-an-kompromiss.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-02T09:56:00+00:00",
+   "tag": null
+  },
+  {
    "id": "a5243e8f24ccf3b3",
    "k": "deutschland",
    "titel": "„Links-rechts-Schema erscheint überholt“ – FDP distanziert sich von „vermeintlicher Mitte“",
@@ -161,6 +371,20 @@
    "tag": null
   },
   {
+   "id": "b0acabb9ef074e1f",
+   "k": "finanzen",
+   "titel": "Würdigungen: Vom Silicon Valley bis Omaha: Wirtschaft und Politik trauern um den Star-Investor",
+   "t": "Wirtschaft und Politik würdigen den verstorbenen Investor Warren Buffett, unter anderem Tim Cook und Bill Gates.",
+   "e": "Buffett gilt als einer der erfolgreichsten Investoren; seine Berkshire-Hathaway-Beteiligungen wie Apple sind für Anleger weiterhin relevant.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/warren-buffett-wirtschaft-und-politik-trauern-um-den-star-investor/100274282.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T09:52:42+00:00",
+   "tag": null
+  },
+  {
    "id": "78beea1806c9ac6b",
    "k": "trading",
    "titel": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
@@ -186,6 +410,20 @@
    "link": "https://www.nzz.ch/international/nahostkonflikt-belastet-juedische-diaspora-ein-kurswechsel-gefordert-ld.10072613",
    "quelle": "NZZ",
    "zeit": "2026-12-02T09:50:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "d72f85a805b0d586",
+   "k": "deutschland",
+   "titel": "Bau: Fördertopf für energieeffiziente Neubauten ist leer",
+   "t": "Die Mittel des Förderprogramms für energieeffiziente EH55-Neubauten sind schneller ausgeschöpft als erwartet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.handelsblatt.com/politik/deutschland/bau-foerdertopf-fuer-energieeffiziente-neubauten-ist-leer/100274403.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T09:50:28+00:00",
    "tag": null
   },
   {
@@ -312,6 +550,20 @@
    "link": "https://www.handelsblatt.com/finanzen/geldpolitik/konjunktur-schweizer-inflation-erneut-gesunken/100274366.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-02T09:42:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "401798fa52cee341",
+   "k": "welt",
+   "titel": "Ottawa warns Canadians heading to America: Your cheques could be rejected starting Dec. 4. Here's what to do - Money.ca",
+   "t": "Die kanadische Regierung warnt Reisende in die USA, dass ihre Schecks ab dem 4. Dezember abgelehnt werden könnten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnBaLWt6OG96b2I0TVhRSVdYSVpGQW1xTDl1NVo0cHdVZjJsNEpzejBaUGpIUmF1TmR2Y1l1WFZsSTAwS01YendpZEEwX2Ytbmp5OEl6TUpSMmZqbDl2WEFFeFRMTWt5VjZzcnJjN2pubjlXMmR3eVREUmw5NXRDMUdB?oc=5",
+   "quelle": "Money.ca",
+   "zeit": "2026-12-02T09:35:08+00:00",
    "tag": null
   },
   {
@@ -618,6 +870,20 @@
    "p": false,
    "s": 4,
    "link": "https://www.welt.de/wirtschaft/article6b0fd3272b2d12c57f5d354a/ford-aus-in-koeln-das-ist-der-neue-trend-in-der-automobilindustrie-dudenhoeffer-rechnet-mit-standort-deutschland-ab.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-02T09:11:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "c69dc103125fce0a",
+   "k": "finanzen",
+   "titel": "Nach Ford-Aus in Köln – Dudenhöffer wirft auch deutschen Autobauern „falsches Produktionsmodell“ vor",
+   "t": "Ford stellt die Produktion in Köln ein. Der Autoexperte Ferdinand Dudenhöffer sieht die Ursachen vor allem bei Ford selbst und beim Produktionsmodell der Autoindustrie.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.welt.de/wirtschaft/article6b0fd3272b2d12c57f5d354a/ford-aus-in-koeln-dudenhoeffer-wirft-auch-deutschen-autobauern-falsches-produktionsmodell-vor.html",
    "quelle": "Welt",
    "zeit": "2026-12-02T09:11:58+00:00",
    "tag": null
@@ -2401,6 +2667,20 @@
    "tag": null
   },
   {
+   "id": "a8aa23c5b4d6dddf",
+   "k": "trading",
+   "titel": "Bitcoin-Kurs: American Bitcoin vereinbart Transaktion über rund 460 Mio. USD - ad-hoc-news.de",
+   "t": "American Bitcoin hat eine Transaktion über rund 460 Mio. USD vereinbart.",
+   "e": "",
+   "tk": "BTC, ABTC",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSXM0MWotZUJNeFlnazhPd0dpT2FxbEVXZUVHZXZoZVNIT2xGQkd0SDNTN3dDVWp2RWo1VTdiNndBcS1sSjFLOXR4YnYzOGFZRDlaWDdBUzlFMi10TFdCY3hFZlFtaklEWXRvTjRqZ2lvcmxRRWJZSWh5MEVwVEc5d3BiVXFCQUl0d3NldkdYNHdOVHZRNGFKLVh3dkU0VGlYYmwzZEs5aURaMFhGSmtLanF1SGltU0QtWklvRDM3cml1NS1RZzE0OWZCLWpzYy1Rdjc4?oc=5",
+   "quelle": "ad-hoc-news.de",
+   "zeit": "2026-12-02T06:42:20+00:00",
+   "tag": null
+  },
+  {
    "id": "da906ffe95748a0c",
    "k": "trading",
    "titel": "Börsenausblick: Rückenwind für den DAX",
@@ -3854,6 +4134,20 @@
    "link": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
    "quelle": "CNBC",
    "zeit": "2026-12-02T04:13:55+00:00",
+   "tag": null
+  },
+  {
+   "id": "ebb17554db0f7753",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Tierquälerei-Prozess: Mieter wollten Mäuse fangen und landen vor Gericht - tagesschau.de",
+   "t": "Mieter stehen in Nordrhein-Westfalen vor Gericht, weil sie Mäuse gefangen haben sollen. Der Fall ist ein Tierquälerei-Verfahren.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd2dFVVlsRk9kWjlIM21EQkdVY1lLeEF6WF9rRThoQTlJVURSMVBOOXctd3RSWWNJNEp0V1FuSFByazdKMnMyNjM2NFdaUS15NFdOZVJNSXZKY193cFhBTDYwb21WTzdXZmJQMEtfbUJYYy11QzZTR091UVVKR243Vl8wTHBYWUxpVFR6cDRUVUpRQVJ1Wi1rY2d5RHN6Sy1BQ0ZQMnNDc3U4RzNORFNEU0pIdHFiZnZpYVBZNTBMMTljVThCeTBnT2IxelRTMEhCbFpHNENTZXZuamts?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-02T04:05:00+00:00",
    "tag": null
   },
   {
@@ -5437,300 +5731,6 @@
    "quelle": "Fox News Politik",
    "zeit": "2026-12-01T21:43:18+00:00",
    "tag": null
-  },
-  {
-   "id": "010db89c81029764",
-   "k": "trading",
-   "titel": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound - Investor's Business Daily",
-   "t": "Die Dow-Jones-Futures haben ein wichtiges Kursniveau überwunden. Nvidia und Bloom Energy führen die Erholung bei KI-Werten an.",
-   "e": "",
-   "tk": "NVDA, BE",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5",
-   "quelle": "Investor's Business Daily",
-   "zeit": "2026-12-01T21:43:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "13d5008a9a48ac33",
-   "k": "trading",
-   "titel": "GitLab hebt Prognose nach starken Quartalszahlen an – Aktie springt nachbörslich um 25 % an - Investing.com Deutsch",
-   "t": "GitLab hat die Prognose nach starken Quartalszahlen angehoben; die Aktie springt nachbörslich um rund 25 Prozent.",
-   "e": "Eine Prognoseanhebung nach Quartalszahlen mit einem Kurssprung dieser Größe ist ein klarer kurzfristiger Kursauslöser.",
-   "tk": "GTLB",
-   "p": true,
-   "s": 8,
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWmNNelQtMnhxQ0ZCYU1QWjhPY3hTSjJSd0ZEMS1zdGp5ODZqYjByOElCUTVmbnZoblBSSWFDVjc2LUQ0NUhQRl9KUzV2cEh3T2xLNjNEbzdCMWtWY2ZUZXhINXlyaEpGanJJWm15bHlFS2pZOGFBWklDRGZPUEZrZldNb19XZk80cXdBYWlmSHVyV3lvZUgyOWZsaFRfdEZUT05kSnJXcWcxaWR4cmlqQWNkZFVpXy1aUF85TzJvWVQxZG5LcmxXa3lfYnY3ZmJmS0E?oc=5",
-   "quelle": "Investing.com Deutsch",
-   "zeit": "2026-12-01T21:42:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d5ec8f3b9d6b7650",
-   "k": "trading",
-   "titel": "MongoDB-Aktie: Quartalszahlen Q3 GJ 2027 schlagen die Erwartungen – doch die Aktie bricht nachbörslich um 12 Prozent ein - AktienCheck.de",
-   "t": "MongoDB hat für das dritte Quartal des Geschäftsjahres 2027 die Erwartungen übertroffen. Die Aktie fiel nachbörslich dennoch um rund 12 Prozent.",
-   "e": "Der Kursrückgang trotz Zahlenbeat zeigt, dass der Ausblick oder die Erwartungen an die Zukunft den Markt stärker bewegen als das aktuelle Quartal.",
-   "tk": "MDB",
-   "p": true,
-   "s": 8,
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT09vTVY0U1l6ZjN3ektJX29zby1kcG0zNnhYY0xMaVhmSGdCeWVRMzNSQ2FqbVF4cUwwY2tXMnFNUXBUdVVtT1JKY0ZmcXo2TFRST2swRjNYeFdsU1ZydVY1dExwQWJXLXlyS1d2NTVnbmE4NVByREpXNzROVERRa3VrVU84aGZOUG1UODlMZUtXSmk5cXRiM0FCWkJUNkM3XzRETXpSMFJHbHluN293?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-01T21:39:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "36f14157684522ad",
-   "k": "trading",
-   "titel": "CrowdStrike Aktie: Nasdaq100 Verlierer des Tages – kleine Delle nach dem Milliarden-Meilenstein - AktienCheck.de",
-   "t": "CrowdStrike gehört im Nasdaq-100 zu den größten Verlierern des Tages, nachdem die Aktie zuvor einen Umsatzmeilenstein in Milliardenhöhe erreicht hatte.",
-   "e": "",
-   "tk": "CRWD",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRnZKNEdDcFpYM1pNd253SDVuYVZwN09xSXZZWEU2bVJqTXRzcmZ5V2pUcjVNVjdPdGhUV1NybTBraWhSYTZIeUVjbWNkWF83MzhvVDJfUDFqWUZfZmdMM1JseUNXZE55b0tZbzNKbzQxVUlmU2l2UXl6blp2UGc3NnFSM3lKcmRxYmlOR0hzeF9xazQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-01T21:36:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "39773d81db0c441e",
-   "k": "welt",
-   "titel": "Macron schließt Comeback als Präsident im Jahr 2032 nicht aus",
-   "t": "Frankreichs Präsident Emmanuel Macron hält eine spätere Rückkehr ins Präsidentenamt im Jahr 2032 offen. Seine Beliebtheit ist derzeit gering.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://www.welt.de/politik/ausland/article6b0f178639eb86163fa325f5/emmanuel-macron-wichtigste-aufgabe-praesident-schliesst-comeback-2032-nicht-aus.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-01T21:36:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "4b1dd21afab5a22e",
-   "k": "trading",
-   "titel": "Stocks Finish Higher on Resurgence of the AI Trade - TradingView",
-   "t": "US-Aktien schlossen höher, getragen von einer Erholung des KI-Handels.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDAwRmFyUVBKX2pCRzZ0M2pBSGFlX1VKSXFIT2JybXZqRTVrSjFTUmtmXzBzMjh4Y3pSZVh1aU9XUjFFSEhtaEdKdkpxUE9iUkU2SlAxM1BTOGl3eWs4TG1ja0Rpd1BLVGNXdjJfM09KenNZWVJWQXA5Z0JZQ1p1SkxJT2lGWVVsc2Z1c0xQOVEzTWxwdEtwWll3dUpQbEJxNF8yY3B0bmRaVnh6SkE?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-01T21:34:03+00:00",
-   "tag": null
-  },
-  {
-   "id": "143ac61ccfa62d42",
-   "k": "trading",
-   "titel": "Heidelberg Materials Aktie News: Heidelberg Materials am Dienstagnachmittag nahezu unbewegt - Finanzen.net",
-   "t": "Die Heidelberg-Materials-Aktie notierte am Dienstagnachmittag nahezu unverändert.",
-   "e": "",
-   "tk": "HEI",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS242WjFLMXh3bG5fbXZZU2RVRVFYT085SmtJd3ZsM2xaRlU5OXRIeE5VeHN0Y0R0UE4xUjR1T0VZWjVfWVBmTkhGcmhlcXRBdDQ2SHM3UFpLSUJYeTdEVzVpc1NzTFNMWUJ1ZVBFWlAyR3JOdjgtRDJPQVQ2YmJzbDUzMkhUOVkwZzVlSnpPSjNUcWR1LTFDMXo4RS0zamJMa2pR?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-01T21:33:45+00:00",
-   "tag": null
-  },
-  {
-   "id": "6f84ed4be2b9d317",
-   "k": "trading",
-   "titel": "Fireblocks and Crypto.com Make New Moves for US Banking Access - Cryptonews.net",
-   "t": "Fireblocks und Crypto.com haben neue Schritte angekündigt, um Zugang zu US-Bankdienstleistungen zu erhalten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WWlU2NzBsTXpMeTV4SnBqLWZNN1lTTnhuRUFGV0FoYmtyVlBIdl9oTC1fZGpYUFZISkxPSll5QmRQcHJpRmsxZkllaUlYWW1UbDJYbmN0cTI?oc=5",
-   "quelle": "Cryptonews.net",
-   "zeit": "2026-12-01T21:32:45+00:00",
-   "tag": null
-  },
-  {
-   "id": "0a735b496f868cbf",
-   "k": "trading",
-   "titel": "Strategy Aktie: Nasdaq100 Gewinner des Tages – Bitcoin-Erholung hält bis zum Schluss - AktienCheck.de",
-   "t": "Die Strategy-Aktie gehörte im Nasdaq 100 zu den Gewinnern des Tages, da sich Bitcoin bis zum Handelsschluss erholt hat.",
-   "e": "",
-   "tk": "MSTR, BTC",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOekxWSFZWMmUxTmxIZFZhczRQNTRUQkhTdUp4LS12eXdNU2FDYUlzNFBxdW5uNUw5Y1dDOU8yMDE4UE5qX1VJM0FQTHZVd3UwUEVUUm1VekFXdGNwNG5zU2dNSHpqUG5ZR3laN2JBb1RDbHRENWJuWF9zMTA4MWNvNVVSZExRVzZvUkhPLUNn?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-01T21:27:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "20eb43fd7dc7d81c",
-   "k": "finanzen",
-   "titel": "US-Staatsanleihen: Zehnjährige kehrt über 5 Prozent zurück, Märkte setzen auf drei Zinserhöhungen bis Mitte 2027 – wie viel Fed steckt schon im Kurs? - AktienCheck.de",
-   "t": "Die Rendite zehnjähriger US-Staatsanleihen liegt wieder über 5 Prozent. Die Märkte preisen laut Bericht bis Mitte 2027 drei Zinserhöhungen der Fed ein.",
-   "e": "Ein Zinsanstieg in diesem Umfang wirkt auf Aktienbewertungen und Finanzierungskosten und betrifft damit auch den Kursverlauf der Indizes.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUjJFYzdyM2NCaFZHTklsQzl1QlBzcFlkRXNnYUZVSGlISml2a2llVTdKSmt4aVFPbGFUdnUyTVdnb2Vsa2pBRDJ0REVUOXNMVjctMjZpMDJsWE1JT3g4TW9sMm9Vc0RYcUZtY2I3di1vaktLeVNWRG5yN0FDSWM4b3FieTZfa2JHSVpoUXJhendweGtodDJYNDZkWnRyYi1ZNWpWbXdPdTk3QjZMZ3dj?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-01T21:27:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "dab94ae099c7cd77",
-   "k": "trading",
-   "titel": "Zcash Kurs: 98,5 Prozent der Token-Halter wollen schnellere Blöcke, Miner-Pool Foundry bremst – wer entscheidet über die Zukunft von ZEC? - AktienCheck.de",
-   "t": "98,5 Prozent der Zcash-Token-Halter sprechen sich laut Abstimmung für schnellere Blöcke aus. Der Miner-Pool Foundry lehnt dies bisher ab.",
-   "e": "",
-   "tk": "ZEC",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2RIYW1jU3FlUlhwNXhiQ05iYV9IRl8wdG5xZHZ1Y0YyX1VNZGtfdzhCWWFfM2FydWJ0Z1BnMzd2ano4RjJqeURWdmhVYWJ2d1VULWc3aEJDb21BWUZycEFGRmx4ZTh3OHJuaXdET1ExRXE5QnJfZ1IyOGphb3JmZ1lNdVFuNW1LZUdzeDFDcDhEV0tfdU52eHh1c0UweEZYSm5qdHBwcngyb3M?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-01T21:27:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "1a84fc46c838e947",
-   "k": "finanzen",
-   "titel": "Fed-Protokoll: Fast alle erwarten die Zinserhöhung im Dezember, zwei denken an einen halben Punkt – wie scharf wird die Fed am 9. Dezember? - AktienCheck.de",
-   "t": "Im Protokoll der Fed-Sitzung erwarten fast alle Mitglieder eine Zinserhöhung im Dezember. Zwei sprechen sich für einen halben Prozentpunkt aus.",
-   "e": "Die Fed-Sitzung am 9. Dezember ist damit der nächste Termin, an dem sich das Ausmaß der Zinserhöhung entscheidet.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbW1LUnI1ek5MSEFjSXA1TGFpQXlfblJqOGh3dkpSZ2ZyVmM2a0o0ZUNvTXhEQURrQlBURXZ4WEMwTENTd2xrV2J3QUdOSWMwdmF1Mk90OW9jX3liNGRrWTQzeFRwWURodGhJYVJGUHQ5TjZzRTEtT05WYWJtbkdrU2o4bkhYaVRmLUFsVWRKMjdwbl93N1dJNjFPTm5XTzBUaUFMVzBQeGg3Z0Y3?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-01T21:27:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "2d6079c3a9f8f910",
-   "k": "usa",
-   "titel": "Vance accuses AI developers of pushing 'extremely' progressive and secular views on chatbot users",
-   "t": "US-Vizepräsident JD Vance wirft KI-Entwicklern vor, progressive und säkulare Ansichten in Suchergebnisse und Chatbots einzubauen. Er sieht dadurch die Meinungsfreiheit gefährdet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.foxnews.com/politics/vance-accuses-ai-developers-pushing-extremely-progressive-secular-views-chatbot-users",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-01T21:23:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "bd2953b4e2c78820",
-   "k": "deutschland",
-   "titel": "„Hintertrieben“ und „sabotiert“ – Wenn die CDU ein schwarz-grünes Leitprojekt verhindert - WELT",
-   "t": "Ein Bericht beschreibt Vorwürfe, dass die CDU ein schwarz-grünes Leitprojekt blockiert habe.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQV0R6VFl0c0h4eDNOblNidmpILVc2TERscTZVUkFyV19HQVp5bGdvU29YSndBTnpVTGZaSDVGMUxsbTFwSndfeVhaay1UY3JFRFBVbkhsaXl1cDVfbUxKTm5DRHoyclpJeWRZQ0M0czZ6SUUxN0E0TXR2V3lJSVU0Q0t6UUxYVGpiU1c0bGFZejNMb09Gc0hIYzVCdXJtaXhMR09kZlNKQTRrVnBaTWc4a3ZZUWhZYjFfbzFfMmlJU3lDTTczbmJjWjZQNjJRR3ZIUDQ3Zi1OOGFDVV9TOWVPY01WcnJsakRVMFNQVkhGbEEwNEFPUFZ4Mk1Eb3lXblZ5OURkaHU0MVJDZWZKUlpaTw?oc=5",
-   "quelle": "WELT",
-   "zeit": "2026-12-01T21:21:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "76c9f5d9e497f22f",
-   "k": "trading",
-   "titel": "Marvell-Aktie an der NASDAQ tiefer: Erwartungen teilweise unterboten - Finanzen.net",
-   "t": "Die Marvell-Aktie notiert an der NASDAQ tiefer, nachdem die Quartalserwartungen teilweise unterboten wurden.",
-   "e": "",
-   "tk": "MRVL",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ3hLbHRwOWgwLXVpNDVaZ0lFbVBaam1zRF9FLUhoNFZiZzhpWnJxZVpjYS1jMkFmaHNjeFkyRVFjR21yeF9SdUVuQWpUVTBuNnR1YkdFTFB2NHFzbkhmbEFkUmlVZnRzbkcwYy03VE1vWmIxLXZ4bllXRC1pR05tT2tWcDJfeUxVV1Y3Q1J5VnhIWkluOEtkSXBtNEs5OXNWOXFCS1ZWQV9mQ0dMazc5cTdMQkViUlZiTkZaaFZRTmdlZkRSSTRmOXFlMzlRWXNxRUhCLVJ4QzhPa1IyMElVeUZn?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-01T21:19:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "f51daefa1f55b16e",
-   "k": "finanzen",
-   "titel": "Fed Finalizes Rule Allowing Intermediaries to Use FedNow - Mirage News",
-   "t": "Die Fed hat eine Regel finalisiert, die Vermittlern die Nutzung des Zahlungssystems FedNow erlaubt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWS1KbGp6cGY5cGg4Mk9PTTNMWlV5X1Z3RlJrMWYzNnBtUTB4MG12VDBlZF9RbWhnR3FLcExoM1NTcmJWVmhsRVRpdjdnUXNGZnZMVnhVZzJJVHpHWHNKTm9ONHpDRV9zY0poZWMwY0haMXhqaDVJeXVXWnZfNEpkOEc0b2p1alNW?oc=5",
-   "quelle": "Mirage News",
-   "zeit": "2026-12-01T21:18:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "6764def3176a0f00",
-   "k": "finanzen",
-   "titel": "Federal Reserve Opens FedNow to Additional Intermediary Banks - Securities.io",
-   "t": "Die Federal Reserve erweitert den Zugang zu FedNow um weitere Intermediärbanken.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOEdVVEFhN3BGTGMxa3dqYk9PVGg4dkVRdXhRZGk5azdGOE80X0xfSmJva2lGU2hTci0wVVU2M252ZmZmTnhfd0xYTmJYeklqZUNWbFZNc3pMNTZqbklDaVZya2QzMWpRSVF4a3FGenpSbHVHaF9ZeXlrTkxPRzVlaEFPOXdaSUhSSk5fNlg2Mlo5dw?oc=5",
-   "quelle": "Securities.io",
-   "zeit": "2026-12-01T21:17:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "0cfe51ae853163f2",
-   "k": "usa",
-   "titel": "A permitting-reform bill for energy projects is poised to become law — and generate higher costs for AI data centers",
-   "t": "Ein Gesetz zur Beschleunigung von Genehmigungen für Energieprojekte steht laut Bericht kurz vor der Verabschiedung. Es soll für KI-Rechenzentren höhere Kosten mit sich bringen.",
-   "e": "Die Regelung betrifft Netzausbau und Energieversorgung, die für den Ausbau von KI-Rechenzentren zentral sind.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.marketwatch.com/story/a-permitting-reform-bill-for-energy-projects-is-poised-to-become-law-and-generate-higher-costs-for-ai-data-centers-f290246e?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-01T21:13:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "9e5f893a78fd229d",
-   "k": "finanzen",
-   "titel": "Federal Reserve's Return To Rate Hikes Pushes High-Yield Savings Yields Back Toward 4.4% APY - Foreign Policy Journal",
-   "t": "Nach der Rückkehr der Fed zu Zinserhöhungen steigen die Renditen für hochverzinsliche Sparkonten wieder in Richtung 4,4 Prozent.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMXFlai1rWDV4VHNIWHlhMUxINURPNmFRMi1xdW9pakhoaC1WdkRpbThRc3FXNFNaT0NQakJodDRFZ21QdC0weVlYc1lBbDUxdnVrM1VVNHB2RnBObVp5Q0U4V1VSWHRFbmVlQl9KQzVyQ2xydDNDdW1CWnR0VG9zbF9MZ0NuYWtpNV9kQmM0NmtpNENUdTV2SmZ0bnlxTjJHTGxXQld5R2hEYUNuaEZ0ZlFUbjNNbFJkWGM0cnN6UDhZSEdHcEY2RWVWU1MzZ1p5U3pSX1FB?oc=5",
-   "quelle": "Foreign Policy Journal",
-   "zeit": "2026-12-01T21:13:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "6846c61c1daaa915",
-   "k": "finanzen",
-   "titel": "Federal Reserve Allows Banks and Credit Unions to Transfer Funds Through FedNow - TradingView",
-   "t": "Die US-Notenbank Fed erlaubt Banken und Kreditgenossenschaften, Zahlungen über das FedNow-System abzuwickeln.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWm1DYU9GcWUwME5LcVNWQXB5Sm00SFVtcDJIZlptUUVsUDVqSW8ycl96ZWJzVUlxMnh2R0ZRaEtidXQyZS1VMW1aRDREcUY3azBuMWdSOXBac2NXV0RUek9MWWU0OVpKVTlROXF5MmFNcWlOUXJ2Q2hLWnJUWGxyNXlrU3R6aHNIdWMwclp3emQ2R3prYnZySjU1U2ZhLXBPclJjd0U2bDhScV9OVElMQVAwQkctakNQdW1pZVprQi1XX0dvb2tKczdfV1N2MENyZ3R3MXJMRHE1dw?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-01T21:11:18+00:00",
-   "tag": null
-  },
-  {
-   "id": "bfb3b1baeccb9a3b",
-   "k": "trading",
-   "titel": "Okta sinks 10% as Q3 earnings beat but guidance comes in light",
-   "t": "Die Okta-Aktie fiel um rund 10 Prozent, obwohl das Quartalsergebnis über den Erwartungen lag. Die Ausblick für das kommende Quartal fiel schwächer aus.",
-   "e": "Ein Kursrückgang von rund 10 Prozent nach Zahlen zeigt, dass der Ausblick für Anleger wichtiger war als das Quartalsergebnis selbst.",
-   "tk": "OKTA",
-   "p": true,
-   "s": 8,
-   "link": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-01T21:09:31+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5885,7 +5885,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 31
+    "n": 20
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -5919,9 +5919,8 @@
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
   "markt": [],
