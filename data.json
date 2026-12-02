@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-02T13:31:56.914241+00:00",
+ "aktualisiert": "2026-12-02T13:46:11.859005+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,22 €",
-   "delta": 0.188493083269603
+   "wert": "130,41 €",
+   "delta": 0.33082814102114444
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,16 €",
-   "delta": -1.1276509515945166
+   "wert": "45,23 €",
+   "delta": -0.9546708702120821
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.863 $",
-   "delta": -1.659649869224188
+   "wert": "59.821 $",
+   "delta": -1.3259740891379628
   },
   {
    "name": "Ethereum",
-   "wert": "1.679 $",
-   "delta": -1.6793886734484311
+   "wert": "1.677 $",
+   "delta": -1.3814563741338215
   },
   {
    "name": "Gold",
-   "wert": "3.671 $",
-   "delta": 1.1963516666835927
+   "wert": "3.685 $",
+   "delta": 1.5822711249749988
   },
   {
    "name": "EZB Zins",
@@ -65,38 +65,38 @@
   },
   {
    "name": "DAX",
-   "wert": "25.734",
-   "delta": 0.6864923759596575
+   "wert": "25.732",
+   "delta": 0.6757328727124756
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "19,29",
-   "delta": 0.15576204964513618
+   "wert": "19,18",
+   "delta": -0.415369823110745
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,05 %",
+   "wert": "5,06 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "59.863 $",
-   "delta": -1.659649869224188
+   "wert": "59.821 $",
+   "delta": -1.3259740891379628
   },
   {
    "name": "Ethereum",
-   "wert": "1.679 $",
-   "delta": -1.6793886734484311
+   "wert": "1.677 $",
+   "delta": -1.3814563741338215
   },
   {
    "name": "Solana",
    "wert": "72 $",
-   "delta": -1.429716621336013
+   "delta": -1.2596944169334063
   },
   {
    "name": "Rohöl WTI",
-   "wert": "87,24 $",
-   "delta": 0.9605326961171778
+   "wert": "87,11 $",
+   "delta": 0.8100871522096265
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,90 @@
   ]
  },
  "items": [
+  {
+   "id": "453aa31ec13e5175",
+   "k": "trading",
+   "titel": "Bitcoin could trade between $60,000 and $90,000 in 2027, CoinShares says, as analysts flag recovery hurdles",
+   "t": "CoinShares erwartet, dass Bitcoin 2027 weitgehend zwischen 60.000 und 90.000 Dollar schwankt, bis die Inflation sinkt.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "link": "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016",
+   "quelle": "The Block",
+   "zeit": "2026-12-02T13:43:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "62af5a1238f569d5",
+   "k": "welt",
+   "titel": "VIDEO - Feststoffbatterien versprechen 1000 Kilometer Reichweite im E-Auto: Aus China kommt jetzt eine Technologie, die fast alle Eigenschaften erfüllt",
+   "t": "Chinesische Autohersteller haben eine Mischform aus Feststoffbatterie auf den Markt gebracht, die laut Bericht rund 1000 Kilometer Reichweite ermöglichen soll. Reine Feststoffbatterien sind noch nicht serienreif.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.nzz.ch/shorts/feststoffbatterien-versprechen-1000-kilometer-reichweite-im-e-auto-aus-china-kommt-jetzt-eine-technologie-die-fast-alle-eigenschaften-erfuellt-ld.10081047",
+   "quelle": "NZZ",
+   "zeit": "2026-12-02T13:39:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "74a43591755e505f",
+   "k": "finanzen",
+   "titel": "Citigroup rechnet nach einer Serie restriktiver Daten mit Fed-Zinserhöhung im Januar - MarketScreener Schweiz",
+   "t": "Citigroup erwartet nach einer Serie restriktiver Daten eine Zinserhöhung der Fed im Januar.",
+   "e": "Es handelt sich um die Einschätzung einer Bank, nicht um eine beschlossene Entscheidung der Fed.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeFFEejRUOVlUbmFfMzFHYllobUpvS3BMNUtWUlB2QVJHQ1ZoN1FXZGV3SXBnbnRBVkRWN2dxbENzeURNcUJ4UGVvcWZXWnAyQWhjMFU3X2tOdllIOWU4TnJOb1pMa0dKNjV4S0NEQXpPMzY3Q3UxRkRQUkFvajQ1YVRaaktUMlhNZjgzZVN2V2wxbnlQblV1NktxOXpGVDFKdENhOFVZVXp6VGh2WmwxVVhCUlo5NzZDR2RtNF84dTUzYkQyeGI1VmZtdzI1UFlXMHJUMXhTNHRJSmhFY2FSMWJtVGFHUQ?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-02T13:38:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "5ecab7d6b805d16e",
+   "k": "welt",
+   "titel": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
+   "t": "Amazon und Google haben am selben Tag Frontier-KI-Modelle als Open Source veröffentlicht, Amazon mit Fokus auf agentisches Programmieren, Google auf Krebsforschung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-02T13:33:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "72db8fb673485f09",
+   "k": "welt",
+   "titel": "Weltraumteleskop GAIA: Volkszählung in der Milchstraße",
+   "t": "Die ESA hat Beobachtungsdaten des Weltraumteleskops Gaia aus seiner elfjährigen Mission veröffentlicht, darunter Milliarden Sterne.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.faz.net/aktuell/wissen/weltraum/esa-veroeffentlicht-gaia-daten-2-8-milliarden-himmelsobjekte-beobachtet-201737585.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-02T13:32:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "6aa0851ad3e7e885",
+   "k": "trading",
+   "titel": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+   "t": "Die US-Futures sind vor Handelsbeginn uneinheitlich; an der Wall Street trauert man um Warren Buffett.",
+   "e": "",
+   "tk": "BRK.B",
+   "p": false,
+   "s": 6,
+   "link": "https://www.cnbc.com/investingclub/2026/12/02/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-02T13:30:34+00:00",
+   "tag": null
+  },
   {
    "id": "dcacf80297d5bf29",
    "k": "nrw",
@@ -193,6 +277,20 @@
    "tag": null
   },
   {
+   "id": "fd3ed38dfafb44d1",
+   "k": "trading",
+   "titel": "BitMine Aktie: 4,98 Prozent aller Ether im Depot, Aktie bei 13,88 Dollar – wie lange trägt Tom Lees Ether-Wette? - AktienCheck.de",
+   "t": "BitMine hält laut Bericht 4,98 Prozent aller Ether, die Aktie notiert bei 13,88 Dollar.",
+   "e": "",
+   "tk": "BMNR",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPekEtd2p1NzFNa0FQRVZOVWdSeWZDdlJTQVpmeWpFOC1LNkgyaW0tZG1JSG0zRUtCWUliSWxWdzNJdkJ6VjRTUGxXTmlCVUtYdGQ1MjBzWG92enRDdDBxN1V6ZGc5eklvdVRCdDV3WktQbDRGT293UUVFZFFFbEJNeV8tY2FYM2s1T1kwWWh2OGpZVnhldTMxYUgyekpNSnVUdS1BcjFKQmR3ZWxyZ1E?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-02T13:23:19+00:00",
+   "tag": null
+  },
+  {
    "id": "ebd2a6cf324a9ff0",
    "k": "finanzen",
    "titel": "Weihnachtsrally 2026: Fed, EZB, EU-Gipfel – welche Termine entscheiden im Dezember über den DAX? - AktienCheck.de",
@@ -232,6 +330,20 @@
    "link": "https://www.welt.de/politik/deutschland/video6b100bf62b2d12c57f5d8c02/ford-aus-in-koeln-bayerns-wirtschaftsminister-tobias-gotthardt-kritisiert-die-europaeische-autopolitik.html",
    "quelle": "Welt",
    "zeit": "2026-12-02T13:16:48+00:00",
+   "tag": null
+  },
+  {
+   "id": "348df19af9106929",
+   "k": "trading",
+   "titel": "Today's Market Movers: Nvidia, Marvell, Berkshire Hathaway And Okta Slide Before The Opening Bell - Blockonomi",
+   "t": "Nvidia, Marvell, Berkshire Hathaway und Okta verlieren vor Handelsbeginn an Wert.",
+   "e": "",
+   "tk": "NVDA,MRVL,BRK.B",
+   "p": false,
+   "s": 4,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWF1UlNETXZ3TnRNUE5ZNzRGTkRRbFVQVEhpRllEcmxaZjhIQVZSQnZaU1Q4Q3dfMExSTkh4RVRRc2VlN2FtS3NXeURKNFpKOEljeEg4c29OZ0x5X0hSNmFqSTZhbEM5WktqbFdNc05XaDJES3hSSnZjWEpzYmdDZUtHdmJacUFic3dxVXdRUDY4ejZQcXhpR2NOQ0RzcUUxRlRZZktLMzVyamRaZVhHdkZhczRJS3E5?oc=5",
+   "quelle": "Blockonomi",
+   "zeit": "2026-12-02T13:15:45+00:00",
    "tag": null
   },
   {
@@ -512,6 +624,20 @@
    "link": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
    "quelle": "CoinDesk",
    "zeit": "2026-12-02T12:33:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "9d573b47aff08ff0",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Synode Siegen-Wittgenstein: Kirchenkreis bleibt Träger von Gymnasium - tagesschau.de",
+   "t": "Die Synode des Kirchenkreises Siegen-Wittgenstein hat entschieden, dass der Kirchenkreis Träger eines Gymnasiums bleibt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON1BXVW9ZZGpqcTFhejFvY2ZvazAzZ3hHNlJBdHNfMVJzNWU0VjNFUWFwdXUyNGZzX3AyMHdadHFXNzNIVGMtMWowY2t1bmZxaFhMVnNscmxtb2p2OXZIUlFJZmdvWE1WZ1ZhU08yWVQwV2czblRlT2hRREZhcWFfWVN2SzNQMnpzYlI1MHNmM0dmcDFESjhKZm9BRVVxdUFOS2o3VDNJZ1o1SHdVbENvTFVqU3U3Unl4M29yOTl2Tno2WFM3S1hmbzI0bw?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-02T12:33:00+00:00",
    "tag": null
   },
   {
@@ -5609,132 +5735,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-02T06:00:34+00:00",
    "tag": null
-  },
-  {
-   "id": "1a1036aaca7d0b93",
-   "k": "trading",
-   "titel": "Cracker Barrel Aktie: Zahlen vor US-Börsenstart – neuer Chef, neues Jahresziel von bis zu 3,4 Milliarden Dollar - AktienCheck.de",
-   "t": "Cracker Barrel legt vor US-Börsenstart Zahlen vor, nennt einen neuen Chef und ein Jahresziel von bis zu 3,4 Milliarden Dollar.",
-   "e": "",
-   "tk": "CBRL",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVmFkem1XemxCQUJ1U0h2RHVOcm01OFNGeTBtdmRqYWVzMUZzd1pJdmRkTWJObUJNWURDeEJ6R2I4aS1DRjVwV1djdTBjUGdxMlRWSVRWVjJoWDdzMkNXQmRER25vN3NXNlFwUTJKYmZRN2dtUlR6N3dkQnprWm82Y2g1YjdHY1dDSE55WXdEVVJjZElxX2FQM0t6aW5neUFmcWtWMU1kNWZfQQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-02T06:00:34+00:00",
-   "tag": null
-  },
-  {
-   "id": "bf9455e8a1c4feef",
-   "k": "trading",
-   "titel": "Macy's Aktie: Zahlen vor US-Börsenstart – Verlust im dritten Quartal erwartet, Bloomingdale's als Hoffnungsträger - AktienCheck.de",
-   "t": "Macy's legt Quartalszahlen vor US-Börsenstart vor. Ein Verlust im dritten Quartal wird erwartet, Bloomingdale's gilt als Hoffnungsträger.",
-   "e": "",
-   "tk": "M",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalVKNmVycWp2a1hSak1YbGdsNUMyRWNjOUt5TUdVcWljYTBtNERFMUk2cTJtdmE2bkFLbDRwSUQ3WkwtZFdsN2JrVUxjZXBTeFBiU0lOWDJZMncycl9INVctVUVBVmhwcFVGMkROQjc5VTlGN2dCZTQ5WE9LN1VNVWNMdzRqV3c4bUtCb043ZDFMc2ZZbEJZejBVQXczdmRCTDRLNXFoZXc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-02T06:00:34+00:00",
-   "tag": null
-  },
-  {
-   "id": "067bd67a951deff9",
-   "k": "trading",
-   "titel": "Signet Jewelers Aktie: Zahlen heute vor US-Börsenstart – nach 8 Prozent Minus zählt das Weihnachtsgeschäft - AktienCheck.de",
-   "t": "Signet Jewelers legt vor US-Börsenstart Zahlen vor, nachdem die Aktie zuletzt rund 8 Prozent verloren hat. Im Fokus steht das Weihnachtsgeschäft.",
-   "e": "",
-   "tk": "SIG",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd0k2NUExS2ppdnl5eHNNNVR6YktCdVZ5R3VGdEZDQmc0MFNHbEhnajNDSW9sQ2dqN3dwUXN1WHhOMUxJSnR0VE1vSjdNUlQtQ0JyRDl3d0tfQXBFdzJ4R2x0RjR4MllXZlE4bkVYOXRKaFpLX043dFpsYnBRcG1DektVTnc2TzMxQ3FSOTJB?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-02T06:00:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "746b077fa202f0cd",
-   "k": "nrw",
-   "titel": "Wiedervereinigung der Iserlohner Gesamtgemeinde - IKZ-Online",
-   "t": "In Iserlohn wird über die Wiedervereinigung der Gesamtgemeinde berichtet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYWlOXzhHVE5wYWh5VVp2QnhRaHMyQ3NsOTRVVjV5Y0F1cW04SXhzU1Vfd0phNWdUV3pJODdFdFVKcWtrWDVMdkJDc0lGVDhDZDhGUldrNjZVNzRBSWNxQTR3LTZhWTQwMmp4b2tJeVNyejhQVVFRWGhOOWRmLUpXQlRQSzNKM3p0cjRqMzJTZE5fNUxnU0RNcnR1c1hicU1YNTh3eElLY3FLOFRpM2ZNQlV3?oc=5",
-   "quelle": "IKZ-Online",
-   "zeit": "2026-12-02T06:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "6fd06305fa455f72",
-   "k": "trading",
-   "titel": "Marvell-Zahlen: 3,9-Milliarden-Prognose – warum fällt die Aktie? - Der Aktionär",
-   "t": "Marvell hat Zahlen vorgelegt und eine Prognose von 3,9 Milliarden Dollar genannt. Die Aktie fällt danach.",
-   "e": "",
-   "tk": "MRVL",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVzRZNnA2eE05bmRHQTVEWnZlQW93Ylpoa0lveTRzVnRhdFNSdVBwVGRuLS14NEZSeU1kRUZiWHNYblAyQzR2aXdmVW01TUhNYWhWbnlOZlpwSkpxeXBKRmhyc2pLWDlVenF1dFVCcklDRlFOQmQtbWFfU2JzR1NMaU1DR0pNSTJFM01OMGZ2TWhhOEZCOHlpX1NUSERBUWNkNXhkV2phUU10aXFselg0VC1YZXY0WVdXUGY0QUNZanNYR3VpczM4SnNUUlhJLTg?oc=5",
-   "quelle": "Der Aktionär",
-   "zeit": "2026-12-02T05:54:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "8e3c0e4518ab5032",
-   "k": "usa",
-   "titel": "USA unter Trump: Debatte um Rassismus und Wokeness: John-Wayne-Flughafen wird umbenannt",
-   "t": "Im Liveticker zur US-Politik geht es um die Umbenennung des John-Wayne-Flughafens in Orange County im Zuge der Debatte über Rassismus und Wokeness. Zudem hat Trump eine gemeinsame Militärübung mit Südkorea eingedämmt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-debatte-um-rassismus-und-wokeness-flughafen-verliert-bezeichnung-nach-john-wayne-faz-19444916.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-02T05:54:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "3ef599dfe081df48",
-   "k": "nrw",
-   "titel": "Wetter-Prognose für NRW: Regen und Wolken halten sich hartnäckig – teilweise glatt - RP Online",
-   "t": "In NRW halten sich Regen und Wolken hartnäckig, teilweise ist mit Glätte zu rechnen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb3h0SFk2ZW1fa2h0Y3V2cXpvRFM3WllQZ1RQTDJLTXJDTHRMbEM1Q2F1NzJFTm5rYi1jTC14cGVZNlQ3eTNha3lKRXdvR1JVY3BsNmJtcFhiRHFJVWVCVk94V25yYUR2ZjFOU1RqS2NGcG93VDhlRDR2Qm1xRHYtVWI3ejVZdndlbWVqanBDMlUxdmdld1p0TEk1SGprVGNJaWpSQl9Va0NhbUQ4OW10a1d3TGFOSmtuZFE?oc=5",
-   "quelle": "RP Online",
-   "zeit": "2026-12-02T05:52:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "fd75f64bfb3c9202",
-   "k": "trading",
-   "titel": "Palantir Aktie News: Palantir zieht am Dienstagabend deutlich an - Finanzen.net",
-   "t": "Die Palantir-Aktie legt am Dienstagabend nachbörslich deutlich zu. Die Meldung nennt keinen konkreten Auslöser im Detail.",
-   "e": "",
-   "tk": "PLTR",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV211UVVkZUtqWHBId2dZbnlfZXhQQUZxVlJoSjlBdFVHU2JucTVNNWYyYnp6RXdMMmdNS3J2d2dwcmlWZWFEOTUtbGM3WFVHRmZRY2tzT0xoQ2ZxcjlVRGhLQ1hFZV9FbERvanJOeTdWb202b2JvblB6X3kzWkk0c2dzQUN1blRCOGJpTFgzbEJLZzg?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-02T05:47:16+00:00",
-   "tag": null
-  },
-  {
-   "id": "6a0cf5609a29397f",
-   "k": "welt",
-   "titel": "Hinweis kam aus USA: Deutscher in Neuseeland wegen Kinderpornografie verurteilt",
-   "t": "Ein Deutscher ist in Neuseeland wegen Besitzes von mehr als 1.000 Bildern und Videos mit sexuellem Kindesmissbrauch verurteilt worden. Der Hinweis kam aus den USA.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/deutscher-in-neuseeland-wegen-kinderpornografie-verurteilt-accg-201736189.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-02T05:41:03+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5742,7 +5742,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 39
+    "n": 38
    },
    {
     "name": "Tagesschau Inland",
@@ -5757,7 +5757,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "Welt",
@@ -5797,12 +5797,12 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 18
+    "n": 17
    },
    {
     "name": "CNBC Finance",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "MarketWatch",
@@ -5858,7 +5858,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 7
+    "n": 8
    },
    {
     "name": "CNBC Investing",
@@ -5889,7 +5889,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 35
+    "n": 34
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -5899,7 +5899,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 32
+    "n": 33
    },
    {
     "name": "Google News Märkischer Kreis",
