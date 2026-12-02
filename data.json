@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01T23:45:58.231887+00:00",
+ "aktualisiert": "2026-12-02T00:01:17.677317+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.511 $",
-   "delta": -0.3127304774715055
+   "wert": "59.616 $",
+   "delta": 0.10767811906047728
   },
   {
    "name": "Ethereum",
-   "wert": "1.660 $",
-   "delta": -0.38907025891357316
+   "wert": "1.661 $",
+   "delta": -0.1380700306235897
   },
   {
    "name": "Gold",
-   "wert": "3.629 $",
-   "delta": -1.0093307964233578
+   "wert": "3.623 $",
+   "delta": -1.1757337621811415
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.511 $",
-   "delta": -0.3127304774715055
+   "wert": "59.616 $",
+   "delta": 0.10767811906047728
   },
   {
    "name": "Ethereum",
-   "wert": "1.660 $",
-   "delta": -0.38907025891357316
+   "wert": "1.661 $",
+   "delta": -0.1380700306235897
   },
   {
    "name": "Solana",
    "wert": "72 $",
-   "delta": -0.29788411505682805
+   "delta": -0.09196463811810794
   },
   {
    "name": "Rohöl WTI",
-   "wert": "86,11 $",
-   "delta": 4.502425249295561
+   "wert": "86,17 $",
+   "delta": 4.575240781927747
   },
   {
    "name": "EUR/USD",
@@ -4533,6 +4533,20 @@
    "tag": null
   },
   {
+   "id": "5f243753735beef9",
+   "k": "trading",
+   "titel": "Stocks Rise as President Trump Floats US Stake in Nvidia - TradingView",
+   "t": "US-Aktien steigen, nachdem Präsident Trump eine mögliche US-Beteiligung an Nvidia ins Gespräch gebracht hat.",
+   "e": "Eine staatliche Beteiligung an einem der wichtigsten Chiphersteller wäre ein ungewöhnlicher Schritt, konkrete Schritte sind in der Meldung jedoch nicht belegt.",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0NScmR5MWZXRFU4YWpISmo5bnFWMGRxWG1PUnRZLVVMOFI0YXFBQXcyR01mRGJuNVBaZGllMm9FQVBIZy1BQmNrVjI4SFcyOVhndUpVRGJ2UGJrQzdIYl9adFpVMjVSQnR3YTM0SlE4eDNnN1NiVlZHcWNwSHp5MVhTM1piNXBwRk5HZ0RYRGkwVmpOZk8yLTNqNnpmU192ZFpsYWY1X1NUZnBjaU10MUtiVkJBdw?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-01T15:12:22+00:00",
+   "tag": null
+  },
+  {
    "id": "a77cd85ca9d37cc6",
    "k": "trading",
    "titel": "Siemens Energy Aktie News: Siemens Energy schiebt sich am Dienstagnachmittag vor - Finanzen.net",
@@ -5721,20 +5735,6 @@
    "quelle": "CNBC",
    "zeit": "2026-12-01T14:20:23+00:00",
    "tag": null
-  },
-  {
-   "id": "f5f37008975b6f0b",
-   "k": "trading",
-   "titel": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million",
-   "t": "Die Aktien von American Bitcoin steigen vorbörslich nach einer Vereinbarung mit Hut 8 über die Verwertung von Mining-Standortanteilen im Wert von bis zu 460 Mio. Dollar.",
-   "e": "Der Deal betrifft Bitcoin-Mining-Infrastruktur und könnte die Erlöse des Miners stützen.",
-   "tk": "ABTC, HUT",
-   "p": false,
-   "s": 6,
-   "link": "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230",
-   "quelle": "The Block",
-   "zeit": "2026-12-01T14:19:30+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5878,8 +5878,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -5899,12 +5900,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 36
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 28
+    "n": 23
    },
    {
     "name": "Google News NRW",
@@ -5913,18 +5914,20 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 34
+    "n": 20
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
