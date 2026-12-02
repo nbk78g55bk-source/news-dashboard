@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-02T11:46:08.628905+00:00",
+ "aktualisiert": "2026-12-02T12:01:27.241443+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "129,92 €",
-   "delta": -0.04232052389505636
+   "wert": "129,98 €",
+   "delta": 0.0038421975378843953
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,06 €",
-   "delta": -1.3334753522267873
+   "wert": "45,08 €",
+   "delta": -1.2831140627103776
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "224,25 €",
-   "delta": 0.40295225963291603
+   "wert": "224,40 €",
+   "delta": 0.47011142502397796
   },
   {
    "name": "Bitcoin",
-   "wert": "59.815 $",
-   "delta": -2.3691009162198298
+   "wert": "59.988 $",
+   "delta": -1.9752587680392883
   },
   {
    "name": "Ethereum",
-   "wert": "1.675 $",
-   "delta": -2.071815217088406
+   "wert": "1.681 $",
+   "delta": -1.6257497288856793
   },
   {
    "name": "Gold",
-   "wert": "3.657 $",
-   "delta": 0.8187019110698746
+   "wert": "3.660 $",
+   "delta": 0.8958858027281469
   },
   {
    "name": "EZB Zins",
@@ -65,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.692",
-   "delta": 0.521930664477277
+   "wert": "25.693",
+   "delta": 0.5249041999201287
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "19,65",
-   "delta": 2.024920905937111
+   "wert": "19,55",
+   "delta": 1.5057101125226735
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.815 $",
-   "delta": -2.3691009162198298
+   "wert": "59.988 $",
+   "delta": -1.9752587680392883
   },
   {
    "name": "Ethereum",
-   "wert": "1.675 $",
-   "delta": -2.071815217088406
+   "wert": "1.681 $",
+   "delta": -1.6257497288856793
   },
   {
    "name": "Solana",
-   "wert": "72 $",
-   "delta": -1.9468065889864814
+   "wert": "73 $",
+   "delta": -1.4239784261122124
   },
   {
    "name": "Rohöl WTI",
-   "wert": "87,49 $",
-   "delta": 1.2498510497855664
+   "wert": "87,67 $",
+   "delta": 1.4581602644268
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,104 @@
  },
  "items": [
   {
+   "id": "5eff824d7bad265b",
+   "k": "trading",
+   "titel": "Macy's posts sixth straight quarter of comparable sales growth",
+   "t": "Macy's meldet das sechste Quartal in Folge mit steigenden vergleichbaren Umsätzen.",
+   "e": "",
+   "tk": "M",
+   "p": false,
+   "s": 4,
+   "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-02T11:59:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "67fb4d2368320760",
+   "k": "usa",
+   "titel": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
+   "t": "Das FBI warnt vor falschen europäischen Risikokapitalgebern, die US-Startups mit Krypto-Betrug locken.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-02T11:56:48+00:00",
+   "tag": null
+  },
+  {
+   "id": "46e05684467190c0",
+   "k": "deutschland",
+   "titel": "Deutschland Liveblog: Unionsfraktionsvize fordert „ehrliches Angebot für junge Generation“",
+   "t": "Der Unionsfraktionsvize Krings nennt Bedingungen für eine Zustimmung zur Rentenreform. Der Pflegerat lehnt eine Vollversicherung für Pflege ab.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-cdu-politiker-krings-fordert-ehrliches-angebot-fuer-junge-generation-faz-110093143.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-02T11:50:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "b44ee15fcdd46710",
+   "k": "deutschland",
+   "titel": "Kabinett billigt neuen Gebäudetyp E – Baukosten sollen um 15 Prozent sinken",
+   "t": "Das Bundeskabinett billigt den Gebäudetyp E, der Baukosten um rund 15 Prozent senken und den Wohnungsbau beleben soll. Dafür werden Komfortstandards reduziert und Bürokratie abgebaut.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://www.welt.de/wirtschaft/article6b0ffc3dd732f4e951de4e92/wohnungsbau-kabinett-billigt-neuen-gebaeudetyp-e-baukosten-sollen-um-15-prozent-sinken.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-02T11:49:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "602333745fa0f5d5",
+   "k": "welt",
+   "titel": "Kevin Rudd: „Die Chinesen liegen mindestens fünf Jahre zurück – aber sie geben alles dafür, die USA zu überholen“",
+   "t": "Australiens Ex-Premier Kevin Rudd sieht China im Chipkrieg mit den USA mindestens fünf Jahre zurück, versucht aber, die USA einzuholen. Er äußert sich auch zum Fall Nvidia.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "link": "https://www.handelsblatt.com/politik/international/kevin-rudd-die-chinesen-liegen-mindestens-fuenf-jahre-zurueck/100274239.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T11:49:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "a9e206ce7559bc14",
+   "k": "finanzen",
+   "titel": "S&P 500 futures edge lower after stocks begin December on a positive note - CNBC",
+   "t": "S&P-500-Futures notieren zu Beginn des Dezember leicht tiefer, nachdem der Aktienmarkt positiv in den Monat gestartet ist.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYUp5YjhyazZId3ZpeWlxTjdrcUN3b2gxRjFMZklEM3BhdDVyZDBXV3BpN2pNb3FpU2JzSXhTUHB1YjAxcF9KMk1KWjZCc3dTSXd1T1laaHNwQ3FEMkZvOWFyY0hfbU9hWmhKNWZ2OFBOMUhobHRrU2pMY0hCeVZaMURIZnVFaUpKYXNTSl8xS1o2NkNld1E0NWtqUDJwNzR3aGVNUGh6dHdGaXNTaHB1SlBydEhWUQ?oc=5",
+   "quelle": "CNBC",
+   "zeit": "2026-12-02T11:49:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "572dd60bd5fdea1c",
+   "k": "trading",
+   "titel": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+   "t": "Die Spot-Bitcoin-ETFs verzeichnen den zehnten Handelstag in Folge Abflüsse, während die Kurserholung nachlässt.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+   "quelle": "CoinDesk",
+   "zeit": "2026-12-02T11:45:51+00:00",
+   "tag": null
+  },
+  {
    "id": "3c44bf00732132e2",
    "k": "trading",
    "titel": "Krypto-Marktbericht: Bitcoin, Ether und Ripple Kurse aktuell - Finanzen.net",
@@ -176,6 +274,20 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWVZeTczbGpqZk9vYTZGRHBRdGVzWXIya1ZneHJPbnp4MExralpSajktUVRZRXZWaDFkRDBINi12b2ItdkZ6WWdkcTR5ZWFuV2lFdTRGVEdkZ0xRZDJDVnN5MGtJcXo2ajhTV2VXN3lXdnJ6WlBNZDduZFVKRFl1a3lJRTBCNllLREg1ZUJMX09jQ21TaGFSeDMtVnVwR0tnZlZIYnUzS00wUFpJLWFHWWFydm5ScEMw?oc=5",
    "quelle": "Barchart.com",
    "zeit": "2026-12-02T11:35:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "c1773568deb89d62",
+   "k": "welt",
+   "titel": "„Putin hat sich und seine Macht gewaltig überschätzt“",
+   "t": "Der Oppositionelle Ilja Jaschin, der 2024 bei einem Gefangenenaustausch freikam und in Berlin eine Exilpartei gründete, äußert sich im Interview zur Lage in Russland nach Putin.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "link": "https://www.welt.de/politik/ausland/plus6ae375e828e9b42547b93bac/russische-opposition-putin-hat-sich-und-seine-macht-gewaltig-ueberschaetzt.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-02T11:34:12+00:00",
    "tag": null
   },
   {
@@ -608,6 +720,48 @@
    "p": false,
    "s": 3,
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHJ2cjM4WEZEZ1Vud0E3THZFQncyYWNsMzU3RHBQeFBJTDFMNGxVck56LTNqcnNIcFJXV2Q3S1ZmM0lVNXFqdWlfNkpsdkI1akIwMFlPZTlXYVNDWHhFemoxUFVhMm44TGJybWdYb3oweFdMLWRmdVpJcTlCSjFsLXdkc1dPTXVCMlVqTTZxZGcyNkNtQ0JxYTB5QnU?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-02T11:05:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "b56a613961d7f005",
+   "k": "trading",
+   "titel": "Heidelberg Materials Aktie News: Heidelberg Materials am Mittwochmittag im Aufwind - Finanzen.net",
+   "t": "Die Aktie von Heidelberg Materials notiert am Mittwochmittag im Aufwärtstrend.",
+   "e": "",
+   "tk": "HEI",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMHcxSEZnQ3Nra0ZuOEJtQUhwUVZLeTFDc284TmhyM1FaT085WC1ySVMtVzdxVXJmdHpzTG9hWnlsdk5LOHRxY0VkdVFDMUdpRS1NVTZ2bkhaLU5VWHlFNVQ5UXdMQzlqMmtBbGVxVXlmeTd1WVJROVM4MkpyMHdxMDk0N0hxMVduaGdIVFQ4cnI1MXhQanE5UEhna3JfRHZodkE4?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-02T11:05:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "c911a530424d6e3b",
+   "k": "trading",
+   "titel": "Henkel vz Aktie News: Henkel vz legt am Mittwochmittag zu - Finanzen.net",
+   "t": "Die Vorzugsaktie von Henkel legt am Mittwochmittag zu.",
+   "e": "",
+   "tk": "HEN3",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDd3M0FQVXJla2xXckc4dUF4TTNsV21ZcFl3cWxFcXBnUFVHRmNldkxCWlJ1bWtLaVFxYWJYTUx0QVNjQzAzazgyeDV5X2pMODV0dUZqXy1SMmhaMU9zRUhSN3owTlFxMmpzZmlwaFU4MGVXNFplQXk4cWdveF9iaDhTSVgxOFlKLXROSzZXWldUaThh?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-02T11:05:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "81655257cdd77ea4",
+   "k": "trading",
+   "titel": "Fresenius Medical Care (FMC) St Aktie News: Fresenius Medical Care (FMC) St behauptet sich am Mittwochmittag - Finanzen.net",
+   "t": "Die Aktie von Fresenius Medical Care behauptet sich am Mittwochmittag.",
+   "e": "",
+   "tk": "FME",
+   "p": false,
+   "s": 3,
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORnNSNDRLSWFkbnN3VEJZV1djZTFXelFibFhsVVNScG9EeVF6a3I0QVVIbWw2Z1paS3hnUWppenBBenRwYzlkaVl0RkpMR256a1k0WHdCakVrMk9UUnJSNl84SU10Z0NtVzdQemdIc3YyaFdtVXBQMkpLQndKV0JvU1BnQV8tZWt2MUFuSGttUGpfZUVGek1VUVg0QzFWS1B6VFNmd2x3?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-02T11:05:05+00:00",
    "tag": null
@@ -5581,160 +5735,6 @@
    "quelle": "Asia Times",
    "zeit": "2026-12-02T03:32:04+00:00",
    "tag": null
-  },
-  {
-   "id": "d5f190b5dbb79de0",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Reul für bundesweite Regelung bei möglichen Böllerverboten - n-tv.de",
-   "t": "NRW-Innenminister Herbert Reul spricht sich für eine bundesweit einheitliche Regelung zu möglichen Böllerverboten aus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQODdzQW95bjBTMFlUa2p0THNZZm9ZdXVPMkJieHVhVEY5N0pLZVd3YkJlcnVfU05pWFEwdUhVRlhHWk5NQUd0MWxPVHRuUHpLYnQyMGpxekZQYWNJZm0zNEdYbmhRamRWbVNEV0N2RzRHbnFXbWRTdnV1LWRjUEhqXzIzeGpLS1JtR29rMEw4aHZKQnAyMGtIamRxUzNGS2l1VW5VMHlCdUZsVklXbFJWOExXdXVCUkdrY3Y5MWh1b0lBb0tXTWZN?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-02T03:31:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "98dd8f8dfb924798",
-   "k": "finanzen",
-   "titel": "Asien: Indiens Wirtschaft boomt – dennoch kritisiert Premier Modi die Industrie",
-   "t": "Die indische Wirtschaft ist laut aktuellen Zahlen um 7,9 Prozent gewachsen und damit schneller als erwartet. Premier Modi sieht trotz des Wachstums zu wenige Arbeitsplätze und macht die Konzerne des Landes dafür verantwortlich.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.handelsblatt.com/politik/international/indien-die-wirtschaft-boomt-dennoch-kritisiert-premier-modi-die-industrie/100273970.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T03:31:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "52ce8891cab7e0dc",
-   "k": "trading",
-   "titel": "Was hinter dem Kurssturz der Rheinmetall-Aktie steckt - BILD",
-   "t": "Die Rheinmetall-Aktie hat deutlich nachgegeben, die Meldung erläutert die Ursachen des Kursrückgangs.",
-   "e": "",
-   "tk": "RHM",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRzd1ZmUydm9iRTRFR0hIdDUzQVUzNnFRRDF6TzdYLXZ5bEtVcGVWM2Q4RVFiN19melU1Z2g5RWhROWdjRDM2bWJkS3BwWnVGWFlzWXBtejNHemxpS3ZZRmp3RjMzZFNiUlFDbmZSa094Tm5mN3hoZkdTcXdfZDRrbkFRZ0hyc1hGcWwwWElsRWc0VjNzRWFqZ3gzRGh0NXdFVld5eVFOSV9vLVNWZkQ4TEFzM2pRelN1SW9Oclpwa1ZRNXFyVGdMX3RMS25XYjA?oc=5",
-   "quelle": "BILD",
-   "zeit": "2026-12-02T03:30:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "a985336003b2541f",
-   "k": "finanzen",
-   "titel": "Energie: Ölpreise sinken - Welche Folgen das für Sprit und Heizöl hat",
-   "t": "Die Ölpreise sind gesunken, nachdem sich die Lage im Iran-Konflikt zuletzt etwas entspannt hat. Die Folgen für Sprit- und Heizölpreise werden erläutert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.handelsblatt.com/politik/deutschland/energie-oelpreise-sinken-welche-folgen-das-fuer-sprit-und-heizoel-hat/100274306.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T03:30:18+00:00",
-   "tag": null
-  },
-  {
-   "id": "1bc8ad80d6a6566a",
-   "k": "nrw",
-   "titel": "Autos: Gewerkschaft fordert Ersatzproduktion für Kölner Ford-Werk",
-   "t": "Die IG Metall fordert eine Ersatzproduktion für das Kölner Ford-Werk, nachdem das Ford-Management die Schließung des Standorts in etwa anderthalb Jahren angekündigt hat.",
-   "e": "Die Schließung des Kölner Werks würde viele Arbeitsplätze in NRW betreffen, die Gewerkschaft hofft auf eine Alternative.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.handelsblatt.com/politik/deutschland/autos-gewerkschaft-fordert-ersatzproduktion-fuer-koelner-ford-werk/100274305.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T03:30:18+00:00",
-   "tag": null
-  },
-  {
-   "id": "6065b7b7a6412186",
-   "k": "deutschland",
-   "titel": "„Verbote alleine nicht wirksam“ – Innenminister Dobrindt erwartet kein Böllerverbot",
-   "t": "Innenminister Dobrindt hält Verletzungen durch Böller und Angriffe auf Rettungskräfte an Silvester für untragbar, sieht aber in einem Böllerverbot nicht den richtigen Weg.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.welt.de/politik/deutschland/article6b0f897f741a4ef94785b8f7/silvester-raketen-verbote-alleine-nicht-wirksam-innenminister-dobrindt-erwartet-kein-boellerverbot.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-02T03:15:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "947a0b292e3c540a",
-   "k": "finanzen",
-   "titel": "Asian stocks bounce while dollar climbs on hawkish Fed bets - Free Malaysia Today",
-   "t": "Asiatische Aktien erholen sich, während der Dollar wegen Wetten auf eine straffere Geldpolitik der Fed zulegt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeV9Fd0toSFNQQnNIWVBzak52TVVVSV9faGZIT0ljUzRoaUJTbFZyQ3RndVVxbGJRV1VGaEczRmUteW5PVlpOVGZpeG50NlFBV3pySV9YaVpTVjV4WUk5VEYyMXVsMW9hVnZ4MV9OOW9uVGoyV0NIZG9hTUYtYklEQk1Za2xsS1J1ZkNlWVIzSkhoS3dJQllCNFVXSkM2YWN3dTJrWnNzeGpROUJvOXM2NHByVEtNZWY2Y1Q1YTY0dw?oc=5",
-   "quelle": "Free Malaysia Today",
-   "zeit": "2026-12-02T03:10:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "04f4c455fa6b79e7",
-   "k": "usa",
-   "titel": "Ilhan Omar predicts Trump's 'low quality' renovation projects will 'demolish' themselves",
-   "t": "Die Demokratin Ilhan Omar kritisiert Trumps Bauprojekte als minderwertig. Demokraten werfen dem Präsidenten vor, die Projekte verschwendeten Steuergeld.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://www.foxnews.com/politics/ilhan-omar-predicts-trumps-low-quality-renovation-projects-demolish-themselves",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-02T03:03:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "dbc26c033a85be6d",
-   "k": "trading",
-   "titel": "Geldanlage: Gierig sein, wenn andere ängstlich sind? Warum Experten wieder auf KI-Aktien setzen",
-   "t": "Laut Handelsblatt raten an der Wall Street wieder mehr Experten zum Einstieg in Aktien, nachdem sich die Stimmung in den vergangenen Tagen deutlich gedreht hat. Die Risiken bleiben nach Angaben des Artikels hoch.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/geldanlage-warum-experten-jetzt-wieder-an-ki-aktien-glauben/100274062.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T03:03:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "756fcede88581900",
-   "k": "deutschland",
-   "titel": "Tanken: Wie der Spritpreisdeckel funktionieren soll",
-   "t": "Im Januar wird Tanken teurer. Der Spritpreisdeckel soll den Tankrabatt ablösen, seine Wirkung auf die Preise dürfte aber schwächer ausfallen. Länderregelungen könnten dies ändern.",
-   "e": "Der Übergang vom Tankrabatt zum Spritpreisdeckel betrifft die Verbraucherpreise direkt, Länderregelungen könnten die Wirkung verstärken.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.handelsblatt.com/politik/deutschland/tanken-wie-der-spritpreisdeckel-funktionieren-soll/100274300.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T03:00:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "d921d251d2f9e476",
-   "k": "deutschland",
-   "titel": "Gefährdungslage: Terror angedroht? Weitere Ermittlungen in Trier",
-   "t": "Ein 22-Jähriger, der in Trier gefasst wurde, sitzt in Untersuchungshaft. Die Ermittler prüfen, ob er tatsächlich einen Anschlag plante und ob es Mitwisser gibt.",
-   "e": "Die Ermittlungen betreffen eine konkrete Terrorandrohung und laufen noch, Mitwisser werden geprüft.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://www.handelsblatt.com/politik/deutschland/gefaehrdungslage-terror-angedroht-weitere-ermittlungen-in-trier/100274298.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T03:00:33+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5742,7 +5742,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 40
+    "n": 38
    },
    {
     "name": "Tagesschau Inland",
@@ -5772,12 +5772,12 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 34
+    "n": 36
    },
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "NZZ",
@@ -5812,7 +5812,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 28
+    "n": 27
    },
    {
     "name": "WSJ USA",
@@ -5842,7 +5842,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 29
+    "n": 30
    },
    {
     "name": "The Block",
@@ -5889,7 +5889,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -5899,12 +5899,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 31
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 23
+    "n": 26
    },
    {
     "name": "Google News NRW",
@@ -5920,7 +5920,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 30
+    "n": 29
    },
    {
     "name": "Google News Fed",
