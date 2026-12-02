@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-02T00:15:56.954073+00:00",
+ "aktualisiert": "2026-12-02T00:31:01.524942+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.769 $",
-   "delta": 0.4889639410613549
+   "wert": "59.681 $",
+   "delta": 0.7184059037605005
   },
   {
    "name": "Ethereum",
    "wert": "1.662 $",
-   "delta": 0.14203645155073724
+   "delta": 0.4783967470062568
   },
   {
    "name": "Gold",
-   "wert": "3.624 $",
-   "delta": -1.1375429175810026
+   "wert": "3.623 $",
+   "delta": -1.159366257352501
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.769 $",
-   "delta": 0.4889639410613549
+   "wert": "59.681 $",
+   "delta": 0.7184059037605005
   },
   {
    "name": "Ethereum",
    "wert": "1.662 $",
-   "delta": 0.14203645155073724
+   "delta": 0.4783967470062568
   },
   {
    "name": "Solana",
    "wert": "72 $",
-   "delta": 0.17437456697380646
+   "delta": 0.5695060164475696
   },
   {
    "name": "Rohöl WTI",
-   "wert": "86,19 $",
-   "delta": 4.599512626138469
+   "wert": "86,16 $",
+   "delta": 4.5631048598223645
   },
   {
    "name": "EUR/USD",
@@ -708,6 +708,20 @@
    "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
    "quelle": "MarketWatch",
    "zeit": "2026-12-01T21:58:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "2948f07f8aa62c0c",
+   "k": "finanzen",
+   "titel": "EZB-Präsidentin Lagarde ist als Nächstes für einen Euro auf dem tiefsten Stand seit 20 Monaten dran - TradingView",
+   "t": "Der Euro notiert laut TradingView auf dem tiefsten Stand seit 20 Monaten. Die Kurzmeldung nennt weder Ursache noch Gegenwährung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yN1poOWphckpSTzQxcU10YU1GSGZHM0xmNk04VEp1WjNadTM1bTJTZnN4TU5YQ2JsSXdvQnlYcWM3bUNLa0xIN3B5ZjREcVExcjZfbXJVallfeTh0bHdhYkh3UTd4eWdtOWc?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-01T21:54:35+00:00",
    "tag": null
   },
   {
@@ -5721,20 +5735,6 @@
    "quelle": "Fox News Politik",
    "zeit": "2026-12-01T14:33:30+00:00",
    "tag": null
-  },
-  {
-   "id": "4dda7eccf6f1e774",
-   "k": "welt",
-   "titel": "Er obduzierte Marilyn Monroe und Robert F. Kennedy: Der amerikanische Gerichtsmediziner Thomas Noguchi ist gestorben",
-   "t": "Der US-Gerichtsmediziner Thomas Noguchi ist gestorben, der unter anderem Marilyn Monroe und Robert F. Kennedy obduziert hatte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://www.nzz.ch/panorama/er-obduzierte-marilyn-monroe-und-robert-f-kennedy-der-amerikanische-gerichtsmediziner-thomas-noguchi-ist-gestorben-ld.10079446",
-   "quelle": "NZZ",
-   "zeit": "2026-12-01T14:30:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -5752,7 +5752,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -5889,7 +5889,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 21
+    "n": 29
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -5908,8 +5908,9 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -5919,7 +5920,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 34
+    "n": 33
    },
    {
     "name": "Google News Fed",
