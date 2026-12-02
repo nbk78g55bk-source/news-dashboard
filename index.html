@@ -264,6 +264,9 @@ footer ul{list-style:none;padding:0;margin:8px 0 0;text-align:left;display:inlin
 .voice form[hidden]{display:none}
 .voice input{flex:1;min-width:0;border:1px solid var(--bd);background:var(--surface);color:var(--tx);border-radius:12px;padding:12px;font-size:16px;font-family:inherit}
 .voice form button{border:0;background:var(--ac);color:#fff;border-radius:12px;padding:0 16px;font-weight:700;font-size:15px;font-family:inherit}
+.voice .vsel{width:100%;display:flex;align-items:center;gap:8px;color:var(--mu);font-size:13px}
+.voice .vsel select{flex:1;min-width:0;border:1px solid var(--bd);background:var(--surface);color:var(--tx);border-radius:10px;padding:9px;font-size:15px;font-family:inherit}
+.voice .vsel [hidden]{display:none}
 .voice .vnote{color:var(--mu);font-size:12.5px;line-height:1.5;text-align:center}
 </style>
 </head>
@@ -299,11 +302,12 @@ footer ul{list-style:none;padding:0;margin:8px 0 0;text-align:left;display:inlin
       <button type="button" id="v_test">🔊 Ton testen</button>
       <button type="button" id="v_ende">⏹ Beenden</button>
     </div>
+    <div class="vsel"><label id="v_vlab" for="v_voice" hidden>Stimme:</label><select id="v_voice" hidden></select></div>
     <div class="vbox" id="v_qb" hidden><small>Du</small><div id="v_q"></div></div>
     <div class="vbox" id="v_ab" hidden><small>Antwort</small><div id="v_a"></div></div>
     <form id="v_tf" autocomplete="off"><input id="v_ti" type="text" placeholder="Oder schreib hier …" enterkeyhint="send"><button type="submit">Los</button></form>
     <form id="v_kf" hidden autocomplete="off"><input id="v_ki" type="password" placeholder="API-Key (sk-ant-…)" autocapitalize="off" spellcheck="false"><button type="submit">Speichern</button></form>
-    <div class="vnote">Tipp einmal auf den Kreis, dann läuft das Gespräch von selbst: Frage stellen, Antwort hören, nächste Frage. Sag „Stopp“ oder „Tschüss“ zum Beenden. Nur zum Hören gedacht, schau beim Fahren nicht aufs Handy.</div>
+    <div class="vnote">Tipp einmal auf den Kreis, dann läuft das Gespräch von selbst: Frage stellen, Antwort hören, nächste Frage. Sag „Stopp“ oder „Tschüss“ zum Beenden. Für eine bessere Stimme: iPhone-Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Deutsch → eine „Erweitert“- oder „Premium“-Stimme laden, dann hier auswählen. Nur zum Hören gedacht, schau beim Fahren nicht aufs Handy.</div>
   </section>
   <footer id="foot"></footer>
 </div>
@@ -1049,26 +1053,48 @@ function fehlerText(e){
 }
 
 /* ---------- Sprachausgabe ---------- */
-function stimme(){
-  const v=(window.speechSynthesis?speechSynthesis.getVoices():[]).filter(x=>/^de/i.test(x.lang));
-  return v.find(x=>/premium|enhanced|erweitert/i.test(x.name))||v.find(x=>x.localService)||v[0]||null;
+function deStimmen(){return (window.speechSynthesis?speechSynthesis.getVoices():[]).filter(x=>/^de/i.test(x.lang))}
+function stimmeGuete(x){
+  const n=x.name.toLowerCase();let g=0;
+  if(/premium/.test(n))g+=40;else if(/enhanced|erweitert|verbessert/.test(n))g+=30;
+  if(!x.localService)g+=5;
+  if(/anna|petra|helena|markus|viktor|yannick/.test(n))g+=3;
+  if(/compact|eloquence|grandma|grandpa|rocko|reed|sandy|shelley|flo|eddy/.test(n))g-=20;
+  return g;
 }
-function sprich(text){
+function stimme(){
+  const v=deStimmen();let w="";
+  try{w=localStorage.getItem("voiceName")||""}catch(e){}
+  return v.find(x=>x.name===w)||v.slice().sort((p,q)=>stimmeGuete(q)-stimmeGuete(p))[0]||null;
+}
+function stimmenFuellen(){
+  const sel=$("v_voice");if(!sel)return;
+  const v=deStimmen().sort((p,q)=>stimmeGuete(q)-stimmeGuete(p));
+  sel.textContent="";
+  v.forEach(x=>{const o=document.createElement("option");o.value=x.name;o.textContent=x.name+(/premium/i.test(x.name)?" ★★":/enhanced|erweitert|verbessert/i.test(x.name)?" ★":"");sel.appendChild(o)});
+  const cur=stimme();if(cur)sel.value=cur.name;
+  sel.hidden=!v.length;$("v_vlab").hidden=!v.length;
+}
+function sprich(text,sofort){
   return new Promise(async res=>{
-    if(!window.speechSynthesis)return res();
-    await new Promise(r=>setTimeout(r,350));/* iOS braucht einen Moment, bis nach dem Mikrofon wieder Ton ausgegeben wird */
-    if(!active)return res();
+    if(!window.speechSynthesis)return res(false);
+    if(!sofort){
+      await new Promise(r=>setTimeout(r,450));/* iOS braucht einen Moment, bis nach dem Mikrofon wieder Ton ausgegeben wird */
+      if(!active)return res(true);
+    }
+    stilleStart();
     try{speechSynthesis.cancel();speechSynthesis.resume()}catch(e){}
-    await new Promise(r=>setTimeout(r,120));
-    const teile=(text.match(/[^.!?\n]+[.!?]*/g)||[text]).map(s=>s.trim()).filter(Boolean);
+    if(!sofort)await new Promise(r=>setTimeout(r,150));
+    const teile=(text.match(/[^.!?\n]+[.!?]*/g)||[text]).map(x=>x.trim()).filter(Boolean);
     const v=stimme();let n=0,gestartet=false,fertig=false;
-    const ende=()=>{if(!fertig){fertig=true;res()}};
-    const wache=setTimeout(()=>{if(!gestartet){$("v_stat").textContent="Kein Ton? Stell den Klingeln/Stumm-Schalter links am iPhone auf laut und die Lautstärke hoch.";ende()}},4000);
+    const ende=ok=>{if(!fertig){fertig=true;stilleStop();res(ok)}};
+    const wache=setTimeout(()=>{if(!gestartet){try{speechSynthesis.cancel()}catch(e){}ende(false)}},3500);
     (function next(){
-      if(!active||n>=teile.length){clearTimeout(wache);return ende()}
-      const u=new SpeechSynthesisUtterance(teile[n++]);u.lang="de-DE";if(v)u.voice=v;u.rate=1.03;u.volume=1;
+      if(!active||n>=teile.length){clearTimeout(wache);return ende(true)}
+      const u=new SpeechSynthesisUtterance(teile[n++]);u.lang="de-DE";if(v)u.voice=v;u.rate=1;u.volume=1;
       u.onstart=()=>{gestartet=true};
-      u.onend=next;u.onerror=next;speechSynthesis.speak(u);
+      u.onend=next;u.onerror=()=>{if(!gestartet){clearTimeout(wache);ende(false)}else next()};
+      speechSynthesis.speak(u);
     })();
   });
 }
@@ -1107,12 +1133,14 @@ async function wachhalten(on){
 }
 /* ---------- Gesprächsschleife ---------- */
 const ENDE=/\b(stopp|stop|tschüss|tschuess|beenden|das war's|das wars|danke das wars|ende)\b/i;
-async function gespraech(erste){
+let pending=null;
+async function gespraech(erste,vorlesen){
   if(active)return;
-  active=true;wachhalten(true);stilleStart();
-  let vorgabe=erste||null,stille=0,runde=0;
+  active=true;wachhalten(true);
+  let vorgabe=erste||null,stille=0,runde=0,weiter=true;
   try{
-    while(active){
+    if(vorlesen){setState("speak","");weiter=await sprich(vorlesen,true);if(!weiter)pending=vorlesen;else runde++}
+    while(active&&weiter){
       let q=vorgabe;vorgabe=null;
       if(!q){
         setState("listen","Sag etwas …");
@@ -1131,7 +1159,8 @@ async function gespraech(erste){
       try{a=await frage(q)}
       catch(e){const m=fehlerText(e);showA(m,true);if(e.status===401&&!key())$("v_kf").hidden=false;await sprich(m);break}
       showA(a);setState("speak","");
-      await sprich(a);
+      const ok=await sprich(a);
+      if(!ok&&active){pending=a;break}
       runde++;
     }
   }finally{
@@ -1139,10 +1168,11 @@ async function gespraech(erste){
     try{if(rec)rec.abort()}catch(e){}
     if(window.speechSynthesis)speechSynthesis.cancel();
     if($("v_mic").className!=="")setState("idle",$("v_stat").textContent);
+    if(pending){$("v_lab").textContent="Tippen zum Vorlesen";$("v_stat").textContent="Der Ton kam nicht automatisch durch. Tippe auf den Kreis, dann lese ich die Antwort vor.";$("v_ic").textContent="🔊"}
   }
 }
 function stoppen(){
-  active=false;stilleStop();try{if(rec)rec.abort()}catch(e){}
+  active=false;pending=null;stilleStop();try{if(rec)rec.abort()}catch(e){}
   if(window.speechSynthesis)speechSynthesis.cancel();
   setState("idle","Beendet.");
 }
@@ -1151,6 +1181,7 @@ function stoppen(){
 $("v_mic").addEventListener("click",()=>{
   if(!key()){$("v_kf").hidden=false;$("v_stat").textContent="Zuerst deinen API-Key einfügen.";return}
   if(active){stoppen();return}
+  if(pending){const t=pending;pending=null;gespraech(null,t);return}
   if(window.speechSynthesis)speechSynthesis.speak(new SpeechSynthesisUtterance(""));/* schaltet die Sprachausgabe auf iOS frei */
   gespraech();
 });
@@ -1187,7 +1218,8 @@ $("v_kf").addEventListener("submit",ev=>{
   try{localStorage.setItem("askKey",v)}catch(e){}
   $("v_ki").value="";$("v_kf").hidden=true;$("v_stat").textContent="Key gespeichert. Tippe auf den Kreis.";try{renderAsk()}catch(e){}
 });
-if(window.speechSynthesis)speechSynthesis.getVoices();
+if(window.speechSynthesis){speechSynthesis.getVoices();speechSynthesis.addEventListener&&speechSynthesis.addEventListener("voiceschanged",stimmenFuellen);setTimeout(stimmenFuellen,300);setTimeout(stimmenFuellen,1500)}
+$("v_voice").addEventListener("change",()=>{try{localStorage.setItem("voiceName",$("v_voice").value)}catch(e){}});
 window.voiceStop=function(){if(active)stoppen()};
 if(!key())$("v_stat").textContent="Einmal deinen API-Key einfügen, dann geht es los.";
 if(!key())$("v_kf").hidden=false;
