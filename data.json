@@ -1,25 +1,25 @@
 {
- "aktualisiert": "2026-12-03T15:31:41.887382+00:00",
+ "aktualisiert": "2026-12-03T15:46:12.519184+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,50 €",
-   "delta": -0.015326595009279576
+   "wert": "130,57 €",
+   "delta": 0.04213586097059352
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,67 €",
-   "delta": 1.0017454764107203
+   "wert": "45,81 €",
+   "delta": 1.3091247867671907
   },
   {
    "name": "Deka S&P 500",
-   "wert": "141,39 €",
-   "delta": -0.359403748006093
+   "wert": "141,66 €",
+   "delta": -0.17265250671053556
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "178,04 €",
-   "delta": -0.35817814081878785
+   "wert": "179,86 €",
+   "delta": 0.6604026038661726
   },
   {
    "name": "Deka DAX",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "53.749 $",
-   "delta": -9.621195545624945
+   "wert": "54.286 $",
+   "delta": -8.487894340543921
   },
   {
    "name": "Ethereum",
-   "wert": "1.596 $",
-   "delta": -4.18337761161858
+   "wert": "1.601 $",
+   "delta": -3.371400142532763
   },
   {
    "name": "Gold",
-   "wert": "3.789 $",
-   "delta": 2.9868188612583335
+   "wert": "3.790 $",
+   "delta": 2.9922543823889036
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.380",
-   "delta": -0.2908932574559153
+   "wert": "7.371",
+   "delta": -0.41195372937197217
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.504",
-   "delta": 0.5003129631904191
+   "wert": "27.486",
+   "delta": 0.4315381084942338
   },
   {
    "name": "DAX",
-   "wert": "25.758",
-   "delta": -0.16925633798339224
+   "wert": "25.781",
+   "delta": -0.07910563286723793
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "19,69",
-   "delta": 7.127317187422344
+   "wert": "19,35",
+   "delta": 5.277480323850803
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,06 %",
+   "wert": "5,07 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "53.749 $",
-   "delta": -9.621195545624945
+   "wert": "54.286 $",
+   "delta": -8.487894340543921
   },
   {
    "name": "Ethereum",
-   "wert": "1.596 $",
-   "delta": -4.18337761161858
+   "wert": "1.601 $",
+   "delta": -3.371400142532763
   },
   {
    "name": "Solana",
    "wert": "67 $",
-   "delta": -6.777095817725261
+   "delta": -6.061907275746763
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,67 $",
-   "delta": -2.666970825085846
+   "wert": "84,89 $",
+   "delta": -2.4140681863887736
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,198 @@
   ]
  },
  "items": [
+  {
+   "id": "e49a6fa771652139",
+   "k": "trading",
+   "titel": "Figure stock trades at 40% discount to fintech peers, William Blair says in Outperform initiation",
+   "t": "William Blair hat Figure mit Outperform initiiert. Begründet wird das mit der Provenance-Blockchain, dem Wachstum des Connect-Kanals und einem Abschlag von 40 Prozent gegenüber Fintech-Vergleichswerten. Es handelt sich um eine Analystenmeinung.",
+   "e": "",
+   "tk": "FIGR",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/business/2026-12-03-william-blair-initiates-figure-technology-figr-outperform-35-target-449670",
+   "quelle": "The Block",
+   "zeit": "2026-12-03T15:43:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "2bc30ba1c3795838",
+   "k": "trading",
+   "titel": "Das hat der KI-Boom mit dem Bitcoin-Absturz zu tun - WEB.DE",
+   "t": "Ein Bericht erläutert den Zusammenhang zwischen dem KI-Boom und dem Bitcoin-Absturz. Bitcoin ist zuletzt deutlich gefallen.",
+   "e": "Der Kursrückgang steht im Zusammenhang mit Sorgen um Sicherheit und Quantenrisiken, die Anleger mit dem Fortschritt der KI-Entwicklung verbinden.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PS2xsbTlVMWgzZ3dFaFZuX2ljd2FnTVVRWkUwaHBGSm1tU2l4RkstSmEzdmtuWWU5enhJOC00NW5NZ1VuR3AycVBKTTdESkZoc1ktN2EwY0VEZ0JkTDNYSllhV0pxdk9jU1ZPT0k0Q3J0YlRwdHc?oc=5",
+   "quelle": "WEB.DE",
+   "zeit": "2026-12-03T15:41:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "b1895d7ac7c0f684",
+   "k": "welt",
+   "titel": "EU-Innenminister: Visa für russische Touristen sollen auf ein „Minimum“ reduziert werden",
+   "t": "Frankreich, Italien, Spanien und Griechenland lenken nach monatelanger Kritik ein und wollen ihre großzügige Visapraxis für russische Touristen beenden. Die EU-Innenminister wollen die Visa auf ein Minimum reduzieren.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/eu-schraenkt-visa-fuer-russische-touristen-drastisch-ein-201740779.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-03T15:37:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "d1286f953068e63d",
+   "k": "deutschland",
+   "titel": "„Haben gar kein Strafbewusstsein, keinen Wertekompass“ – Ostermann über junge Kriminelle",
+   "t": "Manuel Ostermann von der Bundespolizeigewerkschaft beschreibt junge Kriminelle, die von der sogenannten Gen-Z-Mafia rekrutiert werden. Er sieht darin eine gescheiterte Integration und fehlende Konsequenzen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b1180335dd56e60f2c8bd43/gen-z-mafia-manuel-ostermann-ueber-tuerkische-mafia-jugendkriminalitaet-und-justiz.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T15:32:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "bc614b3ed0b9527b",
+   "k": "finanzen",
+   "titel": "EZB: Neue Führung verspricht mehr Frauen in Spitzenpositionen - aktien.news",
+   "t": "Die neue Führung der EZB kündigt an, mehr Frauen in Spitzenpositionen zu bringen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0lGUEhVekg5THEtNVN2TzM5QnBBdnl5c2RhMkhVcWt5cmQ3UWFtUVRyVVZEWTRPejFvbDhIaGRfOVlFSEJwYm1BeFpDSDVDRVpIU2N6cTMxSWNUWllUYkhGV2cydW1FeThkTmhGanBFNlVwV2wybGhrYldXYWYwRk5Mak9oYzI3NGRMbw?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-03T15:32:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "1f81b02ec45b6f8e",
+   "k": "welt",
+   "titel": "„Bei Weitem unzureichend“ – Polens Armeechef greift Nato-Partner in internem Schreiben scharf an",
+   "t": "Polens Armeechef bewertet in einem internen Schreiben die Nato-Luftverteidigung als nicht ausreichend auf russische Bedrohungen vorbereitet. Er kritisiert damit Nato-Partner deutlich.",
+   "e": "Die Kritik aus den eigenen Reihen verweist auf offene Fragen zur Abstimmung der Luftverteidigung im Bündnis.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/plus6b117f85d08af517bfabc0d2/waffen-gegen-russland-bei-weitem-unzureichend-polens-armeechef-greift-nato-partner-in-internem-schreiben-scharf-an.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T15:32:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "caf6cdf5c306dd63",
+   "k": "welt",
+   "titel": "Assistent im Hintergrund: Dot: Persönlicher OpenAI-Agent startet",
+   "t": "OpenAI startet seinen persönlichen KI-Agenten Dot auch in Deutschland. Bisher war er nur in den USA verfügbar.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/technik/it-internet/assistent-im-hintergrund-dot-persoenlicher-openai-agent-startet/100274888.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T15:31:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "2dab2181b3c6a8ff",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Unbekannte klauen Trockner aus Keller - tagesschau.de",
+   "t": "In Nordrhein-Westfalen haben Unbekannte einen Trockner aus einem Keller gestohlen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb2hJQUlWOXZMNWQ0Nnp0UHJXUGJ4OWpfbXB5T3NJMDJGeXJsTmFsS1BxYWtTZ2hxd2JnVnpzMi1lME9XTHNVaFlYRnpwY0VsS0lFeVpfT1B2V3c2ZnBlRmZhUXRISXVXRjNYT2pKSnJSQkw0ZmZzSnY3M0pFQ3dqemp2NG44Nk5kVlh3QmtXNGRfUVJWQmV6NE9FUVN1SFZGeUU2Z1R5M1pCdEJaNHZNNmdTZ0xLWXhsT3FXMzM1RWdEVF8wejNVZkpB?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-03T15:30:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "a2c561a18da2066a",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Vollsperrung bei Alsdorf: A44 Richtung Mönchengladbach dicht - tagesschau.de",
+   "t": "Die A44 ist bei Alsdorf in Richtung Mönchengladbach voll gesperrt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUFlPNDF6aW10UlM1bkVkaEx0Q2laaHJ3SEhNNXctWHhxRkR3c29GVS1kWG5HOWdNMlctaUhlUG4ybmZBZmUyX0laa1V6U0dVT3hyTWRGWTlmdlJTVm5FUmRNQWl2c1ZINlVfclVDdGZaOTRRZTUzM09oeXVZcmw0LWxVZW14MFUwTUJSWDNvNzdObmFxMG5vWTZMX243alVqcUZOSFVjVHd6d2YwQWt1aGZHLUZrU2lkd0Z4akpTUmxtOEEtREV1OGhadjBZalk?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-03T15:30:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "66c1e0d8376d91ad",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: RWE setzt ab 2030 auf Gas und Wasserstoff - tagesschau.de",
+   "t": "RWE plant ab 2030 den Einsatz von Gas und Wasserstoff in seinen Kraftwerken.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS0dIVk5mQmJRRHJ1NHBHeXVtT2FzMU5RUkxoZVpJU1Z1OXNzVmtHQUlOU2t2U0hfNjlvLXJlVDhhR3FVUjlQZS1FMy1IVHJNRlNlWEtfVjF5U0V5MmN3d0pmT0c1cDM1Wk8xcUdQR2NRSldoOUQ5RnRPWGJxcFptVmEyTUYxdHJJV21nS1doSFNhRkpfUi1neGpJTnRCYUxMWm1hY2tvTjF4Q3hrVkFfclJycEZQc18tMS1pemk4VkYwS3JHLUtxQTN1MnRaeXRWb2VQT2ZjNEtKaUZpbVE?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-03T15:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "de214b3c0cef7713",
+   "k": "usa",
+   "titel": "Affäre Jensen Huang: Huang: Nichts Vertrauliches an chinesische Geliebte verraten",
+   "t": "Nvidia-Chef Jensen Huang hat in der Anhörung vor dem US-Senat erklärt, er habe seiner chinesischen Geliebten nichts Vertrauliches verraten. Er äußerte sich vorsichtig.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/technik/it-internet/affaere-jensen-huang-huang-nichts-vertrauliches-an-chinesische-geliebte-verraten/100274608.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T15:27:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "7bb8c6dc485da7e1",
+   "k": "nrw",
+   "titel": "Viele Plätze auf dem Treppchen für die EGI - Ikz-online",
+   "t": "Die EGI hat bei einer Veranstaltung mehrere Podestplätze erreicht. Die Meldung stammt von Ikz-online.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNjJDZ3FPY0IybXRKYldER0xRNzdBZXBFbWh4RVJSVDY5RzQ3N0UzZURRR0VORnphWlEzUmh1dnhjeXVQZ3U1RFo3c19zbUpTT19yN2h2cUs4T2xzNS1Tb2FtcGw2eEN3REFtbVdiTnhscU9QQm93VnVHaEcyZTNndWhHX0JkZW4yT29LdzIwelNtYVppTE1rTGluVWUweDMyQXhqRDVBMm9qd0lxM2k2cUxBNFlTZ1BUT1F2aXVmVFhNMGVhY0dySzlMUVZLdw?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-03T15:27:32+00:00",
+   "tag": null
+  },
   {
    "id": "261a6886d80bed5f",
    "k": "deutschland",
@@ -335,6 +532,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcElUaVpCcC1FQnY5ZDgyamNQek01LUs3TU11SkZtN3R3aV9QS1BTR0ozXy1xMTNvaFZ0Q25YSFl1elZmWElCbDNtMFFYWkozUUp0YnZoT2x3QWx2VXJ0SXdzYjVfcF9YdU1kSm5ERjI2dTE3X1BCS21GTG50MzZKVDhZd2dsQ3lmNWJ6Tm1yc0dIcVdSU0xRdlhOd1NWRnFPQ3ZIeWpYSENFVVJ3YTZNVTBJTVliZw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-03T15:09:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "423ad2c19e4627f3",
+   "k": "trading",
+   "titel": "Johnson Johnson Aktie News: Johnson Johnson gibt am Donnerstagnachmittag ab - Finanzen.net",
+   "t": "Die Johnson-&-Johnson-Aktie gibt am Donnerstagnachmittag nach. Konkrete Auslöser nennt die Meldung nicht.",
+   "e": "",
+   "tk": "JNJ",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWGdZOFE2QnZfeDZSX1hkamV3c1lMQlpuRWRqRGZRZklCdE0yQjZ3MG9jMmE3a0NtcFZZSENSMFdRTlRsRDdaV1RDMEdxcDdvMWlpWHMwX21heWl1dEpfMnBoaVE3eEpQMmxkOC1LZzlUX1V5Mk1CVXpPTDNOOG1DYWNEWTc2aG1XbGJoNFdyZXZ4LWZfeDdReGxOSmo?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-03T15:09:29+00:00",
    "tag": null
@@ -836,6 +1049,22 @@
    "tag": null
   },
   {
+   "id": "bd640a6d886e0c27",
+   "k": "nrw",
+   "titel": "Stellvertretende Ministerpräsidentin Mona Neubaur würdigt zivilgesellschaftliches Engagement – Besuche in Duisburg, Dortmund und Balve - Land.NRW",
+   "t": "Mona Neubaur würdigt bei Besuchen in Duisburg, Dortmund und Balve zivilgesellschaftliches Engagement.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9kcUY2UVdIUFc3dXlNYjBCOTJKRkJFNzRIRno4Q1Y1LWNEOGtGSC1Oa0JURGxraDZVMG9SeTRBdHpvRkVfSlE?oc=5",
+   "quelle": "Land.NRW",
+   "zeit": "2026-12-03T14:09:53+00:00",
+   "tag": null
+  },
+  {
    "id": "bd3ecc95d3ddd0cf",
    "k": "trading",
    "titel": "Twenty One Kapital-Aktie bricht vorbörslich ein: Bitcoin-Abhängigkeit belastet Kurs - Investing.com Deutsch",
@@ -1217,6 +1446,22 @@
    "link": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-03T13:35:26+00:00",
+   "tag": null
+  },
+  {
+   "id": "91fe0137cb16cea5",
+   "k": "finanzen",
+   "titel": "US Dollar: Fed data support keeps DXY elevated – BBH - tmgm.com",
+   "t": "Laut BBH halten Fed-Daten den US-Dollar-Index DXY erhöht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc1JhQmFjYTc4NjBJYXpTZjExZk80MnFoeGs3RHBfVEJIRlB2Nm1Md3ZFUmZGVmd1X2ZDWm5WdHd3WDJWQlREUjZrd0hsV0FyOG9NTkxuOE54QzVrTkJjZTdlUzZxZWZLOURnSTYtd1ZxX2ZvdXFXb3J6TUJlTGRzZGNud2hfZXM0T09SWjZBbFVpeXRUcWstQi1WakVoTXJoMVFaZGZuR2tMZ3MxWWhURDNtN1RnZw?oc=5",
+   "quelle": "tmgm.com",
+   "zeit": "2026-12-03T13:34:35+00:00",
    "tag": null
   },
   {
@@ -6304,246 +6549,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-03T06:44:57+00:00",
    "tag": null
-  },
-  {
-   "id": "89bb771e1abe6bef",
-   "k": "finanzen",
-   "titel": "Nur 76.000 neue Jobs: US-Arbeitsmarkt schwächelt vor der Fed – kommt die Zinserhöhung trotzdem? - AktienCheck.de",
-   "t": "Der US-Arbeitsmarkt hat nur 76.000 neue Jobs geschaffen. Vor der Fed-Sitzung stellt sich die Frage, ob die Zinserhöhung trotzdem kommt.",
-   "e": "Die schwache Beschäftigungsentwicklung erhöht die Unsicherheit über den weiteren Kurs der Federal Reserve.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNWVDNHROWXY2Z3B3WThnZG1hOWVnZmRtcDhzbXcxSGZlWFdiMlZheDBER0xlUnJ2S2hQR0g3OFN0Y29ObjVfN2xZU25ackhtb1AwVm1VbFFBVWdVYkEtZXpIT2EzdzJqdGlISFdoek9MUE9DdlREVmFVdHJyQ0Nsa3VLNFAyYXc4NGM3QkdwOTU?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-03T06:43:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "4e8807fee2a1f34b",
-   "k": "trading",
-   "titel": "Airbus Aktie: 6 Prozent Kurssprung – und JPMorgan streicht den Titel von der Favoritenliste. Was steckt dahinter? - AktienCheck.de",
-   "t": "Die Airbus-Aktie steigt um rund 6 Prozent, zugleich streicht JPMorgan den Titel von der Favoritenliste.",
-   "e": "Die Meldung nennt als Hintergrund nur die Streichung von der Favoritenliste; einen eindeutigen Ausloeser fuer den Kurssprung nennt der Titel nicht.",
-   "tk": "AIR",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmthV3h4YnMxZzBvRENDeHRrU1lyZEI4TVRMV0xMUzhZSkYwSTV4UlN6WlA2SmFNZ1NhbklONFZFVmw4STd5eTh6S2ltSkZnWTBudlpLdWhRbjNSVWNTeWEybC01Y2VOVFZka0xENzV6LUwwNVE3Uk4yQW9JVmUzS0xydGF1YlVpMGZFSlEybXBicHc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-03T06:43:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "c9d321be1d724ecc",
-   "k": "nrw",
-   "titel": "Familienunternehmen: „Das Internet hat das Feierabendbier verdrängt“",
-   "t": "Der Neffe von Alleininhaberin Susanne Veltins spricht in seinem ersten Interview darüber, wie die Brauerei der Bierkrise trotzt. Zukäufe sind nicht ausgeschlossen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/fabian-veltins-brauereien-sterben-langsam-und-lautlos/100270540.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T06:41:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ab16506d971ee0c5",
-   "k": "finanzen",
-   "titel": "Fed Set to Raise Rates to 4.00% to 4.25% - Wisevoter",
-   "t": "Fed Set to Raise Rates to 4.00% to 4.25% Wisevoter",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTzVOYkYta1VrbmJDQmFKc1ZTOGhNcW9WSjVLQ0xpUGg4bUdDTW9zeXJvck1JeWJXS0NQZUdUb1JXMERxeFJiNWJDbnBsSmptMjRFZmtFREJ1VlhZSTkyZDJaanBvZ1J1V1VqMWNhSEV3S0t5OG1lNEp1YkFsbzFndlhubmtZUmc?oc=5",
-   "quelle": "Wisevoter",
-   "zeit": "2026-12-03T06:40:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "1a9206aa975c26b1",
-   "k": "welt",
-   "titel": "+++ Ukraine-Krieg +++: Deutsche Botschaft in Kiew bei Angriffen beschädigt",
-   "t": "Die deutsche Botschaft in Kiew wurde bei Angriffen beschädigt. Selenskyj bittet um mehr Flugabwehr, eine US-Freigabe fehlt bisher. Die Bundesregierung plant zudem ein Milliarden-Paket für Weltraumwaffen.",
-   "e": "Die Beschädigung einer diplomatischen Vertretung und die ungeklärte Flugabwehr-Frage verschärfen die sicherheitspolitische Lage in Europa.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-deutsche-botschaft-in-kiew-bei-angriffen-beschaedigt/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T06:37:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "c283a8fb83ebdbd9",
-   "k": "deutschland",
-   "titel": "Linke verliert in Berlin, CDU und AfD gleichauf – Mehrheit der SPD-Anhänger will mit CDU regieren",
-   "t": "In Berlin bleibt die Linke stärkste Kraft, verliert aber deutlich. CDU und AfD liegen gleichauf, und eine Mehrheit der SPD-Anhänger bevorzugt eine Koalition unter Führung der CDU.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b106d8c901e76113b46550f/umfrage-linke-verliert-in-berlin-cdu-und-afd-gleichauf-mehrheit-der-spd-anhaenger-will-mit-cdu-regieren.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-03T06:34:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "80d0e3b516c7db91",
-   "k": "trading",
-   "titel": "U.S. stock futures fall as Nvidia faces more scrutiny, rate hike jitters grow By Investing.com - Investing.com South Africa",
-   "t": "US-Aktienfutures geben nach, da Nvidia verstärkter Prüfung ausgesetzt ist und die Sorge vor Zinserhöhungen wächst.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb2pHSTBvVWdMUGxJS0FVRHVKWkhSVDFSZUk0XzVhRmFMT01oRjFNWmVpcU1Sc0dURHFkWjdjMTNORi1TY0VqU2ZybDVZWjRKYkJSRkNxNnVsOGpXLUw4eHBld0dJbjhIX1h3a3FWenVtaXcwVHN2MWlQRlpURzFBeThESnN3eFQ5eklFenFNU1lhVjB5SHNfU3RzZklvTzdZUXZzQkI0VllYamoyc3d3Y0pRVjNXZW1sNEF1djJMZWx5ZlhPZUdXNXVR?oc=5",
-   "quelle": "Investing.com South Africa",
-   "zeit": "2026-12-03T06:34:45+00:00",
-   "tag": null
-  },
-  {
-   "id": "26351c1c64f6102e",
-   "k": "finanzen",
-   "titel": "Marktbericht: Anleger warten auf Impulse vom US-Arbeitsmarkt",
-   "t": "Der DAX dürfte am Donnerstag seinen Erholungskurs fortsetzen. Anleger richten den Blick auf den Ölpreis und die Lage im Nahen Osten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
-   "quelle": "Tagesschau Wirtschaft",
-   "zeit": "2026-12-03T06:34:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "3a1ce7e148c23625",
-   "k": "trading",
-   "titel": "Kryptomarkt im Fokus: Risikoaversion dominiert vor US-Arbeitsmarktbericht - www.tmgm.com",
-   "t": "Der Kryptomarkt zeigt Risikoaversion vor dem US-Arbeitsmarktbericht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWGdpLVp2TFgxaGlIdlJDYm1JSnQ4MXM4Qmw0STJDWTJ0WmRLWXo2eGRfZjFtWVp0R2hCOWNYRUlQOHpRUFN1YWVUemJYU2RjeEQwNzJnMlItSzFrbnV3eUplcGpHWjd5VlNUaGVLREJRZmFoeU5Yc210SXdlR1V2c2xvVHFKR3A2YVB0SXA0Z3NybjhxLXo5d2FwUHJ6T1lqMWpKVklfZk5XQUFiSjFiX2Ffa3Fuc1d4VWxPdVBHSkxKSFROeU45T1RJYWNWWDRhVjlj?oc=5",
-   "quelle": "www.tmgm.com",
-   "zeit": "2026-12-03T06:32:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "f91df5b0bb79b004",
-   "k": "deutschland",
-   "titel": "Berlin will mehr Syrer abschieben - Damaskus tritt auf die Bremse",
-   "t": "Die Bundesregierung will Straftäter und Gefährder möglichst bald nach Syrien abschieben. Damaskus knüpft das an Bedingungen und verlangt zuerst eine Verbesserung der Lage im Land.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/asien/syrien-abschiebungen-104.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-03T06:30:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "583e31c8ae65b9f5",
-   "k": "trading",
-   "titel": "Jensen Huang to apologize for affair, deny giving secrets to alleged Chinese spy in Senate testimony",
-   "t": "Nvidia-Chef Jensen Huang will vor dem Senate Banking Committee eine Affäre einräumen und bestreiten, sensible Informationen an Alice Huang weitergegeben zu haben, der chinesische Spionage vorgeworfen wird.",
-   "e": "Die Aussage betrifft den Nvidia-Chef persönlich und die Frage nach Exportkontrollen für Chips, die den Konzern im Fokus des Kongresses hält.",
-   "tk": "NVDA",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/jensen-huang-apologize-affair-deny-giving-secrets-alleged-chinese-spy-senate-testimony",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-03T06:30:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "5ad56045c7d18e80",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: A1 war kurzfristig gesperrt: Lastwagen bei Wuppertal ausgebrannt - tagesschau.de",
-   "t": "Auf der A1 bei Wuppertal war die Strecke kurzfristig gesperrt, nachdem ein Lastwagen ausgebrannt war.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc1EzUmZvdFEyclFveHhabnRlUnhINE9ETnNPc3hRU2pQbXdwZ1pEZGlqci1sTXJzQlNRSnFrdXI2amZwN19PVzg2aEFlR1g1NXJwQU1mVzhFVVZMMjRibVJOZWptQ2o3OXpic3ZMNURpb2Q1MmFndDBvN3J4THVINXBDREJGZ2pLVEktUnlEZFRRUTBsZTF5ODc2VXAxYi1pVTg1X2ZMb1QxMEZfRFlXVVRWWkRxQXRfM3h2b0syN1NoRGtieG4zdmZGMDBlZl96LTVV?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-03T06:28:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "9b8b3b94e255c3e9",
-   "k": "welt",
-   "titel": "Liveblog Ukrainekrieg: Musiker stirbt bei russischem Angriff auf Nationaloper",
-   "t": "Bei einem russischen Angriff auf eine Nationaloper in der Ukraine ist ein Musiker gestorben. Selenskyj bittet weiterhin um mehr Flugabwehr, die US-Freigabe steht aus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-musiker-stirbt-bei-russischem-angriff-auf-nationaloper-in-kiew-faz-110683325.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-03T06:27:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "dd9898b53d98fb73",
-   "k": "welt",
-   "titel": "„Nato-Länder sind bereits angegriffen worden“",
-   "t": "Polens Außenminister Sikorski warnt im Ronzheimer-Podcast vor russischen Angriffen auf Nato-Gebiet. Nach seinen Angaben wurden in Polen vergangene Woche drei bewaffnete russische Marschflugkörper gefunden.",
-   "e": "Die Aussage bezieht sich auf konkrete Funde auf polnischem Gebiet und betrifft damit das Bündnisgebiet direkt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/videos/video6b1108ac406e8c051a3be16c/ronzheimer-podcast-nato-laender-sind-bereits-angegriffen-worden.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-03T06:26:44+00:00",
-   "tag": null
-  },
-  {
-   "id": "4f77a51d8770f31d",
-   "k": "welt",
-   "titel": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
-   "t": "Die EU-Staaten haben sich darauf geeinigt, dass Fahrzeugscheine künftig digital gelten. Das soll Reisen in andere EU-Länder erleichtern und Gebrauchtwagenbetrug erschweren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html",
-   "quelle": "Tagesschau Ausland",
-   "zeit": "2026-12-03T06:26:18+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6698,7 +6703,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6708,12 +6713,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 33
+    "n": 34
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 31
+    "n": 30
    },
    {
     "name": "Google News NRW",
@@ -6728,7 +6733,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 34
+    "n": 35
    },
    {
     "name": "Google News Fed",
@@ -6736,9 +6741,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
