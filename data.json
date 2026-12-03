@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-03T13:16:21.659373+00:00",
+ "aktualisiert": "2026-12-03T13:32:17.885223+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "129,59 €",
-   "delta": -0.7125377275651545
+   "wert": "129,94 €",
+   "delta": -0.448210430057705
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,27 €",
-   "delta": 0.0972984409014277
+   "wert": "45,45 €",
+   "delta": 0.5174572104534203
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "52.171 $",
-   "delta": -12.825795891650793
+   "wert": "51.828 $",
+   "delta": -13.431325598939173
   },
   {
    "name": "Ethereum",
-   "wert": "1.528 $",
-   "delta": -9.171209694490747
+   "wert": "1.527 $",
+   "delta": -9.048683826976088
   },
   {
    "name": "Gold",
-   "wert": "3.784 $",
-   "delta": 2.837342030167145
+   "wert": "3.788 $",
+   "delta": 2.93518141051774
   },
   {
    "name": "EZB Zins",
@@ -65,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.737",
-   "delta": -0.2471595698335327
+   "wert": "25.790",
+   "delta": -0.04174308784059555
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,57",
-   "delta": 17.355826903641436
+   "wert": "20,66",
+   "delta": 12.40479294525878
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "52.171 $",
-   "delta": -12.825795891650793
+   "wert": "51.828 $",
+   "delta": -13.431325598939173
   },
   {
    "name": "Ethereum",
-   "wert": "1.528 $",
-   "delta": -9.171209694490747
+   "wert": "1.527 $",
+   "delta": -9.048683826976088
   },
   {
    "name": "Solana",
    "wert": "64 $",
-   "delta": -11.231467412048191
+   "delta": -11.816016941436615
   },
   {
    "name": "Rohöl WTI",
-   "wert": "85,15 $",
-   "delta": -2.115183249746766
+   "wert": "84,96 $",
+   "delta": -2.3335991649851673
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "bbf4d6a78f5e5011",
+   "k": "deutschland",
+   "titel": "Hundefutter und Hantelscheiben: Schwere Pakete: Bundesländer fordern Berlin zum Handeln auf",
+   "t": "Bundesländer fordern vom Bund ein Vorgehen gegen die Vorschrift, nach der Paketboten Sendungen über 20 Kilo nur mit technischer Hilfe zustellen dürfen. Die Regel laufe nach Angaben der Länder ins Leere.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/hundefutter-und-hantelscheiben-schwere-pakete-bundeslaender-fordern-berlin-zum-handeln-auf/100274840.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T13:23:54+00:00",
+   "tag": null
+  },
   {
    "id": "e59782dd76bf6c1e",
    "k": "deutschland",
@@ -6532,22 +6548,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-03T03:13:04+00:00",
    "tag": null
-  },
-  {
-   "id": "8aba25c9ffc68c4f",
-   "k": "trading",
-   "titel": "Bitcoin-Investoren erhöhen Bestände so stark wie zuletzt im Dezember 2022, Kurs bleibt jedoch stabil - BeInCrypto",
-   "t": "Bitcoin-Investoren haben ihre Bestände so stark erhöht wie zuletzt im Dezember 2022, der Kurs blieb dabei aber stabil.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQlE5VHEyMjZmWHRyVjh5bnJpZHFiV2JSRUFUWFhCb0pSU29reVd5LVV0VlBuNTlnSWpucnYtWjFCZG96c21UTVdQQTRVc05xR0ozM3hxdXA1ZGhSaHJackIwNVVjSnQ5aGJ6bkZjdWhKamNTNW8zYmQ4aF9sV216M3kzT3JBZw?oc=5",
-   "quelle": "BeInCrypto",
-   "zeit": "2026-12-03T03:10:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6676,7 +6676,7 @@
    {
     "name": "CNBC Investing",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "MarketWatch Market Pulse",
@@ -6693,52 +6693,61 @@
     "name": "Google News Aktien Kurssprung",
     "ok": false,
     "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 38
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 25
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 38
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [],
