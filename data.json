@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-03T10:31:41.335279+00:00",
+ "aktualisiert": "2026-12-03T10:46:54.216559+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,15 €",
-   "delta": -0.28731555331403813
+   "wert": "130,32 €",
+   "delta": -0.1532364893609972
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,58 €",
-   "delta": 0.7938774535797277
+   "wert": "45,66 €",
+   "delta": 0.9597295994555388
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "53.497 $",
-   "delta": -10.220877883252747
+   "wert": "53.006 $",
+   "delta": -10.987732501298556
   },
   {
    "name": "Ethereum",
-   "wert": "1.532 $",
-   "delta": -8.079929830673036
+   "wert": "1.526 $",
+   "delta": -8.299276932406716
   },
   {
    "name": "Gold",
-   "wert": "3.748 $",
-   "delta": 1.861665987226524
+   "wert": "3.749 $",
+   "delta": 1.8915613534447484
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.833",
-   "delta": 0.12158239425719142
+   "wert": "25.852",
+   "delta": 0.1966563047515857
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,15",
-   "delta": 9.630037649901467
+   "wert": "19,91",
+   "delta": 8.32427045208628
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "53.497 $",
-   "delta": -10.220877883252747
+   "wert": "53.006 $",
+   "delta": -10.987732501298556
   },
   {
    "name": "Ethereum",
-   "wert": "1.532 $",
-   "delta": -8.079929830673036
+   "wert": "1.526 $",
+   "delta": -8.299276932406716
   },
   {
    "name": "Solana",
    "wert": "65 $",
-   "delta": -9.469813423831999
+   "delta": -10.274541538191038
   },
   {
    "name": "Rohöl WTI",
-   "wert": "85,89 $",
-   "delta": -1.2645107377657117
+   "wert": "85,60 $",
+   "delta": -1.5978823978664125
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,246 @@
   ]
  },
  "items": [
+  {
+   "id": "02469e22b047fccb",
+   "k": "trading",
+   "titel": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
+   "t": "Elon Musk says Bitcoin remains safe \"for now\" after U.S. officials and tech giants urge faster post-quantum upgrades.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
+   "quelle": "The Block",
+   "zeit": "2026-12-03T10:45:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "f9462f8f23ea052e",
+   "k": "trading",
+   "titel": "Memecoin Kurs aktuell: MEME in EUR & USD live - BTC-ECHO",
+   "t": "Memecoin Kurs aktuell: MEME in EUR & USD live BTC-ECHO",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ScE1HRFR4MlFjVEpXU0lBSEl0dTlHNHlhWXo2RHpLZDZiOFIwNDBHT0FKbWUxRWw1UUo5Slg2QmE5RUpJQjhUR1FadTdlbVU?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-03T10:45:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "1d42046ec9fe259f",
+   "k": "nrw",
+   "titel": "KI im Zoo, Ammoniak mit Sonnenkraft, Reparieren statt Wegwerfen: Fünf Projekte aus NRW erhalten EFRE.Stars NRW 2026 - Land.NRW",
+   "t": "KI im Zoo, Ammoniak mit Sonnenkraft, Reparieren statt Wegwerfen: Fünf Projekte aus NRW erhalten EFRE.Stars NRW 2026 Land.NRW",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTFZY0dfMHdyV3FTcE9kcjJyeDhLbjAyaUVIOENnRFlxVGhEWDlnRzQ3LUU3S2twZ0tHSktpeGFzRFZTc3Bnb1VkY253eGZEM2tXR2pNQnZwUlIxam5xWFJDaWlDalhRZzB3Q091NmFYOU5vb1lYTFNBenBNVkJjVkgwRlFkb1M2ek52ZVhFQWR5Z25pUHZTNW82WTVsM1VyMXVTV1VDMDJNOGhaNVdFY2E5cENqd0RtX1E?oc=5",
+   "quelle": "Land.NRW",
+   "zeit": "2026-12-03T10:43:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "c61161f19b267119",
+   "k": "nrw",
+   "titel": "Laden-Riese schließt abrupt Standorte: Filialfinder-Abgleich zeigt, welche wohl betroffen sind – auch in Hessen - Frankfurter Rundschau",
+   "t": "Laden-Riese schließt abrupt Standorte: Filialfinder-Abgleich zeigt, welche wohl betroffen sind – auch in Hessen Frankfurter Rundschau",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWh5Z1IzVGNRcDVIdzBDcjl1U1pLNl9PWkpqejVBbnFhOVdxekN2b3NQZXNIMGlFb1lseTNucFJ5cHJqTkk2UW03bWVfY0g5ZFVxbVVsRk5ObEw5U0NCQXBuRkEyVldwM0FCNTlNYkl4S3BiX3VJU2Yydm9jcEpuREQ2VmQ5ZVU1QU85a3dKc0xXT0xTTjNNblpLRlM2bm5FYWVFSU9yNUo?oc=5",
+   "quelle": "Frankfurter Rundschau",
+   "zeit": "2026-12-03T10:40:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "198acdf20cf15d27",
+   "k": "deutschland",
+   "titel": "Böllern - Kulturgut oder Stress für Mensch und Umwelt?",
+   "t": "Die Innenminister der Länder tagen in Hamburg - und beraten auch über die Frage, ob die private Böllerei zu Silvester verboten werden sollte. Seit Jahren forder",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/boellerverbot-diskussion-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-03T10:39:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "d34cb337a10890a9",
+   "k": "deutschland",
+   "titel": "„Was für eine Blamage“ – EU hält laut Bericht 107 Millionen Euro für Berlin zurück",
+   "t": "Wegen schwerer Mängel bei IT und Abrechnung drohen Berlin Millionenverluste an EU‑Fördergeldern. Markus Söder nimmt den Vorgang zum Anlass für eine Attacke auf",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b1121be901e76113b465d1a/berlin-was-fuer-eine-blamage-eu-haelt-laut-bericht-107-millionen-euro-zurueck.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T10:38:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "bb23a3641af33a06",
+   "k": "finanzen",
+   "titel": "Why Salesforce’s stock is falling hard in the wake of earnings",
+   "t": "Investors are concerned about slowing growth as sales projections for the current quarter come in light.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-03T10:38:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "c9accb6931d5b5f1",
+   "k": "usa",
+   "titel": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+   "t": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, as Ukraine called on allies to speed up air-defense support.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-03T10:37:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "c133e86f71cfd3ec",
+   "k": "deutschland",
+   "titel": "Die SPD hat mehr Thesen als Martin Luther",
+   "t": "Die Partei ist gut drauf, sie kann noch Höchstleistungen vollbringen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/debatte/kolumnen/zippert_zappt/article6b1144d65dd56e60f2c8b3ca/zippert-zappt-die-spd-hat-mehr-thesen-als-martin-luther.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T10:37:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "c58773deb93528b1",
+   "k": "nrw",
+   "titel": "Nach Aus vom BVB, Bochum und Leverkusen: Das gab es im DFB-Pokal noch nie – kein NRW-Team im Viertelfinale - RP Online",
+   "t": "Nach Aus vom BVB, Bochum und Leverkusen: Das gab es im DFB-Pokal noch nie – kein NRW-Team im Viertelfinale RP Online",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYW1DTlAtdjJSdElWc1RuSnotY2RNck9veEF4YU1UWngtdFlwM3FIQjM1eV8zc3RMTFdvSmRXM29ZcTBXazNTdHRSS01KWjIzcVNZM01UM2VVbnppblFjMHl5UnMxei1hajdYd3FlUE1kaWVoaXdXYmI2cG1nWVgzWnRSYVBkcXdOaHhjRGlJUjJFSWtiSTdzclZYSm0zekUtWWhVajVJazVoc1Z3blNGdUk4ckEzOXAzQndRUw?oc=5",
+   "quelle": "RP Online",
+   "zeit": "2026-12-03T10:37:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "c6629cabb1747fe9",
+   "k": "finanzen",
+   "titel": "Second-Hand: Vinted strebt wohl Eigenfinanzierung an – 16 Milliarden Euro Bewertung stehen im Raum",
+   "t": "Die Onlineplattform soll sich laut Insidern mit Investoren zu einer möglichen Kapitalerhöhung austauschen. Wie viel Geld Vinted dabei einsammeln will, ist derze",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/second-hand-vinted-koennte-mit-16-milliarden-euro-bewertet-werden/100274754.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T10:36:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "fd646947bcef79a7",
+   "k": "nrw",
+   "titel": "Roetgen bereitet die Zivile Verteidigung vor - Aachener Zeitung",
+   "t": "Roetgen bereitet die Zivile Verteidigung vor Aachener Zeitung",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUXhQS2dGNExtVlN2SmYwdkFhdVBVQ3hHUmFwaktxYWVyWEsyNzBTVV96RW9OTHc3Z2cyRjUydk11azJ4aFBva3dDNzJ3UUZzUEFsLWRmbGdhU21ZSjd1WDB1NmNtNjF5bEVRbWJtcWhaS0ZyaldEeTRFRXFFbmxnYUtodk1QSWFsRElJV2dzVjFQY3F6WVh5T283UkRTSFJJVXlGMUE1Ul9McnlCSW5OT1AyVjJPZ2FpT1h4MVVR?oc=5",
+   "quelle": "Aachener Zeitung",
+   "zeit": "2026-12-03T10:35:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "c5552d30e6457528",
+   "k": "finanzen",
+   "titel": "Autoindustrie: 40 Prozent Überkapazitäten, Margen stürzen ab: Die Krise der Autozulieferer verschärft sich",
+   "t": "Die Margen der Autozulieferer sind seit 2015 massiv eingebrochen. Besonders kritisch ist die Lage bei Konzernen wie Bosch, Schaeffler oder ZF. Gleichzeitig über",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/autoindustrie-40-prozent-ueberkapazitaeten-zulieferer-krise-verschaerft-sich/100273833.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T10:32:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "1270d9e4b2f22168",
+   "k": "deutschland",
+   "titel": "„Diese kleine Veränderung macht bei einer Knie-Arthrose bereits einen gewaltigen Unterschied“",
+   "t": "Bei einer Knie-Arthrose ringen viele mit der Entscheidung über eine Operation. Von Ernährung und Beweglichkeit bis hin zu Nahrungsergänzung und Schuhen: Drei Ex",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/gesundheit/plus6aa92dc2ce1a73b32a4fc5c8/arthrose-diese-kleine-veraenderung-kann-ihre-knie-enorm-entlasten-ganz-ohne-op.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T10:32:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "218794faffea4814",
+   "k": "nrw",
+   "titel": "Unermüdlich mit 86: Iserlohnerin Janja Cvjetkovic häkelt Decken für Menschen in Not - Ikz-online",
+   "t": "Unermüdlich mit 86: Iserlohnerin Janja Cvjetkovic häkelt Decken für Menschen in Not Ikz-online",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTS10Tm1WN0NkUFcwWmtZYldCZ2pPa25uVFNYcmN5b1Q1ZlN1VWFmVmgyVHllSGdMcWNCa0pXalBjaXhSOXJaVkJCLWUzSV9yUXRxWmlHXzYwWmhsMDhRVVZza0VOTXFHQjlueWpjamUwRjJLX2R1bk5idU56c3g3RmI3cDNZVjFLdkNsbWRlV1RSVGd6Yi1iZGRSZ0hRU25mbC1GSmJvY3kzRGJBLUNRd2JJR0RKM2NkLVVnSmc5WnQyZFVqUzZ0VTMxYUI5c0FsR3RuYmc0TU14QmFjZi1hbkQxd1o?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-03T10:30:00+00:00",
+   "tag": null
+  },
   {
    "id": "1e094a3b96d57852",
    "k": "finanzen",
@@ -196,6 +441,22 @@
    "tag": null
   },
   {
+   "id": "147812bc4617fcb3",
+   "k": "finanzen",
+   "titel": "EZB-Mitglied Stournaras: Zinserhöhung im Dezember sehr wahrscheinlich, Zinspfad bis 2027 ungewiss - TradingView",
+   "t": "EZB-Mitglied Stournaras: Zinserhöhung im Dezember sehr wahrscheinlich, Zinspfad bis 2027 ungewiss TradingView",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9senJhcmdoZ25jQU1OcmJ6Y2d0MmNaZThpajZjSmY1Y0Y3a19HWmV2UGhhekMxeXRIZHd2d01HN1hpNjFaT0tjWUtiWkZGMTZkRF9PLWppZGVaMmVRamlzTUo0X3oyMlFT?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-03T10:25:47+00:00",
+   "tag": null
+  },
+  {
    "id": "c625dd5acd49b3a8",
    "k": "welt",
    "titel": "„Hüpfburgen in Panzerform“ – China hilft Russland mit potemkinschen Waffensystemen",
@@ -244,6 +505,22 @@
    "tag": null
   },
   {
+   "id": "dcfb546c5fd72177",
+   "k": "trading",
+   "titel": "argenx Aktie: Plus 18% und Allzeithoch - Startet jetzt der zweite Milliarden-Blockbuster? - AktienCheck.de",
+   "t": "argenx Aktie: Plus 18% und Allzeithoch - Startet jetzt der zweite Milliarden-Blockbuster? AktienCheck.de",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaG16b29PMlZUdkdxYWd1eFBnUHotRFV2M0pqVTlUcmc0NndnY0c1V3p2WUN5LWJkM3FyLTlXVW1BZ1dRUXFCYmhaSWQwOWRhU1JVSUFLY2pzR1hwalBGT2R2SkxnVEdJa01JTDZDUF9WRXNZTUU3Qm5yVVRSWW9hTUNlZjA0UjY2ZHBRVDFmNF80OGFHSTlqcVNpNjFlTjkwUzlORFd3?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-03T10:24:26+00:00",
+   "tag": null
+  },
+  {
    "id": "b1583642f37c6cfe",
    "k": "deutschland",
    "titel": "Rhetorik der AfD-Chefin: Wie Alice Weidel spricht",
@@ -258,6 +535,25 @@
    "quelle": "Tagesschau",
    "zeit": "2026-12-03T10:22:59+00:00",
    "tag": null
+  },
+  {
+   "id": "4a37129d46c0528a",
+   "k": "trading",
+   "titel": "US Futures Retreat as Investors Await Nvidia Testimony and Salesforce Shares Drop 10%: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance UK",
+   "t": "US Futures Retreat as Investors Await Nvidia Testimony and Salesforce Shares Drop 10%: Dow Jones, S&amp;P, Nasdaq, Wall Street Yahoo Finance UK",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMk1aRlZtMEluc2gzU0ZaTGFySDRkc1ktU2Y3eEd5eWdlenZBbjEwMlZRV2lqSlpISFllYmJLRWVubWw4N01mSFdiRUZVZzBKS3B0WW5JRXlrcUhOYVlQZ1lxTUQwQVR0dXNfR2cxMHowYnNjYnJ0ZXJuRjNGdzU1WnY4VzRDeHhuUUdF?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-03T10:21:55+00:00",
+   "tag": null,
+   "auch": [
+    "Yahoo Finance"
+   ]
   },
   {
    "id": "c39fd3a4c13e202b",
@@ -289,6 +585,38 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUVGxVeWxNMTE4MHBfZEpjTFB5ZjJEUGRDVmpJNFQwSXk3eXMwQThMVjJPWWVRbmpnVlhkOGNYNUYxOUNmdjVOZTJaMVB3bGozdHY0YVdPVm9wMU81Q1Rjb2xyR2FSQQ?oc=5",
    "quelle": "Presseportal",
    "zeit": "2026-12-03T10:20:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "49e74ad5888e6adb",
+   "k": "trading",
+   "titel": "Stock Market Today: Dow, S&P 500 Futures Decline as Scott Bessent Touts 'Unequivocal Success' in Iran's O - Benzinga",
+   "t": "Stock Market Today: Dow, S&amp;P 500 Futures Decline as Scott Bessent Touts 'Unequivocal Success' in Iran's O Benzinga",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQmliam1VclkzUTlFV05oa1l6YVJ4NE8tZk1mMkhhelNaY0had2lFRDRtVTNtcVpIb0p2OWhmTFRpc202S1Y0R0doRU0xWEhPRk1WQjlibzAtd3RkT0thdUxEQlR1TXhqYnl5bG1oTnMweW96SzZldjRCdVhRSFBOZEZwcFlyZEprY1g4a2pnRndJbEFoZThPbFg2NGk2XzdrYXFOcklXODd1REh1eTFMRm5FaEdRbXRDa09yTHgtSkVaZ185ZXRQSkduRnlzcGFlaE51dkRoU21ZVFcwX3hob1QyRkd3anFiRDFfZDA5Tk5aS1ZybHJOSk1UVjY0cEk2ZC1WNFZtcVhNdk80M2RrTjVjc1hNR2NtM21reUZzalRfbThNdVJmUTFNeFo?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-03T10:18:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "5b7e474361728e2d",
+   "k": "trading",
+   "titel": "Scott Redler: S&P 500 futures down 40 after surge, SPY seen testing $732–$734 support - Traders Union",
+   "t": "Scott Redler: S&amp;P 500 futures down 40 after surge, SPY seen testing $732–$734 support Traders Union",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnJKU3ZtSERaU1R6a19jbTZfSTlNQ2tqTDRESUhGcXhnOHpVQkJfT3RVYTRFRzEyOU92R2N1Ung4YVpzUVptMFVaZGxSZmZaUFNRNEcyMjZOdGJnWTV0RUZxVVFaWkJMaXZIc0lIQXgtcW0wdmd5OWNUMmJVX0oyV1hnb0NVSUVTeTNFSg?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-03T10:15:42+00:00",
    "tag": null
   },
   {
@@ -436,6 +764,22 @@
    "tag": null
   },
   {
+   "id": "601c4441b42e46e3",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Asyl-Klagen: Laut Justizminister mehr Tempo bei neuen Fällen - tagesschau.de",
+   "t": "Nordrhein-Westfalen: Asyl-Klagen: Laut Justizminister mehr Tempo bei neuen Fällen tagesschau.de",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNGxCdVRNcWV1UFp1XzVISDZPUzZreHIwQnNYT0dxRmx5Skh4UndOa09LS05semVQa19zdTRVcFc2d0V0b0pqdGF3ajl5OV81SkVaamNPVzhvSzcwSEcwUW80YzdmdFpmMVpkOFU3d200QXRlS0M3TEZpb3Q0bDQtemNCY3Z2bnA1bXdvMzYzMEduY1N5a1VOamxHT2VyR0ZKRktIYnRHeGN1OU9uU0RfNWVFQzU3V3ROUVRRbVM4d0c0bUZYVEtaZE03dEd3bW8?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-03T10:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "0019af35ce48b403",
    "k": "nrw",
    "titel": "Ausgezeichnet: Theaterstiftung Bielefeld erhält die Ehrenamtsmedaille des Landes NRW - Neue Westfälische",
@@ -500,6 +844,22 @@
    "tag": null
   },
   {
+   "id": "291b20d8f1c426ad",
+   "k": "trading",
+   "titel": "Bitcoin fällt unter 54.000 USD: Satoshi-Era-Wallets werden aktiv, wer hat wirklich verkauft? - Yahoo Finanzen Deutschland",
+   "t": "Bitcoin fällt unter 54.000 USD: Satoshi-Era-Wallets werden aktiv, wer hat wirklich verkauft? Yahoo Finanzen Deutschland",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT181WUkyMnY3WnRzM1pWaTJJellicGJvWE1ValV4cWNFX2w5bGhOTkQtQ0lxZU1WdWtjWGZyMzQ5STI1dTNWMnd5cGsxQjg3Ti1aREpMREk5SHJlVG01OEFjdFN1ODNUcV9FaVFpWE1CR3plQ29wdUhaOXhXSXZpWHNJN1d5eVlhYUtGdHJR?oc=5",
+   "quelle": "Yahoo Finanzen Deutschland",
+   "zeit": "2026-12-03T09:45:48+00:00",
+   "tag": null
+  },
+  {
    "id": "3e3efba08d1043a6",
    "k": "deutschland",
    "titel": "Klingbeil und Pistorius reisen zu Anti-AfD-Demo – Wagenknecht spottet über „Polit-Klassenfahrt“",
@@ -545,6 +905,22 @@
    "link": "https://www.welt.de/wissenschaft/article6b0ffc9a39eb86163fa36eca/genveraenderte-woelfe-us-forscher-melden-geburt-von-zwei-ausgestorbenen-schattenwoelfen.html",
    "quelle": "Welt",
    "zeit": "2026-12-03T09:43:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "3dbb7a9fb6852ca4",
+   "k": "trading",
+   "titel": "Zinsangst und Quantenwarnung lösen den nächsten Bitcoin-Crash aus - wallstreetONLINE",
+   "t": "Zinsangst und Quantenwarnung lösen den nächsten Bitcoin-Crash aus wallstreetONLINE",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUG1qWVlock5Xckl1WUR0SGVBakJuR1JHajJYeXp3UFM2b1ZmaFVxNFJRejdGNTZ1MHhXZFhVd1RiTGhZeWVnb1hLMkpFc0NuUTl0X2RycjRjZFlUQWdCS3FrVDNTbFRMcndHRGxMNnFYY3l0TWx6N09oQ21VUHUwdHlWY0tDM0NYdHpRRm9WQ2RJQk1wRVg2VEtXaGkzbDBtelVadmdXZHBub3M5NGRVRGxZQnJ5NW5xUnJCMElmaWY3U2c?oc=5",
+   "quelle": "wallstreetONLINE",
+   "zeit": "2026-12-03T09:40:00+00:00",
    "tag": null
   },
   {
@@ -3972,6 +4348,22 @@
    "tag": null
   },
   {
+   "id": "834610ebfb397225",
+   "k": "usa",
+   "titel": "We’re cutting our Salesforce price target after good, but not perfect guidance",
+   "t": "What makes Salesforce stock so incredibly frustrating is that the quarter was actually pretty good.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-03T03:16:56+00:00",
+   "tag": null
+  },
+  {
    "id": "8bacccaddd0e715f",
    "k": "welt",
    "titel": "Bedrohungen durch Russland: Russische Raketen: Das Dilemma der Nato",
@@ -4401,6 +4793,22 @@
    "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "quelle": "Cointelegraph",
    "zeit": "2026-12-03T01:41:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "9077829d79216589",
+   "k": "usa",
+   "titel": "Warren Buffett’s most valuable money lessons, according to top financial advisors",
+   "t": "Financial advisors say Buffett’s long-term investing discipline and emotional control remain essential lessons for individual investors.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/02/warren-buffett-money-lessons-financial-advisors.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-03T01:35:41+00:00",
    "tag": null
   },
   {
@@ -6142,408 +6550,6 @@
    "quelle": "MarketScreener Deutschland",
    "zeit": "2026-12-02T20:27:04+00:00",
    "tag": null
-  },
-  {
-   "id": "4061e774eaf8a14a",
-   "k": "trading",
-   "titel": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
-   "t": "Twitch-Chef Dan Clancy will die Führung des Livestreaming-Dienstes abgeben, bleibt aber bis zur Nachfolge im Amt. Twitch gehört zu Amazon.",
-   "e": "",
-   "tk": "AMZN",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-02T20:26:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "13096b3bec7a1796",
-   "k": "trading",
-   "titel": "Why Coinbase took its stablecoin rewards case to the Fed",
-   "t": "Coinbase gab im dritten Quartal 129 Millionen Dollar für USDC-Belohnungen aus, sein Anteil am USDC-Umlauf stieg auf 30 Prozent. Das Unternehmen hat den Streit um Stablecoin-Belohnungen bei der Fed vorgebracht.",
-   "e": "",
-   "tk": "COIN",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-02T20:18:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "bc9d4868cb565d61",
-   "k": "finanzen",
-   "titel": "S&P 500 mini futures rise 0.61% as chipmakers gain - JournalArta",
-   "t": "Die S&P-500-Mini-Futures steigen um 0,61 Prozent, getragen von Chipwerten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNlBhdmJmZ2w0cVpvTDJScnBZVjgwZlM0bThRbFlSUzgtSF9uUHVra0lhS3poQXRHYlg1OVJWQk1rbk03bHB2UVRZb21kYlktSk5wWFZDRlRQbXVkNC1JbC0wQVVlVGxLZ29TaDZpeGRabW5CbzlQZ1c1aGZHamVIblRYZDFBRFRlNm5oUlVvVVI?oc=5",
-   "quelle": "JournalArta",
-   "zeit": "2026-12-02T20:10:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "9d89feaf7cdff8df",
-   "k": "welt",
-   "titel": "Knappe Mehrheitsverhältnisse: Koalition in Israel wackelt – Bennett zieht rote Linien",
-   "t": "Die Koalition in Israel gerät wegen knapper Mehrheiten ins Wanken. Bennett vom Bündnis Bejachad stellt neue Bedingungen an den früheren Militärchef Eisenkot.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/knappe-mehrheitsverhaeltnisse-koalition-in-israel-wackelt-bennett-zieht-rote-linien/100274587.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T20:09:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "ad8762127a0cbe95",
-   "k": "trading",
-   "titel": "What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided.",
-   "t": "MarketWatch befasst sich mit dem großen Barbestand von Berkshire Hathaway nach dem Tod von Warren Buffett. Als mögliche größte Veränderung wird eine Dividendenzahlung genannt.",
-   "e": "",
-   "tk": "BRK.B",
-   "p": false,
-   "s": 9,
-   "x": "Ein klar belegter Einzelausloeser für eine Kursbewegung liegt in der Meldung nicht vor; der Artikel beschreibt eine mögliche künftige Kapitalentscheidung, die noch nicht beschlossen ist. Kurzfristig wirkt die Lage eher unentschieden, daher neutral. Beobachtenswert sind offizielle Mitteilungen des Konzerns zur Verwendung des Barbestands. Keine Garantie, die Unsicherheit bleibt hoch.",
-   "r": "neutral",
-   "link": "https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-02T20:09:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c53b55a187d07177",
-   "k": "trading",
-   "titel": "Bitcoin Kurs: ETF-Abflussserie nur 4,3 Prozent vor dem Rekord – wie viel davon sind Hedgefonds? - AktienCheck.de",
-   "t": "Eine Serie von Abflüssen aus Bitcoin-ETFs liegt laut AktienCheck.de nahe an einem Rekord. Der Artikel fragt, welcher Anteil davon auf Hedgefonds entfällt.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWEtFUExIZ0ltZ2UxWmZmTElvOEY0bHJQVDZjTWkzdGUzTzNRY1pvN2l6cVJwanNyUXlSTW1rRnlJdnB3b3RUekxlVWdYaGpFY2FlSURrTGpJNnU2N0xmY3FvZlBGTkFZQ0VHeDdmMDdHbzY4YmNMNmtwXzQwVUxMVzlBRTA2UFVvTVJYRk9XaUxQUXBORUVQZGJvczloZnlwbnZUeVVEVjhuZ3A5VktB?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-02T20:07:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "49490c2fb2f3e1de",
-   "k": "trading",
-   "titel": "Bitcoin Kurs: Arbeitsmarkt, Fed, Inflation – vier Termine in acht Tagen rund um die 60.000 Dollar – welche Zahl trifft Krypto zuerst? - AktienCheck.de",
-   "t": "AktienCheck.de nennt vier wichtige Termine in acht Tagen rund um die Marke von 60.000 US-Dollar: Arbeitsmarktdaten, Fed-Termine und Inflationszahlen.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONmNBWWJiYmFvMlpTLVF3YjR4ZFNPS2c1dFVRNy1DMEh1Z09uY0drUXNXSFVuOXRnQU94X2pZdU1PNzRpMW4yelJmNWtVd1ZkdnpXejMyM19GZzhoQlNTSnMtdWw2RUdvY2lJcVRJVElYTmVLSXhMY3B1OURwemJEMDYtV3FoNkZlNldmOFFCaXYwNFFNbEVsdGFuRlMweUdtSUxobEQycWNHTGZ0SXc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-02T20:06:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "73af14f69c1106ad",
-   "k": "trading",
-   "titel": "Intuitive Machines Secures $600 Million Satellite Infrastructure Contract - scanx.trade",
-   "t": "Intuitive Machines erhält einen Satelliten-Infrastrukturauftrag im Volumen von 600 Millionen US-Dollar.",
-   "e": "",
-   "tk": "LUNR",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGUzR19kZHZpM21JelY3YXRlV0g3U3lNN2hINU51T2hzYnZTUFMwUloyeU1EcnphTzV5T2E2OHdZV0wwVVRHaDFCVlZIekZXQVZwZXlybllNako2MmkwN2w1Q1A3MF9mVGcwakxsUnd0bksxandCTVdaMDFXak1leVZWN25Ib0JndHg0dmZKQ1BpZUZzSDJlMG1yc1hLdV9LSVVUZUk3ellUd3ZwZjd4QXNfa3BTVGZsRTZvZw?oc=5",
-   "quelle": "scanx.trade",
-   "zeit": "2026-12-02T19:58:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "e810edf78b7f00b3",
-   "k": "welt",
-   "titel": "Sicherheit: Merkel für mehr europäische Diplomatie zu Ukraine-Krieg",
-   "t": "Die frühere Kanzlerin Angela Merkel wirbt für eine größere Rolle Europas in den Verhandlungen über ein Ende des russischen Kriegs gegen die Ukraine. Die Verhandlungen laufen bisher vor allem über die USA.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sicherheit-merkel-fuer-mehr-europaeische-diplomatie-zu-ukraine-krieg/100274584.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T19:56:27+00:00",
-   "tag": null
-  },
-  {
-   "id": "1223394aa81a6f11",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Machtmissbrauch-Vorwürfe: Zeuginnen entlasten Ministerin Scharrenbach - tagesschau.de",
-   "t": "Im Machtmissbrauch-Verfahren entlasten Zeuginnen NRW-Ministerin Ina Scharrenbach. Die Vorwürfe gegen sie werden damit in diesem Punkt nicht bestätigt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdXl0ODVWcFUxWHBibXY4czZ6WFNuYUkycFVtNWZDUUpIYWNadU5mWElQd1NHXzE5dG5KUHROTDBJX1dJekN4Z0RINFpCdDE1RGVpd09QMFlvUXoxZXdfZElQelhxWV9fS1ZVMWZ6dXZoX3ZyMlNXT2paOU81LUZUd09FRnBabjdGdVRONHF3bHF5YzdMQXUwZUNNNlhnclAtZWtxdkxaaXVhVEpqX2JtOWQwY3M2akhJV2xFTFZETFBIWHNyM1BwR1R4UGllWmhMam5RQmNQbU1oSTQ?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-02T19:56:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "6847d4f7bea44d80",
-   "k": "trading",
-   "titel": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
-   "t": "Die US-Tochter Superplanet von Metaplanet soll ab Donnerstag unter dem Kürzel SUPA an der Nasdaq gehandelt werden, mit rund 130 Millionen US-Dollar an Bitcoin-Beständen.",
-   "e": "Bitcoin-Treasury-Firmen geraten unter wachsenden Druck, und der US-Börsengang bringt einen direkten Kurs-Katalysator über den Handel an der Nasdaq.",
-   "tk": "SUPA, BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-02T19:54:42+00:00",
-   "tag": null
-  },
-  {
-   "id": "69e06fc47003d6bd",
-   "k": "finanzen",
-   "titel": "Dollar legt dank Fed-Erwartungen zu, Yen wegen möglicher Intervention im Blick - MarketScreener Schweiz",
-   "t": "Der Dollar legt wegen der Fed-Erwartungen zu, der Yen steht wegen einer möglichen Intervention im Blick.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSlo3U3VXOHl4dGIyUURwZmxHdWRUWEhYWW5kMlQtMjN4WGcxVktvc2l4clBaYXZ5UjdqaHE1RnhHN0FaVUJzc1FVSWRlUFJjMHhfVVhaczVuTFY2bEdLcWpQWV8xdW83ZUpUX2hsczZ1a3BReG1TVEdfaW02czk5ZFNZSGs2UXVJZzlFVEVOdWZtb19rUWtaWHhLa3dVc3Q2LUh1N1N2ZTEtdkpIQlAxZDlhZXhFNXljcEMyRi1oLTBiOWVVMHRjVDVWRlBzSFgzZTNTUnFiNlZtMkNm?oc=5",
-   "quelle": "MarketScreener Schweiz",
-   "zeit": "2026-12-02T19:52:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "3ab62c54bdfb2e66",
-   "k": "trading",
-   "titel": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-   "t": "Die Prime-Brokerage FalconX prüft laut CoinDesk eine Kapitalerhöhung vor einem möglichen US-Börsengang.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
-   "quelle": "CoinDesk",
-   "zeit": "2026-12-02T19:48:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "19c3e68319957921",
-   "k": "trading",
-   "titel": "Nvidia: Huang lässt sich unangekündigt bei Nvidia-Konferenz blicken",
-   "t": "Nvidia: Huang lässt sich unangekündigt bei Nvidia-Konferenz blicken",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 1,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/technik/it-internet/nvidia-huang-laesst-sich-unangekuendigt-bei-nvidia-konferenz-blicken/100274578.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T19:44:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "ef78800f85d26204",
-   "k": "welt",
-   "titel": "Abschuss russischer Raketen entzweit NATO-Staaten",
-   "t": "Die NATO-Außenminister in Brüssel sehen die Gefahr einer Ausweitung des russischen Kriegs, sind sich aber nicht einig, ob russische Objekte bereits im ukrainischen Luftraum abgeschossen wurden.",
-   "e": "Die Frage, wo Abschüsse stattfinden, berührt die Bündnisdebatte über die Grenzen der Beteiligung am Ukraine-Krieg.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
-   "quelle": "Tagesschau Ausland",
-   "zeit": "2026-12-02T19:44:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "cfec341f28d5147c",
-   "k": "nrw",
-   "titel": "Polizei-News Plettenberg, 02.12.26: Ortsteil Ohle - Angebranntes Essen sorgt für Feuerwehreinsatz - News.de",
-   "t": "In Plettenberg-Ohle löste angebranntes Essen einen Feuerwehreinsatz aus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVd2dmxhTlUzcnFQd2VocW5SeTlaSEY3MGlpd3p3bDFyWUpySzdNNk5GVG94MFp3V2laOVVpSUhscHJTZFFTZ01HSV83MmN1N0E5eVNrOFUzTmNzMzZTQV9sQlYtaDI0SUdwX0dTLWN3SjF4LTJROXp2OWFLWHJLX0tya1Z3dTd6Vm9TTXd6cUpvcklRbEFQOU5WZjVja3hHZ1NmUFhlSk5ZbU1XSmdfY2U5MGI1QQ?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-02T19:43:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "3f52fc727f640c81",
-   "k": "deutschland",
-   "titel": "„Die Nato ist stärker als Russland“",
-   "t": "Ein Experte für maritime Sicherheit sieht die Nato trotz militärischer Überlegenheit weiter mit Risiken in der Ostsee.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b106e82406e8c051a3bdbd1/nato-und-russland-in-der-ostsee-marcel-kolb-warnt-vor-hybriden-angriffen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-02T19:42:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "f74e3d60a54d7904",
-   "k": "trading",
-   "titel": "Tech Stocks Pare Losses After Huang’s Surprise Appearance - Yahoo Finance",
-   "t": "Nach einem überraschenden Auftritt von Jensen Huang haben Tech-Werte ihre Verluste teilweise wieder abgebaut.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUzJiZFBMVnRvT3FVZHc3X2V6UEY3NHY0djNqelNCemhzSzhiQ0tQaXdDbEZuWVdMODRMcXNtWEhiLXNHNXVnZjR3cWRLRkl4Wm1wUi1SZE1yUFY1aklxSUdtcklrRlRoU1FrclI2NEd0ZFNEVkY4cUFnd3IzVHVLaWRqWjg2Q3F5TlMxZ3BjV0pKNFdHNXZLVWYyUDNIRDY1Tk9oNQ?oc=5",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-02T19:42:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "500eecbf2c9f9590",
-   "k": "trading",
-   "titel": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
-   "t": "Kalifornien hat Kalshi in einer neuen Klage als illegales Glücksspielangebot eingestuft. Der Anbieter von Prognosemärkten steht damit unter Druck durch einen weiteren Bundesstaat.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
-   "quelle": "CoinDesk",
-   "zeit": "2026-12-02T19:41:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "f8097d7ecb1ffeb0",
-   "k": "trading",
-   "titel": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak",
-   "t": "CryptoQuant hält einen Rückgang des Bitcoin-Kurses Richtung 50.000 US-Dollar für möglich, falls die Nachfrage schwach bleibt. Als wichtigste Unterstützung nennt das Analysehaus 53.000 US-Dollar.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
-   "quelle": "The Block",
-   "zeit": "2026-12-02T19:37:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "9352f88d07d9e82c",
-   "k": "trading",
-   "titel": "Alphabet A (ex Google) Aktie News: Alphabet A (ex Google) verbilligt sich am Abend - Finanzen.net",
-   "t": "Alphabet-A-Aktie verliert am Abend an Wert. Konkrete Ursachen nennt die Meldung nicht.",
-   "e": "",
-   "tk": "GOOGL",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQektVcTdCUGVkNEMwa1htT25kVEVZVEcxNDJVakdzWjNMQXhwYU81dUpKRVpiNjkwWWNXUXBZdDJ2RmYxdnBad1JDNzdMMTluM2xRZE1heEVCbmtxelh6OWFoWDY5Nk93bTFyVjhXSG1pamdDc3haRG5pQ0VCTmduWS1tRWdfXzljNXhWUUFfMlUwLVBhUkE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-02T19:33:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "2fa63277fc1be120",
-   "k": "finanzen",
-   "titel": "Stocks Finish Higher on Resurgence of the AI Trade - Nasdaq",
-   "t": "US-Aktien schlossen höher, getragen von einer Erholung im KI-Handel.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MSWlsZjFDZnZSb0xBaktkRVViQmhoRXpPTUZ0RmZHN0xEVlZObmpJbUZXSTliT3dPRE53UjN3UUlLM2FiLTluZ0RDYVNyN29OZjI4cFRLN0dnaUNKV1dITVZBX2kyQkFxTU80RzFWVEVVV2hrTHd5TDYyaVg?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-02T19:33:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3dadde6525537747",
-   "k": "trading",
-   "titel": "Tech Stocks: GitLab Gains 10%, MongoDB Sinks 16% as Okta Rebounds After Earnings - FinanceFeeds",
-   "t": "GitLab legte um 10 Prozent zu, MongoDB verlor 16 Prozent, Okta erholte sich nach Zahlen.",
-   "e": "",
-   "tk": "MDB,GTLB",
-   "p": true,
-   "s": 8,
-   "x": "Der Kursabsturz von MongoDB um 16 Prozent steht laut Meldung im Zusammenhang mit der Berichtssaison; Details zu den Zahlen nennt die Meldung nicht, der genaue Ausloeser ist also nur grob belegt. Kurzfristig spricht der starke Abschlag für erhoehte Unsicherheit, eine Gegenbewegung nach so einem Schlag ist aber ebenso denkbar. Zu beobachten sind die Kursreaktion in den Folgetagen und Analystenkommentare zu den Zahlen. Bei Einzelwerten dieser Art sind Ausschläge schnell und groß.",
-   "r": "neutral",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU3VmaFpwcDJRZTU5SHlxbnA3VjJPQ2dWLWtWY1lPZnpmMUJLRWc5LUUwN1VCRXNNM0IyVXEzbHNXdk5HVGcwbnZIT1Zoa3dOa0xmLU80dk9iVnB5RXI5Z3ZkU3lHV0pMVXdieGtIWkxVb0pOck9SVXMwR0YyOXdLT3F4b2RGdkc4bE9CckJuLUtmdkE4OXFIN2tfZzBTNzhuTjN5Sg?oc=5",
-   "quelle": "FinanceFeeds",
-   "zeit": "2026-12-02T19:31:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "9c82256176a44617",
-   "k": "trading",
-   "titel": "D-Wave Quantum Aktie News: D-Wave Quantum präsentiert sich am Abend stärker - Finanzen.net",
-   "t": "Die D-Wave-Quantum-Aktie lag am Abend stärker im Handel. Die Meldung nennt keinen konkreten Auslöser.",
-   "e": "",
-   "tk": "QBTS",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYmZsWU96NlM0ZnVrQlp6VW5aY1NabXZPWGVjbEVGektFVi16d2ZJVjBSRTBLM2oydVhTQkl4OHhnc2lfYno3cFhUS1R6UUVFN0dhSEYzSXVEYVFaZTZmWFhqRUE0MFEtN3pKVUU2NEY4Qng0ZExpQlo0N2UteGljUWxlaHRKVW9mN2Rvd3g2enJkMGZUQkRab2hsbw?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-02T19:25:03+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "2e32597f691d9ff4",
-   "k": "trading",
-   "titel": "BigBearai Aktie News: BigBearai am Mittwochabend mit Einbußen - Finanzen.net",
-   "t": "Die BigBearai-Aktie verlor am Mittwochabend. Die Meldung nennt keinen konkreten Auslöser.",
-   "e": "",
-   "tk": "BBAI",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNei1aNWVDaGxPN2VsdGRwaHVjRWRoRVhzYXRSQ2Z4bEF3anNzLVltZWZ0emZfRGp5dzNsSEhEcmp5RmF5MUhXam4tOEtGbUFRZ0lreGxXRHEyWWhHaE9ycDBKUkhrakpxaFFhYUhJeXJreHJkN2FRM2dyb2ZMX0hKX2phN3hVbnlKZHJzNWJhVWFuelRjM0E?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-02T19:25:03+00:00",
-   "tag": null,
-   "auch": []
   }
  ],
  "status": {
@@ -6556,7 +6562,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "Tagesschau Ausland",
@@ -6606,7 +6612,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "CNBC Finance",
@@ -6702,9 +6708,8 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6729,7 +6734,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Google News Fed",
@@ -6737,9 +6742,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
