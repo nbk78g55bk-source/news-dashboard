@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-03T15:46:12.519184+00:00",
+ "aktualisiert": "2026-12-03T16:01:53.113169+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,57 €",
-   "delta": 0.04213586097059352
+   "wert": "130,37 €",
+   "delta": -0.11492818537440774
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,81 €",
-   "delta": 1.3091247867671907
+   "wert": "45,77 €",
+   "delta": 1.2162475850767462
   },
   {
    "name": "Deka S&P 500",
@@ -18,33 +18,28 @@
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "179,86 €",
-   "delta": 0.6604026038661726
+   "wert": "180,32 €",
+   "delta": 0.9178460887865558
   },
   {
    "name": "Deka DAX",
-   "wert": "224,85 €",
-   "delta": -0.26613304784384173
+   "wert": "225,25 €",
+   "delta": -0.08871011352823421
   },
   {
    "name": "Bitcoin",
-   "wert": "54.286 $",
-   "delta": -8.487894340543921
+   "wert": "54.588 $",
+   "delta": -8.472986025573025
   },
   {
    "name": "Ethereum",
-   "wert": "1.601 $",
-   "delta": -3.371400142532763
+   "wert": "1.609 $",
+   "delta": -3.391685720613513
   },
   {
    "name": "Gold",
-   "wert": "3.790 $",
-   "delta": 2.9922543823889036
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,50 %",
-   "delta": null
+   "wert": "3.784 $",
+   "delta": 2.845495311863022
   },
   {
    "name": "Fed Funds",
@@ -55,23 +50,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.371",
-   "delta": -0.41195372937197217
+   "wert": "7.392",
+   "delta": -0.12956936965703436
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.486",
-   "delta": 0.4315381084942338
+   "wert": "27.620",
+   "delta": 0.9212492750063195
   },
   {
    "name": "DAX",
-   "wert": "25.781",
-   "delta": -0.07910563286723793
+   "wert": "25.790",
+   "delta": -0.04503750311785071
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "19,35",
-   "delta": 5.277480323850803
+   "wert": "19,52",
+   "delta": 6.202398755636551
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "54.286 $",
-   "delta": -8.487894340543921
+   "wert": "54.588 $",
+   "delta": -8.472986025573025
   },
   {
    "name": "Ethereum",
-   "wert": "1.601 $",
-   "delta": -3.371400142532763
+   "wert": "1.609 $",
+   "delta": -3.391685720613513
   },
   {
    "name": "Solana",
-   "wert": "67 $",
-   "delta": -6.061907275746763
+   "wert": "68 $",
+   "delta": -5.704294920159754
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,89 $",
-   "delta": -2.4140681863887736
+   "wert": "84,88 $",
+   "delta": -2.4255637608750047
   },
   {
    "name": "EUR/USD",
@@ -137,6 +132,150 @@
  },
  "items": [
   {
+   "id": "6bbed10579e372d7",
+   "k": "trading",
+   "titel": "Chemieindustrie: Evonik trennt sich vom Wohnungsunternehmen Vivawest",
+   "t": "Evonik verkauft nach der gescheiterten BASF-Übernahme seine restlichen 15 Prozent an Vivawest für 460 Millionen Euro. Ein Teil des Erlöses fließt nicht in die Konzernkasse.",
+   "e": "",
+   "tk": "EVK",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/chemieindustrie-evonik-trennt-sich-vom-wohnungsunternehmen-vivawest/100274867.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T15:59:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "a1900ab6555d2d38",
+   "k": "trading",
+   "titel": "Ballard Power Aktie News: Ballard Power am Nachmittag leichter - Finanzen.net",
+   "t": "Ballard Power notiert am Nachmittag leichter. Konkrete Auslöser nennt die Meldung nicht.",
+   "e": "",
+   "tk": "BLDP",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmNxN1NNTUtSd2ItQU53MnlfSEtNcXpFREJhRUVZVTBpbGhzcXVMRVpOZjdBWEZHcW5Jd01qTWZod3lNV2pTR1lMel9ReTlfaHU2ZmdaWm15bHBRdE51Z09DMGFFMm4wcXhMUHh6LXdYU3R6anM0WnZOak50cnBMNkV6VnBoZXhTWTBkaTgxMFNibnlrNGZuNUJR?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-03T15:56:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "2c26db44c64e7e22",
+   "k": "welt",
+   "titel": "Das Parlament sagt Ja zu den Olympischen Winterspielen 2038: Im Frühling könnte die Schweiz den Zuschlag erhalten",
+   "t": "Nationalrat und Ständerat stimmen Olympischen Winterspielen 2038 in der Schweiz zu und bewilligen 200 Millionen Franken unter Bedingungen. Im Frühling könnte der Zuschlag fallen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/schweiz/das-parlament-sagt-ja-zu-den-olympischen-winterspielen-2038-im-fruehling-koennte-die-schweiz-den-zuschlag-erhalten-ld.10081900",
+   "quelle": "NZZ",
+   "zeit": "2026-12-03T15:54:55+00:00",
+   "tag": null
+  },
+  {
+   "id": "3d26fd6480d6e01c",
+   "k": "deutschland",
+   "titel": "Medizinischer Dienst kritisiert fragwürdiges Geschäft mit IGeL-Leistungen",
+   "t": "Der Medizinische Dienst kritisiert das Geschäft mit IGeL-Leistungen in Arztpraxen. Gesetzlich Versicherte zahlen dafür jährlich Milliarden Euro, viele Leistungen gelten als fragwürdig.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/umstrittene-igel-leistungen-gesundheit-100.html",
+   "quelle": "Tagesschau Wirtschaft",
+   "zeit": "2026-12-03T15:53:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "d2b37e28cb514359",
+   "k": "usa",
+   "titel": "Jensen Huang changes his story at Senate hearing — dropping hedge on Chinese lover, conceding chip smuggling",
+   "t": "Nvidia-Chef Jensen Huang hat laut New York Post bei seiner Senatsanhörung zentrale Punkte gegenüber seiner Aussage im Repräsentantenhaus geändert, unter anderem zur Chip-Schmuggelei.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/03/us-news/jensen-huang-changes-his-story-at-senate-hearing-concedes-nvidia-chip-smuggling/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-03T15:52:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "630aeb067c6b0c9e",
+   "k": "deutschland",
+   "titel": "Ex-Jugendtrainer wegen schweren Missbrauchs angeklagt",
+   "t": "Die Staatsanwaltschaft München hat Anklage gegen einen ehemaligen Fußball-Jugendtrainer wegen schweren sexuellen Missbrauchs erhoben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/sport/fussball/article6b1185c9d08af517bfabc219/fussball-ex-jugendtrainer-wegen-schweren-sexuellen-missbrauchs-angeklagt.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T15:50:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "f45d1e8493529bc6",
+   "k": "deutschland",
+   "titel": "„Person zurückführen und nicht auf Resozialisierung in Deutschland setzen“",
+   "t": "Brandenburgs Innenminister Jan Redmann (CDU) fordert ein härteres Vorgehen gegen jugendliche Gewalttäter und will Täter eher zurückführen als auf Resozialisierung in Deutschland setzen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b1181fbd08af517bfabc142/jugendliche-gewalttaeter-person-zurueckfuehren-und-nicht-auf-resozialisierung-in-deutschland-setzen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T15:49:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "2697367ecd48d65e",
+   "k": "deutschland",
+   "titel": "Beschluss der Innenminister: Ist es rechtlich möglich, Osteuropäer auszuweisen?",
+   "t": "Die Innenminister der Länder wollen Osteuropäer ausweisen, die keiner geregelten Arbeit nachgehen. Die rechtlichen Hürden dafür sind hoch.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/rhein-main/frankfurt/innenminister-wollen-bettelnde-osteuropaeer-ausweisen-wo-bleibt-das-eu-recht-201741760.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-03T15:49:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "bbd7c944ccf1f640",
+   "k": "nrw",
+   "titel": "Hemer: Straßensperrung auf der Feldstraße in Höcklingsen in wenigen Tagen - News.de",
+   "t": "In Höcklingsen in Hemer wird die Feldstraße in wenigen Tagen gesperrt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNZVBCbDBUdmc5cl90b2czcXJNN1NIc0huZi1EcFRNdkR1VkFWU1gzX2d3NUtsSDNQc3ltMUhkOFAxUmRWSDR5YzIzcng5MzZ5Ukw3UEtEaXE5ajhtR3hvZ0JjR0dLVG5tY0lodm9Gejk5RzdwXzBHd3NUWmpEalNoeUkxRjZkVlR3THZRTmV5ZGR3aTlrYVhYRUZHTF9Ocko0N1hwaGFmSGcxQlVuT1M3NzVlYVB3SHRRUmVRVGJBZXh1UGdHVHZVSmwxZHAzQlZQQV8xMWVVR202OTZvUXRDeW53SFYxVV9EcndFVEdsOVhDU0lmc1VFR01VaTRvQl8wVE5fbFRBSzRURmpkaFJkMWZEMlJfdGtvdDhJY3h4RVhxdHp4dnhVdjZQZUhORzY4aU0yLXdyN1cwWnRza2htN2ZB?oc=5",
+   "quelle": "News.de",
+   "zeit": "2026-12-03T15:48:02+00:00",
+   "tag": null
+  },
+  {
    "id": "e49a6fa771652139",
    "k": "trading",
    "titel": "Figure stock trades at 40% discount to fintech peers, William Blair says in Outperform initiation",
@@ -166,6 +305,22 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PS2xsbTlVMWgzZ3dFaFZuX2ljd2FnTVVRWkUwaHBGSm1tU2l4RkstSmEzdmtuWWU5enhJOC00NW5NZ1VuR3AycVBKTTdESkZoc1ktN2EwY0VEZ0JkTDNYSllhV0pxdk9jU1ZPT0k0Q3J0YlRwdHc?oc=5",
    "quelle": "WEB.DE",
    "zeit": "2026-12-03T15:41:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "8704bc02d38142e6",
+   "k": "finanzen",
+   "titel": "Wall Street erwartet Fed-Zinserhöhung 2027: Mehrheit sieht Schritt im Januar - aktien.news",
+   "t": "Die Wall Street erwartet eine Zinserhöhung der Fed im Jahr 2027, eine Mehrheit sieht den Schritt im Januar.",
+   "e": "Es handelt sich um eine Markterwartung und keine beschlossene Entscheidung, die Fed-Rate liegt laut Meldungen aktuell bei 3,89 Prozent.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZTBqYzVCaDlDYXp4dUt2ZEdBUFVRdURwNWY0TjcyNWtHLUVQcXNfSk1sbEw5Y05zenJYN0RDYWJ3ME91WHJkY1VwdkNQYk9pMU1uVW9FY0diM01CMjVUR1QwMlk3RmtDTFdxTWFJT2MyLURyYzhaamZ3Zlg3X2VCWVhIRml0RE1BMDlXRDNpdVdwZDIySWdYUFRMRHNSUkVt?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-03T15:40:26+00:00",
    "tag": null
   },
   {
@@ -516,6 +671,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYzhyRmFpMm8zS0JjUGFZbUZpbUVTTUQ2OWRUQm5zZXI2czl1VTNSdlBnS1B5MXpGbk1SQ1d3WUtyUVQ4RDdIUlF0ZzBiOEZ3cnd0X3hpZmxKVHRoT01FdXJFdzliNklleXdQSmEyRWhqUWJUTkJtQjZPZ2lDR2htcDNxVzA4bkV6Y2FmaS1lSjlBNWJXS0E?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-03T15:09:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "25aed6fc8828b7f2",
+   "k": "trading",
+   "titel": "GE Aerospace (ex General Electric) Aktie News: GE Aerospace (ex General Electric) am Nachmittag nahezu unverändert - Finanzen.net",
+   "t": "GE Aerospace notiert am Nachmittag nahezu unverändert.",
+   "e": "",
+   "tk": "GE",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdktMQ2tmbWVpLTRfRC05VF91RWY5S0IzdC1LZFlQbXhmR1JpZXZRZ19meElGYVFRQm51XzRkbWF2RUduTW92S0laMGpJTjF5M2RkRGR2YVdKaVNfanFFUXFSUC05emh2NDhsRWs4R3ItVVlIX2ZuM0o4akZzNERvUWFWWV9NT2pzT1ZFb09MWGZPMEg1TzRZVA?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-03T15:09:30+00:00",
    "tag": null
@@ -3544,7 +3715,10 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkt3anNRaEo1QzZIX200VHJMbXVkeWFSX1k1SkRqLXpRQkt0UzRGbUNZejZ4bFl0MThNLWhZOTVlX2VKWEx1R29hbWxEak1EUjhSOVRrX2lscUNVRWt1MldwVG1qSkJtV1AtcEZhencxNWFiY3JhNC1ENTc3cE5Vb043UDJ2a0lRbjFBWktVUzl4WVE?oc=5",
    "quelle": "Ariva",
    "zeit": "2026-12-03T10:52:15+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "Joyn"
+   ]
   },
   {
    "id": "d3e8d00cd939c9e9",
@@ -6370,185 +6544,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-03T07:00:16+00:00",
    "tag": null
-  },
-  {
-   "id": "57c68e50bf2ce514",
-   "k": "nrw",
-   "titel": "Lichterfahrt: Mehr als 60 Trecker rollen auf neuer Route durch Iserlohn - Ikz-online",
-   "t": "In Iserlohn fahren über 60 Traktoren bei der Lichterfahrt auf einer neuen Route durch die Stadt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQTh0YjNGMkEtQVJNUU9oZ3JMaGg0SVhWSEdObDV3YWRwY3lOck0zazVOV29RVkIzTXRGU3RrYjhNa0pvMkVfX1hyS3ZVTG1IaU5xRFJMeWE0a01rM0xBT3lxV3dVWGl3NzZ6bGZ4WFJCVi1HZ2UtdzZMSGpJRUloWUhORWZEaDB2Q1I4eFBUVTVZdldWWGw4b09oWnFWT05HOW5hNUVfd00wR3ZMaWxOYkFxU1NuZW9JNm9NWlpMM0w2cWk0WjUzYVlXRXJ2eWxJ?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-03T07:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "167fa90494acb2f3",
-   "k": "usa",
-   "titel": "Box-Legende: Joe Louis posthum von Steuerschulden „befreit“",
-   "t": "US-Präsident Trump hat den Boxer Joe Louis posthum von seinen Steuerschulden befreit. Louis hatte hohe Steuerschulden angehäuft, seine Kämpfe gegen Max Schmeling gingen in die Sporthistorie ein.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/sport/mehr-sport/donald-trump-befreit-joe-louis-posthum-von-steuerschulden-accg-201739852.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-03T06:57:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "f9517e3f4250b540",
-   "k": "trading",
-   "titel": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
-   "t": "Trump Media hat laut Unterlagen 450 Millionen Dollar bei Coinbase und Blockchain.com geliehen, um Schulden von 883,5 Millionen Dollar abzulösen. Das Darlehen erfolgt vor der geplanten Fusion mit dem Fusionsenergie-Unternehmen TAE Technologies.",
-   "e": "Die Fusion mit TAE ist als reine Aktientauschfusion geplant, und das Darlehen ist mit Bitcoin besichert, was die Abhängigkeit vom Kryptomarkt erhöht.",
-   "tk": "DJT, BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
-   "quelle": "The Block",
-   "zeit": "2026-12-03T06:54:20+00:00",
-   "tag": null,
-   "auch": [
-    "CNBC"
-   ]
-  },
-  {
-   "id": "143376b52b3f819e",
-   "k": "deutschland",
-   "titel": "AfD-Verbotsverfahren: Wann lässt sich ein Parteiverbot rechtfertigen?",
-   "t": "Die FAZ erörtert anhand von Karl Loewensteins Schrift von 1937, wann ein Parteiverbot in Deutschland gerechtfertigt sein kann, und vergleicht dies mit der aktuellen Debatte um ein AfD-Verbot.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/afd-verbot-karl-loewenstein-ueber-das-potential-wehrhafter-demokratie-accg-201708911.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-03T06:50:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "ac4f3c58866f62ab",
-   "k": "deutschland",
-   "titel": "Die neue Formel für günstigeres Bauen – und was sich jetzt wirklich verändert",
-   "t": "Der Gebäudetyp-E-Vertrag soll günstigeres Bauen ermöglichen, etwa durch dünnere Betondecken, einfachere Haustechnik und den Verzicht auf Garagen. Fachleute vermissen weiterhin einen einfachen deutschlandweiten Baustandard.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/finanzen/plus6b100c9bd732f4e951de68d5/die-neue-formel-fuer-guenstigeres-bauen-und-was-sich-jetzt-wirklich-veraendert.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-03T06:49:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "7558930e3a7d4e13",
-   "k": "trading",
-   "titel": "Sechs Worte von Cloudflares CEO verunsichern Bitcoin: Hat KI gerade die Verschlüsselung gebrochen? - BeInCrypto",
-   "t": "Aussagen des Cloudflare-CEOs zu KI und Verschlüsselung verunsichern den Bitcoin-Markt. Ob Verschlüsselung tatsächlich gebrochen ist, bleibt offen.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMXdnSmgxMU9YNGdtSHRwZXhGdmUyMnBIQ05NbENRc0N5YXhCUzYwS2REMG9KTWtmbjR5U1NtNXNJMmFwcEd0ZmxDclA1MzVIVkM5bVJUdDhRcmNKRFRIYUVWRUoweWJVYTQ1UHJmNW80cjJlZG1GVTIwMkp0aTA1bDdsc2Rtamx6S1lFUQ?oc=5",
-   "quelle": "BeInCrypto",
-   "zeit": "2026-12-03T06:49:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "1e87c56a934ab82e",
-   "k": "finanzen",
-   "titel": "US-Korrektur, EZB-Warnung und der Tod von Warren Buffett - aktien.news",
-   "t": "Laut aktien.news-Überblick gab es eine US-Korrektur an den Märkten, eine Warnung der EZB und den Tod von Warren Buffett.",
-   "e": "Der Tod des bekannten Investors Warren Buffett ist ein Ereignis von großer Bedeutung für die Finanzwelt.",
-   "tk": "",
-   "p": false,
-   "s": 9,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS1l2WGhLTl8tb1BucmJ6b250dEJLbENqMjdWNTMybksyWHZwVzQ2NnFtWXZGNUNfMmdja3lUckZseC1hYU1uaUVOZzFyVGhkUUF5SzdVVG9UNmJBRmRoVGFCRnRXcXctQmVoaVpXbzJZcWZlSnV3U21rQmd3LWJNTzBlOUg0Zw?oc=5",
-   "quelle": "aktien.news",
-   "zeit": "2026-12-03T06:48:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "662180406faa3a42",
-   "k": "welt",
-   "titel": "Künstliche Intelligenz: Googles Krebs-KI besteht ersten Labortest",
-   "t": "Google Deepmind hat ein KI-Modell vorgestellt, das vorhersagt, wie menschliche Zellen auf bestimmte Wirkstoffe reagieren. Ein Teil der Ergebnisse hat einen ersten Labortest bestanden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/kuenstliche-intelligenz-googles-krebs-ki-besteht-den-ersten-labortest/100274291.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T06:47:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "faabb0317bf28eb6",
-   "k": "trading",
-   "titel": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-   "t": "Das japanische Unternehmen Next Technology hat laut CoinDesk in acht Tagen 1.300 Bitcoin verkauft, um KI-Arbeiten zu finanzieren.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
-   "quelle": "CoinDesk",
-   "zeit": "2026-12-03T06:46:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "6db642a0a75ff1dd",
-   "k": "nrw",
-   "titel": "Versteckspiel im Kaufland? Vorfall in Iserlohn beschäftigt auch die Polizei - Ikz-online",
-   "t": "Ein Vorfall im Kaufland in Iserlohn beschäftigt die Polizei. Details zum Hergang nennt der Ikz-Bericht im Anriss nicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNmFwdHNuREhpbzhuQXJnRnZqVE9BdVZ5YXJGX0Q0SDIySWpxMzJDemlRV210d3BBQ2NPeWh1MjlKLXlfdTZ1QUNVZ2NXaHVRbVFGYVZ3ajlxZ0FqN1g3bGY4TTN2T3JYckR1RlRqc1lib0JmaWFFR1hpYTI4R0dBb1hENVNQUnhhU0tHVEtoVnpYVzhDdkV6QldwRW84aXBPYW0zQ3BuSnZ5MFlVbmJvZHd0bHJYeUEwd3NmNjFBdVl4Q1hsdWZaN3U0dk5yX3JUNXh6aHQzUQ?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-03T06:45:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "f8c2eedc497a812f",
-   "k": "deutschland",
-   "titel": "Bundespolizeipräsident soll 2025 zu Geheimbesuch nach Moskau gereist sein",
-   "t": "Laut Welt soll Bundespolizeipräsident Dieter Romann 2025 geheim nach Moskau gereist sein und dort mit dem russischen Geheimdienst gesprochen haben. Hintergrund ist der Umgang Deutschlands mit der russischen Schattenflotte.",
-   "e": "Sollten sich die Berichte bestätigen, wäre das ein sicherheitspolitisch heikler Vorgang mit direktem Bezug zur Russland-Politik.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b110708406e8c051a3be14d/russland-bundespolizeipraesident-soll-2025-zu-geheimbesuch-nach-moskau-gereist-sein.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-03T06:44:57+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6571,7 +6566,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "Welt",
@@ -6586,17 +6581,17 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 37
+    "n": 38
    },
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "NZZ",
     "ok": true,
-    "n": 16
+    "n": 15
    },
    {
     "name": "Handelsblatt",
@@ -6703,7 +6698,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6713,12 +6708,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 34
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 30
+    "n": 32
    },
    {
     "name": "Google News NRW",
@@ -6733,7 +6728,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 35
+    "n": 34
    },
    {
     "name": "Google News Fed",
@@ -6741,7 +6736,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
+  ],
   "briefing": null
  }
 }
