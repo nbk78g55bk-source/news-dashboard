@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-03T16:16:38.666018+00:00",
+ "aktualisiert": "2026-12-03T16:31:42.784380+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,71 €",
-   "delta": 0.1417374513357217
+   "wert": "130,81 €",
+   "delta": 0.21835405930890062
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,89 €",
-   "delta": 1.4727655706979759
+   "wert": "45,87 €",
+   "delta": 1.4351724176327796
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "54.354 $",
-   "delta": -8.92103505850005
+   "wert": "54.322 $",
+   "delta": -8.746111166409397
   },
   {
    "name": "Ethereum",
-   "wert": "1.613 $",
-   "delta": -3.299192351457267
+   "wert": "1.619 $",
+   "delta": -2.778366436402555
   },
   {
    "name": "Gold",
-   "wert": "3.790 $",
-   "delta": 2.997689903519496
+   "wert": "3.782 $",
+   "delta": 2.780269058295959
   },
   {
    "name": "EZB Zins",
@@ -55,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.396",
-   "delta": -0.07565962825690775
+   "wert": "7.404",
+   "delta": 0.03621321855837856
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.632",
-   "delta": 0.9654037402144988
+   "wert": "27.671",
+   "delta": 1.1096913537647302
   },
   {
    "name": "DAX",
-   "wert": "25.800",
-   "delta": -0.0039929645460512475
+   "wert": "25.813",
+   "delta": 0.04569456940015648
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "18,90",
-   "delta": 2.8291668279472715
+   "wert": "18,89",
+   "delta": 2.774759861371656
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "54.354 $",
-   "delta": -8.92103505850005
+   "wert": "54.322 $",
+   "delta": -8.746111166409397
   },
   {
    "name": "Ethereum",
-   "wert": "1.613 $",
-   "delta": -3.299192351457267
+   "wert": "1.619 $",
+   "delta": -2.778366436402555
   },
   {
    "name": "Solana",
-   "wert": "68 $",
-   "delta": -5.234259112312422
+   "wert": "69 $",
+   "delta": -4.380618937965051
   },
   {
    "name": "Rohöl WTI",
-   "wert": "85,13 $",
-   "delta": -2.138174398719239
+   "wert": "85,43 $",
+   "delta": -1.7933071641323073
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,118 @@
   ]
  },
  "items": [
+  {
+   "id": "f600e791293d6207",
+   "k": "trading",
+   "titel": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+   "t": "Laut CNBC unter Berufung auf Insider befinden sich Tesla und SpaceX in „heated negotiations“ und streben eine Fusion bis Weihnachten an. Eine offizielle Bestätigung nennt die Meldung nicht.",
+   "e": "",
+   "tk": "TSLA",
+   "p": false,
+   "s": 7,
+   "x": "Der Auslöser ist ein CNBC-Bericht, der sich auf nicht namentlich genannte Quellen stützt; eine offizielle Ankündigung fehlt laut Meldung, der Kursgrund ist daher nur teilweise belegt. Kurzfristig dürfte die Nachricht vor allem Spekulation und erhöhte Schwankungen auslösen, ob sie Bestand hat, hängt von einer offiziellen Mitteilung beider Unternehmen ab. Solange diese ausbleibt, ist eine klare Richtung schwer zu begründen. Bei gehebelten Positionen sind schnelle Ausschläge in beide Richtungen möglich.",
+   "r": "neutral",
+   "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-03T16:30:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "e10a9e83141160e6",
+   "k": "trading",
+   "titel": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
+   "t": "StarkWare schlägt ein quantenresistentes „Vault“ vor, das Ethereum als Settlement-Layer von Starknet ersetzen soll. Die Apps von Starknet laufen weiter, STRK bliebe der einzige Token auf beiden Ebenen.",
+   "e": "",
+   "tk": "STRK,ETH",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+   "quelle": "The Block",
+   "zeit": "2026-12-03T16:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "761da168ea6ffcea",
+   "k": "deutschland",
+   "titel": "Grundsatzprogramm: SPD fordert Kennzeichnung von KI-Texten und setzt dafür selbst Künstliche Intelligenz ein",
+   "t": "Die SPD fordert eine Kennzeichnungspflicht für KI-generierte Inhalte. Laut einer Analyse hat die Partei eigenen Texte offenbar von KI schreiben lassen, was die SPD bestreitet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/kuenstliche-intelligenz-ki-verdacht-bei-spd-thesenpapier/100274872.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T16:29:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "e8063337d0521eee",
+   "k": "welt",
+   "titel": "Abhöraffäre in Polen: Wenn die Regierung am Mobiltelefon mitliest",
+   "t": "Ein polnischer Untersuchungsausschuss soll klären, wer für den Einsatz der Spähsoftware Pegasus gegen Justizbeamte und Oppositionelle verantwortlich war. Die PiS-Regierung hatte die Software nach Darstellung der Meldung nicht zur Kriminalitätsbekämpfung eingesetzt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/polen-wie-die-pis-oppositionelle-ausspionionieren-liess-201741289.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-03T16:25:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "1ae9c75d0fe86e5e",
+   "k": "usa",
+   "titel": "Illegal alien murders in DC suburb brushed off as ‘practically nothing’ by Cato Institute director",
+   "t": "Der Cato-Institute-Direktor David Bier hat vier Tötungsdelikte durch illegale Einwanderer im Fairfax County in Virginia als „practically nothing“ bezeichnet, was bei Konservativen für Empörung sorgte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/illegal-alien-murders-dc-suburb-brushed-off-practically-nothing-cato-institute-director",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-03T16:23:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "fafc55a94da44719",
+   "k": "trading",
+   "titel": "Krypto-Update: Bitcoin & Co. Bewegungen am Donnerstagnachmittag - Finanzen.net",
+   "t": "Finanzen.net berichtet über die Kursbewegungen von Bitcoin und weiteren Coins am Donnerstagnachmittag. Konkrete Kursangaben enthält die Meldung im Ausschnitt nicht.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeFFONlNTWVhhajlMODI2Tm1WOUV3SVl1cTdOX0gwVEZabGp3YWtDTTBiejU3cU1XeUtlTWlsVldqdGpDV3hJVUpndXZPQXZqMGpBM0pxQkpuRGxJWmxwb0tRWlBHT2NUV1dGMnBwTmxDVDc5aVhEUEwwOEhUSHlBRzF5aC02WF9KWFllTTV6U3B2QWotY0k0Wl9B?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-03T16:23:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "b9433b38d2c13428",
+   "k": "trading",
+   "titel": "NASDAQ-Aktie Anthropic mit Rekordhoch: KI-Sorgen werden zum Kurstreiber - Finanzen.net",
+   "t": "Laut Finanzen.net erreichte die Aktie Anthropic ein Rekordhoch, die Meldung nennt KI-Sorgen als Kurstreiber. Ein konkreter Wertpapiercode fehlt in der Meldung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHZVajhVdUVDREl1UTJMZHVmUkRfbFFUM2xHLXhaQ3Z1U1lwaHg3VUowWmpVRG96SExDWnJIaFlnNkxUN2hDTVRNU0lfVERKc05OQUtkZ0paeTltLUpKanA1QWdheTdTNmlydjU2ZGpidkYyTHFxZVVzb0lWdEZnMHptVnFkQnRSZjVMeHpRdWtsZEVQS1dWczZrVnJyWlNWS1hBY1FZa01MQzAxODhBSGM3V3RRcXd0LUQ0R0xqMEpGQjA?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-03T16:20:39+00:00",
+   "tag": null
+  },
   {
    "id": "7c125631c9bb1f86",
    "k": "trading",
@@ -6440,118 +6552,6 @@
    "quelle": "BTC-ECHO",
    "zeit": "2026-12-03T07:57:48+00:00",
    "tag": null
-  },
-  {
-   "id": "4065e3ca884a670d",
-   "k": "deutschland",
-   "titel": "Bundesregierung bestellt russischen Botschafter ein",
-   "t": "Die Bundesregierung bestellt den russischen Botschafter ein. Den Anlass nennt die Meldung in der Kurzfassung nicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/article6b112072353db69bd541f2bd/ukraine-krieg-nach-drohnen-einschlag-bundesregierung-bestellt-russischen-botschafter-ein.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-03T07:57:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "acb6be8d3117ed8d",
-   "k": "usa",
-   "titel": "US-Politik aktuell: Pete Hegseth vor dem Aus – Donald Trump sucht bereits Nachfolger - News.de",
-   "t": "Verteidigungsminister Pete Hegseth steht laut Bericht vor dem Aus, Trump soll bereits nach einem Nachfolger suchen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcHgyWFN1OVd1QXNhRll3T2lpa3pDSTgtWmI5XzJ0ZEZ2Y3ozVExIWFBaU2lJYUxhSERXQ1cwZERsZHJvX1JoZ3c1SmJjQXZsM1lZbmJrUWd1R0VWWmRrU2dpRmItb0Q4NmxWbEJrYzVDYjUxbXU0Uk9KdHRmN2xOZm5Rbm51Yno1YXNlYXZtYW4xVVRmMVNoNnJVbVZVZXc4dzRyaGI0UDZ0Um83YkFyRC05N3NMOTBBcFFOaDdOSTktODEta2J5THVLRHg1dzRoaWdkYlVkOGswYnlERmc?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-03T07:57:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "6fbce421374b0b7c",
-   "k": "trading",
-   "titel": "Costco Aktie: 26,45 Milliarden im November, Quartalsumsatz plus 12,7 Prozent – der Warenhaus-Riese zieht davon - AktienCheck.de",
-   "t": "Costco meldet für November einen Umsatz von 26,45 Milliarden Dollar. Der Quartalsumsatz stieg um 12,7 Prozent.",
-   "e": "",
-   "tk": "COST",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QeGdSU0FDS2NXLWRoTXJSOURmRXAwc0NJQ1RBQU84SUJsWFcyLW5QLXNOX3o5ampHcGdZc19DcGtIOC1DelNEZ29pNWJQdHNTcnVVV3poaFJZckpjMURuRmpiZXRVMzUwa0ZWMlFrdk8wZlhKc1FyaVZsMG9JUQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-03T07:56:45+00:00",
-   "tag": null
-  },
-  {
-   "id": "ca44b4bc13a31992",
-   "k": "finanzen",
-   "titel": "US-Dollar erreicht 21-Monatshoch: Fed-Zinsfantasien treiben den Greenback an - aktien.news",
-   "t": "Der US-Dollar hat ein 21-Monatshoch erreicht, getrieben von Erwartungen an die Zinspolitik der Fed.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOczJ1Nm9oczVZcFJKZVRWNEVpbHNRdDlOZUE4OVlTYXRKN2haUWVHZ0I2YnNONDY0UzdTdXhQWWlsSU1mc043QmdMMkFlLTZFN3F6VXYzVFNGS3lqTUVadXcxN0pFa1B1Y2toUDhwYmViVEFwYWh4T3ZuOU93RUFuQWoza0ZQVEZ1UVROTk1FcVg0a3dMbXowM1R1eXhUNWM4?oc=5",
-   "quelle": "aktien.news",
-   "zeit": "2026-12-03T07:52:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "cc288d8cd8061243",
-   "k": "deutschland",
-   "titel": "Kommende Landtagswahlen: Wie die Bürgerinnen und Bürger wählen würden - RND.de",
-   "t": "Eine Umfrage zeigt, wie die Bürgerinnen und Bürger bei kommenden Landtagswahlen wählen würden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTC1jdG5jbkNRMmJRTDZFdDJWTTFNbDNXQXYySTVQSlJ5QUZpR1dBeHJzbkJjY2ViMXBzWXlsbF9xM3UwaHJIWUFTLUxmZVc1N25HMnpIQkphUkN0Y2ZmOXROUGNBME1ZVnJKei1Ud0d0X3NtLVVGdnVBSjh0azJJTHpuTTdaeE1zYmRnaWZzM2NFbmpQVzBSWlhuN2ZnclQ4ajlOUnExSDg0UGhQakw1WXpqcFJ3ZXVBMHk5MGZMbnAwRnpJNl92NmdId3V3Qlo2amlpRFVRZEd4TWdTdUprLUVTd2VsNjcweEN3?oc=5",
-   "quelle": "RND.de",
-   "zeit": "2026-12-03T07:51:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "7d0bdfd56da0f10a",
-   "k": "trading",
-   "titel": "Salesforce-Aktie: Rekordquartal, Kurssturz – Schnäppchen oder Value-Falle? - Investing.com Deutsch",
-   "t": "Salesforce hat ein Rekordquartal gemeldet, die Aktie fiel danach trotzdem deutlich.",
-   "e": "",
-   "tk": "CRM",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS2lSTUpDZk1uU1phQlAzZzRmRGtCMjJfZmZvQ3R0bXlmRkRmVEJuaEM5Vl9hNDgzSWk0Q05zOU9zekFnVk1QM2RULVNFV1dJSzJMWjBmaENNZkZGaXI5Vk5ZVFNTdEIxZXFndldyaUkteW1BQ1ZGTXFWYWdhaG9ONF9EQ3Q3MU45dDFlYjJONEdjRU1GZ2stRkFkQ2U4VEg1SUI4cDE4MFJrZURzUEhLT3FMWU42ak0wNW5UcVFNQlI3dw?oc=5",
-   "quelle": "Investing.com Deutsch",
-   "zeit": "2026-12-03T07:49:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "39406fd89a808db3",
-   "k": "usa",
-   "titel": "Machtkampf im Pentagon spitzt sich zu – selbst Trumps Verbündete erhöhen den Druck - Frankfurter Rundschau",
-   "t": "Im Pentagon spitzt sich ein Machtkampf zu, auch Verbündete von Präsident Trump erhöhen den Druck.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVkdGbVlCYWtHUkdudVprSjhaM21EV29Lcm5VTmlsV0xMcXBwOUVOMkJ2aGhFVk5SNEI0bi0yUFdERkhtSlRqZFZ0VTVVZ0dkemtpekl2UmpremUwNTRkaGxCZFhCekxMNzE2X0FCbzR1cHlrWm56X01XY01DWVg2czZETXpFSUFYcGFUTWlQRThxTi16RjlqQ1N4S2xfeGZYZXBPdFl3QmZBUQ?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "zeit": "2026-12-03T07:47:38+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6659,7 +6659,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 28
+    "n": 27
    },
    {
     "name": "The Block",
@@ -6715,8 +6715,9 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 33
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6730,18 +6731,20 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 32
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 36
+    "n": 37
    }
   ],
   "markt": [],
