@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03T20:31:38.890418+00:00",
+ "aktualisiert": "2026-12-03T20:46:06.086130+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "52.446 $",
-   "delta": -12.163984719679634
+   "wert": "51.835 $",
+   "delta": -13.058744165805908
   },
   {
    "name": "Ethereum",
-   "wert": "1.601 $",
-   "delta": -4.509935637295697
+   "wert": "1.600 $",
+   "delta": -4.47870290481588
   },
   {
    "name": "Gold",
-   "wert": "3.778 $",
-   "delta": 2.6715586356842014
+   "wert": "3.774 $",
+   "delta": 2.5818725370294837
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.403",
-   "delta": 0.020675323167385073
+   "wert": "7.400",
+   "delta": -0.017291186440238082
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.622",
-   "delta": 0.9304243711779181
+   "wert": "27.582",
+   "delta": 0.7830966620423707
   },
   {
    "name": "DAX",
@@ -65,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "18,74",
-   "delta": 1.9586553627371384
+   "wert": "18,71",
+   "delta": 1.7954344630102481
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "52.446 $",
-   "delta": -12.163984719679634
+   "wert": "51.835 $",
+   "delta": -13.058744165805908
   },
   {
    "name": "Ethereum",
-   "wert": "1.601 $",
-   "delta": -4.509935637295697
+   "wert": "1.600 $",
+   "delta": -4.47870290481588
   },
   {
    "name": "Solana",
    "wert": "67 $",
-   "delta": -7.34152368024671
+   "delta": -7.210641013146938
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,32 $",
-   "delta": -3.069315932103922
+   "wert": "84,20 $",
+   "delta": -3.2072628259386726
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,86 @@
  },
  "items": [
   {
+   "id": "aa2c22c5ffa940ee",
+   "k": "welt",
+   "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
+   "t": "Russland greift Kiew zunehmend auch tagsüber an. Experten sehen darin eine neue Eskalationsstufe und einen Versuch, Panik zu verbreiten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-03T20:41:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "58b29ccfc4540552",
+   "k": "trading",
+   "titel": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+   "t": "ZEC legte um 17 Prozent zu, während Bitcoin im Zuge der Quantencomputer-Ängste auf ein mehrjähriges Tief fiel. Der Zcash-Vorschlag 'Bonsai' für eine quantensichere Signatur soll im Dezember eingeführt werden.",
+   "e": "",
+   "tk": "BTC, ZEC",
+   "p": false,
+   "s": 7,
+   "x": "Der Bitcoin-Rückgang wird laut Meldung durch Ängste vor Quantencomputern ausgelöst, die Angriffe auf die bisherige Kryptografie befürchten lassen. ZEC steigt dagegen durch den geplanten quantensicheren Upgrade-Vorschlag 'Bonsai', der laut Entwicklern im Dezember bereitgestellt werden soll. Kurzfristig spricht der Abwärtstrend bei Bitcoin für eine Fortsetzung der Schwäche, während Zcash von der Upgrade-Nachricht profitieren könnte, aber auch zu Gegenbewegungen neigt. Die genaue Höhe des Bitcoin-Rückgangs und konkrete Kursmarken nennt die Meldung nicht, daher bleibt das Ausmaß unsicher. Die Schwankungen bei Krypto-Werten können kurzfristig sehr heftig ausfallen.",
+   "r": "baerisch",
+   "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-03T20:36:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "21a0146f198d6e3d",
+   "k": "deutschland",
+   "titel": "Zwei Hamburger, zwei tote Kinder und eine grausame Gemeinsamkeit",
+   "t": "Am Landgericht Hamburg wird das Urteil im Verfahren gegen den mutmaßlichen Internet-Sadisten 'White Tiger' erwartet. Parallel ermitteln die Behörden in einem neuen Fall, in dem ein junger Hamburger ein Kind getötet haben soll.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/regionales/hamburg/article6b11ca21c3a60b026957d88e/neuer-fall-in-den-usa-zwei-hamburger-zwei-tote-kinder-und-eine-grausame-gemeinsamkeit.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T20:35:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "270e12ad5b78ce5e",
+   "k": "trading",
+   "titel": "E-Autobauer: Tesla droht wegen Rassismus-Vorwürfen Millionen-Strafe in den USA",
+   "t": "Ein kalifornischer Richter stellt sich in einer vorläufigen Entscheidung hinter die Rassismus-Vorwürfe gegen Tesla. Dem Unternehmen drohen Schadensersatzzahlungen in Millionenhöhe.",
+   "e": "",
+   "tk": "TSLA",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/e-autobauer-tesla-droht-wegen-rassismus-vorwuerfen-millionen-strafe-in-den-usa/100274925.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T20:33:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "1ba39e079943ef9b",
+   "k": "deutschland",
+   "titel": "Frührente unter Druck: Was der Kompromiss zur „Rente mit 63“ kostet",
+   "t": "Die Rente mit 63 wird laut einem Kompromiss nicht abgeschafft, sondern soll zur Rente mit 66 werden, allerdings erst im Jahr 2047. Die Meldung beschäftigt sich mit den finanziellen Folgen dieser Änderung.",
+   "e": "Die Änderung betrifft die Finanzierung der Rentenversicherung langfristig und verschiebt die Wirkung auf das Jahr 2047.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/rente-mit-63-kompromiss-kostet-die-rentenversicherung-dreimal-mehr-201740494.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-03T20:29:47+00:00",
+   "tag": null
+  },
+  {
    "id": "8919ba3d0ad8a93e",
    "k": "trading",
    "titel": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
@@ -161,6 +246,22 @@
    "link": "https://www.faz.net/aktuell/politik/inland/innenminister-sind-uneins-ueber-den-umgang-mit-der-afd-201740817.html",
    "quelle": "FAZ",
    "zeit": "2026-12-03T20:25:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "948b35fe5baf2ddd",
+   "k": "trading",
+   "titel": "H&R Block, Inc. Outlines Long-Term Strategy and Three-Year Financial Framework at Investor Day and Raises Fiscal 2027 Adjusted EPS Outlook - Nasdaq",
+   "t": "H&R Block hat auf einem Investor Day eine langfristige Strategie und einen Drei-Jahres-Finanzrahmen vorgestellt. Zugleich hob das Unternehmen seine Prognose für das bereinigte Ergebnis je Aktie für das Geschäftsjahr 2027 an.",
+   "e": "",
+   "tk": "HRB",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVHhabHFmRERsZkhlbWFmRTlrSVU4N2xRTURjcXZYMEI0d041X3c0SzFYcnFmNl9ONU5UbHhfSl9SOEtCcEtNdjkwR2hRcmdiekdMSlQ3M1RrTm1rMWtxMHdHN2l0bzd1bHI5cU1Vby1hMGZyNC15NWZLenJXc0dLelRXV2s2NUF5dDJlYzFnRDdKcl9iNEx1eU1lSktKdHVkYk5XdXBlWjR6cVRLMG4xaDlxeW1rTEhMaFNCZg?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-03T20:19:00+00:00",
    "tag": null
   },
   {
@@ -468,6 +569,22 @@
    "tag": null
   },
   {
+   "id": "4580cea4ddbb826f",
+   "k": "nrw",
+   "titel": "3011_Wochenvorschau 49. KW - Landtag NRW",
+   "t": "Der Landtag NRW hat seine Wochenvorschau für die 49. Kalenderwoche veröffentlicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSnNydWhaOTZuYnpaanF3LWowY1FkeHZCRzNnd0c0bGM3ckdyY21IZHRjRnFqQ0w2c2Z0QVN4SnNLUWMzV3NuZEpTampWd2lGaHF6enROaVZmaDdJSldwcmtYdjFEd1g2NTR5Ry1xM3U5SWcwR0hNRV9yRDR2SEZKenRhSEVzNlo3Wi15dzV4WkpmTHZ4ZE4yV3E5b3VTVklvZVJsRjJrOTlXSG9MRUZrcm8yNlJscURqR2ZtR1hURWlWQ0t2UTl5ZkJ4RGNBLVNKWkFYenhkR3ZJZzNFMGhRYUNZTTNQM1pwYmlvMWd3bml5cDQ?oc=5",
+   "quelle": "Landtag NRW",
+   "zeit": "2026-12-03T19:32:20+00:00",
+   "tag": null
+  },
+  {
    "id": "02fe27a1406a1907",
    "k": "usa",
    "titel": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews",
@@ -481,6 +598,22 @@
    "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
    "quelle": "CNBC",
    "zeit": "2026-12-03T19:29:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "e5380be7e54e613d",
+   "k": "trading",
+   "titel": "IonQ Aktie News: IonQ am Abend mit sattem Kursplus - Finanzen.net",
+   "t": "Die IonQ-Aktie legte am Abend deutlich zu. Die Meldung nennt keinen konkreten Auslöser.",
+   "e": "",
+   "tk": "IONQ",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQREl0N0Y0eUJSZHhMc2tTck1HWGgtM28yNUo5enRqRmhzZGdPWE1vZ3hweEtIZ1FhaVJ3Rko0SkU4bWFWY2ZsTzFPaV8wcHVVWlROUjlpd3Z6VlRLNWIwT2gwSEo2Ylo0Sm9ITWxINkVabkpSS2FvN1RNbF9tUHFYM19YUEE4ZkhpeC1waEJR?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-03T19:28:59+00:00",
    "tag": null
   },
   {
@@ -6426,134 +6559,6 @@
    "quelle": "MarketWatch",
    "zeit": "2026-12-03T10:38:00+00:00",
    "tag": null
-  },
-  {
-   "id": "c9accb6931d5b5f1",
-   "k": "usa",
-   "titel": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
-   "t": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, as Ukraine called on allies to speed up air-defense support.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-03T10:37:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "c133e86f71cfd3ec",
-   "k": "deutschland",
-   "titel": "Die SPD hat mehr Thesen als Martin Luther",
-   "t": "Die Partei ist gut drauf, sie kann noch Höchstleistungen vollbringen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/debatte/kolumnen/zippert_zappt/article6b1144d65dd56e60f2c8b3ca/zippert-zappt-die-spd-hat-mehr-thesen-als-martin-luther.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-03T10:37:18+00:00",
-   "tag": null
-  },
-  {
-   "id": "c58773deb93528b1",
-   "k": "nrw",
-   "titel": "Nach Aus vom BVB, Bochum und Leverkusen: Das gab es im DFB-Pokal noch nie – kein NRW-Team im Viertelfinale - RP Online",
-   "t": "Nach Aus vom BVB, Bochum und Leverkusen: Das gab es im DFB-Pokal noch nie – kein NRW-Team im Viertelfinale RP Online",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYW1DTlAtdjJSdElWc1RuSnotY2RNck9veEF4YU1UWngtdFlwM3FIQjM1eV8zc3RMTFdvSmRXM29ZcTBXazNTdHRSS01KWjIzcVNZM01UM2VVbnppblFjMHl5UnMxei1hajdYd3FlUE1kaWVoaXdXYmI2cG1nWVgzWnRSYVBkcXdOaHhjRGlJUjJFSWtiSTdzclZYSm0zekUtWWhVajVJazVoc1Z3blNGdUk4ckEzOXAzQndRUw?oc=5",
-   "quelle": "RP Online",
-   "zeit": "2026-12-03T10:37:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c6629cabb1747fe9",
-   "k": "finanzen",
-   "titel": "Second-Hand: Vinted strebt wohl Eigenfinanzierung an – 16 Milliarden Euro Bewertung stehen im Raum",
-   "t": "Die Onlineplattform soll sich laut Insidern mit Investoren zu einer möglichen Kapitalerhöhung austauschen. Wie viel Geld Vinted dabei einsammeln will, ist derze",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/second-hand-vinted-koennte-mit-16-milliarden-euro-bewertet-werden/100274754.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T10:36:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "fd646947bcef79a7",
-   "k": "nrw",
-   "titel": "Roetgen bereitet die Zivile Verteidigung vor - Aachener Zeitung",
-   "t": "Roetgen bereitet die Zivile Verteidigung vor Aachener Zeitung",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUXhQS2dGNExtVlN2SmYwdkFhdVBVQ3hHUmFwaktxYWVyWEsyNzBTVV96RW9OTHc3Z2cyRjUydk11azJ4aFBva3dDNzJ3UUZzUEFsLWRmbGdhU21ZSjd1WDB1NmNtNjF5bEVRbWJtcWhaS0ZyaldEeTRFRXFFbmxnYUtodk1QSWFsRElJV2dzVjFQY3F6WVh5T283UkRTSFJJVXlGMUE1Ul9McnlCSW5OT1AyVjJPZ2FpT1h4MVVR?oc=5",
-   "quelle": "Aachener Zeitung",
-   "zeit": "2026-12-03T10:35:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "4ce174843427e478",
-   "k": "welt",
-   "titel": "Kampf gegen Kartelle: Noch ein Drogenboss für Donald Trump",
-   "t": "Mexiko hat mit US-Unterstützung einen der meistgesuchten Drogenbosse festgenommen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ausland/mexiko-kaempft-mit-trumps-hilfe-gegen-die-kartelle-accg-201709823.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-03T10:35:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "576290a7c9a48e8b",
-   "k": "deutschland",
-   "titel": "Kontroverse um Terminvergabe: Wie vermeiden wir die Dreiklassenmedizin, Herr Gassen?",
-   "t": "Der oberste Kassenarzt warnt vor längeren Wartezeiten. Sparmaßnahmen könnten Patienten zur Zahlung privater Zuschläge zwingen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/andreas-gassen-warnt-vor-dreiklassenmedizin-durch-spargesetze-accg-201720320.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-03T10:33:44+00:00",
-   "tag": null
-  },
-  {
-   "id": "7406ab797e6af9c8",
-   "k": "deutschland",
-   "titel": "Geringfügige Beschäftigung: Minijobber verdienen rund 100 Euro mehr als vor zehn Jahren",
-   "t": "Minijobber verdienen im Schnitt rund 100 Euro mehr als vor zehn Jahren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/geringfuegige-beschaeftigung-minijobber-verdienen-rund-100-euro-mehr-als-vor-zehn-jahren/100274764.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T10:33:20+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6571,7 +6576,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6708,7 +6713,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 35
+    "n": 16
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6723,7 +6728,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 31
+    "n": 29
    },
    {
     "name": "Google News NRW",
@@ -6738,18 +6743,15 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 37
+    "n": 18
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
