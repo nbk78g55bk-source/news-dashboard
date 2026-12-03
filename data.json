@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03T21:16:19.535185+00:00",
+ "aktualisiert": "2026-12-03T21:31:26.934586+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "52.073 $",
-   "delta": -12.408566469544605
+   "wert": "53.710 $",
+   "delta": -9.601512272512574
   },
   {
    "name": "Ethereum",
-   "wert": "1.603 $",
-   "delta": -3.805532912767436
+   "wert": "1.638 $",
+   "delta": -1.7411255258212022
   },
   {
    "name": "Gold",
-   "wert": "3.766 $",
-   "delta": 2.3590161706753765
+   "wert": "3.764 $",
+   "delta": 2.2992254382388833
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -65,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "18,35",
-   "delta": -0.16321633371254585
+   "wert": "18,46",
+   "delta": 0.43526029861942206
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "52.073 $",
-   "delta": -12.408566469544605
+   "wert": "53.710 $",
+   "delta": -9.601512272512574
   },
   {
    "name": "Ethereum",
-   "wert": "1.603 $",
-   "delta": -3.805532912767436
+   "wert": "1.638 $",
+   "delta": -1.7411255258212022
   },
   {
    "name": "Solana",
-   "wert": "68 $",
-   "delta": -5.958942606867879
+   "wert": "69 $",
+   "delta": -4.470886615055862
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,25 $",
-   "delta": -3.1497849535075284
+   "wert": "84,23 $",
+   "delta": -3.1727761024799794
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,102 @@
   ]
  },
  "items": [
+  {
+   "id": "a368a7e191a067ae",
+   "k": "trading",
+   "titel": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
+   "t": "Eine Auswertung zur Anlegerstimmung zeigt, dass die Zuversicht, Kursrücksetzer zu kaufen, nahe einem Rekordhoch liegt. Ein Marktkommentator sieht darin ein mögliches Warnsignal.",
+   "e": "",
+   "tk": "SPX",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-03T21:29:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "69af0712c5415593",
+   "k": "welt",
+   "titel": "Rubio soll an Putins Absichten zweifeln – Berlin prangert Moskaus „ruchloses Verhalten“ an",
+   "t": "Laut Wall Street Journal soll US-Außenminister Rubio intern an Putins Friedenswillen gezweifelt haben. Berlin kritisiert nach dem Angriff auf Kiew Moskaus „ruchloses Verhalten“.",
+   "e": "Die Angaben zu Rubio stammen aus einem Bericht des WSJ und sind nicht offiziell bestätigt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b11d6635dd56e60f2c8c3c8/ukraine-krieg-rubio-soll-an-putins-absichten-zweifeln-berlin-prangert-moskaus-ruchloses-verhalten-an.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T21:26:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "a3b64bd0f20df742",
+   "k": "trading",
+   "titel": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.",
+   "t": "Mehrere Senatoren, die Nvidia-Chef Jensen Huang am Donnerstag befragt haben, fordern weitere Befragungen und Vorladungen. Die politische Prüfung von Nvidia geht damit weiter.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-03T21:26:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "bd22200b60ea4f56",
+   "k": "trading",
+   "titel": "Veeva Systems: Aktie gibt trotz starker Quartalszahlen und angehobener Prognose nach - Investing.com Deutsch",
+   "t": "Die Aktie von Veeva Systems gibt nach, obwohl das Unternehmen starke Quartalszahlen vorgelegt und seine Prognose angehoben hat.",
+   "e": "",
+   "tk": "VEEV",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU0pFV0twaUN0cEpObm54OGd1MjNJU3ZQM2NmUklid1dQS1JYcjF6WkREWC1uM0JLcVMtUmM3S2xudWhmWTE0bVNUMk9mVkJEa3ZlT3VJVDFDNkdkN0NOVkVXT1JGeFVaTWZMbzZ4Slk3R1JtVlUwM0phN3RtVDJVaWIyWWJGbEpGX1pKMGMzUlZzdjFTY3RfRUJQTDZFUEljVlQyWF9xZzFRQkpwZm8ySDRrWkg1YlU0WXdyMGhla1NIX0NwQ3J6MWdn?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-03T21:20:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "bfddfd57669b310c",
+   "k": "usa",
+   "titel": "See the Overhaul Coming to Your Kid’s Lunch Tray Under Trump’s New Plan",
+   "t": "Neue Vorschläge der Trump-Regierung sehen vor, Schulfrühstück und Schulmittagessen proteinreicher zu gestalten und den Zuckergehalt zu senken.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/politics/policy/see-the-overhaul-coming-to-your-kids-lunch-tray-under-trumps-new-plan-64f1eb16?mod=rss_usnews",
+   "quelle": "WSJ USA",
+   "zeit": "2026-12-03T21:20:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e7bc1a6d404e2e91",
+   "k": "trading",
+   "titel": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+   "t": "Coinbase-CEO Brian Armstrong hat die Beschleunigung von Schutzmaßnahmen gegen Quantencomputer angeordnet, nachdem eine Warnung von US-Geheimdiensten den Kryptomarkt belastet hat. Armstrong sagt, Kundenvermögen seien derzeit nicht unmittelbar bedroht.",
+   "e": "",
+   "tk": "COIN, BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-03T21:16:02+00:00",
+   "tag": null
+  },
   {
    "id": "724675e8f262db55",
    "k": "deutschland",
@@ -6455,105 +6556,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-03T10:48:01+00:00",
    "tag": null
-  },
-  {
-   "id": "a534a1a145ef667a",
-   "k": "usa",
-   "titel": "Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage",
-   "t": "Die Trump-Regierung fordert eine Untersuchung des Auftragnehmers, dessen Fehler einen Ausfall der Flugsicherung verursacht haben soll.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/trump-administration-calls-for-probe-of-contractor-behind-air-traffic-outage-f0704c25?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-03T10:47:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e3c9bea8a7f7fb8e",
-   "k": "nrw",
-   "titel": "NRW: Fast 10.000 Lehrkräfte mehr im Schuldienst - Bildungsklick",
-   "t": "In NRW sind fast 10.000 Lehrkräfte mehr im Schuldienst tätig als zuvor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90eWF1OWpId2ZHX2dQc1VXOXRFaEZKeFFqSG82V3JNd19MOWc2NFVLQ1dZX0FNMmdQWm0wZnB5TVJ4UFc4OWtfNHdTM2xWTmZwMEZhRUxBTXBZTXdLQVNXaDVybExnbDQxY1ViLW9OREVySkIza3JrUXMwVQ?oc=5",
-   "quelle": "Bildungsklick",
-   "zeit": "2026-12-03T10:46:32+00:00",
-   "tag": null,
-   "auch": [
-    "Table.Briefings"
-   ]
-  },
-  {
-   "id": "02469e22b047fccb",
-   "k": "trading",
-   "titel": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
-   "t": "Elon Musk says Bitcoin remains safe \"for now\" after U.S. officials and tech giants urge faster post-quantum upgrades.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
-   "quelle": "The Block",
-   "zeit": "2026-12-03T10:45:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "f9462f8f23ea052e",
-   "k": "trading",
-   "titel": "Memecoin Kurs aktuell: MEME in EUR & USD live - BTC-ECHO",
-   "t": "Memecoin Kurs aktuell: MEME in EUR & USD live BTC-ECHO",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ScE1HRFR4MlFjVEpXU0lBSEl0dTlHNHlhWXo2RHpLZDZiOFIwNDBHT0FKbWUxRWw1UUo5Slg2QmE5RUpJQjhUR1FadTdlbVU?oc=5",
-   "quelle": "BTC-ECHO",
-   "zeit": "2026-12-03T10:45:03+00:00",
-   "tag": null
-  },
-  {
-   "id": "cdacbc74c376e436",
-   "k": "deutschland",
-   "titel": "Deutsche Bahn: „Ich bin dankbar über so viel Geld“ – Verkehrsminister sieht Fortschritte bei der Bahn",
-   "t": "Bis Oktober war nur gut jeder zweite Fernzug pünktlich. Der Verkehrsminister sieht Fortschritte, die Fahrgäste würden sie aber erst später spüren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/deutsche-bahn-verkehrsminister-bilger-sieht-die-trendwende-eingeleitet/100274767.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T10:43:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "1d42046ec9fe259f",
-   "k": "nrw",
-   "titel": "KI im Zoo, Ammoniak mit Sonnenkraft, Reparieren statt Wegwerfen: Fünf Projekte aus NRW erhalten EFRE.Stars NRW 2026 - Land.NRW",
-   "t": "KI im Zoo, Ammoniak mit Sonnenkraft, Reparieren statt Wegwerfen: Fünf Projekte aus NRW erhalten EFRE.Stars NRW 2026 Land.NRW",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTFZY0dfMHdyV3FTcE9kcjJyeDhLbjAyaUVIOENnRFlxVGhEWDlnRzQ3LUU3S2twZ0tHSktpeGFzRFZTc3Bnb1VkY253eGZEM2tXR2pNQnZwUlIxam5xWFJDaWlDalhRZzB3Q091NmFYOU5vb1lYTFNBenBNVkJjVkgwRlFkb1M2ek52ZVhFQWR5Z25pUHZTNW82WTVsM1VyMXVTV1VDMDJNOGhaNVdFY2E5cENqd0RtX1E?oc=5",
-   "quelle": "Land.NRW",
-   "zeit": "2026-12-03T10:43:25+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6621,7 +6623,7 @@
    {
     "name": "CNBC Finance",
     "ok": true,
-    "n": 8
+    "n": 9
    },
    {
     "name": "MarketWatch",
@@ -6636,7 +6638,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 15
+    "n": 16
    },
    {
     "name": "Fox News Politik",
@@ -6661,7 +6663,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 27
+    "n": 28
    },
    {
     "name": "The Block",
@@ -6746,9 +6748,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
