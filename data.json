@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03T07:16:16.926300+00:00",
+ "aktualisiert": "2026-12-03T07:31:10.093028+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "56.635 $",
-   "delta": -5.1878862434957655
+   "wert": "56.119 $",
+   "delta": -6.112759560015629
   },
   {
    "name": "Ethereum",
-   "wert": "1.588 $",
-   "delta": -4.4675754687250375
+   "wert": "1.576 $",
+   "delta": -5.286253902877403
   },
   {
    "name": "Gold",
-   "wert": "3.703 $",
-   "delta": 0.646827014540019
+   "wert": "3.692 $",
+   "delta": 0.32613126783529456
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "56.635 $",
-   "delta": -5.1878862434957655
+   "wert": "56.119 $",
+   "delta": -6.112759560015629
   },
   {
    "name": "Ethereum",
-   "wert": "1.588 $",
-   "delta": -4.4675754687250375
+   "wert": "1.576 $",
+   "delta": -5.286253902877403
   },
   {
    "name": "Solana",
-   "wert": "67 $",
-   "delta": -7.360963508097221
+   "wert": "66 $",
+   "delta": -8.310802075949805
   },
   {
    "name": "Rohöl WTI",
-   "wert": "86,76 $",
-   "delta": -0.2643957574636535
+   "wert": "86,82 $",
+   "delta": -0.19542231054627823
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,70 @@
  },
  "items": [
   {
+   "id": "ac8d036ed28674b0",
+   "k": "trading",
+   "titel": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
+   "t": "Laut CoinDesk sagen US-Behörden, dass KI-Entdeckungen die derzeit genutzte Kryptografie betreffen. Gefragt wird, ob die mathematischen Grundlagen von Bitcoin gefährdet sind.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+   "quelle": "CoinDesk",
+   "zeit": "2026-12-03T07:28:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "2078d8cc0134a22c",
+   "k": "deutschland",
+   "titel": "„Die Jüngeren zahlen die Zeche“ – BDA-Chef rechnet mit „faulem Renten-Kompromiss“ ab",
+   "t": "Der Präsident der Bundesvereinigung der Arbeitgeberverbände kritisiert den Rentenkompromiss als faul. Entlastende Maßnahmen würden verwässert oder verschoben, was Folgen für Jüngere und den Arbeitsmarkt habe.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b110e76353db69bd541f123/arbeitgeberverbaende-die-juengeren-zahlen-die-zeche-bda-chef-rechnet-mit-faulem-renten-kompromiss-ab.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T07:25:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "4138ed5faad23948",
+   "k": "usa",
+   "titel": "US-Senat verabschiedet neues Gesetz zu Epstein-Akten - SuaraGarut.ID",
+   "t": "Der US-Senat hat ein neues Gesetz zu den Epstein-Akten verabschiedet.",
+   "e": "Die Verabschiedung betrifft einen seit Langem politisch umstrittenen Fall um die Veröffentlichung von Ermittlungsunterlagen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UT1F2MGkwSGxrQU9EWlQ1VUtreVRpc2RJTTJpZjZPSkV5Y2QtMzFVUEpRaEhvT3FXb1VCYzV3YVBsckp5cE43WFNiQzJzb1RkRHlXc1M0dkNXMXJOM3ZDYw?oc=5",
+   "quelle": "SuaraGarut.ID",
+   "zeit": "2026-12-03T07:22:48+00:00",
+   "tag": null
+  },
+  {
+   "id": "d556ae8696643709",
+   "k": "finanzen",
+   "titel": "Australien-Anleihen: Zehnjährige bei 4,91 Prozent, Leitzins 4,85 Prozent nach fünf Erhöhungen – was erwartet der Markt von der RBA am 8. Dezember? - AktienCheck.de",
+   "t": "Die zehnjährige australische Staatsanleihe rentiert bei 4,91 Prozent, der Leitzins liegt nach fünf Erhöhungen bei 4,85 Prozent. Der Markt erwartet eine Entscheidung der RBA am 8. Dezember.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZFBfMEJ6THgtYzV4SEhsNlFmZ1o3aDlteXRpTHIyaVlNU0I2N2EyVTIzLThoMlNyVGpTMTJibmxja255ZzlCelBfdmtRbzUxelFuSWNZWEFPeEZmbDFfdE12d2EtZlRMcE5PRWZscWNLaGZreDBZYmdBZDFYUVEtVkQtbi0yQTRWYW5sVExkNzVWaVBhaWdIbkxVaE1QR1o0S0drZnBjTVBDY0hwUkZ1Qg?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-03T07:16:50+00:00",
+   "tag": null
+  },
+  {
    "id": "b2df302b43594abb",
    "k": "trading",
    "titel": "Nasdaq 100: 99 Milliarden in drei Tagen – Fed jetzt unter Druck? - Der Aktionär",
@@ -166,6 +230,22 @@
    "link": "https://www.handelsblatt.com/technik/it-internet/verschluesselung-tech-konzerne-fordern-dringend-schutz-vor-quantencomputern/100274673.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-03T07:12:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "1d6ecf0286edb82d",
+   "k": "deutschland",
+   "titel": "Brachliegende Grundstücke: Kommunen drängen Eigentümer zu Wohnungsbau",
+   "t": "Mehrere Kommunen drängen Eigentümer brachliegender Grundstücke zum Wohnungsbau, obwohl Wohnungen fehlen. Einige Städte wollen das nicht mehr hinnehmen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/baugebot-vom-amt-wer-bauen-koennte-muss-es-auch-accg-201672484.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-03T07:06:48+00:00",
    "tag": null
   },
   {
@@ -646,6 +726,22 @@
    "link": "https://www.faz.net/aktuell/politik/patrick-dahlemann-warum-der-spd-aufsteiger-die-landespolitik-verliess-accg-201729874.html",
    "quelle": "FAZ",
    "zeit": "2026-12-03T06:19:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "32675f81aa47125d",
+   "k": "trading",
+   "titel": "Snowflake Aktienanalyse: Wachstum +45 Prozent, Prognose angehoben – trägt die Beschleunigung die Bewertung? - AktienCheck.de",
+   "t": "Snowflake meldet ein Umsatzwachstum von 45 Prozent und hat die Prognose angehoben. AktienCheck.de fragt, ob die Beschleunigung die aktuelle Bewertung trägt.",
+   "e": "",
+   "tk": "SNOW",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMlIzZWE1MkVjS2UzU1AxOG1lN2Y1Z0Z6ZXAzOGdyQjA2UjcwcjNmdTRRWW4weE9TMW0tdFE5UkgzOVl4Qi1vb2dSbUZVU1JheDFWY0FPalBSWktaU1JBMDZPTjB3YzYwX1lHT3N5VXMyUWhUS25NdG9hN2MyWVhTajZqLWREc0VjSGJrMzdiUkQyUFpCbUVpb2JPQUlwWUFPb3YzVGdCVQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-03T06:17:34+00:00",
    "tag": null
   },
   {
@@ -3481,7 +3577,10 @@
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWmJubUxLT3hrNFdkSFFtNGk4R05BWDN5R0xhSFJuUVRhcGhzd0lxTndhRzlrcUJieDRnc1lOd1dSZWNjVFhaUHNpU1RIV2NlWHVwVG44X1BNOFlVXzdmNTNpTklWbXJwNE1hNjFTYXN5dC0yN3E5djVscUp4R1YwVzdudlU2LWVJOV9qb2h6aE1FQVItb3Q3cFpnS3A3S1RiQVJuMGlsbUVoN1MzdU8zSVF0VnhyZWRKbjVkdk1FbHpnenpsMzdxODlTWE8xYUV0SWktdUpTMzZLc1piVUFv?oc=5",
    "quelle": "tagesschau.de",
    "zeit": "2026-12-02T21:50:30+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "tixio - Nachrichten"
+   ]
   },
   {
    "id": "89a266754d696ba2",
@@ -6328,92 +6427,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-02T16:25:46+00:00",
    "tag": null
-  },
-  {
-   "id": "a0e2092f0ab844d7",
-   "k": "welt",
-   "titel": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser",
-   "t": "Starkregen und Sturmtief haben Flüchtlingscamps im Gazastreifen überflutet, bereits beschädigte Gebäude drohen einzustürzen. Für die kommenden Tage ist weiterer Regen angekündigt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-02T16:24:08+00:00",
-   "tag": null
-  },
-  {
-   "id": "9c29965f4630e429",
-   "k": "welt",
-   "titel": "Iran strebt Interkontinentalrakete an: Neue Gefahr für Europa? - Dosya Haber",
-   "t": "Iran strebt nach Angaben der Meldung eine Interkontinentalrakete an.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY1Y0YXBFS3B4MDM3dFRLUVpUWTUta0lZdGowNi1xWGRKSmNfVkN3c3dMOGFjLWxHRzNRd2dhbDI3OTFfaHBWVURPcGFLdUVKcC1vbjdJc1VxbHZaam4yZ0VpSnZhQjJoSjhkXy11cnZDRG9EaVloRDBDdHg4Vzh3SDdCMmxtREJmRS14R1lqSC13d2w5eDhoam13QWZoOFUwSm43UG9rSQ?oc=5",
-   "quelle": "Dosya Haber",
-   "zeit": "2026-12-02T16:24:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ef64cf941bec3d7e",
-   "k": "trading",
-   "titel": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Nachmittag - finanzen.ch",
-   "t": "Bitcoin, Ripple, Bitcoin Cash und Ethereum notierten am Nachmittag mit den üblichen Tagesbewegungen.",
-   "e": "",
-   "tk": "BTC,XRP,BCH",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2k4VERTRU9kOU96bnU5cTVXZFMxRldDeXRQRGdNamJTbnhvU1ZpTnU4YTZITUhKTU43elJ4WXV3TXJQdFBnTWpMNlh6bEROWjFHM3lZR1VmRzNNMFZGZjRpOS0wMjFHRlpsRExnbEVSeGJESUsxREJUWEFIY0FyYlBjblFxd01ub2lEOFdXS0g0bWh6anZGYmk4YUtYc3hqUE9PZGN1VVRrWU54YkV1STZyZVU0XzI1dmVtNGFyd0hGeEJaVlBpZ0lfdElMNFRuclliNGZB?oc=5",
-   "quelle": "finanzen.ch",
-   "zeit": "2026-12-02T16:23:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "6d43976978aec615",
-   "k": "trading",
-   "titel": "Ethereum: Zwischen Quantenangst und Kursflaute - Börse Global",
-   "t": "Ethereum notiert nach Berichten über Quantenrisiken in einer Phase schwacher Kursentwicklung.",
-   "e": "",
-   "tk": "ETH",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcFRENV85SzRLeEZ0dTRtV3hQQ1ZDM3ZKaGVUNFlKU2dTYmV0Q0hoSHBoektwdFRpREMwc05reTBjSnJobXVSLXJ6QUpuWllCY3hUMlQ3Q21sOWJIenRMdUZVQndiYVlGM0hHem5BOWozN1NaazFpNEZqZFJsQmhlWTMwNFdoRkpF?oc=5",
-   "quelle": "Börse Global",
-   "zeit": "2026-12-02T16:20:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "b210fe8e64a42b66",
-   "k": "trading",
-   "titel": "3 questions Salesforce must answer to get its stock moving higher again",
-   "t": "Die Salesforce-Aktie hat in den vergangenen drei Monaten rund 27 Prozent verloren. Analysten sehen mehrere offene Fragen für eine Erholung des Kurses.",
-   "e": "",
-   "tk": "CRM",
-   "p": false,
-   "s": 5,
-   "link": "https://www.cnbc.com/investingclub/2026/12/02/3-questions-salesforce-must-answer-to-get-its-stock-moving-higher-again.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-02T16:19:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "265d0cdcd05ffc49",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Landtag debattiert über das Ende der Ford-Autoproduktion - n-tv.de",
-   "t": "Der Landtag in Düsseldorf debattiert über das Ende der Ford-Autoproduktion.",
-   "e": "Eine Produktionsschließung hätte Folgen für Beschäftigung und Zulieferer in Nordrhein-Westfalen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDNLd2hTdE9kQzZyeUVzNmxMd0F3U3ZSMW40czRTaXZtMWhKQ3VEb1ZJS2Y5Mmw1OXNRbVhpSXdublhram9qSVc0elpUZ3BzOG1PUDlFTVVEUGpfREpkNlZaNzQzeTg5R1ZJX1FmdlRNVGdDRWJPelNOd0haX3o5dVZmSEtOMmNhc0dFY0lYWjR0WVpHRHNqd0ppM0k1NFZzd19SNUwzbFNidlR1U2hWLXhmT0l1LURPR1AtZlZrSk1qUQ?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-02T16:16:16+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6451,7 +6464,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 36
+    "n": 35
    },
    {
     "name": "FAZ Finanzen",
@@ -6568,7 +6581,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 36
+    "n": 16
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6583,7 +6596,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 34
+    "n": 33
    },
    {
     "name": "Google News NRW",
@@ -6598,7 +6611,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 30
+    "n": 19
    },
    {
     "name": "Google News Fed",
