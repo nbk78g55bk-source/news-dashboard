@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03T17:46:17.969523+00:00",
+ "aktualisiert": "2026-12-03T18:01:42.587335+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "53.201 $",
-   "delta": -10.511283670893814
+   "wert": "52.818 $",
+   "delta": -11.214061055824699
   },
   {
    "name": "Ethereum",
-   "wert": "1.607 $",
-   "delta": -3.5517603934606026
+   "wert": "1.600 $",
+   "delta": -4.000923407936162
   },
   {
    "name": "Gold",
    "wert": "3.771 $",
-   "delta": 2.4840331566788887
+   "delta": 2.4976219595053806
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.412",
-   "delta": 0.1517340929872324
+   "wert": "7.411",
+   "delta": 0.13241305784885693
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.697",
-   "delta": 1.2039672025595527
+   "wert": "27.673",
+   "delta": 1.1153221077274678
   },
   {
    "name": "DAX",
@@ -65,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "18,30",
-   "delta": -0.43525116659072216
+   "wert": "18,18",
+   "delta": -1.0881347654983275
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "53.201 $",
-   "delta": -10.511283670893814
+   "wert": "52.818 $",
+   "delta": -11.214061055824699
   },
   {
    "name": "Ethereum",
-   "wert": "1.607 $",
-   "delta": -3.5517603934606026
+   "wert": "1.600 $",
+   "delta": -4.000923407936162
   },
   {
    "name": "Solana",
    "wert": "68 $",
-   "delta": -5.535539605805289
+   "delta": -5.942399851512271
   },
   {
    "name": "Rohöl WTI",
-   "wert": "85,11 $",
-   "delta": -2.1611655476917013
+   "wert": "85,14 $",
+   "delta": -2.126678824233008
   },
   {
    "name": "EUR/USD",
@@ -101,36 +106,132 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 12,
-  "stand": "2026-12-03T11:01:46.413013+00:00",
+  "slot": 19,
+  "stand": "2026-12-03T18:01:42.587319+00:00",
   "punkte": [
    {
-    "k": "welt",
-    "t": "Die Kämpfe in der Straße von Hormus haben sich laut Welt-Bericht verschärft: In zwei Wochen seien 15 unter US-Schutz stehende Schiffe angegriffen worden. Der Iran füge den USA offenbar größere Schäden zu, als das Pentagon bekanntgegeben hat."
+    "k": "finanzen",
+    "t": "Bitcoin ist laut Meldungen auf rund 52.000 $ gefallen, dem tiefsten Stand seit 28 Monaten, und lag zuletzt bei 52.818 $. Als Auslöser werden Warnungen vor Risiken für Kryptografie durch KI und Quantencomputer sowie eine Warnung der NSA genannt. Laut einer Meldung übersteigen die Liquidationen 2 Milliarden $."
    },
    {
     "k": "finanzen",
-    "t": "Bitcoin fiel um mehr als 11 Prozent, nachdem Big-Tech-Konzerne und US-Behörden zu einer schnelleren Umstellung auf quantenresistente Verschlüsselung aufgerufen hatten. Der Kurs liegt aktuell bei 52.859 $, und die US-Bitcoin-ETFs verzeichneten laut Bericht Abflüsse von 4,18 Milliarden Dollar."
+    "t": "Die EZB-Zinsen liegen bei 2,50 %, die Fed Funds bei 3,89 %. Laut Meldung preist der Markt eine Zinserhöhung der US-Notenbank Fed am 9. Dezember ein."
    },
    {
     "k": "finanzen",
-    "t": "Die Fed entscheidet am 9. Dezember über den Leitzins, und alle 93 befragten Ökonomen erwarten eine Zinserhöhung. Der Leitzins der Fed liegt bei 3,89 %, der EZB-Zins bei 2,50 %. Der US-Arbeitsmarkt hat laut Meldung nur 76.000 neue Jobs geschaffen."
+    "t": "Aktienkurse: iShares MSCI World 130,97 €, iShares MSCI EM 45,93 €, Deka S&P 500 142,46 €, Deka Nasdaq-100 181,44 € und Deka DAX 225,50 €. Die Salesforce-Aktie verlor nach Quartalszahlen rund 10 Prozent."
    },
    {
-    "k": "usa",
-    "t": "Warren Buffett ist im Alter von 96 Jahren gestorben. Die Berkshire-Hathaway-Aktie gab daraufhin im Handel nach, und die Würdigungen verweisen auf rund 75 Milliarden Dollar an Spenden."
+    "k": "finanzen",
+    "t": "Die italienische Bank UniCredit will über das Vertrauen in alle sieben Vorstandsmitglieder der Commerzbank abstimmen lassen. Unklar ist laut Meldung, ob allen das Vertrauen entzogen werden soll."
    },
    {
     "k": "deutschland",
-    "t": "Die Erzeugerpreise in Deutschland steigen so stark wie zuletzt Anfang 2023. In Sachsen-Anhalt will Ulrich Siegmund (AfD) Ministerpräsident werden, der AfD fehlen dafür im Landtag drei Stimmen."
+    "t": "Nach einem Drohnenangriff nahe der deutschen Botschaft in Kiew bestellt Außenminister Wadephul den russischen Botschafter ein. Verteidigungsminister Pistorius kündigt eine scharfe diplomatische Reaktion an, während SPD und Grüne die Reaktion als unzureichend kritisieren."
    },
    {
-    "k": "finanzen",
-    "t": "Die Deka DAX 225,65 € und die iShares MSCI World 130,21 € sind in den Marktdaten notiert. Einzelwerte bewegten sich deutlich: Die MongoDB-Aktie verlor 19 Prozent, die Macy's-Aktie 15 Prozent und die Salesforce-Aktie 10 Prozent."
+    "k": "deutschland",
+    "t": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt am Dienstag braucht der AfD-Politiker Ulrich Siegmund in den ersten beiden Wahlgängen 42 Stimmen. SPD und Grüne schlagen Ministerin Petra Grimm-Benne als überparteiliche Gegenkandidatin vor."
    }
   ]
  },
  "items": [
+  {
+   "id": "56aacdec0114e0b6",
+   "k": "trading",
+   "titel": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+   "t": "Krypto-Größen wie CZ, Michael Saylor und die Winklevoss-Zwillinge reagieren auf die Warnung vor Post-Quanten-Risiken. Bitcoin war zuvor nach der NSA-Warnung um rund 15 Prozent gefallen. Die Akteure sehen darin eine Aufforderung zur Vorbereitung, nicht einen Sicherheitsbruch.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+   "quelle": "The Block",
+   "zeit": "2026-12-03T17:56:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "19d938f3e7e9e739",
+   "k": "deutschland",
+   "titel": "Patienten steuern: Türsteher für Facharztpraxen",
+   "t": "Carsten Linnemann denkt an eine Termingarantie für Kassenpatienten. Kritisiert wird, dass damit eine Primärversorgung mit Steuerung der Patienten verbunden werden könnte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/linnemanns-termingarantie-ein-koeder-fuer-die-primaerversorgung-201740809.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-03T17:53:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "add194d221f4de37",
+   "k": "trading",
+   "titel": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+   "t": "SEC-Chef Paul Atkins kündigt an, dass die Aufsicht in den kommenden Monaten breitere Regeln für tokenisierte Wertpapiere vorbereitet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+   "quelle": "The Block",
+   "zeit": "2026-12-03T17:50:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "cd3f23b463f086ec",
+   "k": "trading",
+   "titel": "Wall Street: Warnung vor KI-Sicherheitsrisiken – Quanten-Aktien legen kräftig zu",
+   "t": "Nach der Warnung von NSA und Tech-Konzernen vor unsicherer Verschlüsselung fällt Bitcoin. Quanten-Computing- und Cybersecurity-Aktien legen dagegen zu.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-warnung-vor-ki-sicherheitsrisiken-quanten-aktien-legen-kraeftig-zu/100274841.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T17:45:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "44a7c525cd1d2b7b",
+   "k": "deutschland",
+   "titel": "Diese AfD-Politiker sollen Minister in einer Regierung Siegmund werden",
+   "t": "Die Kabinettspläne von Ulrich Siegmund für den Fall einer AfD-Regierungsübernahme werden konkreter. Genannt werden Kandidaten für drei wichtige Ministerien.",
+   "e": "Die Personalplanung zeigt, wie eine AfD-Landesregierung nach einer möglichen Übernahme aussehen würde.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/plus6b119c48da8687562b85038e/personalien-fuer-kabinett-diese-afd-politiker-sollen-minister-in-einer-regierung-siegmund-werden.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T17:44:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "4d6f43c3ceb44394",
+   "k": "deutschland",
+   "titel": "SPD-Frau tritt bei Ministerpräsidentenwahl an",
+   "t": "Für die Ministerpräsidentenwahl in Sachsen-Anhalt gibt es eine weitere Kandidatin. Die SPD-Sozialministerin Petra Grimm-Benne soll ebenfalls antreten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/video6b11a772da8687562b850446/sachsen-anhalt-spd-frau-tritt-bei-ministerpraesidentenwahl-gegen-ulrich-siegmund-an.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T17:41:58+00:00",
+   "tag": null
+  },
   {
    "id": "7ede4e4d31796e73",
    "k": "deutschland",
@@ -465,6 +566,22 @@
    "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
    "quelle": "MarketWatch",
    "zeit": "2026-12-03T16:54:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "64f245f6bf7ff40e",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Wasserrohrbruch an ICE-Strecke: Jugendliche alarmieren Polizei - tagesschau.de",
+   "t": "An einer ICE-Strecke in Nordrhein-Westfalen ist ein Wasserrohr gebrochen. Jugendliche alarmierten die Polizei.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYTlCenlPVUYtclgzc0wwdml3RXNVZF96ZlVTOFFfRFU5WEozaU9LYURrOXVaYTl6SnBUclczbHNMWFZvVXhiRDEtQkhReTh1M0prZC1RTWVYSU5rVjhfclRqLURsZW5BQWlSaFpoUlFZVGZKOFRsdDZWRVIxNmpQSE9hdHlVNkxISS1TeVBkbkNNY2V3b0lLSmtvU0ZpdWIxVHBqUm1zWFB2VkdXUHh1dm0wUXZVeV9HV2tpQmpfaVFQdS03WGVIZFRtOWpHVXFV?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-03T16:52:00+00:00",
    "tag": null
   },
   {
@@ -1524,6 +1641,22 @@
    "tag": null
   },
   {
+   "id": "d2f9d6c7c8b2c9c5",
+   "k": "trading",
+   "titel": "WW International Aktie News: Anleger setzen WW International am Nachmittag unter Druck - Finanzen.net",
+   "t": "Die Aktie von WW International steht am Nachmittag unter Verkaufsdruck. Ein konkreter Auslöser geht aus der Meldung nicht hervor.",
+   "e": "",
+   "tk": "WW",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRllSTVFLeVVqaWRFSjJzLVdRdmtNUTJfQVI3cWhCd3BoVlpjM3hxbWhBQXFLN1VzWENXVWxEcVk3S3d6M0o1X001c25zOU1IWlA4ODNrdEFQRm1QTVM5RnBJd21pR1BuNkFBck1uREFUTzdwbC1FaU8zQVVUWVl0dGEtMmRMZ21jR3h2ZXRBaUZ1MUVKeE5MWF9leFpVZw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-03T15:09:30+00:00",
+   "tag": null
+  },
+  {
    "id": "718891f5e3d601a8",
    "k": "trading",
    "titel": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing zeigt sich am Nachmittag gestärkt - Finanzen.net",
@@ -1665,6 +1798,22 @@
    "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-aus-diesen-branchen-fluechten-viele-deutsche-mit-ihrem-geld/100261503.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-03T15:02:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "ff13b8110076815f",
+   "k": "usa",
+   "titel": "Trump erkundigt sich nach Nachfolger für Hegseth - WEB.DE",
+   "t": "Trump erkundigt sich nach einem Nachfolger für Verteidigungsminister Hegseth. Zuvor hatte er Gerüchte um eine mögliche Ablösung zurückgewiesen.",
+   "e": "Die Nachfolgesuche widerspricht den bisherigen Dementis und macht eine Personalentscheidung wahrscheinlicher.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYTNXM2dQbkl6QktPaEVITE5oRVlsVDB4RjdQQWpsVHNwRUhzVnNSZU9wS3hOQXloeWJTdEJ3XzVvSzV6WTFWbV9CakRCMkRuaDhTSVRMZ1cxYUN1RmZ4LU9TWHNLbUd2QV83bVNzZ0owTUx1OENUazNfRm9PRnZHM0lZNm5uZFBhRldnZGRrdw?oc=5",
+   "quelle": "WEB.DE",
+   "zeit": "2026-12-03T15:00:32+00:00",
    "tag": null
   },
   {
@@ -6409,151 +6558,6 @@
    "quelle": "aktien.news",
    "zeit": "2026-12-03T08:48:26+00:00",
    "tag": null
-  },
-  {
-   "id": "ff0d28adf66774ea",
-   "k": "trading",
-   "titel": "Bitcoin, Dogecoin, Ethereum: Aktuelle Kurse am Vormittag - Finanzen.net",
-   "t": "Aktuelle Kurse von Bitcoin, Dogecoin und Ethereum am Donnerstagvormittag.",
-   "e": "",
-   "tk": "BTC,DOGE,ETH",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcC1LNl9XOXhFMGw4TTVIS3dERlZQSDhJQmt6b2lIQ1c5LTZOTlpfZS05d2NxUG55UE5zdXFrMDRqNXpyWUJTT2IzS3ROVllRQlE2T0hLel9TVjROeUNubE9HRzdDNHRvUDNxWGczXzZ4OVRUVU1GTHg3cWJ5RzRPczdSU2FFaWI0OTRzUHRWRmV1V2s3TWcybERqSVV6OUxpcUpqdUR3N3pub01rcXhyeC04TTBfMFRNQ3dxZGhUbFNjSXAzTFVQVjBGTTloTFk?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-03T08:48:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "adfe504008304f10",
-   "k": "finanzen",
-   "titel": "Citi erwartet Fed-Zinserhöhung im Januar nach Dezember-Schritt - aktien.news",
-   "t": "Citi erwartet nach einem Zinsschritt im Dezember eine weitere Zinserhöhung der US-Notenbank im Januar.",
-   "e": "Eine erwartete Zinserhöhung der Fed stützt laut Berichten den US-Dollar und belastet risikoreichere Anlagen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdnNNZWpSamt3Z2pXTWd6NS0yX1RnZW1YaE5JaFo1Zjc4YmxhdXdmLUhMdGxCaFVLTi1wOG82Yl9lNWdfNHlPRlpKZWo5c0w0Unk5MTlVRUFFUDVVVm1kQ3FQNDhaaHFTOXBmUFBfMGJYaXRteGJXdV9mUkJVdUptUlhLdlc3R0dCNXAwUTRWOA?oc=5",
-   "quelle": "aktien.news",
-   "zeit": "2026-12-03T08:48:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "7d4edbaf42922608",
-   "k": "deutschland",
-   "titel": "Schuldnerberatungen: Junge verschulden sich bei Online-Händlern",
-   "t": "Laut einer Auswertung verschulden sich junge Menschen bei Online-Händlern zunehmend über Zahlungsziele wie Buy now, pay later.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/schuldnerberatungen-junge-verschulden-sich-bei-online-haendlern/100274722.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T08:48:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "abeb7bac7406144f",
-   "k": "trading",
-   "titel": "GFT Technologies Aktie: SDAX Verlierer am Morgen – starke Zahlen, schwacher Kurs, was ist da los? - AktienCheck.de",
-   "t": "GFT Technologies gehört im SDAX am Morgen zu den Verlierern, obwohl die Zahlen stark waren.",
-   "e": "",
-   "tk": "GFT",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUmdpRTEzNms2U0NlRkpNYTdLR3pxSkpOZXRQT1hyLUwweWtlX2t4d1FOZGpMQkx6SGhSNmtuLTNwN1JXTVRiRWpnaG5vLWxGOFhwdGZWdHh5QkdoN0lpMEs3cHViZ21KNndiQnRGdjBCZ1duejFNYVVGQWtnVXdWOTV1cDhnMlQxbVplMEMyRWxCbnM?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-03T08:45:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "b9bde5a4d8146313",
-   "k": "welt",
-   "titel": "KI-Gipfel in Paris: „Wir können dieses Rennen gewinnen“",
-   "t": "Beim KI-Gipfel in Paris mahnt Frankreichs Präsident zu Eile im KI-Wettrennen. BMW, Siemens und sechs weitere europäische Unternehmen folgen dem Aufruf.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/milliardenprojekte-paris-und-berlin-blasen-zur-grossen-ki-offensive-accg-201739896.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-03T08:44:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "f28a123fe6bfc1e4",
-   "k": "finanzen",
-   "titel": "EZB-Ratsmitglied Kocher hält weitere Zinserhöhung im Dezember für notwendig - FinanzBusiness",
-   "t": "EZB-Ratsmitglied Kocher hält eine weitere Zinserhöhung im Dezember für notwendig.",
-   "e": "Eine Äußerung aus dem EZB-Rat zu einer möglichen Zinserhöhung im Dezember ist für Zinsmärkte und den Euro relevant, da sie die Erwartungen an den weiteren Zinspfad beeinflusst.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13bldFY20yWDdqS3hEUVlJdjF6MEtNOUx4MDYyTHp6Z2JhZXFHV09HUjEwcWpJNGZSSnBmU29DcHcwWC1mb094SXNOS3IzcDBldGJQODNwUXhocFhSWXNmNEN6ci1HTWpBSy1HYUdFYkhUMS05NGpsRQ?oc=5",
-   "quelle": "FinanzBusiness",
-   "zeit": "2026-12-03T08:40:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "2b882dd228dad882",
-   "k": "finanzen",
-   "titel": "Industrie: Elektroverband warnt vor Engpässen bei Rohstoffen",
-   "t": "Der Elektroverband warnt vor Engpässen bei Kupfer, Lithium und seltenen Erden. Bei der Verarbeitung ist Deutschland stark auf wenige Länder angewiesen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/rohstoffe-elektroverband-warnt-vor-engpaessen/100274713.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T08:38:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "0f19b3aaabf73bd7",
-   "k": "finanzen",
-   "titel": "Schweizer Franken gibt gegenüber dem US-Dollar angesichts hawkischer Fed-Wetten weiter nach - TradingView",
-   "t": "Der Schweizer Franken verliert gegenüber dem US-Dollar weiter an Wert, nachdem Wetten auf eine straffere Fed-Politik zugenommen haben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1WWFYaS0yZzJzNmdLMFVRTlRxd0VUbnRXZmRGYXJLcHFURVlDZ3ZOSHh1amF6X3k2RVJ1b2VTQVg4UlNBdE5mSkt6TWFVQXBkSHk3RkVnRUstWTFBNE4ySERiU1lETGYw?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-03T08:38:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "366f9f25b1075a8e",
-   "k": "trading",
-   "titel": "Siemens Energy Aktie News: Siemens Energy am Donnerstagvormittag gesucht - Finanzen.net",
-   "t": "Die Siemens-Energy-Aktie war am Donnerstagvormittag gefragt, Details zum Auslöser nennt die Meldung nicht.",
-   "e": "",
-   "tk": "ENR",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS29jR2NwMUgwT2M1LVpyci1lMk5MVVJtanZLNDBtWmVJekJ4NnN6QTlUSGQ0ZW5zLWRVNDk2Rm1ka0FWVjE0RDBmbFRJRTVlaEtSLU1GX1ZBZTIwRF9YY2drS0ZfY0o3U3JyWDBiVmo0UXNqc2wwVUZMOVJibl8zaW1DNi0wSTJjWmxNOE1xdDBGY09qekZ3QjhYOA?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-03T08:35:35+00:00",
-   "tag": null,
-   "auch": []
   }
  ],
  "status": {
@@ -6561,7 +6565,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 39
+    "n": 38
    },
    {
     "name": "Tagesschau Inland",
@@ -6571,7 +6575,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6708,7 +6712,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 35
+    "n": 15
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6718,7 +6722,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 32
+    "n": 31
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6738,17 +6742,15 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 33
+    "n": 15
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 30
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
