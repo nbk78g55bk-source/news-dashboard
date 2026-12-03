@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-03T16:31:42.784380+00:00",
+ "aktualisiert": "2026-12-03T16:46:17.039966+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,81 €",
-   "delta": 0.21835405930890062
+   "wert": "130,96 €",
+   "delta": 0.333278971268669
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "45,87 €",
-   "delta": 1.4351724176327796
+   "wert": "45,89 €",
+   "delta": 1.4860337423680425
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "225,25 €",
-   "delta": -0.08871011352823421
+   "wert": "225,50 €",
+   "delta": 0.02217922041900522
   },
   {
    "name": "Bitcoin",
-   "wert": "54.322 $",
-   "delta": -8.746111166409397
+   "wert": "54.426 $",
+   "delta": -8.835826390436264
   },
   {
    "name": "Ethereum",
-   "wert": "1.619 $",
-   "delta": -2.778366436402555
+   "wert": "1.620 $",
+   "delta": -2.985190295387567
   },
   {
    "name": "Gold",
-   "wert": "3.782 $",
-   "delta": 2.780269058295959
+   "wert": "3.771 $",
+   "delta": 2.489468677809481
   },
   {
    "name": "EZB Zins",
@@ -55,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.404",
-   "delta": 0.03621321855837856
+   "wert": "7.410",
+   "delta": 0.11565915325331133
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.671",
-   "delta": 1.1096913537647302
+   "wert": "27.698",
+   "delta": 1.2069196030799256
   },
   {
    "name": "DAX",
-   "wert": "25.813",
-   "delta": 0.04569456940015648
+   "wert": "25.826",
+   "delta": 0.09592471292145799
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "18,89",
-   "delta": 2.774759861371656
+   "wert": "18,70",
+   "delta": 1.7410274964346106
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "54.322 $",
-   "delta": -8.746111166409397
+   "wert": "54.426 $",
+   "delta": -8.835826390436264
   },
   {
    "name": "Ethereum",
-   "wert": "1.619 $",
-   "delta": -2.778366436402555
+   "wert": "1.620 $",
+   "delta": -2.985190295387567
   },
   {
    "name": "Solana",
    "wert": "69 $",
-   "delta": -4.380618937965051
+   "delta": -4.791784067976053
   },
   {
    "name": "Rohöl WTI",
-   "wert": "85,43 $",
-   "delta": -1.7933071641323073
+   "wert": "85,53 $",
+   "delta": -1.6783514192700077
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,54 @@
  },
  "items": [
   {
+   "id": "a2bedd86e5c7a814",
+   "k": "finanzen",
+   "titel": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",
+   "t": "Laut einer Studie der Schweizer Großbank UBS gibt es weltweit mehr als 3.000 Milliardäre, so viele wie nie zuvor.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html",
+   "quelle": "Tagesschau Wirtschaft",
+   "zeit": "2026-12-03T16:41:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "54647cfe5e1886d1",
+   "k": "trading",
+   "titel": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
+   "t": "Bitcoin ist am Donnerstag um über 10 Prozent gefallen, nachdem führende KI-Akteure gewarnt hatten, dass der rasche KI-Fortschritt Bitcoin anfällig für digitale Taschendiebstähle machen könnte.",
+   "e": "",
+   "tk": "BTC",
+   "p": true,
+   "s": 8,
+   "x": "Auslöser laut Meldung ist die Warnung führender KI-Akteure, Bitcoin könnte durch den KI-Fortschritt verwundbar werden; das ist eine Einschätzung zur Zukunft und kein bestätigter technischer Angriff. Kurzfristig spricht die Lage für eine anhaltende Schwäche, solange die Verunsicherung die Stimmung dominiert; dagegen spricht, dass starke Abverkäufe oft zu Gegenbewegungen führen. Konkrete Kursmarken nennt die Meldung nicht, die Unsicherheit ist hoch. Bei hohem Hebel drohen schnelle Ausschläge in beide Richtungen.",
+   "r": "baerisch",
+   "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-03T16:40:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e6ebdc4e7f24f437",
+   "k": "deutschland",
+   "titel": "Tagesschau24 endet: So finden Sie künftig unsere Live-Nachrichten",
+   "t": "Tagesschau24 wird Ende 2026 eingestellt. Ab 1. Januar gibt es laut Meldung tagesschau live mit digitalen Live-Videos. Hintergrund ist die Reform des öffentlich-rechtlichen Rundfunks.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/mehr/tagesschau24-nachrichten-102.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-03T16:37:27+00:00",
+   "tag": null
+  },
+  {
    "id": "f600e791293d6207",
    "k": "trading",
    "titel": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
@@ -169,6 +217,22 @@
    "tag": null
   },
   {
+   "id": "2cbffded03df73ab",
+   "k": "welt",
+   "titel": "Der Nationalrat bleibt auf Crashkurs – er lehnt das Budget ab",
+   "t": "Der Schweizer Nationalrat hat das Budget abgelehnt, sodass der Bund ohne ordentlichen Haushalt ins neue Jahr starten könnte. Nun ist der Ständerat am Zug.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/wirtschaft/der-nationalrat-bleibt-auf-crashkurs-er-lehnt-das-budget-ab-ld.10082124",
+   "quelle": "NZZ",
+   "zeit": "2026-12-03T16:29:24+00:00",
+   "tag": null
+  },
+  {
    "id": "761da168ea6ffcea",
    "k": "deutschland",
    "titel": "Grundsatzprogramm: SPD fordert Kennzeichnung von KI-Texten und setzt dafür selbst Künstliche Intelligenz ein",
@@ -182,6 +246,22 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/kuenstliche-intelligenz-ki-verdacht-bei-spd-thesenpapier/100274872.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-03T16:29:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "88e9446ec2eca73c",
+   "k": "trading",
+   "titel": "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine",
+   "t": "Micron wurde vor einem wichtigen Termin von einer Bank hochgestuft. Costco meldet laut Meldung starke Monatsumsätze.",
+   "e": "",
+   "tk": "MU, COST",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/investingclub/2026/12/03/micron-lands-a-big-upgrade-ahead-of-a-key-catalyst-plus-costcos-monthly-sales-shine.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-03T16:28:39+00:00",
    "tag": null
   },
   {
@@ -246,6 +326,22 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHZVajhVdUVDREl1UTJMZHVmUkRfbFFUM2xHLXhaQ3Z1U1lwaHg3VUowWmpVRG96SExDWnJIaFlnNkxUN2hDTVRNU0lfVERKc05OQUtkZ0paeTltLUpKanA1QWdheTdTNmlydjU2ZGpidkYyTHFxZVVzb0lWdEZnMHptVnFkQnRSZjVMeHpRdWtsZEVQS1dWczZrVnJyWlNWS1hBY1FZa01MQzAxODhBSGM3V3RRcXd0LUQ0R0xqMEpGQjA?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-03T16:20:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "df4aff4f930f23fe",
+   "k": "finanzen",
+   "titel": "Umstrittene PrÜfung für die EU: Bafin genehmigt erstmals Anleihen von Israel EU-weit",
+   "t": "Die Bafin hat erstmals Anleihen Israels EU-weit genehmigt. Irland hatte es abgelehnt, den Prospekt zu prüfen; Israel nutzte nach Angaben der Meldung einen verfahrenstechnischen Weg.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/finanzen/bafin-genehmigt-erstmals-israel-bonds-fuer-den-eu-vertrieb-201741192.html",
+   "quelle": "FAZ Finanzen",
+   "zeit": "2026-12-03T16:14:45+00:00",
    "tag": null
   },
   {
@@ -6456,102 +6552,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-03T08:04:49+00:00",
    "tag": null
-  },
-  {
-   "id": "f7b940e5e0591dfb",
-   "k": "nrw",
-   "titel": "SoVD NRW warnt vor Rückschritten bei der Inklusion und Einschnitten in der Eingliederungshilfe - verbaende.com",
-   "t": "Der Sozialverband SoVD NRW warnt vor Rückschritten bei der Inklusion und vor Einschnitten bei der Eingliederungshilfe.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSXJzdGtkeEUwOTBiT2V5ZUdJYzQxT2c2bEV1QnIwX0ZJV1cxSHVPNEtnYlNkLWtzN2JmT04yZm8ta1F6M25Fem42THhUWlJQdlFvMnN6ZmVDTEg2dWttN2dtTkFmbTZRY0h2eHlmc21HU2F3c2piR3B1R1o5NF9wTmY5NHNrNy03TmpSWjYzNHp3dk5RZWtIaTRMRWxTZnlXbXZFYWdVeGRvcDhJaTlDQ0JtbjBYUVB2SnlLMDZZQ3J3V18xb1h5RTB3aTNYb3hCN0dGRlMwMUtmMm4yenpvcFhlR1VFdw?oc=5",
-   "quelle": "verbaende.com",
-   "zeit": "2026-12-03T08:01:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d23037465f6ae187",
-   "k": "deutschland",
-   "titel": "„Tod auf Raten“ – der Niedergang des Immobilienvermittlers McMakler",
-   "t": "Das Start-up McMakler verliert Umsatz und schreibt weiter keinen Gewinn. Zusätzlich muss sich das Unternehmen mit der Berliner Behörde für Geldwäscheprävention auseinandersetzen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6af2d37f0caaf73de09f9979/berliner-start-up-tod-auf-raten-der-niedergang-des-immobilienvermittlers-mcmakler.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-03T08:00:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "b583611dcac1f6ea",
-   "k": "finanzen",
-   "titel": "Verband VDMA: Maschinenbau nach zehn Monaten mit mehr Aufträgen",
-   "t": "Der Maschinenbau verzeichnet nach zehn Monaten mehr Aufträge. Der Verband VDMA erwartet für das laufende Jahr dennoch den vierten Produktionsrückgang in Folge.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/verband-vdma-maschinenbau-nach-zehn-monaten-mit-mehr-auftraegen/100274692.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T08:00:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "7107d061e8397a46",
-   "k": "nrw",
-   "titel": "„Ein Stück weit Heimkommen“: Kantorei Iserlohn singt Weihnachtsoratorium - Ikz-online",
-   "t": "Die Kantorei Iserlohn führt das Weihnachtsoratorium auf.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc0U1bWU4MUxlcGxacEQtSFFUYW5LcUs3SzRoUmJfanFPbjdRMTFyT0hEZ2tqdXhib3N2TXRrSnM0MGNoNFRkYkRkTWZWanBYQWllYlVjNmEybGplNEVFcVZCWGR0b2d1QW5mYU11T3Yzb3h5a2xQZjhrVW9SZTlaek9VMHFGdHZ1WmV5dXVtOTZPSW5JXzZRZkNQcTYxWkxtMmxseHR5WjVOeWVVX2ZkUUhUSkV1MHYyaUxRa1NHOFV4bEstZEZ2ZnlVWDRUV0Fy?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-03T08:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "03e8713edaf29721",
-   "k": "trading",
-   "titel": "Rheinmetall Aktie: Worauf wartet der Markt? - 4investors.de",
-   "t": "Ein Marktbericht beschreibt, worauf der Markt bei der Rheinmetall-Aktie aktuell wartet.",
-   "e": "",
-   "tk": "RHM",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kR0V2SEItRXhBWHJwVVQzVXh4X0ZuX2Z5X19zdUhfSDJnMkIxbVFJRTJYRTBqb280dng5ZkxEWVpWUEVSVERSR0d0QzVjT0hVT3pOZEwtNGJOdG1UOVZHXzVaSVpqclh0SFJ0UGNDNWpaV1M3Q3pYMC1rZHI?oc=5",
-   "quelle": "4investors.de",
-   "zeit": "2026-12-03T07:58:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "3fc6ebe762ddf31f",
-   "k": "trading",
-   "titel": "ApeCoin crasht um 25 Prozent – ist das das Ende? - BTC-ECHO",
-   "t": "Der Coin ApeCoin verliert rund 25 Prozent. Ein konkreter Auslöser wird in der Meldung nicht genannt.",
-   "e": "Ein Einbruch dieser Größenordnung bei einem mittelgroßen Coin zeigt, dass Marktstimmung und Liquidität bei Altcoins stark schwanken.",
-   "tk": "APE",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVYxc0hVdlZldkJsMWZBdERVNWsxMG1IWnVFUGpNQlp1WThLX25uVkFiQmR2NXp2WC1NNkdveXA0ZkxPdFBXSXAwNlpyMnoySk9oRTBOY015Rnc4WGU4cmNtM0pPU1kweG0yM1FRV2oxRkl3Ul9YNlNIc0RtQ2ZpUVNFSnF3c0JlNldPZXgyUHg?oc=5",
-   "quelle": "BTC-ECHO",
-   "zeit": "2026-12-03T07:57:48+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6559,7 +6559,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 38
+    "n": 39
    },
    {
     "name": "Tagesschau Inland",
@@ -6569,12 +6569,12 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 26
+    "n": 25
    },
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "Welt",
@@ -6629,7 +6629,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 22
+    "n": 21
    },
    {
     "name": "WSJ USA",
@@ -6659,7 +6659,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 27
+    "n": 28
    },
    {
     "name": "The Block",
@@ -6715,14 +6715,13 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 32
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 31
+    "n": 32
    },
    {
     "name": "Google News NRW",
@@ -6731,20 +6730,18 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 32
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 37
+    "n": 35
    }
   ],
   "markt": [],
