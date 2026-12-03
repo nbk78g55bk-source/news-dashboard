@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03T19:01:40.443352+00:00",
+ "aktualisiert": "2026-12-03T19:16:16.088790+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "51.827 $",
-   "delta": -12.677877220682749
+   "wert": "51.716 $",
+   "delta": -13.297340870165877
   },
   {
    "name": "Ethereum",
-   "wert": "1.578 $",
-   "delta": -5.12742737600115
+   "wert": "1.579 $",
+   "delta": -5.555490171964945
   },
   {
    "name": "Gold",
-   "wert": "3.776 $",
-   "delta": 2.628074466639485
+   "wert": "3.784 $",
+   "delta": 2.842777551297737
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.397",
-   "delta": -0.057824826590702205
+   "wert": "7.398",
+   "delta": -0.04255715546735983
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.563",
-   "delta": 0.7134229329303299
+   "wert": "27.562",
+   "delta": 0.7098530129941993
   },
   {
    "name": "DAX",
@@ -65,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "19,06",
-   "delta": 3.699678293157427
+   "wert": "18,93",
+   "delta": 2.992387727674184
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "51.827 $",
-   "delta": -12.677877220682749
+   "wert": "51.716 $",
+   "delta": -13.297340870165877
   },
   {
    "name": "Ethereum",
-   "wert": "1.578 $",
-   "delta": -5.12742737600115
+   "wert": "1.579 $",
+   "delta": -5.555490171964945
   },
   {
    "name": "Solana",
    "wert": "67 $",
-   "delta": -6.802654402631006
+   "delta": -6.976260650929728
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,85 $",
-   "delta": -2.460050484333698
+   "wert": "84,34 $",
+   "delta": -3.046324783131449
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,102 @@
   ]
  },
  "items": [
+  {
+   "id": "9ba80fca0b9d8902",
+   "k": "finanzen",
+   "titel": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+   "t": "Die US-Derivateaufsicht CFTC will Anreizprogramme und Marketingpraktiken von Prognosemärkten einschränken. Gleichzeitig unterstützt sie das Wachstum der Branche.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+   "quelle": "CNBC Investing",
+   "zeit": "2026-12-03T19:08:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "710a25480a784433",
+   "k": "usa",
+   "titel": "Jeffries, Trump phone call focused on ‘healthcare and immigration’ ahead of new Congress taking office",
+   "t": "Der designierte Sprecher des US-Repräsentantenhauses Hakeem Jeffries und Präsident Trump haben nach den Zwischenwahlen erstmals telefoniert. Laut Jeffries' Büro ging es um Gesundheit und Einwanderung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/jeffries-trump-phone-call-focused-healthcare-immigration-ahead-new-congress-taking-office",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-03T19:07:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "7c579f7812831f79",
+   "k": "usa",
+   "titel": "Feds probe housing discrimination claims at nearly 30 colleges — including Cornell, Hofstra, Rutgers",
+   "t": "US-Bundesbehörden prüfen Vorwürfe der Wohnungsdiskriminierung an fast 30 Hochschulen, darunter Cornell, Hofstra und Rutgers. Mögliche Verweise gehen an das Justizministerium.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/03/us-news/feds-probe-housing-discrimination-claims-at-nearly-30-colleges-including-cornell-hofstra-rutgers/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-03T19:05:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "ab9688f2a8a20fca",
+   "k": "welt",
+   "titel": "Wadephul: Russland hat Beschädigung Botschaft bewusst in Kauf genommen",
+   "t": "Außenminister Wadephul sagt, eine Drohne sei nicht zufällig nahe der deutschen Botschaft in Kiew abgestürzt. Russland habe die Schäden bewusst in Kauf genommen. Der Kreml weist die Vorwürfe zurück.",
+   "e": "Die Vorwürfe betreffen die diplomatische Vertretung eines NATO-Staats in der Ukraine und verschärfen den Ton zwischen Berlin und Moskau.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-03T19:04:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "e86f70404694a69d",
+   "k": "deutschland",
+   "titel": "Interview: BSI-Präsidentin: „KI unterscheidet nicht zwischen guten und bösen Absichten“",
+   "t": "BSI-Präsidentin Plattner sagt im Interview, KI mache Cyberangriffe zum Massengeschäft. Sie erklärt, wie Deutschland Angriffe abwehren kann.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/interview-ki-unterscheidet-nicht-zwischen-guten-und-boesen-absichten/100274023.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T19:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "3d80287039a98b61",
+   "k": "usa",
+   "titel": "Angel mom blames Newsom CDL policies for newlyweds' deaths as DHS announces 5,188 illegal trucker arrests",
+   "t": "Das Heimatschutzministerium meldet 5.188 Festnahmen wegen illegal ausgestellter Lkw-Führerscheine. Eine Mutter, deren Sohn bei einem Unfall in Oregon starb, macht Kaliforniens Gouverneur Newsom dafür verantwortlich.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/angel-mom-blames-newsom-cdl-policies-newlyweds-deaths-dhs-announces-5188-illegal-trucker-arrests",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-03T18:55:12+00:00",
+   "tag": null
+  },
   {
    "id": "1a5b7ae3bd62edf7",
    "k": "usa",
@@ -177,6 +278,22 @@
    "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/titanic-forschung-zahl-der-toten-des-schiffsungluecks-muss-korrigiert-werden-201741293.html",
    "quelle": "FAZ",
    "zeit": "2026-12-03T18:48:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "4a24582c71b4334c",
+   "k": "welt",
+   "titel": "Absichtserklärung: Dänemark kooperiert mit Frankreich bei atomarer Abschreckung",
+   "t": "Dänemark und Frankreich unterzeichnen eine Absichtserklärung zur atomaren Abschreckung. Frankreich bindet damit nach den Niederlanden ein weiteres Land ein.",
+   "e": "Die Einbindung weiterer Staaten in die französische Abschreckung ist ein Schritt zu einer stärkeren europäischen Sicherheitsarchitektur neben der NATO.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/absichtserklaerung-daenemark-kooperiert-mit-frankreich-bei-atomarer-abschreckung/100274919.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T18:46:16+00:00",
    "tag": null
   },
   {
@@ -996,6 +1113,22 @@
    "tag": null
   },
   {
+   "id": "b2eb306e5d4a7c88",
+   "k": "trading",
+   "titel": "Blutbad bei Bitcoin und Strategy: “Diesmal war es doch nicht anders” - BTC-ECHO",
+   "t": "Bitcoin und die Aktie von Strategy geraten stark unter Druck. Anleger reagieren auf den jüngsten Kursrückgang.",
+   "e": "Strategy hält große Mengen Bitcoin, daher wirken Kursverluste beim Coin direkt auf die Aktie des Unternehmens.",
+   "tk": "BTC,MSTR",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeC0za2EtUHVzeGFINkNCejdueEZJVi1LLTdmNVVQMmM5TjlPbk9PblQ1cXpXLTRteVRFV1k3R1NVMXJXeXlNYlZlRGpLZEF0RXRJWjlCMFhaNXFRdGpjbmlsZGJqX3A1VFVtdmtWVkhTRFJtZWZFczlnb1I4c21VMEpxSVFkVGxFWFJDZWhKYjZzR3lEVnBrbXRuRGM0YlZWU0RMRk9nMFllMzQ?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-03T16:46:30+00:00",
+   "tag": null
+  },
+  {
    "id": "a2bedd86e5c7a814",
    "k": "finanzen",
    "titel": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",
@@ -1281,6 +1414,22 @@
    "link": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
    "quelle": "The Block",
    "zeit": "2026-12-03T16:14:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "8e26a9943025627c",
+   "k": "deutschland",
+   "titel": "EEG-Reform: 20 Milliarden Euro Mehrkosten: Union zweifelt am Kompromiss",
+   "t": "Die Union zweifelt trotz Einigung mit der SPD am Kompromiss zur EEG-Reform. Grund sind geschätzte Mehrkosten von 20 Milliarden Euro für die Photovoltaik-Förderung.",
+   "e": "Der Streit in der Unionsfraktion gefährdet den Zeitplan für die Förderung erneuerbarer Energien.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/eeg-reform-neues-energiepaket-laut-regierung-20-milliarden-euro-teurer/100274876.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T16:14:28+00:00",
    "tag": null
   },
   {
@@ -2196,22 +2345,6 @@
    "tag": null
   },
   {
-   "id": "46b67095bf2296f7",
-   "k": "trading",
-   "titel": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz am Donnerstagnachmittag billiger - Finanzen.net",
-   "t": "Die Vorzugsaktie von Volkswagen notiert am Donnerstagnachmittag niedriger.",
-   "e": "",
-   "tk": "VOW3",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMXJMcU1VOWJ0bUNHQ1JkUWcxYlJodmtVMXlsblVldlZyaVgwdUVXY0FMWVZxbWRlek4xUkU0bnZTRzB4UXM2Sklfa2dRQUtTdUMyMGFWbkV3eDEwakIxS2ZFM1JILU85MnhCc0phNW5sNVBHSzFSM2VxRzR3RElqLURCMElpTU9WR2FKSXc4Z2ktblFzQk5oZ1hR?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-03T15:09:28+00:00",
-   "tag": null
-  },
-  {
    "id": "610d368e7b474f35",
    "k": "trading",
    "titel": "Berkshire Hathaway Aktie News: Berkshire Hathaway verzeichnet am Donnerstagnachmittag Verluste - Finanzen.net",
@@ -2227,6 +2360,22 @@
    "zeit": "2026-12-03T15:09:28+00:00",
    "tag": null,
    "auch": []
+  },
+  {
+   "id": "46b67095bf2296f7",
+   "k": "trading",
+   "titel": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz am Donnerstagnachmittag billiger - Finanzen.net",
+   "t": "Die Vorzugsaktie von Volkswagen notiert am Donnerstagnachmittag niedriger.",
+   "e": "",
+   "tk": "VOW3",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMXJMcU1VOWJ0bUNHQ1JkUWcxYlJodmtVMXlsblVldlZyaVgwdUVXY0FMWVZxbWRlek4xUkU0bnZTRzB4UXM2Sklfa2dRQUtTdUMyMGFWbkV3eDEwakIxS2ZFM1JILU85MnhCc0phNW5sNVBHSzFSM2VxRzR3RElqLURCMElpTU9WR2FKSXc4Z2ktblFzQk5oZ1hR?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-03T15:09:28+00:00",
+   "tag": null
   },
   {
    "id": "5ea51306b48c3bc6",
@@ -6410,150 +6559,6 @@
    "quelle": "FAZ",
    "zeit": "2026-12-03T09:34:36+00:00",
    "tag": null
-  },
-  {
-   "id": "2bd52a218214d047",
-   "k": "deutschland",
-   "titel": "Fall „Maskenmann“: Er überlebte einen Serienmörder – und führte die Ermittler zu ihm",
-   "t": "Der Zeuge Martin Wichmann, der als Junge vom Kindermörder Maskenmann missbraucht wurde, gab den Ermittlern später den entscheidenden Hinweis auf den Täter.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/maskenmann-martin-wichmann-ueberlebte-den-serienmoerder-accg-201267520.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-03T09:32:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "b44cd097666fee87",
-   "k": "trading",
-   "titel": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-   "t": "Cybersecurity-Aktien steigen, Bitcoin fällt, nachdem Big-Tech-Konzerne vor Gefahren für Verschlüsselung gewarnt haben; Anthropic, Microsoft und OpenAI fordern eine schnelle Verstärkung der Sicherheit.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-03T09:31:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5071cdc2c37b7252",
-   "k": "finanzen",
-   "titel": "DAX-Anleger warten auf US-Arbeitsmarkt, Fed-Entscheid und die Salesforce-Zahlen - aktien.news",
-   "t": "Die DAX-Anleger warten vor dem US-Arbeitsmarktbericht, dem Fed-Entscheid und den Zahlen von Salesforce ab.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUVJMmNsOGlBUjVwN3Z5ZGRLQTl5cWVldUU2blVtclpkLWFaLWFMVUxFc1hsbWxuR0NId0h0YTNjWkRqcXE4RG9QdjgweWNBYkJ4Z0RXOEk0LXZnV3pGZTNpWHVlRzFFdVl5ZWpLSl84WmJOaHFUZUVZdTh3U0tqclU3Z2duelpVRE82dkhVSnBkYXFIclhPd01fUnVUUU1xQWxEaA?oc=5",
-   "quelle": "aktien.news",
-   "zeit": "2026-12-03T09:28:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "94183826195f18aa",
-   "k": "nrw",
-   "titel": "NRW-Schüler: So viele machen keinen Abschluss wie seit 2015 nicht - WDR",
-   "t": "Der Anteil der Schüler in NRW, die ohne Schulabschluss abgehen, ist so hoch wie seit 2015 nicht mehr.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSHRKaVo4WVI1WnlCSGNZdkEzWC1NRjBaM1c3aTJRdURnM2FGSjM1ZDZWdlBDaGhSYkhKR0JZamZER09QR2VoeEx2anYtRVJickRwMGxxMHJMOFpoRjZSMXpOZEJ1LVhUVkg2SVM5MGtXQlpqVFJ2LU1jaGdUbXhBUGdmZ3M?oc=5",
-   "quelle": "WDR",
-   "zeit": "2026-12-03T09:27:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "0f9498e96e035e64",
-   "k": "finanzen",
-   "titel": "Renditen gleichauf: Frankreichs Konzerne stehen besser da als der Staat",
-   "t": "Die Renditen französischer Unternehmensanleihen liegen laut Bericht gleichauf mit denen französischer Staatsanleihen, was bei steigenden Staatsrenditen sonst nicht der Regelfall ist.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/premium/meine-finanzen/zinsen/frankreichs-konzerne-stabiler-als-der-staat-was-das-fuer-die-ezb-bedeutet-accg-201733238.html",
-   "quelle": "FAZ Finanzen",
-   "zeit": "2026-12-03T09:27:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "04bb0433859d4906",
-   "k": "welt",
-   "titel": "Tech-Konzerne fordern wegen künstlicher Intelligenz einen raschen Wechsel bei der Verschlüsselung",
-   "t": "Acht große Techunternehmen unterstützen die Warnung der US-Regierung, dass neue KI-Entwicklungen verbreitete Verschlüsselung gefährden könnten. Sie fordern einen schnelleren Umstieg auf neue Verschlüsselungsstandards.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wissenschaft/tech-konzerne-fordern-wegen-kuenstlicher-intelligenz-einen-raschen-wechsel-bei-der-verschluesselung-ld.10081890",
-   "quelle": "NZZ",
-   "zeit": "2026-12-03T09:26:48+00:00",
-   "tag": null
-  },
-  {
-   "id": "ffbf50dfb5ec2fb7",
-   "k": "deutschland",
-   "titel": "+++ Politik +++: Banaszak schließt Koalition mit der Linken nicht aus",
-   "t": "Grünen-Chef Banaszak schließt eine Koalition mit der Linken nicht aus, die Union warnt die SPD vor einer Abkehr von der Mitte. Im Rentenstreit gibt es laut Bericht eine Annäherung, der Gesetzesentwurf wird überarbeitet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/politik-banaszak-schliesst-koalition-mit-der-linken-nicht-aus/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T09:26:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ecc9e96cfac94e70",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Enttäuschung im DFB-Pokal für Borussia Dortmund und den VfL Bochum - Das Verbraucherschutzforum",
-   "t": "Nordrhein-Westfalen: Enttäuschung im DFB-Pokal für Borussia Dortmund und den VfL Bochum Das Verbraucherschutzforum",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLUlpc09HbHd1b3ZuQ0U5dDFrcE9XVVc2eThZcUJ6YWxhX3h5SWFjU3NhQ0k0VUlhNERCU2U1N2g3bzU1ZlRfY2tHdlRtUm43TFN5WmJFckVqSFBUZVJDUFJZQy1vd01SMl9pOE9RcE9qWURkaG9OWTctTzB3ZER0WGxjNTVPY24xbTZoMnVQdWhpTVJxY2NzTFJJOENvakgtbWF1b2NuQWhpYVFWR1N4bzJ5Z0xhS3p1ZDZsRnFIZWxvTjNRQ1hwUXNFaXJFaWxtSTVJTkl2U1pFV0FhaXc?oc=5",
-   "quelle": "Das Verbraucherschutzforum",
-   "zeit": "2026-12-03T09:25:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "663b9d208c57a41a",
-   "k": "trading",
-   "titel": "Bitcoin-Kurs aktuell: ETF-Zuflüsse stoppen den Rutsch nicht - Around Prague",
-   "t": "Trotz ETF-Zuflüssen setzt Bitcoin seinen Kursrutsch fort, die Zuflüsse haben den Abwärtstrend bislang nicht gestoppt.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLU5NYUJSXzZhc05JSDUxMkowTDFVMUFJRFJpdVViOHJsUy1aT1ltSll3QmJpUmlBUVRkVV80M3c4U2JlMk1lS2tZWExVT0x2NzV6dFZaR0FwWWVjUV9hQjk5Q1RIN3YzR3l2V1o0WE43X2ctRmhBWXZFWnRISmVEWWdQbWJvMUFBVHdMUzlTdVhKMDFYTzJreHFxSWZWWkhl?oc=5",
-   "quelle": "Around Prague",
-   "zeit": "2026-12-03T09:23:01+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6571,7 +6576,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6682,7 +6687,7 @@
    {
     "name": "CNBC Investing",
     "ok": true,
-    "n": 1
+    "n": 2
    },
    {
     "name": "MarketWatch Market Pulse",
@@ -6702,14 +6707,13 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 16
+    "n": 15
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6719,7 +6723,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 33
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6739,17 +6743,15 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 35
+    "n": 16
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 27
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
