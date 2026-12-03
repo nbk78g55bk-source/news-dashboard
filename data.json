@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03T23:01:49.171231+00:00",
+ "aktualisiert": "2026-12-03T23:16:08.643386+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "53.650 $",
-   "delta": -9.17999328807249
+   "wert": "53.529 $",
+   "delta": -9.219888031108272
   },
   {
    "name": "Ethereum",
-   "wert": "1.632 $",
-   "delta": -1.3591750578086392
+   "wert": "1.626 $",
+   "delta": -1.3651970652669023
   },
   {
    "name": "Gold",
-   "wert": "3.759 $",
-   "delta": 2.155184128278309
+   "wert": "3.757 $",
+   "delta": 2.098111156407123
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "53.650 $",
-   "delta": -9.17999328807249
+   "wert": "53.529 $",
+   "delta": -9.219888031108272
   },
   {
    "name": "Ethereum",
-   "wert": "1.632 $",
-   "delta": -1.3591750578086392
+   "wert": "1.626 $",
+   "delta": -1.3651970652669023
   },
   {
    "name": "Solana",
-   "wert": "70 $",
-   "delta": -2.0558507024683768
+   "wert": "69 $",
+   "delta": -2.3095906112888414
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,36 $",
-   "delta": -3.0233336341589867
+   "wert": "84,42 $",
+   "delta": -2.9543601872416003
   },
   {
    "name": "EUR/USD",
@@ -177,6 +182,22 @@
    "link": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
    "quelle": "MarketWatch",
    "zeit": "2026-12-03T22:45:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "68729c041345a9bc",
+   "k": "finanzen",
+   "titel": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - Bozeman Daily Chronicle",
+   "t": "Laut Trump hat sich Fed-Chef Warsh bei ihm gemeldet und das Wirtschaftswachstum gelobt. Das Thema Zinsen und Notenbank-Unabhängigkeit bleibt damit im Blick.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOQ1AwM3dHNHFzUkFTREpTaHA3dTdZMTFYcjZzWFN6TjJ4QU5CVmhhUjhxNk1uWWRjeWlwSnY5MUhEUVB3ZTNfcG1RSDh0cDdUdXc1ZFVpOTczMTNQVm92TlJYbnJMU0IzZGNkUnBXSDRvMFFtTHFTS1lWNWRRb3FJNVM5WFdjeWZZZUFHVUxBdWgzREx1V2YyTm1QVHkxY05DU2JBYzl0aWpOWlU2UV9oRzUwZjNrYWxIOXpfYXhWZjNMSEhwTGsxMFUxZXJOTlBLM1l6dXV6NHVOeGtBWUhmX3ZiRnJkQ1FDLVZGNm8ycW9nblhweXk5WWZnUVdGNVVweXRHZTRzVXNzdw?oc=5",
+   "quelle": "Bozeman Daily Chronicle",
+   "zeit": "2026-12-03T22:41:37+00:00",
    "tag": null
   },
   {
@@ -6530,22 +6551,6 @@
    "quelle": "Justiz NRW",
    "zeit": "2026-12-03T11:19:58+00:00",
    "tag": null
-  },
-  {
-   "id": "09008214699ce4ba",
-   "k": "usa",
-   "titel": "Fort Hood terrorist Nidal Hasan’s execution set for Saturday as Supreme Court weighs emergency appeal",
-   "t": "Die Hinrichtung von Nidal Hasan wegen des Anschlags von Fort Hood 2009 ist für Samstag angesetzt, der Supreme Court prüft einen Eilantrag.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/03/us-news/fort-hood-terrorist-nidal-hasans-execution-set-for-saturday-as-supreme-court-weighs-emergency-appeal/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-03T11:19:10+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6608,7 +6613,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "CNBC Finance",
@@ -6700,7 +6705,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 15
+    "n": 33
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6710,13 +6715,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 34
+    "n": 35
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 31
    },
    {
     "name": "Google News NRW",
@@ -6731,7 +6735,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 37
+    "n": 38
    },
    {
     "name": "Google News Fed",
@@ -6739,9 +6743,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
