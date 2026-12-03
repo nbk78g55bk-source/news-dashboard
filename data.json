@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03T06:01:48.480848+00:00",
+ "aktualisiert": "2026-12-03T06:15:59.710613+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "56.827 $",
-   "delta": -4.991348523783176
+   "wert": "56.509 $",
+   "delta": -5.461982614265797
   },
   {
    "name": "Ethereum",
-   "wert": "1.584 $",
-   "delta": -5.010581566825561
+   "wert": "1.581 $",
+   "delta": -5.156670645971166
   },
   {
    "name": "Gold",
-   "wert": "3.679 $",
-   "delta": -0.02174208452235815
+   "wert": "3.674 $",
+   "delta": -0.15219459165647375
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "56.827 $",
-   "delta": -4.991348523783176
+   "wert": "56.509 $",
+   "delta": -5.461982614265797
   },
   {
    "name": "Ethereum",
-   "wert": "1.584 $",
-   "delta": -5.010581566825561
+   "wert": "1.581 $",
+   "delta": -5.156670645971166
   },
   {
    "name": "Solana",
-   "wert": "68 $",
-   "delta": -6.2005520265454726
+   "wert": "67 $",
+   "delta": -6.794713867323497
   },
   {
    "name": "Rohöl WTI",
-   "wert": "86,42 $",
-   "delta": -0.6552452899954875
+   "wert": "86,48 $",
+   "delta": -0.5862718430781122
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,86 @@
   ]
  },
  "items": [
+  {
+   "id": "f66f12c6b35cf9c2",
+   "k": "welt",
+   "titel": "Warum der Islam bald die größte Religion der Welt sein wird",
+   "t": "Ein US-Institut hat errechnet, dass es weltweit bald mehr Muslime als Christen geben wird. Für Deutschland werden besonders deutliche Veränderungen erwartet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/kultur/plus6b101dfce01367b42b176923/warum-der-islam-bald-die-groesste-religion-der-welt-sein-wird.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T06:11:48+00:00",
+   "tag": null
+  },
+  {
+   "id": "519496293477948c",
+   "k": "deutschland",
+   "titel": "Merkel warnt vor AfD-Regierung in Sachsen-Anhalt – und äußert sich zu Reformpolitik",
+   "t": "Angela Merkel warnt vor einer AfD-Regierung in Sachsen-Anhalt und fordert von den Parteien der Mitte ein glaubwürdiges Wohlstands- und Sicherheitsversprechen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b108038c1a609ec4a862c83/angela-merkel-warnt-vor-afd-regierung-in-sachsen-anhalt.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T06:05:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "d3f0eda8056ccb2e",
+   "k": "nrw",
+   "titel": "„Riesengroßer Erfolg“: Iserlohner Pharma-Unternehmen Medice erstmals im Finale - Ikz-online",
+   "t": "Das Iserlohner Pharma-Unternehmen Medice steht erstmals im Finale eines Wettbewerbs.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUFI0R2RGUFduY3dEaWRpaTg1UUFIV3RqWWY0WUtMNFViOWZVdXoxRHZveGxGdndtSmVscGI0TmZtUi04UndVQm04aVdGWmxPSXE4dlkxYmJLbmVrVXR2cmh3cjBpMTBWdU1NTEt6MlRQak9mdDJaV1VXRlNGeTR3ZlRrQ2NNc3FfX1NESlF0V2tBMjRMdjl1Y2xYTVJYZ1k3RXg0bFJsa2htRGpVRmdiZWFZV2tSa2p6MDlPZ2VvZDZoT01fSUZSX0xZaS1UbTdId1BOellzVUI?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-03T06:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "bd6a4481b0f584de",
+   "k": "nrw",
+   "titel": "Über vier Jahrzehnte Tradition: Iserlohner Silvesterlauf startet zum 43. Mal - Ikz-online",
+   "t": "Der Iserlohner Silvesterlauf wird zum 43. Mal ausgetragen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTzZobDRpYnRDRklVaHgzRjdoUkYzMGhUODFKSWJ0UndEYWRERmhONFNzMGdXWklMNng0bi1qZWlXUlF5aXNjaGVBM2t1a0RlMjlLVU1BRXluM2s0cDRpNlhuQ21RMWZ4RVdGNVFyRW5NSXVfMWl5T0t5QUpnM0FCMU1xYzBqZm9SRkhJSF9PSzRIVU1pVVpuTDdDT2h3OEdYaTZ6eC1lcTlvUXFrQWtET2xmQUUtSTBzX2RIZXJJY1VXUTZtNnFPWVhqTU1KYVFndGsxdzF0dVRwZnNWNzVPSWs2MVJJUEdWV3E4OS1SeTRBZzQtNlQw?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-03T06:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "ecd30c0b4b6be4a9",
+   "k": "welt",
+   "titel": "EU-Soldaten entern erstmals Schattenflotten-Öltanker",
+   "t": "Spanische Soldaten haben vor der Küste Omans den Öltanker „Soufia 1“ kontrolliert, der zur russischen Schattenflotte gehören soll. Das Schiff war ohne gültige Flaggenregistrierung unterwegs.",
+   "e": "Erstmalige Kontrolle eines Schattenflotten-Tankers durch EU-Kräfte, relevant für die Durchsetzung von Sanktionen gegen russische Öltransporte.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/videos/video6b10f953901e76113b4659ca/vor-oman-eu-soldaten-entern-erstmals-schattenflotten-oeltanker.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-03T05:58:56+00:00",
+   "tag": null
+  },
   {
    "id": "234c70e0855e8286",
    "k": "usa",
@@ -372,6 +457,22 @@
    "tag": null
   },
   {
+   "id": "b4a827d57b860cbe",
+   "k": "trading",
+   "titel": "Chefjurist von Nvidia bringt Jensen Huang in Bedrängnis - WEB.DE",
+   "t": "Eine Entwicklung rund um den Chefjuristen von Nvidia bringt Konzernchef Jensen Huang in Bedrängnis. Details zur Tragweite gehen aus der Kurzmeldung nicht hervor.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYzFLNWZ5bDZTSTFuZ1FoYzNNRHBPclo0Q1dZVHZybXdtbmV3WVJ2REpxWEZzRXZXVERFNy14V2tDVXpwNktrYlNpNkxaNm41Tkk2OFl3bEhPTnNkeTVodWxHZWRPY2FLN05zT242eTNVQnJXVUc3dHVIeERWMnJnbnRLN0I0M05oVEE4NWt1UWFGUi1fblNLMmFNbk9JOVJVVl84?oc=5",
+   "quelle": "WEB.DE",
+   "zeit": "2026-12-03T05:30:31+00:00",
+   "tag": null
+  },
+  {
    "id": "026a1b5ee8974075",
    "k": "deutschland",
    "titel": "Ex-CDU-Mann soll offenbar Finanzminister werden",
@@ -468,6 +569,22 @@
    "tag": null
   },
   {
+   "id": "3bd463da601d70cc",
+   "k": "deutschland",
+   "titel": "F.A.Z. Exklusiv: Wähler der AfD werden mehr – und zugleich extremer",
+   "t": "Laut einer Studie der Konrad-Adenauer-Stiftung wächst die Zahl der AfD-Wähler, zugleich werden sie extremer. Eine restriktive Migrationspolitik ist für Anhänger der AfD demnach besonders wichtig.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/studie-afd-waehlerschaft-wird-groesser-und-extremer-accg-201737261.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-03T05:17:56+00:00",
+   "tag": null
+  },
+  {
    "id": "6c0a6be31716a9fc",
    "k": "trading",
    "titel": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
@@ -497,6 +614,22 @@
    "link": "https://www.nzz.ch/international/gericht-erlaubt-hinrichtung-in-texas-nun-doch-erschiessung-von-nidal-hasan-diesen-samstag-geplant-ld.10081724",
    "quelle": "NZZ",
    "zeit": "2026-12-03T05:13:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "3904532bc65a477c",
+   "k": "trading",
+   "titel": "XRP Slides as Fed Rate-Hike Odds Reach 91% and $260M Is Liquidated - www.tokenpost.com",
+   "t": "XRP fiel, nachdem die Marktwahrscheinlichkeit einer Zinserhöhung der Fed auf 91 Prozent gestiegen ist; rund 260 Millionen Dollar an Positionen wurden liquidiert.",
+   "e": "Steigende Zinserwartungen belasten risikoreichere Anlagen wie Krypto, und Liquidationen verstärken kurzfristig die Abwärtsbewegung.",
+   "tk": "XRP",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yM0I4V09NSWdqMjEtMHRDVzBsX09xNy1QbER5UXJwWWJxMUhvTW5rZVd5bl82eS1pY0xZZVN5STR3UDBSZDFrMW5zaTE4eVRmeW9BR3NaR1ZUZw?oc=5",
+   "quelle": "www.tokenpost.com",
+   "zeit": "2026-12-03T05:08:09+00:00",
    "tag": null
   },
   {
@@ -2788,7 +2921,10 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/digitalisierung-eu-einigung-fahrzeugschein-auf-handy-reicht-kuenftig-eu-weit/100274593.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-02T21:31:49+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "Tagesschau"
+   ]
   },
   {
    "id": "90c1c4753f614c63",
@@ -6203,118 +6339,6 @@
    "quelle": "n-tv.de",
    "zeit": "2026-12-02T15:23:11+00:00",
    "tag": null
-  },
-  {
-   "id": "b20da45ad1a73978",
-   "k": "deutschland",
-   "titel": "Die klaffende Lücke im deutschen Vorposten gegen Putin",
-   "t": "Verteidigungsminister Pistorius besucht die in Litauen stationierte Bundeswehr-Brigade. Dabei wird eine Lücke in der Verteidigungsfähigkeit gegenüber Russland sichtbar.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.welt.de/politik/deutschland/plus6b0ee57039eb86163fa31e7c/bundeswehr-brigade-litauen-die-klaffende-luecke-im-deutschen-vorposten-gegen-putin.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-02T15:23:10+00:00",
-   "tag": null
-  },
-  {
-   "id": "9987994ef70a4179",
-   "k": "trading",
-   "titel": "Robinhood Aktie: Krypto-Umsatz bricht um 55 Prozent ein, Aktie nahe dem 52-Wochen-Tief – trägt das Wettgeschäft den Broker? - AktienCheck.de",
-   "t": "Der Krypto-Umsatz von Robinhood ist um 55 Prozent gesunken, die Aktie notiert nahe ihrem 52-Wochen-Tief.",
-   "e": "",
-   "tk": "HOOD",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTVpna3V5ckNRdkE2dnpqTS1BN2FDZm9GbTh2OXdjLVJQbDgzVmNidVNzXzJhdUJwdmtKOWU5WmppMHRCcEEtTmNzc3VhUTk5MlVxS1VNcU8yek1Scm4weU5KNmNhRnphMV8weGh1b2lmOFp4VFVHZ0dEQkxDcDJrT2dRbC12Z3MySkJSYndzOTVpbWRZVDNwaGVDT1JWeTd3a3RDbnQ1cEN2TjVJeU40?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-02T15:22:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "b6002d604343c163",
-   "k": "trading",
-   "titel": "WLFI Kurs: Trump-naher Token stürzt auf Rekordtief unter 1,25 Cent und springt dann um 30 Prozent – wie belastbar ist die Erholung? - AktienCheck.de",
-   "t": "Der Trump-nahe Token WLFI fiel auf ein Rekordtief unter 1,25 Cent und erholte sich danach um rund 30 Prozent.",
-   "e": "",
-   "tk": "WLFI",
-   "p": false,
-   "s": 5,
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRG1qZWdmZV9VVWFHMjF0S0tqUFlJZjFDVWdFOEZ6S2Q2VC1IU05ZZ2pqTlFmNGRXaUFIajVXdHJsYnh2azNCNnRnMnJnMjBEeTlScjEzUktyWm92QTg1dFhMdUtBYTZYZ3h6d1pRMGhvLVQ1NUFRVnoydENPZmZKLUptV1AzNWk5djhITGZOeWYzaGtPOWxYSEE1dmpoSmo5SmdMNXlOTFdJSXRm?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-02T15:22:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "f92a0df106c0177b",
-   "k": "finanzen",
-   "titel": "SNB Zinsentscheid: Schweizer Inflation fällt auf 1,4 Prozent – bleibt der Leitzins am 10. Dezember bei null? - AktienCheck.de",
-   "t": "Die Schweizer Inflation ist auf 1,4 Prozent gefallen. Vor dem Zinsentscheid am 10. Dezember stellt sich die Frage, ob die SNB den Leitzins bei null belässt.",
-   "e": "Die sinkende Inflation erhöht die Erwartung, dass die Schweizer Notenbank ihren Leitzins bei null lässt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdE1TRmtRSzlTZjZBMFFWeF9fN2dleE1kQUdTeW5JN19pckt1c0JwdXBBSGVSNEhHSXBRNXotUHdGMWQwaU4ydk9za3I1RDVXVFFsMU4zNkkyNUw3RjBmVThXZFVpMVpJN2VDMVhhNGhNYy1yTjlHZnluc3BwSG5kSENoY3c5eFVBWng2SmNDVjNFVjFXNFYwMl9LekZ4aHRNZHlXUlB5QlNmNnRtTGZv?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-02T15:22:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "ec5b127526e3518b",
-   "k": "trading",
-   "titel": "Bitcoin Kurs: 230.000 BTC liegen bei Börsen nicht im Cold Storage – wie sicher sind Coins nach dem Rekord-November? - AktienCheck.de",
-   "t": "Rund 230.000 BTC liegen bei Börsen nicht im Cold Storage. Nach dem Rekord-November stellt sich die Frage nach der Sicherheit der Coins.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb1JGcTlLSXZFTkF3c2p4bUplWl9qaFY0bkhjQkg3X3dOZllMS0lpV3NEWWZtTGViN0doM09fRVZRajZxOU04RTVad0dQX1dhN0NzZTRORHhvUE5CenBuR3JXSUNtLXlTcWxKNjBnOTZFRVg3TUZ3cHRnbVM0Mlh4bHltNWF5Yk40QWQ4Q3BqOGoxRmpZckZIa254djNqUDdXUVRZRUoxZVpGY3RERUZHYw?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-02T15:22:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "a4b5ccb84181c602",
-   "k": "trading",
-   "titel": "Bitmine Chairman Tom Lee makes first open-market BMNR buy in 16 months",
-   "t": "Tom Lee, Chairman von Bitmine, hat erstmals seit 16 Monaten BMNR-Aktien am offenen Markt gekauft. Sein Bestand liegt laut Bericht bei rund 10,3 Millionen Dollar.",
-   "e": "",
-   "tk": "BMNR",
-   "p": false,
-   "s": 4,
-   "link": "https://www.theblock.co/news/markets/2026-12-02-bitmine-tom-lee-first-open-market-bmnr-buy-16-months-449036",
-   "quelle": "The Block",
-   "zeit": "2026-12-02T15:21:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "50f4518ec468b2a3",
-   "k": "trading",
-   "titel": "AppLovin-Aktie als Jefferies-Favorit: Was die Zahlen dahinter hergeben - Finanzen.net",
-   "t": "Jefferies sieht die AppLovin-Aktie als Favoriten und verweist auf die zugrunde liegenden Zahlen.",
-   "e": "",
-   "tk": "APP",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNy0xRU5XMXNwM3dfTWpxeHhzRG10ZWZHODdXRVlramlfTEEwZlo0VUt5NjREX2hxWWIydTlGZzJucWlrWVNmWmxEeGs0Sm1ueGxvaE9mS2tlY0g3YlA1X0tDSHBUc1FkRWxkR3VwTHJ6Tzk1SUJGQjBpeFRzVWVVc2wwQXFCeHZXczFMMnFiTWhuS0NESVJzNUFvSV9sY1dOV0RXSklMUVM3MXl6eGZsZUJsak1XR0xBQlo5TVQ1bktzVFdyMFV0YW52QWVKQU1Jc2xqalBvbzk3alhiSE1ia0MyQ3Q?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-02T15:21:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "190629cee574ec62",
-   "k": "nrw",
-   "titel": "Biodiversitätsstrategie NRW: Gute Grundlage – jetzt müssen Fristen und Flächen folgen - verbaende.com",
-   "t": "Die Biodiversitätsstrategie NRW wird als gute Grundlage bewertet. Verbände fordern jetzt verbindliche Fristen und Flächen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd3g4cUtiU2VYWnJRVUFpUFBqMUtNYzEtWFU5MjMtQUlPTDlCZjJSS2pPNzBlQTN2NHVQMUFCYVpqUlpGZ0JTU1djLVh4YlNKWWhfR3NuUU5ZdUhXNkJnS1I2amhQRVk1TEREekZQSTdtakY2dG9CZ0gtRUV6Y050dkE2cjJEVlhlSUNLdWtQNy14VUhPQk11V1BHTUhQdk10eEUzVGxPU2JOMTA1R1hJZ1liVzNlemJFZHNMNUVVOEIycW1kWXFaUTNGdWhVLUtzYnZTSFNWV2M?oc=5",
-   "quelle": "verbaende.com",
-   "zeit": "2026-12-02T15:21:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6352,7 +6376,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 38
+    "n": 35
    },
    {
     "name": "FAZ Finanzen",
@@ -6469,7 +6493,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 35
+    "n": 15
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6479,12 +6503,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 40
+    "n": 28
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 30
+    "n": 32
    },
    {
     "name": "Google News NRW",
@@ -6499,7 +6523,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 30
+    "n": 17
    },
    {
     "name": "Google News Fed",
@@ -6507,9 +6531,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
