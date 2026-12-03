@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03T01:16:01.835358+00:00",
+ "aktualisiert": "2026-12-03T01:31:11.336554+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.158 $",
-   "delta": -0.7810179574575616
+   "wert": "59.308 $",
+   "delta": -0.679107263433027
   },
   {
    "name": "Ethereum",
-   "wert": "1.657 $",
-   "delta": -0.08203268404355588
+   "wert": "1.661 $",
+   "delta": 0.03373093674744643
   },
   {
    "name": "Gold",
-   "wert": "3.674 $",
-   "delta": 1.268022423223436
+   "wert": "3.666 $",
+   "delta": 1.0585232887223794
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "59.158 $",
-   "delta": -0.7810179574575616
+   "wert": "59.308 $",
+   "delta": -0.679107263433027
   },
   {
    "name": "Ethereum",
-   "wert": "1.657 $",
-   "delta": -0.08203268404355588
+   "wert": "1.661 $",
+   "delta": 0.03373093674744643
   },
   {
    "name": "Solana",
    "wert": "71 $",
-   "delta": -1.9255684887756461
+   "delta": -1.6356282243775913
   },
   {
    "name": "Rohöl WTI",
-   "wert": "87,43 $",
-   "delta": 1.18041464490517
+   "wert": "87,14 $",
+   "delta": 0.8448053546498357
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "6b9d02d62563c5a9",
+   "k": "finanzen",
+   "titel": "Ilhan Omar pushes back on calling Warren Buffett an American icon a day after his death",
+   "t": "Nach dem Tod von Warren Buffett wird er gewürdigt. Die Abgeordnete Ilhan Omar stellt jedoch infrage, ob er als amerikanische Ikone gelten sollte. Die Würdigungen verweisen auf rund 75 Milliarden Dollar an Spenden.",
+   "e": "Buffett prägte über Jahrzehnte Berkshire Hathaway und gilt als einflussreichste Figur des Value Investing, daher hat sein Tod Gewicht für Börsenbeobachter.",
+   "tk": "",
+   "p": false,
+   "s": 9,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/ilhan-omar-pushes-back-calling-warren-buffett-american-icon-day-after-death",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-03T01:19:01+00:00",
+   "tag": null
+  },
   {
    "id": "2d9389e37517b6a0",
    "k": "welt",
@@ -6101,20 +6117,6 @@
    "quelle": "OneBullEx",
    "zeit": "2026-12-02T13:44:43+00:00",
    "tag": null
-  },
-  {
-   "id": "1a01cba08bc6b886",
-   "k": "deutschland",
-   "titel": "Auf hoher See: Bundesregierung will Rückgabe von Windprojekten erleichtern",
-   "t": "Union und SPD wollen Betreibern von Offshore-Windparks, deren Bau immer teurer wird, die Rückgabe einzelner Projekte erleichtern.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/bundesregierung-will-rueckgabe-von-windprojekten-erleichtern-201738019.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-02T13:44:32+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6127,7 +6129,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 18
+    "n": 16
    },
    {
     "name": "Tagesschau Ausland",
@@ -6268,8 +6270,9 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 16
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6279,7 +6282,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 29
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6293,18 +6296,20 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 34
+    "n": 15
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
