@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-04T16:31:25.067591+00:00",
+ "aktualisiert": "2026-12-04T16:46:04.719875+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "129,60 €",
-   "delta": -1.042260432985409
+   "wert": "129,70 €",
+   "delta": -0.9659041524553102
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,86 €",
-   "delta": -2.3189450815978674
+   "wert": "44,91 €",
+   "delta": -2.223138781773737
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "226,75 €",
-   "delta": 0.5543237250554389
+   "wert": "226,40 €",
+   "delta": 0.3991130820399036
   },
   {
    "name": "Bitcoin",
-   "wert": "51.020 $",
-   "delta": -6.234673918995473
+   "wert": "50.544 $",
+   "delta": -7.031176139404501
   },
   {
    "name": "Ethereum",
-   "wert": "1.560 $",
-   "delta": -3.678027385389377
+   "wert": "1.551 $",
+   "delta": -4.18105341327555
   },
   {
    "name": "Gold",
-   "wert": "3.783 $",
-   "delta": 0.3235327898432727
+   "wert": "3.775 $",
+   "delta": 0.11138183895147424
   },
   {
    "name": "EZB Zins",
@@ -55,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.326",
-   "delta": -1.0761571146416404
+   "wert": "7.323",
+   "delta": -1.1161248165231785
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.038",
-   "delta": -2.0738018793043156
+   "wert": "27.024",
+   "delta": -2.126961870581001
   },
   {
    "name": "DAX",
-   "wert": "25.932",
-   "delta": 0.46260331722871584
+   "wert": "25.908",
+   "delta": 0.3681148708710502
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,69",
-   "delta": 12.080178906417594
+   "wert": "20,28",
+   "delta": 9.859160378064225
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,00 %",
+   "wert": "5,01 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "51.020 $",
-   "delta": -6.234673918995473
+   "wert": "50.544 $",
+   "delta": -7.031176139404501
   },
   {
    "name": "Ethereum",
-   "wert": "1.560 $",
-   "delta": -3.678027385389377
+   "wert": "1.551 $",
+   "delta": -4.18105341327555
   },
   {
    "name": "Solana",
    "wert": "64 $",
-   "delta": -6.693992301857992
+   "delta": -6.650372434893595
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,47 $",
-   "delta": -2.2403990003286522
+   "wert": "82,97 $",
+   "delta": -1.6477010434978623
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,54 @@
  },
  "items": [
   {
+   "id": "9baf99d8dacc78a3",
+   "k": "finanzen",
+   "titel": "DAX: Rekordnähe vor der Fed - Börse Express",
+   "t": "Der DAX notiert vor der Zinsentscheidung der Fed nahe seinem Rekordhoch.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY1ZZMmJMWm9KQjJJNllwcFltNGdXU1dydU9UMXh4QnEzUHppTW4tbmJzejJXQWZfNk90MDI1TGtSd1N5ZHpmYlJNbDZZRS1WOHRWU3Zrc2NSc0RXc2M0NS1NNUljeXBMSDBxNTNvcDdSeXlnVUI3R1k0R2RCbmlsVlFmSWdYdw?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-04T16:32:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "b5f9e8b768e32aba",
+   "k": "deutschland",
+   "titel": "„Jetzt schon die Bevölkerung zu verunsichern, ist sicherlich nicht der richtige Weg“",
+   "t": "Das Finanzministerium widerspricht Berichten der Bild, wonach E-Autos künftig stärker besteuert werden könnten. Eine Reform der Kfz-Steuer sei nicht konkret geplant.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b12e70f66480c799eaa51cc/wirbel-um-kfz-steuerreform-jetzt-schon-die-bevoelkerung-zu-verunsichern-ist-sicherlich-nicht-der-richtige-weg.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-04T16:30:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "033d8c9d1fda50c7",
+   "k": "nrw",
+   "titel": "Von NRW nach Baden-Württemberg: Gleichstromleitung \"Ultranet\" geht in Betrieb",
+   "t": "Die Gleichstromleitung Ultranet zwischen Nordrhein-Westfalen und Baden-Württemberg ist in Betrieb gegangen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1695196.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-04T16:28:54+00:00",
+   "tag": null
+  },
+  {
    "id": "bcbcdbe7156488d6",
    "k": "trading",
    "titel": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
@@ -166,6 +214,38 @@
    "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
    "quelle": "CNBC",
    "zeit": "2026-12-04T16:27:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "b6e25c9033445731",
+   "k": "welt",
+   "titel": "Serbien: Plötzlich findet Vučić einen Boykott legitim",
+   "t": "Die Partei des serbischen Präsidenten Vučić unterstützt in der Präsidentenwahl einen Boykott, den sie zuvor kritisiert hatte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/serbien-aleksandar-vui-will-praesidentenwahl-boykottieren-201744457.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-04T16:27:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "c84cbcee926c519f",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Bonner Betrüger: Gefängnisstrafe für falschen \"Maus\"-Mitarbeiter - tagesschau.de",
+   "t": "Ein Bonner Betrüger wurde zu einer Gefängnisstrafe verurteilt, weil er sich als Mitarbeiter der Sendung mit der 'Maus' ausgegeben hatte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcmVKQXAxTWJPQUJ3MmFObi1JM0VzVDNucUhTMEVldmJDN24yOHdoYnd2ckVITmhqUDZnTUNKSmJMenJCTmg1QjVUakZHNDg2VWRobS1pLTR2RXdsM2NQNXR4Z2V6RlhJZ0FrRHJEbnpyTWk1aXFDM25XNVFLWVc5ZHhxZ0VDZDBseWVXTU5jdUROY1hBNU9yOTVSdjRWbDJjZ2pvTHFmckJ6eUtzYmE1Y1lzLTc5YTR0b2h2UkM4U01HRFI4aTU3cTZYUmEtMWNyNjRFaA?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-04T16:23:34+00:00",
    "tag": null
   },
   {
@@ -3548,6 +3628,22 @@
    "auch": []
   },
   {
+   "id": "37d5623ef6948e6c",
+   "k": "nrw",
+   "titel": "Marl - Mord - Polizei NRW",
+   "t": "Die Polizei NRW berichtet über ein Tötungsdelikt in Marl; weitere Details nennt die Meldung nicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JNXd5aVJZNlI0UnlHekd3YVltOGVTQlBnWTZ4bXR5X1A5RkJCSHRhbHNYNVdQSTgwRWJHQWZHVnhHVWJpWTRVZmJYTQ?oc=5",
+   "quelle": "Polizei NRW",
+   "zeit": "2026-12-04T12:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "9fb37a7c17c71137",
    "k": "usa",
    "titel": "AI boom is driving up Christmas gift prices — and most Americans have no idea: poll",
@@ -3576,22 +3672,6 @@
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc05hQ2tGX20yUHY5YnFUXzZtamZLX3ZWODN2bDFuNG5uWUdUdm4wMFFnSXdBR2gwVFlBbzhFY0gyNkRvMTZERUlWR3FPWVVfVEhOY2ZNc2Vfbk9LeGZveldNZDMzcFY0N3hzWTBhNjJzX2h1SlZVaERYdEEtWjZyTklub1c2MEtfWk9oa3QyNWdZWUtObDN5eUt4NXhQSTJtQk9fbWhraWk3UFV1TzV3R0dURlhENHUxX1FuNXV2TURfMDA?oc=5",
    "quelle": "Ikz-online",
-   "zeit": "2026-12-04T12:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "37d5623ef6948e6c",
-   "k": "nrw",
-   "titel": "Marl - Mord - Polizei NRW",
-   "t": "Die Polizei NRW berichtet über ein Tötungsdelikt in Marl; weitere Details nennt die Meldung nicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JNXd5aVJZNlI0UnlHekd3YVltOGVTQlBnWTZ4bXR5X1A5RkJCSHRhbHNYNVdQSTgwRWJHQWZHVnhHVWJpWTRVZmJYTQ?oc=5",
-   "quelle": "Polizei NRW",
    "zeit": "2026-12-04T12:00:00+00:00",
    "tag": null
   },
@@ -6469,86 +6549,6 @@
    "quelle": "e-fundresearch.com",
    "zeit": "2026-12-04T07:03:00+00:00",
    "tag": null
-  },
-  {
-   "id": "4e033c5d3d6bf481",
-   "k": "usa",
-   "titel": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
-   "t": "Nach einer stundenlangen Senatsanhörung rückt US-Präsident Trump von Nvidia-Chef Jensen Huang ab. Huang hatte erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind.",
-   "e": "Der Rückzug des bisherigen Fürsprechers erhöht den politischen Druck auf Nvidia.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-04T07:01:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "86f3237fc0eaff23",
-   "k": "welt",
-   "titel": "Vom EZB-Tower nach Davos: Christine Lagarde wird neue WEF-Chefin - Der Standard",
-   "t": "Christine Lagarde wird neue Chefin des Weltwirtschaftsforums in Davos.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTE5SHhNWmd5aU9zc19Yd2ZxNUgzbld2TzFoSkVRZFhOV2FPd0d5TllnUV8wYk5tQmtucGxKRmJlQTlPTUt3NHlRTjI5WDROQUkwRlJhMXhudnE1S3hOdTd3UFZpX0VBd1VBU05yWllZZHdiaFo2MEp1YVY5OUxtMVZwLUhzWjF0cmRWWm9lSmVqZllUbXI3UjZhUkxJQ0dFZ3lFbEJJVzhNY0NIWGpB?oc=5",
-   "quelle": "Der Standard",
-   "zeit": "2026-12-04T07:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a9cdf631b679b8dc",
-   "k": "welt",
-   "titel": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
-   "t": "Berichte überlebender US-Soldaten widersprechen der Darstellung der Armee zu einem tödlichen iranischen Drohnenangriff in Kuwait. Sie beschreiben schwache Verteidigung und chaotische medizinische Versorgung.",
-   "e": "Die Armee sieht ihr Vorgehen anders; der Konflikt mit dem Iran wirkt auch auf Energiepreise.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-04T06:57:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "a2059292dc55b81a",
-   "k": "deutschland",
-   "titel": "„Was bei Ford passiert, passiert im Mittelstand jeden Tag“",
-   "t": "Der Verband Mittelstands- und Wirtschaftsunion (MIT) fordert unter Gitta Connemann eine gerechtere Lastenverteilung bei den Lohnnebenkosten. Auslöser ist ein Vergleich mit dem Stellenabbau bei Ford.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/mediathek/talk/meine-welt-meine-meinung/video6b125f61d8294bc916f6b4e2/gitta-connemann-was-bei-ford-passiert-passiert-im-mittelstand-jeden-tag.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-04T06:55:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "f7992f3b05fbb374",
-   "k": "deutschland",
-   "titel": "Ultranet: Erste Nord-Süd-Stromautobahn geht in Betrieb",
-   "t": "Die Stromtrasse Ultranet, das erste von vier großen Nord-Süd-Stromprojekten, geht in Betrieb. Sie soll Windstrom aus dem Norden in den Südwesten Deutschlands transportieren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/ultranet-in-betrieb-erste-stromautobahn-transportiert-windstrom-in-den-suedwesten-accg-201743615.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-04T06:55:10+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6586,7 +6586,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 32
+    "n": 33
    },
    {
     "name": "FAZ Finanzen",
@@ -6611,7 +6611,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "CNBC Finance",
@@ -6656,7 +6656,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 28
+    "n": 27
    },
    {
     "name": "The Block",
@@ -6703,7 +6703,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 26
+    "n": 24
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6718,7 +6718,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 25
+    "n": 23
    },
    {
     "name": "Google News NRW",
@@ -6733,7 +6733,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 18
+    "n": 26
    },
    {
     "name": "Google News Fed",
