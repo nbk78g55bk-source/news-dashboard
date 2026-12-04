@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04T17:31:22.013600+00:00",
+ "aktualisiert": "2026-12-04T17:46:03.479744+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.588 $",
-   "delta": -5.360406586317203
+   "wert": "50.346 $",
+   "delta": -5.326299353368856
   },
   {
    "name": "Ethereum",
-   "wert": "1.554 $",
-   "delta": -3.188126083357725
+   "wert": "1.550 $",
+   "delta": -3.476959955979301
   },
   {
    "name": "Gold",
-   "wert": "3.793 $",
-   "delta": 0.5807658177995778
+   "wert": "3.792 $",
+   "delta": 0.5542469489381086
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.318",
-   "delta": -1.1947099600875477
+   "wert": "7.311",
+   "delta": -1.2807215347447665
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.002",
-   "delta": -2.2054451115515628
+   "wert": "26.953",
+   "delta": -2.382827377034469
   },
   {
    "name": "DAX",
@@ -70,33 +70,33 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,07",
-   "delta": 8.721565522078345
+   "wert": "20,23",
+   "delta": 9.588304459972342
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,00 %",
+   "wert": "5,01 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "50.588 $",
-   "delta": -5.360406586317203
+   "wert": "50.346 $",
+   "delta": -5.326299353368856
   },
   {
    "name": "Ethereum",
-   "wert": "1.554 $",
-   "delta": -3.188126083357725
+   "wert": "1.550 $",
+   "delta": -3.476959955979301
   },
   {
    "name": "Solana",
    "wert": "64 $",
-   "delta": -5.323238585889009
+   "delta": -5.990706486815497
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,88 $",
-   "delta": -1.754386675727404
+   "wert": "82,91 $",
+   "delta": -1.718824798317553
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,102 @@
   ]
  },
  "items": [
+  {
+   "id": "e05a9ad581cadc81",
+   "k": "deutschland",
+   "titel": "„Das ganze Haus von Lars Klingbeil hat einmal mehr völlige Verwirrung und Chaos gestiftet“",
+   "t": "Das Bundesfinanzministerium hat einen Bild-Bericht über eine mögliche Kfz-Steuerreform dementiert. Dieser sah vor, dass das Steuerprivileg für E-Autos ab 2031 entfallen könnte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/mediathek/talk/meine-welt-meine-meinung/video6b12f76cddca4313c125396f/kfz-steuerreform-das-ganze-haus-von-lars-klingbeil-hat-einmal-mehr-voellige-verwirrung-und-chaos-gestiftet.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-04T17:38:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "d6edaba24bb7eedf",
+   "k": "finanzen",
+   "titel": "Vanguard developing target-date fund with private assets for 401(k) savers",
+   "t": "Vanguard entwickelt zusammen mit Blackstone Zieldatenfonds mit Privatmarkt-Anlagen für 401(k)-Sparer. Gebühren, Performance und Liquidität sind dabei offene Fragen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-04T17:36:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "24b14885fb6993ca",
+   "k": "trading",
+   "titel": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+   "t": "Der Investor Mark Cuban äußert sich skeptisch zu Bitcoin, behält aber einen kleineren Anteil für den Fall, dass er sich irrt.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-04T17:36:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "09ff4cc515d3d536",
+   "k": "deutschland",
+   "titel": "Umfrage sieht mögliche Mehrheit für AfD und BSW in Thüringen",
+   "t": "Laut einer neuen INSA-Umfrage erreicht die AfD in Thüringen 41 Prozent. Zusammen mit dem BSW könnte sie rechnerisch eine Mehrheit im Landtag erreichen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b12f19fd08af517bfabe364/insa-trend-umfrage-sieht-moegliche-mehrheit-fuer-afd-und-bsw-in-thueringen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-04T17:35:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "634191bdfe68777f",
+   "k": "welt",
+   "titel": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
+   "t": "Vor der Verleihung des Friedensnobelpreises in Oslo gibt es Streit über die Besetzung des Nobelpreiskomitees. Der Vorwurf lautet, das Komitee sei politisch beeinflusst; auch US-Präsident Trump hat sich dazu geäußert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-04T17:30:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "fbae023ef922a1c8",
+   "k": "deutschland",
+   "titel": "appell der Verbände: „Zank um Energiegesetze gefährdet Investitionen“",
+   "t": "Mehr als 40 große Verbände fordern von der Koalition schnellere Entscheidungen beim Erneuerbare-Energien-Gesetz und beim Netzpaket.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/verbaende-ueber-eeg-zank-um-energiegesetze-gefaehrdet-investitionen-201745903.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-04T17:29:32+00:00",
+   "tag": null
+  },
   {
    "id": "e4f82e10e04984ae",
    "k": "deutschland",
@@ -394,6 +490,22 @@
    "tag": null
   },
   {
+   "id": "aa8c89d7c4286855",
+   "k": "finanzen",
+   "titel": "Hassett sieht keinen Druck auf die Fed, die Zinsen anzuheben - MarketScreener Deutschland",
+   "t": "Der US-Ökonom Kevin Hassett sieht keinen Druck auf die Fed, die Zinsen anzuheben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU3ZkWm14T3ZoT3REWlJTNGwxOE5uVy1RSWY1cHhmS0liaEYzZHE4bUhBN2R6UVNGSUJtbzd0Z3dSdXFGTmxnN3BTTTVNeHZtOE9nQkhneC1wU3ZhN05UUXFKMnhNQXNjN0JSdkFkbU90UWNHQmIzVkJzQzRjQXRnV0tqZFYxX25CcXpPX1ZVUHdkaFNWcVR0RDNDWUNLUGNscE9vZXhUWGtGQ0hBV1lzRkVnNzBORERLbENkV09LeFM4QnM?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-12-04T16:57:55+00:00",
+   "tag": null
+  },
+  {
    "id": "cd308209977b9106",
    "k": "trading",
    "titel": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
@@ -551,6 +663,22 @@
    "link": "https://www.faz.net/aktuell/politik/ausland/serbien-aleksandar-vui-will-praesidentenwahl-boykottieren-201744457.html",
    "quelle": "FAZ",
    "zeit": "2026-12-04T16:27:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "cc1266e86ee1a3f5",
+   "k": "finanzen",
+   "titel": "Börsenwoche im Ausblick: Fed-Zinsentscheid am 9. Dezember, US-Inflation, Broadcom und Adobe – welche Termine bewegen den DAX? - AktienCheck.de",
+   "t": "Der Wochenausblick nennt die wichtigen Termine: den Fed-Zinsentscheid am 9. Dezember, die US-Inflationsdaten sowie Zahlen von Broadcom und Adobe.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbGlfV29ETFNjT0RGVHN4UEliOWRDdUhOY1daSHIwbjc0MHhXMFZXN2kxWmI5cXhVZ2tJUjZCYzRibWNvNFgzMWZDNnlQWExKZFBTaVBoMmozMURZZEFKSjg5TmhKNEtJOEh6UXB3eU4wNy1BaWdnZG9Wb1pkQXVuakROelBnc3hRLW9XT2ZnT0xqdlpyeTVaUDBxWXFzZFhvX05LSlpuRFVmSXd5SHc?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-04T16:23:45+00:00",
    "tag": null
   },
   {
@@ -1451,6 +1579,22 @@
    "tag": null
   },
   {
+   "id": "f984d07560f804b5",
+   "k": "trading",
+   "titel": "Under Armour Aktie News: Under Armour legt am Nachmittag zu - Finanzen.net",
+   "t": "Die Under-Armour-Aktie legt am Nachmittag zu.",
+   "e": "",
+   "tk": "UAA",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdUZLWWE1ZWZPc01OY29fbkF4b0xlTy1rQUxPcHB0c05IaXVSS25Va0JURFVKd0ItZ3V6a0tOaEE3ZDZFN2ZBb2NGU2N3ZG14SWlYbEgzRmxZQ2J0ZHczM0RYNVN4WDBzZ1JVVmFjamdSdjVtcjJRUGxEcHc2NjctaW85bG5Rdm9iOFVTVkVnYmpaaTNZZmtjag?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-04T15:08:39+00:00",
+   "tag": null
+  },
+  {
    "id": "efe350147bfaf96b",
    "k": "trading",
    "titel": "Siemens Energy Aktie News: Siemens Energy am Nachmittag auf rotem Terrain - Finanzen.net",
@@ -2316,6 +2460,22 @@
    "tag": null
   },
   {
+   "id": "91a222468e1ee9fe",
+   "k": "trading",
+   "titel": "S&P 500 futures trim losses after November jobs data - WTVB",
+   "t": "S&P-500-Futures verringern ihre Verluste nach den Daten zum US-Arbeitsmarkt für November.",
+   "e": "",
+   "tk": "SPX",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOHFRcjVYelhNTzRCRHpCcE9vNlpETzFnRm82SXQyUGx3Zi1BR0hzY0E5bS1DMjhXZlNKb2tLbE1yblZuLWR1ODhrRFoyOWxGTFRoUGNyc28xWjF0S2dBZjJGZ2hYMVJGeWlpMXdGODBqck5JS0JBZm54XzBPVmhud2NMNElfb1lJRUE?oc=5",
+   "quelle": "WTVB",
+   "zeit": "2026-12-04T13:59:44+00:00",
+   "tag": null
+  },
+  {
    "id": "11ada4761656106d",
    "k": "trading",
    "titel": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
@@ -2857,7 +3017,8 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaE51RDY5bXRUY3FhX3hFWGl4cWRLWWxXdzFvMTdqSG0yVG9ycklUbmdpY1p3c0xLbDdpZGZES1VnT2owWWRXNUxYcmVUTzRKdlZKeGo0aUZEUVBNcXlidndNYlJ1V0pmdnlTUmlXRjVSYVZpYzhIQkEwUE9BN292VTdhVQ?oc=5",
    "quelle": "tixio - Nachrichten",
    "zeit": "2026-12-04T13:21:24+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "9e8bd37849be77e6",
@@ -6390,166 +6551,6 @@
    "quelle": "aktien.news",
    "zeit": "2026-12-04T08:08:11+00:00",
    "tag": null
-  },
-  {
-   "id": "496cd8974e16f71c",
-   "k": "nrw",
-   "titel": "News, Nordrhein-Westfalen, Regional: Industrieproduktion in Nordrhein-Westfalen im Oktober um 0,5 Prozent gestiegen - tixio - Nachrichten",
-   "t": "Die Industrieproduktion in Nordrhein-Westfalen ist im Oktober um 0,5 Prozent gestiegen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNWRLRGpycjVXSVBVekZuMEU2TU9hbThJV0NiNjlGNmRrc3VWOXFuenVLMVdPY1NRSGpIQ0FlSUhoWWtmM0FXU0hDeWllQkptREdJbGZCVUkwemE2SGkwR2hvWVkzeWhkVmxtYnNzOFNvdU9qaUZNSTl6WjJyTkZYYXlpbThEdmVoSy1hV0ZiRWl2LUpxUlIzRGpFeXdwUU5nVk1tdUVIdEl2cUxkcGlsOA?oc=5",
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-12-04T08:06:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "4b4597d358d776c5",
-   "k": "trading",
-   "titel": "E-mini S&P 500 futures hold steady as jobless claims hit 181,000. - CME Group",
-   "t": "Die E-Mini-S&P-500-Futures zeigen sich stabil, nachdem die Zahl der Erstanträge auf Arbeitslosenhilfe in den USA auf 181.000 gestiegen ist.",
-   "e": "",
-   "tk": "ES",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2xmQkw5V2o0bHpjY1FERW8xLTFIWFA5SHIyM0NCZmo0N0p0anVaUnRTYnYzQ3lFM2xwZ1E4VGVjbU1UODZsMU1QbnlpaWl0OE9KZFRCYzZGVThPTkZob0ppalhxS1hhQzd5NGsyZU9xZ21WRnhBaWwzeWphaU9nLXFmcmFabDItN3Y3RzBMZjQybWZNVkc0bmwyQWF3S3NETDBKTEFQb2NkS3pTZzlCTHRB?oc=5",
-   "quelle": "CME Group",
-   "zeit": "2026-12-04T08:04:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "f4c100162ce03976",
-   "k": "deutschland",
-   "titel": "Grünen-Parteitag: Auf dem Parteitag der Grünen droht Chaos",
-   "t": "Die Grünen wollen auf ihrem Parteitag über Demokratie und Wirtschaft diskutieren. Nach einer erfolgreichen Klage gegen die neue Satzung geraten die Pläne ins Wanken.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/inland/dem-parteitag-der-gruenen-droht-chaos-accg-201741165.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-04T08:02:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "63e6bbc871b1c208",
-   "k": "usa",
-   "titel": "California AG Bonta says death penalty violates state constitution, refuses to defend it in court",
-   "t": "Kaliforniens Justizminister Bonta erklärt, die Todesstrafe verstoße gegen die Landesverfassung, und will sie nicht vor Gericht verteidigen. Gouverneur Newsom hatte zuvor 548 Todesurteile in lebenslange Haft umgewandelt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/california-ag-bonta-death-penalty-violates-state-constitution-refuses-defend-court",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-04T08:00:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "38f75ebf1ed98b05",
-   "k": "nrw",
-   "titel": "Iserlohn: Aktionstag für den guten Zweck auf dem Weihnachtsmarkt - Ikz-online",
-   "t": "Auf dem Iserlohner Weihnachtsmarkt findet ein Aktionstag für den guten Zweck statt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM1prOTMyVGVLcVlLUGhMeUlKdzhIRHlvSlNmZllkek5VTFNldUo1Q3B5Wktta2ZnMkRIZ2VrRC0yNzRQdllERlJndXRuUTNKR2syWUJ0ZjdTeVExYUlWbE10RDdXNmY3QWRXTWhFTFlQYzZfSndLbUhKUFRyOFQ5dTB3bHhwU0Y4RnU5UEliVmtFeC1FbXEwSThoS1hIWnBlWUZUMTBlOFJtMG9uSDB1SDhXeEpoZHdBR0lMeHVDZ3M2ZDJQMU4wMA?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-04T08:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "1dd11b45834ed392",
-   "k": "finanzen",
-   "titel": "Der Fed-Vorsitzende gibt eine positive Einschätzung des US-Wirtschaftswachstums ab. - Vietnam.vn",
-   "t": "Der Fed-Vorsitzende schätzt das US-Wirtschaftswachstum positiv ein.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbjlXeWo4cjdNRUZKTGthZVlxVW4zcFJ6VGR6bDVmM0IyMmxQZ19YX2xNUlFCdEJwRUl6a2Q1bl9FTjZXUGRETmpmNWpjNHczWmVlSExTMmt0YmlqVzU3aUdGY3NyWkJId0RvaVJ4aENyOHBsd0VscVpTZnNtRWNIUUtGYkdDVTJhbkE?oc=5",
-   "quelle": "Vietnam.vn",
-   "zeit": "2026-12-04T07:59:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "eb326ad785aa2c3e",
-   "k": "trading",
-   "titel": "Nasdaq futures sink 2.5% as OpenAI revenue concerns weigh on AI trade - TradingView",
-   "t": "Nasdaq-Futures verlieren laut Meldung rund 2,5 Prozent. Als Grund werden Zweifel an den Umsatzerwartungen von OpenAI genannt, die den KI-Handel belasten.",
-   "e": "",
-   "tk": "NQ",
-   "p": false,
-   "s": 7,
-   "x": "Als Auslöser nennt die Meldung Zweifel an den Umsatzzielen von OpenAI, die den KI-Handel insgesamt belasten. Kurzfristig spricht die Schwäche für eine Fortsetzung des Drucks, solange die Umsatzfragen offen sind; dagegen sprechen Gegenbewegungen nach starken Verlusten, die häufig auftreten. Als nächste Daten gelten der US-Arbeitsmarktbericht und die Fed-Entscheidung im Dezember, Kursmarken nennt die Meldung nicht. Die genaue Ursache der Verkäufe bleibt unsicher, und bei Hebelprodukten sind schnelle Ausschläge möglich.",
-   "r": "baerisch",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbm5PNksyc2dNTjFUWWUzajRRTG1CZEtKd1FYa3ZnUDFtWW1ybkZLRXFPc2dyamg0aUpNUTlxODhtREEyU1k2Q2pLMGZuSG1uWHBEeEZxQmFqZ2hrMllrOXJhbDNXWDFYRzFuWTFtSmxMYjQ3dnN5TFVtV3dHSzlqLW9COGdMblYtRWhWRzlXeFVGcG5ndnRmT3NBdEZXRE5PeHBoUTV0WXVZaHhXSWtnUHJzaklrYllHVDdYdHhVbHpvOTllejN3ekJRMA?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-04T07:59:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "804774ab4561958f",
-   "k": "deutschland",
-   "titel": "„Nicht meine Sprache“ – Olaf Lies kritisiert SPD-Papier mit 111 Thesen",
-   "t": "SPD-Politiker Olaf Lies distanziert sich bei „Markus Lanz“ von den 111 Thesen des SPD-Papiers zur programmatischen Neuaufstellung. Aus den eigenen Reihen kommt Skepsis.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b12686c5dd56e60f2c8c7d8/markus-lanz-nicht-meine-sprache-spd-ministerpraesident-kritisiert-papier-mit-111-thesen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-04T07:57:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "3c579d115b6b132a",
-   "k": "trading",
-   "titel": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-   "t": "Metaplanet streicht sein Ziel von 100.000 Bitcoin und die Frist 2027. Laut Meldung könnte das Unternehmen rund 15 Prozent seiner Bestände verkaufen und Erlöse für Aktienrückkäufe nutzen; am Ziel von 210.000 Bitcoin hält es fest.",
-   "e": "Der mögliche Verkauf von rund 15 Prozent der Bitcoin-Bestände und die Option auf Aktienrückkäufe sind für Anleger mit Bitcoin-Bezug relevant, weil sie Angebot am Markt und Bilanzentwicklung berühren.",
-   "tk": "3350, BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-04T07:52:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "5ad4a47f6478ed75",
-   "k": "trading",
-   "titel": "Deutsche Telekom-Aktie: GD 50 nach unten gekreuzt im Deutsche Telekom-Chart - Finanzen.net",
-   "t": "Laut Chartanalyse hat die Deutsche Telekom-Aktie den gleitenden 50-Tage-Durchschnitt nach unten durchbrochen.",
-   "e": "",
-   "tk": "DTE",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZlBUVExEVHY4N3UtYVd5RUY3MmQ5c1pjbTV6YWVRVUx1NWRKNVZfb1ZhSFl1RE5sc0t6U3BTWllVVzkyWVdyOFRUbnN3aEZBTVNUd1hOTFRLUlF6ZTdxb25sWkJSTlNRV2hreUh0Y1ZaMTNkYWw0RFNHOHJleGlrSFdEaTZpSWFOcXdhSzM3c2pwZW1PMmVrSmsyM1k?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-04T07:41:47+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6704,7 +6705,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 22
+    "n": 18
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6719,7 +6720,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 23
+    "n": 25
    },
    {
     "name": "Google News NRW",
@@ -6734,7 +6735,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 26
+    "n": 17
    },
    {
     "name": "Google News Fed",
