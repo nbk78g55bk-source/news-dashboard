@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04T00:16:22.328591+00:00",
+ "aktualisiert": "2026-12-04T00:31:20.416821+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "52.619 $",
-   "delta": -10.820509823346312
+   "wert": "53.244 $",
+   "delta": -9.99598498817617
   },
   {
    "name": "Ethereum",
-   "wert": "1.609 $",
-   "delta": -2.419911724187222
+   "wert": "1.621 $",
+   "delta": -2.029238821399704
   },
   {
    "name": "Gold",
-   "wert": "3.760 $",
-   "delta": 2.190515015627126
+   "wert": "3.764 $",
+   "delta": 2.3019431988041905
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "52.619 $",
-   "delta": -10.820509823346312
+   "wert": "53.244 $",
+   "delta": -9.99598498817617
   },
   {
    "name": "Ethereum",
-   "wert": "1.609 $",
-   "delta": -2.419911724187222
+   "wert": "1.621 $",
+   "delta": -2.029238821399704
   },
   {
    "name": "Solana",
    "wert": "69 $",
-   "delta": -2.2379363170027413
+   "delta": -2.062218840620126
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,43 $",
-   "delta": -2.9428646127553693
+   "wert": "84,39 $",
+   "delta": -2.9888469107002935
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "085fe542be9cd090",
+   "k": "deutschland",
+   "titel": "„So ist diese Linke ein Sicherheitsproblem“, sagt Grünen-Politiker Nouripour",
+   "t": "Grünen-Bundestagsvize Nouripour nennt die Linke ein Sicherheitsproblem. Er fordert, Gesetze, die nicht funktionieren, auslaufen zu lassen, und von der Berliner Linken klare Worte gegen Terrorunterstützer.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b1202f7d08af517bfabca29/berlin-so-ist-diese-linke-ein-sicherheitsproblem-sagt-gruenen-politiker-nouripour.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-04T00:22:57+00:00",
+   "tag": null
+  },
   {
    "id": "a320bcda3ad40c59",
    "k": "usa",
@@ -6530,22 +6551,6 @@
    "quelle": "FAZ",
    "zeit": "2026-12-03T11:31:35+00:00",
    "tag": null
-  },
-  {
-   "id": "f71e0db979d8efae",
-   "k": "deutschland",
-   "titel": "\"Gen-Z-Mafia\": Wie junge türkische Gangster Deutschland mit Gewalt überziehen - WEB.DE",
-   "t": "Junge türkischstämmige Gruppen, sogenannte \"Gen-Z-Mafia\", sollen in Deutschland zunehmend mit Gewalt auffallen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXlKWmVBVUhtQVVjRmNhdjdqSmxoQjV4TWpTd0ZhOTFTbnJQUHBtWjdlai1XYWpMZUpuUUUyV1VpOHJnMVNFQ25tVGM5cGdlTE9fY203ZTNKX3l3Z3llTW1KRmxMeklUTlAxQk96X3hPZWloWDhwYm9XY2pMbjNwRjloOExmY3FSZEs2SFRPODk4Z2JONFFZTlVUOHVHcVVtUC16WDNhUEJ0QUJGb3dUWXhqS3pZVGM?oc=5",
-   "quelle": "WEB.DE",
-   "zeit": "2026-12-03T11:31:31+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6700,7 +6705,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 32
+    "n": 15
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6710,12 +6715,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 35
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 31
+    "n": 30
    },
    {
     "name": "Google News NRW",
@@ -6730,17 +6735,15 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 37
+    "n": 19
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 40
+    "n": 33
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
