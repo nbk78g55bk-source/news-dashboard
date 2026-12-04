@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-04T13:31:25.520479+00:00",
+ "aktualisiert": "2026-12-04T13:46:21.918855+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,51 €",
-   "delta": -0.34741828016147114
+   "wert": "130,45 €",
+   "delta": -0.3932320484795304
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,94 €",
-   "delta": -2.142574393285279
+   "wert": "45,06 €",
+   "delta": -1.8899941482944271
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "51.939 $",
-   "delta": 0.2462673248319073
+   "wert": "52.460 $",
+   "delta": 0.9753795398433376
   },
   {
    "name": "Ethereum",
-   "wert": "1.577 $",
-   "delta": 3.3424887783927124
+   "wert": "1.590 $",
+   "delta": 3.167237111672024
   },
   {
    "name": "Gold",
-   "wert": "3.657 $",
-   "delta": -3.0151927998163464
+   "wert": "3.723 $",
+   "delta": -1.2649474549590423
   },
   {
    "name": "EZB Zins",
@@ -65,38 +65,38 @@
   },
   {
    "name": "DAX",
-   "wert": "25.907",
-   "delta": 0.36714635461072564
+   "wert": "25.948",
+   "delta": 0.5246658391905967
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,05",
-   "delta": 8.613223154841588
+   "wert": "19,92",
+   "delta": 7.908997767802717
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,08 %",
+   "wert": "5,03 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "51.939 $",
-   "delta": 0.2462673248319073
+   "wert": "52.460 $",
+   "delta": 0.9753795398433376
   },
   {
    "name": "Ethereum",
-   "wert": "1.577 $",
-   "delta": 3.3424887783927124
+   "wert": "1.590 $",
+   "delta": 3.167237111672024
   },
   {
    "name": "Solana",
-   "wert": "66 $",
-   "delta": 3.014180562013564
+   "wert": "67 $",
+   "delta": 3.445712107067165
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,31 $",
-   "delta": -2.4300623465145055
+   "wert": "82,28 $",
+   "delta": -2.4656242239243564
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,118 @@
  },
  "items": [
   {
+   "id": "b1dbc236e7ba830f",
+   "k": "finanzen",
+   "titel": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+   "t": "Im November sank die Zahl der Stellen außerhalb der Landwirtschaft um 6.000, die Arbeitslosenquote fiel auf 4,0 Prozent. Erwartet worden war ein Plus von 86.000 Stellen.",
+   "e": "Der schwächere Arbeitsmarkt ist ein zentrales Signal für die Zinspolitik der US-Notenbank Fed.",
+   "tk": "",
+   "p": false,
+   "s": 8,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-04T13:45:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "92acf9a9df5a9703",
+   "k": "usa",
+   "titel": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+   "t": "Trump sagt, er habe in der Aussage von Nvidia-Chef Huang nichts Strafbares gesehen, und will, dass der Kongress die Anhörungen beendet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-04T13:44:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "54cecd4cd1e2aa62",
+   "k": "finanzen",
+   "titel": "Händler reduzieren nach Arbeitsmarktdaten Wetten auf Fed-Zinserhöhungen im Jahr 2027 - MarketScreener Deutschland",
+   "t": "Nach den Arbeitsmarktdaten reduzieren Händler ihre Wetten auf Zinserhöhungen der US-Notenbank Fed im Jahr 2027.",
+   "e": "Die Markterwartungen für die Fed-Zinspolitik verschieben sich nach den schwächeren US-Arbeitsmarktdaten.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc3lRM0MwRDAzdnBXTUhiRUg0UjhIaHBEUGRXejdmRWNlZjlTM1Q2SXVkNmRLUHQ1Z2pKUG9waDVUQlRrTmlYa05KRm9vVkRTZEc2SXNhdHNwb2JWYy1yV21FOERWYWdZN2xvN2VNME1qYkFva3p3dVhRdjlsdHdab2xBTTc3TjZXUVFIMmw4cktxeU1WUXV1aE53YkVQcWMwc3N4bEhaLWxmdkVPajhwUDJQTFFmWjl1MVczd2JjT3ViVko4a25ZVG9fWjVBb0NCTVBQN09VR1VmNWtUNXVYWHZEVGlfYmM?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-12-04T13:40:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "824c17669a42d488",
+   "k": "usa",
+   "titel": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+   "t": "Senator Kevin Cramer wirft Nvidia-Chef Jensen Huang vor, er sei gegenüber China zu nachsichtig und habe die Risiken des Geschäfts dort heruntergespielt. Der Kongress prüft derzeit die US-Exportkontrollen für Chips.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+   "quelle": "CNBC Politik",
+   "zeit": "2026-12-04T13:39:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "9c147a27f52fdc68",
+   "k": "deutschland",
+   "titel": "Möglicher AfD-Finanzimnister Kurth – „Eng vernetzt mit Rechtsextremisten“",
+   "t": "Der ehemalige Berliner Finanzsenator Peter Kurth soll in einer möglichen AfD-Regierung in Sachsen-Anhalt Finanzminister werden. Laut Welt ist er eng mit Rechtsextremisten vernetzt und hat Immobilienprojekte der Identitären Bewegung finanziert.",
+   "e": "Die Personalie betrifft eine mögliche Regierungsbeteiligung der AfD in einem ostdeutschen Bundesland.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b12b6d2d08af517bfabd9ca/sachsen-anhalt-moeglicher-afd-finanzimnister-kurth-eng-vernetzt-mit-rechtsextremisten.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-04T13:36:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "8c184c8d9d715d4c",
+   "k": "deutschland",
+   "titel": "Sicherheit im Bundestag: Bundestag verschärft Kontrollen an seinen Eingängen",
+   "t": "Der Bundestag verschärft die Kontrollen an seinen Eingängen. Bisher kamen Mitarbeiter von Abgeordneten, Fraktionen und Verwaltung ohne Kontrolle ins Gebäude.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sicherheit-im-bundestag-bundestag-verschaerft-kontrollen-an-seinen-eingaengen/100275153.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T13:32:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "85476ee4198708b1",
+   "k": "usa",
+   "titel": "John Bolton carries White House-tagged bag to court for sentencing in classified documents case",
+   "t": "Der frühere Trump-Berater John Bolton wird wegen der Weitergabe geheimer Notizen aus einem Memoir verurteilt. Ihm drohen bis zu fünf Jahre Haft.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/04/us-news/john-bolton-carries-white-house-tagged-bag-to-court-for-sentencing-in-classified-documents-case/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-04T13:32:06+00:00",
+   "tag": null
+  },
+  {
    "id": "152b601feda67a7f",
    "k": "deutschland",
    "titel": "Jetzt eskaliert der FDP-Streit über die „Brandmauer“ zur AfD",
@@ -153,6 +265,38 @@
    "tag": null
   },
   {
+   "id": "6a2a4ee096901657",
+   "k": "trading",
+   "titel": "American Tower Corporation Announces Board Leadership Transition and Declares Quarterly Distribution - Nasdaq",
+   "t": "American Tower kündigt einen Wechsel im Vorsitz des Verwaltungsrats an und beschließt eine Quartalsausschüttung.",
+   "e": "",
+   "tk": "AMT",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb01ES1E2Rzg3enlEZFpUcHZJeDdvT2lLZ1ZGemgxQU44ODJzakluSmJqQ0c3blVzYVltNHF4VEZOYVdjVWJtQzNuRzBEZ29SZ2EtUHVsTkdPaVpNZWRQYWdxazh0UEJKRXQ4YU5KckZPb256QU5rSXc5bzRPLXFpakxqdEpkeGJ0Y3E4TkVITWljVDFOUjBIV0t2OTNRQnRJbjdjdUg1eHBQVDkxQkVNRncxMlB6UlBKS0lB?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-04T13:28:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "ed36b1d7be0b47a7",
+   "k": "trading",
+   "titel": "Ether Kurs: BlackRock rechnet Ethereum mit dem 1.328-Fachen des Netzwerkumsatzes vor – was sagt der Vergleich mit Solana, XRP und Hyperliquid? - AktienCheck.de",
+   "t": "BlackRock vergleicht den Ethereum-Marktwert mit dem Netzwerkumsatz und setzt ihn ins Verhältnis zu Solana, XRP und Hyperliquid.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRm5QVmp4bG83M0tqZExEMjAtVkRHSUxVcFNKMWx5dmNzMUhtcmJpdjhrSkFkUlJLZnBFcDBfcElrUjdWa0ZqZXRDem9zMEZQUDJtSTRpOWFET1F1Rm1UNmdrcHk1eVpHa0lfdVJrUFh1NXJURlRwNEl5cEZmelljVHhhbVhmUGphSEpxcVRTYmtkbmlxWVJlc3JsQjhULXd2NUtMRjBxRTVkUjZqUFE?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-04T13:26:52+00:00",
+   "tag": null
+  },
+  {
    "id": "85c43bc3c0c9079d",
    "k": "trading",
    "titel": "Metaplanet Aktie: Bitcoin-Verkauf erlaubt, Kaufziele gestrichen – das Ende der Bitcoin-Wette? - AktienCheck.de",
@@ -166,6 +310,38 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGZKemdBOEVTMkUxTGthT2VtNk5nS2ZyWWtBUFM0b2k1Z255ZmVWTERZMzkzWkVvN2F3SW8yQThsS2oyN1JydkxJN25WRC1hVzFMZjBYaXFKb3lQMl91eldDLVBGS1Axc1ZDazFyV1NHN1hYNU1WN01jM1UwS1F4YXFMdXJQclh2elg5eUt3M09FU1E4RF9qTHd0RG9HMEw0VmMzZ3pjRkE?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-04T13:26:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "dd49b79b2c605587",
+   "k": "finanzen",
+   "titel": "Anleihen-Woche bis 11. Dezember: Fed am Mittwoch, US-Inflation am Donnerstag, Bund bei 3,25 Prozent – welche Termine entscheiden über die Renditen? - AktienCheck.de",
+   "t": "Vorschau auf die Woche: Die Fed entscheidet am Mittwoch, die US-Inflation wird am Donnerstag veröffentlicht, die Bundesanleihe rentiert bei 3,25 Prozent.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORVZjSzJiYmlfRmZwd0hkZlNadi1rSUJPUU9jbVItYm1GVzlIT0RwWmsxU0pHY3BOaWU4MGNpa1hLOHRpZzBwWVpkQzNMcDdrTndUV1c4X0ZBTk00bk5HbGRHbnd5OTl2T3h1Ny1vNDczNEs5dTlNZUZsbWkyRDhVckI2RmdJYkNiMnRLc25tM3g0SURjNlE0eUpWOG9mTzQ5SFQ2N0pCczIxT0taYmc?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-04T13:26:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "56ba1099cbde264c",
+   "k": "trading",
+   "titel": "Ethereum Kurs bei 1.468,33 Euro – 1,61 % gefallen - tixio - Nachrichten",
+   "t": "Ethereum notiert bei 1.468,33 Euro und hat damit 1,61 Prozent nachgegeben.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaE51RDY5bXRUY3FhX3hFWGl4cWRLWWxXdzFvMTdqSG0yVG9ycklUbmdpY1p3c0xLbDdpZGZES1VnT2owWWRXNUxYcmVUTzRKdlZKeGo0aUZEUVBNcXlidndNYlJ1V0pmdnlTUmlXRjVSYVZpYzhIQkEwUE9BN292VTdhVQ?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2026-12-04T13:21:24+00:00",
    "tag": null
   },
   {
@@ -885,6 +1061,22 @@
    "r": "",
    "link": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
    "quelle": "MarketWatch",
+   "zeit": "2026-12-04T12:28:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "290e0b863dfb9c4d",
+   "k": "trading",
+   "titel": "DEFSEC Technologies Regains Compliance with Nasdaq Minimum Bid Price Requirement - Nasdaq",
+   "t": "DEFSEC Technologies erfüllt wieder die Mindestkursanforderung der Nasdaq für die Aktie.",
+   "e": "",
+   "tk": "DEFSEC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXJHbHdwY1RSdnpNbUxIQ1JjbTNJUnNSaklUbjB3QWxVVGNaWXU0ZENkZ2x2UnZLcURRUGlPVW1DTXhfUDlnQWlRdnF6bWZ1OXR5dm1tblVlc1Nfd3RHQUZna21XN0ZMRFhFT3F5b2R2ZjRqcDU1Ulc3NnVZZERaRW1Pd09GLVFRUTVDWk0xMHFRenFwejNZZWFKdGN6djNkaG9HbDdvYVd1aHc?oc=5",
+   "quelle": "Nasdaq",
    "zeit": "2026-12-04T12:28:00+00:00",
    "tag": null
   },
@@ -6358,201 +6550,6 @@
    "quelle": "Fox News Politik",
    "zeit": "2026-12-04T01:42:02+00:00",
    "tag": null
-  },
-  {
-   "id": "caa5ac2d175cad98",
-   "k": "finanzen",
-   "titel": "Wall-Street-Futures uneinheitlich: Fed-Zinserhöhung im Blick - Around Prague",
-   "t": "Die US-Börsenfutures tendieren uneinheitlich, der Markt richtet sich auf eine mögliche Zinserhöhung der Fed aus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGc5U3hRVEJRR0g2LWlLMjFFQ1M2R19Oc2l2ZTZEWk5OdUNqWHhkblB3dElCa1F4UktQNzNGbTFqM0pSdUd4M0Fwa2s5QjZ4NjJsUkFla0pwS1lYOWVFWGcwRmloUTJ4SWx4cEF3WGhuS1h1cTNXVXJqOEFCRUR2QTRldEdPT3BsT2s2Rjk3ZHRTcFUxT1ZuN0NYbndLalY3eWpSZXEwLVhYNEFURWp0RXB3?oc=5",
-   "quelle": "Around Prague",
-   "zeit": "2026-12-04T01:23:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "f594d413e28423d8",
-   "k": "deutschland",
-   "titel": "„Dass wir technisch komplett abgehängt sind, macht mir allergrößte Sorgen“, warnt Lauterbach",
-   "t": "Lauterbach warnt, Deutschland liege bei Technik zurück und müsse mehr in KI investieren. Er verweist auf russische Angriffe und uneinheitliche Länderpolitik bei der Polizeiausrüstung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/article6b1209ead08af517bfabca46/maybrit-illner-dass-wir-technisch-komplett-abgehaengt-sind-macht-mir-allergroesste-sorgen-warnt-lauterbach.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-04T01:18:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "eb0d828e49cf2232",
-   "k": "trading",
-   "titel": "Anthropic will join the Nasdaq-100 on Dec. 21",
-   "t": "Anthropic wird am 21. Dezember in den Nasdaq-100 aufgenommen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-04T01:18:19+00:00",
-   "tag": null,
-   "auch": [
-    "Finanzen.net"
-   ]
-  },
-  {
-   "id": "66d87fcaba2d9d52",
-   "k": "usa",
-   "titel": "DOJ accuses Obama-appointed judge in Omar probe of deviating from rulings made in case against Trump",
-   "t": "Das US-Justizministerium wirft Richter James Boasberg vor, im Verfahren gegen Ilhan Omar einen anderen Maßstab anzulegen als im Verfahren gegen Jack Smith im Fall Trump.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/doj-accuses-obama-appointed-judge-treating-ilhan-omar-case-differently-than-high-profile-case-against-trump",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-04T01:14:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "2111004a5a84e756",
-   "k": "trading",
-   "titel": "Anthropic-Aktie erreicht Rekordhoch, während der Bitcoin-Kurs auf den niedrigsten Stand seit 2024 fällt - CoinMarketCap",
-   "t": "Die Anthropic-Aktie hat ein Rekordhoch erreicht, während der Bitcoin-Kurs auf den niedrigsten Stand seit 2024 gefallen ist.",
-   "e": "Die Bitcoin-Schwäche und die Anthropic-Rally laufen parallel ab; ob es einen direkten Zusammenhang gibt, geht aus der Meldung nicht hervor.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ0ZwdEtiWndsbm9IaGFzam8wV1ctRUE1dV9hS05xU095OU95Y1k2VEF1Tk03dm4xdm9EQ1VfMHhtQ29HNFk5R3RIT25hMWFQMHQ1YmZJQ2x4ODFhOXJBYURPMTBfVVgyNDBGU0ZXYWZjYWVlSmFqaUF2V1dTckJ6TUlfWUk?oc=5",
-   "quelle": "CoinMarketCap",
-   "zeit": "2026-12-04T01:02:44+00:00",
-   "tag": null
-  },
-  {
-   "id": "4b23fadb1f10d3b0",
-   "k": "finanzen",
-   "titel": "Will tonight's November non-farm payrolls data rewrite the Federal Reserve's rate-hike script? Non-farm employment is expected to decline to 86,000, while the unemployment rate is projected to remain steady at 4.1%. - 富途牛牛",
-   "t": "Vor den US-Arbeitsmarktdaten für November wird ein Zuwachs von 86.000 Stellen erwartet, die Arbeitslosenquote dürfte bei 4,1 Prozent stabil bleiben.",
-   "e": "Die Daten gelten als wichtige Messlatte für die Zinserwartungen der Fed, da sie Auskunft über die Stärke des Arbeitsmarkts geben.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVHZFLWljZ1RUVU1KTW1VVDlnaUJObTR0VWlqU3RWVzhwNUkwd25UNDNWVDBlVFpsTVdZbmQ2QUttRks5WVY0MFAxRkF0Zzd3U3B3LWhqYUxTMEFnM0QwZHdxRXIxaUJuWDRRaVdPbWFrY1RLbURHQmRyQ1dmMWFVVGtPRzlUV2FyWTN3VUZVZ1RPdkFvWElpRXF5N3hCQWU5c2FZ?oc=5",
-   "quelle": "富途牛牛",
-   "zeit": "2026-12-04T01:02:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "57ff3f5412121bc3",
-   "k": "welt",
-   "titel": "SEXUALSTRAFTÄTER: Russell Brand legt Berufung gegen Urteil und Haftstrafe ein",
-   "t": "Der frühere britische Comedian Russell Brand legt Berufung gegen seine Verurteilung wegen Vergewaltigung und sexueller Nötigung sowie gegen die Haftstrafe von mehr als zehn Jahren ein. Er bestreitet die Vorwürfe.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/russell-brand-legt-berufung-gegen-urteil-und-haftstrafe-ein-accg-201743213.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-04T00:57:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "c721f5e248397a0e",
-   "k": "trading",
-   "titel": "Lockheed Martin Aktie News: Lockheed Martin am Nachmittag gefragt - Finanzen.net",
-   "t": "Die Lockheed-Martin-Aktie war am Nachmittag gefragt. Die Meldung nennt keinen konkreten Auslöser.",
-   "e": "",
-   "tk": "LMT",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMURtTGo5SU9LSGo4bWxpblg2M3IyNWdQeDVYYTFMbDhhU1MyT3BGdXh0VW1FVjZDTjUwaVZoTU5RcnNpOFR1Rkg4QldWeUpubXhLZS1ySmJDeXNWU1EwZWREQ1hpNU1oUVhZRVdYX2lpMXB1MzZPUEN0ZGkzR085eVpMMmtvNG9HSndVTk5XNjFoVDRWOWwtY0lwb2w?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-04T00:56:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "ab5d7e0c9188b05e",
-   "k": "trading",
-   "titel": "Lockheed Martin Aktie News: Lockheed Martin am Abend fester - Finanzen.net",
-   "t": "Die Lockheed-Martin-Aktie notiert am Abend etwas fester.",
-   "e": "",
-   "tk": "LMT",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdUN0NXZVQ1BOLVRPOVZaVTg1ZFZOY2Izcnd3RkJPa2lodlFEVHBwamFXOGVNRGN1UWhpWHZGYUc1d0ZqTWdtS0FFZHBLWkRmTkFBMW9GSVlJSHlRaDFUMWt1TDJuUlI2VU4zQ3VQZXROR21tUDhVYkZlTW9wa2VHOHg5eWtMNy1yVVVOUDZSczVVdEZFeWNMcGJ3ZFo?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-04T00:56:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "4cc3d259eb13c66c",
-   "k": "welt",
-   "titel": "Brexit-Folge: EU-Kommission will britische Zölle auf E-Autos abwenden",
-   "t": "Ab Januar droht in Großbritannien ein Strafzoll von zehn Prozent auf Elektroautos aus der EU. Brüssel sucht nach Wegen, das zu verhindern. Großbritannien ist für europäische E-Autos der größte Exportmarkt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/brexit-folge-eu-kommission-will-britische-zoelle-auf-e-autos-abwenden/100274945.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T00:55:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "9c0c03045939fb24",
-   "k": "trading",
-   "titel": "Netskope jumps 31% to a record close, about 17 points more than its security peers - Quantisnow",
-   "t": "Die Netskope-Aktie ist um 31 Prozent auf ein Rekordhoch gestiegen und hat damit den Sektor der Cybersecurity-Wettbewerber um rund 17 Punkte übertroffen.",
-   "e": "",
-   "tk": "NTSK",
-   "p": true,
-   "s": 8,
-   "x": "Der Auslöser wird in der Meldung nicht genannt, der Grund ist also unklar. Der Kurssprung fällt in eine Phase, in der auch andere Cybersecurity-Werte zulegen. Nach einem Anstieg von 31 Prozent auf ein Rekordhoch sind kurzfristige Gewinnmitnahmen wahrscheinlicher als eine direkte Fortsetzung, zumal der Auslöser offen ist. Zu beobachten sind das Handelsvolumen an den Folgetagen und die Entwicklung der Sektorkollegen. Die Unsicherheit ist hoch, und bei Einzelwerten dieser Größenordnung sind schnelle Ausschläge in beide Richtungen möglich.",
-   "r": "neutral",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUko0SDYtYlFKQlg2U2F0LVUxZHdZbE5fN08zQWg5X05PZHdzc3NENEJjcEJ3ZWVvNy1fekdHTGZ1eEdSaUd3SmFaM2VobnZ3R3prM200WDdvUHh4S0xqTGgzZTlhNVlIMjR5WFAzbDNXdVA1WnZLQW41NjJuTDNmWWNoN2VFT2R2X1U5eGlJY2JqVks5dkhxa2NRVUdoT000NHQtLVRtTkhfREo4R3B5ZjZXNHRsN1JQM0hmcA?oc=5",
-   "quelle": "Quantisnow",
-   "zeit": "2026-12-04T00:41:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e35d221bdd27518d",
-   "k": "welt",
-   "titel": "Liveblog Nahost: Regierungsbildung in Israel steht offenbar unmittelbar bevor",
-   "t": "In Israel steht eine Regierungsbildung laut Berichten unmittelbar bevor, nachdem sich Oppositionsführer Eisenkot mit seinem Block geeinigt hat. Huthi-Marschflugkörper wurden über Saudi-Arabien abgefangen, und Trump hat US-Militärhilfen für Syrien genehmigt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-regierungsbildung-in-israel-steht-offenbar-unmittelbar-bevor-faz-200583539.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-04T00:39:44+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6615,7 +6612,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 20
+    "n": 22
    },
    {
     "name": "CNBC Finance",
@@ -6660,7 +6657,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 28
+    "n": 27
    },
    {
     "name": "The Block",
@@ -6676,7 +6673,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "CNBC Investing",
@@ -6707,7 +6704,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 30
+    "n": 15
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6717,12 +6714,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 40
+    "n": 39
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 28
+    "n": 31
    },
    {
     "name": "Google News NRW",
@@ -6737,7 +6734,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 26
+    "n": 16
    },
    {
     "name": "Google News Fed",
