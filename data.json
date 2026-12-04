@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04T18:31:21.455791+00:00",
+ "aktualisiert": "2026-12-04T18:46:05.653969+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.716 $",
-   "delta": -4.026063435106566
+   "wert": "49.656 $",
+   "delta": -4.530632835609611
   },
   {
    "name": "Ethereum",
-   "wert": "1.552 $",
-   "delta": -1.699462328576171
+   "wert": "1.548 $",
+   "delta": -2.013620651237453
   },
   {
    "name": "Gold",
-   "wert": "3.780 $",
-   "delta": 0.2307167488281081
+   "wert": "3.784 $",
+   "delta": 0.3553554324770447
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.308",
-   "delta": -1.3206892366263046
+   "wert": "7.300",
+   "delta": -1.4349212494363717
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.993",
-   "delta": -2.237537404963641
+   "wert": "26.948",
+   "delta": -2.4026129767309223
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,09",
-   "delta": 14.247026251152572
+   "wert": "20,77",
+   "delta": 12.51354837536458
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.716 $",
-   "delta": -4.026063435106566
+   "wert": "49.656 $",
+   "delta": -4.530632835609611
   },
   {
    "name": "Ethereum",
-   "wert": "1.552 $",
-   "delta": -1.699462328576171
+   "wert": "1.548 $",
+   "delta": -2.013620651237453
   },
   {
    "name": "Solana",
    "wert": "63 $",
-   "delta": -5.2691210519102345
+   "delta": -6.495994338158086
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,86 $",
-   "delta": -1.7780945940006343
+   "wert": "83,07 $",
+   "delta": -1.529161452131711
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,118 @@
  },
  "items": [
   {
+   "id": "b21a738dcfbeb618",
+   "k": "welt",
+   "titel": "The Tiny Ultra-Orthodox Party Set to Play Kingmaker in Israel",
+   "t": "Vor der Wahl in Israel könnte die ultraorthodoxe Partei United Torah Judaism das Zünglein an der Waage sein. Herausforderer Eisenkot bräuchte laut Bericht wohl eine Vereinbarung mit ihr, um Netanjahu abzulösen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/world/middle-east/the-tiny-ultra-orthodox-party-set-to-play-kingmaker-in-israel-ea25100e?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-04T18:43:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "ef3b48dd9822aa84",
+   "k": "usa",
+   "titel": "Government shutdown threat could derail holiday travel",
+   "t": "Laut einer Umfrage von Morning Consult würden über die Hälfte der US-Bürger mit Reiseplänen über Feiertage diese bei einem Regierungsstillstand ändern oder absagen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-04T18:37:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "c993375c779a9f3e",
+   "k": "welt",
+   "titel": "Liveblog Ukrainekrieg: London und Paris sprechen nach mutmaßlichem Fake-Telefonat von „neuem Tiefpunkt“",
+   "t": "London und Paris sprechen nach einem mutmaßlichen gefälschten Telefonat von einem „neuen Tiefpunkt“. Der Kreml wird beschuldigt, von Friedensbemühungen abzulenken, und der Westen will Sanktionen gegen die russische Schattenflotte ausweiten.",
+   "e": "Die Eskalation betrifft die europäischen Sanktionen gegen Russland und die Lage in der Ostsee.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-london-und-paris-sprechen-nach-mutmasslichem-fake-telefonat-von-neuem-tiefpunkt-faz-110683325.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-04T18:36:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "f080e9c75843b1b1",
+   "k": "finanzen",
+   "titel": "Why has the stock market’s most famous predictor failed?",
+   "t": "Ein bekannter Indikator zur Marktbewertung hat zuletzt versagt. Der Markt wirkt laut Bericht weniger überbewertet als gedacht, die Lage ist aber nicht durchweg positiv.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-04T18:35:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e4c844bf66f9ae89",
+   "k": "finanzen",
+   "titel": "Ausverkauf oder Chance?: So begehrt sind deutsche Unternehmen für das Ausland",
+   "t": "Ausländische Gesellschaften haben in diesem Jahr weit mehr als 100 Milliarden Euro für Übernahmen in Deutschland ausgegeben. Nur in den USA und im Vereinigten Königreich war das Volumen höher.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/finanzen/fusionen-und-uebernahmen-deutsche-unternehmen-im-abverkauf-201717636.html",
+   "quelle": "FAZ Finanzen",
+   "zeit": "2026-12-04T18:31:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "5782e99aba753485",
+   "k": "deutschland",
+   "titel": "Parteitag: „Ich glaub, es hackt“ – Grünen-Spitze fordert AfD-Verbotsverfahren und kritisiert Koalition",
+   "t": "Die Grünen fordern vor der Ministerpräsidentenwahl in Sachsen-Anhalt ein AfD-Verbotsverfahren und kritisieren die Koalition. Parteichef Banaszak kündigt zugleich Veränderungen innerhalb der Partei an.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/gruene-parteispitze-draengt-auf-afdverbotsverfahren/100274405.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T18:30:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "1694e9ce24a8ee8f",
+   "k": "trading",
+   "titel": "Flüchten Anleger aus Bitcoin ETFs? Diese Zahl spricht dagegen - BTC-ECHO",
+   "t": "Ein Bericht prüft, ob Anleger aus Bitcoin-ETFs abziehen, und verweist auf eine Zahl, die dagegen spricht.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3FfS1J2NFVYTVFSbnFZLWV4dElqcDVlYkpldjMwenhna1NPYl9Tc0pGTVhKaVdZMk13bkhhOGNLbDV1UFR3NGlOXzNVbzI0RzAtYXlwdWJsd1g0U3B1M3FLVWp3MDB4N3BmeW1Yc1M5a0lWSmJZVldYc3A2OVFZM29xXzFtb0xPVi1XRXgtN2ZHZExWVms1OWM5UTY0VVpOdzQ0a1Y0dmc?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-04T18:30:00+00:00",
+   "tag": null
+  },
+  {
    "id": "65632f09bbae423e",
    "k": "usa",
    "titel": "John Bolton sentenced to six months in prison in classified documents case",
@@ -150,6 +262,38 @@
    "link": "https://nypost.com/2026/12/04/us-news/john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/",
    "quelle": "New York Post Politik",
    "zeit": "2026-12-04T18:28:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "88d4d70e1eebe1e0",
+   "k": "deutschland",
+   "titel": "Pflegegrad eins: Die Zumutungen sind nur vertagt worden",
+   "t": "Die Alltagshilfen für Pflegebedürftige mit Pflegegrad eins sind umstritten und teuer. Über Einsparungen wird erst im nächsten Jahr entschieden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/pflegegrad-eins-die-zumutungen-sind-nur-vertagt-worden-201744993.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-04T18:28:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "a94cada70dd459bf",
+   "k": "deutschland",
+   "titel": "Wahl in Magdeburg: Die SPD will demonstrieren, die Union will regieren",
+   "t": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt diskutieren SPD und Union über den Umgang mit dem möglichen Kandidaten Ulrich Siegmund. Die SPD kündigt Proteste an, die Union will regieren.",
+   "e": "Die Wahl könnte das Verhältnis zwischen SPD und Union in der Bundesregierung belasten.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/wie-die-moegliche-wahl-von-ulrich-siegmund-schwarz-rot-spaltet-201742380.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-04T18:27:48+00:00",
    "tag": null
   },
   {
@@ -3939,6 +4083,22 @@
    "tag": null
   },
   {
+   "id": "972a21224db10d73",
+   "k": "trading",
+   "titel": "Premarket movers: AI stocks fall on OpenAI revenue concerns; SentinelOne jumps - Investing.com Nigeria",
+   "t": "Vorbörslich geben KI-Aktien nach Sorgen über die Umsätze von OpenAI nach, während SentinelOne zulegt.",
+   "e": "",
+   "tk": "S",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3VFVTlSM0taQXlfdGtrc0llSXBSTDlmMUlzSXljeDI2M2NReGFWT18tRlRmZU9kV3Q1Mjd5U1RicUxBc1p4aWJhMmRYNlI0UHEyMUpYeWFOT25LN2tiUjJCQ1RVUHJGZFg5eWJCLWs1OTFTRWRMQ25sVnNLTlZSX09qdHVqSW50UmNVTklBUmtNelhDajR3ZEpXd1JvVWRob1FKUVdUOV9hSGhKNDFxOTdlUFVIYm91Vi1neXdicTlnakxabFZBaTB0T04?oc=5",
+   "quelle": "Investing.com Nigeria",
+   "zeit": "2026-12-04T12:38:44+00:00",
+   "tag": null
+  },
+  {
    "id": "355e72a9134b5d32",
    "k": "trading",
    "titel": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
@@ -6394,166 +6554,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-04T08:48:20+00:00",
    "tag": null
-  },
-  {
-   "id": "834297d65b889ab7",
-   "k": "trading",
-   "titel": "NEL ASA Aktie News: NEL ASA zieht am Donnerstagnachmittag deutlich an - finanzen.ch",
-   "t": "Die Aktie der NEL ASA hat am Donnerstagnachmittag deutlich zugelegt.",
-   "e": "",
-   "tk": "NEL",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOanRZWEZQcDU3U1IySzJMbzhwTE8zVmhBcU9waGtwdmxqVGxfQm85bVJ4X0d3V09ZaDh3ZENld3NVUzkzclVSNk1QTW8tOW1tNkNxb09GdkxIdDZLbFdHNnRBNkFHNUZXdTR2Q1Y5bmtwTWc3cURaMkZPOVNlczU3SW1Fd01OSnhIZmRuMEN2S2o?oc=5",
-   "quelle": "finanzen.ch",
-   "zeit": "2026-12-04T08:45:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "9d092e1910a9f80f",
-   "k": "nrw",
-   "titel": "News, Nordrhein-Westfalen, Regional: Polizei sucht Zeugen nach Messerangriff auf zwei Mädchen in Erkrath - tixio - Nachrichten",
-   "t": "Die Polizei sucht in Erkrath Zeugen nach einem Messerangriff auf zwei Mädchen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU1poVXpvWEZVTWdDVTF3alQycHJpVE1yQWI5VU1UbGRtbnRNeHZtMEtHSGU3NFBOZGcwdUQ4czk1VGVTWXRLVzBDMUFyRHA1dmpkS1pqb2NqQzhBQTFDREROLTd4aExCRXNJQ0VKSHBWR2VsNUQ5ejhsdTV2M3d6ZGJISE5Qdi1UZ1Q1Y0VISHhWTEExNUQwVUFCZ1Niak9JNTh6TQ?oc=5",
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-12-04T08:45:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "216a916e8c451508",
-   "k": "trading",
-   "titel": "Bitcoin-Crash nach KI-Warnung der Tech-Riesen: Ist digitales Geld noch sicher? - Hamburger Abendblatt",
-   "t": "Der Bitcoin-Kurs ist nach Warnungen von Tech-Konzernen vor KI-Risiken deutlich gefallen. Die Berichterstattung stellt die Sicherheit digitalen Geldes infrage.",
-   "e": "Der Kursrückgang fällt in eine Phase schwacher Krypto-Stimmung nach dem Verkaufsdruck der Vorwoche.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUjU3NEFiUm9kWmxPX2t4X0hwR0lVWEtCN1I0dGJjRjlwRW1PdnBOUmY2enhmeGMzSGRBMHR6WjlfM3ZxLW5qN05IOWtQVFlGR3ZGVFJYSXFJQVNVb3dEZkZXT1VwaWFCRzFPbW5Fek1xaG9oQ1NHQ1ZmYVNJWEhmV2g3eUl6c1F3SEJnOU02QVFibHdfaUw2bGVtRl9aTGZCOXdwRHFtT25XZw?oc=5",
-   "quelle": "Hamburger Abendblatt",
-   "zeit": "2026-12-04T08:45:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "de5f70985f92fabd",
-   "k": "welt",
-   "titel": "Russische Atomanlage meldet schweren Zwischenfall – fünf Menschen sterben",
-   "t": "Im russischen Atomforschungszentrum in der Region Nischni Nowgorod hat sich bei Routinearbeiten ein schwerer Zwischenfall ereignet. Die Atombehörde meldet fünf Tote.",
-   "e": "Ein Unfall in einer Atomanlage mit Todesopfern hat Bedeutung für Sicherheitsfragen und die Lage rund um den Ukrainekrieg.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/article6b12748d5dd56e60f2c8c8a7/russland-atomanlage-meldet-schweren-zwischenfall-fuenf-menschen-sterben.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-04T08:44:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "47cf1cfdf420a0f1",
-   "k": "trading",
-   "titel": "q.beyond Aktie Prognose: Finanzchefin geht über Nacht - Was der CFO-Abgang mitten im Umbau für Anleger bedeutet - AktienCheck.de",
-   "t": "Die Finanzchefin von q.beyond verlässt das Unternehmen kurzfristig, mitten im Umbau.",
-   "e": "",
-   "tk": "QBY",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd1NJNHlZbkZzQnBHNzZyMFpxa0Fsa3FnaGpaakcwdTdNZ09lMXZMdUZRRmpzZ21ib19zanNIMXh3aWpKOWo0NGQ0RkpkajBNZDc0YWNDUWdLcTFyUGxtS0NUU0tscUhJcHdwbElrYXo3VnQ0ZFBQRzFiUVZOVER0TW53X21zQkVOeXhCZWRNbWVqbzMzRExoN1dUcjN4dnp4b3EwNDViTjR4aS04M1E?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-04T08:43:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "62adebc06c587e51",
-   "k": "usa",
-   "titel": "Trump touts historic '80 Star Letter' backing $1.5T defense budget request",
-   "t": "Trump verweist auf einen Brief von 80 hochrangigen Militärs, die den Kongress auffordern, seinen Verteidigungshaushalt von 1,5 Billionen Dollar vollständig zu finanzieren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/trump-touts-historic-80-star-letter-backing-1-5t-defense-budget-request",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-04T08:41:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "1206593f92def23a",
-   "k": "usa",
-   "titel": "Donald Trump News 2026: Neue Meldungen zum US-Präsidenten im Ticker - News.de",
-   "t": "Donald Trump News 2026: Neue Meldungen zum US-Präsidenten im Ticker News.de",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSnNSalhwSGtlelBEUUdUNUFPRkRYV2xkYTN2TjBpSnZnTFpzbjdIbXhya3VMREIxaVphZTZHUGRwN2M4UTk1LXhKYTR2Zk9nZ3kzQThNYjc3WTkzLXl5cnZDcHU3amx3SHppRFRKa0YxeUpHYW1wZVJVY2x2N2tILVZ0dWlUQ2dFR1RFZjhlRmVtczBzOG1mWHBDRThCNml0UVRVei1DVm9OUm1TMlVTSFdfc2FYYklOUXY5YVNKTHllZnIxcHpxUVE3LWxpdFU2QWtINU92WUR3VzQxbjd2T25LbFgza0h0dWdaQVlMUQ?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-04T08:41:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "5687b576d1525a44",
-   "k": "usa",
-   "titel": "Donald Trump: Nächste Schlappe für Trump – US-Präsident kassiert Niederlage vor Gericht - News.de",
-   "t": "US-Präsident Trump hat vor Gericht eine weitere Niederlage erlitten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeVZGSzh1NDFvMzlrMkxnRjE3V2hyR25NUE9SMWhkeXQxN2F5Uldwb0pzOHo1WHVtYzRQUUdGQV9FaXFKUFBvNVVlRk45cFV0U0U4SzBQd0w3Yjg5a08yU0oyODBmb2ZJM2Y4MzlGcEtVWll3V19nZmFiamV4NzNrZWNLREh4Q3FROVk5V0oxZzRTSVg5eXE4UkpIWFUxNGdxWGx2OGhtSkV4NnhyMlNMal9uUXJxT2NuOThPME50dkl6UU9tR0ZFWjJ2LUhzeXF3RHdUbzNJcjJwZm1ESmhVdg?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-04T08:40:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "9463c9bb4c788219",
-   "k": "nrw",
-   "titel": "Familienunternehmen: „Das Internet hat das Feierabendbier verdrängt“",
-   "t": "Der Neffe der Alleininhaberin von Veltins beschreibt, wie die Brauerei der Bierkrise begegnet, und denkt an Zukäufe.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/fabian-veltins-veltins-war-immer-nah-am-verbraucher/100270540.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T08:37:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "f2db63f97ae32b34",
-   "k": "trading",
-   "titel": "Deutsche Telekom Aktie News: Deutsche Telekom verteuert sich am Vormittag - Finanzen.net",
-   "t": "Die Deutsche-Telekom-Aktie legt am Vormittag zu.",
-   "e": "",
-   "tk": "DTE",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXJLT0dzbmprWjFNN2NDd3B3SHBnT19uQVNTeE9YUnduelhNRVNRQXRPbHNKek1aNlN6N0NVZS1vQzlQTjQ3SklfeTNMUkg4aFU5UUlzZDJHTjhQcTBHOGw2SGUwSHNnMzlMUXlYSGhDQnliemlMMkdrZ3dqXzJaOVRyc2x0OGF4RjNFYzdxdm5BbGJ0ZFpvRGYwbTNTZw?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-04T08:35:20+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6591,7 +6591,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 32
+    "n": 35
    },
    {
     "name": "FAZ Finanzen",
@@ -6631,12 +6631,12 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 16
+    "n": 18
    },
    {
     "name": "Fox News Politik",
@@ -6661,7 +6661,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 28
+    "n": 27
    },
    {
     "name": "The Block",
@@ -6708,7 +6708,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 22
+    "n": 17
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6723,7 +6723,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 23
+    "n": 25
    },
    {
     "name": "Google News NRW",
@@ -6732,14 +6732,13 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 27
+    "n": 16
    },
    {
     "name": "Google News Fed",
