@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-04T10:16:23.369175+00:00",
+ "aktualisiert": "2026-12-04T10:31:32.091901+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,06 €",
-   "delta": -0.6910215425469324
+   "wert": "130,22 €",
+   "delta": -0.5688514936987632
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,71 €",
-   "delta": -2.639025219646618
+   "wert": "44,84 €",
+   "delta": -2.3668482315099215
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "225,25 €",
-   "delta": -0.11086474501108556
+   "wert": "225,70 €",
+   "delta": 0.08869179600885513
   },
   {
    "name": "Bitcoin",
-   "wert": "50.349 $",
-   "delta": -6.30527610605196
+   "wert": "51.583 $",
+   "delta": -3.6013893800598598
   },
   {
    "name": "Ethereum",
-   "wert": "1.546 $",
-   "delta": 0.7597245831560859
+   "wert": "1.581 $",
+   "delta": 3.204266064875923
   },
   {
    "name": "Gold",
-   "wert": "3.660 $",
-   "delta": -2.948895627662651
+   "wert": "3.666 $",
+   "delta": -2.781826753835359
   },
   {
    "name": "EZB Zins",
@@ -65,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.846",
-   "delta": 0.13102209034259182
+   "wert": "25.887",
+   "delta": 0.28675950500345326
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,96",
-   "delta": 13.542800864113701
+   "wert": "20,60",
+   "delta": 11.592638253852217
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.349 $",
-   "delta": -6.30527610605196
+   "wert": "51.583 $",
+   "delta": -3.6013893800598598
   },
   {
    "name": "Ethereum",
-   "wert": "1.546 $",
-   "delta": 0.7597245831560859
+   "wert": "1.581 $",
+   "delta": 3.204266064875923
   },
   {
    "name": "Solana",
-   "wert": "67 $",
-   "delta": 1.6038075784945027
+   "wert": "68 $",
+   "delta": 3.915534603292149
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,81 $",
-   "delta": -1.8373643896837155
+   "wert": "82,73 $",
+   "delta": -1.9321960627766366
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "98161dac7016563a",
+   "k": "deutschland",
+   "titel": "„Mein Nachname ,Weidel‘ ist ein schlesischer Name, mein Vater ist aus Schlesien“",
+   "t": "AfD-Chefin Alice Weidel erzählt seit Jahren von der Flucht ihres Vaters aus Schlesien. Laut Welt-Bericht verlor er dabei im Alter von fünf Jahren seinen Bruder.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b128ed766480c799eaa45e8/afd-chefin-ueber-die-flucht-ihres-vaters-mein-nachname-weidel-ist-ein-schlesischer-name-mein-vater-ist-aus-schlesien.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-04T10:16:15+00:00",
+   "tag": null
+  },
   {
    "id": "bb53ef4ea44ead84",
    "k": "nrw",
@@ -6539,22 +6555,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-03T18:09:42+00:00",
    "tag": null
-  },
-  {
-   "id": "e4e5630cf6f24fcd",
-   "k": "deutschland",
-   "titel": "„Kein Deut besser als die Leute von der AfD“",
-   "t": "SPD-Generalsekretär Tim Klüssendorf sorgt mit seiner Forderung, die Demokratie zurückzuholen, für Widerspruch. Bild-Chefautor Peter Tiede sieht darin eine gefährliche Rhetorik.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b11a7ddda8687562b850452/bild-chefautor-peter-tiede-uebt-kritik-an-aussage-des-spd-generalsekretaers-tim-kluessendorf.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-03T18:08:20+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6592,7 +6592,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 36
+    "n": 35
    },
    {
     "name": "FAZ Finanzen",
@@ -6637,7 +6637,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "Fox News Politik",
@@ -6703,13 +6703,14 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 17
+    "n": 36
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6738,13 +6739,14 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 29
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 37
+    "n": 38
    }
   ],
   "markt": [],
