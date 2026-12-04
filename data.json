@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-04T11:02:25.819055+00:00",
+ "aktualisiert": "2026-12-04T11:16:20.495755+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,38 €",
-   "delta": -0.4428636308240974
+   "wert": "130,37 €",
+   "delta": -0.45813488693010607
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,91 €",
-   "delta": -2.2144291181533715
+   "wert": "44,88 €",
+   "delta": -2.277574179401076
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,28 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "225,80 €",
-   "delta": 0.133037694013316
+   "wert": "225,85 €",
+   "delta": 0.15521064301551313
   },
   {
    "name": "Bitcoin",
-   "wert": "51.165 $",
-   "delta": -3.4098471420586995
+   "wert": "51.219 $",
+   "delta": -3.1790049721616165
   },
   {
    "name": "Ethereum",
    "wert": "1.567 $",
-   "delta": 3.1347976960191697
+   "delta": 3.05135631373769
   },
   {
    "name": "Gold",
-   "wert": "3.668 $",
-   "delta": -2.739396563657004
+   "wert": "3.670 $",
+   "delta": -2.6890107128202057
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.874",
-   "delta": 0.23631917816553383
+   "wert": "25.880",
+   "delta": 0.2599122342671345
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,49",
-   "delta": 10.996755234050081
+   "wert": "20,50",
+   "delta": 11.05092641766845
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "51.165 $",
-   "delta": -3.4098471420586995
+   "wert": "51.219 $",
+   "delta": -3.1790049721616165
   },
   {
    "name": "Ethereum",
    "wert": "1.567 $",
-   "delta": 3.1347976960191697
+   "delta": 3.05135631373769
   },
   {
    "name": "Solana",
    "wert": "67 $",
-   "delta": 4.102873557689972
+   "delta": 4.071413803223069
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,53 $",
-   "delta": -2.1692752455089614
+   "wert": "82,68 $",
+   "delta": -1.9914658584597067
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,103 @@
  },
  "items": [
   {
+   "id": "bc39d6229f699c37",
+   "k": "trading",
+   "titel": "Deutsche Telekom Aktie News: Deutsche Telekom gewinnt am Freitagmittag - Finanzen.net",
+   "t": "Die Aktie der Deutschen Telekom legt am Freitagmittag zu. Konkrete Auslöser nennt die Meldung nicht.",
+   "e": "",
+   "tk": "DTE",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVzdMOUMwSlpuRkMtRHBQYjVIbGN3Ymh5a2w4ZGxjclVXUm1UajNqT3kwQndYZ19BOWY5SHY4bFM4ektRVU9GN05YUU9QLUVpblh1NUx1M1AyajFHWjFaSkZ3bzY0cVdaSzNiSm1rLWZGQVA3bjBDZDZnTXhjNC1xSnlMN2RTWWNfbzl6bWxJb2VXQWJ0VTk4YzRaSjRjQQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-04T11:04:57+00:00",
+   "tag": null,
+   "auch": []
+  },
+  {
+   "id": "b7925657ca1f2274",
+   "k": "welt",
+   "titel": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+   "t": "Russland wirft europäischen Regierungen vor, Pläne zur Blockade und möglichen Annexion der Exklave Kaliningrad zu erörtern. Der Raum rückt dadurch als mögliche NATO-Konfliktzone in den Fokus.",
+   "e": "Kaliningrad liegt zwischen Polen und Litauen und ist militärisch sensibel, daher haben solche Vorwürfe direkte Bedeutung für die NATO-Ostflanke.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-04T11:03:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "4f54dc370f73dd83",
+   "k": "nrw",
+   "titel": "Generalstaatsanwaltschaft Düsseldorf: Anklage wegen Mitgliedschaft in einer ausländischen terroristischen Vereinigung („Islamischer Staat“ - „IS“) | NRW-Justiz - Justiz NRW",
+   "t": "Die Generalstaatsanwaltschaft Düsseldorf hat Anklage wegen Mitgliedschaft in der ausländischen terroristischen Vereinigung IS erhoben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NaDAtWVBlV1hrTXpFWkR1emtjWjVsZ2VDUGt6Z1VrT1JLeHAwTGVlQlYzd2Y1c0J6cUN6aEpseFFlaU1GeFcxak9MZnNGNWxOTkY4MA?oc=5",
+   "quelle": "Justiz NRW",
+   "zeit": "2026-12-04T11:03:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "cc938823898c66a5",
+   "k": "finanzen",
+   "titel": "BofA erwartet, dass die Schweizerische Nationalbank den Leitzins trotz Zinserhöhungswetten des Marktes bis 2028 bei 0 % belässt - MarketScreener Deutschland",
+   "t": "Die Bank of America erwartet, dass die Schweizerische Nationalbank den Leitzins trotz Zinserhöhungswetten des Marktes bis 2028 bei 0 Prozent belässt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONGNXemNFNGhJOUd2Y3Rla1ozbVNNMXZ5T0RscGRpYlJsUlkyX2pNU20xUS1sUFV6SFo2VTgxUVRJUXZRemxMNlZCQXJIdmU4OExaT2hSSnZhbnlOMERGS1ZrTEwyTDREMXdsdnA5bDBUcEVscHV3ZEpzdzJxdnJBN0tnd05UT3VTWE5vcW11SDdYaHlYQ05uanAtVzdFaTNUTmg1N3lYRmpzN3ZRamZLVnRtQ0ZoUl9nbmUxSlBLazhleG90bVRkNGwwLWt5TmQ4WXRTbkJfTFZNMjJhSXhVcXRLbkZlS0RINm9ZQnlLYmlTdk40TmJDenJn?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-12-04T11:01:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "25e3b3f2737cdd2b",
+   "k": "usa",
+   "titel": "Seattle mayor halts park homeless sweeps amid pushback over ‘trauma’ to transgender campers",
+   "t": "Die Bürgermeisterin von Seattle hat Räumungen von Zeltlagern im Cal Anderson Park vorerst gestoppt. Begründet wird dies mit Warnungen, dass Räumungen transgeschlechtliche Bewohner retraumatisieren könnten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/seattle-mayor-halts-park-homeless-sweeps-amid-pushback-trauma-transgender-campers",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-04T11:00:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "5641fd3dcbea23b1",
+   "k": "usa",
+   "titel": "Trump, Vance backed a tech titan — now Republicans are handing Dems ammunition before they even take power",
+   "t": "Nvidia-Chef Jensen Huang hat laut Bericht ausgesagt, JD Vance habe Sicherheitszusagen gegeben und Trump habe seine Rückkehr als Nvidia-CEO unterstützt. Republikanische Senatoren fordern Antworten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/trump-vance-backed-tech-titan-now-republicans-handing-dems-ammunition-before-even-take-power",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-04T11:00:36+00:00",
+   "tag": null
+  },
+  {
    "id": "401ef496a940a570",
    "k": "trading",
    "titel": "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
@@ -145,6 +247,54 @@
    "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
    "quelle": "CoinDesk",
    "zeit": "2026-12-04T11:00:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "d348b3fa46c5e256",
+   "k": "deutschland",
+   "titel": "Immobilien: Die Babyboomer verkaufen ihre Immobilien – was das für die Preise heißt",
+   "t": "Eine Studie für das Handelsblatt untersucht, wie sich der Verkauf von Immobilien durch die Babyboomer auf die Preise in allen 400 deutschen Landkreisen und Städten auswirken könnte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-warum-babyboomer-immobilien-verkaufen-und-welche-preisfolgen-das-hat/100260073.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T11:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "57431f8b2a88fb9c",
+   "k": "usa",
+   "titel": "Republican Sen. Rick Scott predicts when 2028 presidential race will kick off — as he mulls White House bid",
+   "t": "Der republikanische Senator Rick Scott äußert sich zum Zeitpunkt des Starts des Präsidentschaftsrennens 2028. Er gilt als möglicher Kandidat für die Nominierung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/04/us-news/republican-sen-rick-scott-predicts-when-2028-presidential-race-will-kick-off/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-04T11:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "2db26a9f5f008107",
+   "k": "deutschland",
+   "titel": "Weinkrise: „Die Winzer gehen leise“",
+   "t": "Der sinkende Weinabsatz bringt viele Winzer in existenzielle Not. Einige lösen ihre Altersvorsorge auf, um eine Insolvenz abzuwenden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/weinkrise-in-deutschland-manche-winzer-denken-an-suizid-accg-201707589.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-04T10:59:58+00:00",
    "tag": null
   },
   {
@@ -176,6 +326,22 @@
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeWNQR1VmbVVrbEhnTzRLLXpKVTBEZEpDXzV0OHJ1WWZxeUlObVZLZ0lzVGJiUlNFamY0clMtMlZmT3pJZE1NNEhUaUZpclV6ZE12NWR3Z0xJejhGWUdjb2pwa2xfU3NBNDRSZzVwOEVKR01kc3R4SjJMVHNpdGFUV1Nrc2ZscTV4OWN5dWgydnkzSG91VWFTbm5iVHY5RmVZcHhIVUVxMEJJOUFfSWE1Nlk2ZXdFNnVvSW5IQVRhdV9xY3NiYUN0QXdBaUtFVHI3eHozNEVxelpiQWotUGdkVTJDMDA?oc=5",
    "quelle": "Spiegel",
+   "zeit": "2026-12-04T10:58:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "946ae35059e968a3",
+   "k": "deutschland",
+   "titel": "Mobilität: Fahrzeugschein soll künftig auch digital verfügbar sein",
+   "t": "Der Fahrzeugschein soll künftig EU-weit digital verfügbar sein, sodass er bei Polizeikontrollen auf dem Smartphone vorgezeigt werden kann. Damit soll auch Betrug bei Gebrauchtwagen erschwert werden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/mobilitaet/ratgeber-service/mobilitaet-fahrzeugschein-soll-kuenftig-auch-digital-verfuegbar-sein/100274792.html",
+   "quelle": "Handelsblatt",
    "zeit": "2026-12-04T10:58:00+00:00",
    "tag": null
   },
@@ -961,6 +1127,22 @@
    "link": "https://www.welt.de/politik/ausland/article6b126676ddca4313c12528e8/ukraine-krieg-russlands-botschafter-wirft-bundesregierung-eskalationskurs-vor.html",
    "quelle": "Welt",
    "zeit": "2026-12-04T09:14:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "9d87535869d2550c",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Ehemaliger FC-Jugendtrainer angeklagt - tagesschau.de",
+   "t": "Ein ehemaliger Jugendtrainer des FC ist angeklagt. Details zu den Vorwürfen nennt die Meldung in der Vorschau nicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdHFPY0JYQm9OSFgxSnFETmI0WWdfdE9YRTdBdHF1THB2eTNLOFVoNTZnSzhQV3BuQ0tpWlNQcVl4YzBDOEgxZm9BWHVXY2hiMnRlS2xZcXhfYmdwek5ES09IYVN3QnZ3U3lHdUttdU15VENIdjZsZTlUZ2JYajRXZ2tjXzNfY3lwRWFPbnkySnBYZjdqVkdoVWs4SVZ1SWJncWZ2d3lvXzdfR29KT1dPa2gwc2ZfTHZJdDlMYkk1cVZzZS1WdlViMEdOemxHaFpMMzVHcGlEMlN2RTB0X0E?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-04T09:09:00+00:00",
    "tag": null
   },
   {
@@ -2339,6 +2521,22 @@
    "link": "https://www.welt.de/politik/deutschland/article6b1259745dd56e60f2c8c6e5/gkv-linnemann-plant-sieben-tage-garantie-fuer-dringende-arzttermine.html",
    "quelle": "Welt",
    "zeit": "2026-12-04T06:49:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "37805e075430af43",
+   "k": "trading",
+   "titel": "Angst vor Quantencomputern macht Bitcoin fast dreimal so riskant wie Gold - CoinDesk",
+   "t": "Berichten zufolge macht die Sorge vor Quantencomputern Bitcoin etwa dreimal so riskant wie Gold. Die Analyse bezieht sich auf die Volatilität im Vergleich zum Goldpreis.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFFKRjYxN0VXcHRCRjVEdDBTZUV0LTk4NE9CMjFLalZnelZtYW5kaHRGMkQzRzdua29ubEV2VGQ0aEVLUHRWTld6QVRHckZMN21qVEY0RVNaTzBJMWlsdzFJdW1wbGZSN2VKWjJIUGVzQ29CODZRMmp4WlRVa3ExOFZhaTN0MjJBUUVNRUMwY0N6MFU1X1hwXzVNVzJHdlVJQ00xOVYybGxSaUZYcF9j?oc=5",
+   "quelle": "CoinDesk",
+   "zeit": "2026-12-04T06:48:07+00:00",
    "tag": null
   },
   {
@@ -6359,200 +6557,6 @@
    "quelle": "CNBC",
    "zeit": "2026-12-03T19:29:45+00:00",
    "tag": null
-  },
-  {
-   "id": "e5380be7e54e613d",
-   "k": "trading",
-   "titel": "IonQ Aktie News: IonQ am Abend mit sattem Kursplus - Finanzen.net",
-   "t": "Die IonQ-Aktie legte am Abend deutlich zu. Die Meldung nennt keinen konkreten Auslöser.",
-   "e": "",
-   "tk": "IONQ",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQREl0N0Y0eUJSZHhMc2tTck1HWGgtM28yNUo5enRqRmhzZGdPWE1vZ3hweEtIZ1FhaVJ3Rko0SkU4bWFWY2ZsTzFPaV8wcHVVWlROUjlpd3Z6VlRLNWIwT2gwSEo2Ylo0Sm9ITWxINkVabkpSS2FvN1RNbF9tUHFYM19YUEE4ZkhpeC1waEJR?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-03T19:28:59+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "c233ab6f1f89bf84",
-   "k": "usa",
-   "titel": "Wie die Trump-Regierung den Wissenschaftsbetrieb umkrempeln will",
-   "t": "Interne Dokumente, die WELT vorliegen, zeigen Pläne der US-Regierung für eine weitreichende Reform des Wissenschaftsbetriebs. Staatlich geförderte Forscher sollen ihre Studien künftig schon vor der Begutachtung durch Fachkollegen veröffentlichen dürfen.",
-   "e": "Die geplante Reform würde das bisherige Verfahren der Peer-Review für staatlich finanzierte Forschung grundlegend verändern.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/article6b11ae9cd08af517bfabc704/veroeffentlichung-von-studien-wie-die-trump-regierung-den-wissenschaftsbetrieb-umkrempeln-will.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-03T19:28:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "1275a71b9630bc24",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Sprung ins Eiswasser: Mann rettet Ehepaar aus Gartenteich in Havixbeck - tagesschau.de",
-   "t": "In Havixbeck hat ein Mann ein Ehepaar aus einem Gartenteich im eiskalten Wasser gerettet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNmRiOWVYN1F6YjVibk01Wm85UTJjX21MckVZRUJjazlxc0E1cWJZTUdZdEgtMkMzRjREQnpXaUROOUE2S2NIRkJqQmVTek4zdTBNRWt2ei1ybF9PeDlvZDRCZjVTM2dOc1V5b3FuQmdSN1hzd1NQUi0yODhFQ1p3ZU5ULVozdmVqYS1HNmNRU043dUg0TTQ0TUVqVDdaQ3d3UG1ZaWNBTzV0WTBsNkpNQ0lTWFNTcC1Wb3IybUp3UWVDS1UySmxsdFBJWHU4NXY0bnhGeXBYZS1xQQ?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-03T19:27:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "37914c31ba960adc",
-   "k": "deutschland",
-   "titel": "Bundeskriminalamt warnt vor Gewaltbereitschaft von türkeistämmigen Mafiabanden",
-   "t": "Das Bundeskriminalamt warnt vor der Gewaltbereitschaft türkeistämmiger Mafiabanden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694780.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-03T19:26:44+00:00",
-   "tag": null
-  },
-  {
-   "id": "83f35e71a8fa5235",
-   "k": "welt",
-   "titel": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
-   "t": "Ein US-Gesetz soll Export und Wartung europäischer Chipprodukte kontrollieren. Die EU sieht darin Druck auf Europas Rolle in der globalen Chipindustrie.",
-   "e": "Eine extraterritoriale US-Regel könnte europäische Zulieferer direkt betreffen und den Handel mit Chiptechnik beschränken.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-03T19:26:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "f7125dc4ef1ba256",
-   "k": "trading",
-   "titel": "D-Wave Quantum Aktie News: D-Wave Quantum am Abend auf Höhenflug - Finanzen.net",
-   "t": "Die Aktie von D-Wave Quantum legte am Abend deutlich zu.",
-   "e": "",
-   "tk": "QBTS",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZzZGTVdiVTBVSnVxWjlNaFp2OS0zVE5XS0VfRHZ5Q2k3U0VMNHNNZkZVLVpUcWRSSVBieGROUzNUby14YUQyRXplNkpDME95NTVNTE1fVDhKZS1PN1lLLVU3Y1pjQzZoS2p3MnpQTllNa2JFaEZlQlpSMW9PT3RnMGtzdFhqZ3BfQVdBTHBJTGlNS0F6cVJBdGZZUQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-03T19:25:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "eec5d6aade202e85",
-   "k": "trading",
-   "titel": "Eli Lilly Aktie News: Eli Lilly wird am Donnerstagabend ausgebremst - Finanzen.net",
-   "t": "Die Eli-Lilly-Aktie verliert am Donnerstagabend an Wert. Konkrete Gründe nennt die Meldung nicht.",
-   "e": "",
-   "tk": "LLY",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSFhOWlNBUmRNbjlKWXlDM3NEdmY2bk5McThfcmpNaUtFYXpJajhNcW5TaUlTN3lPMHdSZWcxN3RKY3ZoUUZQSDV1ZEtnM0JYS3VIblMtMVVJUlcxWnBIMGhoQlo4Y0Q3dXBsYUx3M0wyUmpDY3RUaS1FeXR0a1pFR0VHNDFNM0luQUF0cDdBUUMzck1s?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-03T19:25:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "46e7c754b88fb340",
-   "k": "trading",
-   "titel": "BigBearai Aktie News: Anleger schicken BigBearai am Donnerstagabend ins Minus - Finanzen.net",
-   "t": "Die BigBearai-Aktie fiel am Donnerstagabend ins Minus. Konkrete Auslöser nennt die Meldung nicht.",
-   "e": "",
-   "tk": "BBAI",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ0hBLVJVTmFzQmlSZTh2VFpoSnNZR3JnSnpFN1RaT3NhS0k1ekpkQ3lGcnlKZzRkdnl3LWVfMzAzNm1CeW5jMEQ4V0dVaDAwdlBZT1JGZUVUYzRfQW5QemV4bUpIN3I3a1FBX3dmdlFWNWpKYi0yYVhyUkoxNHRieUZvdjR1UFZDNU9UM0RjMlJFT2V2V0E?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-03T19:25:36+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "e0978313f4631d7d",
-   "k": "trading",
-   "titel": "Gilead Sciences Aktie News: Gilead Sciences verzeichnet am Donnerstagabend Verluste - Finanzen.net",
-   "t": "Die Gilead-Sciences-Aktie verzeichnete am Donnerstagabend Verluste. Die Meldung nennt keinen konkreten Auslöser.",
-   "e": "",
-   "tk": "GILD",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVUdRSkdTSkxVUmFhazU5RnNSbTVOZVhma1REUmRLYmhfVDh2Q1NxbWpSSVNud282cVdnM2NFQjM1TFUwVXpheVdBQlRPN1hIend5UWtlanpBWkgwcGpQMm44emd2ZWZVUzVCU0EtSTBrZU5EVy1jY052YndYeVYyTGJta0tpRlo4cHdpYTlRVlBoaWVOMDJPaDl3dEE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-03T19:25:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "93fda64cf1c53544",
-   "k": "trading",
-   "titel": "Atlassian Aktie News: Anleger trennen sich am Abend vermehrt von Atlassian - Finanzen.net",
-   "t": "Die Atlassian-Aktie verlor am Abend, Anleger trennten sich vermehrt von dem Papier. Gründe nennt die Meldung nicht.",
-   "e": "",
-   "tk": "TEAM",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkxnX0ZlTkxxYTdMSHVjdGtWTS1HVDAyV29WWG1mZjN5ektnQXMtOTh3QnFyUlVNZkYtdUcxWmxSVGZiTGItNXFLNHZpVE40NDJZVDZrci1lU1BDSDNOTG5IVjQ3bVlqYkZKbFpJZXZtZWowR2FkMG03cjdMR1BJUUczMEFFb1ljdWhyVmVkRExQR2VB?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-03T19:25:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "1751065c381ef9ad",
-   "k": "trading",
-   "titel": "Micron Technology Aktie News: Micron Technology am Donnerstagabend stark gefragt - Finanzen.net",
-   "t": "Die Micron-Technology-Aktie war am Donnerstagabend stark gefragt. Gründe nennt die Meldung nicht.",
-   "e": "",
-   "tk": "MU",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSXZmRzRnNzZVUzVVQXB2OVhfZF9xM3FQN1RYWVZkam93cWRiSE1BODZRbmJDZllfZF9xVnBtczNyaUpIUl9IQVBTOEUtRXFXdC14MnNtcEFSX2VyZ1FnTGd6R3pwRGprUWQ0ZHZrem0tUFVqNkUyNnk2TG5NLUxFby1OVHRTV0xaeW5PcDMtN3Rjd2dHd1ZMTlZQQlFnbFE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-03T19:25:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "49bc1ec0b1693aae",
-   "k": "trading",
-   "titel": "Hewlett Packard Enterprise Aktie News: Anleger greifen bei Hewlett Packard Enterprise am Donnerstagabend zu - Finanzen.net",
-   "t": "Bei Hewlett Packard Enterprise greifen Anleger am Donnerstagabend zu. Konkrete Auslöser nennt die Meldung nicht.",
-   "e": "",
-   "tk": "HPE",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZnhNMjBFUlVLenFSN01oRjVsaTlLd0xBeXBycGlUZmk4MjFBVEdzME10bEhwbmkxYUotcnFFZVYxVGUtZ3BJQzFoNVN1UVhDWThXY1JRMnpwQ0tNSVNnSV9ZRHhyV2JCYUR2N0RyX3FyWGxteEtOVHMxTW1fbi1UWFhxU2hac1AtQjlqLTJwWlpMRG5VVndZOTFlLWNDRDVKU2gyWm5sNUh3UHM?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-03T19:25:36+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6575,7 +6579,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Welt",
@@ -6615,7 +6619,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "CNBC Finance",
@@ -6721,9 +6725,8 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 33
    },
    {
     "name": "Google News NRW",
@@ -6743,12 +6746,10 @@
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 40
+    "n": 38
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
