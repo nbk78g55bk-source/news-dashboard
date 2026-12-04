@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-04T16:01:34.615744+00:00",
+ "aktualisiert": "2026-12-04T16:16:04.411509+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "129,60 €",
-   "delta": -1.042260432985409
+   "wert": "129,49 €",
+   "delta": -1.1262523415685122
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,80 €",
-   "delta": -2.451767451808573
+   "wert": "44,76 €",
+   "delta": -2.5432189198224875
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "226,55 €",
-   "delta": 0.4656319290465616
+   "wert": "226,75 €",
+   "delta": 0.5543237250554389
   },
   {
    "name": "Bitcoin",
-   "wert": "51.161 $",
-   "delta": -6.173174690168989
+   "wert": "51.322 $",
+   "delta": -5.569046061354119
   },
   {
    "name": "Ethereum",
-   "wert": "1.558 $",
-   "delta": -3.1220277911371217
+   "wert": "1.561 $",
+   "delta": -3.253879018734182
   },
   {
    "name": "Gold",
-   "wert": "3.760 $",
-   "delta": -0.2810974201983396
+   "wert": "3.774 $",
+   "delta": 0.06895164877311899
   },
   {
    "name": "EZB Zins",
@@ -55,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.313",
-   "delta": -1.2553366430091972
+   "wert": "7.322",
+   "delta": -1.1400244220401756
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.915",
-   "delta": -2.5208992088535886
+   "wert": "26.985",
+   "delta": -2.2676956858848185
   },
   {
    "name": "DAX",
-   "wert": "25.967",
-   "delta": 0.5983892969268156
+   "wert": "25.936",
+   "delta": 0.47875816845099894
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,87",
-   "delta": 13.055260211548326
+   "wert": "21,13",
+   "delta": 14.463710985626065
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "51.161 $",
-   "delta": -6.173174690168989
+   "wert": "51.322 $",
+   "delta": -5.569046061354119
   },
   {
    "name": "Ethereum",
-   "wert": "1.558 $",
-   "delta": -3.1220277911371217
+   "wert": "1.561 $",
+   "delta": -3.253879018734182
   },
   {
    "name": "Solana",
-   "wert": "64 $",
-   "delta": -5.442100666726576
+   "wert": "65 $",
+   "delta": -5.735535105591872
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,00 $",
-   "delta": -2.7975350797496024
+   "wert": "82,17 $",
+   "delta": -2.5960177744271284
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,118 @@
  },
  "items": [
   {
+   "id": "bfc4c33a9214ca17",
+   "k": "deutschland",
+   "titel": "Schutz kritischer Infrastruktur: Innenminister beraten über Drohnenabwehr",
+   "t": "Die Innenminister beraten über den Schutz kritischer Infrastruktur vor Drohnen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1695178.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-04T16:09:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "97214023d69311fb",
+   "k": "welt",
+   "titel": "KOMMENTAR - Jans' Asylstrategie 2027 tangiert den Kern des Asylrechts – doch die Verschärfungen dürften in den nächsten Jahren noch spürbar weitergehen",
+   "t": "Die Schweiz verschärft laut NZZ-Kommentar ihre Asylstrategie 2027: Wer offensichtlich keinen Schutz braucht, soll kein Asylverfahren mehr erhalten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/meinung/jans-asylstrategie-2027-tangiert-den-kern-des-asylrechts-doch-die-verschaerfungen-duerften-in-den-naechsten-jahren-noch-spuerbar-weitergehen-ld.10082924",
+   "quelle": "NZZ",
+   "zeit": "2026-12-04T16:09:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "9d2bbad65da86607",
+   "k": "deutschland",
+   "titel": "AfD entzieht Kommunalpolitiker Kofner alle Mitgliedsrechte und leitet Parteiausschluss ein",
+   "t": "Die AfD entzieht dem Kommunalpolitiker Jurij Kofner alle Mitgliedsrechte und leitet ein Parteiausschlussverfahren ein. Hintergrund sind Vorwürfe zu Russland-Kontakten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b12d971ddca4313c12536d8/bayern-afd-entzieht-kommunalpolitiker-kofner-alle-mitgliedsrechte-und-leitet-parteiausschluss-ein.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-04T16:04:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "1e71e0fa45814b30",
+   "k": "deutschland",
+   "titel": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen",
+   "t": "In Spanien wurde ein deutscher Hells-Angels-Rocker wegen des Mordes an einem Mann aus Hessen schuldig gesprochen. Das Opfer war V-Mann der Frankfurter Polizei.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-04T16:04:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "6502273e967d0fc8",
+   "k": "nrw",
+   "titel": "Musik und Tanz bekommen einen neuen Campus - Land.NRW",
+   "t": "Musik und Tanz in Nordrhein-Westfalen erhalten einen neuen Campus.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWEIyVURsUmc4MDNKeDQyaV9wNDJUaGhCdXhLN1JyUlY3OTZzQ1RSQlgxaVRwa0dBVDhvYzdXQ2c4VEhzTk44dzB4M0F0YTlyMHN4WmNKRDNyZlZHV3I3dWR3UE5mY1IyaDlmLTJVWF9INC13SGNQSERNSVdFcEJibXFrRmFZYVk?oc=5",
+   "quelle": "Land.NRW",
+   "zeit": "2026-12-04T16:03:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "aabbd841c59ec53e",
+   "k": "usa",
+   "titel": "Connecticut attorney general asks Yale to disclose prediction market ties",
+   "t": "Der Generalstaatsanwalt von Connecticut fordert Yale auf, Beteiligungen an Prognosemärkten offenzulegen und Investments in Firmen zu vermeiden, die laut ihm gegen Landesrecht verstoßen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-04T16:03:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "e3c14653c10799b0",
+   "k": "nrw",
+   "titel": "Generalinspekteur Breuer warnt in Iserlohn eindringlich vor Bedrohung durch Russland - Ikz-online",
+   "t": "Generalinspekteur Breuer warnt in Iserlohn eindringlich vor der Bedrohung durch Russland.",
+   "e": "Warnung eines hochrangigen Militärs vor der Bedrohungslage in Europa, mit Ortsbezug zu Iserlohn.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYTZxSFQ0c0liblRFVml4UnRjbm44elQ2RG5SMGVwczU2ZkpOUkxpWVZlTXBISWZUaFV2Z05lRENocjEzeWlwdzdiUF93cFJtcWdTN1huZF9tRm5GRkptTXpYVW1pZW9xd0tKT3hHcUs1V1JiVkp4MWhSZ3ZxYzA1LTJuR0xhdWhsWTd6S19Kc2ZqbGZ3aHI3MHRORG1ERUlIUnlyc2F0RDhJbnl2NmhKelRSWjdZajhyWUZxOWFOallJS3RJbWZ3U1AzWk5zM29IYXFPQXBRRndKclRvdXRVaWRMUQ?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-04T16:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "02e7c16fa1bf9c69",
    "k": "trading",
    "titel": "Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
@@ -150,6 +262,38 @@
    "link": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
    "quelle": "The Block",
    "zeit": "2026-12-04T16:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "ece2a09bb5f1bb9d",
+   "k": "nrw",
+   "titel": "Ehemalige Schießanlage der Bundeswehr in Iserlohn vor ungewisser Zukunft - Ikz-online",
+   "t": "Die ehemalige Schießanlage der Bundeswehr in Iserlohn hat eine ungewisse Zukunft.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTzNldlB6c05IVjFvTVNVZnQxLVNPTE1GQkVuTWtZOVNFYUxLU1VwaC1aWXJBUEJuRTNWVlRxMGtIS3F6Yks1QjRYM0IyZHBkR0VqN2lCNl9YaVlzemRxT05mOEtMaFVyeTd2cXdOMURQU0ptZXJPZjBoMFVpRElBSFdIdjFLakpMeGV0dnAyNzJGUkh1WmZHNnlJMUdDSXNEOU5tYk0wNV8yUGtvRVpLMlp1aGpnR1VXZUctYjZMVVptVEFMVG1ua05KTkd0NU9IRUZXOQ?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-04T16:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "31ae61112c6c8bb8",
+   "k": "welt",
+   "titel": "KI-Boom: Indien sieht sich als Gewinner der Nvidia-Affäre – doch in der Bevölkerung wächst die Angst",
+   "t": "Indien profitiert laut Handelsblatt vom KI-Boom, während Google und Reliance Rechenzentren für Milliarden bauen; Bauern fürchten um ihre Lebensgrundlage.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/ki-boom-wie-indien-von-der-nvidia-affaere-profitiert/100274794.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T15:58:32+00:00",
    "tag": null
   },
   {
@@ -1192,6 +1336,22 @@
    "link": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html",
    "quelle": "Tagesschau Inland",
    "zeit": "2026-12-04T14:41:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "03fad42cfc41e059",
+   "k": "trading",
+   "titel": "SEALSQ Corp Provides Update regarding its LOI to Acquire QuintessenceLabs - Nasdaq",
+   "t": "SEALSQ hat ein Update zu seiner Absichtserklärung zur Übernahme von QuintessenceLabs veröffentlicht.",
+   "e": "",
+   "tk": "LAES",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUkplaC1tREl0OEdfdVU1anRWbDJNQ05QTk9pQ1pvWjFnTFRjS3gxbEVlZERDM1FxaFJCUUg3ZlZ4YnJ4T1ZHXzZBbVJTZnVfOExLdVN6R0ZKZ2JCUFo4M3JHeHkwaUoyQmw1SnlqSmVrRDJkM2ViWE5WTml4MTNIQ0ttZ0FvQUlZNHdQaHc5WktJUE9UX1BUZ0RsSmVZNWFfV3NaRw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-04T14:39:00+00:00",
    "tag": null
   },
   {
@@ -2667,6 +2827,22 @@
    "tag": null
   },
   {
+   "id": "6092752fc79a53af",
+   "k": "trading",
+   "titel": "Pearson plc Announces Board Committee Changes - Nasdaq",
+   "t": "Pearson kündigt Änderungen in den Ausschüssen des Aufsichtsrats an.",
+   "e": "",
+   "tk": "PSO",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdDRIbW1NQzRHVFY0ZVhBYkhwQzMtSHhKTFBreXIxYl9VazhINVlIbk1sYVBkbENmTHRJN25HbTV2Rk5nbVFBMUI4SkZLSUF0NS1CSG1QUkluR2ZIenlUSFZyNzFSTzRrVTB6azlrU2l0alM3aWpDODVDU1U0MXFhLVRxQQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-04T12:38:00+00:00",
+   "tag": null
+  },
+  {
    "id": "890e1772474d8506",
    "k": "trading",
    "titel": "Börsen - Bitcoin-Kurs sinkt auf nur noch knapp über 50.000 Dollar - UNTERNEHMEN-HEUTE.de",
@@ -3016,6 +3192,22 @@
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS29mNUFhZ0l5NEk0eVdNMklIelFHdWNPelNpYXdHQ3pLUldnLTFBZDZ1QlM1VVlUb3l2ajN0QkhaV2hMTnN5V2llNTlqNFg0MkhkX2h3WEdZdHpfcDI2N0VPMmtCa0kyV2NzWGN5MFBNVXA1RGNXWTRzSVdNZS02NGY0WGpRTFowVjFlVkpDVkVnS1g5VUU1NC1MMlV6QjFWUjRtR3FoNDFRLXVsWXRJYWRwNkJERDFOYllIb3A2NkU3TU9ubTBJcmg2MUtFMjZC?oc=5",
    "quelle": "tagesschau.de",
    "zeit": "2026-12-04T12:22:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "0289ce47c1289390",
+   "k": "trading",
+   "titel": "United Microelectronics Corporation Reports November 2026 Net Sales and Related Disclosures - Nasdaq",
+   "t": "United Microelectronics Corporation (UMC) hat Nettoumsätze und Angaben für November 2026 veröffentlicht.",
+   "e": "",
+   "tk": "UMC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSFI3bUhRclV6UHhFdEtXa28zWDNWbE1ZTHBhejZyMUFGelhneUxxNy1VZTB2ZWlMNWZrbnJkM1ZYRkZuUnBYbVhZaTdrWDl2Uzh5SWdZRmpfZ2s4UU9PdUJuYmpEQW00dC0yTzMwRkNmX3d3VTJhdG5mM05SOXZoNHhvNURNb1dSVmFxMnl5WkZGWll5MXpCRHVxT2owQjBTNU9Pb0V6dmYzLVZwOWhmcA?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-04T12:18:00+00:00",
    "tag": null
   },
   {
@@ -6357,201 +6549,6 @@
    "quelle": "FAZ",
    "zeit": "2026-12-04T06:41:33+00:00",
    "tag": null
-  },
-  {
-   "id": "a2879bbb8b695d25",
-   "k": "welt",
-   "titel": "Taste zum Ausschalten: China will Schutz vor emotionaler Abhängigkeit von Robotern",
-   "t": "China plant neue Richtlinien für Roboterfirmen, um eine emotionale Abhängigkeit der Nutzer von menschenähnlichen Robotern zu verhindern. Die Regierung sieht darin eine Gefahr, da solche Roboter in immer mehr Alltagsbereiche vordringen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/taste-zum-ausschalten-china-will-schutz-vor-emotionaler-abhaengigkeit-von-robotern/100275007.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T06:40:53+00:00",
-   "tag": null
-  },
-  {
-   "id": "4d0bc93fde2dc6d3",
-   "k": "trading",
-   "titel": "Hacker drohen offenbar Roche mit Veröffentlichung von Patienten-Daten",
-   "t": "Laut einem Medienbericht haben Hacker womöglich Millionen schützenswerter Patientendaten des Pharmakonzerns Roche gestohlen und drohen mit deren Veröffentlichung.",
-   "e": "",
-   "tk": "ROG",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/hacker-drohen-offenbar-roche-mit-veroeffentlichung-von-patienten-daten-ld.10082814",
-   "quelle": "NZZ",
-   "zeit": "2026-12-04T06:40:01+00:00",
-   "tag": null,
-   "auch": [
-    "Handelsblatt"
-   ]
-  },
-  {
-   "id": "8d290e5a24827e0f",
-   "k": "trading",
-   "titel": "Aktienmärkte: KI-Sorgen schicken Südkoreas Börse auf Talfahrt",
-   "t": "Der südkoreanische Aktienmarkt ist nach kräftigen Gewinnen eingebrochen. Auslöser sind neue Zweifel am Geschäftsmodell von OpenAI, die Volkswirtschaft Südkoreas hängt stark vom KI-Sektor ab.",
-   "e": "Da Südkorea stark vom KI-Sektor abhängt, wirkt sich eine Verunsicherung bei OpenAI direkt auf den Index aus.",
-   "tk": "KOSPI",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/aktienmaerkte-ki-sorgen-schicken-suedkoreas-boerse-auf-talfahrt/100275006.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T06:39:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "5aeda051389b0ba7",
-   "k": "deutschland",
-   "titel": "Der Angriff auf den Minijob – und die dramatischen Folgen für Deutschlands Betriebe",
-   "t": "Rund 7,57 Millionen Menschen arbeiten in Minijobs. Eine geplante Rentenreform könnte deren Sonderstatus grundlegend verändern, kleinere Betriebe warnen vor massiven Folgen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b0ad70fd6d8a1d6fd2eb767/rentenreform-der-angriff-auf-den-minijob-und-die-dramatischen-folgen-fuer-deutschlands-betriebe.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-04T06:38:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "c22257031ab18201",
-   "k": "welt",
-   "titel": "Demokratie-Aktivist Joshua Wong legt Berufung gegen jüngste Haftstrafe ein",
-   "t": "Der Demokratie-Aktivist Joshua Wong legt Berufung gegen seine jüngste Haftstrafe von zehn Jahren ein. Er sitzt seit fast sechs Jahren im Gefängnis.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/article6b1258fc5dd56e60f2c8c6da/hongkong-demokratie-aktivist-joshua-wong-legt-berufung-gegen-juengste-haftstrafe-ein.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-04T06:37:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "3da71295b20b7583",
-   "k": "welt",
-   "titel": "Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf",
-   "t": "Die frühere Regierungspartei SNS verzichtet nach einer schweren Niederlage bei der Parlamentswahl auf einen Präsidentschaftskandidaten. Ex-Präsident Vucic ruft zum Wahlboykott auf.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/europa/vucic-praesidentenwahl-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-04T06:36:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "79f0d5c50ab19b53",
-   "k": "finanzen",
-   "titel": "Soft-Data Stress Signal Flashes, Making Fed's Pivot Timing a 33% Downside Risk for US Stocks - BigGo Finance",
-   "t": "Ein Stressindikator aus Stimmungsdaten deutet laut einer Analyse auf ein Abwärtsrisiko für US-Aktien hin, falls die Fed-Wende später kommt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2ejc0UlcxZjJrT3V5dVhIaUhjOG9EQk1LSXR2ODJkVGdub1Z6cVVfeUZ0X1I3SUFUWVhXUF9TM0ZVU3ZZc0VwTjFhWGE0Ni1lVHNaLW9HSVFPVzlwZld1UkVnUDBienBqY0ZsMlNkTWViYWE3NkE?oc=5",
-   "quelle": "BigGo Finance",
-   "zeit": "2026-12-04T06:35:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "321108a999ec44b4",
-   "k": "trading",
-   "titel": "Konflikt um Vorstände: Bundesbank kritisiert UniCredit nach Commerzbank-Eskalation",
-   "t": "Die Bundesbank kritisiert das Vorgehen von UniCredit-Chef Andrea Orcel im Konflikt um die Commerzbank. Im Aufsichtsrat der Commerzbank laufen laut Bericht Gespräche über Aufhebungsverträge mit Vorständen.",
-   "e": "Die Auseinandersetzung um die Commerzbank-Führung ist für Anleger relevant, da sie den Ausgang einer möglichen Übernahme beeinflussen kann.",
-   "tk": "CBK",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/finanzen/finanzmarkt/bundesbank-in-sorge-um-commerzbank-wegen-unicredit-accg-201742722.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-04T06:34:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "26b6129e301317a0",
-   "k": "trading",
-   "titel": "Bitcoin-Crash wegen KI? Warum Binance-Gründer CZ Anleger beruhigt - BTC-ECHO",
-   "t": "Binance-Gründer Changpeng Zhao äußert sich zu einem Bitcoin-Kursrückgang und den Ängsten vor KI und versucht, Anleger zu beruhigen.",
-   "e": "Die Debatte um einen möglichen KI-Zusammenhang belastet die Stimmung im Kryptomarkt.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0gwdjBZRUpLeXNZS01rdnFGN3dJVFd5N1dFemJTMk1KQkM4WElodGQ2cVVhSUFQX1lZWmNocTNJV2hyMzFybmhEMWxFd0JnOGY5QThHZWFyTnNmeWxMRDdabEJoV2I4SU5TQ3dUc0IyYTZ6d3Etc0VZOEpzaU5YUlJZM1g5VUliQkN2WDFWc245M0x6T1o5N1JOS1ZqeXU1?oc=5",
-   "quelle": "BTC-ECHO",
-   "zeit": "2026-12-04T06:31:10+00:00",
-   "tag": null
-  },
-  {
-   "id": "53b87e6025d92241",
-   "k": "finanzen",
-   "titel": "U.S. Stocks Rebound on Shrinking Volume - Wisevoter",
-   "t": "US-Aktien erholen sich bei sinkendem Handelsvolumen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0lNQ3NZNVZtTlNjM0tVaEhvM2VEeUNxc2tHdWdwZXFKSURxcElyN216bW9Yckk2eVo2c0gxMjZlNDNCN0ZEcTRfMTdiRTFCZVZSYVVMOG5wOEE4UDB1alRMd2RJNDJwVFFjQWdyN1FFeEthR0MwOTU1bTc0ZmJGaXRWUVdtMVk?oc=5",
-   "quelle": "Wisevoter",
-   "zeit": "2026-12-04T06:30:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "a813c27f5c2bc92c",
-   "k": "trading",
-   "titel": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
-   "t": "Asiatische Märkte geben nach, während große Kryptowährungen wegen Sicherheitsbedenken weiter fallen. Anleger werten zugleich die Senatsaussage von Nvidia-Chef Jensen Huang aus.",
-   "e": "Der Rückgang der Kryptowährungen verbindet sich mit der alten Sorge vor KI-getriebenen Bewertungsrisiken im Techsektor.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-04T06:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d5ddfbfffb708cc9",
-   "k": "finanzen",
-   "titel": "Tech Selloff Drags S&P 500 Futures Lower as Wall Street Awaits November Jobs Report, Weighs Huang Fallout - BigGo Finance",
-   "t": "S&P-500-Futures geben im Techsektor nach, während Anleger auf den US-Arbeitsmarktbericht warten und die Folgen der Huang-Aussage gewichten.",
-   "e": "Der US-Arbeitsmarktbericht beeinflusst die Erwartungen an die Zinspolitik der Fed und damit die Bewertung von Aktien.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aaWp6MkdLRkNCdHNhc08ySG9NN1lXeGRteWJuNTdpSTlpZU53dEQzVW5oUkZoaWZiSklmS2RBUU5VVkZGQXNSTWkyQUFNN3NpY3cxM1VnRE1YNXhfSWlzempDSTlCVjJKbFJYVkNaTjFaM1AweUE?oc=5",
-   "quelle": "BigGo Finance",
-   "zeit": "2026-12-04T06:26:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6564,12 +6561,12 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6589,7 +6586,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 34
+    "n": 33
    },
    {
     "name": "FAZ Finanzen",
@@ -6711,17 +6708,17 @@
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 0
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 39
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 23
+    "n": 25
    },
    {
     "name": "Google News NRW",
@@ -6736,7 +6733,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 28
+    "n": 17
    },
    {
     "name": "Google News Fed",
