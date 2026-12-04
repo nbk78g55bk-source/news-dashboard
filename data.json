@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-04T09:46:07.674016+00:00",
+ "aktualisiert": "2026-12-04T10:02:00.798170+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,06 €",
-   "delta": -0.6910215425469324
+   "wert": "130,07 €",
+   "delta": -0.6795681004674203
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,81 €",
-   "delta": -2.423461045042341
+   "wert": "44,78 €",
+   "delta": -2.4909609381002618
   },
   {
    "name": "Deka S&P 500",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.826 $",
-   "delta": -5.819211785629786
+   "wert": "50.401 $",
+   "delta": -4.651464860199333
   },
   {
    "name": "Ethereum",
-   "wert": "1.548 $",
-   "delta": 0.5968319552082123
+   "wert": "1.544 $",
+   "delta": 1.1482636705451505
   },
   {
    "name": "Gold",
    "wert": "3.662 $",
-   "delta": -2.877294681736664
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,50 %",
-   "delta": null
+   "delta": -2.8746427948505238
   },
   {
    "name": "Fed Funds",
@@ -65,13 +60,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.865",
-   "delta": 0.20214992450113822
+   "wert": "25.849",
+   "delta": 0.13931258953099324
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,98",
-   "delta": 13.65114323135046
+   "wert": "21,05",
+   "delta": 14.03034151667908
   },
   {
    "name": "US 10J Rendite",
@@ -80,28 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.826 $",
-   "delta": -5.819211785629786
+   "wert": "50.401 $",
+   "delta": -4.651464860199333
   },
   {
    "name": "Ethereum",
-   "wert": "1.548 $",
-   "delta": 0.5968319552082123
+   "wert": "1.544 $",
+   "delta": 1.1482636705451505
   },
   {
    "name": "Solana",
-   "wert": "67 $",
-   "delta": 2.0478454480108184
+   "wert": "66 $",
+   "delta": 2.1267416445845626
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,65 $",
-   "delta": -2.0270277358695576
-  },
-  {
-   "name": "EUR/USD",
-   "wert": "1,0827",
-   "delta": null
+   "wert": "82,80 $",
+   "delta": -1.8492183488203362
   }
  ],
  "basiszins_seit": "01.07.2026",
@@ -136,6 +126,22 @@
   ]
  },
  "items": [
+  {
+   "id": "f1f2bab932a52dfb",
+   "k": "deutschland",
+   "titel": "„Die CDU muss dringend überlegen, wie sie sich zu der AfD neu verhalten möchte“",
+   "t": "Der Politikwissenschaftler Oliver Lembcke fordert von der CDU, ihr Verhalten gegenüber der AfD neu zu bestimmen, vor einer möglichen Wahl eines AfD-Ministerpräsidenten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b1277e066480c799eaa4329/ministerpraesidentenwahl-die-cdu-muss-dringend-ueberlegen-wie-sie-sich-zu-der-afd-neu-verhalten-moechte.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-04T09:57:20+00:00",
+   "tag": null
+  },
   {
    "id": "fc5f2b4b22b1edab",
    "k": "finanzen",
@@ -6536,22 +6542,6 @@
    "quelle": "FAZ",
    "zeit": "2026-12-03T17:53:34+00:00",
    "tag": null
-  },
-  {
-   "id": "add194d221f4de37",
-   "k": "trading",
-   "titel": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
-   "t": "SEC-Chef Paul Atkins kündigt an, dass die Aufsicht in den kommenden Monaten breitere Regeln für tokenisierte Wertpapiere vorbereitet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
-   "quelle": "The Block",
-   "zeit": "2026-12-03T17:50:49+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6574,7 +6564,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Welt",
@@ -6721,7 +6711,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 35
+    "n": 32
    },
    {
     "name": "Google News NRW",
@@ -6737,15 +6727,18 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 31
+    "n": 30
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 38
+    "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da",
+   "EUR/USD: HTTPSConnectionPool(host='api.frankfurter.dev', port=443): Read timed out. (read timeout=15)"
+  ],
   "briefing": null
  }
 }
