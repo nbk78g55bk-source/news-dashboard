@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04T06:31:40.900528+00:00",
+ "aktualisiert": "2026-12-04T06:46:18.888097+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "51.819 $",
-   "delta": -9.517910868836935
+   "wert": "52.474 $",
+   "delta": -8.212995227375833
   },
   {
    "name": "Ethereum",
-   "wert": "1.554 $",
-   "delta": -2.9229278135382786
+   "wert": "1.571 $",
+   "delta": -1.9308689601694677
   },
   {
    "name": "Gold",
-   "wert": "3.671 $",
-   "delta": -2.6571880701864337
+   "wert": "3.674 $",
+   "delta": -2.5749795767158634
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "51.819 $",
-   "delta": -9.517910868836935
+   "wert": "52.474 $",
+   "delta": -8.212995227375833
   },
   {
    "name": "Ethereum",
-   "wert": "1.554 $",
-   "delta": -2.9229278135382786
+   "wert": "1.571 $",
+   "delta": -1.9308689601694677
   },
   {
    "name": "Solana",
-   "wert": "67 $",
-   "delta": -1.9200429570469721
+   "wert": "68 $",
+   "delta": 0.3203317617105558
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,02 $",
-   "delta": -0.40303533415319004
+   "wert": "83,93 $",
+   "delta": -0.5097209663827207
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,166 @@
   ]
  },
  "items": [
+  {
+   "id": "039549901d3bcfd2",
+   "k": "welt",
+   "titel": "Liveblog Ukrainekrieg: Estlands Außenminister: Machen bei Angriff Russlands „die Ostsee dicht“",
+   "t": "Estlands Außenminister kündigt bei einem russischen Angriff eine Reaktion mit allen verfügbaren Mitteln an und will die Ostsee dichtmachen. Der russische Botschafter wirft Deutschland einen Eskalationskurs vor.",
+   "e": "Die Aussagen verschärfen den Ton zwischen den baltischen Staaten, Russland und Deutschland im Ukrainekrieg.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-estlands-aussenminister-machen-bei-angriff-russlands-die-ostsee-dicht-faz-110683325.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-04T06:41:33+00:00",
+   "tag": null
+  },
+  {
+   "id": "4d0bc93fde2dc6d3",
+   "k": "trading",
+   "titel": "Hacker drohen offenbar Roche mit Veröffentlichung von Patienten-Daten",
+   "t": "Laut einem Medienbericht haben Hacker womöglich Millionen schützenswerter Patientendaten des Pharmakonzerns Roche gestohlen und drohen mit deren Veröffentlichung.",
+   "e": "",
+   "tk": "ROG",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/wirtschaft/hacker-drohen-offenbar-roche-mit-veroeffentlichung-von-patienten-daten-ld.10082814",
+   "quelle": "NZZ",
+   "zeit": "2026-12-04T06:40:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "5aeda051389b0ba7",
+   "k": "deutschland",
+   "titel": "Der Angriff auf den Minijob – und die dramatischen Folgen für Deutschlands Betriebe",
+   "t": "Rund 7,57 Millionen Menschen arbeiten in Minijobs. Eine geplante Rentenreform könnte deren Sonderstatus grundlegend verändern, kleinere Betriebe warnen vor massiven Folgen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/plus6b0ad70fd6d8a1d6fd2eb767/rentenreform-der-angriff-auf-den-minijob-und-die-dramatischen-folgen-fuer-deutschlands-betriebe.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-04T06:38:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "c22257031ab18201",
+   "k": "welt",
+   "titel": "Demokratie-Aktivist Joshua Wong legt Berufung gegen jüngste Haftstrafe ein",
+   "t": "Der Demokratie-Aktivist Joshua Wong legt Berufung gegen seine jüngste Haftstrafe von zehn Jahren ein. Er sitzt seit fast sechs Jahren im Gefängnis.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b1258fc5dd56e60f2c8c6da/hongkong-demokratie-aktivist-joshua-wong-legt-berufung-gegen-juengste-haftstrafe-ein.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-04T06:37:26+00:00",
+   "tag": null
+  },
+  {
+   "id": "3da71295b20b7583",
+   "k": "welt",
+   "titel": "Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf",
+   "t": "Die frühere Regierungspartei SNS verzichtet nach einer schweren Niederlage bei der Parlamentswahl auf einen Präsidentschaftskandidaten. Ex-Präsident Vucic ruft zum Wahlboykott auf.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/europa/vucic-praesidentenwahl-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-04T06:36:33+00:00",
+   "tag": null
+  },
+  {
+   "id": "79f0d5c50ab19b53",
+   "k": "finanzen",
+   "titel": "Soft-Data Stress Signal Flashes, Making Fed's Pivot Timing a 33% Downside Risk for US Stocks - BigGo Finance",
+   "t": "Ein Stressindikator aus Stimmungsdaten deutet laut einer Analyse auf ein Abwärtsrisiko für US-Aktien hin, falls die Fed-Wende später kommt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2ejc0UlcxZjJrT3V5dVhIaUhjOG9EQk1LSXR2ODJkVGdub1Z6cVVfeUZ0X1I3SUFUWVhXUF9TM0ZVU3ZZc0VwTjFhWGE0Ni1lVHNaLW9HSVFPVzlwZld1UkVnUDBienBqY0ZsMlNkTWViYWE3NkE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-04T06:35:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "26b6129e301317a0",
+   "k": "trading",
+   "titel": "Bitcoin-Crash wegen KI? Warum Binance-Gründer CZ Anleger beruhigt - BTC-ECHO",
+   "t": "Binance-Gründer Changpeng Zhao äußert sich zu einem Bitcoin-Kursrückgang und den Ängsten vor KI und versucht, Anleger zu beruhigen.",
+   "e": "Die Debatte um einen möglichen KI-Zusammenhang belastet die Stimmung im Kryptomarkt.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0gwdjBZRUpLeXNZS01rdnFGN3dJVFd5N1dFemJTMk1KQkM4WElodGQ2cVVhSUFQX1lZWmNocTNJV2hyMzFybmhEMWxFd0JnOGY5QThHZWFyTnNmeWxMRDdabEJoV2I4SU5TQ3dUc0IyYTZ6d3Etc0VZOEpzaU5YUlJZM1g5VUliQkN2WDFWc245M0x6T1o5N1JOS1ZqeXU1?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-04T06:31:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "a813c27f5c2bc92c",
+   "k": "trading",
+   "titel": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
+   "t": "Asiatische Märkte geben nach, während große Kryptowährungen wegen Sicherheitsbedenken weiter fallen. Anleger werten zugleich die Senatsaussage von Nvidia-Chef Jensen Huang aus.",
+   "e": "Der Rückgang der Kryptowährungen verbindet sich mit der alten Sorge vor KI-getriebenen Bewertungsrisiken im Techsektor.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-04T06:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "d5ddfbfffb708cc9",
+   "k": "finanzen",
+   "titel": "Tech Selloff Drags S&P 500 Futures Lower as Wall Street Awaits November Jobs Report, Weighs Huang Fallout - BigGo Finance",
+   "t": "S&P-500-Futures geben im Techsektor nach, während Anleger auf den US-Arbeitsmarktbericht warten und die Folgen der Huang-Aussage gewichten.",
+   "e": "Der US-Arbeitsmarktbericht beeinflusst die Erwartungen an die Zinspolitik der Fed und damit die Bewertung von Aktien.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aaWp6MkdLRkNCdHNhc08ySG9NN1lXeGRteWJuNTdpSTlpZU53dEQzVW5oUkZoaWZiSklmS2RBUU5VVkZGQXNSTWkyQUFNN3NpY3cxM1VnRE1YNXhfSWlzempDSTlCVjJKbFJYVkNaTjFaM1AweUE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-04T06:26:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "dff467d3d4845f3f",
+   "k": "trading",
+   "titel": "Guidewire schlägt die eigenen Ziele – Aktie stürzt trotzdem um rund 15 Prozent - AktienCheck.de",
+   "t": "Guidewire übertrifft die eigenen Ziele, die Aktie fällt dennoch um rund 15 Prozent.",
+   "e": "",
+   "tk": "GWRE",
+   "p": false,
+   "s": 7,
+   "x": "Der genaue Auslöser des Kursrückgangs geht aus der Meldung nicht eindeutig hervor; die Ziele wurden laut Meldung übertroffen, der Kurs fiel trotzdem deutlich. Das spricht für eine Enttäuschung bei Ausblick oder Erwartungen, ist aber nicht belegt. Kurzfristig lässt sich schwer sagen, ob die Schwäche anhält oder sich eine Gegenbewegung anschließt, da wichtige Kursmarken in der Meldung fehlen. Bei Einzelwerten nach starken Ausschlägen können die Schwankungen schnell ausfallen.",
+   "r": "neutral",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbGUyZTZuZktHbk9xSDdSNWstMm1ZZjB3VVZyUDIzSU9aZXFnbFJ0cWZSaS1lQ1M5ZUVSWVFWcXY3cTh5bHZVeWhHdV9TVEtNTFU1b0hUVVNzcThwVWk2MFc0QkVDdV9kS2RjZDBuVFM3QVRsUUZvdjROLW1mVzJIN0wyNWhxbFk?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-04T06:20:56+00:00",
+   "tag": null
+  },
   {
    "id": "83c985db592aa65f",
    "k": "trading",
@@ -2020,6 +2185,22 @@
    "tag": null
   },
   {
+   "id": "ab5d7e0c9188b05e",
+   "k": "trading",
+   "titel": "Lockheed Martin Aktie News: Lockheed Martin am Abend fester - Finanzen.net",
+   "t": "Die Lockheed-Martin-Aktie notiert am Abend etwas fester.",
+   "e": "",
+   "tk": "LMT",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdUN0NXZVQ1BOLVRPOVZaVTg1ZFZOY2Izcnd3RkJPa2lodlFEVHBwamFXOGVNRGN1UWhpWHZGYUc1d0ZqTWdtS0FFZHBLWkRmTkFBMW9GSVlJSHlRaDFUMWt1TDJuUlI2VU4zQ3VQZXROR21tUDhVYkZlTW9wa2VHOHg5eWtMNy1yVVVOUDZSczVVdEZFeWNMcGJ3ZFo?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-04T00:56:15+00:00",
+   "tag": null
+  },
+  {
    "id": "4cc3d259eb13c66c",
    "k": "welt",
    "titel": "Brexit-Folge: EU-Kommission will britische Zölle auf E-Autos abwenden",
@@ -2388,7 +2569,10 @@
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNci13UUZYX0k4SlpsTGJzQjZOa0VqUEJjUmRjcnlTTllPdzRZcnM4clk1N0I0ZEVWQ2RKZEJmS3BkVEN5bWNVaEE3R25ES0dTdkttWUhXaDlFanZSdkI1TE94akhtTEROd2dLaGtjNjBMWVBOTGZBTy1iR19rcnpZbFRPNjJVeEo1TlVtWTBYNUxPMTNBZ1lRN1hvY2ExQVU1LVNqRG0wSW9yS2EwNjVGYVllejMzRVYwS0h3OC1YZ3dMaUJNaGpDb3dQMnFVZ3UySjVFeUlBc1JLVi1nZV9xUXI4THBlQQ?oc=5",
    "quelle": "Investing.com Deutsch",
    "zeit": "2026-12-03T22:55:00+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "AktienCheck.de"
+   ]
   },
   {
    "id": "4bcb52273198a225",
@@ -6364,183 +6548,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-03T15:09:28+00:00",
    "tag": null
-  },
-  {
-   "id": "610d368e7b474f35",
-   "k": "trading",
-   "titel": "Berkshire Hathaway Aktie News: Berkshire Hathaway verzeichnet am Donnerstagnachmittag Verluste - Finanzen.net",
-   "t": "Berkshire Hathaway verliert am Donnerstagnachmittag an Wert. Die Meldung nennt keine konkrete Ursache.",
-   "e": "",
-   "tk": "BRK.B",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjNjTjBTOEl1eGh0cl9Fc0lNY05HWjFiY3NBZ1JIRk9GaFlOU0pjYXkxVmRZV292Vk5heTFCekl0QXRZbVVZWU1yclU3b2VyZmotWGdRM01UMEkxTnBMME5zcG9waWdFM2VJT3lyOHhjeWxlOEJrZkVoNEIyVjc0VjNFaHRZTm5NNWY3NTZxZVNaX251dUpUN3NQY1VuSEV1LTEw?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-03T15:09:28+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "46b67095bf2296f7",
-   "k": "trading",
-   "titel": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz am Donnerstagnachmittag billiger - Finanzen.net",
-   "t": "Die Vorzugsaktie von Volkswagen notiert am Donnerstagnachmittag niedriger.",
-   "e": "",
-   "tk": "VOW3",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMXJMcU1VOWJ0bUNHQ1JkUWcxYlJodmtVMXlsblVldlZyaVgwdUVXY0FMWVZxbWRlek4xUkU0bnZTRzB4UXM2Sklfa2dRQUtTdUMyMGFWbkV3eDEwakIxS2ZFM1JILU85MnhCc0phNW5sNVBHSzFSM2VxRzR3RElqLURCMElpTU9WR2FKSXc4Z2ktblFzQk5oZ1hR?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-03T15:09:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "5ea51306b48c3bc6",
-   "k": "welt",
-   "titel": "Syrian Navy Head Dies in Incident at Saudi Military Base",
-   "t": "Der syrische Marinechef ist bei einem Zwischenfall auf einem saudischen Militärstützpunkt gestorben. Saudische und syrische Staatsmedien berichten von getöteten und verletzten syrischen Marineoffizieren, Details fehlen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-03T15:07:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "df51fc2d3d67319f",
-   "k": "nrw",
-   "titel": "Schiene.NRW konstituiert sich - Kreis Unna",
-   "t": "Das Gremium Schiene.NRW hat sich konstituiert. Es befasst sich mit der Schieneninfrastruktur im Kreis Unna und in Nordrhein-Westfalen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOeG44M1UtakROWFhOUEc1c1puUE9EaGVmLUN0aGNXX1BkN1AxWWh4RGZtUXpPdFgwSWJEMFJCSnVsZEZHSlpDTHRqRlY4a0x3XzZZR0pORVp5Wnl3OUhXUUVrT0R6STJlLUFucHZNSkloRGtZbmVtVGp0STViU21QX05EMjhvbS16YnVPWk1MbXptUFBpaVUtM1pvUTYxZXF3anNaZndUUmZid1hZNXJpZDlPaTdBTkxRdlNzUTFmSS11Z002RUZramFhZG9oZTdxQXFxMzNoa0xCNmotbmRnS3NwSVhlQmduakJQV0JicGUtek1zSmh2bnRVaDFtY3d0ejNHaXFSX2VKOWdXelBpTl96ZnRiRHktMS1HUm5nQTB0MTRrR0ZsZGdaWkV3RTk1aWJF?oc=5",
-   "quelle": "Kreis Unna",
-   "zeit": "2026-12-03T15:03:16+00:00",
-   "tag": null
-  },
-  {
-   "id": "734ede40d9c074ec",
-   "k": "welt",
-   "titel": "Emissionsrechtehandel: Werden Flugreisen bald teurer?",
-   "t": "Die Luftfahrt wehrt sich gegen eine Ausweitung des EU-Emissionshandels auf den Flugverkehr. Der Reisekonzern TUI befürchtet höhere Ticketpreise.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/eu-emissionshandel-iata-warnt-vor-21-euro-aufschlag-pro-passagier-201740254.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-03T15:02:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "c8606cff612d3fb8",
-   "k": "finanzen",
-   "titel": "Geldanlage: Aus diesen Branchen flüchten viele Deutsche mit ihrem Geld",
-   "t": "Laut Daten des Brokers Flatex haben 450.000 deutsche Anleger im November gehandelt. Ein Sektor wurde stark verkauft, obwohl er zuvor zu den Gewinnern zählte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-aus-diesen-branchen-fluechten-viele-deutsche-mit-ihrem-geld/100261503.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T15:02:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "ff13b8110076815f",
-   "k": "usa",
-   "titel": "Trump erkundigt sich nach Nachfolger für Hegseth - WEB.DE",
-   "t": "Trump erkundigt sich nach einem Nachfolger für Verteidigungsminister Hegseth. Zuvor hatte er Gerüchte um eine mögliche Ablösung zurückgewiesen.",
-   "e": "Die Nachfolgesuche widerspricht den bisherigen Dementis und macht eine Personalentscheidung wahrscheinlicher.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYTNXM2dQbkl6QktPaEVITE5oRVlsVDB4RjdQQWpsVHNwRUhzVnNSZU9wS3hOQXloeWJTdEJ3XzVvSzV6WTFWbV9CakRCMkRuaDhTSVRMZ1cxYUN1RmZ4LU9TWHNLbUd2QV83bVNzZ0owTUx1OENUazNfRm9PRnZHM0lZNm5uZFBhRldnZGRrdw?oc=5",
-   "quelle": "WEB.DE",
-   "zeit": "2026-12-03T15:00:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "38d951edb9a361b0",
-   "k": "nrw",
-   "titel": "Winterdienst in Iserlohn und Hemer: Beim Volleinsatz Streukilometer bis kurz vor Rom - Ikz-online",
-   "t": "Der Winterdienst in Iserlohn und Hemer ist im Volleinsatz, die gestreute Strecke entspricht laut Bericht fast der Entfernung nach Rom.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc1VsTkEyX0RISkxqazlBbjBveFJ6UXA4UWcwcVhRSFYyWEtmQzhwZ0hJYzcyQnNNNjlVbWhOZFpCaXFyZFNUbW1pSWtIWXdkU2JTanFkUTVheDM2Z19qblZ0cVNtNUZIZ1JBT29Wak1qbkNyTF9fbFdleHA4QTlBU1QyRXFxd2UycWV5dGV0ZmR4dEUwNnFmNjlOQUhQUEpQclNyVzk2b2poTEFwSE5zd2NQY2JkSXlMNmpabk5BVzQyb1Y5aUNWLWlSZmFHVWo5SGNXeHV6VzkzVkRPM1V0S1Nn?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-03T15:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "80fa4181feebfe4e",
-   "k": "finanzen",
-   "titel": "Gold: Umschichtungen in Kryptowährungen und Fed-Risiken prägen den Ausblick - TD Securities - www.tmgm.com",
-   "t": "TD Securities sieht im Ausblick für Gold Umschichtungen in Kryptowährungen und Fed-Risiken als prägende Faktoren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ2tJYTNodG9qNkVmVGI3aUNSNVFhVkdkcjFiWngxRko1cWl1b0JESTRVc2c4Y2lWYlowWk16d2hFS2pPTUt3NTVNTWg4c0dTU21WT0pzTllHNWt1U3RaTTRJaGFELVVMOTR2YmdWMUh3RWVvVndBMHU3NW1Vc3owMXR6VXNPTnJ5YmxRelM1dXE1Nm0zLVRTSDB6dzY0WXBvdnh1T3Y2Snc4X1RiWjdJZkVmUnpFbzFsTDhRVW5mT3d0YXBOMTJZ?oc=5",
-   "quelle": "www.tmgm.com",
-   "zeit": "2026-12-03T14:59:08+00:00",
-   "tag": null
-  },
-  {
-   "id": "1eef23195d95c7d9",
-   "k": "finanzen",
-   "titel": "Warren Buffett mourned as far more than a great investor",
-   "t": "Der Investor Warren Buffett ist im Alter von 96 Jahren friedlich gestorben. Weltweit gibt es zahlreiche Würdigungen.",
-   "e": "Buffett hat als Chef von Berkshire Hathaway jahrzehntelang die Anlagekultur und die Debatte über Value-Investing weltweit geprägt.",
-   "tk": "",
-   "p": false,
-   "s": 9,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-03T14:58:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "36faf8221e9a986c",
-   "k": "welt",
-   "titel": "Hezbollah Protests Spark Violence in Standoff With Lebanon",
-   "t": "Anhänger der vom Iran unterstützten Miliz Hezbollah sind in Libanon bei Protesten gegen die Strafverfolgung von Mitgliedern, die Sprengstoff transportiert haben sollen, mit Soldaten zusammengestoßen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/middle-east/hezbollah-protests-spark-violence-in-standoff-with-lebanon-2076d54d?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-03T14:58:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6553,7 +6560,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 18
+    "n": 17
    },
    {
     "name": "Tagesschau Ausland",
@@ -6618,7 +6625,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 21
+    "n": 22
    },
    {
     "name": "WSJ USA",
@@ -6684,9 +6691,8 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6696,7 +6702,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 35
+    "n": 17
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6711,7 +6717,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 34
+    "n": 33
    },
    {
     "name": "Google News NRW",
@@ -6726,17 +6732,15 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 18
+    "n": 34
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 34
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
