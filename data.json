@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-04T10:02:00.798170+00:00",
+ "aktualisiert": "2026-12-04T10:16:23.369175+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,07 €",
-   "delta": -0.6795681004674203
+   "wert": "130,06 €",
+   "delta": -0.6910215425469324
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,78 €",
-   "delta": -2.4909609381002618
+   "wert": "44,71 €",
+   "delta": -2.639025219646618
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.401 $",
-   "delta": -4.651464860199333
+   "wert": "50.349 $",
+   "delta": -6.30527610605196
   },
   {
    "name": "Ethereum",
-   "wert": "1.544 $",
-   "delta": 1.1482636705451505
+   "wert": "1.546 $",
+   "delta": 0.7597245831560859
   },
   {
    "name": "Gold",
-   "wert": "3.662 $",
-   "delta": -2.8746427948505238
+   "wert": "3.660 $",
+   "delta": -2.948895627662651
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.849",
-   "delta": 0.13931258953099324
+   "wert": "25.846",
+   "delta": 0.13102209034259182
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,05",
-   "delta": 14.03034151667908
+   "wert": "20,96",
+   "delta": 13.542800864113701
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,28 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.401 $",
-   "delta": -4.651464860199333
+   "wert": "50.349 $",
+   "delta": -6.30527610605196
   },
   {
    "name": "Ethereum",
-   "wert": "1.544 $",
-   "delta": 1.1482636705451505
+   "wert": "1.546 $",
+   "delta": 0.7597245831560859
   },
   {
    "name": "Solana",
-   "wert": "66 $",
-   "delta": 2.1267416445845626
+   "wert": "67 $",
+   "delta": 1.6038075784945027
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,80 $",
-   "delta": -1.8492183488203362
+   "wert": "82,81 $",
+   "delta": -1.8373643896837155
+  },
+  {
+   "name": "EUR/USD",
+   "wert": "1,0827",
+   "delta": null
   }
  ],
  "basiszins_seit": "01.07.2026",
@@ -126,6 +136,102 @@
   ]
  },
  "items": [
+  {
+   "id": "bb53ef4ea44ead84",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Ford-Aus: Ott wirft Landesregierung Untätigkeit vor - n-tv.de",
+   "t": "NRW-Oppositionspolitiker Ott wirft der Landesregierung im Zusammenhang mit dem Ford-Aus Untätigkeit vor.",
+   "e": "Der Streit betrifft Arbeitsplätze in NRW und die politische Verantwortung für den Strukturwandel in der Autoindustrie.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcmpYd3ZzSVIzdXl0M1dBRllHcjluUG14MXV0V2ZsSVV3UlBIc0h6WDNJODgyRmJPTWdXdVBHb0tnR0VwU2QydGNiU2VuS1F6RE45cTZyLXRic0tBUGJXTkNiTjVHR3hlZ2NVODJnNWlMVXVKeENmNlJWWnBXOHoxM2loWTJSX1J3NzdQQ2w2Z2pMMGM1bU01bktnTzhVRENsU1ZkTXBHM2dwZUpubU5zWDRsWjZDSjd5UUE?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-04T10:12:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "285bb83b6564d730",
+   "k": "welt",
+   "titel": "Lernfähig dank KI: Ein Roboter skatet für die Zukunft der Menschheit",
+   "t": "An der TU Darmstadt lernen Roboter per KI, Tricks auf dem Skateboard auszuführen. Die Forscher sehen darin Training für künftige Arbeitsabläufe.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/sollen-so-gut-wie-menschen-werden-roboter-lernen-skateboard-tricks-accg-201716076.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-04T10:09:56+00:00",
+   "tag": null
+  },
+  {
+   "id": "57107139656e386b",
+   "k": "deutschland",
+   "titel": "Economic Challenges: Rentenreform: Wer zahlt, wenn der große Wurf ausbleibt?",
+   "t": "Die Koalition hat sich bisher nicht auf eine umfassende Rentenreform geeinigt. Bert Rürup und Michael Hüther erklären, warum Verschiebungen teurer werden.",
+   "e": "Nach Einschätzung der beiden Ökonomen verteuert jeder weitere Aufschub die spätere Reform.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/audio/economic-challenges-podcast/economic-challenges-rentenreform-wer-zahlt-wenn-der-grosse-wurf-ausbleibt/100274974.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T10:08:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "963de7bb67ee2b25",
+   "k": "finanzen",
+   "titel": "EZB-Blog: Europa muss Ressourcen neu ausrichten, um dem Technologiewettbewerb mit China zu begegnen - MarketScreener Deutschland",
+   "t": "Ein EZB-Blogbeitrag fordert, dass Europa seine Ressourcen neu ausrichtet, um im Technologiewettbewerb mit China bestehen zu können.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOa1YzZkZaTlBZaUR1eThTNk9FenlGbWNrNVVXdXRHRS16YnhDbTJYSC1vcEVNckFScnVST09oOElDcTVMWFctaG5WYTZBRGVhWk52bThZRmhFN1VVTFJXM25fSV8wSGNJUTJvaWpLblpvekctSGRCY1NjeXQtUEpJYWphV2Riam1uT1dxWGxSXzN0RzNSQ0lDYkRteF9PbmdYYXVRSFJFM05NNlFMcFhaMV9VMzhua2Y4ZkJvaV9kdUdhc0ZhTGcxQ19oeUNPYVBsYVl2OHJNSmEzYWdVaVlSSDEtTThhUkZzbVZJQk5oQTBHNEx6N1E?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-12-04T10:04:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "910a45be4d8672f8",
+   "k": "usa",
+   "titel": "Explosive report sparks online uproar over data showing true cost of immigrant household welfare",
+   "t": "Eine Studie des Center for Immigration Studies beziffert die bedarfsgeprüften Sozialleistungen für Haushalte mit eingewanderten Haupteinkommensbeziehern auf 13.435 Dollar. Das sind 76 Prozent mehr als bei Haushalten mit im Inland Geborenen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/explosive-report-sparks-online-uproar-over-data-showing-true-cost-immigrant-household-welfare",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-04T10:00:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "c26f9bfaee1cd758",
+   "k": "finanzen",
+   "titel": "Konjunkturausblick: OECD erwartet nur verhaltenes Wachstum in Deutschland",
+   "t": "Die OECD erwartet für Deutschland nur verhaltenes Wachstum. Laut Meldung werden Ersparnisse, Energievorräte und staatliche Finanzpolster knapper, obwohl der weltweite KI-Boom die Wirtschaft antreibt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/konjunkturausblick-oecd-erwartet-nur-verhaltenes-wachstum-in-deutschland/100275068.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T10:00:05+00:00",
+   "tag": null
+  },
   {
    "id": "f1f2bab932a52dfb",
    "k": "deutschland",
@@ -220,6 +326,22 @@
    "link": "https://www.handelsblatt.com/unternehmen/industrie/chemiebranche-alzchem-peilt-bis-2030-milliardenumsatz-an/100275053.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-04T09:36:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "cfbec2151653a138",
+   "k": "trading",
+   "titel": "Charles Hoskinson warnt: Satoshis Bitcoin könnten gestohlen werden, wie reagiert der Bitcoin-Kurs? - BeInCrypto",
+   "t": "Charles Hoskinson warnt, dass Satoshis Bitcoin gestohlen werden könnten. Die Meldung fragt, wie der Bitcoin-Kurs darauf reagiert.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55dFNoa1V5bW5yLWNFNngtM3VlVHBOX1pVaVJNZU96R0dZeldhQXJPM04wU2JwTUhyejFDVFBldXBuVGNJM2NvWHo5UEk5WlNDcERtQWZULTJocld0MVZ3ZEF0YkQ0UUNtRXNZc09adUdpSWZwZEo4?oc=5",
+   "quelle": "BeInCrypto",
+   "zeit": "2026-12-04T09:36:00+00:00",
    "tag": null
   },
   {
@@ -364,6 +486,22 @@
    "link": "https://www.handelsblatt.com/technik/forschung-innovation/klimawandel-weltklimarat-kann-weiterarbeiten-streit-um-berichte-bleibt/100275046.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-04T08:57:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "627a4739e8dea39f",
+   "k": "deutschland",
+   "titel": "Jetzt fließt Strom für mehrere Millionen Menschen nach Philippsburg - Badische Neueste Nachrichten",
+   "t": "Laut Badische Neueste Nachrichten fließt nun Strom für mehrere Millionen Menschen nach Philippsburg. Die Meldung nennt in der vorliegenden Kurzfassung keine weiteren Details.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWhNdmlEWDBoLU1oaTFiVHgtSjlJZ3hvZTdVNktKeVpkR2RndjFyMHB1UFNQVHd6WmpJN25LcjNBOVF3eC02cWFOZHlRZlpVbkRZZ0l5eHU0Zk5lQVNHb2RxNElGVkFzUG0wYndKVzg2NC1KQS1leDdxVEVkMXRtRVBsOFNrSVNOZFVXN3pNSkJhMy1DdklpV1NBaFhyTXRvMDdVX2RSNXhBbUFETE9nN3l2MFdXMnM?oc=5",
+   "quelle": "Badische Neueste Nachrichten",
+   "zeit": "2026-12-04T08:56:26+00:00",
    "tag": null
   },
   {
@@ -3223,6 +3361,22 @@
    "tag": null
   },
   {
+   "id": "70701c6f63af133d",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Strittige Jagd für einen widerstandsfähigen Wald - tagesschau.de",
+   "t": "In Nordrhein-Westfalen gibt es Streit um die Jagd im Zusammenhang mit einem widerstandsfähigen Wald. Details zu den Positionen nennt die Kurzmeldung nicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLWRzVnZoT0FPdUxEc3IxaFQyYmdIQ3FKTGl5YmVUZVNaaGlCNzYzYlhsaE4ydHZleTJ5clgzNnRlcG9KVXBJanJsX1pVamFDS213czgyTlotRkYzdUdtQXZKRDFhMWg2VzhfWF82N2ZZbUJod2ZDX0FYdHJvbDJoTmJzY3g0aThOcGtZWTdmVlEtakplbmFheU1qcm0zazZQZUZNZ3lvNWZoal8wbC00Ri1IbjE2QUFxRU5tbmpKbm5teG9DMFAzQkpLUERMLWtpVWRENUJMekJhMFg1R2w2NA?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-04T03:56:00+00:00",
+   "tag": null
+  },
+  {
    "id": "54fb5a68e6a6714e",
    "k": "trading",
    "titel": "Robotaxis: Musk: Tesla sollen 2027 überall autonom fahren können",
@@ -3812,7 +3966,10 @@
    "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
    "quelle": "CNBC",
    "zeit": "2026-12-04T01:18:19+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "Finanzen.net"
+   ]
   },
   {
    "id": "66d87fcaba2d9d52",
@@ -6398,150 +6555,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-03T18:08:20+00:00",
    "tag": null
-  },
-  {
-   "id": "aeb11359f5324bd1",
-   "k": "usa",
-   "titel": "Fort Hood gunman claims Trump green lit execution because he’s Muslim as case heads to Supreme Court",
-   "t": "Der Fort-Hood-Attentäter Nidal Hasan wirft Trump vor, seine Todesstrafe wegen seines muslimischen Glaubens genehmigt zu haben. Seine Anwälte wollen vor dem Supreme Court eine Aussetzung wieder einsetzen lassen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/fort-hood-gunman-claims-trump-green-lit-execution-because-hes-muslim-case-heads-supreme-court",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-03T18:06:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "a058fce04f153b99",
-   "k": "trading",
-   "titel": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-   "t": "Trump Media hat die Konditionen seiner bitcoingestützten Kredite offengelegt; Kreditgeber sind Coinbase und Blockchain.com. Ein Bitcoin-Ausverkauf setzt die Sicherheiten unter Druck.",
-   "e": "Fallen die Bitcoin-Kurse weiter, sinkt der Wert der hinterlegten Sicherheiten, was den Druck auf die Finanzierung erhöht.",
-   "tk": "DJT, BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-03T18:06:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "d9687ed63876b4ff",
-   "k": "trading",
-   "titel": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
-   "t": "Alte Bitcoin-Minings-Belohnungen im Wert von rund 47 Millionen Dollar aus der Frühzeit des Netzwerks wurden am Donnerstag bewegt. Galaxy Research sieht eine gemeinsame Verbindung zwischen den Wallets.",
-   "e": "Bewegungen alter, lange ruhender Coins werden am Markt oft als Verkaufssignal wahrgenommen, ihre Ursache ist hier aber nicht belegt.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
-   "quelle": "Decrypt",
-   "zeit": "2026-12-03T18:04:54+00:00",
-   "tag": null
-  },
-  {
-   "id": "454164d4bdf983f9",
-   "k": "trading",
-   "titel": "Starknet-Kurs steigt um 60 % nach wichtigen Neuigkeiten zur Unternehmensführung - BeInCrypto",
-   "t": "Der Starknet-Kurs ist nach Neuigkeiten zur Unternehmensführung um rund 60 Prozent gestiegen. Details zu den Neuigkeiten gehen aus der Meldung nur teilweise hervor.",
-   "e": "Ein so starker Anstieg bei einem kleineren Coin kann schnell wieder abgegeben werden, wenn der Auslöser an Gewicht verliert.",
-   "tk": "STRK",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCOUJGeWN3TmIzXzUyYnZNR0xiS01oRFZoZFpGdVBrLUh2OTdYZkpfQVl4OTZuaTBUWEJRYjF2UmpkTzRLNDFxclZFbGlncDFwY3lFenBueS1oN3UwelJfSDVObGhiWE85OU5idDFMOWpObDZV?oc=5",
-   "quelle": "BeInCrypto",
-   "zeit": "2026-12-03T18:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e4a271afd0f79535",
-   "k": "usa",
-   "titel": "GOP senators clash in public hearing: 'You're not going to keep your word'",
-   "t": "In einer Senatsanhörung haben sich die Republikaner Josh Hawley und Bill Cassidy heftig gestritten. Hawley warf Cassidy vor, sein Wort nicht zu halten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/gop-senators-clash-public-hearing-youre-not-going-keep-your-word",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-03T17:58:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "6a41576aa7223ab2",
-   "k": "finanzen",
-   "titel": "Straffungszyklus der Fed könnte bei anhaltend hoher Inflation bis März andauern, sagt Morgan Stanley - MarketScreener Schweiz",
-   "t": "Laut Morgan Stanley könnte der Straffungszyklus der Fed bei anhaltend hoher Inflation bis März andauern.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNzdGbTZYa3NQbnlrN0hTWDZvaEZYanphQjNubTd5NHpQWVM3Z1c0b0luaEV5TGVuTWlDR0dvSXc0S0pjSU9zTVJIS3VaZmhzZmZ1b05qRThralZhNHlPa29LQTl4RTJpM1JjYURoQ3NZdnZkSmNyMkg2MHJXQWZYMWJFdGhZOHA5cHRoMnlWWUVrQ2EzUE9EQ2NBYXc1R3NzSXI0c3N5UGVHc3drNkIyM0Z5YldqZWtoOHVyN3FZcFZ4cWFvdGtTb19SdDljMERwRFZTZzd2NnQ3Q1d2UTBmb2hvcTZNQkh1eFZobDF2MVBJaVhIbGtZT2NqWQ?oc=5",
-   "quelle": "MarketScreener Schweiz",
-   "zeit": "2026-12-03T17:57:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "56aacdec0114e0b6",
-   "k": "trading",
-   "titel": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
-   "t": "Krypto-Größen wie CZ, Michael Saylor und die Winklevoss-Zwillinge reagieren auf die Warnung vor Post-Quanten-Risiken. Bitcoin war zuvor nach der NSA-Warnung um rund 15 Prozent gefallen. Die Akteure sehen darin eine Aufforderung zur Vorbereitung, nicht einen Sicherheitsbruch.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
-   "quelle": "The Block",
-   "zeit": "2026-12-03T17:56:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "11a6e5d9dcf06061",
-   "k": "finanzen",
-   "titel": "Italien bewertet Bankenabgaben nach Warnung der EZB neu - Informat.ro",
-   "t": "Italien prüft seine Bankenabgaben nach einer Warnung der EZB neu.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdzBmVUJmcDVWWE9HWUp6YWI1dEI3STctWElqLXdVVjU4dUNfRlBjRXc3UjZtNUxhV3k3OUZ0SGtvUjNuQjZXazh3VWhNSGJYNVZpN1RGaEZLYkZpQWJMSE1HcHlwd0phVmVIYXBkaUlrRnhIVF85bFBkS3dHX2pSS2ltbnl4SWtVNFp2czhKOUVqdXlIZC1keVMxaHg?oc=5",
-   "quelle": "Informat.ro",
-   "zeit": "2026-12-03T17:55:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "19d938f3e7e9e739",
-   "k": "deutschland",
-   "titel": "Patienten steuern: Türsteher für Facharztpraxen",
-   "t": "Carsten Linnemann denkt an eine Termingarantie für Kassenpatienten. Kritisiert wird, dass damit eine Primärversorgung mit Steuerung der Patienten verbunden werden könnte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/linnemanns-termingarantie-ein-koeder-fuer-die-primaerversorgung-201740809.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-03T17:53:34+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6696,7 +6709,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 36
+    "n": 17
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6711,13 +6724,12 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 32
+    "n": 34
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
@@ -6727,18 +6739,15 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 30
+    "n": 29
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 40
+    "n": 37
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da",
-   "EUR/USD: HTTPSConnectionPool(host='api.frankfurter.dev', port=443): Read timed out. (read timeout=15)"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
