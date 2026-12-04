@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-04T11:46:28.366015+00:00",
+ "aktualisiert": "2026-12-04T12:01:35.793224+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,48 €",
-   "delta": -0.37032516432050633
+   "wert": "130,52 €",
+   "delta": -0.3397826521084446
   },
   {
    "name": "iShares MSCI EM",
    "wert": "44,95 €",
-   "delta": -2.122977650139435
+   "delta": -2.1208002342343546
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "51.134 $",
-   "delta": -3.263601041946635
+   "wert": "51.044 $",
+   "delta": -2.6565850092996346
   },
   {
    "name": "Ethereum",
-   "wert": "1.568 $",
-   "delta": 2.7118540467669776
+   "wert": "1.565 $",
+   "delta": 3.0071279437409246
   },
   {
    "name": "Gold",
-   "wert": "3.678 $",
-   "delta": -2.474207875042267
+   "wert": "3.679 $",
+   "delta": -2.426473911091609
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.922",
-   "delta": 0.4235527416122542
+   "wert": "25.952",
+   "delta": 0.5388449172418097
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,13",
-   "delta": 9.046592623788573
+   "wert": "20,05",
+   "delta": 8.613223154841588
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "51.134 $",
-   "delta": -3.263601041946635
+   "wert": "51.044 $",
+   "delta": -2.6565850092996346
   },
   {
    "name": "Ethereum",
-   "wert": "1.568 $",
-   "delta": 2.7118540467669776
+   "wert": "1.565 $",
+   "delta": 3.0071279437409246
   },
   {
    "name": "Solana",
    "wert": "67 $",
-   "delta": 4.090810859379624
+   "delta": 3.8530836013252854
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,60 $",
-   "delta": -2.08629753155265
+   "wert": "82,32 $",
+   "delta": -2.418208387377896
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,70 @@
   ]
  },
  "items": [
+  {
+   "id": "9fb37a7c17c71137",
+   "k": "usa",
+   "titel": "AI boom is driving up Christmas gift prices — and most Americans have no idea: poll",
+   "t": "Laut einer Umfrage treiben KI-bedingte Preissteigerungen die Weihnachtsgeschenke in den USA, ohne dass sich die meisten Amerikaner dessen bewusst sind.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/04/us-news/ai-boom-is-driving-up-christmas-gift-prices-and-most-americans-have-no-idea-poll/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-04T12:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "bf5e020607fca818",
+   "k": "trading",
+   "titel": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+   "t": "Bitcoin fällt weiter und testet die Marke von 50.000 US-Dollar, im Zuge eines Ausverkaufs bei KI-Aktien. Quantenresistente Token legen dagegen zu.",
+   "e": "Der Bitcoin-Kurs reagiert derzeit stark auf die Stimmung am KI-Aktienmarkt.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+   "quelle": "CoinDesk",
+   "zeit": "2026-12-04T11:55:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "c68a62385f3ff2f6",
+   "k": "trading",
+   "titel": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+   "t": "Der Bitcoin-Kursrückgang setzt die neu refinanzierten Schulden von Trump Media unter Druck. Ein Kreditgeber könnte die als Sicherheit dienenden Bitcoin für einen Kredit über 200 Mio. US-Dollar liquidieren.",
+   "e": "Das Beispiel zeigt, dass Kursverluste bei Krypto-Sicherheiten direkte Zwangsverkäufe auslösen können.",
+   "tk": "DJT, BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-04T11:52:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "e8ccd65bdc0e0254",
+   "k": "finanzen",
+   "titel": "Rohstoffe: Ausverkauf am Rohstoffmarkt – nur ein Preis steigt deutlich",
+   "t": "Im November sind die meisten Rohstoffe im Zuge des Kursverfalls bei KI-Aktien deutlich gefallen. Ein Energieträger zählte zu den wenigen Gewinnern.",
+   "e": "Der Rohstoffabverkauf zeigt, wie stark Rohstoffpreise derzeit an der allgemeinen Risikostimmung an den Märkten hängen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-ausverkauf-am-rohstoffmarkt-nur-ein-preis-steigt-deutlich/100273664.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T11:52:37+00:00",
+   "tag": null
+  },
   {
    "id": "10038aa70560e209",
    "k": "finanzen",
@@ -177,6 +246,22 @@
    "link": "https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d?mod=mw_rss_topstories",
    "quelle": "MarketWatch",
    "zeit": "2026-12-04T11:32:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "70b4da0ec320a850",
+   "k": "nrw",
+   "titel": "NRW verwandelt Bad Oeynhausener Kino in Lernort - Neue Westfälische",
+   "t": "In Bad Oeynhausen wird ein ehemaliges Kino zu einem Lernort umgebaut.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa25qX1VEVXRXSWdSb3FOZnE4TS1KelIzWF9rNGQxM2M2RUpfNWFrTUVYOFcwLXpRNVJrQ0FmTmcya01MUHZHbndBT3BqUTExeHJSdVNHYkwza2luNTF0NzJLYzF5OWV5T1FhbXpOYVRiQzJhRUZ2T21ZTnh3Zm4tQXQ1Q0huaFJCX2RiQVJIWnhLb2hEVmkwam8zZ1dIVFF2LTUyMnM2YkVzR09LVmY2d0h0WWtKSmMzVmpUZ1VCUFk?oc=5",
+   "quelle": "Neue Westfälische",
+   "zeit": "2026-12-04T11:31:00+00:00",
    "tag": null
   },
   {
@@ -1032,6 +1117,22 @@
    "tag": null
   },
   {
+   "id": "e3ef7bc3e5a099cc",
+   "k": "trading",
+   "titel": "Core Scientific Aktie: Der Ex-Bitcoin-Miner steigt bis Jahresende komplett aus – perfektes Timing im Quanten-Crash oder teure Wette auf KI? - AktienCheck.de",
+   "t": "Core Scientific will bis zum Jahresende komplett aus dem Bitcoin-Mining aussteigen und sich stärker auf KI-Rechenzentren konzentrieren.",
+   "e": "",
+   "tk": "CORZ",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDRzdFhRRXVpOWtzT1Q3OEJENk43S2RwS1Exd0tJbkdBbWpOcXYxdHFEVE9ac042Q3plam9kemEyck9wdEJOTzBjRmJRVlM1enhfejY0dU92RTc0WFhoaEE0dHZ3TExsVDVBZWhzS0t2Rk9TYWdVR0tod3EyWlIwbTRVN1luMDVOWHg4bDlHWExCcHFBMmJTLUliMjdoTDFqZHpLdy1nN0ZRb0VU?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-04T10:25:07+00:00",
+   "tag": null
+  },
+  {
    "id": "98161dac7016563a",
    "k": "deutschland",
    "titel": "„Mein Nachname ,Weidel‘ ist ein schlesischer Name, mein Vater ist aus Schlesien“",
@@ -1109,6 +1210,22 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTTRnbDVqMzdvckxzQTlVUmZacjVFZ08wNE5pWDR0Q1Fta2Q3MGVfejMzX2tlMjlOS1dud20wbnFDR01FdDE0NzJZUTh0Y25DRlVRWF9vUmZQamFrOGVQS1YwYmZPbklTVUN6OXIyR2Q1Q2ptSFhFelYwUVhpU0M3NUFqRTlYSmlKQ3AwSEY3WEFTZ3pDZ2hSRGpaa0llSFZXdXJyLXROVjdrUktqTE0yUDA4V2RhN2tyTFp0Q3RKVXpId2hqZno3ZDVCWnhobGM?oc=5",
    "quelle": "tagesschau.de",
    "zeit": "2026-12-04T10:08:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "9d51792f41f5edb7",
+   "k": "trading",
+   "titel": "Rheinmetall-Aktie größter DAX-Gewinner: Erholung dank Bundeswehr-Auftrag in Takt - RENK, HENSOLDT & Co. fester - Finanzen.net",
+   "t": "Die Rheinmetall-Aktie war der größte DAX-Gewinner und erholte sich nach einem Bundeswehr-Auftrag. Auch Renk und Hensoldt legten zu.",
+   "e": "Der Auftrag der Bundeswehr stützt den Kurs der Rüstungswerte nach einer Schwächephase.",
+   "tk": "RHM",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZ0ZHVDdPVld6WURzTHpwTHNWMVVRR3RhYW5aT0E1NWVWalA3VjMyRDdjQzNPQkVRTTN5cFNKa25fQmpNVEVyVkZpVUVpX09hcGhiU0I5VUwtVGtMdUdtSGpyWHlPT2t3VGdoX1RhNXI2V0VHRnNMTXVfaXpQNWJSTXNUZTVOaktDeFZ4bENaQ3pUc2xtZjZZLXJXb0RadzkzOWZYaXhEUVFUVEdoamE5SnVRbldrMHo4cXZ4SWpOcExfT1AwLUIwWGdnci1Vc1dPbHpGNjhDWHcyOVFURHRqdU1WcDVMRENkbDBCV21zcThkU0o5Z3FOY3J6WjdIUQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-04T10:05:00+00:00",
    "tag": null
   },
   {
@@ -3583,6 +3700,22 @@
    "tag": null
   },
   {
+   "id": "e241ad935e6621ec",
+   "k": "trading",
+   "titel": "Cintas Corporation Comments on Regulatory Actions to Block Proposed Acquisition of UniFirst - Nasdaq",
+   "t": "Cintas äußert sich zu regulatorischen Maßnahmen, die die geplante Übernahme von UniFirst blockieren sollen.",
+   "e": "Blockierte Übernahmen belasten meist den Kurs des Übernahmekandidaten und beeinflussen die Bewertung beider Unternehmen.",
+   "tk": "CTAS, UNF",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUGFQVWhjZGZlZkRtMmJxX1pYQndkejBYYm1wWXh5dXdRUUlSWUVna08zN0dQMm9VYlJ6ZlVLUGQ3dDF1Vm5BQUJWbWg0N09TRk45eXJLRGJoY1BHSk83ZnpZYmRoTlpDbE9FNVZBR0V6MV9TUDg0Y2VnNnNLRXBsV09OajBERGtpVnpFa2JVaGtSTFUzbTZQQ0pNc3A4UEs1YXZqbnFwbjZLMEhTZGluQnJFdWc?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-04T05:38:00+00:00",
+   "tag": null
+  },
+  {
    "id": "6ee696cdad6a8b12",
    "k": "usa",
    "titel": "Donald Trump: Republikaner stellen ihn bloß - US-Präsident bekommt seinen Willen nicht - News.de",
@@ -5561,6 +5694,22 @@
    "tag": null
   },
   {
+   "id": "2ae467c2d7edf128",
+   "k": "trading",
+   "titel": "Argan Inc (NYSE:AGX) Q3 Earnings Beat Estimates on Strong Power Segment Growth - ChartMill",
+   "t": "Argan hat im dritten Quartal die Analystenerwartungen übertroffen, vor allem getragen vom starken Wachstum im Segment Power.",
+   "e": "",
+   "tk": "AGX",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPemJuNm1YUF9oSDNWR0djdGh3VzVJQzhpaWhLY2E5MjVJY3VsdlczLWlINGowRlZHUVpBd1E4VmJ5dkJUNlF3VVhsclB3TkNDQzlKRTJKRTFRblRGczU5eERTTUJNX3hHR2R3N2tncDRxYzdHYWVjNkNtX3hBZVFNcGttTFpnZnkwdV9PRU5LZDZfNll4TC1UYV9PeTBzTmpleHpBZktoNGpDTkY2X1NYMTh1SUxBSEkxTVdGMG5xczRZLUxt?oc=5",
+   "quelle": "ChartMill",
+   "zeit": "2026-12-03T23:01:05+00:00",
+   "tag": null
+  },
+  {
    "id": "34035d3b0d8f984a",
    "k": "trading",
    "titel": "Starke Quartalszahlen und Aktienrückkauf: SentinelOne-Aktie legt nachbörslich zweistellig zu - Investing.com Deutsch",
@@ -6410,153 +6559,6 @@
    "quelle": "Wisevoter",
    "zeit": "2026-12-03T20:25:28+00:00",
    "tag": null
-  },
-  {
-   "id": "b91983685f284402",
-   "k": "deutschland",
-   "titel": "Konferenz in Hamburg: In einem abhörsicheren Raum sprechen die Innenminister über die AfD",
-   "t": "Die Innenminister der Länder beraten in Hamburg in einem abhörsicheren Raum über die AfD. Diskutiert wird, ob andere Bundesländer weiterhin Polizisten nach Sachsen-Anhalt schicken sollen. Ein Vorstoß eines SPD-Politikers stößt bei Unionskollegen auf Überraschung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/inland/innenminister-sind-uneins-ueber-den-umgang-mit-der-afd-201740817.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-03T20:25:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "948b35fe5baf2ddd",
-   "k": "trading",
-   "titel": "H&R Block, Inc. Outlines Long-Term Strategy and Three-Year Financial Framework at Investor Day and Raises Fiscal 2027 Adjusted EPS Outlook - Nasdaq",
-   "t": "H&R Block hat auf einem Investor Day eine langfristige Strategie und einen Drei-Jahres-Finanzrahmen vorgestellt. Zugleich hob das Unternehmen seine Prognose für das bereinigte Ergebnis je Aktie für das Geschäftsjahr 2027 an.",
-   "e": "",
-   "tk": "HRB",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVHhabHFmRERsZkhlbWFmRTlrSVU4N2xRTURjcXZYMEI0d041X3c0SzFYcnFmNl9ONU5UbHhfSl9SOEtCcEtNdjkwR2hRcmdiekdMSlQ3M1RrTm1rMWtxMHdHN2l0bzd1bHI5cU1Vby1hMGZyNC15NWZLenJXc0dLelRXV2s2NUF5dDJlYzFnRDdKcl9iNEx1eU1lSktKdHVkYk5XdXBlWjR6cVRLMG4xaDlxeW1rTEhMaFNCZg?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-03T20:19:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "de95cdf4991e981a",
-   "k": "trading",
-   "titel": "SEALSQ Celebrates Listing and Commencement of Trading on Euronext Growth Paris - Nasdaq",
-   "t": "SEALSQ ist an der Euronext Growth Paris gelistet und hat dort den Handel aufgenommen.",
-   "e": "",
-   "tk": "LAES",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdnktcTdlZ0pSVExfY2VOZFZ2MFRQbTBLN1ZmNTJKbWVCT3FJbmhaX0F4ZzZucm10ZlNnUmFPY2RMUkpqam1OYXdNeVU0LWNTdE5LZU9CMzNibV9qUzVna2htM2ViT3Bna2IzVEQycmRqWGJEY2RPRUROVk5pNzBTWC01ZjlhOGNiUGxra2ZuSzRmQVF2WE9ERUh4NmpyMU9rYXhGQUp2VQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-03T20:19:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c73411ec2f0165d3",
-   "k": "trading",
-   "titel": "Cisco Aktienanalyse: NSA-Warnung treibt die Aktie über 108 Dollar – trägt das KI-Netzwerkgeschäft den Sprung? - AktienCheck.de",
-   "t": "Die Cisco-Aktie steigt nach einer NSA-Warnung über 108 Dollar. Die Analyse fragt, ob das KI-Netzwerkgeschäft den Kurssprung trägt.",
-   "e": "",
-   "tk": "CSCO",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDZDYzVFMlc0ZHVlOWVIUVlxYW5vN0dLNHFRT2hBbG01bjQwM1ZfcE5aVjNFZnZ5QWdid0ZSSHctdFdIZlRLNmd2cExZbjNXRW9OUm5JV3B2OFh2aG50Y3Z0c2gtTmJPTUtfaEJDYjcxVTE5LUJEMkpuSUVZWThzZzBaNDU0WF9BR1ZRQzlWbGR3enppZi1mbFFTcE1LYnRieFYyZWRGMTdsWk5XcnNN?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-03T20:16:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "f033ed607a38ddec",
-   "k": "finanzen",
-   "titel": "US-Konjunktur: ISM Dienstleistungen bei 55,8 Punkten, nur 181.000 Erstanträge – wie nah ist die Fed-Zinserhöhung am 9. Dezember? - AktienCheck.de",
-   "t": "Der ISM-Dienstleistungsindex liegt bei 55,8 Punkten, die Erstanträge auf Arbeitslosenhilfe bei 181.000. Diskutiert wird, wie nah eine Fed-Zinserhöhung am 9. Dezember ist.",
-   "e": "Die Daten stützen die Debatte über eine Zinserhöhung der Fed, die bereits im Markt eingepreist wird.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0FESFo1WVZ6WmlWX1pnLUpDV3RjNHBtdlpQeXBubHBmcV9kY2dBLUdpSXlVc2ZiemZQR0ZRbWFuWkc2cE5UQ2IzdWM4YTBsV2tUM3M0YnFyY3VxTG1vNl9Dd1Zwa0c1WkM0Y2NaMFBycjBhQmphcW14TTd6X2x0YTFqRlZ0bG1GM3VHSzE2VTZvNkFlUk83VDVlblZhdzhrVFh2YkljcnhXSS1wd2c?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-03T20:16:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "2bdb4a269bbae2c3",
-   "k": "usa",
-   "titel": "Trump Watch: Kongress setzt Trump mit neuem Epstein-Gesetz unter Druck – Die Trump-News der Woche",
-   "t": "Der US-Kongress hat ein neues Epstein-Gesetz verabschiedet. Demnach kann das Justizministerium verklagt werden, wenn es Informationen zurückhält.",
-   "e": "Das Gesetz erhöht den politischen Druck auf die Regierung Trump in der Causa Epstein.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/audio/trump-watch-podcast/trump-watch-kongress-setzt-trump-mit-neuem-epstein-gesetz-unter-druck/100274915.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T20:11:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "e80f686b4841b2e4",
-   "k": "trading",
-   "titel": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
-   "t": "Vor dem US-Senat räumte Nvidia-Chef Jensen Huang ein, dass Nvidia-Chips illegal nach China gelangten. Er bestätigte, Wissen über die Umleitung gehabt zu haben.",
-   "e": "Die Aussage erhöht den Druck auf Nvidia wegen Exportkontrollen, ein Risikofaktor für den Chipwert.",
-   "tk": "NVDA",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-03T20:10:25+00:00",
-   "tag": null,
-   "auch": [
-    "Decrypt"
-   ]
-  },
-  {
-   "id": "0c7f126d0ca2dc0a",
-   "k": "finanzen",
-   "titel": "Trump says US should lower interest rates, spoke with Fed Chair Warsh - Reuters",
-   "t": "Trump sagt, die USA sollten die Zinsen senken, und hat mit Fed-Chef Warsh gesprochen.",
-   "e": "Politischer Druck auf die Fed für niedrigere Zinsen; die Notenbank entscheidet unabhängig über ihren Kurs.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG81UFU1VnpRd1hnYnR3eWVWTVROYlBBYXFoZmJ1alJqbU9aQ2l4SzA2THZEZnhrNHlJc1BOSnBaRXlYVjdEekVNYl9TdWpPd2xRNnN2b0JWbktUSjZfRnBIQzQ4Z1JROFhncFdzX1ZFT3Z3TXkxSDh2X3NVSUxpZzhRamlVa0N4am9qMm0zNnNRWGdNN0NjTC1aVFFYS0t4dUZhN0hGeEZsYU1SdFVZ?oc=5",
-   "quelle": "Reuters",
-   "zeit": "2026-12-03T20:07:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "b7b167e5fc0ad964",
-   "k": "finanzen",
-   "titel": "Dollar steigt wegen Erwartungen einer Fed-Zinserhöhung und als sicherer Hafen - MarketScreener Schweiz",
-   "t": "Der Dollar steigt, weil Anleger mit einer Zinserhöhung der Fed rechnen und die Währung als sicheren Hafen nutzen.",
-   "e": "Erwartungen an eine Fed-Zinserhöhung stehen im Gegensatz zur Forderung von Präsident Trump nach Zinssenkungen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX3lrU1dheGJrM0FkRXkxaXdYZTJkVlFnS2RSV0xYcUJSSVdNUHB2ODNzVWZzMkZCX2lNTmFqcFpkVk5tUlk3OGRFVGp4bXI1WlJYQ3haOUtxYUthR1Y2d0lDcXpPRGpLa0FGY2FnZllyOGJSVEJCcGtiV2tNYzZKdl9xWkFZWkd4SmE1Mm5iQWV6ZFJHY0xEVE8xWXNTeU9QcWFXRlJhUWRHUmZ2MWFXQ2FmM3BsVWI3YkVlVGZJa1JybEQ2MEhhWEZMTHliZ29hMWxCXzBoeG9oZ1cw?oc=5",
-   "quelle": "MarketScreener Schweiz",
-   "zeit": "2026-12-03T20:04:16+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6664,7 +6666,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "The Block",
@@ -6720,13 +6722,14 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 31
+    "n": 29
    },
    {
     "name": "Google News NRW",
@@ -6735,23 +6738,23 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 28
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 40
+    "n": 38
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
