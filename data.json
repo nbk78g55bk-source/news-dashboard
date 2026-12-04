@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-04T09:16:35.500277+00:00",
+ "aktualisiert": "2026-12-04T09:31:50.310812+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,07 €",
-   "delta": -0.34477800929393343
+   "wert": "129,93 €",
+   "delta": -0.4520412604563595
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,77 €",
-   "delta": -1.0061711696588316
+   "wert": "44,75 €",
+   "delta": -1.0393415988339871
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.937 $",
-   "delta": -8.740662982281682
+   "wert": "50.856 $",
+   "delta": -7.951887431228701
   },
   {
    "name": "Ethereum",
-   "wert": "1.547 $",
-   "delta": -1.320299659535986
+   "wert": "1.546 $",
+   "delta": -0.8931144217083619
   },
   {
    "name": "Gold",
-   "wert": "3.664 $",
-   "delta": -2.8322126046721685
+   "wert": "3.659 $",
+   "delta": -2.964806948979537
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.805",
-   "delta": -0.02847316740832717
+   "wert": "25.829",
+   "delta": 0.06396202447742638
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,20",
-   "delta": 14.842909270954685
+   "wert": "21,30",
+   "delta": 15.384621107138452
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.937 $",
-   "delta": -8.740662982281682
+   "wert": "50.856 $",
+   "delta": -7.951887431228701
   },
   {
    "name": "Ethereum",
-   "wert": "1.547 $",
-   "delta": -1.320299659535986
+   "wert": "1.546 $",
+   "delta": -0.8931144217083619
   },
   {
    "name": "Solana",
    "wert": "67 $",
-   "delta": 0.06127692317063818
+   "delta": 0.8436316862308714
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,07 $",
-   "delta": -1.529161452131711
+   "wert": "82,92 $",
+   "delta": -1.7069708391809324
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "dc1a2dce1af42ec3",
+   "k": "deutschland",
+   "titel": "Auto fängt in Parkhaus Feuer – 100 Autos beschädigt",
+   "t": "In einem Parkhaus in Kassel sind drei Fahrzeuge ausgebrannt, weitere 100 wurden beschädigt. Mehrere Menschen waren eingeschlossen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/article6b127827ddca4313c1252a90/kassel-auto-faengt-in-parkhaus-feuer-100-autos-beschaedigt.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-04T09:24:26+00:00",
+   "tag": null
+  },
   {
    "id": "e31aad631d8ca10d",
    "k": "deutschland",
@@ -6531,22 +6552,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-03T17:28:26+00:00",
    "tag": null
-  },
-  {
-   "id": "39db24cbafe48209",
-   "k": "usa",
-   "titel": "US-Kabinett: Trump tritt Gerücht um mögliche Hegseth-Ablösung entgegen",
-   "t": "Trump weist das seit längerem kursierende Gerücht zurück, er erwäge, Verteidigungsminister Hegseth abzulösen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/us-kabinett-trump-tritt-geruecht-um-moegliche-hegseth-abloesung-entgegen/100274907.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T17:27:57+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6670,7 +6675,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "CNBC Investing",
@@ -6701,7 +6706,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 18
+    "n": 37
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6735,13 +6740,12 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 37
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
