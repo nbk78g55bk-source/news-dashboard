@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-05T01:15:53.095692+00:00",
+ "aktualisiert": "2026-12-05T01:31:00.827395+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.604 $",
-   "delta": -16.27623328536865
+   "wert": "44.117 $",
+   "delta": -16.800415738529313
   },
   {
    "name": "Ethereum",
-   "wert": "1.394 $",
-   "delta": -13.68929603128203
+   "wert": "1.384 $",
+   "delta": -14.068841554604534
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.604 $",
-   "delta": -16.27623328536865
+   "wert": "44.117 $",
+   "delta": -16.800415738529313
   },
   {
    "name": "Ethereum",
-   "wert": "1.394 $",
-   "delta": -13.68929603128203
+   "wert": "1.384 $",
+   "delta": -14.068841554604534
   },
   {
    "name": "Solana",
-   "wert": "57 $",
-   "delta": -18.596844689968574
+   "wert": "56 $",
+   "delta": -19.249329189770428
   },
   {
    "name": "Rohöl WTI",
@@ -2943,6 +2943,22 @@
    "link": "https://www.welt.de/mediathek/talk/meine-welt-meine-meinung/video6b12f76cddca4313c125396f/kfz-steuerreform-das-ganze-haus-von-lars-klingbeil-hat-einmal-mehr-voellige-verwirrung-und-chaos-gestiftet.html",
    "quelle": "Welt",
    "zeit": "2026-12-04T17:38:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "a3257b1a854de663",
+   "k": "welt",
+   "titel": "Von Frankfurt nach Davos: EZB-Chefin Lagarde übernimmt Spitze von Weltwirtschaftsforum - Volksfreund",
+   "t": "EZB-Chefin Lagarde übernimmt den Vorsitz des Weltwirtschaftsforums in Davos.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWNFSGZsUTVFUk9aU0VwUVZITzVkVVpHQ2N6LThvU2hQOHBoUkRYaFNBX3BJTF9iZHh6WGNjbFpIUjlyY01QRDN6SEpNVDZxMzJ2dldqMWtPYS1EN2ozR2s4djZMcGw5bW1kS3NETVBjWHU5eDdFUDhjWVVEUjFuWXdxbWxIcWtUWUhLUzJCcU5QcElzWDNXdE05SW16UGNhUTE5TkxqaXh0TWRzakRubGZiUTVNcDllbDdMVkR5R3lHZw?oc=5",
+   "quelle": "Volksfreund",
+   "zeit": "2026-12-04T17:37:32+00:00",
    "tag": null
   },
   {
@@ -6547,22 +6563,6 @@
    "quelle": "Cryptonews.net",
    "zeit": "2026-12-04T12:40:27+00:00",
    "tag": null
-  },
-  {
-   "id": "4a98c164c61c5f15",
-   "k": "trading",
-   "titel": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
-   "t": "Elon Musk praised bitcoin's \"excellent design\" at Tesla's annual meeting, saying his guess was that its long-term future was \"good.\"",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
-   "quelle": "The Block",
-   "zeit": "2026-12-04T12:39:57+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6721,8 +6721,9 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
