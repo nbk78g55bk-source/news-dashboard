@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-05T02:15:59.072142+00:00",
+ "aktualisiert": "2026-12-05T02:31:05.784316+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.591 $",
-   "delta": -14.73830783784567
+   "wert": "44.110 $",
+   "delta": -15.480672504033452
   },
   {
    "name": "Ethereum",
-   "wert": "1.396 $",
-   "delta": -12.669687027235035
+   "wert": "1.395 $",
+   "delta": -12.818738261242709
   },
   {
    "name": "Gold",
@@ -66,7 +66,7 @@
   {
    "name": "DAX",
    "wert": "25.917",
-   "delta": 0.44885348368139955
+   "delta": 0.4043373790073357
   },
   {
    "name": "VIX (Angstbarometer)",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.591 $",
-   "delta": -14.73830783784567
+   "wert": "44.110 $",
+   "delta": -15.480672504033452
   },
   {
    "name": "Ethereum",
-   "wert": "1.396 $",
-   "delta": -12.669687027235035
+   "wert": "1.395 $",
+   "delta": -12.818738261242709
   },
   {
    "name": "Solana",
    "wert": "56 $",
-   "delta": -17.728550736392133
+   "delta": -18.216452371873686
   },
   {
    "name": "Rohöl WTI",
@@ -166,6 +166,22 @@
    "link": "https://www.welt.de/vermischtes/article6b1362305dd56e60f2c8de7a/streit-um-umbenennung-trump-haelt-an-john-wayne-flughafen-fest-und-widmet-dem-western-star-einen-wald.html",
    "quelle": "Welt",
    "zeit": "2026-12-05T02:11:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "1541eb2d8a4a656a",
+   "k": "usa",
+   "titel": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
+   "t": "Trump beruft sich auf Reagans Doktrin \"Frieden durch Stärke\" und fordert den Kongress auf, einen Verteidigungshaushalt von 1,5 Billionen Dollar zu beschließen. Die Forderung wurde bei einem Forum geäußert.",
+   "e": "Die Forderung richtet sich an den Kongress; ob und in welcher Höhe sie beschlossen wird, ist offen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-05T02:08:47+00:00",
    "tag": null
   },
   {
@@ -6549,22 +6565,6 @@
    "quelle": "tagesschau.de",
    "zeit": "2026-12-04T12:53:00+00:00",
    "tag": null
-  },
-  {
-   "id": "f2fb6fa03764c1f8",
-   "k": "finanzen",
-   "titel": "Chemieindustrie: Strategiepapier zur Rettung: IG BCE fordert Schutzzölle und staatliche Absicherung von Anlagen",
-   "t": "IG BCE und die Stiftung Klimaneutralität fordern in einem Strategiepapier Schutzzölle und staatliche Absicherung von Anlagen für die Chemieindustrie. Konzerne bauen Stellen ab.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/chemie-ig-bce-fordert-staatliche-absicherung-von-anlagen/100274064.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T12:51:33+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6738,8 +6738,9 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6749,7 +6750,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 29
+    "n": 30
    },
    {
     "name": "Google News Fed",
