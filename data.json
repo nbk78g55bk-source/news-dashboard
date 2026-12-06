@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06T00:01:23.202676+00:00",
+ "aktualisiert": "2026-12-06T00:15:51.636971+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "43.056 $",
-   "delta": -5.089652291133211
+   "wert": "43.176 $",
+   "delta": -3.4590236698840053
   },
   {
    "name": "Ethereum",
-   "wert": "1.329 $",
-   "delta": -5.910945529872605
+   "wert": "1.334 $",
+   "delta": -5.061980242718873
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "43.056 $",
-   "delta": -5.089652291133211
+   "wert": "43.176 $",
+   "delta": -3.4590236698840053
   },
   {
    "name": "Ethereum",
-   "wert": "1.329 $",
-   "delta": -5.910945529872605
+   "wert": "1.334 $",
+   "delta": -5.061980242718873
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -1.6665483296049073
+   "delta": 0.4805848622106295
   },
   {
    "name": "Rohöl WTI",
@@ -150,6 +150,22 @@
    "link": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas",
    "quelle": "Fox News Politik",
    "zeit": "2026-12-07T10:00:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "ac6aa67cddf8b206",
+   "k": "trading",
+   "titel": "XRP posts gain amid ongoing quantum security and Federal Reserve policy risks facing digital assets - Traders Union",
+   "t": "XRP legt zu, während Quantensicherheitsfragen und mögliche Zinsrisiken der Fed die Kryptowerte beschäftigen.",
+   "e": "",
+   "tk": "XRP",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1RvTXJOZUNHcjdrNFk4N29hVGptMUp5N1FUTlFWcjZZQTQzRTJxMVl2a0hsZ2NJSmptTVlVVG5ybE9iRnJmelZDc1drQUl4SHd4R2JYX3lFNUJkZ0FkeHVmSzZxb3NpOHBxRzBmLUQzTldBWENpUzYtSkJUYnYzZUdOTkdfMUM3Q0R5bUlzd2dWdDE1dVM1ZU1n?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-06T00:03:27+00:00",
    "tag": null
   },
   {
@@ -6533,22 +6549,6 @@
    "quelle": "NZZ",
    "zeit": "2026-12-05T04:30:00+00:00",
    "tag": null
-  },
-  {
-   "id": "6fa4cdb68b3e22ab",
-   "k": "welt",
-   "titel": "Die Linke und die SVP blockieren das Bundesbudget – bürgerliche Ständeräte sprechen von «Kollisionswut» der Polparteien",
-   "t": "Im Schweizer Parlament blockieren Linke und SVP laut NZZ das Bundesbudget. Der Ständerat dürfte kommende Woche zustimmen, der Nationalrat ist noch offen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/schweiz/die-linke-und-die-svp-blockieren-das-bundesbudget-buergerliche-staenderaete-sprechen-von-kollisionswut-der-polparteien-ld.10082981",
-   "quelle": "NZZ",
-   "zeit": "2026-12-05T04:30:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6697,9 +6697,8 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
@@ -6714,7 +6713,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 35
+    "n": 34
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6733,15 +6732,13 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 16
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 36
    }
   ],
   "markt": [],
