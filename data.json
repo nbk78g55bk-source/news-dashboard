@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06T00:31:47.446928+00:00",
+ "aktualisiert": "2026-12-06T00:46:06.329740+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -29,17 +29,22 @@
   {
    "name": "Bitcoin",
    "wert": "43.244 $",
-   "delta": -4.143001945603305
+   "delta": -2.8531949731609987
   },
   {
    "name": "Ethereum",
    "wert": "1.338 $",
-   "delta": -5.501683011171923
+   "delta": -4.716490245244001
   },
   {
    "name": "Gold",
    "wert": "3.783 $",
    "delta": 0.32883656361557545
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -76,17 +81,17 @@
   {
    "name": "Bitcoin",
    "wert": "43.244 $",
-   "delta": -4.143001945603305
+   "delta": -2.8531949731609987
   },
   {
    "name": "Ethereum",
    "wert": "1.338 $",
-   "delta": -5.501683011171923
+   "delta": -4.716490245244001
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": 0.4060749111434936
+   "delta": 1.3102099540766814
   },
   {
    "name": "Rohöl WTI",
@@ -6114,6 +6119,22 @@
    "tag": null
   },
   {
+   "id": "b01806df3431f92c",
+   "k": "trading",
+   "titel": "TD Securities Initiates Coverage of International Paper Company - Preferred Security at Buy - Nasdaq",
+   "t": "TD Securities hat die Berichterstattung zu International Paper aufgenommen und die Vorzugsaktie mit 'Buy' eingestuft.",
+   "e": "",
+   "tk": "IP",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWVdIMlVOSlZ3SllYWmdCTWMtSTNoaGZ5Tk05eUo3Y0VOR2kzeDhKcFhBLWhtOTdkRk9MYnlGangyRWdBanRCdGFuV3hOZzhPUnAtanJ3Z09HaUFoS3V5ekdkZUIyWkVoa3FJTk93dUNYVUNtbmRfS1BFSFdpaDlhcy1zdE5DbGJYa05vUmVpTXZwQ21SNEhSQzNhbE1MYXpOQTV6eklZNnJreUJDX1hNNlR5X0xCdw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-05T06:52:00+00:00",
+   "tag": null
+  },
+  {
    "id": "549085083cfdf92d",
    "k": "deutschland",
    "titel": "Drei Teenager kommen bei schwerem Autounfall ums Leben - Allgäuer Zeitung",
@@ -6528,22 +6549,6 @@
    "quelle": "NZZ",
    "zeit": "2026-12-05T04:30:00+00:00",
    "tag": null
-  },
-  {
-   "id": "6ce8b63b50f4645d",
-   "k": "welt",
-   "titel": "Eskalation der Desinformation: Russland unterschiebt Europa Angriffspläne",
-   "t": "Laut Berichten verbreitet Russland falsche Behauptungen über angebliche europäische Angriffspläne. Zuerst veröffentlichte der russische Außenminister einen antieuropäischen Aufsatz, danach folgte das Transkript eines angeblichen Telefonats zwischen den Präsidenten Frankreichs und Großbritanniens.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/pro/eskalation-der-desinformation-russland-unterschiebt-europa-angriffsplaene-ld.10083263",
-   "quelle": "NZZ",
-   "zeit": "2026-12-05T04:30:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6646,7 +6651,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "Decrypt",
@@ -6708,7 +6713,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 34
+    "n": 35
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6733,12 +6738,10 @@
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 37
+    "n": 35
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
