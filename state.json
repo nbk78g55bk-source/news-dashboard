@@ -1,14 +1,5 @@
 {
  "seen": {
-  "3d76bf7f0bb036d4": 1795973442.2209587,
-  "3ae45d1b4ea7e18a": 1795973442.2209587,
-  "493c51c3b0f01dd0": 1795973442.2209587,
-  "663d63d30bdcf6e0": 1795973442.2209587,
-  "6c4da179af50641c": 1795973442.2209587,
-  "55a735bec73bafdd": 1795973442.2209587,
-  "5612c92c5c07678c": 1795973442.2209587,
-  "163b09f3f3a37d91": 1795973442.2209587,
-  "b7f42e6931220c1e": 1795973442.2209587,
   "743f862ccd8caa87": 1795974329.027407,
   "0ab32d4e2ed5cd15": 1795974329.027407,
   "376a4aace99c3d98": 1795974329.027407,
@@ -11748,7 +11739,13 @@
   "4693b5246c254f13": 1796578239.671904,
   "79083e38ba7d953d": 1796578239.671904,
   "a2de5f03014f4416": 1796578239.671904,
-  "88e706777062e799": 1796578239.671904
+  "88e706777062e799": 1796578239.671904,
+  "59292fa9546e4c01": 1796579128.9354675,
+  "8a6e818bf1df7a36": 1796579128.9354675,
+  "df0c0efb7f61b800": 1796579128.9354675,
+  "4c10c330bcffa9d4": 1796579128.9354675,
+  "f9b33809251aa5d5": 1796579128.9354675,
+  "2d80aedfa3ca6a6f": 1796579128.9354675
  },
  "push": {
   "datum": "2026-12-06",
@@ -11758,42 +11755,6 @@
  },
  "briefing_slot": "2026-12-06-12",
  "archiv": {
-  "0ab32d4e2ed5cd15": {
-   "id": "0ab32d4e2ed5cd15",
-   "k": "trading",
-   "titel": "Strategy Aktie: Am Montag fliegt Saylors Bitcoin-Maschine aus den MSCI-Indizes – 46 Prozent Jahresminus, Bitcoin 20 Prozent unter Einstand. Wer kauft jetzt noch? - AktienCheck.de",
-   "t": "Die Strategy-Aktie (MicroStrategy) soll am Montag aus den MSCI-Indizes entfernt werden. Die Aktie hat im Jahresverlauf rund 46 Prozent verloren, Bitcoin liegt laut Meldung rund 20 Prozent unter dem Einstand des Unternehmens.",
-   "e": "Ein Indexausschluss bedeutet, dass indexnachbildende Fonds die Aktie verkaufen müssen, was zusätzlichen Verkaufsdruck erzeugen kann.",
-   "tk": "MSTR",
-   "s": 6,
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-11-29T17:40:43+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeE8xUURnNGNZRGl1OURCblVqeEI5aXRLUDRiUktfZmRrZk93US1HRmdRQjNibGZvTXJ0cmpIWmlwbU02cXI5SmtCRk1HcG1xTl84ZmlPY2d5SXA4MzYxZTRWMElXQ2puNjZTbzVZVVROSHpfdDVzckU4YnV2cDhIYlFCaWwySXM1em5WRnhDUWswUllGZ0gyV2l1enNZdUx6NmtV?oc=5"
-  },
-  "743f862ccd8caa87": {
-   "id": "743f862ccd8caa87",
-   "k": "welt",
-   "titel": "In Albanien protestieren erneut Tausende gegen die Regierung",
-   "t": "In Tirana haben am Wochenende erneut Tausende gegen die Regierung demonstriert und den Rücktritt von Ministerpräsident Edi Rama gefordert. Es kam zu Ausschreitungen mit Verletzten.",
-   "e": "",
-   "tk": "",
-   "s": 5,
-   "quelle": "NZZ",
-   "zeit": "2026-11-29T17:36:41+00:00",
-   "link": "https://www.nzz.ch/international/in-albanien-protestieren-erneut-tausende-gegen-die-regierung-ld.10077938"
-  },
-  "b132f1a99b608f63": {
-   "id": "b132f1a99b608f63",
-   "k": "trading",
-   "titel": "Ethereum Kurs bei 1.519,72 Euro – 1,75 % gestiegen - tixio - Nachrichten",
-   "t": "Ethereum notiert laut Meldung bei 1.519,72 Euro und ist damit um 1,75 Prozent gestiegen.",
-   "e": "",
-   "tk": "ETH",
-   "s": 3,
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-11-29T17:33:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdHpCSVh3QUNvRzV0cUIxVi1JQjZEZTRBTzBVNF8zYmN5azhhUWw0N250WXRSbFhUVlBNdzEtWV9TWV81TjZYWmQ0TW5YejljSDdyMnBORXZybjVyWUczLW1BekNUOGozdF9IcTlQOTFWZDhzdXBJWnJSMzdmWlR1clVmaFU?oc=5"
-  },
   "23d40897f199d6df": {
    "id": "23d40897f199d6df",
    "k": "welt",
@@ -11817,78 +11778,6 @@
    "quelle": "cwibc.co.id",
    "zeit": "2026-11-29T17:49:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ldi1UMC1XeWZ2MVdtWENtSEp6TThUVHR3V282aWVWWkpKb0Jkem9CRUlEM0lhUjNhRVVSTjdfbnREQ0YwR2RpNzdUcV9zNWtTOTlTSnEweEhIWEFhSjJrRUtyTHFFYnJsX09vag?oc=5"
-  },
-  "fcd839c7cf19d039": {
-   "id": "fcd839c7cf19d039",
-   "k": "usa",
-   "titel": "Democrats' key agenda item could backfire on struggling Americans, expert warns",
-   "t": "Der Mindestlohn-Vorstoß von Josh Shapiro in Pennsylvania auf 15 Dollar wird von einem Forschungsinstitut kritisch gesehen, das Stellenabbau, weniger Arbeitsstunden und höhere Preise erwartet.",
-   "e": "",
-   "tk": "",
-   "s": 3,
-   "quelle": "Fox News Politik",
-   "zeit": "2026-11-29T17:42:40+00:00",
-   "link": "https://www.foxnews.com/politics/democrats-key-agenda-item-could-backfire-struggling-americans-expert-warns"
-  },
-  "67f495a6402da5ff": {
-   "id": "67f495a6402da5ff",
-   "k": "finanzen",
-   "titel": "Familienunternehmen: Fabian Veltins: „Wir sind ein Brauhaus und kein Brausehaus“",
-   "t": "Fabian Veltins, Neffe der Alleininhaberin Susanne Veltins, spricht in seinem ersten Interview über die Lage der Brauerei in der Bierkrise und denkt auch an Zukäufe.",
-   "e": "",
-   "tk": "",
-   "s": 3,
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T17:42:09+00:00",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/familienunternehmen-fabian-veltins-wir-sind-ein-brauhaus-und-kein-brausehaus/100270540.html"
-  },
-  "968e399e7e43092d": {
-   "id": "968e399e7e43092d",
-   "k": "trading",
-   "titel": "Bitcoin Kurs bei 54.849,00 Euro – 1,79 % gestiegen - tixio - Nachrichten",
-   "t": "Bitcoin notiert bei 54.849 Euro und liegt damit 1,79 Prozent im Plus.",
-   "e": "",
-   "tk": "BTC",
-   "s": 3,
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-11-29T17:41:53+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUGRJNlBfajJXRFJ0WFZXemVVWHVlN3lKX1VzRExCaHFkeWZNX0l6LTdzRm9SRVhDREZ3Y3hLeEpVNjBXRkVFWkk1VGM4bk5jS2Z2OG1uZ1NWWVFUSGFJbDVHbHRVTHhuRTctcW5PenZSUVZDR3g1WS1qUUFjOXhISFdPSGk?oc=5"
-  },
-  "ec537df4b61518d0": {
-   "id": "ec537df4b61518d0",
-   "k": "trading",
-   "titel": "Salesforce Aktie: Plus 9,74 Prozent vor dem Zahlen-Showdown – Agentforce wächst um 240 Prozent, doch die Börse zahlt nur knapp das 12-Fache des Gewinns. Kommt am Mittwoch die Wende? - AktienCheck.de",
-   "t": "Die Salesforce-Aktie ist vor den Quartalszahlen am Mittwoch um 9,74 Prozent gestiegen. Das Unternehmen nennt ein Wachstum von 240 Prozent bei Agentforce.",
-   "e": "",
-   "tk": "CRM",
-   "s": 4,
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-11-29T17:41:45+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRGU5MkItQkgwUks5Yk4zclUzYVpPVnNxMzVxTkVyVDFVT3FCRHg3QVNMdEhKZWJOU2N2enBzSHdNMHhEbXBncHRWMVRQVTkzNFkxZmlDVGVfem42UG0yczQ1ei0tdlYtajE5Y0JTQmNucTd1RE1YSlcxZWRLQUNmUXVMMk83bENQQ1B2aDZiUQ?oc=5"
-  },
-  "6c59a659d4cb2e53": {
-   "id": "6c59a659d4cb2e53",
-   "k": "trading",
-   "titel": "Disney Aktie: Richterin stoppt die Medienaufsicht, Dividende plus 33 Prozent, Kurs plus 7,85 Prozent in einer Woche – wie viel Magie steckt noch im Kurs? - AktienCheck.de",
-   "t": "Eine Richterin hat die Medienaufsicht gestoppt. Die Disney-Aktie ist in einer Woche um 7,85 Prozent gestiegen, die Dividende wurde um 33 Prozent erhöht.",
-   "e": "",
-   "tk": "DIS",
-   "s": 5,
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-11-29T17:41:45+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQlBxOG5Lcy1IbFVxMXlZLURLSW5zSXNYWHYwSVBkazRhMGVubzA2MFBqM2h3M1VWb0U1aW1jTkZQY19reUJwRUR3V3RseTFoOElfRUdFbUUta2lyd25rQV9LYnVuemE1b29PNWpPaDFWbmI2ZW5EV0xteUJHY1FaNThHdWJId0hXaHBySjJQYk9kaUV4Q250Uy1IMVNXMTlmaHc?oc=5"
-  },
-  "1e3cdb0c3b283fb9": {
-   "id": "1e3cdb0c3b283fb9",
-   "k": "trading",
-   "titel": "What is the S&P 500? Index closes at 7,297.49 - JournalArta",
-   "t": "Der S&P 500 schließt bei 7.297,49 Punkten.",
-   "e": "",
-   "tk": "SPX",
-   "s": 3,
-   "quelle": "JournalArta",
-   "zeit": "2026-11-29T17:39:10+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ3kwNS0xTE5EdWo2QkRTNEpLMG01Y2QwVnVqS2kyZU5xSm1fakQyalcwUjBpVWtHbUlldTI4dUxPWE1nbGFTUVRXSXUxN3F6cFJMTkgyc0hWS3hwbkF3bnZXOWtQRVYxclpYZ2hCRjA5UFdWRHo4U1JLYUV0eFp3SGxrdUdZTFZZekhfM056SQ?oc=5"
   },
   "70beda27280f9cc5": {
    "id": "70beda27280f9cc5",
@@ -87635,6 +87524,48 @@
    "quelle": "Der Standard",
    "zeit": "2026-12-06T17:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOE53LUZXUTU4dnBuXzYzalhyNDY5SFVzYzJZMU9JOVA3SUI1U1lvMHBiR0JCVlNzd3ZGeFdMazNIcGF6V2JEaDdwODlKMkxNWUtPYUNSZFJORUhEZ0N5ekZGbzA4V1A3QnVIemlNWXhSdmJvRVFrZjBtTURuXzZQUENETVFma2hpUzE4RTBoMXpHQW9VbHBxSE9R?oc=5"
+  },
+  "df0c0efb7f61b800": {
+   "id": "df0c0efb7f61b800",
+   "k": "finanzen",
+   "titel": "S&P 500 energy index reaches record high as Brent crude surpasses $117 per barrel amid US-Iran supply fears - Energies Media",
+   "t": "Der Energiesektor im S&P 500 hat ein Rekordhoch erreicht, nachdem Brent-Rohöl über 117 Dollar je Barrel gestiegen ist. Auslöser sind Sorgen um die Ölversorgung im Zusammenhang mit den USA und dem Iran.",
+   "e": "Die Ölpreisbewegung ist ein Makrofaktor, der über den Energiesektor hinaus Inflation und Zinserwartungen beeinflussen kann.",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 7,
+   "quelle": "Energies Media",
+   "zeit": "2026-12-06T17:32:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuQUdZXzZhVWF4U1VRSEJoS1RQQzR2YWFETzR5amdkWGpGZ0pDTTlFaENBd2VCanRFd21SVnBuWlBXcXMyZFRtV0M5MFRpMEdGWkxROTR2eGp5YmZRVVdyeElDY0s2ZERZ?oc=5"
+  },
+  "59292fa9546e4c01": {
+   "id": "59292fa9546e4c01",
+   "k": "welt",
+   "titel": "Raubkunstfall: Die fraglichen Jahre um 1940",
+   "t": "Der Pariser Gerichtshof hat die Rückgabe eines Gemäldes von Camille Pissarro an die Erben seines jüdischen Voreigentümers angeordnet. Der Fall um das Millionenbild ist damit noch nicht abgeschlossen.",
+   "e": "",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 4,
+   "quelle": "FAZ",
+   "zeit": "2026-12-06T17:30:44+00:00",
+   "link": "https://www.faz.net/aktuell/feuilleton/kunstmarkt/pariser-gericht-ordnet-rueckgabe-von-ns-raubkunst-an-erben-an-201729903.html"
+  },
+  "2d80aedfa3ca6a6f": {
+   "id": "2d80aedfa3ca6a6f",
+   "k": "trading",
+   "titel": "Nasdaq 100 forecast: AI worries and rising yields test tech recovery - FOREX.com",
+   "t": "Ein Ausblick auf den Nasdaq 100 nennt KI-Sorgen und steigende Renditen als Belastungsfaktoren für die Erholung im Techsektor.",
+   "e": "",
+   "tk": "NDX",
+   "x": "",
+   "r": "",
+   "s": 4,
+   "quelle": "FOREX.com",
+   "zeit": "2026-12-06T17:08:36+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JrSG1iNVJYcTNWTUlCQWl0T19ZbXp4UGU2VFd1a3pwdERJN244YTVtdG1Rd0RMY1lob2M4RGZJbzNVMzdpVkJmcGE1WmJTN01oMnZZdmVCVG91bGRRaWI4NnF1cmpOSkFheWpjTkgxMUp1VnJaVzMxSm9VVFc0ZmJfeUE4M3YzdVFTUnZaOUIzdHNOcXZVTmxEQXpSd20weXpYSlpBZ0VvRVE3VjJaM0x6TV8?oc=5"
   }
  }
 }
