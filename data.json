@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06T00:46:06.329740+00:00",
+ "aktualisiert": "2026-12-06T01:01:20.466271+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "43.244 $",
-   "delta": -2.8531949731609987
+   "wert": "43.091 $",
+   "delta": -2.1706034343070963
   },
   {
    "name": "Ethereum",
-   "wert": "1.338 $",
-   "delta": -4.716490245244001
+   "wert": "1.332 $",
+   "delta": -4.478772752301008
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "43.244 $",
-   "delta": -2.8531949731609987
+   "wert": "43.091 $",
+   "delta": -2.1706034343070963
   },
   {
    "name": "Ethereum",
-   "wert": "1.338 $",
-   "delta": -4.716490245244001
+   "wert": "1.332 $",
+   "delta": -4.478772752301008
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": 1.3102099540766814
+   "delta": 1.9847113626530712
   },
   {
    "name": "Rohöl WTI",
@@ -374,6 +374,22 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRVQtSUR0aXpGSFNQaGJHd1Nyb1hqR1Z2a3RBR1ZkZmgxTk5nbVFSbXo0NjI1d2h4dG1aRjJXSm1pN2ZvZGhfRTJ1ZHo3N0J3Z0RONF9KbjBjbk1zYVZtQlBtbDVycllEU1NENnRWVElxWVlqRWVDcjluUFlmNGdxeGRTV3AtQ0RHeHp1WnpfeFlzRERpZWhEM1RHVFk3NjVB?oc=5",
    "quelle": "Traders Union",
    "zeit": "2026-12-05T21:34:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "f2d1dada67b9e6f5",
+   "k": "trading",
+   "titel": "Dialog Semiconductor-Aktie erleidet Dammbruch - Starkes Verkaufssignal vor den Quartalszahlen - Chartanalyse - AktienCheck.de",
+   "t": "Die Aktie hat nach einer Chartanalyse ein starkes Verkaufssignal vor den Quartalszahlen ausgelöst. Die Analyse stützt sich auf technische Kursmuster, nicht auf neue Unternehmensdaten.",
+   "e": "",
+   "tk": "DLG",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcmdpSVJsRFdFdDJ3dFBNNmpDLUhRRjFSM19MaVFYTjhIRTkzZEtMTEkyMWRyTTRwVTc4RGo0cy04dXpVamVEUFpIYzZaRDlPdi1jdmRBY1ZTczB4ZFVMUmlXcVlpNGd2N2kwYXIwZlVlMkxUSlpkdzVEZWJDTWg1ejN0UEhsU3ZkOE55WmJMc2tZMW9hVkN3RnFVYmFGSUlBNXVXcS1XREpZNnpPdlQ3cUdXMUhMSEJFaGZ5MDhESl9zaklPVC1xcXp5TTEyd1lpT2F6dFlmQ3JlcTZj?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-05T21:14:55+00:00",
    "tag": null
   },
   {
@@ -6533,22 +6549,6 @@
    "quelle": "The Block",
    "zeit": "2026-12-05T04:31:00+00:00",
    "tag": null
-  },
-  {
-   "id": "15e7eb1b333a49aa",
-   "k": "trading",
-   "titel": "Der Bitcoin stürzt ab: Die KI erschüttert das Vertrauen in die Sicherheit der ältesten Kryptowährung",
-   "t": "Der Bitcoin ist stark gefallen. Die Krypto-Branche steht laut NZZ vor einer großen technischen Bewährungsprobe, und Sicherheitsbehörden sowie Techkonzerne drängen zur Eile.",
-   "e": "Die Debatte um KI-gestützte Angriffe auf Krypto-Infrastruktur trifft das Vertrauen in die älteste Kryptowährung direkt.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/der-bitcoin-stuerzt-ab-die-ki-erschuettert-das-vertrauen-in-die-sicherheit-der-aeltesten-kryptowaehrung-ld.10082884",
-   "quelle": "NZZ",
-   "zeit": "2026-12-05T04:30:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6631,7 +6631,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 24
+    "n": 23
    },
    {
     "name": "Fox News Politik",
@@ -6737,8 +6737,9 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 35
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
