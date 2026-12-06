@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-06T23:01:37.752311+00:00",
+ "aktualisiert": "2026-12-06T23:15:58.952027+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.763 $",
-   "delta": 6.737722566581008
+   "wert": "46.249 $",
+   "delta": 7.576655929554097
   },
   {
    "name": "Ethereum",
-   "wert": "1.426 $",
-   "delta": 7.955477782644306
+   "wert": "1.436 $",
+   "delta": 8.233736890335344
   },
   {
    "name": "Gold",
    "wert": "3.783 $",
-   "delta": 0.32883656361557545
+   "delta": -1.2906225865805254e-06
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.763 $",
-   "delta": 6.737722566581008
+   "wert": "46.249 $",
+   "delta": 7.576655929554097
   },
   {
    "name": "Ethereum",
-   "wert": "1.426 $",
-   "delta": 7.955477782644306
+   "wert": "1.436 $",
+   "delta": 8.233736890335344
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 7.780619421653647
+   "delta": 8.406801259270201
   },
   {
    "name": "Rohöl WTI",
    "wert": "83,15 $",
-   "delta": -1.4343297790387677
+   "delta": -1.8350918451481846e-06
   },
   {
    "name": "EUR/USD",
@@ -148,6 +153,54 @@
    "tag": null
   },
   {
+   "id": "940401dd2b1ec11e",
+   "k": "welt",
+   "titel": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
+   "t": "Das Stockholmer Friedensforschungsinstitut SIPRI meldet für 2025 einen neuen Rekordwert bei den Umsätzen der größten Rüstungskonzerne. Auch ein russisches Unternehmen legt zu.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-06T23:03:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "c777821cbb2499c7",
+   "k": "welt",
+   "titel": "„Moralisches Kapital der USA verspielt“ – Röttgen wirft Trump „fundamentale Fehleinschätzung“ vor",
+   "t": "CDU-Fraktionsvize Norbert Röttgen wirft Trump eine fundamentale Fehleinschätzung vor. Trump wolle als Friedenspräsident in die Geschichte eingehen, Röttgen sieht dadurch die Ukraine geschwächt und Russland gestärkt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b159f9974f0c32b51819d99/beguenstigung-russlands-moralisches-kapital-der-usa-verspielt-roettgen-wirft-trump-fundamentale-fehleinschaetzung-vor.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-06T23:01:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "b3e8ddb603e47497",
+   "k": "trading",
+   "titel": "Robert Kiyosaki verkauft alle Bitcoin: Der Bestsellerautor hatte für 2026 einen Kurs von 250.000 Dollar vorhergesagt - AktienCheck.de",
+   "t": "Bestsellerautor Robert Kiyosaki hat nach Angaben des Berichts alle seine Bitcoin verkauft. Er hatte für 2026 einen Bitcoin-Kurs von 250.000 Dollar vorhergesagt.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbExhZk95Sm1LRzFpSktrd0dpUlAxY25YcVBMazBzenotOVRvcE1zMU9wdGdja0JRRWxpRF9sdkpnMU96N09pTWlUd3A1SncxdGJKV2JKMTlQZklDNGllSTJiU2o5cG1jVDBrVnpiZi1KUWd5eWxTVS1MZGlHekVnMUZJdk14M3ladk5RYU9oYm5ldGtlLTlBTk5vdUFSQQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-06T22:55:13+00:00",
+   "tag": null
+  },
+  {
    "id": "400d20e94308a07c",
    "k": "trading",
    "titel": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
@@ -193,6 +246,22 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa01HZVpnNXFBeFdBUzVMREQ0Ylp1U3JEODI4bURQY3NpZ1NScWk5OWd5eWxLY2ZnZ0w3SERLS3B4TmZBYzVncGItQndQYmRCa0hDXzYxMmx1ZkE5OGVlMkhsLVJvZGV0cTNTbW4ySzgzVDJqUG5QdHVDTDZ1cF9PNVpqaklOSWNsS0Fpd29VMXdwWjFxejFYQlU2TE8wWlQxS0hNb3RXTGdEamdvNG9Kb1g3cXFSQQ?oc=5",
    "quelle": "NTG24",
    "zeit": "2026-12-06T22:11:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "2fb22730c9fe2581",
+   "k": "trading",
+   "titel": "Nvidia Aktie: Investor Gavin Baker warnt vor Huawei – die Argumente für und gegen die Aufholjagd - AktienCheck.de",
+   "t": "Investor Gavin Baker warnt vor Huawei als Konkurrent von Nvidia. Der Beitrag stellt Argumente für und gegen eine Aufholjagd des chinesischen Herstellers gegenüber.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWV9EX2JFVjJnQlVETTJwTU5mc1NWRFRscHd3T3JOZzZFaDhUTjFkS0ZsUlMyWTQxbkVwaUcycjlTa3lLTVFxUE1rVzhTTEd3S01oOE9udDlTQXgwVHp6WTI0S19zLXlobWl3MzhaM3ZUaXpYbjNiQ1Y1bFRNbWJFZi1sbE02Qi1Cdlo2NVNqcFdMUQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-06T22:06:59+00:00",
    "tag": null
   },
   {
@@ -6478,72 +6547,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-06T06:09:50+00:00",
    "tag": null
-  },
-  {
-   "id": "a3b8939125f8acc5",
-   "k": "finanzen",
-   "titel": "EZB-Zinsentscheid steht bevor - AktienCheck.de",
-   "t": "EZB-Zinsentscheid steht bevor AktienCheck.de",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByTE5PQjVxeHAyVVhfaFFYaHpHaXBDWkpPUVNzYTBybVp3X2FseDFmUHdtTWpzUHc3bjBaUEVpSHRMT0NBUXFPNVNwaXFVUmx2WWg5VlA1MU5PZVNiR3NvdTItNllZX01GTkdXcXRLMjdLMktlelFkT29felE?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-06T06:09:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "1d3b15bf8fa1a160",
-   "k": "trading",
-   "titel": "Brenntag-Aktie: Quartalszahlen besser als erwartet - Kaufempfehlung bestätigt! Aktienanalyse - AktienCheck.de",
-   "t": "Brenntag hat Quartalszahlen vorgelegt, die über den Erwartungen liegen; eine Kaufempfehlung wurde bestätigt.",
-   "e": "",
-   "tk": "BNR",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYTdpNmNnMGpYRDlOMjdJdjlXY3RQZWpLREt4VDR5VnF1U2pHUzNrakNISHpvNnc4dU1ONzB4NVFyNjJOc3VTZGJLUUhJX2h2Z0ZuNTdsUlJBWTdlMTFRQ0xmN1Z0TVRpUUVUWnVDWmJmMTRYR0p2WWRkeU9XQkFRS0x0eXhBbjdmTEpuaW5OUnVrRGVEV1ZNZWhuOS1ITk1QY1RneldBaHdIM0xTV25zTFRpYnF0cUtqWnVtckpxc0ZEN3F6aFZZRElLaVc0WXBwUVNR?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-06T06:08:28+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "ba373ed2a87b6137",
-   "k": "finanzen",
-   "titel": "EZB senkt Leitzins um 50 Bp - AktienCheck.de",
-   "t": "Die Europäische Zentralbank senkt den Leitzins um 50 Basispunkte.",
-   "e": "Eine Senkung um 50 Basispunkte ist deutlich größer als die üblichen Schritte von 25 Basispunkten und signalisiert eine stärkere geldpolitische Lockerung.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ObWtaajdra0ljcFduMmhBbzJjYktJU1B4Tm9IYzVac3oxcDJvZThGdloyVm5MSFNMWUdTam9reHlCYnBKbWd4RFp2QjdfTnliV0NGY0pXVklneVBzSHgxTWVoYUUyWl9aMzg3ZHM0WTRXeFMzQzQwRE83MG96LVU?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-06T06:06:42+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "9eefd02d96e72cc4",
-   "k": "trading",
-   "titel": "Gerresheimer-Aktie: Quartalszahlen unter Erwartungen - Ausblick erneut gesenkt - Aktienanalyse - AktienCheck.de",
-   "t": "Gerresheimer-Aktie: Quartalszahlen unter Erwartungen - Ausblick erneut gesenkt - Aktienanalyse AktienCheck.de",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVFRjYWEta3VjT1lmZ0RLS1dKalpsbldIYW9JdDkzU2Vxamp5LXM4dVhJVzlfVWtXbnhlMnNLYUlSZEV5QmJIQk9ZbjJfa3piaWVLdVpNMVZoaGV0MjhLTEV0WEoyaGUxTXpuRGxJSVYxZU5vdEpvTVZoN2ZqdnZaMVppaFFCSFRndEhfU1VRMFJDLU9SMWlKakFCaktqd3gyT3VFQUR4dXhGT08tME1BRzVyZmk2ZjF3dnQ5WTJIV1JEeC1YLVBWSExfS01hYUtFa1Qw?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-06T06:03:32+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6561,7 +6564,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6641,7 +6644,7 @@
    {
     "name": "CoinDesk",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "Cointelegraph",
@@ -6703,7 +6706,7 @@
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 36
+    "n": 32
    },
    {
     "name": "Google News Iserlohn",
@@ -6736,9 +6739,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
