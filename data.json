@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-07T14:01:45.084391+00:00",
+ "aktualisiert": "2026-12-07T14:16:25.877824+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,31 €",
-   "delta": -1.0564410496277765
+   "wert": "128,34 €",
+   "delta": -1.0371628252200171
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,88 €",
-   "delta": -2.2458379190075206
+   "wert": "43,92 €",
+   "delta": -2.1455772399500916
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.602 $",
-   "delta": 1.3166731977611348
+   "wert": "46.655 $",
+   "delta": 1.226900430748141
   },
   {
    "name": "Ethereum",
-   "wert": "1.456 $",
-   "delta": 2.742220261917802
+   "wert": "1.457 $",
+   "delta": 2.1067136987518236
   },
   {
    "name": "Gold",
-   "wert": "3.783 $",
-   "delta": -0.01586046098328575
+   "wert": "3.779 $",
+   "delta": -0.108372288087355
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -61,12 +66,12 @@
   {
    "name": "DAX",
    "wert": "25.815",
-   "delta": -0.39333480537743215
+   "delta": -0.39483960622568315
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,80",
-   "delta": 5.214582001511969
+   "wert": "22,74",
+   "delta": 4.937701522560611
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.602 $",
-   "delta": 1.3166731977611348
+   "wert": "46.655 $",
+   "delta": 1.226900430748141
   },
   {
    "name": "Ethereum",
-   "wert": "1.456 $",
-   "delta": 2.742220261917802
+   "wert": "1.457 $",
+   "delta": 2.1067136987518236
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 0.373078513564291
+   "delta": 0.21954675767220155
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,47 $",
-   "delta": 0.3848448205036936
+   "wert": "83,39 $",
+   "delta": 0.2886331566048117
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,38 @@
   ]
  },
  "items": [
+  {
+   "id": "ec859026c04e4122",
+   "k": "deutschland",
+   "titel": "F.A.Z. exklusiv: Union hält Rentenreform für „nicht mehrheitsfähig“",
+   "t": "Die Junge Union und die CDU-Generalsekretärin lehnen den Rentenreform-Entwurf von Arbeitsminister Schweitzer ab. Der Kanzler will die Reform laut Bericht bis Weihnachten auf den Weg bringen.",
+   "e": "Ohne Rückhalt in der Union wird die Rentenreform wohl verzögert, was die Beitrags- und Rentenfragen für 2027 betrifft.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/winkel-und-hoppermann-sehen-kein-fundament-fuer-rentenreform-201752126.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-07T14:07:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "e813e3144a63c3fb",
+   "k": "deutschland",
+   "titel": "Sachsen-Anhalt: CDU schlägt Zieschang für Wahl zur Ministerpräsidentin vor – Linke, Grüne und SPD deuten Unterstützung an",
+   "t": "Die CDU schlägt Zieschang als Ministerpräsidentin vor, Linke, Grüne und SPD deuten Unterstützung an. Ursprünglich standen drei Gegenkandidatinnen gegen den AfD-Kandidaten bereit, das könnte sich nun ändern.",
+   "e": "Eine Wahl Zieschangs würde die AfD-Kandidatur um das Amt des Ministerpräsidenten ausbremsen, die in Umfragen stark liegt.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-linke-gruene-und-spd-deuten-unterstuetzung-fuer-cdu-kandidatin-an/100275494.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T14:00:00+00:00",
+   "tag": null
+  },
   {
    "id": "6d4fbc64861e58e4",
    "k": "welt",
@@ -3797,7 +3834,8 @@
    "link": "https://www.welt.de/politik/video6b166c175dd56e60f2c90734/sachsen-anhalt-es-muss-zugelassen-werden-mit-nein-und-gegen-siegmund-zu-stimmen.html",
    "quelle": "Welt",
    "zeit": "2026-12-07T08:32:32+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "93502a45de1368d8",
@@ -6522,38 +6560,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-07T04:38:23+00:00",
    "tag": null
-  },
-  {
-   "id": "40d9601b7119c911",
-   "k": "welt",
-   "titel": "Bürgermeister von Toulouse verweigert US-Botschafter den Empfang",
-   "t": "Der Bürgermeister von Toulouse verweigert dem US-Botschafter Charles Kushner den Empfang.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/article6b1636285dd56e60f2c90392/frankreich-buergermeister-von-toulouse-verweigert-us-botschafter-den-empfang.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T04:37:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "543fad3dabf8bcec",
-   "k": "trading",
-   "titel": "Chinesische Aktien geben nach, Technologiewerte belasten; Fed und CEWC im Fokus - MarketScreener Schweiz",
-   "t": "Chinesische Aktien geben nach, Technologiewerte belasten; Anleger blicken auf die Fed und die chinesische Wirtschaftspolitik.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONjRrMWwyYktsQlY5R2RYM0RjY2RSaGFnNHRPVWN2MVc1OWNrYkJHcTI4TVBITnVGRGhhQ3ZfVWd1MHdLd3pERXk4TFN5Zmo0Q0I0cGEwT0xQOUI2Q3BDTWh6TFVuNk0xdUNkVWFSYW12ZUtEZWJzOUZNMzRSdTJfMEFwU2pvRHNUV0FJdjdUVWhtVUxtbmswVzhYYnp0bzZCN1VzZTBJREN0WDRvUU9SZTlpRmhrMGFUZUlkTjZYSHdCdGZ5WU1OM2JfZXdIRTVVWHBnX3JPV2RGZ0k?oc=5",
-   "quelle": "MarketScreener Schweiz",
-   "zeit": "2026-12-07T04:30:28+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6566,7 +6572,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 15
+    "n": 14
    },
    {
     "name": "Tagesschau Ausland",
@@ -6636,7 +6642,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Fox News Politik",
@@ -6662,7 +6668,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 11
+    "n": 10
    },
    {
     "name": "The Block",
@@ -6719,7 +6725,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 40
+    "n": 39
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6739,18 +6745,15 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 34
+    "n": 33
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
