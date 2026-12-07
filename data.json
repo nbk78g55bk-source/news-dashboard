@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T20:16:31.072649+00:00",
+ "aktualisiert": "2026-12-07T20:31:16.032728+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.604 $",
-   "delta": 1.895853850587315
+   "wert": "47.650 $",
+   "delta": 2.2020844893846157
   },
   {
    "name": "Ethereum",
-   "wert": "1.456 $",
-   "delta": 0.2740041598916926
+   "wert": "1.457 $",
+   "delta": 0.4559894142041002
   },
   {
    "name": "Gold",
-   "wert": "3.800 $",
-   "delta": 0.43876908935671644
+   "wert": "3.798 $",
+   "delta": 0.39912116345497406
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.215",
-   "delta": -1.1257919438580344
+   "wert": "7.212",
+   "delta": -1.1712896584198496
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.431",
-   "delta": -1.7262200481611423
+   "wert": "26.409",
+   "delta": -1.8085278320808973
   },
   {
    "name": "DAX",
@@ -65,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "23,86",
-   "delta": 10.10613712965245
+   "wert": "23,48",
+   "delta": 8.352560762960582
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.604 $",
-   "delta": 1.895853850587315
+   "wert": "47.650 $",
+   "delta": 2.2020844893846157
   },
   {
    "name": "Ethereum",
-   "wert": "1.456 $",
-   "delta": 0.2740041598916926
+   "wert": "1.457 $",
+   "delta": 0.4559894142041002
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -4.0085115218184075
+   "delta": -3.9186510959948664
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,25 $",
-   "delta": -2.285028852690474
+   "wert": "81,40 $",
+   "delta": -2.1046319828800564
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,22 @@
  },
  "items": [
   {
+   "id": "d084f6f846e50eed",
+   "k": "finanzen",
+   "titel": "Corn Holding Steady on Monday with a Bounce in Exports - Nasdaq",
+   "t": "Mais zeigt zum Wochenstart kaum Bewegung, gestützt durch einen Anstieg bei den Exporten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10cmxzd0J6S2RVdmJMTXFiaUJIRHREYVlGcW1FYkZUX24wZ0E4aVdyZ0tWVkY5dTJfSVItUHdfalZwYWthc3pLZWZwVDJqSENtNXI5dFFGbVViZXc4NUczX0Z3dnZyMGIyaW5rMHItaVlJQTdjZU9Vb2JaZS1vZw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T20:13:00+00:00",
+   "tag": null
+  },
+  {
    "id": "8e7fb1dda06029de",
    "k": "nrw",
    "titel": "Nordrhein-Westfalen: Mann bei Schüssen in Marl verletzt - Festnahme - n-tv.de",
@@ -145,6 +166,87 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQmhoX05velhXTnQ2aWUyeGVLWTVMTm1keXZjN0huV0kwSUxjSFFUeTJiQnpWcENSaVBiQ2JBWXAtRjJvaWg4c2VndUhLQUNOTHU4dTNkb1NXUm43aTJScTEwZnAzNlBYZ1Rydno4VEhqVVhQcnpLT1BZcW12V0NZV3M2YWRCVUNoZDNOeHhrOUZFRnBLeFVMRndrWjh6UGhBOGpPZXVhQjU4LTFwWVdiQjRB?oc=5",
    "quelle": "n-tv.de",
    "zeit": "2026-12-07T20:11:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "fbd2903935e93343",
+   "k": "trading",
+   "titel": "Sentient Brands Holdings Inc. Dismisses Independent Auditor and Engages New Accounting Firm - Nasdaq",
+   "t": "Sentient Brands Holdings hat seinen unabhängigen Wirtschaftsprüfer entlassen und eine neue Prüfungsgesellschaft beauftragt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGtXTjc2ZU5nQ2dBenlrMlVwcnI4OHI3R0tSYlJaMXE5aEdZZWEtWkZ6aF9wWW9tSzBpbzliY0tzY0hiM1ppTUJCcVlnbThBWUpNZUNPSUwwLVlhOTdtY1ktNWhTTkpIa2xlcjNBMEYyYnNMRG5xWUJmTmRtMVJrR0dOcVV6X1g0RHZuUU1XbTQ4eWFINUFXSURPd1lVZnFDaHVFcDA0QVFHNk9SWFk5Sy05dW1NeEUtdzNmNXZVdw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T20:08:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "cd72b2f96d379879",
+   "k": "finanzen",
+   "titel": "Cotton Posting Mixed Monday Action - Nasdaq",
+   "t": "Baumwolle notiert zum Wochenstart uneinheitlich.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53R2FDZTNsZnYzNUJzaUZMNFFvT3A4X0dDX0xJSEVFWk9OLUNoSy1jZktjN01vNmppN0pQNnRPVXU3M3ZHSE5qMExmZGdrMnNMR0xhVUVkZG9ySmxwdXp6dnBVMzRYYUlzbXBUMUZjaHl5NWdt?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T20:04:00+00:00",
+   "tag": null,
+   "auch": []
+  },
+  {
+   "id": "17cbaee5c4da31f5",
+   "k": "finanzen",
+   "titel": "Soybeans Holding onto Modest Monday Weakness, Despite Export Business - Nasdaq",
+   "t": "Sojabohnen geben zum Wochenstart leicht nach, trotz des Exportgeschäfts.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdXpyS3BmbEFrQVdQcW5lWDl5UkxXaC1FU0JYRXR4TzJpc3pyb1JPZkxEd2FEc25wVm40cnhZSjY4b2dvV2NlNWxIRmRZQUZ6ZURFSGd2RDUxV1VHeFc0TzlKbF94clJsSE5hYmRBeFMxcTlobHZyR09BZWV0c0dVSS14OHc5RGN4bEs3XzJIdV9BY0wtTXhHV2JLZw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T20:04:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "b99d789c6ffbbb2f",
+   "k": "finanzen",
+   "titel": "Hogs Holding Steady as the Cutout Rallies - Nasdaq",
+   "t": "Schweinepreise bleiben stabil, während der Schlachtkörperwert steigt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CY3JnY19nVlFpWkxOQ0pLSWNydXNUQ2RZdXJoT2pscTR0c2ZPTXdobENwa0lEbXlVR0xiTzNZME51STM1WkVLTEg0c2Z5MkpxSnZRcnNWcWtaVnpIVE5nQ1U3endrVkVvZzZjNmpiU2NnVk5P?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T19:59:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e793969a0f7e0fc4",
+   "k": "finanzen",
+   "titel": "Cattle Getting a Monday Rally to Start the Week - Nasdaq",
+   "t": "Rinderpreise legen zum Wochenstart zu.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wSVdkVkVDb3ZBMkl3X2p2M2dxYWVNdWhJVEdUcFpLbWVCTkEteWVTMlIxMmI1eTZXRWczTWluamJONDNEeU5Rd2Y2OXdNTERnRDA1dmdyWkcySDZsY254Ul9TUC1sV3V2R3Bjek1yaDBRNF9WY0hLOHZ3?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T19:59:00+00:00",
    "tag": null
   },
   {
@@ -561,6 +663,22 @@
    "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-deal-hedgefonds-und-anwaelte-bereiten-klagen-gegen-unicredit-vor/100273266.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-07T18:58:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "46456d09ef7864e6",
+   "k": "finanzen",
+   "titel": "EZB lässt Leitzinsen unverändert - AktienCheck.de",
+   "t": "Die Europäische Zentralbank hat die Leitzinsen unverändert gelassen.",
+   "e": "Die Entscheidung bestätigt den bisherigen geldpolitischen Kurs; für die Zinsmärkte zählt vor allem der Ausblick der EZB.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSUJrNlZKaXFHY3k3NTI5cUFXSE0xakJkeEVxVFFnNjQ5RW05S2NWT1B5TzdJR08wS0huVVhPR2cwUTlGZDdFc2ZaY29wdE5GX2RvcWF3WWs4akdfOWpVdTQ4RmNKVjlVaGZpdFpyRmptUnlzWUl1ZGM3eGU2Qk9WbHJXV0s?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-07T18:50:03+00:00",
    "tag": null
   },
   {
@@ -5055,6 +5173,22 @@
    "tag": null
   },
   {
+   "id": "7554d7b91d8d014f",
+   "k": "finanzen",
+   "titel": "Keine Überraschung bei bevorstehender Fed-Sitzung - BondGuide",
+   "t": "Vor der bevorstehenden Sitzung der US-Notenbank Fed werden keine Überraschungen erwartet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbG9fU1ZSdmZLOUZQd2VCYUZtc2pXanpnRk12NWFkS0tfNmNLRE5HR2JQQjI2a2JLdXVjOUR4OTVSem5CMXFBN1YwMEVONHVzX3JkbVktT1laM3RTbi1oT3phdzdwbmJvNUZfMnpmT3IxYkFncEdlRHRSQVRxeXZCQ3VXOVRIMnlicGNyaQ?oc=5",
+   "quelle": "BondGuide",
+   "zeit": "2026-12-07T11:45:58+00:00",
+   "tag": null
+  },
+  {
    "id": "c472cbf5857cb2fa",
    "k": "deutschland",
    "titel": "Neuneinhalb Jahre Haft für Pädokriminellen im \"White Tiger\"-Prozess",
@@ -6422,137 +6556,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-07T10:00:50+00:00",
    "tag": null
-  },
-  {
-   "id": "635faad99a311433",
-   "k": "finanzen",
-   "titel": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
-   "t": "Der US-Einzelhändler Kroger streicht 3.000 Stellen in der US-Unternehmenszentrale und baut gleichzeitig Personal in Bangalore auf. Senator Eric Schmitt kritisiert den Schritt, Ökonomen verweisen auf Kostenpolitik in Washington.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-07T10:00:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "090d8b03a2729dd9",
-   "k": "welt",
-   "titel": "Die Trump-Regierung soll Russland vorgeschlagen haben, die Krim in einen Luxusferienort umzuwandeln, um Friedensverhandlungen in der Ukraine zu fördern - Informat.ro",
-   "t": "Die Trump-Regierung soll Russland vorgeschlagen haben, die Krim in einen Luxusferienort umzuwandeln, um Friedensverhandlungen in der Ukraine zu fördern. Die Information stammt aus Medienberichten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaXVqVmtqOUh0dXE3V1hINk5pVnlBMkZLamd3MGM3d1ZwVFlacHdxZ3ZtQURTM3B2OEQzSnNiQkVrUU01M2w5QXRWME85Y0NLXzFFbjFKNkN4NE5CVkYwWmt6eHhjQXNYbWxnYWRabkk3aWR3aUQzRk0yMHJWZTR6bDFoaXcyN3pEaFBzX0Jtb3kyV0JqbThleG9oaEc1U2NOYlIzd2JYSFNLUU9scjRKV2tVQVk1MnZFNUlsRTN0YnV5SW5f?oc=5",
-   "quelle": "Informat.ro",
-   "zeit": "2026-12-07T10:00:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "5487f4e6c214846e",
-   "k": "deutschland",
-   "titel": "Nein-Stimme auf Wahlzettel – „Wir sind sehr stolz, dass wir das durchringen konnten“",
-   "t": "Die Grünen schließen eine Wahl Ulrich Siegmunds zum Ministerpräsidenten in Sachsen-Anhalt aus. Die Grünen-Politikerin Susan Sziborra-Seidel sagt, es gebe keine Stimme für Verfassungsfeinde.",
-   "e": "Die Haltung der Grünen ist Teil des Streits um den Umgang mit der AfD in Sachsen-Anhalt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/video6b16806185c5a949b450baed/sziborra-seidlitz-zu-sachsen-anhalt-nein-stimme-auf-wahlzettel-wir-sind-sehr-stolz-dass-wir-das-durchringen-konnten.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T10:00:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "7f53ca736b18a05d",
-   "k": "deutschland",
-   "titel": "Ab heute sind FlixTrain-Tickets bei der Deutschen Bahn buchbar",
-   "t": "Ab heute können Bahnreisende über Plattformen der Deutschen Bahn auch FlixTrain-Tickets kaufen. Verbindungen beider Anbieter lassen sich künftig kombinieren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html",
-   "quelle": "Tagesschau Wirtschaft",
-   "zeit": "2026-12-07T09:57:42+00:00",
-   "tag": null
-  },
-  {
-   "id": "ae6dcdc1ced4116a",
-   "k": "deutschland",
-   "titel": "Landesverteidigung: Bundeswehr hat wieder eine Heeresflugabwehrtruppe",
-   "t": "Die Bundeswehr hat wieder eine Heeresflugabwehrtruppe aufgestellt. Sie soll Drohnen und Flugkörper bekämpfen.",
-   "e": "Die Landstreitkräfte gewinnen damit eine militärische Fähigkeit zurück, die seit Jahren fehlte.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/landesverteidigung-bundeswehr-hat-wieder-eine-heeresflugabwehrtruppe/100275639.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T09:57:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "85c50631052f4a57",
-   "k": "trading",
-   "titel": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks - TIKR.com",
-   "t": "Der Bitcoin-Kurs ist laut Meldung in den Bereich unter 50.000 Dollar gefallen. Riot nennt Mining-Kosten von 49.912 Dollar je Bitcoin.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 7,
-   "x": "Der Kurs fällt laut Meldung in den 40.000er-Bereich, ein klarer Auslöser wird nicht genannt; die Mining-Kosten von Riot (49.912 Dollar je Bitcoin) sind als Referenz angegeben, aber kein direkter Grund. Kurzfristig spricht der Bruch der 50.000-Dollar-Marke für Schwäche, eine Rückkehr über 48.000 Dollar wäre ein erstes Gegensignal. Die Lage ist unsicher, Bitcoin kann bei hohem Hebel sehr schnell in beide Richtungen ausschlagen.",
-   "r": "baerisch",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlBGdDJkZGNjVWdQd2RyZEl2WW5ZTnRfNGdYTU44a25LLUE5aW1zNmRXODcyTHlPN0l5RTJtU1E5SkNZT0IxbFJTblZLbzd3ZXg4REtfOURzUTE3NG9RSXZUOWdwaDlLRTdCcEJSdHRNcEt5M3V2azZlZ0p1VFAyNW1QS1FEQWRCc2xWMzM3X1k3bERNaURxVjZZNVVNWGZD?oc=5",
-   "quelle": "TIKR.com",
-   "zeit": "2026-12-07T09:57:04+00:00",
-   "tag": null,
-   "auch": [
-    "Blick"
-   ]
-  },
-  {
-   "id": "ec4a1b936a68774e",
-   "k": "trading",
-   "titel": "Kryptowährung: Bitcoin erholt sich nach dem Kursrutsch leicht",
-   "t": "Bitcoin erholt sich leicht nach einem Kursrutsch. Auslöser war die Sorge um die Sicherheit der Kryptoverschlüsselung, die in der Vorwoche einen Ausverkauf ausgelöst hatte. Am Wochenende war der Kurs unter 41.000 Dollar gefallen.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/video/finanzen/bitcoin-erholt-sich-nach-dem-kursrutsch-leicht/100275634.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T09:56:44+00:00",
-   "tag": null
-  },
-  {
-   "id": "30d6d0dce4cfed1c",
-   "k": "finanzen",
-   "titel": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
-   "t": "Die US-Anleihenrenditen bewegen sich vor der letzten Zinsentscheidung der Fed in diesem Jahr am Mittwoch kaum. Zudem stehen Auktionen über 119 Milliarden Dollar an.",
-   "e": "Die Renditen setzen den Zinsrahmen für Aktien und Krypto, deshalb achten Märkte auf die Fed-Entscheidung.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-07T09:54:29+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6656,7 +6659,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "Decrypt",
@@ -6746,9 +6749,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
