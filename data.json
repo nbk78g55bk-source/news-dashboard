@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T17:16:27.195615+00:00",
+ "aktualisiert": "2026-12-07T17:31:20.284730+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.419 $",
-   "delta": 1.5129192253924442
+   "wert": "47.281 $",
+   "delta": 1.248149201541191
   },
   {
    "name": "Ethereum",
-   "wert": "1.456 $",
-   "delta": 0.5320942292956053
+   "wert": "1.451 $",
+   "delta": 0.3758332201667036
   },
   {
    "name": "Gold",
-   "wert": "3.782 $",
-   "delta": -0.03171963134398492
+   "wert": "3.784 $",
+   "delta": 0.026430659978582405
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.228",
-   "delta": -0.947775283569452
+   "wert": "7.216",
+   "delta": -1.1118137303480768
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.473",
-   "delta": -1.572085830227643
+   "wert": "26.409",
+   "delta": -1.8079961424616764
   },
   {
    "name": "DAX",
@@ -65,33 +70,33 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "23,67",
-   "delta": 9.229348946306516
+   "wert": "23,39",
+   "delta": 7.937240044533556
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,01 %",
+   "wert": "5,02 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "47.419 $",
-   "delta": 1.5129192253924442
+   "wert": "47.281 $",
+   "delta": 1.248149201541191
   },
   {
    "name": "Ethereum",
-   "wert": "1.456 $",
-   "delta": 0.5320942292956053
+   "wert": "1.451 $",
+   "delta": 0.3758332201667036
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.924522326598026
+   "delta": -3.2313019543668795
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,19 $",
-   "delta": -1.154541801878528
+   "wert": "82,13 $",
+   "delta": -1.2267005498027062
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,86 @@
   ]
  },
  "items": [
+  {
+   "id": "6b3a89f6b696430a",
+   "k": "usa",
+   "titel": "Opinion | Blumenthal Defends His Threat to the Supreme Court",
+   "t": "Sen. Richard Blumenthal says he makes ‘no apologies’ for his ‘tough, fact-based words.’",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/opinion/blumenthal-defends-his-threat-to-the-supreme-court-a00b377f?mod=rss_usnews",
+   "quelle": "WSJ USA",
+   "zeit": "2026-12-07T17:28:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "cf373d52d83189f8",
+   "k": "welt",
+   "titel": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
+   "t": "Die frühere Premierministerin Hasina, die 2024 nach Indien floh, will bis Jahresende nach Bangladesch zurückkehren. Dort gibt es bereits Proteste.",
+   "e": "Hasina wurde nach den Protesten von 2024 gestürzt; eine Rückkehr könnte die politische Lage im Land weiter zuspitzen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-07T17:25:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "288fd826960fbeb3",
+   "k": "deutschland",
+   "titel": "Das vergiftete Versprechen von Neckarsulm",
+   "t": "Audi erhält ein Milliardenwerk in den USA, Neckarsulm eine Zukunftsperspektive. Die Einigung sorgt im VW-Konzern für heftigen Streit.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/plus6b16c94a5f60270cb3821d17/audi-vs-vw-vs-volkswagen-das-vergiftete-versprechen-von-neckarsulm.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-07T17:22:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "69449a0944693b34",
+   "k": "trading",
+   "titel": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+   "t": "Bitcoin notiert unter 50.000 Dollar. Die Tesla-Aktie gab nach, nachdem Fusionsgespräche zwischen Tesla und SpaceX gescheitert sind.",
+   "e": "Der Rückzug aus den Fusionsgesprächen belastet die Tesla-Aktie, während Bitcoin nach einer kurzen Erholung wieder unter 50.000 Dollar liegt.",
+   "tk": "BTC, TSLA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-07T17:17:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "0e02d7b0e03d7728",
+   "k": "deutschland",
+   "titel": "VIDEO - Wie Zürich und Berlin die Wohnungsknappheit bekämpfen",
+   "t": "Ein Video vergleicht, wie Zürich und Berlin auf die Wohnungsknappheit reagieren. In beiden Städten liegt die Leerstandsquote unter einem Prozent.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/shorts/wie-zuerich-und-berlin-die-wohnungsknappheit-bekaempfen-ld.10085773",
+   "quelle": "NZZ",
+   "zeit": "2026-12-07T17:16:31+00:00",
+   "tag": null
+  },
   {
    "id": "765d3b4a0a082122",
    "k": "deutschland",
@@ -497,6 +582,22 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPalZ2RDhzUnFtME5qZ2l2NG5WUGV4ZUJvcnhpVmx1c2xHc3dSeEdGUndqRmE3LVVRYzNVVU5vajg2bW5uWmRsQ2lJa281YVh5dS1VcGQ1Uy1KVGI0YTRUMUllMTRjSjU3MXZnWEJ3RC15a2FwanVxTnYydlFnX0RHUUFhWXZoMW4xMXQ1N2xnUnMtS3VIeUNrWmhLbi01eDNNOXBxWWdoZjdPcm1HWk9Kd3RyVDYzOU1vR3c?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-07T16:08:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "f16c27b647ea3544",
+   "k": "trading",
+   "titel": "Cryptocurrency markets face renewed uncertainty ahead of Federal Reserve decision - Economies.com",
+   "t": "Die Kryptomärkte sind vor der Zinsentscheidung der Fed unsicher.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRlg5S1pTQVN3Z0lCSDZ0U0N2OVZyY2NjR3RTU1llR2czblhuNHR3OXUyOE4zYWZ1WlFBLW9sN255LTZaanFIR0dHVEFjdU1zMktySUVObWF2alRpTkdpQ0QwVDVMWHdFWFQ2VHFLTUFOUGRCQVcxanF6WFdYS1IwQjRnbkVNcm40Qko0bWNmaWZZSi1IN2hwTG9UMm0wcHlsWkNrOVJXekZyakwzUXhQdWF2RzM5WGx6VTgtbmg3RnZfYU1DRUs5YUtzZE1kZFNxVUdqU2tB?oc=5",
+   "quelle": "Economies.com",
+   "zeit": "2026-12-07T16:00:17+00:00",
    "tag": null
   },
   {
@@ -1328,6 +1429,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeTFSYWV3NXJYRks5WHI4cWpkZENhR1VCUk9faWgyZzVIckNIVHhGdzd0bWx5eHhwbmlnbXdfUEZVcTU3T1FvazQyYzFNRzMzcHRHRkdSUnV3SDEyVkxPbl9QZlFHd0ZNMkl0QVM2ckRBMEtLY1RtSVU0QWxweGFpMmo4V1pCVHFvR0dmR1NRUGlxRWtf?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T14:58:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "b294677f981df11a",
+   "k": "trading",
+   "titel": "High Tide Inc. Announces Seven Canna Cabana Store Openings - Nasdaq",
+   "t": "High Tide Inc. meldet die Eröffnung von sieben neuen Canna-Cabana-Filialen.",
+   "e": "",
+   "tk": "HITI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN0VDSl93UUVvcTJVYmhWUjhWcjVaVkc3SkVvX29ENlhTcDFLYWMwaUM5cUVYcFBaYnA4TWl4NDRUZGFab0VCLXhWWklYWDIzSnFmMVFSblBGRXd4MlFMSFpZNnpENml1Tm0zOTJrekNfSElGZzlfeGpsQ1J2bXUxS2lSNDlWNThRRDMzaXBPdmNYVlk?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-07T14:58:00+00:00",
    "tag": null
@@ -6441,118 +6558,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-07T08:09:23+00:00",
    "tag": null
-  },
-  {
-   "id": "4ff7b715400db063",
-   "k": "trading",
-   "titel": "Palantir Aktienanalyse: 96% Wachstum, Bernstein sieht 274 Dollar - doch eine Zahl macht Anleger nervös - AktienCheck.de",
-   "t": "Palantir wächst laut Bericht um 96 Prozent, Bernstein sieht ein Kursziel von 274 Dollar.",
-   "e": "",
-   "tk": "PLTR",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYVZLb2wzZjAwakJvdS1zTG1nX21naGZheVhqS3huNE4wVW5TT3hlRHZxVjNIXzlJWTVLeDI1NG42Y2RQczlRVlFiaG9pSW5kVE1TRk52YmpsUHE3Xy1vU09NOGhtdXdNZk1FUjlhcjk5WTk1UDViMDdSekF1QUY2ZjdVR2ZXaTQ5Z2x2R000bjVCSVVVWjRfVXNZNmlyalVBY0RLci02VTl1SUE?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T08:08:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "b3e8919c8e24137c",
-   "k": "finanzen",
-   "titel": "DAX gibt vor Fed-Entscheid nach – Nvidia und Bitcoin belasten - aktien.news",
-   "t": "Der DAX gibt vor der Fed-Entscheidung nach, Nvidia und Bitcoin belasten laut Meldung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYXh1SDNYNlphZkR0ZFpMeElOOVpGdDFPcEZuNFVhVU5EZlVXLXlBZWhfc1RCcDBHaXI3MnNLZnlfbG9NUHUwRWZUaVVPSW9EWnZTOWF5TS15anBDdXdVOGR6c21CXy1xUDdBWGhpWDV5djQ2MVlVeWJ1NGVQdXVxN0pMRm9yRjhaVGYw?oc=5",
-   "quelle": "aktien.news",
-   "zeit": "2026-12-07T08:08:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "31cdd58e47bdfd8a",
-   "k": "welt",
-   "titel": "„Große politische Reform“ – Frankreich, Italien und Spanien sollen laut Le Pen die EU reformieren",
-   "t": "Marine Le Pen will mit Italien und Spanien eine Allianz der Rechten bilden und die EU reformieren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/article6b16575433e2a8e9010e03e7/grosse-politische-reform-frankreich-italien-und-spanien-sollen-laut-le-pen-eu-reformieren.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T08:05:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "aaff796d82e78933",
-   "k": "nrw",
-   "titel": "Westschule in Lüdenscheid: Abriss-Vorarbeiten starten - Radio MK",
-   "t": "In Lüdenscheid beginnen die Vorarbeiten für den Abriss der Westschule.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVVpLM1BjZ2w5T0pIbmlDNjkwdkl6bXBZd2tJa1JPSC1SZ2RkLWtoYS10OUNvMnVoU25BVm1ZLW93a2Z2RTZQbkNicFFIOXZvQlNpTUVWMXlxcG9JWGhRV2FLbzlTT2dfR3pTUFZ3SjkwQWtGR05PaUZEdjZydm40MTJ0N1RzbUVFaGRzR0tRd3pTUnBRcHJN?oc=5",
-   "quelle": "Radio MK",
-   "zeit": "2026-12-07T08:04:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "87196cdf2c693244",
-   "k": "trading",
-   "titel": "FuelCell Energy-Aktie: Quartalszahlen, Kapazitätenerweiterung in Nordamerika! - Aktienanalyse - AktienCheck.de",
-   "t": "FuelCell Energy hat Quartalszahlen veröffentlicht und kündigt eine Kapazitätenerweiterung in Nordamerika an.",
-   "e": "",
-   "tk": "FCEL",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORU1CUHh6bW9WcHIyX01EZlQ4czZfUjFhcExLNkR1NEJWV3NrM2c0ci1JN1A1UjZiYmJPSUw4WjdCQm1jbWJkVXZiYzdBc3pQcGFyNXdqcDFnNHFZYVY4czU2WnlXbEFkemZwckM4Tzd3cTNRbmJ4SlZxSlVPTEFCOEp3Y3J3R1dCSU9ueHlleTZTdHZKMkNhMnhveWx2bGJUYXVKNl9sWEFUSWpBdm5mTVl2X3pGNEFTcjVmQnI0dGVJTlVLd2NZN2J3WDJxYkE?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T08:01:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "eb72dc0435356a33",
-   "k": "trading",
-   "titel": "Tesla Aktie $410.65: SpaceX Lock-up endet Dienstag, Fed folgt - FinanceFeeds",
-   "t": "Die Tesla-Aktie notiert laut FinanceFeeds bei 410,65 Dollar. Das Ende der Haltefrist (Lock-up) für SpaceX-Anteile fällt auf Dienstag, zeitgleich steht eine Fed-Entscheidung an.",
-   "e": "",
-   "tk": "TSLA",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LcGZfS0lvSDNuQzltQV9ZRjVpeER0ek1LdGxnX0tyRkpTRzFTVTBZRElJX3plUEZUSkpzYWIweTJFWlhqcGp0dXItMkg5Sm1kNjVmYmFtQ0RpUkI0angtU1doRmQtMHpkanRyd0szQ28?oc=5",
-   "quelle": "FinanceFeeds",
-   "zeit": "2026-12-07T08:00:34+00:00",
-   "tag": null
-  },
-  {
-   "id": "304f40b126b5b772",
-   "k": "finanzen",
-   "titel": "RBA erwartet Zinspause: Australiens Notenbank dürfte Leitzins bei 4,85 Prozent belassen - aktien.news",
-   "t": "Die australische Notenbank dürfte den Leitzins laut Erwartung bei 4,85 Prozent belassen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0FKMFloVzBkaUFudHY3QTB0d1FMSkFOOW5YeWlCMEJYWHlWcWJuX2dub3JTZGdtMEZDLXY1UEtucnhVSGI3RjZ2OW5JNVJRVWZreFZMTjA0RWZnZ294YVFRYkR2SzF3QVRVMjBySFZRMTdsaHZrMUtFbk91eXk4WVZ5THk2ZVZRV3pTOWt5LWJkSUZaMWE3aGRBS21fa0FZLURldUxfVFVJZ0l2dlE?oc=5",
-   "quelle": "aktien.news",
-   "zeit": "2026-12-07T07:58:28+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6570,7 +6575,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6585,7 +6590,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "FAZ",
@@ -6656,7 +6661,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Decrypt",
@@ -6708,7 +6713,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 9
+    "n": 10
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6723,12 +6728,13 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 11
+    "n": 10
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6746,9 +6752,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
