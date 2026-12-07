@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-07T15:16:34.721874+00:00",
+ "aktualisiert": "2026-12-07T15:31:52.539975+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,41 €",
-   "delta": -0.97932815199675
+   "wert": "128,30 €",
+   "delta": -1.064152339390878
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,92 €",
-   "delta": -2.150033270130425
+   "wert": "44,01 €",
+   "delta": -1.938371836564745
   },
   {
    "name": "Deka S&P 500",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.266 $",
-   "delta": 2.548708026352238
+   "wert": "47.042 $",
+   "delta": 0.7405178567410511
   },
   {
    "name": "Ethereum",
-   "wert": "1.461 $",
-   "delta": 2.224452041810554
+   "wert": "1.454 $",
+   "delta": 0.9486285963202452
   },
   {
    "name": "Gold",
-   "wert": "3.804 $",
-   "delta": 0.5497832818815773
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,50 %",
-   "delta": null
+   "wert": "3.797 $",
+   "delta": 0.35154365237286544
   },
   {
    "name": "Fed Funds",
@@ -55,48 +50,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.243",
-   "delta": -0.7418021962609544
+   "wert": "7.247",
+   "delta": -0.6852041356765204
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.538",
-   "delta": -1.3303715494929813
+   "wert": "26.560",
+   "delta": -1.2459221346594607
   },
   {
    "name": "DAX",
-   "wert": "25.879",
-   "delta": -0.14492691150326253
+   "wert": "25.862",
+   "delta": -0.2109838102781425
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,79",
-   "delta": 5.168435255020087
+   "wert": "23,03",
+   "delta": 6.275957170825475
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,02 %",
+   "wert": "5,01 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "47.266 $",
-   "delta": 2.548708026352238
+   "wert": "47.042 $",
+   "delta": 0.7405178567410511
   },
   {
    "name": "Ethereum",
-   "wert": "1.461 $",
-   "delta": 2.224452041810554
+   "wert": "1.454 $",
+   "delta": 0.9486285963202452
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 0.12754193455082755
+   "delta": -1.1207716776318883
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,18 $",
-   "delta": 0.036077538870227244
+   "wert": "83,00 $",
+   "delta": -0.18039870490227372
   },
   {
    "name": "EUR/USD",
@@ -136,6 +131,54 @@
   ]
  },
  "items": [
+  {
+   "id": "51975a0b3e2c81ff",
+   "k": "finanzen",
+   "titel": "Börsengänge: Die Kurse schwanken, die Verunsicherung steigt: Droht dem IPO-Markt 2027 erneut die Flaute?",
+   "t": "Der Börsengang-Markt in Europa bleibt hinter den USA zurück; ob 2027 wieder IPOs stattfinden, hängt laut Bericht von mehreren Faktoren ab.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/maerkte-droht-bei-boersengaengen-in-deutschland-2027-erneut-die-flaute/100272397.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T15:26:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "af526045043e282d",
+   "k": "welt",
+   "titel": "Forscherteam stößt bei Grabungen auf den Halsknochen eines gigantischen Dinosauriers",
+   "t": "Paläontologen haben in Spanien den Halsknochen eines riesigen Dinosauriers aus rund 70 Millionen Jahre altem Gestein geborgen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wissenschaft/article6b16b54504572873b6dd5dfd/spanien-forscher-team-stoesst-bei-grabungen-auf-den-halsknochen-eines-gigantischen-dinosauriers.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-07T15:23:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "7787226c95375f78",
+   "k": "deutschland",
+   "titel": "Infratest dimap-Umfrage: Mehrheit der Deutschen hinterfragt Bekenntnis zur Sicherheit Israels als Staatsräson",
+   "t": "Laut einer Infratest-dimap-Umfrage hinterfragt eine Mehrheit der Deutschen das Bekenntnis zur Sicherheit Israels als Staatsräson.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1696742.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-07T15:16:23+00:00",
+   "tag": null
+  },
   {
    "id": "c952f2e58fd41f58",
    "k": "finanzen",
@@ -185,6 +228,86 @@
    "tag": null
   },
   {
+   "id": "bf9f0504b958abd0",
+   "k": "trading",
+   "titel": "Arm Aktie News: Arm am Montagnachmittag im Sinkflug - Finanzen.net",
+   "t": "Die Arm-Aktie notiert am Montagnachmittag im Minus.",
+   "e": "",
+   "tk": "ARM",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV3F2c3I0N21iZXFPRHpEWVpyVkpWVC1XdFY0SWpxZ2lVRzYwa2xWbUtLMnFQWWNRQWppWDliNTFDQTQwMElNaUpjSXRzVVNFaGhuMW1ORVVESEVEbEtXMFpvaGpOOThOdXEtMDh4U3kwX0hRZU1Vd3NrX3FHZmVaVVdoUnNkX1IzRF9GalV5X2d5dGJuQkl5VQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T15:09:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "00121f0f09eaa534",
+   "k": "trading",
+   "titel": "Circle Internet Group Aktie News: Circle Internet Group macht am Montagnachmittag Boden gut - Finanzen.net",
+   "t": "Die Aktie der Circle Internet Group legte am Montagnachmittag zu.",
+   "e": "",
+   "tk": "CRCL",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRERpUFBvSmYyMUhfUjNWdjZGckhrR2Q4eFU5S0o0ZjB6b21wMTR2aHlWWFl5Z20tamQySEplMDNOWjJhSHNYTG9EQ2VRUktFT3UxNnlHZk9jQ2hQckJZY1l5bUFuNUYyZzF0RURJcldmZzdGSWpHNVNiSWp1YlZfR0pfWTFSczk4NEw4RFB6LXk4TXEtVF8wV01aQU1FZU1Fejh3bg?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T15:09:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "43bceb33386ed83e",
+   "k": "trading",
+   "titel": "SCHOTT Pharma Aktie News: SCHOTT Pharma tendiert am Montagnachmittag auf rotem Terrain - Finanzen.net",
+   "t": "Die SCHOTT-Pharma-Aktie tendiert am Montagnachmittag im Minus.",
+   "e": "",
+   "tk": "SHP",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlFSOTJsWWNTX1FXenFmaVZsXy15S0ViT01fcVQ3bm5jR2l5MDY2RUFZRGFZc01veE83dmxFUVVBQ2tGWmJVX2V1aHNaMGJrUlRjM3lhc3UtLVpMd3NZME1LTEVuLVpWbTZjTmJ1MXdTQ19OYkpSQTNtTmpZTFJJR3d5RU1ocVVzX3JMejlfZGNzdmVOLWZaZHV3?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T15:09:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "f4cd53ab741fcb6e",
+   "k": "trading",
+   "titel": "BigBearai Aktie News: BigBearai wird am Nachmittag ausgebremst - Finanzen.net",
+   "t": "Die BigBearai-Aktie wird am Montagnachmittag ausgebremst.",
+   "e": "",
+   "tk": "BBAI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPalR6SGZuZ2xRU3FTWndwNWw2QXc4V0RTd3VudkVwbE40SEEyY0ZYUEl4dTFEdzZNd29CYWNoUS16d0syOEhBTzNfV2JfUTBzSjJqbGs1MVZfTTNnb0lXNVEzVHZuRS1ZRlEzeHVnOWpCRXlyNktFOHBBVGdzWElVSlVPYWY4dkxMQzVFZ0c1aXEyZmZHeWc?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T15:09:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "1a0ab86cf9c285e9",
+   "k": "trading",
+   "titel": "Hims Hers Health Aktie News: Hims Hers Health tendiert am Nachmittag auf rotem Terrain - Finanzen.net",
+   "t": "Die Hims-&-Hers-Health-Aktie tendiert am Nachmittag im Minus.",
+   "e": "",
+   "tk": "HIMS",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRFNUdXNhMmJ0YThWU1NmcENNUFdyUUc0c3E1bmc0TC1ITEFiaml1SHI1S1REMlJ0b0lSOG9aYlc3b3IteU9lX2RiVXhZaVZOTmM2YVc3T1c4SnZRbDFKRDcyNkpDYTI1Uzd4djNXR2FhSmN0UVkwLW9WUXpJSVpESGNFU2RNbkRILWtGa09VVmVteFhOQWg0RW5nUmg?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T15:09:25+00:00",
+   "tag": null
+  },
+  {
    "id": "bb9d1c8a29ad8ed7",
    "k": "trading",
    "titel": "Gilead Sciences Aktie News: Gilead Sciences am Nachmittag im Aufwind - Finanzen.net",
@@ -196,6 +319,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRFQzNFpFY3o5SzNfd2lKNEFsMndyRDFHdld6UzYyMjJ0bm5CM1VjeS1oVUpNQTNRQl9ZZ0pMejVaOVdGdFp1REpVMnZoY2hRZVZUQ3Z0NlZicXVYREl0eTZKcGFBU3hXOEZHM3F5elJFT3ZGaVhaWnlVV19oSlVBd1gtQm9KVGZJM19HTUtEMGtPMWRwV280MGhqTVo?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T15:09:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "ce3c8a31dfebd244",
+   "k": "trading",
+   "titel": "Deutsche Börse Aktie News: Deutsche Börse gewinnt am Montagnachmittag an Boden - Finanzen.net",
+   "t": "Die Deutsche-Börse-Aktie gewinnt am Montagnachmittag an Boden.",
+   "e": "",
+   "tk": "DB1",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSC1HWFp0NVdmeXRLaVlySFJpbDRiMVRPeDJmUURiMVJvRWVPWjFCem9kQVd0NDBlSnNmQmV2VGhSSmVzdjBVeGtHeXh1NmpMTi1mRlJ6eE9namtYMXAtS1VvaGJIOWVXWXYxdjhha25oS1RVUkZCcVNtaWlubnI0UGpMaUtFeTlZMWxNWnJuMHFJYjBOWjMtdjhyZTY?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-07T15:09:24+00:00",
    "tag": null
@@ -214,6 +353,54 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVDVCOFUyMGJDWTg2MHpBZEZwcXlVSFJWZ29UeHZtdjNtRHNzNFhrN3FzSXd2R3VrbUVVV2lOVDJXU19kOVlMaDE1Q0VFbkhXQVRQUHQ2ME9pd2FRQlAzZV92ZkwxeUVWcGZSRWpEMVllRnFsT1c3b3l2SHpseWZLUmIyZ0NyQWlMSG5oM2t2Nk9MRmh0WWZCMHln?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-07T15:09:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "61739ed118eda8f8",
+   "k": "trading",
+   "titel": "Münchener Rückversicherungs-Gesellschaft Aktie News: Münchener Rückversicherungs-Gesellschaft am Nachmittag gefragt - Finanzen.net",
+   "t": "Die Munich-Re-Aktie ist am Nachmittag gefragt.",
+   "e": "",
+   "tk": "MUV2",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOclo4MDVjZTZuZzhkaGFpOGwwTjgySms5OXBWQzJBSlJkb3FwTXEwTm5ESW9NS041Z0NpRklvMkQxcVNDdFFQZDhnZU5aRnRFZDRicVRvNzYzRVVrVko5RXNzZXNNX0tMOXRRVU5ZZTJUVno1c2IwT1Nic0VvRTNxVXotUFRVaEtYMUc1eUZ3c09vN2xo?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T15:09:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "50cabc2713c49d39",
+   "k": "trading",
+   "titel": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz verteidigt am Montagnachmittag Vortagesniveau - Finanzen.net",
+   "t": "Die vz-Aktie von Volkswagen verteidigt am Montagnachmittag das Vortagesniveau.",
+   "e": "",
+   "tk": "VOW3",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX2NDc3NhVWtKRWRRT0dxZXFSS3h2UWR3QzktZ1hOWkJSb1FiSFZJWjZkTld1eGJwZW0xZ0hKNGFuaW5YTlpoeVdmZ0k3blo5YVVZeHV3OVRpRE9RSUQwSmNKMjVSd3hpcTVBQW9McllnRzZOTENkTGFQLXdNcEl5SWhvczRZNFp3YmNFUHo0RUQ0WTJYdUFDRnF3?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T15:09:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "c4a1dc1d41820f3b",
+   "k": "deutschland",
+   "titel": "Wohl drei weitere Kandidaten neben AfD-Wahlsieger Siegmund bei Ministerpräsidentenwahl in Sachsen-Anhalt",
+   "t": "Neben dem AfD-Wahlsieger Siegmund werden bei der Ministerpräsidentenwahl in Sachsen-Anhalt wohl drei weitere Kandidaten antreten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1696736.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-07T15:08:37+00:00",
    "tag": null
   },
   {
@@ -3006,7 +3193,8 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSmItcFRIbTIySENuVm41V3p0MjREbTFnMVJQMjl0Um1DMU94MWNwcFdLTXd0Y09pcmdES2VSUmpKajRUSVN0Y3N5cnlXQ1lZeEtjU19uTWRDNlZJQ2s4YVZqRE1aOU8yUHp1TlF4LURuU2x6akxVR3ZpdjdEZHFmVDVQd3QtUmp5SEo2MXpaWWpkQzJCLWdoWk45bHZnLUJsWGhYZjVn?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-07T11:04:54+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "e51236e0ac1b1170",
@@ -5092,7 +5280,8 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT0NtUmlwNGFNWURWc29XM3g4UmhGR1B4Z3o5c2lIYzB3UGlDeXlEb1l3b0Y2WUV2UVlwekJzRnBrcllmX3Jza1NMTzZCZXZTR0d3czM3NGRUVkNkZWtlY055Z1NnMHdxSzMyc2RUWlgwWFFQUHlyUXJwUjZoNUhTalRDZWl5MDlSVEFoSk10NnRNSmE5T2c4MGo0OE5ud3FkdnRN?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-07T08:26:06+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "c7fa2ef900ebbc03",
@@ -5108,7 +5297,8 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdTQ1YmZfZmNvT1NKYWpZTE03WDVRMWN6T2FWdk94UG95OGhNM0I5TXRRMmQtSllNVmpJTlhRZXlFWFBSYi02MUJCMFFRWDVaSlFldzh4Wl8tYnFVbzJweGZXZVM4aWtJZnBIUXA1RVpLcm8yY1NjVEZ6a0lQQlZiSkJOTHFXNlZOTUN6MVFRamVqV1pkTk43RzMwZnZ0UmNrOVlV?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-07T08:26:06+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "be694cc80ec5adc1",
@@ -6366,198 +6556,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-07T06:43:21+00:00",
    "tag": null
-  },
-  {
-   "id": "a03c2dd983a977d6",
-   "k": "trading",
-   "titel": "Ethereum-ETFs übertreffen Bitcoin: Rekordabflüsse seit zehn Wochen - BeInCrypto",
-   "t": "Ethereum-ETFs verzeichneten Rekordabflüsse, erstmals seit zehn Wochen übertreffen sie die Abflüsse aus Bitcoin-ETFs.",
-   "e": "Abflüsse aus ETFs zeigen, dass institutionelle Anleger derzeit Kapital aus Krypto abziehen.",
-   "tk": "ETH,BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ab0IxWTUzWWI5cm9DbEk0dDlJcGZwOWZLdGFiSzhPZzFCTEwtdnRWWXpjbDNxNEhtMndMR1YxQUxFd1dFX1dSUVBMUFlKWHdTcXcxY0FPSzl1R09CZWdfTEt6QlU2V0JYZkFpVnRvQTFFWTQ?oc=5",
-   "quelle": "BeInCrypto",
-   "zeit": "2026-12-07T06:43:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "91e1462e92df85c2",
-   "k": "welt",
-   "titel": "Energie: Aliko Dangote: Afrikas reichster Mann will Europa noch mehr Kerosin verkaufen",
-   "t": "Afrikas reichster Mann Aliko Dangote will mehr Kerosin nach Europa verkaufen. Nach dem größten Börsengang in der Geschichte Afrikas Anfang Dezember plant er den Bau der größten Raffinerie der Welt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/energie-afrikas-reichster-mann-will-die-groesste-raffinerie-der-welt-bauen/100273049.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T06:42:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c6011a841946ca70",
-   "k": "deutschland",
-   "titel": "Finanzstarke Gemeinden: Beschwerde gegen Solidaritätsumlage nicht angenommen - JuraForum.de",
-   "t": "Eine Beschwerde gegen die Solidaritätsumlage für finanzstarke Gemeinden wurde nicht angenommen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3FSNzhQaEtmMm1zcVJnRTdDYVA4dHVYMmtCaFlhY3hGWEtJd3JUS19VTTdhR2tPM2pwS2NqUkpwUGt1SndFeUNzSFNTYjA1ZzEzN0taUHpscXcydXBxMHRoQng1OFhpN25IODRsM1luRjU0NlFZY1JtdE1Nb1o5dWFqOEZsRHczelN2d05aZ2dXVjE5TVFSNlRIanF4OFJlQkpYdVdiWlFGWlFyZFFHalBCdw?oc=5",
-   "quelle": "JuraForum.de",
-   "zeit": "2026-12-07T06:42:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "7e7c80b82c40073e",
-   "k": "finanzen",
-   "titel": "Japanischer Yen gibt im Vorfeld des Fed-Zinsentscheids nach, Interventionsrisiken im Fokus - TradingView",
-   "t": "Der Yen verliert vor dem Zinsentscheid der US-Notenbank Fed an Wert. Im Fokus stehen zugleich mögliche Devisenmarkt-Interventionen der japanischen Behörden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MSm1UV0d2OVBQRzltQXRZQkM4cGRTdWtvMG9IUUtkZ2l1allyenhXSWE2UlFqdEpxSGtvTEhEeVIxV2h5VXp1OVE1c3FHVkxkbWw5Z2QyNUh6T3N2UlUxcmFwN1g4YzVBM2c?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-07T06:37:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "907d5e6571d10c22",
-   "k": "finanzen",
-   "titel": "Berater: Steuerberatung WTS startet neuen Angriff auf die „Big Four“",
-   "t": "Die Münchener Steuerberatung WTS und der Finanzinvestor EQT wollen laut Handelsblatt das Fremdbesitzverbot für Steuerkanzleien umgehen und einen europäischen Marktführer aufbauen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/beratung-steuerberatung-wts-startet-neuen-angriff-auf-die-big-four/100266846.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T06:35:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d79a9b5ec603ecfd",
-   "k": "finanzen",
-   "titel": "US-Wirtschaft trotzt hohen Zinsen: Droht der Fed jetzt ein neues Inflationsproblem? - Investing.com Deutsch",
-   "t": "Die US-Wirtschaft zeigt trotz hoher Zinsen Stärke. Investing.com fragt, ob der Fed daraus ein neues Inflationsproblem erwächst.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRGZ4OXZMZVp1VDBnWDY0QXEwNjVWbzhWb1BMdThGVElSQTVXUTRIZ1ByWllsT3pPWnVhQ2UtTTZCY2JuT2tsbGRfQURmSUYxbkVxYzFXWWdsZERCZkZJQVpxNTVjY1g3VzdFbVFkZ3hnMjgyd0pZMmtXRWU3RkRYVUQ5cnFKbHVJOWxCei1Idk5oLTgxelJjWnQtUzRXRWJtSVBLWHNhcVM2bWxFUDAxSVFFOTIxb2plVUktM1lNRHo3QQ?oc=5",
-   "quelle": "Investing.com Deutsch",
-   "zeit": "2026-12-07T06:34:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "28cb873f49685ad0",
-   "k": "deutschland",
-   "titel": "„Unsere Bürokratie tötet unternehmerische Initiative“",
-   "t": "Unternehmer Jochen Schweizer gründet nach dem Verkauf seines Erlebnis-Unternehmen eine neue Firma und kritisiert die Bürokratie in Deutschland.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b154a8074f0c32b51819695/jochen-schweizer-ueber-deutschland-unsere-buerokratie-toetet-unternehmerische-initiative.html",
-   "quelle": "Welt Wirtschaft",
-   "zeit": "2026-12-07T06:31:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "20ba281b3717517e",
-   "k": "welt",
-   "titel": "„Das zu verfolgen, war sehr schmerzhaft“ – Kallas empört über Trumps Umgang mit Putin",
-   "t": "EU-Chefdiplomatin Kallas kritisiert, dass Trump Putin als „Freund“ begrüßt hat, und sieht in den USA eine Übernahme russischer Narrative im Ukraine-Krieg.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/article6b164f2533e2a8e9010e033f/ukraine-krieg-das-zu-verfolgen-war-sehr-schmerzhaft-kallas-empoert-ueber-trumps-umgang-mit-putin.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T06:31:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "937200524d342bb2",
-   "k": "trading",
-   "titel": "Screen Aktie: Rekordumsatz im Halbjahr, trotzdem 19 Prozent Kurssturz an einem Tag – was Anleger jetzt wissen müssen - AktienCheck.de",
-   "t": "Die Screen-Aktie verlor an einem Tag 19 Prozent, obwohl der Umsatz im Halbjahr einen Rekord erreichte.",
-   "e": "",
-   "tk": "7735.T",
-   "p": false,
-   "s": 7,
-   "x": "Der Kurssturz von 19 Prozent an einem Tag steht trotz Rekordumsatz im Halbjahr. Die Meldung nennt keinen eindeutigen Ausloeser, der Grund ist daher unklar. Kurzfristig spricht der starke Umsatz für eine Stabilisierung, der heftige Abverkauf deutet aber auf enttaeuschte Erwartungen bei Margen oder Ausblick hin, die aus dem Titel nicht erkennbar sind. Ob sich der Kurs erholt oder weiter fällt, laesst sich ohne Ausblick und Kursmarken nicht sagen; bei Einzelwerten dieser Art sind schnelle Ausschlaege in beide Richtungen moeglich.",
-   "r": "neutral",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYS1OUmVQa3dNUzFHb0VISUhfOGxzaWZhaDBwSDhOWTBmZ3dWeEpyTGJPSnNKbFNrVjFubDR2blpKSzZzTlVXV083Z0lEdGxqVzd5V002MWROUl83Z3hhdnM0S05VT2taZ09Gd1d5VndaaF96OXp6TUo4S1RwMGowVmNWWlFNTzctUEdKdHc3RUxGMkk3bmoyQXM1NUpXRDFvUU1Ic2VKbHY4bXhDbnJoLQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T06:30:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "74d1f795a3a63089",
-   "k": "welt",
-   "titel": "«Wer ist der Boss?» – Selenskyj provoziert Trump - L'essentiel",
-   "t": "Selenskyj hat Trump mit der Frage „Wer ist der Boss?“ konfrontiert, so L'essentiel.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYzdQQzNzM0NmTm42WWRISkd4d2V6bUlCUkFDSlY5NjFwUndYU2R0aUZsdHBEcnRxZTRlR0VlMlBXY3d3bklkcnpKTzNUODBIUUdPVWMzSG5DOEVBVnRfblJ1bGk0b01MQVNQOGxVbFJidVBuMmI2RTNpcG1iNmpnVEl2S0hmb0xFV2xERDRDLS1KcTJtcEVubFRaemR5U1hHR09nUWNQOEpIbXdN?oc=5",
-   "quelle": "L'essentiel",
-   "zeit": "2026-12-07T06:30:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "21bd2b5410f88bba",
-   "k": "trading",
-   "titel": "Nova Aktie: Erstmals über 1 Milliarde Dollar Umsatz – ein Jahr früher als geplant, doch der Kurs hat sich fast halbiert - AktienCheck.de",
-   "t": "Der Halbleiter-Messtechnikkonzern Nova hat erstmals mehr als 1 Milliarde Dollar Umsatz erzielt, ein Jahr früher als geplant. Der Aktienkurs hat sich seit dem Hoch fast halbiert.",
-   "e": "",
-   "tk": "NVMI",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmJmZHpiZHZRRV9udXdmWFgyN0ZGWUIxSllpdmJNV3ZfRE5xZmRiTXM2OV9NeFJwRV9TaWZKMWg2REZtWHhjVnJjWmExQUN0OElLcXhIZnhfcEtmN2tyS3A0SlZucnlkX29hREFJOVVSRG9WeXpvaTBaY3BIcmdHOEU3UEV2ai1KNExQcXdjbjh2azY3Y3FLWUdYWHFrTDdST0YtWFEtNHYtMllnTWVBXw?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T06:25:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "9240b66e62e21124",
-   "k": "trading",
-   "titel": "Fed Rates, U.S. Inflation, and Broadcom's Earnings Report: What Investors Can Expect This Week - Oninvest",
-   "t": "Ein Ausblick auf die Woche mit Fed-Zinsen, US-Inflation und den Zahlen von Broadcom.",
-   "e": "",
-   "tk": "AVGO",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSUQxT3ExbjIyRFJDN1dUcHV4YTY0U1U0MHlJM0tEM1o4enNJTE0wdGJZRWpkWHlaVWlONmhmUmJpMjNHdVVUTEdUb29pazRfak55ektzWWdWejRZUlNTZ0JJUDBnODhtLWJOU2stRVhhZjZaVFFUUUEwM2RzbmtXT1hWMmNQeFp3aWtFUHpIaFJNU1ZCbzRmQkQyc1BvSEYwUjlEU3hDZDhyN2VHc3pBbS1WaUFZOXJ4bm1SaUlDTQ?oc=5",
-   "quelle": "Oninvest",
-   "zeit": "2026-12-07T06:25:29+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6575,7 +6573,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6650,7 +6648,7 @@
    {
     "name": "New York Post Politik",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "CoinDesk",
@@ -6713,12 +6711,13 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 8
+    "n": 9
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
@@ -6728,7 +6727,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 8
+    "n": 11
    },
    {
     "name": "Google News NRW",
@@ -6743,7 +6742,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 34
+    "n": 33
    },
    {
     "name": "Google News Fed",
@@ -6751,7 +6750,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
+  ],
   "briefing": null
  }
 }
