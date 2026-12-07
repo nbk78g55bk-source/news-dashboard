@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-07T14:16:25.877824+00:00",
+ "aktualisiert": "2026-12-07T14:31:28.398646+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,34 €",
-   "delta": -1.0371628252200171
+   "wert": "128,47 €",
+   "delta": -0.936916058299686
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,92 €",
-   "delta": -2.1455772399500916
+   "wert": "43,95 €",
+   "delta": -2.083192817425472
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.655 $",
-   "delta": 1.226900430748141
+   "wert": "46.427 $",
+   "delta": 1.199079367809088
   },
   {
    "name": "Ethereum",
-   "wert": "1.457 $",
-   "delta": 2.1067136987518236
+   "wert": "1.451 $",
+   "delta": 1.8204171064033374
   },
   {
    "name": "Gold",
-   "wert": "3.779 $",
-   "delta": -0.108372288087355
+   "wert": "3.784 $",
+   "delta": 0.029073855038697083
   },
   {
    "name": "EZB Zins",
@@ -55,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.297",
-   "delta": -1.4705681186820696
+   "wert": "7.242",
+   "delta": -0.7561915336976699
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.895",
-   "delta": -2.591733321770162
+   "wert": "26.437",
+   "delta": -1.704695913856058
   },
   {
    "name": "DAX",
    "wert": "25.815",
-   "delta": -0.39483960622568315
+   "delta": -0.39472385231428264
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,74",
-   "delta": 4.937701522560611
+   "wert": "22,65",
+   "delta": 4.522380804133608
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,01 %",
+   "wert": "5,02 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "46.655 $",
-   "delta": 1.226900430748141
+   "wert": "46.427 $",
+   "delta": 1.199079367809088
   },
   {
    "name": "Ethereum",
-   "wert": "1.457 $",
-   "delta": 2.1067136987518236
+   "wert": "1.451 $",
+   "delta": 1.8204171064033374
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 0.21954675767220155
+   "delta": 0.3575828207132048
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,39 $",
-   "delta": 0.2886331566048117
+   "wert": "83,49 $",
+   "delta": 0.40889773647840855
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,118 @@
  },
  "items": [
   {
+   "id": "85004016105c8289",
+   "k": "trading",
+   "titel": "New York Times to acquire film review platform Letterboxd",
+   "t": "Die New York Times Company übernimmt die Filmplattform Letterboxd für 330 Millionen US-Dollar. Der Abschluss ist für Anfang 2027 geplant.",
+   "e": "",
+   "tk": "NYT",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-07T14:28:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "7f501bb4644c01f4",
+   "k": "deutschland",
+   "titel": "„Bedauernswerte Fehleinschätzung“ – Kernenergie-Forscherin über Habecks Eingeständnis",
+   "t": "Robert Habeck räumt in einem Podcast ein, dass Deutschland mit längeren Laufzeiten für Atomkraftwerke günstigeren Strom gehabt hätte. Die Kernenergie-Forscherin Anna-Veronika Wendland sieht darin nur einen Teil der Wahrheit.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b16b33004572873b6dd5d91/robert-habeck-ueber-atomausstieg-und-strompreise-forscherin-anna-veronika-wendland-widerspricht.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-07T14:24:55+00:00",
+   "tag": null
+  },
+  {
+   "id": "9a365d18c44f80d6",
+   "k": "finanzen",
+   "titel": "Fed ignoriert das Rauschen am Arbeitsmarkt und strafft weiter die Zügel - AktienCheck.de",
+   "t": "Die US-Notenbank Fed hält trotz schwankender Arbeitsmarktdaten an ihrem restriktiven Kurs fest.",
+   "e": "Der Straffungskurs der Fed bestimmt die Zinserwartungen an den Märkten weltweit und beeinflusst Dollar und Aktien.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2FIdXBqQUFidWZSdnJ5Q1pPVHFwSTRpaGhXZXJsdzlid2U5U1ltV2EtWC10X284T1RvbVIxay0zWTBNWEo4VnpEcVNpN3lmWG9GM1NNcnVJZkF2eXNzcGhMelNRWWo0TUh0MHlHZ3NVRFhaZnNOV1F4OEVFZXNkeTRaa1Y0cG9aTHJKMThrR1I3bE9pQzhYVWZ0X3NoTzhQLURrV1Nn?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-07T14:21:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "ab4079bc2d9a803d",
+   "k": "welt",
+   "titel": "Marco Chiesa: der sonnige Tessiner mit politischem Geschick",
+   "t": "Der Ständerat Marco Chiesa gilt neben Thomas Aeschi als zweiter Kandidat für die Nachfolge von Guy Parmelin im Schweizer Bundesrat.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/schweiz/marco-chiesa-der-sonnige-tessiner-mit-politischem-geschick-ld.10085438",
+   "quelle": "NZZ",
+   "zeit": "2026-12-07T14:19:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "a2efeff5892b2c82",
+   "k": "trading",
+   "titel": "Our top 10 things to watch in the stock market Monday",
+   "t": "Laut CNBC geraten KI-Aktien unter Druck. Tesla und SpaceX haben ihre Fusionsgespräche abgebrochen.",
+   "e": "Der Abbruch der Fusionsgespräche ist ein konkreter Firmenauslöser für Tesla.",
+   "tk": "TSLA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/investingclub/2026/12/07/our-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-07T14:15:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "106f79bcaa644e73",
+   "k": "deutschland",
+   "titel": "„White Tiger“-Urteil: Gewalt im Netz kennt keine Grenzen",
+   "t": "Nach dem Urteil im Fall „White Tiger“ wird eine Debatte über Gewalt im Netz geführt; Kommentatoren fordern ein härteres Vorgehen des Staates und bessere Zusammenarbeit der Länder.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/white-tiger-urteil-der-staat-muss-haerter-durchgreifen-201752212.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-07T14:15:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "955da79a91ea61d5",
+   "k": "welt",
+   "titel": "Nahost: Das ändert sich mit Israels neuer Regierung – sieben Fragen und Antworten",
+   "t": "Der designierte israelische Premier Gadi Eisenkot will den außenpolitischen Kurs Israels neu ausrichten. Die Meldung erläutert, was USA, Europa und Deutschland davon erwarten.",
+   "e": "Ein Kurswechsel in Israel wirkt auf die Lage im Nahen Osten und auf das Verhältnis zu USA und Europa.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-das-aendert-sich-in-israel-sieben-fragen-und-antworten/100275568.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T14:08:01+00:00",
+   "tag": null
+  },
+  {
    "id": "ec859026c04e4122",
    "k": "deutschland",
    "titel": "F.A.Z. exklusiv: Union hält Rentenreform für „nicht mehrheitsfähig“",
@@ -150,6 +262,22 @@
    "link": "https://www.faz.net/aktuell/wirtschaft/winkel-und-hoppermann-sehen-kein-fundament-fuer-rentenreform-201752126.html",
    "quelle": "FAZ",
    "zeit": "2026-12-07T14:07:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "7d2284628b54cc53",
+   "k": "deutschland",
+   "titel": "Versorgung: Kassen: Patienten warten oft länger auf Facharzttermine",
+   "t": "Laut einer neuen Befragung der Kassen warten gesetzlich Versicherte oft länger auf Facharzttermine. Die Koalition will die Versorgung verbessern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/versorgung-kassen-patienten-warten-oft-laenger-auf-facharzttermine/100275735.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T14:07:16+00:00",
    "tag": null
   },
   {
@@ -470,6 +598,22 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUkdsZXI3aURYQk01RnhGUE1hdm16OXRaRkwzNHFEbjllVlJZU0IzVnFOanIzbVJUSU9ibnpaS2UwX1pkNi15a1FCSEZFck9JamFFalljTUw3eTFLWW05cDBuaWhGTm9ROGNFUTU1dDl2V0JaamJpQjlQaFRmYUx1SWpGbUd1ckk0RlVBa3MwLS1IX3JwMGpORGo1MTlCM3NMZjNtSHAxTTVnQ0U?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-07T13:29:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "97a6b94c07e1a34b",
+   "k": "trading",
+   "titel": "Intel Aktie News: Intel am Mittag verlustreich - Finanzen.net",
+   "t": "Die Intel-Aktie lag am Mittag im Minus. Konkrete Gründe nennt die Meldung nicht.",
+   "e": "",
+   "tk": "INTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjFxUlJrcVh2Ui12Q3RvRlRucFRTWG1NbEZSQ0ZEdkg0Q3VJWDE4Tzk1TG9qUWZyVHVBeFMtVUJFWHUyOXBTLXdQVGg0NjlnUkZsaWZzd1lmZXV5bUw4Q2tuT3FxTXZPOHAtYjhWcGVQVXh5RTJRcXdMQzJQd3dCdl8zX09pZEctckZ0OHlDZw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T13:28:28+00:00",
    "tag": null
   },
   {
@@ -3098,6 +3242,22 @@
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOEhhUkg4WFZORE1aRG82eWsxYzIybXhZeHNSQzhFZkljbTAzbE5DclJmQzlFWmxTSHljZnU0QTcteU9ET1FEMEp4MU9zM0wzay1DN2RFd3Fla1RlS0VXQXRTQi1rR0xQWEMtd2E1SzZIb2lmQXZpQjdlcDN5Q1FsZUVsUWNGTjN5Q2RkaGgySGVFMzBfX1ZlR2EyZ2d6UkZSdldYYVpMNVJBQTc4WjBJNkhnc3Rmdnd4UnIteXU1ZVp4Q2NlMDNSZzMxcnlLYlllYkQtTjdybThmZDlt?oc=5",
    "quelle": "tagesschau.de",
    "zeit": "2026-12-07T09:53:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "72e7187070d4a6ca",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Einigungsversuch gescheitert: Vorerst keine Taschenkontrollen in NRW-Gefängnissen - tagesschau.de",
+   "t": "Ein Einigungsversuch ist gescheitert, deshalb gibt es vorerst keine Taschenkontrollen in NRW-Gefängnissen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbXU5cnh0WDJIem1RNDlrNElPY0NxU1BfWGRER3BzeVRYVkxRVXlrYldSWTZ5Z1c2Vk4tcmpXX0kteTVyVk05b0JHNFZWcVlRSjJJR2lDc3NGMVE1UVA0bVRqdzV6UTFaN2RLS1RhSU9lYVJ0MmNNeDUwNW5OSlNMUDJFME12LVhZN19FNjZ6TV8xNGVlTGNXMzVOa2dXRUtVZU56YXlLZFBLSDhNZkgyTWNCZVVwRHpibXBJOHdXb2J4VFM3Tkdqckc1WkpCQW41S1l1UkNRNjlYbkJlSGtscVRuNVhpQlpQb2RB?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-07T09:50:00+00:00",
    "tag": null
   },
   {
@@ -6400,166 +6560,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-07T05:00:57+00:00",
    "tag": null
-  },
-  {
-   "id": "2ff8066acd46076a",
-   "k": "deutschland",
-   "titel": "Russischer Angriffskrieg - BND bereitet sich auf Ukraine-Einsatz vor",
-   "t": "Ein neues Gesetz soll dem Bundesnachrichtendienst ab Januar operative Einsätze erlauben. Nach WDR-Recherchen laufen im Dienst bereits konkrete Vorbereitungen für die Ukraine-Unterstützung.",
-   "e": "Die Ausweitung der BND-Befugnisse ist ein sicherheitspolitisch bedeutsamer Schritt im Zusammenhang mit dem Ukraine-Krieg.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-07T05:00:18+00:00",
-   "tag": null
-  },
-  {
-   "id": "abbaf32034356f6e",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Schwerer Autounfall in Bielefeld: Drei Männer überleben Crash mit Baum - tagesschau.de",
-   "t": "In Bielefeld ist ein Auto gegen einen Baum geprallt. Alle drei Männer haben den Unfall überlebt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTG1aeUZuc215cldwSHoyRnZELVd6bGZiR2dEYXVIM0trcHdQOGJjNzA2c0YyWGRpZTkxY3otQTdPZjVJLWVBUWtQMGl4U25ib3Y3S0EtczVxUEFTa09WY3RTeEJJTkpnVmRGV2FsQVNfNFNSMkdhUVV4WXJST0ZUWWF3dnpybTFMV0NVSi1mRmFhTV9LaXBRelQyT2xnb2pUWjQyOUlXeU5zWERCc2NCeWlPaXhCR2hVTTJmMThtb091d3VLMTR5VkpmM3FuN0lhTHRUX3JpbGxCdnF5Smc?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-07T04:59:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "5a9c1c4e55106e41",
-   "k": "deutschland",
-   "titel": "F.A.Z. Frühdenker: Wie geht es in Sachsen-Anhalt weiter?",
-   "t": "Bei der Ministerpräsidentenwahl in Sachsen-Anhalt könnten morgen vier Namen auf dem Stimmzettel stehen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wie-geht-es-vor-der-ministerpraesidentenwahl-in-sachsen-anhalt-weiter-faz-fruehdenker-201750537.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-07T04:58:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "6bf2d2b358d8be2d",
-   "k": "trading",
-   "titel": "DroneShield-Aktie: Der bange Blick aufs nächste Jahr! - Finanztrends",
-   "t": "DroneShield-Aktie: Der bange Blick aufs nächste Jahr! - Finanztrends",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 1,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU1VLRzcxZkhWTklWTUFqcURQalVSSGpyc1BabzFNSWZWaGtGa0Vjc1g1YzdXRFZkd0JQZ2JWVnZfbzFvYUI2MDA0enpWdzZfQlRYWW92TGd4T3BlZzRyTmZDOTU3bmw3ZUZNNTFHMDVfTUNFdWc5dWhtMlRVMHV4aWNyLW9VV0JnelE?oc=5",
-   "quelle": "Finanztrends",
-   "zeit": "2026-12-07T04:56:42+00:00",
-   "tag": null
-  },
-  {
-   "id": "0fc7fad29413dcf6",
-   "k": "finanzen",
-   "titel": "Wall Street vor der Fed-Woche: US-Futures im Minus, Nasdaq 100 schon 14 Prozent unter Rekord – der Markt rechnet mit mehr als einer Zinserhöhung - AktienCheck.de",
-   "t": "Vor der Fed-Woche liegen die US-Futures im Minus. Der Nasdaq 100 notiert laut Bericht 14 Prozent unter seinem Rekord, der Markt rechnet mit mehr als einer Zinserhöhung.",
-   "e": "Erwartete weitere Zinserhöhungen belasten vor allem Technologiewerte, die auf günstige Finanzierungsbedingungen angewiesen sind.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaElpdnd0ejNtTVdIaHBvSnJQNElLTEN0UUIyWTRxUXQyblBidlNOMTZrWDdOQXRfazZ5dUktN0pyQ1JScHZob1MzOVVocHY5ZzhLVXNSOUxUbW9HRkpRSzFZeFZpVFRkRUhlcWF0LU9QZVlBd29pNHU5eTZlUUVGcG5iOENPRjBKcWVYd2E0R0xUT2Q1Qk40R19DTlFlR19pYWNYTFV3?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T04:51:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "7ef518f20a1dcbc3",
-   "k": "finanzen",
-   "titel": "WOCHENAUSBLICK: Dax trotz Tech-Schwäche auf Erholungskurs - Fokus auf der Fed - T-Online",
-   "t": "Der Dax erholt sich trotz Schwäche bei Technologiewerten, der Fokus der Woche liegt auf der Fed.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOakxiWno5WGp4MU9WUzVXYWtid3RMSjMxWGpaSkFGUHViaVpqSVFYQUlsYVlueEsxcllUS3FyUV9kWk02ak9rNWdscjZzZVhjaU1LMGtwbG5OQ2lSZjJ6M0ZKalEzc2h0REJzb2pBUkZYZUdQV2ViVUNfWDNkRUhhV3F5am1qdVZONDg0OGlGMFBjSlBpdUhyRmRtajc5S3BuaUE0bTJIRFB2ejNfTXZHcllKMG9FSzkyTlBjUnFQRy1nT0NkdlJ0NmlKTEd4d1VoX0dZZ0lqZw?oc=5",
-   "quelle": "T-Online",
-   "zeit": "2026-12-07T04:50:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3d16da8cbcb17795",
-   "k": "finanzen",
-   "titel": "Hinterbliebene absichern: Risikolebensversicherung: Für wen lohnt sich der Schutz?",
-   "t": "Hinterbliebene absichern: Risikolebensversicherung: Für wen lohnt sich der Schutz?",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 1,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/steuern-recht/hinterbliebene-absichern-risikolebensversicherung-fuer-wen-lohnt-sich-der-schutz/100275537.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T04:44:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "38fe99cc87f3206a",
-   "k": "trading",
-   "titel": "Nikkei, Kospi, Taiex: Auftakt des 23-Stunden-Handels an der Wall Street in Asien – Nvidia fällt",
-   "t": "Zum Start des ersten Nachthandels an der Wall Street geben Nvidia-Aktien nach, ein erneuter Kollaps bleibt aber aus. In Asien machen die Börsen erste Verluste wieder wett.",
-   "e": "Nvidia-Titel stehen unter Druck, der Ausverkauf setzt sich nicht fort.",
-   "tk": "NVDA",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-kospi-taiex-auftakt-des-23-stunden-handels-an-der-wall-street-in-asien-nvidia-faellt/100275506.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T04:42:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "8b425c8a788855a5",
-   "k": "trading",
-   "titel": "Die Angst davor, dass der Bitcoin-Preis auf Null fällt. - Vietnam.vn",
-   "t": "Es wird über die Angst berichtet, dass der Bitcoin-Preis auf null fallen könnte.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mTkVqX2lIZ2NHZFY2c3cxcjdOdVV2MU9CQWUzUDlXbDdXV3hseWt0VkY4b0xoX1JVLUlyUTU3Sjd0ZFVscnJSZWNCcGFXendIMDVQVE16THV0djNlanc?oc=5",
-   "quelle": "Vietnam.vn",
-   "zeit": "2026-12-07T04:40:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "051b26d695a9595f",
-   "k": "welt",
-   "titel": "Krisendiplomatie: Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
-   "t": "Außenminister Wadephul verlangt von China mehr Einsatz für einen Frieden in der Ukraine. Peking bemüht sich trotz der Konflikte um gute Beziehungen zu Deutschland.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/krisendiplomatie-wadephul-fordert-von-china-mehr-einsatz-fuer-ukraine-frieden/100275536.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T04:38:23+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6572,7 +6572,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 14
+    "n": 13
    },
    {
     "name": "Tagesschau Ausland",
@@ -6642,7 +6642,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 18
+    "n": 17
    },
    {
     "name": "Fox News Politik",
@@ -6663,7 +6663,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "Decrypt",
@@ -6725,7 +6725,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 39
+    "n": 37
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6745,7 +6745,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 33
+    "n": 32
    },
    {
     "name": "Google News Fed",
