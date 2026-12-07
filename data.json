@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-07T14:31:28.398646+00:00",
+ "aktualisiert": "2026-12-07T14:46:08.809664+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,47 €",
-   "delta": -0.936916058299686
+   "wert": "128,28 €",
+   "delta": -1.0795749189170811
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,95 €",
-   "delta": -2.083192817425472
+   "wert": "43,92 €",
+   "delta": -2.1411212097697696
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "225,20 €",
-   "delta": -0.4860817662058259
+   "wert": "225,40 €",
+   "delta": -0.397703508449343
   },
   {
    "name": "Bitcoin",
-   "wert": "46.427 $",
-   "delta": 1.199079367809088
+   "wert": "46.567 $",
+   "delta": 0.6988040819843143
   },
   {
    "name": "Ethereum",
-   "wert": "1.451 $",
-   "delta": 1.8204171064033374
+   "wert": "1.452 $",
+   "delta": 1.3048252131051796
   },
   {
    "name": "Gold",
-   "wert": "3.784 $",
-   "delta": 0.029073855038697083
+   "wert": "3.786 $",
+   "delta": 0.06079219576007322
   },
   {
    "name": "EZB Zins",
@@ -55,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.242",
-   "delta": -0.7561915336976699
+   "wert": "7.256",
+   "delta": -0.5587150075422875
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.437",
-   "delta": -1.704695913856058
+   "wert": "26.577",
+   "delta": -1.1828815927450442
   },
   {
    "name": "DAX",
-   "wert": "25.815",
-   "delta": -0.39472385231428264
+   "wert": "25.798",
+   "delta": -0.4594688734265606
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,65",
-   "delta": 4.522380804133608
+   "wert": "22,49",
+   "delta": 3.784032860263342
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,02 %",
+   "wert": "5,01 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "46.427 $",
-   "delta": 1.199079367809088
+   "wert": "46.567 $",
+   "delta": 0.6988040819843143
   },
   {
    "name": "Ethereum",
-   "wert": "1.451 $",
-   "delta": 1.8204171064033374
+   "wert": "1.452 $",
+   "delta": 1.3048252131051796
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 0.3575828207132048
+   "delta": -0.3928449560879523
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,49 $",
-   "delta": 0.40889773647840855
+   "wert": "83,28 $",
+   "delta": 0.1563421187438463
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,86 @@
  },
  "items": [
   {
+   "id": "1124d5ac2395aab0",
+   "k": "deutschland",
+   "titel": "„Eine demokratische Verpflichtung“ – Thierse fordert Bündnis gegen AfD-Ministerpräsidenten",
+   "t": "Ex-Bundestagspräsident Wolfgang Thierse fordert die demokratischen Parteien in Sachsen-Anhalt auf, sich gegen einen AfD-Ministerpräsidenten zusammenzuschließen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b16c0e7045d4ed36ee93644/eine-demokratische-verpflichtung-wolfgang-thierse-fordert-buendnis-gegen-afd-ministerpraesidenten-in-sachsen-anhalt.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-07T14:40:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "a13a890175e05bc2",
+   "k": "trading",
+   "titel": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+   "t": "Laut Decrypt sind die Kryptopreise am Freitag stark gefallen, vor allem wegen Gerüchten über einen angeblich geknackten Kryptografie-Standard. Nun schaltet sich die NSA ein, die Sicherheitsfreigaben für KI-Kryptografieforschung vorsieht.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-07T14:37:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "0870557be841f227",
+   "k": "trading",
+   "titel": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
+   "t": "Blue Origin, das Raumfahrtunternehmen von Jeff Bezos, hat laut MarketWatch über 10 Milliarden Dollar von Investoren wie Nvidia und OpenAI eingesammelt, die erste externe Finanzierungsrunde.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-07T14:37:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "18451f4eb54f2fa2",
+   "k": "finanzen",
+   "titel": "Schweizer Franken unter Druck, da sich die geldpolitischen Wege der Fed und der SNB auseinanderentwickeln - TradingView",
+   "t": "Der Schweizer Franken gerät unter Druck, weil sich die geldpolitischen Kurse von Fed und SNB auseinanderentwickeln.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IaUhpSE90eVp5RU14eFNlbGNzaWRpVm5FZk40VjN1UzRfYWphQkNxUjlYTGJFdXdZSDludWhXQVhGenhldUZSenhNbGZ5VGhHNGw3aUswNWVnM0FrUE1pNVVQdldkdUVi?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-07T14:32:37+00:00",
+   "tag": null
+  },
+  {
+   "id": "1e7ea6ef4e1ab206",
+   "k": "trading",
+   "titel": "Coinbase Aktienanalyse: Minus 33 Prozent in einem Monat, Bitcoin unter 50.000 Dollar – wie viel Krypto-Winter steckt im Kurs? - AktienCheck.de",
+   "t": "Die Coinbase-Aktie hat in einem Monat rund 33 Prozent verloren, Bitcoin notiert unter 50.000 Dollar. AktienCheck.de fragt, wie viel Krypto-Winter im Kurs steckt.",
+   "e": "",
+   "tk": "COIN,BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcTNuZFlIaldzeWRHaXRzeFAyTGR1TVQtcmpKRHRHeEF4c2xvSE1rSFpnbThhM1NGb2RHaVNaQUZjeXYyajgwdk5MeGxocWwyV0I5bnY3a0xiRUZGWFhGdzNaZjlWY1hLTjliWHRUX2dyUDR0OXVnUV9XbkVZSF9IM1ZnWHgxNlA1bW50NlNFY0c0aU15REMzZks2azVzTGxIcGc3el9BT2o?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-07T14:29:58+00:00",
+   "tag": null
+  },
+  {
    "id": "85004016105c8289",
    "k": "trading",
    "titel": "New York Times to acquire film review platform Letterboxd",
@@ -153,6 +233,22 @@
    "tag": null
   },
   {
+   "id": "9be3cdac9dbe2d50",
+   "k": "welt",
+   "titel": "Ukraine-Krieg: Kiew kommt militärisch in die Offensive – Verheerende Bilanz für Russlands Militär",
+   "t": "Die Ukraine stabilisiert laut Handelsblatt wichtige Frontabschnitte und gewinnt stellenweise Gelände zurück. Russland kann Verluste offenbar nicht mehr ausgleichen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-kiew-kommt-gegen-russland-militaerisch-in-die-offensive/100275578.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T14:25:30+00:00",
+   "tag": null
+  },
+  {
    "id": "7f501bb4644c01f4",
    "k": "deutschland",
    "titel": "„Bedauernswerte Fehleinschätzung“ – Kernenergie-Forscherin über Habecks Eingeständnis",
@@ -166,6 +262,22 @@
    "link": "https://www.welt.de/politik/deutschland/video6b16b33004572873b6dd5d91/robert-habeck-ueber-atomausstieg-und-strompreise-forscherin-anna-veronika-wendland-widerspricht.html",
    "quelle": "Welt",
    "zeit": "2026-12-07T14:24:55+00:00",
+   "tag": null
+  },
+  {
+   "id": "fa86de35ec04d892",
+   "k": "deutschland",
+   "titel": "Ausschreitungen in Frankfurt: Tunesier nach Halloween-Krawallen abgeschoben",
+   "t": "Hessen hat einen 25-jährigen Tunesier abgeschoben, der laut Berichten an den Ausschreitungen vom 31. Oktober in Frankfurt beteiligt war. Er war zuvor bereits strafrechtlich aufgefallen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/rhein-main/frankfurt/nach-halloween-krawallen-in-frankfurt-land-hessen-schiebt-tunesier-ab-201752718.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-07T14:22:08+00:00",
    "tag": null
   },
   {
@@ -230,6 +342,22 @@
    "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/white-tiger-urteil-der-staat-muss-haerter-durchgreifen-201752212.html",
    "quelle": "FAZ",
    "zeit": "2026-12-07T14:15:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "b87d13bdc641e33f",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Versuchter Raub in Köln geht schief - tagesschau.de",
+   "t": "In Köln ist ein versuchter Raub gescheitert, wie tagesschau.de berichtet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMFp4ZGpwWG5mZnExaEdPVEdQMjRZM2Z3TXp3NkRzOFc4eExSRkQyYzNJckZ3b2VzRjY2Z1RqcjZRTzB1NnJnZVQtVkc4Ti1WYXFGb1R0dGNUT21MM2lfNlNQUVhmOVEyUlg2VXVtdFB0WW1HY3ZNOWIzdHdnTFoxTmV0VUE3LTBwTHpETGpMak43TE9kM21hZllBSHhBUFE3QnNVWWg5NU41YWpwekQydjlyRDdQWDQ5LUFtV21OZTltY3hvQ3h4a3ZkdHBfNG1TeXo1SGh4a052UQ?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-07T14:12:34+00:00",
    "tag": null
   },
   {
@@ -985,6 +1113,22 @@
    "tag": null
   },
   {
+   "id": "2b0f8d4a0e3c78c5",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Casamax-Theater sagt Adieu: Ehrentheaterpreis für Gründerin Hille Marks - tagesschau.de",
+   "t": "Das Casamax-Theater in NRW schließt, Gründerin Hille Marks erhält einen Ehrentheaterpreis.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZHpjSHFkUmtuZFFTd3lQSHotaERzSEZuVDV6MjlucThmYjctUVZ5YXM5ZWdZZG9CNWhRbWxYdExaT1h5Xy0xVVc5MlY4MHlNOEtNWTkzUzU1N2p5cE9hR2M2TmQwN252aUhyVmRCS0JraW43dDNObUdsNV9BN3dNWHFFUTZTVFNDVk11RVpuTC1XbE41T196ZFh3S0RuVGFGaU5NUENROG1oUUZ3b1JYbGVVWXRkazd4YVNjaThyTjFna1FmRi01enR5WVM4ZlF5ZjZMSmJFY05YRi15SkpB?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-07T12:54:00+00:00",
+   "tag": null
+  },
+  {
    "id": "acdcd9ae97e34527",
    "k": "welt",
    "titel": "China: Wadephul fordert von China mehr Verantwortung in Konflikten",
@@ -1014,6 +1158,22 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTTM2RkM0TlM2cUFua25GXzJhMS1Sd2dIN2k2b1pYVEJCRmZWejdaSkk2NW0zNVNsd0E0V29ZcEh4Rzd2VE5FUFFidUhVVTQ0TVNJdF83dFU2cDc2azMzbktqQk5sc19XbXI5djMtdG00RVFJb1Uybllya2F6aGhXNEdpSmtFWEFHVGZ3VlhzS2hpRHZRd01ycWpwcTdqalplYWdXc0RjOGw3dw?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-07T12:50:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "038ebe7c9c129813",
+   "k": "trading",
+   "titel": "Oracle-Aktie im starken Sinkflug: Erholt sie sich vor den Quartalszahlen? - TradingView",
+   "t": "Die Oracle-Aktie ist laut TradingView deutlich gefallen, vor den anstehenden Quartalszahlen stellt sich die Frage nach einer Erholung.",
+   "e": "",
+   "tk": "ORCL",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QWnRSTXo2UmMxejNkaGppWFBsM2pyMmpfN1VicWFHQkFMTWhQNDJjazNhSmlYZ1NWX1p6MVpWczFSN3pqaGpLdjJjVnNKVjlmS0tjTXlvSzNNenZ4bUlnVnJEbThzZw?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-07T12:49:32+00:00",
    "tag": null
   },
   {
@@ -4564,6 +4724,22 @@
    "tag": null
   },
   {
+   "id": "eb72dc0435356a33",
+   "k": "trading",
+   "titel": "Tesla Aktie $410.65: SpaceX Lock-up endet Dienstag, Fed folgt - FinanceFeeds",
+   "t": "Die Tesla-Aktie notiert laut FinanceFeeds bei 410,65 Dollar. Das Ende der Haltefrist (Lock-up) für SpaceX-Anteile fällt auf Dienstag, zeitgleich steht eine Fed-Entscheidung an.",
+   "e": "",
+   "tk": "TSLA",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LcGZfS0lvSDNuQzltQV9ZRjVpeER0ek1LdGxnX0tyRkpTRzFTVTBZRElJX3plUEZUSkpzYWIweTJFWlhqcGp0dXItMkg5Sm1kNjVmYmFtQ0RpUkI0angtU1doRmQtMHpkanRyd0szQ28?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-07T08:00:34+00:00",
+   "tag": null
+  },
+  {
    "id": "304f40b126b5b772",
    "k": "finanzen",
    "titel": "RBA erwartet Zinspause: Australiens Notenbank dürfte Leitzins bei 4,85 Prozent belassen - aktien.news",
@@ -6381,185 +6557,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-07T05:25:53+00:00",
    "tag": null
-  },
-  {
-   "id": "58f37f44a33bbbfb",
-   "k": "trading",
-   "titel": "Nvidia verliert im ersten Nachthandel, aber Asiens Börsen reagieren erleichtert",
-   "t": "Nvidia verliert im ersten Nachthandel an der Wall Street, während sich die asiatischen Börsen teilweise erholen. Ein erneuter starker Kursrückgang blieb aus, die Verunsicherung bleibt.",
-   "e": "Nach den jüngsten Verlusten bei Nvidia reagiert der Markt empfindlich auf Nachrichten rund um den Chip-Konzern.",
-   "tk": "NVDA",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/nvidia-verliert-im-ersten-nachthandel-aber-asiens-boersen-reagieren-erleichtert-ld.10085149",
-   "quelle": "NZZ",
-   "zeit": "2026-12-07T05:23:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "0124dd2cebe9af1d",
-   "k": "deutschland",
-   "titel": "Falsche Vermögensangaben – Zahlreichen Ukrainern Leistungen gekürzt",
-   "t": "In Sachsen-Anhalt haben Jobcenter die Grundsicherung für einige ukrainische Leistungsempfänger gekürzt, weil Einkommen oder Vermögen aus der Heimat nicht vollständig angegeben wurden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/video6b163ffa5dd56e60f2c903d3/jobcenter-falsche-vermoegensangaben-zahlreichen-ukrainern-leistungen-gekuerzt.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T05:20:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "21e94ac215cc1ed3",
-   "k": "finanzen",
-   "titel": "Schatz-Auktion am Dienstag: 4 Milliarden Euro der 3,00-Prozent-Bundesschatzanweisung 2028 – was verrät der Zwei-Jahres-Zins über die EZB-Erwartung? - AktienCheck.de",
-   "t": "Der Bund platziert am Dienstag 4 Milliarden Euro der 3,00-Prozent-Bundesschatzanweisung 2028. Das Ergebnis des Zwei-Jahres-Zinses gilt als Hinweis auf die Erwartungen zur EZB-Zinspolitik.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUlZJbDZWTlNHaEF2M1o1ZnlZTEVDbFRHS1NncDZjdkpvUGN2WjZPN0F2M1QzaFpiazk3bnVuMmtQMzdlYVVCN3Nlbm9ZeFZKb1JlM0tmanl3akNlN1ZVOVlfLXBZbnBBc29QblluV29WdVVPTkp1d1Bfd2k5VVhtcHl6NkFlNVgzNUNwbzRBaXBnZ1l5RWc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T05:17:27+00:00",
-   "tag": null
-  },
-  {
-   "id": "86d08dec84d2f6a2",
-   "k": "trading",
-   "titel": "CleanSpark Aktie: Strom für einen selbst geschürften Bitcoin kostet 47.130 Dollar – der Kurs liegt bei 47.119 – wer lebt jetzt von der KI-Wette? - AktienCheck.de",
-   "t": "Laut Artikel liegen die Stromkosten für einen selbst geschürften Bitcoin bei 47.130 Dollar, der Bitcoin-Kurs bei 47.119 Dollar. Der Bitcoin-Miner setzt zunehmend auf KI-Rechenzentren.",
-   "e": "",
-   "tk": "CLSK",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeXAzWF9BU1hOWTBKNzZTcmVVaDNpUXV1ZXMwZUtIS0w4RTlNanRBaFhNVVMycmk1dDdoajVhLTh2T09MYjBiOWl6LW1ERHl3NUlJWHhrLVdlNnB1UHd1OWtHLV9IT0RrRUl2NGFFb3dySHpNWDhFTVNrd1pHVG9QUkdqN3RiektKNE1zclVmN21PUGdWU3BocTlYaFBta2MzdzhaZjFQRE4?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T05:17:27+00:00",
-   "tag": null
-  },
-  {
-   "id": "40f44e40fe18c310",
-   "k": "trading",
-   "titel": "Bitcoin ETF: 716 Millionen Dollar Abfluss an einem Tag, Rekordhandel über 10 Milliarden – war das die Kapitulation oder erst der Anfang? - AktienCheck.de",
-   "t": "Bitcoin-ETFs verzeichneten an einem Tag Abflüsse von 716 Millionen Dollar bei einem Rekordhandel über 10 Milliarden Dollar. Der Artikel fragt, ob es sich um eine Kapitulation handelt.",
-   "e": "Starke ETF-Abflüsse zeigen, dass institutionelle Investoren aktuell Positionen reduzieren.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQamx6YXc1eDNZZ0FucE1NbFQ0MXpGU3dnVW9JWmNBNzUzelRSM0xpUWRxSEt0ZTNsb3N6TUZrZUVQcTNzbndMMC1sRzVfWFpKOFVrbUFqaEtfV1hCQUFOUndaYjZTd0Q2THdwYjdOWnRtUUxmb2JaZHZyRnAzTEtfX2dYTGZ4UmI0eGplT29BbjA4MmJXSlBWVVlLTDJnTEVHZWpfc1pBdlJwdw?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T05:17:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "6eca790695015ec7",
-   "k": "finanzen",
-   "titel": "Goldpreis: 33 Prozent unter dem Rekord, Fed-Entscheid am Mittwoch – dreht das Edelmetall nach dem Zinsschritt? - AktienCheck.de",
-   "t": "Der Goldpreis liegt rund 33 Prozent unter seinem Rekord. Vor dem Fed-Entscheid am Mittwoch stellt sich die Frage, ob das Edelmetall nach dem Zinsschritt dreht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFo5Q1dlT2hFZWdRWklxNVNwRUZocGk2SnE0S0pGUUVyaS1EZzR5Y2JMOU56bjZBWHF4NmVVLXRyRTZaVWNDNWdmRW5JVE1BR2t1XzlRbkF6ZllNRk9HOVpFeElVc0RQTGFGRGZ0VkdaMnh1aTZubE9aSHNVb014TVJfUnE0b0JTZmZVeTU5ZG11cEw4eU15OUUxMEp6bUtETFRIc1VqYw?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T05:17:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "fc88784c4ae584dc",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Kostenloser Weihnachtsmarkt für Obdachlose - tagesschau.de",
-   "t": "In Nordrhein-Westfalen gibt es einen kostenlosen Weihnachtsmarkt für Obdachlose.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN1pnM1JYYlFpUVlaaXpWX3AyUjR5VTBFbnh3T1JPaDVnZjlPT09NLUxGU1R5TWtFMS1EVlNhZkZjWC1QeV9zaXQwTkFEUXp1ZFdIWllUSXZreFdiX0tnZzFaOHRTYnlqZm0weTlrYU5BY09QTk95dDVxbHJ5MzA4NUFranlKaGtJRHJaNTQtbHUwWG5IRHJ2Z25OdDdyMEFHQm5iUGxXUW1DZGdGN0Mtc01VaUVZM1NLQ3N4MS1VS0REUTc4MHQ3UWlaMjZic0c4blphVA?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-07T05:13:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "f2752d4bf0ed69b7",
-   "k": "deutschland",
-   "titel": "CDU einigt sich auf Ministerin Zieschang als Kandidatin",
-   "t": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt hat die CDU die bisherige Innenministerin Zieschang als Kandidatin nominiert. Sie tritt gegen den AfD-Politiker Siegmund an.",
-   "e": "Mit einer eigenen CDU-Kandidatin steigt der Druck auf die Wahl in Sachsen-Anhalt, bei der die AfD erstmals den Regierungschef stellen könnte.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/video6b163f5b5dd56e60f2c903c5/sachsen-anhalt-cdu-einigt-sich-auf-ministerin-zieschang-als-kandidatin.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T05:12:45+00:00",
-   "tag": null,
-   "auch": [
-    "FAZ"
-   ]
-  },
-  {
-   "id": "8f640e2bc9a23331",
-   "k": "usa",
-   "titel": "Van Hollen says he’s ‘not surprised’ Schumer is retiring, days after failed bid to oust him",
-   "t": "Der Senator Chris Van Hollen zeigt sich nicht überrascht vom Rückzug Chuck Schumers, Tage nach einem gescheiterten Versuch, Schumer abzulösen.",
-   "e": "Die Personalentscheidung betrifft die Führung der Demokraten im US-Senat und kann die Oppositionsstrategie in Washington beeinflussen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/07/us-news/chris-van-hollen-says-hes-not-surprised-chuck-schumer-is-retiring-days-after-failed-bid-to-oust-him/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-07T05:05:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "1261d11df9cbd974",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Wie ein riesiges Busnetz vom Schreibtisch gesteuert wird - tagesschau.de",
-   "t": "Ein großes Busnetz in Nordrhein-Westfalen wird vom Schreibtisch aus gesteuert. Die Meldung beschreibt die Arbeitsweise der Leitstelle.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWhKX1NXSE4yWU96LUlqY0dGekE5eEJPYXRRaHlLTmx5QlBxRzVKMlRjbXZQZWluTWdOY2o2Z3J1LUJra1Z1SkJYTUk2WU4wTmVTNHlsTS1sdl9CN3k5MDctOHFEekFrdHY1ZVF1aUZCM1Fyenk4eGJfY0M4RnBsa0YxTnpiQWFUMkI2YW1GVVFra0gyZE4yY1pMajhaWFVKVTBhRGdiSUJoQl9tUm9mUGw3c3ZkM3ZnU3M0dlNGLUVlbUFVUHhWUEtrOWtVSlA3cG1JdEJvX2RCUjRqYlRFag?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-07T05:02:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3df57d6c466016bb",
-   "k": "finanzen",
-   "titel": "Börsentermine der Woche: Fed am Mittwoch, US-Inflation am Donnerstag, dazu Thyssenkrupp, TUI, Munich Re und Broadcom – der Donnerstag wird der vollste Tag - AktienCheck.de",
-   "t": "Die Woche bringt die Fed-Entscheidung am Mittwoch und die US-Inflationsdaten am Donnerstag. Zudem stehen Thyssenkrupp, TUI, Munich Re und Broadcom auf dem Terminplan.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ1NCb3RyTHpONm1lRHpUbF9rLWtJdEVINkdENFotQy1pLWVXZXRBN1FHQkJEdlBQcTVDTmNfeG9jLUw4SE9hb0hWOHVHQ0E2MExwamtRS0xhc3FRblVDYzhRakF0SWMyVmhfb1B5Y3M0RzB6Z2NQdkgtQTNiVFZqV256cGNwQXp2YzFiSVI1ZU5RY0VUYWhDYnhkdFpPa1hwQVNPX014UDk?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T05:00:57+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6592,17 +6589,17 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "FAZ",
     "ok": true,
-    "n": 32
+    "n": 33
    },
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 8
+    "n": 9
    },
    {
     "name": "NZZ",
@@ -6668,7 +6665,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 10
+    "n": 11
    },
    {
     "name": "The Block",
@@ -6745,7 +6742,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 32
+    "n": 34
    },
    {
     "name": "Google News Fed",
