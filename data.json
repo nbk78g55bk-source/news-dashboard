@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T19:34:47.412092+00:00",
+ "aktualisiert": "2026-12-07T19:46:13.620891+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.510 $",
-   "delta": 3.1175498025545805
+   "wert": "47.747 $",
+   "delta": 3.2802289873776016
   },
   {
    "name": "Ethereum",
-   "wert": "1.453 $",
-   "delta": 1.0951377113702536
+   "wert": "1.459 $",
+   "delta": 1.3239398179876405
   },
   {
    "name": "Gold",
-   "wert": "3.786 $",
-   "delta": 0.07929456118089817
+   "wert": "3.788 $",
+   "delta": 0.13480165744335082
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.206",
-   "delta": -1.2466623783264796
+   "wert": "7.205",
+   "delta": -1.2552959807885178
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.385",
-   "delta": -1.8992050798667282
+   "wert": "26.370",
+   "delta": -1.9525450748124284
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "23,60",
-   "delta": 8.906321720863275
+   "wert": "23,91",
+   "delta": 10.336870862111901
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.510 $",
-   "delta": 3.1175498025545805
+   "wert": "47.747 $",
+   "delta": 3.2802289873776016
   },
   {
    "name": "Ethereum",
-   "wert": "1.453 $",
-   "delta": 1.0951377113702536
+   "wert": "1.459 $",
+   "delta": 1.3239398179876405
   },
   {
    "name": "Solana",
-   "wert": "59 $",
-   "delta": -3.7013766794200715
+   "wert": "60 $",
+   "delta": -3.088844333298001
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,81 $",
-   "delta": -1.611547205398245
+   "wert": "81,44 $",
+   "delta": -2.0565261509306154
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,70 @@
  },
  "items": [
   {
+   "id": "81fcd7ba6d24b4f7",
+   "k": "usa",
+   "titel": "Kirsten Gillibrand weighs bid to to succeed fellow New Yorker Schumer as Senate Democrat leader",
+   "t": "Senatorin Kirsten Gillibrand erwägt laut Berichten eine Kandidatur für den Vorsitz der Senats-Demokraten, nachdem Chuck Schumer den Posten aufgibt. Gillibrand gilt als offen für eine Bewerbung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/07/us-news/kirsten-gillibrand-weighs-bid-to-to-succeed-chuck-schumer-as-senate-democrat-leader/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-07T19:36:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "16895ab359105131",
+   "k": "welt",
+   "titel": "Trump’s 51st state talk scoffed at by Canadian conservative leader pitching more oil for US",
+   "t": "Der kanadische Konservative Pierre Poilievre weist Trumps Gerede von einem 51. US-Bundesstaat zurück und schlägt vor, die Ölexporte in die USA um zwei Millionen Barrel pro Tag zu steigern, zollfrei.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/trumps-51st-state-talk-scoffed-canadian-conservative-leader-pitching-more-oil-us",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-07T19:35:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "b3dbe21d984ff356",
+   "k": "welt",
+   "titel": "Eklat in der Schweiz: Ein Schubser zu viel",
+   "t": "Ein von der SVP aufgestellter Kandidat in der Schweiz zieht sich zurück, nachdem Bilder einer privaten Rangelei bekannt wurden. Die Partei dürfte so eine größere Blamage vermeiden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/schweiz-svp-muss-regierungskandidat-nach-pruegelaffaere-austauschen-201740165.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-07T19:35:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "8d2f759798896a10",
+   "k": "trading",
+   "titel": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+   "t": "Nestlé untersucht einen Einbruch in seine Systeme. Die Hacker fordern 80 Millionen Dollar in Bitcoin oder Monero, andernfalls drohen sie mit der Veröffentlichung interner Daten. Die Gruppe soll dieselbe sein wie beim Holcim-Hack im Vormonat.",
+   "e": "Erpressungsversuche gegen Konzerne dieser Größe können Reputations- und Kostenrisiken haben, Kursauswirkungen sind in der Meldung aber nicht belegt.",
+   "tk": "NESN",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-07T19:33:43+00:00",
+   "tag": null
+  },
+  {
    "id": "8c84fbdda6e1e07a",
    "k": "usa",
    "titel": "Chris Murphy says he’ll be a better senator after his stroke as he shares on-camera health update",
@@ -150,6 +214,54 @@
    "link": "https://nypost.com/2026/12/07/us-news/chris-murphy-says-hell-be-a-better-senator-after-his-stroke-as-he-shares-on-camera-health-update/",
    "quelle": "New York Post Politik",
    "zeit": "2026-12-07T19:33:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "1f59e9cc666a3f02",
+   "k": "trading",
+   "titel": "Bitcoin Kurs: Funding dreht ins Negative, Optionshändler kaufen Calls bei 50.000 Dollar – wetten die Profis gegen die Angst? - AktienCheck.de",
+   "t": "Die Funding-Rate bei Bitcoin ist ins Negative gedreht, und Optionshändler kaufen Calls mit Strike bei 50.000 Dollar. Die Meldung deutet auf Absicherungs- oder Gegenwetten am Markt hin.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSG1RT3ljVkhLYzdWZjZfQTkzcUZERjFwNTVISkNKS0pnMUJFXzdPM0Z5NHhwU3hHWUtZSXlXY04zLXV4QlBEeExaZHlnV1FSYmZ0QjV0NEs0dEVNaUtNbkswTWlJYXRzTTV6V0tBT1R3VXIyRGtBTGNXZnk4N1lzMGNCcVlod2c4X2JMWk80WEtfcmhfWUZ3R2l6cFluT3dxUi00WGZkTkVSM2dRNXc?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-07T19:33:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "2870eb8badb91b68",
+   "k": "usa",
+   "titel": "NYC chef’s brutal killing reignites debate over Bragg’s pursuit of Daniel Penny: ‘Severe error in judgment’",
+   "t": "Nach dem Tod des Kochs Jie Cai „Jacky“ Liang in einer U-Bahn wird die Kritik an der Strafverfolgung von Daniel Penny durch Staatsanwalt Alvin Bragg erneut laut. Ein Rechtsexperte nennt die Anklage einen schweren Fehler.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/nyc-chefs-brutal-killing-reignites-debate-braggs-pursuit-daniel-penny-severe-error-judgment",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-07T19:32:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "7a30e417b2af1bab",
+   "k": "deutschland",
+   "titel": "Ministerpräsidentenwahl Sachsen-Anhalt: Drei Stimmen bis zur historischen Zäsur",
+   "t": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt zeigt ein Überblick die Rolle der Parteien und mögliche Szenarien auf. Die AfD könnte bundespolitisch Präzedenzfall werden, ebenso der Umgang der CDU mit der Partei.",
+   "e": "Die Wahl könnte für den Umgang aller Parteien mit der AfD auf Bundesebene richtungsweisend sein.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/regional/analyse-bohmann-sachsen-anhalt-afd-regierung,ministerpraesident-wahl-114.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-07T19:25:14+00:00",
    "tag": null
   },
   {
@@ -180,6 +292,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFF1aDBiQUJQaUllOTdqdDRBejByNjJaZ09fQUNkMUFKX2NSZlQ0OHpaNlZOVGVaSzVlSy11X0lRUnZNVVdxWUxMQW9vMWJMRWFia2Nzd2ZCTndGbFBPZlJfdmk0OC1pam5YQkF5WEhaSmhFeXV4ajZqMkZ2bENhZ0ZKS0dYa0RzX2JnOUVkN3BpVjMzcERWdXUwOVZsX0czN281SXJPNGd5eF9BMFQyc2dxLXRWQQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T19:24:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "02922922b487c9c5",
+   "k": "trading",
+   "titel": "D-Wave Quantum Aktie News: D-Wave Quantum am Abend höher - Finanzen.net",
+   "t": "Die Aktie von D-Wave Quantum notiert am Abend höher. Gründe nennt die Meldung nicht.",
+   "e": "",
+   "tk": "QBTS",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbWpsUklnb19LTllqNDhXdmpWM2VRRHpmZ0tyYWV5VmVNb3UxeGIyREdOakVwaktCbDc5ZnFCTnN0b1M3dVpNVjF1Uk84Q19lTU04d2hkdmN0ei1IUVlCUHIwZmFrQU04RDQ1b3lJY2xTWkFLUW5KSk8tMkVoZ1FOT0JHSnFHYjlpdE95T25mdVV2VXZCZHZxZHE0MA?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-07T19:24:49+00:00",
    "tag": null
@@ -985,6 +1113,22 @@
    "tag": null
   },
   {
+   "id": "090a1ee652116179",
+   "k": "deutschland",
+   "titel": "Protest gegen AfD: „Omas gegen Rechts\" senden Lichtergruß nach Magdeburg - Come-on",
+   "t": "Die Initiative „Omas gegen Rechts“ schickt einen Lichtergruß nach Magdeburg als Protest gegen die AfD vor der Ministerpräsidentenwahl in Sachsen-Anhalt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS01oOVZ1TzZmdWFGNXBWTW9fODh5YlVRVUR0UnNOajduNGJ4WWxOQnQwRHdZN2F5aEFqZXptdTdKcU5xcFZLZUY1am5EZWpBTEFHQndFWWU0RFowMXotTkg4YXpKcHhJbDBKcVUxWi1JcVZnYjFjeW5EVmtSZXI1eF80cDB6NV9zRFJ2LUlOZ1N5MVpXYXlnN2V5YnBZbWtvSW9XNUp2UlhDWDBubGpmNEU4b244bDQ?oc=5",
+   "quelle": "Come-on",
+   "zeit": "2026-12-07T17:04:42+00:00",
+   "tag": null
+  },
+  {
    "id": "aeefd1c2811b3f5d",
    "k": "welt",
    "titel": "Ukrainekrieg: Ein Lebenszeichen der OSZE",
@@ -1481,6 +1625,22 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdHpycFB1aDJKZzdBOHRmS05qaVFjLTRtX0NfU2xtTFl1NkVoWnB2ZVNnSkFOWFhVOHZKYWRSQ2ZZYmJoWWlnUHJ5ZlJWNHVVeW5DTE5iYlg3em5OdFo0T1VFaGtMalZGV1dJVkRVWHNTNVZaOXNjWUlUZFlaMEc2d0tVWjFpSGxPQ1hwc2tMNzdMQQ?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-07T15:58:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "13f45452bee74952",
+   "k": "finanzen",
+   "titel": "Euro findet Unterstützung: Händler bewerten Aussichten auf geldpolitische Straffung durch Fed und EZB - www.tmgm.com",
+   "t": "Der Euro erhält Unterstützung, Händler bewerten die Aussichten auf eine geldpolitische Straffung durch Fed und EZB.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2F1a3pVZnF4NUowOUk3UXZXbTFvUEpxc1hBa09wX1dUMXZPZTdOZFNiQzNpM3hRZm5SMGNGdVZGYjFvaVFUYm9uM1lRSzdPbllfS3p4dkJHNWJUUHNmYndVS2VtcEVqTFpHLVJKQ3dRUjA4WXlJR2MwV3RpMzVzZnpvRUhUTVVXSDZnMXJCcXlHd1lPQWFjbzlMbE5ycnZlX1dHRzV2dTF6RFdmU1VZYlNBOVlBYWQ3MjdQaUdGRmxuNVBUQXAyNHhYeTFtcnc4?oc=5",
+   "quelle": "www.tmgm.com",
+   "zeit": "2026-12-07T15:53:37+00:00",
    "tag": null
   },
   {
@@ -3500,7 +3660,8 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjFxUlJrcVh2Ui12Q3RvRlRucFRTWG1NbEZSQ0ZEdkg0Q3VJWDE4Tzk1TG9qUWZyVHVBeFMtVUJFWHUyOXBTLXdQVGg0NjlnUkZsaWZzd1lmZXV5bUw4Q2tuT3FxTXZPOHAtYjhWcGVQVXh5RTJRcXdMQzJQd3dCdl8zX09pZEctckZ0OHlDZw?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-07T13:28:28+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "4ae1c2312f424d06",
@@ -6190,6 +6351,22 @@
    "tag": null
   },
   {
+   "id": "0bca2b3db5e5b068",
+   "k": "finanzen",
+   "titel": "Treasury yields hold steady as investors gear up for Fed decision this week - CNBC",
+   "t": "Die US-Staatsanleihenrenditen treten auf der Stelle, Anleger bereiten sich auf die Zinsentscheidung der Fed in dieser Woche vor.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMRUNILUd0TXpubExuNk1yS01PVTNSczlZWW51dW9NclBzdmV1UEZnTFVfaTFVeTRIZVU1SjBqZEk1NnVqQzMwNGlDR0dRdWh5Q1M2V3lVa2FscXMzdmppamQyckZHVDMzV2RGSzJ6TdIBdEFVX3lxTE9lUDRqZVlzWGVYdUZYc3Y4ell5MXpPVmFkRmJKcG45c2pfMjFINnNzaFBMSi1QN1lYV2R6WEZvT1FHNzg2cnBiWkxxS0ZPbW1GRkJtWEktNVV2dU9FbW1WQjItX1ZMYjBBZWlKczY3enNjMEEy?oc=5",
+   "quelle": "CNBC",
+   "zeit": "2026-12-07T09:54:29+00:00",
+   "tag": null
+  },
+  {
    "id": "d70e8de67322fe8a",
    "k": "trading",
    "titel": "Kursziel gesenkt: Renk-Aktie gibt nach Analysten-Downgrade deutlich nach - zu Recht? - FinanzNachrichten.de",
@@ -6380,182 +6557,6 @@
    "quelle": "Tagesschau",
    "zeit": "2026-12-07T09:38:15+00:00",
    "tag": null
-  },
-  {
-   "id": "be71aa04cebbd729",
-   "k": "welt",
-   "titel": "„Wenn sie unsere Schiffe angreifen, tun wir alles, damit ihre Schiffe in Flammen aufgehen“",
-   "t": "Ein ukrainischer Angriff auf ein russisches Schiff in internationalen Gewässern sorgt für Meinungsverschiedenheiten zwischen Selenskyj und europäischen Staatschefs.",
-   "e": "Der Vorfall belastet die Abstimmung zwischen Kiew und europäischen Partnern im Krieg gegen Russland.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/article6b1672a04c3fcf93ffb140af/ukraine-selenskyj-widerspricht-merz-wenn-sie-unsere-schiffe-angreifen-tun-wir-alles-damit-ihre-schiffe-in-flammen-aufgehen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T09:35:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "b72952c58eb51f21",
-   "k": "finanzen",
-   "titel": "Update Wirtschaft vom 07.12.2026",
-   "t": "Die Tagesschau fasst die aktuellen Wirtschaftsnachrichten vom 07.12.2026 zusammen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1696534.html",
-   "quelle": "Tagesschau Wirtschaft",
-   "zeit": "2026-12-07T09:34:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "2e9f481472a96b98",
-   "k": "trading",
-   "titel": "Bitcoin-Kurs fällt auf tiefsten Stand seit Januar 2024 - Nau",
-   "t": "Der Bitcoin-Kurs ist auf den tiefsten Stand seit Januar 2024 gefallen.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 7,
-   "x": "Die Meldung nennt keinen konkreten Auslöser für den Rückgang. Frühere Meldungen dieser Woche verweisen auf Sorgen über Quantenrisiken und einen KI-Beweis, das ist hier aber nicht belegt. Der Bruch auf ein Mehrjahrestief spricht kurzfristig für eine Fortsetzung der Schwäche, doch nach starken Verlusten sind Gegenbewegungen häufig. Konkrete Kursmarken nennt die Meldung nicht; bei Hebelprodukten drohen sehr schnelle Ausschläge in beide Richtungen.",
-   "r": "baerisch",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX19zMjdOQ2ZEakFEaDA5M190dTJ1dEFSeDEzZE14aTIweVFPZGVJQ2VlUWt1NGRHMmpUbFB2aHlpZUljY3poa1RhOFF4TDRmUHJFZ2p1ZGRIc2xGQktqZG0wZjRMbjBtSm85YzdTek1QUS1YNW9td1JWU1VhSW9nRkoxbzltckttb2tOUmJNMlBGdm02RjU2ZXpacTZYQjQ?oc=5",
-   "quelle": "Nau",
-   "zeit": "2026-12-07T09:32:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "4b9e8d9de65db338",
-   "k": "welt",
-   "titel": "EU Seeks European Growth With Merger Guidelines Revamp",
-   "t": "Die EU-Kommission kündigt eine grundlegende Reform der Fusionskontrolle an, die stärker auf Innovation ausgerichtet sein soll.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/europe/eu-seeks-european-growth-with-merger-guidelines-revamp-76bb68cb?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-07T09:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "1f6d9d3bf0440896",
-   "k": "usa",
-   "titel": "Zäune, Betonbarrieren - Geheimdienst alarmiert: Weißes Haus abgeriegelt - Kronen Zeitung",
-   "t": "Das Weiße Haus wurde nach Angaben der Kronen Zeitung mit Zäunen und Betonbarrieren abgeriegelt, nachdem der Geheimdienst alarmiert war.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xdFBVRTRoRDdGTUNxSHBjNjNGUG9zZ0E2T3NCdndxejN5TFNhWVJLTXctUFJnSkh2Qk8tMlRlc3FKdw?oc=5",
-   "quelle": "Kronen Zeitung",
-   "zeit": "2026-12-07T09:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "fe50c2db35660d86",
-   "k": "trading",
-   "titel": "Analyse enthüllt: So denkt Deutsche Bank AG über die GEA-Aktie - Finanzen.net",
-   "t": "Eine Analyse der Deutschen Bank zur GEA-Aktie wurde veröffentlicht.",
-   "e": "",
-   "tk": "GEA",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWnM3cW5ySW4xMThWWDFsd09YYW9kTXNTTGJTX0RZOEpQV2xJX1ZBWkluX0RNNlA1Mk5VekZDYTF3Y2l6QTFUUDRleWp3TUJYS2ZadkVsY0tYWGkyc1ZaejlBX1lFQUFYR1A0LVE5SDNDUHZ4R05LYzFmanE3N2RmMWJfUkpDVFZGZkJ4TmJ4SVJCXzg?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T09:28:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "f3c673225338b82b",
-   "k": "welt",
-   "titel": "Parlamentswahlen: In Nordzypern zeichnet sich ein Regierungswechsel ab",
-   "t": "Nach einem Fährunglück zerbrach im August die Koalition in Nordzypern. Nun zeichnet sich bei den Parlamentswahlen ein Regierungswechsel ab, die Partei des amtierenden Präsidenten könnte profitieren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/parlamentswahlen-in-nordzypern-zeichnet-sich-ein-regierungswechsel-ab/100275620.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T09:20:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "82a9f624750d0f3f",
-   "k": "trading",
-   "titel": "Bitcoin Kurs über 48.000 Dollar: Binance-Chef nennt Quanten-Angst „unbegründete Gerüchte“ – was belegt ist und was nicht - AktienCheck.de",
-   "t": "Bitcoin notiert wieder über 48.000 Dollar. Binance-Chef Richard Teng bezeichnet Befürchtungen über ein unmittelbares Quantenrisiko als unbegründete Gerüchte.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjhXWUNVVks1Yk1WTzlLUi1FbVVPdE5qQ1Z4MXd4Qkd2cVdWbW11T2tyYXpNaEpqNkh4dHFwOW9mbmU1QVl3Nm0tVzJXV2JxRHhOVzVfQ1VsZW5BMUNQQXFjN0V3YmEtcU1DSHBWSVlKMnhjSTZhSkNvV0NSZXpDcDF1SmRxZlpmT0lsQUJaNEJsNlZuRGc1TW91TXNzZTVjQzRxOV9pNTNuTFU4akE?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T09:11:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "88c6a799aefe058a",
-   "k": "welt",
-   "titel": "Kevin Poweska, ARD-aktuell, zum Start der neuen Suche nach Wrack von MH370",
-   "t": "Die Suche nach dem Wrack der MH370 hat neu begonnen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1696520.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-07T09:10:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "24cc45e1f89462c7",
-   "k": "deutschland",
-   "titel": "Kommunen im Minus: Die Kassenlage prägt das Stadtbild",
-   "t": "Das kommunale Defizit steigt laut Bericht auf 30 Milliarden Euro. Städte und Gemeinden fordern mehr Freiheiten, die Kassenlage bremst nach Angaben der Meldung den Städtebau.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/milliardendefizit-kassenlage-praegt-das-stadtbild-201740292.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-07T09:10:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d948932896fa4064",
-   "k": "finanzen",
-   "titel": "EZB Stimmungswechsel - AktienCheck.de",
-   "t": "Laut Titel hat sich die Stimmung bei der EZB gewandelt. Der Titel nennt keine Einzelheiten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aa3BwRmZRRC03MTRYSVJoS3d6VkxEZ2ZIUkZyd3VoLWtQVDRoejRlTTA3M1hROF96Ym42TXdfRFdncXRoeWVXVExvN0dhQ2RqUEVtamFnN255MERVSlFSVDZPY0t6eE1QdmFMaklqd3lfTlltMUE?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T09:06:51+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6568,7 +6569,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 15
+    "n": 16
    },
    {
     "name": "Tagesschau Ausland",
@@ -6664,7 +6665,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "The Block",
@@ -6741,7 +6742,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 30
+    "n": 31
    },
    {
     "name": "Google News Fed",
