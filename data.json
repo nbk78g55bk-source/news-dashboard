@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-07T11:01:32.839695+00:00",
+ "aktualisiert": "2026-12-07T11:17:10.448878+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,85 €",
-   "delta": -0.6361757575386817
+   "wert": "128,84 €",
+   "delta": -0.6477426921833285
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,19 €",
-   "delta": -1.5373291203350403
+   "wert": "44,15 €",
+   "delta": -1.6420458295727913
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.587 $",
-   "delta": 5.859388039549131
+   "wert": "47.618 $",
+   "delta": 5.66005079032227
   },
   {
    "name": "Ethereum",
-   "wert": "1.484 $",
-   "delta": 5.120522625477632
+   "wert": "1.480 $",
+   "delta": 4.857865322215902
   },
   {
    "name": "Gold",
-   "wert": "3.793 $",
-   "delta": 0.25374543514857795
+   "wert": "3.794 $",
+   "delta": 0.296036556110435
   },
   {
    "name": "EZB Zins",
@@ -65,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.906",
-   "delta": -0.040941314424858266
+   "wert": "25.925",
+   "delta": 0.03055601818602316
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,08",
-   "delta": 1.8920162540958074
+   "wert": "22,16",
+   "delta": 2.261190226030929
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.587 $",
-   "delta": 5.859388039549131
+   "wert": "47.618 $",
+   "delta": 5.66005079032227
   },
   {
    "name": "Ethereum",
-   "wert": "1.484 $",
-   "delta": 5.120522625477632
+   "wert": "1.480 $",
+   "delta": 4.857865322215902
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 3.824228620575313
+   "delta": 3.486761829881503
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,75 $",
-   "delta": 0.7215856441498136
+   "wert": "83,61 $",
+   "delta": 0.5532152323267647
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,102 @@
  },
  "items": [
   {
+   "id": "dab4eaf52ee8aae8",
+   "k": "welt",
+   "titel": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+   "t": "Laut einem hochrangigen US-Beamten hat China einen Test einer Weltraumwaffe durchgeführt, die Raketen aus dem Orbit abfangen kann.",
+   "e": "Der Test verschärft den militärischen Wettbewerb im Weltraum zwischen den USA und China.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-07T11:08:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "3954327e28d2c2d6",
+   "k": "welt",
+   "titel": "Niederlande: Großbrand mit Wasserstoff legt Hafen von Rotterdam lahm",
+   "t": "Nach einem Baggerunfall hat sich in einer Pipeline Wasserstoff entzündet. Das Gas wird kontrolliert abgebrannt, die Dauer ist offen; der Hafen von Rotterdam ist betroffen.",
+   "e": "Rotterdam ist Europas größter Hafen, Störungen wirken auf Logistik und Rohstoffströme.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/niederlande-grossbrand-mit-wasserstoff-legt-hafen-von-rotterdam-lahm/100275648.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T11:05:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "2ce9e044f9f554a5",
+   "k": "deutschland",
+   "titel": "CDU-Abgeordneter rechtfertigt Stimme für AfD-Politiker mit „Machtverhältnissen“",
+   "t": "Der CDU-Abgeordnete Chris Schulenburg hat dem AfD-Landtagspräsidenten Tobias Rausch zum Vorsitz des Verfassungsschutz-Kontrollgremiums verholfen und seine Stimme mit den Machtverhältnissen begründet.",
+   "e": "Die Personalie wird laut Bericht auch mit Blick auf die Ministerpräsidenten-Frage in Sachsen-Anhalt gesehen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b16644533e2a8e9010e054e/kontrollgremium-cdu-abgeordneter-rechtfertigt-stimme-fuer-afd-politiker-mit-machtverhaeltnissen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-07T11:04:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "197ebade4848c167",
+   "k": "trading",
+   "titel": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+   "t": "The Smarter Web Company hat 805 BTC verkauft und ihre Bitcoin-Bestände damit um 28 Prozent reduziert, um den Coinbase-Kredit vollständig zurückzuzahlen.",
+   "e": "Der Verkauf zeigt, dass Krypto-Treasury-Unternehmen Schulden auch durch Bitcoin-Verkäufe bedienen.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+   "quelle": "The Block",
+   "zeit": "2026-12-07T11:03:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "fcd6c8e2eabe30f1",
+   "k": "finanzen",
+   "titel": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+   "t": "Große Vermögensverwalter waren vor der Fed-Woche stark auf den Dollar positioniert. Die Beschäftigung in den USA sank im November um 6.000 Stellen, ein überraschend schwacher Wert.",
+   "e": "Die überraschend schwachen Arbeitsmarktdaten könnten die Erwartungen an den Zinspfad für 2027 verschieben.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-07T11:01:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "b6fc97dd91ecbe47",
+   "k": "welt",
+   "titel": "Canada’s push to expand assisted suicide draws stark warnings that patients could be killed against their will",
+   "t": "Kanada will mit Bill C-41 die assistierte Sterbehilfe ausweiten, auch für Vorab-Anträge bei Krankheiten wie Alzheimer. Kritiker warnen vor Fehlinterpretationen und Tötungen gegen den Willen von Patienten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/canadas-push-expand-assisted-suicide-draws-stark-warnings-patients-could-killed-against",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-07T11:00:38+00:00",
+   "tag": null
+  },
+  {
    "id": "57f65c7dc2708724",
    "k": "trading",
    "titel": "Nasdaq 100 futures plunge 135 points: 5 things to know before Wall Street opens - Invezz",
@@ -150,6 +246,54 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbDhFRGlBOWoyMFhyV2dDa25ZZmVvWVhsZHdWek5jNFdVRl9HVGpHdFQ5ejVmbklMM3lEX2NHU2pWY0h5Smp6bmotNlYzWktlblB3bllWQk1SZUJSRXZGT1drZHdmUXktWmlucV9IblJLWFU2bTQxYnZTQVZSQy1hb0JhcUNTZUtQTHhUV1VJTVlrR3BuWk9BYnV0ajI4MzZYT3RoQXlKWEJIQXdIeUM1UVpXdl9mZTVJ?oc=5",
    "quelle": "Invezz",
    "zeit": "2026-12-07T10:59:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "d9aa83c7e2ed45c3",
+   "k": "finanzen",
+   "titel": "Deep Read: Kupfer aus Deutschland? Warum der Bergbau vor einem Comeback stehen könnte",
+   "t": "Steigende Kupfernachfrage und sinkende Erzgehalte in südamerikanischen Vorkommen machen Lagerstätten in Deutschland für Bergbaukonzerne wieder interessant.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-kupfer-aus-deutschland-bergbau-koennte-vor-comeback-stehen/100255103.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T10:57:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e2d1f8fa55be6c42",
+   "k": "finanzen",
+   "titel": "Müller Fleisch: Ausverkauf in der Fleischbranche geht weiter",
+   "t": "In der Schlachtindustrie geht die Marktbereinigung weiter. Laut Handelsblatt stehen Teile einer großen inhabergeführten Gruppe zum Verkauf.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/mueller-fleisch-ausverkauf-in-der-fleischbranche-geht-weiter/100275031.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T10:55:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "c114d18bbb1819e4",
+   "k": "trading",
+   "titel": "Südkorea: Cyberangriff: LG nimmt Batterieproduktion schrittweise auf",
+   "t": "Nach einem Cyberangriff hatte LG Energy Solution die Produktion an allen Standorten gestoppt. Nun nimmt das Unternehmen die Batterieproduktion schrittweise wieder auf.",
+   "e": "",
+   "tk": "LGES",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/suedkorea-cyberangriff-lg-nimmt-batterieproduktion-schrittweise-auf/100275516.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T10:54:32+00:00",
    "tag": null
   },
   {
@@ -1657,22 +1801,6 @@
    "tag": null
   },
   {
-   "id": "e660477041aa5426",
-   "k": "trading",
-   "titel": "Home Depot Aktie News: Home Depot am Montagvormittag leichter - Finanzen.ch",
-   "t": "Die Aktie von Home Depot notiert am Montagvormittag leichter.",
-   "e": "",
-   "tk": "HD",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ0FOdlIxVVpCWlRhNFVITjNnbjZyZ1VjN0NlNXRJZEx3T092M2RRblFlX0pQcm5GdDR6Wmp5bi1nS1JlLU5kZ3dpT2YwSVVuWk5iLUJCOG52ZS03cmc1bVhVVEFEZ2JfUGNUN3kzREZPeUN0OURrZnk5U3hTY0F0SFRBTU1sZ3RLYi13NUhwZFhoZGRsdFdMNlpR?oc=5",
-   "quelle": "Finanzen.ch",
-   "zeit": "2026-12-07T08:29:00+00:00",
-   "tag": null
-  },
-  {
    "id": "bed0b0e438b9b3a8",
    "k": "trading",
    "titel": "SAP SE Aktie News: SAP SE am Montagvormittag mit Verlusten - Finanzen.ch",
@@ -1684,6 +1812,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPemlNWi1kZDktWlR3b2Z2ak1NUmZjcUNtOXBGX0YxTjAyRDJCN3lzNzRtUjhzTjl5d1lVTUNwYXhpWVZWRTdvb2xLTjlOMk9GWXEzclVQN1NPR3FfTm1iRUxNYkJ2bUFWN3R1ZVFBRkk4UzZxQ1BLYWFxbDQxZXdnZzlndXZLMlNVZ0lUeThQN0Y?oc=5",
+   "quelle": "Finanzen.ch",
+   "zeit": "2026-12-07T08:29:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e660477041aa5426",
+   "k": "trading",
+   "titel": "Home Depot Aktie News: Home Depot am Montagvormittag leichter - Finanzen.ch",
+   "t": "Die Aktie von Home Depot notiert am Montagvormittag leichter.",
+   "e": "",
+   "tk": "HD",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ0FOdlIxVVpCWlRhNFVITjNnbjZyZ1VjN0NlNXRJZEx3T092M2RRblFlX0pQcm5GdDR6Wmp5bi1nS1JlLU5kZ3dpT2YwSVVuWk5iLUJCOG52ZS03cmc1bVhVVEFEZ2JfUGNUN3kzREZPeUN0OURrZnk5U3hTY0F0SFRBTU1sZ3RLYi13NUhwZFhoZGRsdFdMNlpR?oc=5",
    "quelle": "Finanzen.ch",
    "zeit": "2026-12-07T08:29:00+00:00",
    "tag": null
@@ -6406,150 +6550,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-06T19:27:10+00:00",
    "tag": null
-  },
-  {
-   "id": "5a12f74259b84b08",
-   "k": "welt",
-   "titel": "Eisenkot will Israel mit Minderheitsregierung führen",
-   "t": "Der israelische Oppositionspolitiker Gadi Eisenkot will Israel mit einer Minderheitsregierung führen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/article6b15b5065dd56e60f2c8ffd8/mitte-partei-jaschar-eisenkot-will-israel-mit-minderheitsregierung-fuehren.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-06T19:21:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "16b92ec421239b33",
-   "k": "deutschland",
-   "titel": "Hamburger Forschungszentrum DESY plant neue Röntgenlichtquelle PETRA IV",
-   "t": "Das Hamburger Forschungszentrum DESY plant eine neue Röntgenlichtquelle namens PETRA IV.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696362.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-06T19:19:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "79655119ddfb08b1",
-   "k": "welt",
-   "titel": "Rund 20.000 Haushalte in Sofia ohne Heizung und Warmwasser",
-   "t": "In Sofia sind rund 20.000 Haushalte ohne Heizung und Warmwasser.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696350.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-06T19:17:44+00:00",
-   "tag": null
-  },
-  {
-   "id": "f6b98eeda953d305",
-   "k": "deutschland",
-   "titel": "tagesschau 20:00 Uhr",
-   "t": "Der CDU-Landesvorstand in Sachsen-Anhalt will nun doch einen eigenen Kandidaten für die Ministerpräsidentenwahl aufstellen. Ministerpräsidentin Meloni wirbt auf dem Kongress ihrer Partei für bessere Zusammenarbeit in Europa.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696360.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-06T19:17:34+00:00",
-   "tag": null
-  },
-  {
-   "id": "0ea3fbfdbb003297",
-   "k": "welt",
-   "titel": "85 Jahre nach japanischen Angriff auf US-Stützpunkt Pearl Harbor",
-   "t": "Vor 85 Jahren griff Japan den US-Stützpunkt Pearl Harbor an.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696346.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-06T19:14:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "264192203f9c7b92",
-   "k": "welt",
-   "titel": "Anstieg von Siedlergewalt im Westjordanland",
-   "t": "Die Gewalt von Siedlern im Westjordanland hat zugenommen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696340.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-06T19:13:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "e126e6f3e7a480aa",
-   "k": "welt",
-   "titel": "Liveblog Ukrainekrieg: Ukrainischer Armeechef: Eigene Verluste um 25 Prozent reduziert",
-   "t": "Der ukrainische Armeechef gibt an, die eigenen Verluste um 25 Prozent reduziert zu haben. CIA-Chef Ratcliffe erwartet Putin erst im Frühjahr offen für Diplomatie. Kreml-Unterhändler Dmitrijew trifft einen AfD-Abgeordneten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ukrainischer-armeechef-konnten-verluste-um-25-prozent-reduzieren-faz-110683325.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-06T19:11:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "4d04ffe50dc24f60",
-   "k": "welt",
-   "titel": "Frankreichs Präsidentschaftskandidatin Le Pen zu Gast bei Festveranstaltung von Melonis Partei in Italien",
-   "t": "Marine Le Pen ist Gast bei einer Festveranstaltung der Partei von Giorgia Meloni in Italien.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696338.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-06T19:11:53+00:00",
-   "tag": null
-  },
-  {
-   "id": "6ec07ed2f3141251",
-   "k": "welt",
-   "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
-   "t": "Die Huthi-Miliz hat das Faisalijah-Hochhaus in Riad, ein Wahrzeichen der saudi-arabischen Hauptstadt, mit einem Geschoss getroffen. Die Miliz bekannte sich zu dem Angriff, nachdem sie bereits am Vortag Ziele angegriffen hatte.",
-   "e": "Der Angriff erreicht die Hauptstadt eines zentralen Ölstaats und zeigt die Reichweite des Konflikts, was für die Lage am Ölmarkt relevant ist.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-06T19:08:47+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6607,7 +6607,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "CNBC Politik",
@@ -6663,7 +6663,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 10
+    "n": 11
    },
    {
     "name": "Yahoo Finance",
@@ -6694,53 +6694,63 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 1
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 7
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 31
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [],
