@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T18:01:31.761749+00:00",
+ "aktualisiert": "2026-12-07T18:16:11.691951+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.370 $",
-   "delta": 2.1044807845206353
+   "wert": "47.723 $",
+   "delta": 2.9712664889130087
   },
   {
    "name": "Ethereum",
-   "wert": "1.451 $",
-   "delta": 0.8605538180654941
+   "wert": "1.462 $",
+   "delta": 1.2893933468816687
   },
   {
    "name": "Gold",
-   "wert": "3.778 $",
-   "delta": -0.14009062880875334
+   "wert": "3.776 $",
+   "delta": -0.1929545300110691
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.203",
-   "delta": -1.292845299432921
+   "wert": "7.218",
+   "delta": -1.089887120920685
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.351",
-   "delta": -2.0248362724793134
+   "wert": "26.426",
+   "delta": -1.7444387833649433
   },
   {
    "name": "DAX",
@@ -65,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "24,40",
-   "delta": 12.598061440214558
+   "wert": "24,62",
+   "delta": 13.613289863036183
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.370 $",
-   "delta": 2.1044807845206353
+   "wert": "47.723 $",
+   "delta": 2.9712664889130087
   },
   {
    "name": "Ethereum",
-   "wert": "1.451 $",
-   "delta": 0.8605538180654941
+   "wert": "1.462 $",
+   "delta": 1.2893933468816687
   },
   {
    "name": "Solana",
-   "wert": "60 $",
-   "delta": -2.638302598719759
+   "wert": "61 $",
+   "delta": -1.9544732625700432
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,00 $",
-   "delta": -1.3830445036383865
+   "wert": "82,18 $",
+   "delta": -1.1665682598658855
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,86 @@
   ]
  },
  "items": [
+  {
+   "id": "632f33139c228538",
+   "k": "usa",
+   "titel": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+   "t": "Die Plattform Kalshi bittet den Supreme Court, den Streit um Sportwetten-Prognosemärkte zu vertagen. Untere Instanzen müssten frühere Entscheidungen im Licht neuer Regeln der Aufsicht prüfen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-07T18:11:56+00:00",
+   "tag": null
+  },
+  {
+   "id": "6d5fdb6eb5a1fbb8",
+   "k": "trading",
+   "titel": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+   "t": "Bei Micron gehen die Analystenmeinungen auseinander, ob der KI-getriebene Speicherboom dauerhaft trägt.",
+   "e": "",
+   "tk": "MU",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-07T18:09:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "1886f370900fe1ec",
+   "k": "welt",
+   "titel": "Die Bergkantone bringen den Stromdeal mit der EU ins Wanken – aber nicht zu Fall",
+   "t": "Der Ständerat hat sich nur knapp dafür ausgesprochen, die Detailberatung über das Stromabkommen mit der EU zu beginnen. Der Ausgang ist offen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/schweiz/die-bergkantone-bringen-den-stromdeal-mit-der-eu-ins-wanken-aber-nicht-zu-fall-ld.10085629",
+   "quelle": "NZZ",
+   "zeit": "2026-12-07T18:02:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "740ed7781389c673",
+   "k": "trading",
+   "titel": "\"Bitcoin war schon immer ein Risiko-Asset\": Hayes über den Ausverkauf - BTC-ECHO",
+   "t": "Der Bitcoin-Investor Arthur Hayes äußert sich zum jüngsten Ausverkauf am Kryptomarkt und sieht Bitcoin als Risiko-Asset.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYWlnMWFJUThsQXQ1Y1VqMklsck4yd1c1ZWN3SEw2VWNOV1dQOWtoLXFEenFRcFdpc25lejdJSGRjdzduemdDM05rZ0lOalJIWW9lQlBOS0lzY2FIVHQxOGVXZ3c4ZjF0NHM0ZkEyVldaWHd3dXNhczBQeUVsRnNKQ2xkNFBlcFU?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-07T18:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6fbe96b4e7b9d1c2",
+   "k": "trading",
+   "titel": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+   "t": "AMD steht wegen seines Umsatzes mit China in der Kritik. Analysten halten das Problem laut Bericht für weniger gravierend als bei Nvidia.",
+   "e": "",
+   "tk": "AMD",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-07T18:00:00+00:00",
+   "tag": null
+  },
   {
    "id": "408cb3e35e44b87d",
    "k": "usa",
@@ -212,6 +297,22 @@
    "tag": null
   },
   {
+   "id": "76f0efa3c95e0031",
+   "k": "trading",
+   "titel": "Applied Digital Announces Proposed Offering of $1.49 Billion of Senior Secured Notes to Fund a data center at Delta Forge 1 - Nasdaq",
+   "t": "Applied Digital plant ein Angebot über 1,49 Milliarden Dollar an vorrangig besicherten Anleihen, um ein Rechenzentrum am Standort Delta Forge 1 zu finanzieren.",
+   "e": "",
+   "tk": "APLD",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQzhQejJWcE5rTjhsTm9PTUEyNktzeEZVQ3FUVTdRRXNIb2FETE9HRGlLZmpEZHM0OGxDQS1FaUZwdUNpaGlwaGF4dS0tZEhkNk5MVDBEQkNXT0JrdkRMV1ZqTm5DTkktaS1VU2dYQTRvekpKaGdfdFhoMVJZOFZxd0RDQ3VGQi1kRFVjWjljV2lpU0tnR2t3VGFWV2t0NUdQNHZqd3BIaWxHVVFyc2lWMk5JWGcySFFUYlE?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T17:29:00+00:00",
+   "tag": null
+  },
+  {
    "id": "f681bc88d94f14f7",
    "k": "trading",
    "titel": "Coinbase Aktie springt um 7 Prozent, Circle plus 5 – doch Bitcoin-Miner CleanSpark und Riot fallen weiter: wer profitiert vom Bitcoin-Rebound? - AktienCheck.de",
@@ -276,6 +377,22 @@
    "tag": null
   },
   {
+   "id": "fe68bbf9300569c4",
+   "k": "trading",
+   "titel": "Bitcoin-Absturz ist gemessen am Preis der flachste, nach Volatilität jedoch der tiefste - CoinMarketCap",
+   "t": "Der jüngste Bitcoin-Kursrückgang fällt preislich moderat aus, gemessen an der Volatilität ist er jedoch besonders stark.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3ZRZlJHMHdkenl3THJOZlBmd3B6MVk0WFJURVNwSGNvOU5KTmdURXg4d2FHalpmazN3WmRBX0pNSXRHdjdyakpZQUV5TjdiMnUtbElMR1J0MzlfMGNCZlI1Mm10azFocVlOdHhKbzZ3WV9aem80V2JCd1NkS0JIamJuTXdZRUdpdDM4eWtpQQ?oc=5",
+   "quelle": "CoinMarketCap",
+   "zeit": "2026-12-07T17:26:15+00:00",
+   "tag": null
+  },
+  {
    "id": "79ab91c9e038d7b8",
    "k": "finanzen",
    "titel": "Business-Ticker: Export von Maschinen aus China nach Deutschland 2026 erstmals höher als umgekehrt",
@@ -308,6 +425,22 @@
    "tag": null
   },
   {
+   "id": "2ff4e83697d3525e",
+   "k": "trading",
+   "titel": "Shopify-Aktie +7%: KI-News befeuern die Rally! - sharedeals.de",
+   "t": "Die Shopify-Aktie steigt um rund 7 Prozent, Anleger reagieren laut Bericht auf KI-Meldungen.",
+   "e": "",
+   "tk": "SHOP",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yaGxVTlhQamxTRmlsbkZlQUlvc3JaOVZQZ2FmRV9EbUF3dFZlU05ranJKUmwzdjcyU1diVDQyV2JKQmdrT0MzMEExM0RTZmotVS1tcDcyQ2xyX0hWeE1RNVF6WUp0djM4ZzFPUHJIelpUVml6N011YQ?oc=5",
+   "quelle": "sharedeals.de",
+   "zeit": "2026-12-07T17:25:40+00:00",
+   "tag": null
+  },
+  {
    "id": "288fd826960fbeb3",
    "k": "deutschland",
    "titel": "Das vergiftete Versprechen von Neckarsulm",
@@ -321,6 +454,22 @@
    "link": "https://www.welt.de/wirtschaft/plus6b16c94a5f60270cb3821d17/audi-vs-vw-vs-volkswagen-das-vergiftete-versprechen-von-neckarsulm.html",
    "quelle": "Welt",
    "zeit": "2026-12-07T17:22:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "0e608136e784fd40",
+   "k": "trading",
+   "titel": "ArcelorMittal S.A. Announces Designated Person Notification on 7 December 2026 - Nasdaq",
+   "t": "ArcelorMittal meldet eine Mitteilung über Meldepflichten einer Führungsperson (Designated Person Notification) vom 7. Dezember.",
+   "e": "",
+   "tk": "MT",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQjIzcVJZU0VNRWhLR2ZrZUFJMElLdVR6ZURQRHFSbWVPREZmRnd6bUk0cUJYT193Z2VJS2RBTGRrZU9ZUmI2UnQ1bmJ5aDhudFJGdjVnRXFYQ2lIOFZ2THE4U2RNTml5UlNQVlN4YjdhbkRWaVRyV3pxUHVLX0l4ME9IR19LRjJHQVdoRVFRNFhfaVlPbTFxcm5fQkR1anRIenI3ZnhOaGM?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T17:18:00+00:00",
    "tag": null
   },
   {
@@ -383,6 +532,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQTk0Z1dwSVNYdWNoYnFLc0IxNFlmaEtLR2lPRVlhTDJkMkFOb2JIdGk2T2Q2dzlXOGtwS2R3aS1PdjhmakZrZUp1U0tkVjljMkVGMVJlbnRkazE3RFRrbGp4b2U5VnA5ZjYzWWFDakNma0tpZnFSX1ZBT2dhWXZiSVJZRmctbzBzLU04YWF6YlBKeWxteXFqYU5zaldHMHdLOVNHZkd3bGR5T3JkcFozazg5a3hPQUZMVzRV?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T17:08:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6ee50214c1996368",
+   "k": "trading",
+   "titel": "The Estée Lauder Companies Inc. Enters Into Aircraft Time Sharing Agreement - Nasdaq",
+   "t": "Estée Lauder hat eine Flugzeug-Teilnutzungsvereinbarung (Aircraft Time Sharing Agreement) abgeschlossen.",
+   "e": "",
+   "tk": "EL",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTRpWG5jbG1IWVF0R2g2UlkwRE9QcUtkSmhCYmw1MWhjTThNWXA0WEJDQkFVb1htVl9EZ0dPQVdTWFJXbU45TTZEZkdnMkF5SUZFMmFXRUUzNTJGa3prYUJQMkxvZmRCaVFYeFY2ME41bldHNmszWlR2UzJQTzRmUWVHd3JfWlhlNlVGQ2hfWmJNcUo3ME9wa1dVRFZUZw?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-07T17:08:00+00:00",
    "tag": null
@@ -801,7 +966,10 @@
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRlg5S1pTQVN3Z0lCSDZ0U0N2OVZyY2NjR3RTU1llR2czblhuNHR3OXUyOE4zYWZ1WlFBLW9sN255LTZaanFIR0dHVEFjdU1zMktySUVObWF2alRpTkdpQ0QwVDVMWHdFWFQ2VHFLTUFOUGRCQVcxanF6WFdYS1IwQjRnbkVNcm40Qko0bWNmaWZZSi1IN2hwTG9UMm0wcHlsWkNrOVJXekZyakwzUXhQdWF2RzM5WGx6VTgtbmg3RnZfYU1DRUs5YUtzZE1kZFNxVUdqU2tB?oc=5",
    "quelle": "Economies.com",
    "zeit": "2026-12-07T16:00:17+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "NTG24"
+   ]
   },
   {
    "id": "d638c3e4fa1032d2",
@@ -3769,6 +3937,22 @@
    "tag": null
   },
   {
+   "id": "d8c4cecd351fb231",
+   "k": "usa",
+   "titel": "Architektur - Trump drückt bei Monumental-Bauplänen für Washington aufs Tempo - UNTERNEHMEN-HEUTE.de",
+   "t": "Die Regierung Trump treibt große Bauprojekte für Washington voran und setzt auf ein höheres Tempo bei den Planungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55ZmtTbng4X3BPcVlOczdETndWVnBVTERDaXcxVWR0LThBb1FtN2JEV1VQanZ2MWdyeEVKZXlUVkYxalZaNkJab1VXaWt1V3l6Xy1hNjdpSVpyY0JiMERsOEt3?oc=5",
+   "quelle": "UNTERNEHMEN-HEUTE.de",
+   "zeit": "2026-12-07T12:02:00+00:00",
+   "tag": null
+  },
+  {
    "id": "a70dea93f0c1f30d",
    "k": "usa",
    "titel": "Venezuelan nationals accused of using wigs, dresses in $730M healthcare fraud scheme, official says",
@@ -6369,187 +6553,6 @@
    "quelle": "Finanzen.ch",
    "zeit": "2026-12-07T08:29:00+00:00",
    "tag": null
-  },
-  {
-   "id": "e660477041aa5426",
-   "k": "trading",
-   "titel": "Home Depot Aktie News: Home Depot am Montagvormittag leichter - Finanzen.ch",
-   "t": "Die Aktie von Home Depot notiert am Montagvormittag leichter.",
-   "e": "",
-   "tk": "HD",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ0FOdlIxVVpCWlRhNFVITjNnbjZyZ1VjN0NlNXRJZEx3T092M2RRblFlX0pQcm5GdDR6Wmp5bi1nS1JlLU5kZ3dpT2YwSVVuWk5iLUJCOG52ZS03cmc1bVhVVEFEZ2JfUGNUN3kzREZPeUN0OURrZnk5U3hTY0F0SFRBTU1sZ3RLYi13NUhwZFhoZGRsdFdMNlpR?oc=5",
-   "quelle": "Finanzen.ch",
-   "zeit": "2026-12-07T08:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a9453e850ec4fa34",
-   "k": "trading",
-   "titel": "K+S Aktie News: K+S verzeichnet am Vormittag kaum Ausschläge - Finanzen.net",
-   "t": "K+S verzeichnet am Vormittag kaum Kursausschläge.",
-   "e": "",
-   "tk": "SDF",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTkZwdTE5WFoydEhPcW5VWXMzdldjWGpDR0d6RDEtZ3UwdE1fSlVTckhsX1V6WW83MVQtSV9WZFlnUkVUbU1fMFdyM3NKUTZOZEZmc0pjNFBmUlVLR25nNUlwSTdzQlNPVGprWGZVRk53REZsV2tveUJWTlZna09PWnJpdHNIUlpfa05kNA?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T08:26:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "a05c035aa9016e1d",
-   "k": "trading",
-   "titel": "SMA Solar Aktie News: SMA Solar am Montagvormittag mit Einbußen - Finanzen.net",
-   "t": "Die Aktie von SMA Solar gibt am Montagvormittag nach.",
-   "e": "",
-   "tk": "S92",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWM4d1pPSjdJb0lfUXNMRVNCTkFHU3ZWbkxteU93NEU0cUZsMG9FcXlORWNUd3JFcHU4WTEyVWJRQkZjUlowa1VmUlllSlk1dEEtdE1UYkJINm5pNEJjcVJuQ3hhWkE4UVYwRERNa0VYWElqaFJiUnlaOXg4YnRpTFVLNUNHaDZMQ0UtN0wtbi1qY2JB?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T08:26:07+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "0632fe41d4d44bbf",
-   "k": "trading",
-   "titel": "SCHOTT Pharma Aktie News: SCHOTT Pharma am Montagvormittag schwächer - Finanzen.net",
-   "t": "Die Aktie von SCHOTT Pharma notiert am Montagvormittag schwächer.",
-   "e": "",
-   "tk": "1SP",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSHNEVmY1QWpXQjJLa19nUERnRVh4LTlMQ1lkdlZSVnlMeUZrbTVwYWczdmN4WXhNUl9FdTRfQTdZeHNqYldoY2U5WGhPWlQ3azBlNEdkS04wemxHTXQ4WTdrUFJIdF82SnpjU2xpanhmSVdKYWg4NnhJdjJwSXpNN3FEUl9ab0d4RWszNDlPSi12QktUNjFWZTln?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T08:26:07+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "b6f0442e06cf534a",
-   "k": "trading",
-   "titel": "Porsche vz Aktie News: Porsche vz am Montagvormittag auf grünem Terrain - Finanzen.net",
-   "t": "Die Porsche-Vorzugsaktie liegt am Montagvormittag im Plus.",
-   "e": "",
-   "tk": "P911",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVEk1MlktejZ2dy1oN3VRSXdkZXJWcHhhRjNTOGZoU0JsWjlRdVNldGZPdEp6ank0aUxua0Y1YWxQOEk3UklxaTJDSlpBR2JHMjZNY1ZCVlpWcEFaRzVsU09WV09od3VZS2xRLVRJdUlVVlJiQmdLRVJKbG1kbkZ5WlBWVkRnSFd0VzljckNTaDlsM2gxYUJUaG00T1lkcURH?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T08:26:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "453df1781f7bede4",
-   "k": "trading",
-   "titel": "Steyr Motors Aktie News: Steyr Motors verteidigt Stellung am Montagvormittag - Finanzen.net",
-   "t": "Die Aktie von Steyr Motors hält sich am Montagvormittag.",
-   "e": "",
-   "tk": "SMH",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWk4d3Y2RjU3MUVFVm5YNDVLVzg0RmJLZk5QQlZzREVHLVpPendfX1JIZExBMWFUSDZrRlZMTThMTmxlRVZudnpaY0RrODRKMGVXUnN2Q3hKNGJRdmR6MHktaDRUWmRFaHlidENmRXVlakQ5UDI5aW94V0ZSNlFISXAxTk54Z21yakNWZGRGUnE2QTg2dm84bA?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T08:26:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "b384a530cadba0f1",
-   "k": "trading",
-   "titel": "Deutsche Telekom Aktie News: Deutsche Telekom am Montagvormittag im Minus - Finanzen.net",
-   "t": "Die Deutsche-Telekom-Aktie liegt am Montagvormittag im Minus. Die Meldung nennt keinen Auslöser und keine Kursdaten.",
-   "e": "",
-   "tk": "DTE",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTVFVE9kQ0FSaWE4S3ZYUTZQbUhtc3c2QmlpRk9rU2VpT1hlMjhuZHdXSVVtMHdDaVVwM2xvN0FnMlRhNjRJMk9IOS1NektwbVd1R2swb2h3cGhhUjJYYWYySm5fbWxJN0JnNHY5akIyMEpwdF9oa1M2aGQxVkRGRzVPUTBkY3RkcjZSV0p6cjNVREpiM256ZjJTTDN3UQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T08:26:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "7170f200d3f8f46e",
-   "k": "trading",
-   "titel": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz reagiert am Montagvormittag positiv - Finanzen.net",
-   "t": "Die Volkswagen-Vorzugsaktie reagiert am Montagvormittag positiv.",
-   "e": "",
-   "tk": "VOW3",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVFdVQVRnMl9YUzQ4My1kX0Y2ZVJiZHB0NGFlQUI3VVhhQmpxVGh1TWZmbW53cEl5RFU2ZG9oUlA1SXRoMnJWX1B5UVNNc2taRTc3LXhGc2NGZTExUkNsZGN5NHhHWmkyeUtPNV93bkl5SGxTVU9fcWZkVzN1amV5T19rQmlqTGN1R28wVDN1c3YwaFVCa1RfSWxR?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T08:26:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "8fb88599e585acc2",
-   "k": "trading",
-   "titel": "Münchener Rückversicherungs-Gesellschaft Aktie News: Münchener Rückversicherungs-Gesellschaft zeigt sich am Vormittag fester - Finanzen.net",
-   "t": "Die Aktie der Münchener Rück zeigt sich am Vormittag fester.",
-   "e": "",
-   "tk": "MUV2",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjE0N3RLbGJsVmhoaVRudFBxcktQSUN0NkRCTW8xTFJxYkctZEtIZmNFV09WMXhNQmx4Rm5OalU4al9SejVYb1FnS0ZHdXFJdTFtem11bXhzaWtpUGdOTXlxc3FFbFFqc2tLQkdsSk5TQkVHYld6dlRGZjJkLWRGMVVJMDNndWFsSnlDcnVXT1lTVkti?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T08:26:06+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "b61b6cd73d6222b5",
-   "k": "trading",
-   "titel": "Hannover Rück Aktie News: Hannover Rück steigt am Montagvormittag - Finanzen.net",
-   "t": "Die Aktie der Hannover Rück steigt am Montagvormittag.",
-   "e": "",
-   "tk": "HNR1",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQkV3alc4Mk1SVmpHZG5UclZkMVJ4MnNKYW9EUXQzSDJYUkNZY3lmaUpQeTBuTlZpczhuVlVFVldhdHVTdWphMTlaUWJlSHhCY0tSa3JySUhIRi12cHI0ZjZjZm5GUnV5YXdVbHZYSTFEY0FicGlnc2ZBYjJlV0RHYVNGbTk4Slk4VV8zNFA2U19jWHlITzQtYXNoVQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T08:26:06+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "d6359a5fcc485de3",
-   "k": "trading",
-   "titel": "Deutsche Bank Aktie News: Deutsche Bank gibt am Vormittag ab - Finanzen.net",
-   "t": "Die Aktie der Deutschen Bank gibt am Vormittag nach.",
-   "e": "",
-   "tk": "DBK",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb01hRkdMejJsX1FUYWEydDEtcVNuQzZXTkhHS0ZTU3hfZFZXaHo5aHpQV3N3OUpnMHBvR1BsYUVjQ2pya3NSNnp6NWJKM2dUTENXa1JrOFJtd21feEtaRnowcS1DNjNMZ01rcWtBZEp3TVJMZlhweTV3YmtaR3hsVEd0MlVsSU5EREdmSHVFbGpTNEpObnZjRU53?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T08:26:06+00:00",
-   "tag": null,
-   "auch": []
   }
  ],
  "status": {
@@ -6572,7 +6575,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Welt",
@@ -6632,7 +6635,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 18
+    "n": 17
    },
    {
     "name": "Fox News Politik",
@@ -6705,13 +6708,12 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 10
+    "n": 8
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6730,9 +6732,8 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
@@ -6745,9 +6746,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
