@@ -1,45 +1,50 @@
 {
- "aktualisiert": "2026-12-07T15:31:52.539975+00:00",
+ "aktualisiert": "2026-12-07T15:46:11.435970+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,30 €",
-   "delta": -1.064152339390878
+   "wert": "128,19 €",
+   "delta": -1.1489765267850172
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,01 €",
-   "delta": -1.938371836564745
+   "wert": "43,98 €",
+   "delta": -2.023036409991019
   },
   {
    "name": "Deka S&P 500",
-   "wert": "139,34 €",
-   "delta": -0.927900593936215
+   "wert": "138,97 €",
+   "delta": -1.1838732912928251
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "173,90 €",
-   "delta": -1.7180978859842266
+   "wert": "173,36 €",
+   "delta": -2.0232860811628783
   },
   {
    "name": "Deka DAX",
-   "wert": "225,70 €",
-   "delta": -0.2651361218146353
+   "wert": "225,65 €",
+   "delta": -0.2872306862537477
   },
   {
    "name": "Bitcoin",
-   "wert": "47.042 $",
-   "delta": 0.7405178567410511
+   "wert": "47.606 $",
+   "delta": 1.9203899059958607
   },
   {
    "name": "Ethereum",
-   "wert": "1.454 $",
-   "delta": 0.9486285963202452
+   "wert": "1.474 $",
+   "delta": 2.485014060337499
   },
   {
    "name": "Gold",
-   "wert": "3.797 $",
-   "delta": 0.35154365237286544
+   "wert": "3.799 $",
+   "delta": 0.41233713875554745
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.247",
-   "delta": -0.6852041356765204
+   "wert": "7.240",
+   "delta": -0.7852442911889579
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.560",
-   "delta": -1.2459221346594607
+   "wert": "26.524",
+   "delta": -1.3801644682377656
   },
   {
    "name": "DAX",
-   "wert": "25.862",
-   "delta": -0.2109838102781425
+   "wert": "25.861",
+   "delta": -0.2153052896372354
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "23,03",
-   "delta": 6.275957170825475
+   "wert": "22,68",
+   "delta": 4.660821043609276
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,01 %",
+   "wert": "5,02 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "47.042 $",
-   "delta": 0.7405178567410511
+   "wert": "47.606 $",
+   "delta": 1.9203899059958607
   },
   {
    "name": "Ethereum",
-   "wert": "1.454 $",
-   "delta": 0.9486285963202452
+   "wert": "1.474 $",
+   "delta": 2.485014060337499
   },
   {
    "name": "Solana",
-   "wert": "61 $",
-   "delta": -1.1207716776318883
+   "wert": "62 $",
+   "delta": -4.442133501085186e-05
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,00 $",
-   "delta": -0.18039870490227372
+   "wert": "82,93 $",
+   "delta": -0.2645839108137982
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,70 @@
  },
  "items": [
   {
+   "id": "53b7d5944b531731",
+   "k": "trading",
+   "titel": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+   "t": "Die Nvidia-Aktie gibt nach, nachdem Nvidia die Frist für den Quartalsbericht (10-Q) verlängert hat. Analysten achten am Mittwoch auf zusätzliche Risikofaktoren und Offenlegungen.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 7,
+   "x": "Der Kursrückgang hängt laut Meldung mit der verzögerten Einreichung des Quartalsberichts zusammen; das genaue Ausmaß des Rückgangs wird nicht genannt. Ob die Schwäche anhält, hängt davon ab, welche Risikofaktoren und Angaben am Mittwoch vorliegen. Kurzfristig spricht die Unsicherheit eher für weitere Schwankungen, eine Gegenbewegung nach unauffälligen Angaben ist aber möglich. Kursmarken nennt die Meldung nicht; bei Nvidia können Ausschläge dieser Art schnell groß ausfallen.",
+   "r": "baerisch",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-07T15:39:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6fc4e4cb3b9d42ea",
+   "k": "trading",
+   "titel": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
+   "t": "Elon Musk sagt, Bitcoin habe genug Zeit, seine Kryptografie gegen mögliche Bedrohungen zu aktualisieren. Zugleich enden laut Meldung die Fusionsgespräche zwischen Tesla und SpaceX.",
+   "e": "Die Aussage bezieht sich auf die Debatte über Quantenrisiken für Bitcoin; die Gespräche zu Tesla und SpaceX sind ein separates Unternehmensthema.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+   "quelle": "The Block",
+   "zeit": "2026-12-07T15:38:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "7b61b8faa363af0f",
+   "k": "trading",
+   "titel": "Europäische Aktien stabil: Banken gleichen Schwäche aus, Fed im Fokus - aktien.news",
+   "t": "Europäische Aktien tendieren stabil, Bankwerte gleichen Schwächen aus, und der Markt richtet den Blick auf die Fed.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWVQ1VW9OOVdVa1ZxTUNRWE8tQU1rSGNVZFEzR2dqdnNraWtySnFPNzhLQjA3UFM5UUc0VWFZUU1sdHhCVUZOa3ZKVEU0TDdndzlNaGdsNThEV3U4RTdnNGF3OHZ2d3BHXzB6QTYxNDBzaWRZWFBya1l2blBvamlVb00wbWI5RjB3SWxqRHB2RWlCeGlhQmc?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-07T15:32:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "038108b4124a0ee1",
+   "k": "usa",
+   "titel": "New York City Council to consider prediction market bills at Dec. 14 hearing",
+   "t": "Der New Yorker Stadtrat berät am 14. Dezember über Gesetzentwürfe zu Vorhersagemärkten. Anlass ist ein Bericht, wonach Einzelhändler bei Kalshi insgesamt Geld verloren, Institutionen dagegen gewonnen haben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/07/prediction-markets-regulation-kalshi.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-07T15:32:15+00:00",
+   "tag": null
+  },
+  {
    "id": "51975a0b3e2c81ff",
    "k": "finanzen",
    "titel": "Börsengänge: Die Kurse schwanken, die Verunsicherung steigt: Droht dem IPO-Markt 2027 erneut die Flaute?",
@@ -164,6 +233,38 @@
    "tag": null
   },
   {
+   "id": "93df9f0419ceb8e9",
+   "k": "finanzen",
+   "titel": "Die Zinserhöhung ist eingepreist, Klarheit fehlt: Warum Warshs Schweigen das eigentliche Risiko zum Jahresende ist - BeInCrypto",
+   "t": "Laut Meldung ist eine Zinserhöhung von den Märkten eingepreist, die Kommunikation der Fed-Führung bleibt aber offen.",
+   "e": "Die fehlende Klarheit der Notenbank zum Jahresende wird als eigentliches Risiko für die Märkte beschrieben.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wejcwLThmSzkycl9paVdMTXJwX2REenRQWDhfSU1qQVdmb2Fmb2x0LURtNThkYlAwejVDUWZ2WDh1Q2xiYnNoOHZHZ1R1YTROSmlIMWt4ODZCc1Z3blA4b2NDNzJfSW43NDdLZ2JuU1VQbE9vTnU4?oc=5",
+   "quelle": "BeInCrypto",
+   "zeit": "2026-12-07T15:21:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6ff9a8defcf78cb1",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Wetter in NRW: Ab der Nacht kann es glatt auf den Straßen werden - tagesschau.de",
+   "t": "Ab der Nacht kann es in Nordrhein-Westfalen auf den Straßen glatt werden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMUZqT3hyVFdyVHMya1htM1pzMTl0eVBpSTFCcEY5RS1UWF9reVl1dl8xaUtnSjdGRExYNmRqX1ZVOGZCb25ycUFxR1hJZWNvZS1CdENVbkVBNVZTeU16cWtUT29vaHREdXpLQjZHS3BXYmlCY0NXaU43YndKLWQtMGRXVzNZbEJtb3kxT2NSZThPSV8ya3Zub2s4eHNFblFLOW9qQzVtc0pvT0tzeVZzRHh4djREOUdnMk9wX1dCWXotc0h6UjEwYVRNZXFSRi1xbk9OTA?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-07T15:17:58+00:00",
+   "tag": null
+  },
+  {
    "id": "7787226c95375f78",
    "k": "deutschland",
    "titel": "Infratest dimap-Umfrage: Mehrheit der Deutschen hinterfragt Bekenntnis zur Sicherheit Israels als Staatsräson",
@@ -177,6 +278,54 @@
    "link": "https://www.tagesschau.de/video/video-1696742.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-07T15:16:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "411e198e574fa86e",
+   "k": "finanzen",
+   "titel": "Hogs Look to Monday Trade Following a Pop Last Week - Nasdaq",
+   "t": "Schweinefutures starten nach einem Anstieg in der Vorwoche in die neue Handelswoche.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaGw2U3NHVE5iMGF3RkdibmlkeWdob3RNS2o2d29JQU1EcmVrNkE4eXM3YXdSdnhlTFJZaWxXQ3dGMktZbmZVcDd6VktqTVN5Y1h5UVJwT1V1ck1IeUtaRG5FaEZlUjk1V2dXYWJMZ2QzZjY3ZlUyNkVoZzZqbk9VUUdLT3E?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T15:15:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "5ff7fc49dc0da1df",
+   "k": "finanzen",
+   "titel": "Cattle Look to New Week Following Weakness - Nasdaq",
+   "t": "Rinderfutures starten nach einer Schwächephase in die neue Handelswoche.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DMzZYeWxKcnk3Umd0UTFoaWtnRVh1aFE0SUQ2Y3BWVXZKMm9Va3FLTnZtVG90bmNaTlUxNkc3ckg2UjAxQU1NUXhOSWpIeGl1RGc1Vy1LU3dkdFluX1MzaG1ZQUowbG9tOElFYUxhRDFfa0V1RUJzRDJCdw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T15:15:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "4ab1b5a0072d3ada",
+   "k": "finanzen",
+   "titel": "Cotton Showing Stronger Monday AM Trade - Nasdaq",
+   "t": "Baumwollfutures zeigen am Montagmorgen eine festere Tendenz.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mRDBMTlYyRWtYMkZCN0tjY2RjaWxOM0pMYUJ6ZEFWOV9WMVBFZ3VRRGpjWU9Ec08wbHU1RlczVmJpcHZYUnFkUVBWOW44VHI2U3g4aDA5MDlId3J2VHpia00xVmdjTzJJd3ZvN3ExcGE0cGJ6MWpZaW9scw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T15:15:00+00:00",
    "tag": null
   },
   {
@@ -212,22 +361,6 @@
    "tag": null
   },
   {
-   "id": "2df388b0e2a8c7b6",
-   "k": "trading",
-   "titel": "Porsche vz Aktie News: Porsche vz tendiert am Montagnachmittag nordwärts - Finanzen.net",
-   "t": "Die Porsche-Vorzugsaktie notiert am Montagnachmittag im Plus laut Finanzen.net. Ein konkreter Auslöser wird nicht genannt.",
-   "e": "",
-   "tk": "P911",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEZScERHSnlNUGhtOWtzbkFCZXYzMGNESDNDVmtvWGl5NnBRbWFuSXM5MlViMVFtdXFjLUpMd05SWmxnTVJZd21oS3ZfYk80M3dwbUF3YjNrd19nd2JGWDdTbk5Ba0gzMlBCUGZ0U0xNR0xYaVNOUk1IQ05EeDhwQk9SOUkzVkU2LWhDbHdWc1hnTnoxS3BoWkwzd2pvanlH?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T15:09:25+00:00",
-   "tag": null
-  },
-  {
    "id": "bf9f0504b958abd0",
    "k": "trading",
    "titel": "Arm Aktie News: Arm am Montagnachmittag im Sinkflug - Finanzen.net",
@@ -239,6 +372,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV3F2c3I0N21iZXFPRHpEWVpyVkpWVC1XdFY0SWpxZ2lVRzYwa2xWbUtLMnFQWWNRQWppWDliNTFDQTQwMElNaUpjSXRzVVNFaGhuMW1ORVVESEVEbEtXMFpvaGpOOThOdXEtMDh4U3kwX0hRZU1Vd3NrX3FHZmVaVVdoUnNkX1IzRF9GalV5X2d5dGJuQkl5VQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T15:09:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "2df388b0e2a8c7b6",
+   "k": "trading",
+   "titel": "Porsche vz Aktie News: Porsche vz tendiert am Montagnachmittag nordwärts - Finanzen.net",
+   "t": "Die Porsche-Vorzugsaktie notiert am Montagnachmittag im Plus laut Finanzen.net. Ein konkreter Auslöser wird nicht genannt.",
+   "e": "",
+   "tk": "P911",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEZScERHSnlNUGhtOWtzbkFCZXYzMGNESDNDVmtvWGl5NnBRbWFuSXM5MlViMVFtdXFjLUpMd05SWmxnTVJZd21oS3ZfYk80M3dwbUF3YjNrd19nd2JGWDdTbk5Ba0gzMlBCUGZ0U0xNR0xYaVNOUk1IQ05EeDhwQk9SOUkzVkU2LWhDbHdWc1hnTnoxS3BoWkwzd2pvanlH?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-07T15:09:25+00:00",
    "tag": null
@@ -308,22 +457,6 @@
    "tag": null
   },
   {
-   "id": "bb9d1c8a29ad8ed7",
-   "k": "trading",
-   "titel": "Gilead Sciences Aktie News: Gilead Sciences am Nachmittag im Aufwind - Finanzen.net",
-   "t": "Die Gilead-Sciences-Aktie liegt laut Finanzen.net am Nachmittag im Plus.",
-   "e": "",
-   "tk": "GILD",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRFQzNFpFY3o5SzNfd2lKNEFsMndyRDFHdld6UzYyMjJ0bm5CM1VjeS1oVUpNQTNRQl9ZZ0pMejVaOVdGdFp1REpVMnZoY2hRZVZUQ3Z0NlZicXVYREl0eTZKcGFBU3hXOEZHM3F5elJFT3ZGaVhaWnlVV19oSlVBd1gtQm9KVGZJM19HTUtEMGtPMWRwV280MGhqTVo?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T15:09:24+00:00",
-   "tag": null
-  },
-  {
    "id": "ce3c8a31dfebd244",
    "k": "trading",
    "titel": "Deutsche Börse Aktie News: Deutsche Börse gewinnt am Montagnachmittag an Boden - Finanzen.net",
@@ -340,19 +473,19 @@
    "tag": null
   },
   {
-   "id": "265e164221afb365",
+   "id": "bb9d1c8a29ad8ed7",
    "k": "trading",
-   "titel": "Deutsche Bank Aktie News: Deutsche Bank zieht am Nachmittag an - Finanzen.net",
-   "t": "Die Deutsche-Bank-Aktie legt laut Finanzen.net am Nachmittag zu.",
+   "titel": "Gilead Sciences Aktie News: Gilead Sciences am Nachmittag im Aufwind - Finanzen.net",
+   "t": "Die Gilead-Sciences-Aktie liegt laut Finanzen.net am Nachmittag im Plus.",
    "e": "",
-   "tk": "DBK",
+   "tk": "GILD",
    "p": false,
    "s": 3,
    "x": "",
    "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVDVCOFUyMGJDWTg2MHpBZEZwcXlVSFJWZ29UeHZtdjNtRHNzNFhrN3FzSXd2R3VrbUVVV2lOVDJXU19kOVlMaDE1Q0VFbkhXQVRQUHQ2ME9pd2FRQlAzZV92ZkwxeUVWcGZSRWpEMVllRnFsT1c3b3l2SHpseWZLUmIyZ0NyQWlMSG5oM2t2Nk9MRmh0WWZCMHln?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRFQzNFpFY3o5SzNfd2lKNEFsMndyRDFHdld6UzYyMjJ0bm5CM1VjeS1oVUpNQTNRQl9ZZ0pMejVaOVdGdFp1REpVMnZoY2hRZVZUQ3Z0NlZicXVYREl0eTZKcGFBU3hXOEZHM3F5elJFT3ZGaVhaWnlVV19oSlVBd1gtQm9KVGZJM19HTUtEMGtPMWRwV280MGhqTVo?oc=5",
    "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T15:09:23+00:00",
+   "zeit": "2026-12-07T15:09:24+00:00",
    "tag": null
   },
   {
@@ -383,6 +516,54 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX2NDc3NhVWtKRWRRT0dxZXFSS3h2UWR3QzktZ1hOWkJSb1FiSFZJWjZkTld1eGJwZW0xZ0hKNGFuaW5YTlpoeVdmZ0k3blo5YVVZeHV3OVRpRE9RSUQwSmNKMjVSd3hpcTVBQW9McllnRzZOTENkTGFQLXdNcEl5SWhvczRZNFp3YmNFUHo0RUQ0WTJYdUFDRnF3?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T15:09:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "265e164221afb365",
+   "k": "trading",
+   "titel": "Deutsche Bank Aktie News: Deutsche Bank zieht am Nachmittag an - Finanzen.net",
+   "t": "Die Deutsche-Bank-Aktie legt laut Finanzen.net am Nachmittag zu.",
+   "e": "",
+   "tk": "DBK",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVDVCOFUyMGJDWTg2MHpBZEZwcXlVSFJWZ29UeHZtdjNtRHNzNFhrN3FzSXd2R3VrbUVVV2lOVDJXU19kOVlMaDE1Q0VFbkhXQVRQUHQ2ME9pd2FRQlAzZV92ZkwxeUVWcGZSRWpEMVllRnFsT1c3b3l2SHpseWZLUmIyZ0NyQWlMSG5oM2t2Nk9MRmh0WWZCMHln?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T15:09:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "243297f3b3b3cad5",
+   "k": "trading",
+   "titel": "Micron Technology Aktie News: Micron Technology am Montagnachmittag im Keller - Finanzen.net",
+   "t": "Die Micron-Aktie verliert am Montagnachmittag deutlich an Wert. Die Meldung nennt keinen konkreten Auslöser.",
+   "e": "",
+   "tk": "MU",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGw5aUFtN1ZRcWRWUkxldy1FbGM2cGlWYzExb1NvSF91Q1VjTHdsUlJDVHFXdzBrQzJIS2hLbUVWbnVqSFY1aFdmaEYwOElSZW5jY09IcWZnd1hLNFRJOW5BZi04U2F6dE5QaEtKVFNMeU1STjBlUjZuQ1BhbGQ4dkh4dm5MRG5mQksxMGVoMGFsX0xWNlF0aUQ3NnNRNk0?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-07T15:09:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "da8389cea77059ec",
+   "k": "trading",
+   "titel": "Henkel vz Aktie News: Henkel vz am Nachmittag gesucht - Finanzen.net",
+   "t": "Die Henkel-Vorzugsaktie wird am Nachmittag stärker nachgefragt. Die Meldung nennt keinen konkreten Auslöser.",
+   "e": "",
+   "tk": "HEN3",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdnJtVVFhWDVoZExRT0JvbmFQZ1I4Qk9RT2FYTm0yTGF5WmE0QXZVYzhrcnVzaG4tbHRZWGZsX1g3Y0x1ZVFSVnFxSFMzYXY1RDc3X1VLTjhCek1RY1VvRldtSGZPejQzUUdzeDJpS0FoVWh0UUhRLWNuMnJLaDhHMEZQSURKaW92aTVJVFRaV1JnVGpM?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-07T15:09:23+00:00",
    "tag": null
@@ -1076,6 +1257,22 @@
    "tag": null
   },
   {
+   "id": "93252337ebb83280",
+   "k": "trading",
+   "titel": "Virco Mfg. Corporation (NASDAQ:VIRC) Q3 Loss Widens, Revenue Misses, but Stock Gains on Stabilizing Demand - ChartMill",
+   "t": "Virco meldet für das dritte Quartal einen höheren Verlust bei verfehlten Umsatzerwartungen. Die Aktie steigt trotzdem, weil die Nachfrage laut Bericht stabiler wirkt.",
+   "e": "",
+   "tk": "VIRC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVW94WGpmZVBaek40eTQtcHVNeHJVdmRJXzdkYzJrbFlvak1ZV3RLdXIyczRTSkhKVno1MExPSXc1S0RoNElodVQ1TW5PX1FaM3V4Q2kzUzBGeGt5N0x4S2RoR1JYSlpoTlBIUW8yYXBnMzdVYkdXMTdFWjlJNkV3UmRlOVgtMW1CSlRIalBuR08xSVVTMXk4Nmo5REx6T2MtSU1uOE80NjRqdlFzdTBZSm0ycW1WaFBZWGxuMU0wNm0wTkZiZVBmTGNlUUp1VlJ6NWxqV3ZqQ2dPdTRQWkhQV3RPanU5RTA?oc=5",
+   "quelle": "ChartMill",
+   "zeit": "2026-12-07T14:20:47+00:00",
+   "tag": null
+  },
+  {
    "id": "ab4079bc2d9a803d",
    "k": "welt",
    "titel": "Marco Chiesa: der sonnige Tessiner mit politischem Geschick",
@@ -1121,6 +1318,22 @@
    "link": "https://www.cnbc.com/investingclub/2026/12/07/were-cutting-our-position-in-this-embattled-stock-by-more-than-a-third.html",
    "quelle": "CNBC",
    "zeit": "2026-12-07T14:17:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "8e9aff45bcc9bd14",
+   "k": "nrw",
+   "titel": "Caritas NRW sieht 117 Hinweise auf vermeidbare Bürokratie - www.haeusliche-pflege.net",
+   "t": "Die Caritas in NRW nennt 117 Hinweise auf vermeidbare Bürokratie in der Pflege.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU2tLY2lsSHl1bkRSRk9HcXZDRkhmbm8yeUVib2VHU3lPY2diaHNjTkFqeV9MQ0dMNVYtankwYVRvMWpVZEh2ZE9RWTBnaUpzdzR5cVgtNnM0ekVzcG83cy03NmRET2JvaE5BZTBBUWRIaHJYWEZZRWY3V1NfamM1VFN5RXNROVVqRFJXNnlMUENaUXd2dnBLYQ?oc=5",
+   "quelle": "www.haeusliche-pflege.net",
+   "zeit": "2026-12-07T14:16:11+00:00",
    "tag": null
   },
   {
@@ -5670,6 +5883,22 @@
    "tag": null
   },
   {
+   "id": "80eddb29d3c49a54",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Als Handtücher getarnt: Drogen-Fund im Millionenwert am Kölner Airport - tagesschau.de",
+   "t": "Am Kölner Flughafen wurden als Handtücher getarnte Drogen im Millionenwert gefunden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeE9KLVVmWFBFUm9KSzBFMFo4V01BSTc1ajh1UU9MVnhXbkkxLVJ0SGhuSlNwaGdneEV3RVFoYnpxZ0RFQWFRNDZueFd5Tk0zWkRLWjRCMG00ZlM0TG4zUkYxa0ZWQWtwZmVyQ0w0eVgxV01ZWnRjS3l6RXJDVWRqSGZHa2FKUlNLOUlBYWtTZzVPWjYtTzBabFZQS1U1Z20wWTg1NVhNcDZpRkttR2xHbzM4YzRjazlGb21DUUxIZVoyMkxTd3FfX21YNE42NkdIMGhXek9LWDlUakFGdlE?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-07T07:56:00+00:00",
+   "tag": null
+  },
+  {
    "id": "dbfdd03fd0bc6c39",
    "k": "deutschland",
    "titel": "Zwei Menschen sterben bei Feuer in Flüchtlingsheim – was bisher bekannt ist - noz.de",
@@ -6331,231 +6560,6 @@
    "quelle": "JournalArta",
    "zeit": "2026-12-07T07:02:06+00:00",
    "tag": null
-  },
-  {
-   "id": "f9d5808c9162c99e",
-   "k": "trading",
-   "titel": "Bitcoin ist seit Jim Cramers Verkaufsempfehlung um 31% gefallen: Hatte er recht oder war er nur früh dran? - BeInCrypto",
-   "t": "Bitcoin ist seit einer Verkaufsempfehlung von Jim Cramer um 31 Prozent gefallen. Der Beitrag fragt, ob die Empfehlung richtig war oder nur früh kam.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCSkJkSzNzTmlldXhWc1MtTHR4NzJIOWNjQXlvclFHRHNhTTNMRFBiQkFPVjFGTWlfT2pnX1BUNlF2V2VDQUNGMDFEV1BPSzBTU09MeENXd0d5MGp1dzY4R1M2cUJHLVdNMkoxYk05dURQck44d2c?oc=5",
-   "quelle": "BeInCrypto",
-   "zeit": "2026-12-07T07:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "10ec88d9b093daa4",
-   "k": "nrw",
-   "titel": "Ein Licht für Iserlohns Bauernkirche: So helfen Chöre, Kerzen und Kirsch-Met - Ikz-online",
-   "t": "In Iserlohn sammeln Chöre, Kerzen und Kirsch-Met Spenden für die Bauernkirche.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS3QtLXo0MUNRdW9TbUh2SHNpcEl0WU1pMEtTd2pJMHY5RGxicjI5dEV3ZllHUWIxNlhrWndidXBwa0dqYkFnTFlTV2NrTGFhOU5ZSUE1bDBIa0c0NjgyLVhCV2JnNGRTd1BfeG5ZampUaVRwRGR0TFQ2LTZZNThHTjJYek9xRm1IcTNrRW13Q0hyaDJnSE5Ha2dqR1NwQ1VteU1vc0hKRExRaDVqSzN6c3F2dWtuZEEzMGl2aWxQcWY5NmlNMWVhdElSNUdPTVZMb3plOVJVclY?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-07T07:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "13a7c33c218ba14f",
-   "k": "deutschland",
-   "titel": "Siegmund spricht von „Neuwahlen“ – SPD und Grüne ändern wegen Sachsen-Anhalt ihren Terminplan",
-   "t": "Siegmund spricht von Neuwahlen. SPD und Grüne ziehen wegen der Wahl in Sachsen-Anhalt ihre Fraktionssitzungen vor, Voigt warnt vor den Folgen.",
-   "e": "Erstmals könnte in Sachsen-Anhalt ein AfD-Politiker Ministerpräsident werden, das macht die Wahl bundespolitisch bedeutsam.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-siegmund-spricht-von-neuwahlen-spd-und-gruene-aendern-terminplan-liveticker.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T06:59:37+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "f81e09e5f2c55392",
-   "k": "trading",
-   "titel": "Bitcoin: Was für ein Ritt - AktienCheck.de",
-   "t": "Ein Überblick über die volatile Entwicklung des Bitcoin-Kurses in den letzten Wochen.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tRkRXbXdpNW0xc1lmQ2xMRkxtNnd2ZDd0Y1ZQRkJaUnlnQ2dINjYwRGFWNmhHZ1IxckNfRTdITzlSRU5GVTNXMUV5LUxyUjRLb3U0aktqMHE4X1UyZW5EZUtvUTRIMXBKaDE3ZzNDVmpCak5hM09CRXRB?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T06:58:27+00:00",
-   "tag": null
-  },
-  {
-   "id": "12265c87e8d7e540",
-   "k": "trading",
-   "titel": "Bitcoin-Kurs schmiert ab - in der Kryptobranche geht die Angst um - n-tv.de",
-   "t": "Der Bitcoin-Kurs ist deutlich gefallen, in der Kryptobranche wächst die Angst. Einen konkreten Auslöser nennt die Meldung nicht.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa0p5TmlCSWN0Wl96T1A3QlN6ZW5yS3NWd0JoSndiSHNOTk9wVnE5RXBRakRBVGJHTk5KclRHOTgtSnN5dmNtekl1UjhSN0tYdEJQNGZ3c0pQbTZxR0VETFVtZ0dZYlM0RWNZTktJTnBUYW9OaDIwejNDX2ZyYmpVV0lyMlNFS1A2dkpDUUZBQ0NtUGtEaFVGUGFpQjRhVWc?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-07T06:56:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "e44f2b11f0415d04",
-   "k": "nrw",
-   "titel": "Zugangskontrollen im Justizvollzug: BSBD NRW hält an seiner Position fest - BSBD nrw",
-   "t": "Der Verband BSBD NRW bleibt bei seiner Position zu Zugangskontrollen im nordrhein-westfälischen Justizvollzug.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnFLcTM5aFZTOThTajV2aHZELU50a2xGc0VFX2pLejdtdTl5TldoSUlGLUFMZl9hcVlsVnlaZU8yNEdOWFJDV0xnVm94NjdCWVdZLWZmX080dWVjTUpzWXhEMDhxVWJoMTRqdm55TnNDTFdFZ095X3A1bXMxaWw0LXhSSG1XREdrMVVTWjUyakIzbjF0dVBoT1AyaGhKTWdpNlA1eQ?oc=5",
-   "quelle": "BSBD nrw",
-   "zeit": "2026-12-07T06:53:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "d14bda412aa0db5d",
-   "k": "deutschland",
-   "titel": "CDU droht bei Siegmund-Wahl mit Rausschmiss aus Partei",
-   "t": "Vor der Abstimmung in Sachsen-Anhalt droht die CDU möglichen Abweichlern bei der Siegmund-Wahl mit Rausschmiss. Historiker Andreas Rödder macht Angela Merkel und Friedrich Merz für die Lage mitverantwortlich.",
-   "e": "Die Drohung zeigt den Konflikt um die Wahl in Sachsen-Anhalt innerhalb der CDU.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/videos/video6b163fb55dd56e60f2c903cf/sachsen-anhalt-cdu-droht-bei-siegmund-wahl-mit-rausschmiss-aus-partei.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T06:51:44+00:00",
-   "tag": null
-  },
-  {
-   "id": "5f114cb2ba387f6d",
-   "k": "finanzen",
-   "titel": "Oil Prices Rebound as Fresh Attacks Renew Middle East Supply Concerns",
-   "t": "Die Ölpreise steigen wieder, nachdem neue Angriffe auf Tanker und anhaltende Kampfhandlungen im Nahen Osten die Sorge um die Versorgung verstärkt haben.",
-   "e": "Die Angst vor Lieferunterbrechungen im Nahen Osten ist ein zentraler Preistreiber für Öl und damit für die Inflationserwartungen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-07T06:51:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e16e687e14f265a3",
-   "k": "trading",
-   "titel": "Deutz Aktie: Comeback nach Shortseller-Report auf leisen Sohlen? - 4investors.de",
-   "t": "Die Deutz-Aktie erholt sich nach einem Shortseller-Report. Die Meldung nennt keine neuen Unternehmenszahlen als Auslöser.",
-   "e": "",
-   "tk": "DEZ",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uYmNPVnFvd1dMeFBvX1RON1NleXdKSWlYTFFJWGN6b1ZBTV9qRkN2RXo1OEpXdXBoWWR4bHhEWG1OcU5JY3JiYnA3d25zNW5DXzVGYThNQ3BMbU5jZDk3eDJ6T3lYZDRDMjY5NER2UnNidHVpWENqM3lNazk?oc=5",
-   "quelle": "4investors.de",
-   "zeit": "2026-12-07T06:50:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "e96f2bf06384b54d",
-   "k": "deutschland",
-   "titel": "Vierjähriger vor den Augen seiner Mutter entführt – Vater unter Verdacht",
-   "t": "Ein Vierjähriger wurde vor den Augen seiner Mutter von zwei maskierten Männern entführt. Die Polizei fahndet nach dem Kind, der Vater steht unter Verdacht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/video6b1655475dd56e60f2c90504/bayreuth-vierjaehriger-vor-den-augen-seiner-mutter-entfuehrt-vater-unter-verdacht.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T06:49:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "7eaeb4f6407501b6",
-   "k": "deutschland",
-   "titel": "Schnieder will Verfassungsmäßigkeit der AfD in Arbeitsgruppe prüfen",
-   "t": "Der rheinland-pfälzische Ministerpräsident Gordon Schnieder will als MPK-Vorsitzender eine Arbeitsgruppe zur Prüfung der Verfassungsmäßigkeit der AfD anregen.",
-   "e": "Das Ergebnis einer solchen Prüfung könnte Grundlage für ein mögliches Verbotsverfahren sein.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/video6b16543a5dd56e60f2c904f6/debatte-um-verbotsverfahren-schnieder-will-verfassungsmaessigkeit-der-afd-in-arbeitsgruppe-pruefen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T06:47:34+00:00",
-   "tag": null
-  },
-  {
-   "id": "136671a3e840423b",
-   "k": "finanzen",
-   "titel": "Japanese Yen weakens ahead of Fed rate decision, intervention risks in focus - tmgm.com",
-   "t": "Der Yen gibt vor der Fed-Entscheidung nach, Interventionsrisiken stehen im Blick.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa0gzUnotN0pLMXY3ZnVQZzdhbHBlb1hhX3R6Q2R0MUNTVjBwcUdkNnVYTl96OVktY1J1cDNXVk1YRkdWMFBTaVU3RWRpazVpd1BCRG1ESXJqa1VFNVZURHkyQkZ0eGhzOUVWWjFkUk95Wld3ZlRza1ZTem5seW5CWEJtdkVwbm1NOF9tX0FoSnJFbU5rWUhqbjcyNDJtTi1UNTNPYjRIdmwzNzNGMVg0aTViMVVSMHhGREVzdU9YdXdUd1JVTzExQWFlaEpQS05QVW1nd3J5MXo?oc=5",
-   "quelle": "tmgm.com",
-   "zeit": "2026-12-07T06:46:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "048c8263596f64f7",
-   "k": "trading",
-   "titel": "Stabilus-Aktie dennoch höher: Autozulieferer blickt zurückhaltend auf das neue Geschäftsjahr - Finanzen.ch",
-   "t": "Die Stabilus-Aktie steigt, obwohl der Autozulieferer für das neue Geschäftsjahr zurückhaltend ausblickt.",
-   "e": "",
-   "tk": "STM",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdHpOTHVrOXpqZXpsNy1pWUJlZ3hNQlJTbVlWYkY1X2V3LTlwTF9DVmRhYmdGc2xJakQzLXZ6cGdrRHdPeS1GeXpqMGxCTEc3bmdBQkpUbV9fc0xZazBvX09SUmg1VGVrNFl4b0pRalRraXgzbl9SS2c0aWd0YnNNUzF4UFZQOVZ4VHZWeHBKbDJfaXB4TjN3RDRKZmNOWl9JSmdtZWl2Y3NtOHJjLTZkLUZWQXY2OUJhbHpQaEt3NFMyaHljdGJpWDRucXFfVF9XVlJoZ0JFM25BRG5YR2ZCWg?oc=5",
-   "quelle": "Finanzen.ch",
-   "zeit": "2026-12-07T06:45:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "fccef8f662ab2e9d",
-   "k": "welt",
-   "titel": "„Putin hat abgesagt und Selenskyj kommt nicht, weil er nicht eingeladen wurde“",
-   "t": "Russland schickt Außenminister Lawrow zum G-20-Gipfel in Miami, Präsident Putin hat abgesagt. Selenskyj erhielt nach eigenen Angaben keine Einladung und kritisiert dies öffentlich.",
-   "e": "Die Abwesenheit Russlands und der Streit um die Einladung Selenskyjs belasten die Diplomatie rund um den Ukraine-Krieg.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/video6b16511e5dd56e60f2c904ad/g-20-gipfel-putin-hat-abgesagt-und-selenskyj-kommt-nicht-weil-er-nicht-eingeladen-wurde.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T06:43:21+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6633,7 +6637,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 18
+    "n": 17
    },
    {
     "name": "WSJ USA",
@@ -6669,7 +6673,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Yahoo Finance",
@@ -6685,7 +6689,7 @@
    {
     "name": "CNBC Investing",
     "ok": true,
-    "n": 0
+    "n": 1
    },
    {
     "name": "MarketWatch Market Pulse",
@@ -6715,9 +6719,8 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6727,7 +6730,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 11
+    "n": 10
    },
    {
     "name": "Google News NRW",
@@ -6742,7 +6745,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 33
+    "n": 32
    },
    {
     "name": "Google News Fed",
@@ -6750,9 +6753,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
