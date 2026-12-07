@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T17:46:22.937462+00:00",
+ "aktualisiert": "2026-12-07T18:01:31.761749+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.378 $",
-   "delta": 2.032604931176181
+   "wert": "47.370 $",
+   "delta": 2.1044807845206353
   },
   {
    "name": "Ethereum",
-   "wert": "1.455 $",
-   "delta": 0.9530373235369612
+   "wert": "1.451 $",
+   "delta": 0.8605538180654941
   },
   {
    "name": "Gold",
-   "wert": "3.774 $",
-   "delta": -0.24053204109316662
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,50 %",
-   "delta": null
+   "wert": "3.778 $",
+   "delta": -0.14009062880875334
   },
   {
    "name": "Fed Funds",
@@ -55,13 +50,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.209",
-   "delta": -1.2087019357553297
+   "wert": "7.203",
+   "delta": -1.292845299432921
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.393",
-   "delta": -1.8674933262844196
+   "wert": "26.351",
+   "delta": -2.0248362724793134
   },
   {
    "name": "DAX",
@@ -70,8 +65,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "24,03",
-   "delta": 10.890631820014596
+   "wert": "24,40",
+   "delta": 12.598061440214558
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.378 $",
-   "delta": 2.032604931176181
+   "wert": "47.370 $",
+   "delta": 2.1044807845206353
   },
   {
    "name": "Ethereum",
-   "wert": "1.455 $",
-   "delta": 0.9530373235369612
+   "wert": "1.451 $",
+   "delta": 0.8605538180654941
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.7916147979338706
+   "delta": -2.638302598719759
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,07 $",
-   "delta": -1.2988592977268731
+   "wert": "82,00 $",
+   "delta": -1.3830445036383865
   },
   {
    "name": "EUR/USD",
@@ -106,36 +101,68 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 12,
-  "stand": "2026-12-07T11:01:32.839673+00:00",
+  "slot": 19,
+  "stand": "2026-12-07T18:01:31.761728+00:00",
   "punkte": [
    {
+    "k": "finanzen",
+    "t": "Die US-Notenbank Fed wird laut Analysten in dieser Woche voraussichtlich die Zinsen um 25 Basispunkte anheben; der Leitzins (Fed Funds) liegt bei 3,89 %. Offen ist, wie es danach weitergeht. Die US-Beschäftigung sank im November überraschend um 6.000 Stellen."
+   },
+   {
+    "k": "finanzen",
+    "t": "Bitcoin notiert mit 47.370 $ unter 50.000 Dollar und ist auf den tiefsten Stand seit Januar 2024 gefallen. Ethereum kostet 1.451 $, Gold 3.778 $; der Deka S&P 500 steht bei 138,25 €."
+   },
+   {
     "k": "deutschland",
-    "t": "In Sachsen-Anhalt hat das Landesverfassungsgericht einer Klage der Grünen stattgegeben: Im dritten Wahlgang der Ministerpräsidentenwahl muss ein Nein möglich sein, der Stimmzettel muss geändert werden. AfD-Politiker Siegmund, dem laut Meldung drei Stimmen zur Mehrheit fehlen, spricht von „Neuwahlen“, und SPD und Grüne ziehen ihre Fraktionssitzungen vor."
+    "t": "In Sachsen-Anhalt könnte am Dienstag ein AfD-Ministerpräsident gewählt werden. SPD und Grüne unterstützen nun die CDU-Kandidatin Tamara Zieschang, nachdem SPD-Politikerin Petra Grimm-Benne ihre Kandidatur zurückgezogen hat."
+   },
+   {
+    "k": "nrw",
+    "t": "Gegen die Wahl in Sachsen-Anhalt sind in NRW Proteste geplant, berichtet der WDR."
    },
    {
     "k": "finanzen",
-    "t": "Die EZB hat ihre Leitzinsen unverändert gelassen, der Leitzins liegt laut Marktdaten bei 2,50 %. EZB-Ratsmitglied Moulin signalisiert dennoch eine weitere maßvolle Zinserhöhung in diesem Monat, die Inflation liegt bei 3,7 Prozent."
+    "t": "Die geplante Fusion von Tesla und SpaceX ist geplatzt; die Tesla-Aktie steht an der NASDAQ unter Druck. Der Streitpunkt, der zum Scheitern führte, wird laut Meldung nur im Titel genannt."
    },
    {
     "k": "finanzen",
-    "t": "Der Bitcoin ist laut Meldungen unter 50.000 Dollar gefallen und auf dem tiefsten Stand seit Januar 2024, aktuell notiert er bei 47.587 $, Ethereum bei 1.484 $. US-Spot-Bitcoin-ETFs verzeichneten in einer Woche Abflüsse von 1,8 Milliarden Dollar, dem zweitgrößten Wochenabfluss der Geschichte."
-   },
-   {
-    "k": "welt",
-    "t": "Das US-Militär bestätigt, dass ein eigener F-16 nahe der Straße von Hormus nach einem versehentlichen Abschuss durch einen anderen US-Jet abgestürzt ist, der Pilot wurde gerettet. Die USA geben zudem an, einen Tanker deaktiviert zu haben, der die Blockade iranischer Häfen durchbrechen wollte, während die Vermittlungsgespräche stocken."
-   },
-   {
-    "k": "finanzen",
-    "t": "Zur Fed widersprechen sich die Meldungen: Die New York Times berichtet von einer vorbereiteten erneuten Zinserhöhung, AktienCheck nennt die Entscheidung dagegen als Zinssenkung wie erwartet. Der Fed Funds Rate liegt bei 3,89 %, der Deka S&P 500 notiert bei 139,91 € und der Deka Nasdaq-100 bei 175,44 €."
-   },
-   {
-    "k": "finanzen",
-    "t": "Der südkoreanische Batteriehersteller LG Energy Solution hat nach einem Cyberangriff die Produktion an allen Standorten weltweit eingestellt, die wirtschaftlichen Folgen sind noch unklar. Die Bank of Japan will laut Kyodo nächste Woche den Leitzins von 1,25 % auf 1,5 % anheben."
+    "t": "Der Audi-Vorstand will laut Sparkatalog bis zu 12.500 zusätzliche Stellen streichen und die Grundgehälter um 20 Prozent senken. Betriebsrat und IG Metall kündigen Widerstand an."
    }
   ]
  },
  "items": [
+  {
+   "id": "408cb3e35e44b87d",
+   "k": "usa",
+   "titel": "Trump spent $300M of TikTok kids-privacy settlement on his ballroom and other DC projects",
+   "t": "Die Trump-Regierung hat 300 Millionen Dollar aus einem Vergleich des Justizministeriums mit TikTok wegen Verstößen gegen den Kinderdatenschutz für den neuen Ballsaal im Weißen Haus und andere Projekte in Washington verwendet.",
+   "e": "Die Mittel stammen aus einer Strafzahlung für Kinderdatenschutz, was die Frage aufwirft, wofür Bußgelder des Staates verwendet werden.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/07/business/trump-spent-300-million-of-tiktoks-kids-privacy-settlement-on-his-ballroom-and-other-dc-projects/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-07T17:47:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "da6a1415ee08a95b",
+   "k": "trading",
+   "titel": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+   "t": "Die Bitcoin Security Consortium, zu der unter anderem BlackRock, Coinbase und Galaxy gehören, hat zugesagt, einen Plan zur Ergänzung von Bitcoin um post-quantensichere Signaturen zu finanzieren, zu prüfen und zu testen.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-07T17:46:04+00:00",
+   "tag": null
+  },
   {
    "id": "e325e589f255cdb7",
    "k": "welt",
@@ -166,6 +193,22 @@
    "link": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-spd-und-gruene-unterstuetzen-cdu-kandidatin-bsw-politiker-kontert-siegmund-spott-der-linkspartei-liveticker.html",
    "quelle": "Welt",
    "zeit": "2026-12-07T17:35:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "f09c31d2b8c07617",
+   "k": "nrw",
+   "titel": "DZ HYP Studie: Regionale Unterschiede prägen die Immobilienmärkte in Nordrhein-Westfalen - Konii - Digital Real Estate",
+   "t": "Eine Studie der DZ HYP zeigt regionale Unterschiede bei den Immobilienmärkten in Nordrhein-Westfalen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdEQzQU56ckNNMzJRbDhCUFU0dVhYNmNRSFRlNVQwZFowS0J1bWVISlMxUHpjV0VVS0prejR6cDdLY1MtVW5nZkVCbUdZdHQ1X1VqQ3VMOVhuYlB5V3RwcThxMjNTLU5GSG1qeFRibDlYWjE2dS0yNlJxd1BqVkxyOVJHV1NCV01QNDdFd0hKYS00UDR3MlAwQUhlYVpQeUEyMlUwMnhNS0loX25pdV9SUXRjeV9oT00?oc=5",
+   "quelle": "Konii - Digital Real Estate",
+   "zeit": "2026-12-07T17:30:37+00:00",
    "tag": null
   },
   {
@@ -1414,7 +1457,8 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGw5aUFtN1ZRcWRWUkxldy1FbGM2cGlWYzExb1NvSF91Q1VjTHdsUlJDVHFXdzBrQzJIS2hLbUVWbnVqSFY1aFdmaEYwOElSZW5jY09IcWZnd1hLNFRJOW5BZi04U2F6dE5QaEtKVFNMeU1STjBlUjZuQ1BhbGQ4dkh4dm5MRG5mQksxMGVoMGFsX0xWNlF0aUQ3NnNRNk0?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-07T15:09:23+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "da8389cea77059ec",
@@ -6506,57 +6550,6 @@
    "zeit": "2026-12-07T08:26:06+00:00",
    "tag": null,
    "auch": []
-  },
-  {
-   "id": "7e708333f5f5f8cc",
-   "k": "trading",
-   "titel": "Heidelberg Materials Aktie News: Heidelberg Materials tendiert am Montagvormittag südwärts - Finanzen.net",
-   "t": "Die Aktie von Heidelberg Materials tendiert am Montagvormittag schwächer.",
-   "e": "",
-   "tk": "HEI",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT0NtUmlwNGFNWURWc29XM3g4UmhGR1B4Z3o5c2lIYzB3UGlDeXlEb1l3b0Y2WUV2UVlwekJzRnBrcllmX3Jza1NMTzZCZXZTR0d3czM3NGRUVkNkZWtlY055Z1NnMHdxSzMyc2RUWlgwWFFQUHlyUXJwUjZoNUhTalRDZWl5MDlSVEFoSk10NnRNSmE5T2c4MGo0OE5ud3FkdnRN?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T08:26:06+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "c7fa2ef900ebbc03",
-   "k": "trading",
-   "titel": "Siemens Healthineers Aktie News: Siemens Healthineers zeigt sich am Vormittag freundlich - Finanzen.net",
-   "t": "Die Aktie von Siemens Healthineers zeigt sich am Vormittag freundlich.",
-   "e": "",
-   "tk": "SHL",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdTQ1YmZfZmNvT1NKYWpZTE03WDVRMWN6T2FWdk94UG95OGhNM0I5TXRRMmQtSllNVmpJTlhRZXlFWFBSYi02MUJCMFFRWDVaSlFldzh4Wl8tYnFVbzJweGZXZVM4aWtJZnBIUXA1RVpLcm8yY1NjVEZ6a0lQQlZiSkJOTHFXNlZOTUN6MVFRamVqV1pkTk43RzMwZnZ0UmNrOVlV?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T08:26:06+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "be694cc80ec5adc1",
-   "k": "trading",
-   "titel": "Carl Zeiss Meditec Aktie News: Carl Zeiss Meditec am Vormittag im Aufwind - Finanzen.net",
-   "t": "Die Aktie von Carl Zeiss Meditec liegt am Vormittag im Plus.",
-   "e": "",
-   "tk": "AFX",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZzFCLXBvcENvOHppUmkyNmRqTXNBSklsOThhLXZFN3g1ZnlBN0VETk5SZzkwZEtmeVk3ZEJlYW9sT3JxVEMxb3BVWUFnYkJjXzhubWkzN0pycXVudlNTYTBZUFRpRWRQbkFZQllOMFloTGo5RUVtMTBfSm9zaXdYeXBMY2t6MEI0TUs3dVVJSkJ2SnVqTGRFR3Vranl2TTd5?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T08:26:06+00:00",
-   "tag": null,
-   "auch": []
   }
  ],
  "status": {
@@ -6594,7 +6587,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 32
+    "n": 31
    },
    {
     "name": "FAZ Finanzen",
@@ -6665,7 +6658,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "The Block",
@@ -6716,8 +6709,9 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
@@ -6736,13 +6730,14 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 34
+    "n": 32
    },
    {
     "name": "Google News Fed",
@@ -6750,7 +6745,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
+  ],
   "briefing": null
  }
 }
