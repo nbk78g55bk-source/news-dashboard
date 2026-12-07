@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-07T13:01:35.554216+00:00",
+ "aktualisiert": "2026-12-07T13:16:57.827575+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,50 €",
-   "delta": -0.9060708992472799
+   "wert": "128,51 €",
+   "delta": -0.8983596094841784
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,00 €",
-   "delta": -1.9673360327368883
+   "wert": "43,98 €",
+   "delta": -2.023036409991019
   },
   {
    "name": "Deka S&P 500",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.807 $",
-   "delta": 1.0244207031040737
+   "wert": "46.576 $",
+   "delta": -0.17160895870737125
   },
   {
    "name": "Ethereum",
-   "wert": "1.461 $",
-   "delta": 1.8985863681464332
+   "wert": "1.458 $",
+   "delta": 1.7446467180378984
   },
   {
    "name": "Gold",
-   "wert": "3.781 $",
-   "delta": -0.058151581945142805
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,50 %",
-   "delta": null
+   "wert": "3.784 $",
+   "delta": 0.010571489617872132
   },
   {
    "name": "Fed Funds",
@@ -65,13 +60,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.838",
-   "delta": -0.30377986258744993
+   "wert": "25.810",
+   "delta": -0.41478786362441067
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,75",
-   "delta": 4.983848269052515
+   "wert": "22,76",
+   "delta": 5.0299950155444195
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.807 $",
-   "delta": 1.0244207031040737
+   "wert": "46.576 $",
+   "delta": -0.17160895870737125
   },
   {
    "name": "Ethereum",
-   "wert": "1.461 $",
-   "delta": 1.8985863681464332
+   "wert": "1.458 $",
+   "delta": 1.7446467180378984
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 0.16509659797004836
+   "delta": -0.1041728535552836
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,11 $",
-   "delta": -0.04810766704129721
+   "wert": "83,12 $",
+   "delta": -0.03608120905392864
   },
   {
    "name": "EUR/USD",
@@ -137,6 +132,102 @@
  },
  "items": [
   {
+   "id": "e32e50d600db0661",
+   "k": "welt",
+   "titel": "Putins Auftritt auf Parteitag – „Maximale verbale Konfrontation mit dem Westen“",
+   "t": "Putin wirft dem Westen auf einem Parteitag vor, einen Krieg gegen Russland entfesseln zu wollen. Laut Bericht plant die Ukraine, mehr Männer für den Militärdienst zu mobilisieren.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/video6b16ac31b7d040826c9231ee/ukraine-krieg-putins-auftritt-auf-parteitag-maximale-verbale-konfrontation-mit-dem-westen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-07T13:11:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "486ff6b4adfdbaf5",
+   "k": "trading",
+   "titel": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
+   "t": "Strategy hat laut Bericht weitere 500 BTC gekauft, trotz unrealisierter Bitcoin-Verluste von rund 24 Mrd. Dollar. Die Bestände entsprechen mehr als 4 Prozent des Bitcoin-Angebots.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+   "quelle": "The Block",
+   "zeit": "2026-12-07T13:09:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "b834e8270d2aa880",
+   "k": "trading",
+   "titel": "Mercedes staff agree to work more without extra pay to keep German factories open",
+   "t": "Mercedes-Beschäftigte haben einer vorläufigen Vereinbarung zugestimmt, 2,5 Stunden pro Woche ohne Mehrlohn zu arbeiten, um deutsche Werke offen zu halten.",
+   "e": "",
+   "tk": "MBG",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-07T13:09:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "a79ca36e798e82da",
+   "k": "trading",
+   "titel": "Bitcoin’s AI security risks are harder to predict than quantum threats",
+   "t": "Laut Entwickler Ethan Heilman könnten KI-Fortschritte Schwachstellen in der mathematischen Grundlage der Bitcoin-Signaturen aufdecken, was schwerer vorherzusagen sei als Quantenrisiken.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-07T13:08:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "e036ea01bc82d322",
+   "k": "trading",
+   "titel": "BOE, U.K. Watchdog Set out Plans for Regulating Blockchain-Based Assets",
+   "t": "Die Bank of England und die britische Marktaufsicht haben einen dreijährigen Zeitplan für Regeln zur Tokenisierung und zu blockchainbasierten Vermögenswerten vorgelegt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/world/uk/boe-u-k-watchdog-set-out-plans-for-regulating-blockchain-based-assets-4163606a?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-07T13:08:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "df072f74729eb29b",
+   "k": "deutschland",
+   "titel": "Reform: Wie viel Netto bleibt Ihnen 2027 vom Gehalt?",
+   "t": "Das Handelsblatt rechnet vor, wie sich das Nettogehalt 2027 für Singles, Ehepaare und Eltern durch das Reformpaket der Bundesregierung verändert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/deutschland-wie-sich-ihr-nettoeinkommen-ab-2027-mit-dem-reformpaket-veraendert/100260104.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T12:59:00+00:00",
+   "tag": null
+  },
+  {
    "id": "4d8621600c38c4db",
    "k": "finanzen",
    "titel": "US Dollar: Fed path and CPI guide cyclical trend – BBH - tmgm.com",
@@ -166,6 +257,22 @@
    "link": "https://www.handelsblatt.com/politik/international/china-wadephul-fordert-von-china-mehr-verantwortung-in-konflikten/100274197.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-07T12:50:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "5a288f28b7b52557",
+   "k": "trading",
+   "titel": "Bitcoin-Wale kaufen den Crash: Großadressen stocken laut CryptoQuant um 240.000 Bitcoin auf – doch der Großteil wurde viel zu früh gekauft - AktienCheck.de",
+   "t": "Laut CryptoQuant haben Großadressen ihre Bitcoin-Bestände um rund 240.000 BTC aufgestockt, der Großteil der Käufe fand allerdings vor dem jüngsten Kursrückgang statt.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTTM2RkM0TlM2cUFua25GXzJhMS1Sd2dIN2k2b1pYVEJCRmZWejdaSkk2NW0zNVNsd0E0V29ZcEh4Rzd2VE5FUFFidUhVVTQ0TVNJdF83dFU2cDc2azMzbktqQk5sc19XbXI5djMtdG00RVFJb1Uybllya2F6aGhXNEdpSmtFWEFHVGZ3VlhzS2hpRHZRd01ycWpwcTdqalplYWdXc0RjOGw3dw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-07T12:50:00+00:00",
    "tag": null
   },
   {
@@ -230,6 +337,38 @@
    "link": "https://www.welt.de/politik/deutschland/plus6b16543933e2a8e9010e03af/ministerpraesidenten-wahl-wie-sich-die-vier-parteien-front-gegen-siegmund-formiert.html",
    "quelle": "Welt",
    "zeit": "2026-12-07T12:39:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "4847140717bf5c3b",
+   "k": "trading",
+   "titel": "SUI Group Holdings Limited Appoints Marius Barnett as Chief Executive Officer - Nasdaq",
+   "t": "SUI Group Holdings Limited hat Marius Barnett zum Chief Executive Officer ernannt.",
+   "e": "",
+   "tk": "SUIG",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOEp4cXo0UXA4QldPUlVLVnFqcV9yUmZRR0pmU1FxTFdhbXlHUXpYNkZYNlNtNThVRkhVY2tlc01WTTVrMXRPZC1BeHRqVUpaeEJZRi04dy1DbTJ2WDgwTmNCSHlTenNjRDRLazMtZUNuUmFzR0ZpV3hGcmtLQVk2Z0tWUXRmUWxFc3E5SjV1M3ExUFNEWG92bVA5Y2pGSmQ2RmtMOUctbV9RUQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T12:39:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "55fe5ea1b394403e",
+   "k": "trading",
+   "titel": "Accenture plc Appoints Manish Sharma CEO—Americas - Nasdaq",
+   "t": "Accenture hat Manish Sharma zum CEO für Amerika ernannt.",
+   "e": "",
+   "tk": "ACN",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU3BGdVNJNWNCM1hNS0RzbnZoNEdaSnlZY1JLZHZKcTBYRHk4YmJ5YXBRRDVDRlZSajg5WnVnQkN6ajdhTUdSVWtlZnQtamtDZTJXa003SWNtTExfRXFyRENFek50OFBrV2VwLVctUVZQa2hFTm1VV2NLVkRHZlRNREx5b1JJN0Rp?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T12:39:00+00:00",
    "tag": null
   },
   {
@@ -630,6 +769,22 @@
    "link": "https://www.welt.de/politik/ausland/plus6b167ba033e2a8e9010e08e4/regierungswechsel-in-israel-radikale-kursaenderung-was-gadi-eisenkot-anders-machen-will-als-benjamin-netanjahu.html",
    "quelle": "Welt",
    "zeit": "2026-12-07T11:57:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "e67381d08c273712",
+   "k": "trading",
+   "titel": "NSA Plans to Tighten AI Cryptographic Vulnerability Research; Anthropic Falls Over 3% as Cybersecurity Stocks Surge Against the Trend - TradingKey",
+   "t": "Die NSA plant laut Bericht, die Forschung zu kryptografischen Schwachstellen durch KI enger zu regeln. Anthropic verlor über 3 Prozent, während Cybersecurity-Aktien gegen den Trend stiegen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXRyeTliam52b1NKaFR2cUVlNUx0R21BeS1EV1pXaEJhNDVJYmlFbzdzQWFmTTdkS2RubmIza25uS21udGxDUXA2QXU2STM1ampqMmd1MTRxN1A5czNVanRIMGlQUk4tNHpHY3U2em1rMXVic0JMaDRxNm9kLVVxdUhqUnVOOFRXNS1OWHAyUXJTaXE3dWczaEh1eGM5OUhHTVROVk80cEhqS0pWOGlqVzh0TjkxRUo2?oc=5",
+   "quelle": "TradingKey",
+   "zeit": "2026-12-07T11:57:43+00:00",
    "tag": null
   },
   {
@@ -1466,6 +1621,22 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/suedkorea-cyberangriff-lg-nimmt-batterieproduktion-schrittweise-auf/100275516.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-07T10:54:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "4e83565242124300",
+   "k": "trading",
+   "titel": "S&P 500 Forecast: SPX falls as OpenAI concerns weigh on tech ahead of NFP - StoneX",
+   "t": "Der S&P 500 gibt nach, weil Sorgen um OpenAI die Technologiewerte belasten, kurz vor dem US-Arbeitsmarktbericht (NFP).",
+   "e": "",
+   "tk": "SPX",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdTQ5VTk5MU5fMXJYbnlLQnhCOEN0WEZ6VDZPbV83RlQweWxvQlBodjFNSkZ1NnAtZHBGNDdpMFhrQ0tJUG5oZXZmbGxrZHRwV3dVOVFtSDRqdzhwOThGOU5McUh6SVUzTndSNXF2ZElfYmdNaDgtQlFtY2RIRHlfek8wV1pSYWJseHZNWmowOGRvSjlCbHZ2YVZGem83RkRraTZiVjRNc2ZCLWt0bXlreW9TeDVBNkdaTmk5S0FrOA?oc=5",
+   "quelle": "StoneX",
+   "zeit": "2026-12-07T10:53:47+00:00",
    "tag": null
   },
   {
@@ -6380,185 +6551,6 @@
    "quelle": "CNBC",
    "zeit": "2026-12-07T02:20:00+00:00",
    "tag": null
-  },
-  {
-   "id": "636b6e56a4498af0",
-   "k": "finanzen",
-   "titel": "Gold falls to near $3,750 as traders reassess Fed rate outlook - tmgm.com",
-   "t": "Der Goldpreis fällt auf nahe 3.750 US-Dollar, während Händler ihre Erwartungen an den Zinskurs der Fed neu bewerten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ2J3cnB3STNhNWx1X19HaUUwXzM1cnhBaE1DU3hma25ZaGt0cGN4MDNZd192QkpCR3NHUnJFTWp1SVFmY2p0OUxPRmNqRm1rNHgzLUFreU5ZMFIxa1FZSVlFXy1XUE5tZUtLSGh3VHRVY05hZ0I3NWxjT1FZbktmY1hKbU1raDVKeDJEb0hCUUp5dDNMb1VNQW9SZ3lEYjBISTVad19GQ3lYY3NLZHJkY1NmRm1Ld2VPME1WTzdHelp3MEVsM2c?oc=5",
-   "quelle": "tmgm.com",
-   "zeit": "2026-12-07T02:17:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "43cd23480cfb0e85",
-   "k": "trading",
-   "titel": "Hackerangriffe: Cyberangriff verzögert IPO des japanischen Unternehmens WHI",
-   "t": "Ein Cyberangriff bringt den geplanten Börsengang des japanischen Softwareanbieters WHI Holdings ins Wanken. Laut Insidern muss die Bekanntgabe des Ausgabepreises verschoben werden.",
-   "e": "Ein Hack, der einen Börsengang verzögert, betrifft vor allem das Listing selbst und weniger den Gesamtmarkt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/hackerangriffe-cyberangriff-verzoegert-ipo-des-japanischen-unternehmens-whi/100275513.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T02:16:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "62324580cdaf7c43",
-   "k": "welt",
-   "titel": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\"",
-   "t": "Zum 85. Jahrestag des japanischen Angriffs auf Pearl Harbor berichtet ein Augenzeuge über den Angriff. Schiffswracks in Hawaii erinnern bis heute daran.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/amerika/pearl-harbor-gedenken-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-07T02:05:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "4f4b7d7f9adac617",
-   "k": "trading",
-   "titel": "Nasdaq 100 Forecast: NDX rises amid Nvidia scrutiny, BTC tumbles - FOREX.com",
-   "t": "Der Nasdaq 100 steigt laut Marktbericht im Umfeld der Nvidia-Prüfung, während Bitcoin nachgibt.",
-   "e": "",
-   "tk": "NDX,BTC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV054ZTFiakdGSUNTUUFfRG9zMkJuY3dMR3hERmdhSWZwX1JPbGUtYUNkcW1yQ0FXaGdHVy12RTdZUzZrMFJvRTFBb0NzSEprYUdWM0RyaUtXTE9Ha0xHS3REODJpcDdzOUZad21PUEZPMFNoMkJQLXVHTTZoUHZ5d3R1bzRKcTV3UXpvZjhYUWNZMlBnOWpZX3ZGSmJvR0loZDVaaE0yNTZaTXdLdVE?oc=5",
-   "quelle": "FOREX.com",
-   "zeit": "2026-12-07T02:04:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "c1c5e0b54076c9ca",
-   "k": "finanzen",
-   "titel": "Die Goldpreise stiegen im Vorfeld der Fed-Sitzung zum vierten Mal in Folge. - Vietnam.vn",
-   "t": "Der Goldpreis ist vor der Fed-Sitzung zum vierten Mal in Folge gestiegen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON0hwaWhBcV9QX21sb3VSNjIyVEtmT0c2NDFnTm5iWWZmcTFiR0JVU1RCTjhLalNoNy0tVjF0Q0gxR0JRUDF4YjVfelBEODZLOHFKcDlKNmZybUxqX2FNVzVTMmVqeGpiMWRfbGdBdENJNUw3UmIyUUZsR19JUjVIRmxtLVY4QUtiR0ZkZXpn?oc=5",
-   "quelle": "Vietnam.vn",
-   "zeit": "2026-12-07T02:02:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "cb1612920c78ab7c",
-   "k": "finanzen",
-   "titel": "Commodity Corner: Oil extends losing streak, gold slips 0.5% ahead of Fed meeting - TradingView",
-   "t": "Öl verlängert seine Verlustserie, Gold gibt vor der Fed-Sitzung um 0,5 Prozent nach.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbjZ5SkhsSEw2NktQZlJaRmdaMXNwaXFWaS1RWXk1cDRYcEJRamRXbXR1djFMUEF2NWRvZ2pXQXM4cTJXdHlsWjJmUnQ0VkhONWxNUjFoUGptcnB0RDdORHdiemozSU1Lb2htUm9jZjNNQ1hWTXBNdWxnWjJ6WlJqc0RhSDNETVJkR3hzcEx1T2pLcVRLTGdvcWl5NjRVTXNtVUpUTFc5WHY5T2pfNldjZllPa29OdDhWQ2xVd3EyUDFMbElJVVViN2hJbDRwSEs0RzNjUW5vYjA?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-07T02:01:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "58065c187bd0f3bf",
-   "k": "usa",
-   "titel": "The Perfect Scheme: Meet the Parents Stuck With Million-Dollar Autism-Therapy Bills",
-   "t": "Eine Recherche des Wall Street Journal beschreibt fragwürdige Praktiken von Autismus-Therapie-Unternehmen in den USA. Mehrere Familien berichten von Rechnungen in Millionenhöhe.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/us-news/the-perfect-scheme-meet-the-parents-stuck-with-million-dollar-autism-therapy-bills-2e2aa10f?mod=rss_usnews",
-   "quelle": "WSJ USA",
-   "zeit": "2026-12-07T02:01:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5d18497a8fd5040b",
-   "k": "finanzen",
-   "titel": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
-   "t": "Laut einem WSJ-Bericht stammt inzwischen rund ein Drittel aller produzierten Waren aus China. Fabriken weltweit sehen sich dadurch unter Druck, und die Abhängigkeit wird als strategische Schwachstelle beschrieben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-07T02:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "16657faeb2b19dcb",
-   "k": "trading",
-   "titel": "Asian Markets Diverge as Nvidia Concerns Weigh on Wall Street - Limapagi",
-   "t": "Asiatische Börsen entwickeln sich uneinheitlich, während Sorgen um Nvidia die Wall Street belasten.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZMDdzcFJITkJhWFBHTHFxVFVvYXgxNkQzM0NHNWgwSFlwRW1vSWRKaVFxaXB5dzIxajBKUWN0ZU41bGJWX2toV19seVAxd3l4cngyNGd6WVc2dXdXbWJFakc4N3lnNFlXR05N?oc=5",
-   "quelle": "Limapagi",
-   "zeit": "2026-12-07T01:37:48+00:00",
-   "tag": null
-  },
-  {
-   "id": "4f1a64f48911c7ce",
-   "k": "trading",
-   "titel": "Trump Calls on Federal Reserve to Cut Rates Sharply; Hang Seng Tech Index's 20 New Constituents Take Effect Today - BigGo Finance",
-   "t": "Die 20 neuen Werte des Hang Seng Tech Index werden heute wirksam. Der Index wird neu zusammengesetzt.",
-   "e": "",
-   "tk": "HSTECH",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JaWJBejRBc3Nhb2hYNG9pWlJmVlVHYWJGbU4wanNvc1JFeXZqRU50MU5uOGxvUkV6dHVEb1dxdGx6blo4dGhpMGttcXNKUnQzUmIyQU8xUnM1eDc5Wm83cC1aTl9EMGRnVWt2TDZteGZ4cXQ1R3c?oc=5",
-   "quelle": "BigGo Finance",
-   "zeit": "2026-12-07T01:35:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "2e97b2adc5fd9798",
-   "k": "finanzen",
-   "titel": "Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week - Yahoo Finance",
-   "t": "Trump fordert eine große Zinssenkung, während Märkte vor dem Fed-Termin mit einer weiteren Zinserhöhung rechnen.",
-   "e": "Die Spannung zwischen politischer Forderung und Markterwartung macht den Fed-Termin besonders relevant für Zinsen und Dollar.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRUJhWGxLWW9xSkNCZmY2WDlaMktYQ0ZnUER4dXplb3ROeE1lcHBtV1NMSEk2cXBxem5iX2s5aU83OWdIdVRIcWcySTRvM0pTNXpidXMtWWMwVkRNNFhjcW5sc2xnRVIzX2F6Y3djc2d5NzVpWG5uS1ljMXFIemVrb2NsTlFqZTNTZFNRQVhpUmc1Z0N4T2pR?oc=5",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-07T01:33:00+00:00",
-   "tag": null,
-   "auch": [
-    "FinanzNachrichten.de"
-   ]
   }
  ],
  "status": {
@@ -6581,7 +6573,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "Welt",
@@ -6601,7 +6593,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 6
+    "n": 7
    },
    {
     "name": "NZZ",
@@ -6636,7 +6628,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "WSJ USA",
@@ -6662,7 +6654,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Decrypt",
@@ -6672,7 +6664,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "Yahoo Finance",
@@ -6744,7 +6736,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 33
+    "n": 32
    },
    {
     "name": "Google News Fed",
@@ -6752,7 +6744,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
