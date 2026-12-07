@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T18:16:11.691951+00:00",
+ "aktualisiert": "2026-12-07T18:31:40.912888+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.723 $",
-   "delta": 2.9712664889130087
+   "wert": "48.173 $",
+   "delta": 4.768107363680624
   },
   {
    "name": "Ethereum",
-   "wert": "1.462 $",
-   "delta": 1.2893933468816687
+   "wert": "1.473 $",
+   "delta": 2.423366953456622
   },
   {
    "name": "Gold",
-   "wert": "3.776 $",
-   "delta": -0.1929545300110691
+   "wert": "3.784 $",
+   "delta": 0.013214684678009014
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.218",
-   "delta": -1.089887120920685
+   "wert": "7.222",
+   "delta": -1.0356187625879087
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.426",
-   "delta": -1.7444387833649433
+   "wert": "26.439",
+   "delta": -1.6952184534408388
   },
   {
    "name": "DAX",
@@ -70,33 +70,33 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "24,62",
-   "delta": 13.613289863036183
+   "wert": "23,99",
+   "delta": 10.706044834047024
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,01 %",
+   "wert": "5,02 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "47.723 $",
-   "delta": 2.9712664889130087
+   "wert": "48.173 $",
+   "delta": 4.768107363680624
   },
   {
    "name": "Ethereum",
-   "wert": "1.462 $",
-   "delta": 1.2893933468816687
+   "wert": "1.473 $",
+   "delta": 2.423366953456622
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": -1.9544732625700432
+   "delta": -1.433926036489893
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,18 $",
-   "delta": -1.1665682598658855
+   "wert": "82,30 $",
+   "delta": -1.0222507640175627
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,86 @@
  },
  "items": [
   {
+   "id": "29028e496ed8d70a",
+   "k": "welt",
+   "titel": "Zelensky says US ‘can stop’ Ukraine war if it puts ‘pressure’ on Putin",
+   "t": "Selenskyj sagt auf dem Krim-Plattform-Treffen in London, die USA könnten den Krieg stoppen, wenn sie Druck auf den Aggressor ausüben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/07/us-news/zelensky-says-us-can-stop-ukraine-war-if-it-puts-pressure-on-putin/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-07T18:22:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "b8fd6fc69250b4b2",
+   "k": "deutschland",
+   "titel": "ARD-Umfrage: Leichte Verschiebung nach rechts",
+   "t": "Laut ARD-Umfrage nehmen die Deutschen das Parteienspektrum zunehmend polarisiert wahr. Sich selbst ordnen sie im Schnitt in der Mitte ein.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-07T18:20:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "e70c05744b7d0db7",
+   "k": "deutschland",
+   "titel": "„Es kann gefährlich glatt werden“",
+   "t": "Eine Kaltfront bringt Niederschlag, in Teilen Deutschlands drohen gefrierender Regen, Schneeregen und Straßenglätte. Am Mittwoch schneit es im Süden erneut.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/videos/wetter/video6b16f739afc00a40414b93d6/wetter-extreme-drohen-es-kann-gefaehrlich-glatt-werden.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-07T18:20:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "b3eb190d92aba14c",
+   "k": "finanzen",
+   "titel": "Geldpolitik: EZB-Präsidentschaftskandidat De Cos will entschlossen gegen Inflation vorgehen",
+   "t": "Pablo Hernández de Cos soll im Februar Christine Lagarde als EZB-Präsident ablösen. Im EU-Parlament kündigte er an, gegen die Inflation notfalls entschlossen vorzugehen.",
+   "e": "Ein Wechsel an der EZB-Spitze im Februar kann den Kurs der Geldpolitik im Euroraum beeinflussen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-ezb-praesidentschaftskandidat-de-cos-will-entschlossen-gegen-inflation-vorgehen/100275799.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T18:19:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "b2ffad0d7c762abc",
+   "k": "finanzen",
+   "titel": "Goldpreis gibt 3.800 USD ab, während Fed-Entscheidung und US-VPI bevorstehen - TradingView",
+   "t": "Der Goldpreis fällt unter 3.800 US-Dollar, vor der Fed-Entscheidung und den US-Verbraucherpreisdaten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PUzFXVk1YaFp1MExxQ1RQamhUaERKQ0I3cThRdXJXa3htOWRPTHJTaktobTRBMVBBTk5ObnE5VnoxRU5VS3Z2WlVCZWpKUHR1azlHQjdsanh2Ujh1MTlYZTU0OUV3am9u?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-07T18:16:43+00:00",
+   "tag": null
+  },
+  {
    "id": "632f33139c228538",
    "k": "usa",
    "titel": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
@@ -166,6 +246,22 @@
    "link": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
    "quelle": "CNBC",
    "zeit": "2026-12-07T18:09:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "322d6a8b38886acf",
+   "k": "trading",
+   "titel": "Espey Mfg. & Electronics Corp. Reports Voting Results and Board Changes - Nasdaq",
+   "t": "Espey Mfg. & Electronics Corp. hat die Ergebnisse der Abstimmung und Veränderungen im Verwaltungsrat veröffentlicht.",
+   "e": "",
+   "tk": "ESP",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdDhKSUttTS1OX0NqdnZITHo2TWtUQ3FQeUJ5dXNhOF96eTJaT3pRNE90ekhDMm9lZ2lpUW9Pdk96WXg4b0dxQU9IdllKc25MSjg0WXlRQU94bWhHRHdtcFB1Q2dDSVJtVXExZEJSeWFxM3JYMDhRQWVDTW1vQjlCS1ZWaEJwdW5SVDNYaU1pLWt2VmJVWmttX2UwNDd3NGl4?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T18:09:00+00:00",
    "tag": null
   },
   {
@@ -214,6 +310,38 @@
    "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
    "quelle": "CNBC",
    "zeit": "2026-12-07T18:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "ffcb43580aba1250",
+   "k": "trading",
+   "titel": "Power Solutions International, Inc. Announces Resignation of Board Member Fuzhang Yu - Nasdaq",
+   "t": "Power Solutions International gibt den Rücktritt des Verwaltungsratsmitglieds Fuzhang Yu bekannt.",
+   "e": "",
+   "tk": "PSIX",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWc2N2ZHeE9XUjF1bWpuMnlEeVpLOTR1MThLYlJ5NmRFWmVxU0RfNzk3N1ZLb0kxWTVXVjhGYklJaXVIUWJHTkkyVnJaR3pWeVRZOWRKVmQ1ejBtNlR1Rlh1a2c0X2Npc0U1UlhBSHVVR3NKZUV0WGF5SzVFVFdBT1hPYVg4Y2RCcXZyQzUwTU5OSnRrQ3I4a1lsRDR6NmJlczRRYVZYRWRIUld3WkhxOA?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-07T17:58:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "7b1020c26163912d",
+   "k": "welt",
+   "titel": "Produktivitätslücke: Europas Städte sind zu klein",
+   "t": "Europäer erzielen pro Arbeitsstunde weniger Produktivität als Amerikaner. Eine Analyse führt einen Teil der Lücke auf die geringere Größe europäischer Städte zurück.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/warum-europas-kleine-staedte-den-usa-beim-wohlstand-hinterherhinken-201721262.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-07T17:55:42+00:00",
    "tag": null
   },
   {
@@ -6424,135 +6552,6 @@
    "quelle": "joinmares.com",
    "zeit": "2026-12-07T08:40:30+00:00",
    "tag": null
-  },
-  {
-   "id": "cf1bd7c99e6bc7c7",
-   "k": "finanzen",
-   "titel": "Geschäftsklima-Umfrage: Deutsche Firmen wollen mehr in China investieren",
-   "t": "Deutsche Unternehmen wollen laut Geschäftsklima-Umfrage mehr in China investieren. Über die Hälfte plant höhere Ausgaben im Land.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/geschaeftsklima-umfrage-deutsche-firmen-wollen-mehr-in-china-investieren/100275595.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T08:35:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "a271a53f7ad42e96",
-   "k": "usa",
-   "titel": "US-Haushaltsfrist: Demokraten wollen Iran-Kriegsgelder begrenzen, Weißes Haus fordert 5 Milliarden Dollar für Golden Dome – droht am 12. Dezember der Shutdown? - AktienCheck.de",
-   "t": "Die Demokraten wollen Kriegsgelder für den Iran begrenzen, das Weiße Haus fordert 5 Milliarden Dollar für den Golden Dome. Vor dem Fristende am 12. Dezember steht die Gefahr eines Shutdowns im Raum.",
-   "e": "Ohne Einigung bis zum 12. Dezember droht den US-Bundesbehörden ein Shutdown, was Haushaltsstreit und Marktstimmung belasten kann.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlJsdDZoX2VHbjlhcTRJbGltSFJhdEJqMDJ4UUtpMjRBZk96WW9helJsdm5kc2N5Ql9lNXZUMGhMbHg5a3lpU18yVUQ1THd2dm1Ic3lndWtuSlh5NHZxa2pIY19DbENIdlF5S1ptaldYaTRKREdJMHZCdEdTMFhacjRYWnlIVU5aOHhZdTlWbmtfZTFVUXNhMGxHc21kcGRNT3lmUWN3R3NTaWs?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T08:34:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "f9e7941ee27a0320",
-   "k": "trading",
-   "titel": "Upbit sorgt mit neuen Listungen für schnelle Kursgewinne bei zwei Altcoins - BeInCrypto",
-   "t": "Neue Listungen bei der Börse Upbit führten bei zwei Altcoins zu schnellen Kursgewinnen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hVG9UdllBUVo1Y2s1YXlzMTFJOE5sTEhUYVpfQkp0bjRqWnM2NEpuRm1tWG45RWR1UTZXMEhtWXF0N0pqNXE4b2ZUb1pVYlpwbDdieU5aNTJBenplYU9DMUJzQUVJZ1FRa3hxZVlUak5PNU5UcVVtOQ?oc=5",
-   "quelle": "BeInCrypto",
-   "zeit": "2026-12-07T08:33:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "eaeb81b2516896b4",
-   "k": "deutschland",
-   "titel": "„Es muss zugelassen werden, mit ‚Nein‘ und gegen Siegmund zu stimmen“",
-   "t": "Das Landesverfassungsgericht Sachsen-Anhalt verlangt für einen möglichen dritten Wahlgang bei der Ministerpräsidentenwahl eine Nein-Option.",
-   "e": "Die Vorgabe betrifft direkt den weiteren Ablauf der Wahl in Sachsen-Anhalt und den Umgang mit Siegmund.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/video6b166c175dd56e60f2c90734/sachsen-anhalt-es-muss-zugelassen-werden-mit-nein-und-gegen-siegmund-zu-stimmen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T08:32:32+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "93502a45de1368d8",
-   "k": "welt",
-   "titel": "„Es ist mir gelungen“: Eisenkot meldet Koalition – Likud warnt vor „Staatsfeinden“ an der Macht - Frankfurter Rundschau",
-   "t": "Eisenkot meldet eine Koalition in Israel. Der Likud warnt dabei vor „Staatsfeinden“ an der Macht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekFPc203bHlsNXdGdVM3WWNOS1BuQWdvSjI4bjJuaGdiWFVJVF80T2x3ZHo1eFBPTXdlVEZNTE5Ic1h4ME5NY0VCcUpJWGtwU0w0N19QdEV3cWJZSWhkQ3RKbGpaMnRfR0pZM0FEbHZZcmU1d2xHVjJEaG1yaXFVdjNUVlowX1hFZjdwQXV0NDBacjg2Z1RXVHNLU2pJMWt0bjExdFhSc1o?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "zeit": "2026-12-07T08:30:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "997666ce9ffefb6f",
-   "k": "finanzen",
-   "titel": "Dax aktuell: Dax startet im Minus – und entfernt sich von 26.000-Punkte-Marke",
-   "t": "Der Dax startet im Minus und entfernt sich von der Marke von 26.000 Punkten. Der Dezember ist bisher für Anleger am deutschen Aktienmarkt erfolgreich.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-startet-im-minus-und-entfernt-sich-von-26.000-punkte-marke/100275554.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T08:29:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "3e79134a4a39cea4",
-   "k": "trading",
-   "titel": "Rheinmetall Aktie News: Rheinmetall am Montagvormittag mit Kursabschlägen - Finanzen.ch",
-   "t": "Die Rheinmetall-Aktie verliert am Montagvormittag an Wert.",
-   "e": "",
-   "tk": "RHM",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMW4yYjloS3N5SXplM2V3Z1kwT1lWOXFBcHlHY3pnbVl0aml3Nmo5bl9iTVBTaU5mbXBnekcyM2JzbE1lZWI0UklLYmFhQmVoNWFjWjJxbFdJMTNDUU91Wl9VS3R1dG96R1M5SV9iZlBpSmt3c3IwdloxLWlBbTh2WFltX1B1OXFjTm1uQ0E2emJRb3dTM3FmNDZSVQ?oc=5",
-   "quelle": "Finanzen.ch",
-   "zeit": "2026-12-07T08:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "bed0b0e438b9b3a8",
-   "k": "trading",
-   "titel": "SAP SE Aktie News: SAP SE am Montagvormittag mit Verlusten - Finanzen.ch",
-   "t": "Die SAP-Aktie notiert am Montagvormittag mit Verlusten.",
-   "e": "",
-   "tk": "SAP",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPemlNWi1kZDktWlR3b2Z2ak1NUmZjcUNtOXBGX0YxTjAyRDJCN3lzNzRtUjhzTjl5d1lVTUNwYXhpWVZWRTdvb2xLTjlOMk9GWXEzclVQN1NPR3FfTm1iRUxNYkJ2bUFWN3R1ZVFBRkk4UzZxQ1BLYWFxbDQxZXdnZzlndXZLMlNVZ0lUeThQN0Y?oc=5",
-   "quelle": "Finanzen.ch",
-   "zeit": "2026-12-07T08:29:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6590,7 +6589,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 31
+    "n": 32
    },
    {
     "name": "FAZ Finanzen",
@@ -6620,7 +6619,7 @@
    {
     "name": "CNBC Finance",
     "ok": true,
-    "n": 1
+    "n": 2
    },
    {
     "name": "MarketWatch",
@@ -6661,7 +6660,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "The Block",
@@ -6702,13 +6701,15 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 8
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6738,7 +6739,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 32
+    "n": 31
    },
    {
     "name": "Google News Fed",
