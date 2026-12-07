@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T05:01:26.278909+00:00",
+ "aktualisiert": "2026-12-07T05:16:06.562335+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.495 $",
-   "delta": 7.915001011265418
+   "wert": "47.602 $",
+   "delta": 8.58518701530097
   },
   {
    "name": "Ethereum",
-   "wert": "1.480 $",
-   "delta": 6.385754068006546
+   "wert": "1.489 $",
+   "delta": 7.622036703674801
   },
   {
    "name": "Gold",
-   "wert": "3.792 $",
-   "delta": 0.5701582702549945
+   "wert": "3.795 $",
+   "delta": 0.3066093363508937
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.495 $",
-   "delta": 7.915001011265418
+   "wert": "47.602 $",
+   "delta": 8.58518701530097
   },
   {
    "name": "Ethereum",
-   "wert": "1.480 $",
-   "delta": 6.385754068006546
+   "wert": "1.489 $",
+   "delta": 7.622036703674801
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 5.242078671783235
+   "delta": 5.658093953474296
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,44 $",
-   "delta": 0.09483094958466776
+   "wert": "84,37 $",
+   "delta": 1.4672260393662206
   },
   {
    "name": "EUR/USD",
@@ -145,6 +150,70 @@
    "link": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas",
    "quelle": "Fox News Politik",
    "zeit": "2026-12-07T10:00:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "8f640e2bc9a23331",
+   "k": "usa",
+   "titel": "Van Hollen says he’s ‘not surprised’ Schumer is retiring, days after failed bid to oust him",
+   "t": "Der Senator Chris Van Hollen zeigt sich nicht überrascht vom Rückzug Chuck Schumers, Tage nach einem gescheiterten Versuch, Schumer abzulösen.",
+   "e": "Die Personalentscheidung betrifft die Führung der Demokraten im US-Senat und kann die Oppositionsstrategie in Washington beeinflussen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/07/us-news/chris-van-hollen-says-hes-not-surprised-chuck-schumer-is-retiring-days-after-failed-bid-to-oust-him/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-07T05:05:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "3df57d6c466016bb",
+   "k": "finanzen",
+   "titel": "Börsentermine der Woche: Fed am Mittwoch, US-Inflation am Donnerstag, dazu Thyssenkrupp, TUI, Munich Re und Broadcom – der Donnerstag wird der vollste Tag - AktienCheck.de",
+   "t": "Die Woche bringt die Fed-Entscheidung am Mittwoch und die US-Inflationsdaten am Donnerstag. Zudem stehen Thyssenkrupp, TUI, Munich Re und Broadcom auf dem Terminplan.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ1NCb3RyTHpONm1lRHpUbF9rLWtJdEVINkdENFotQy1pLWVXZXRBN1FHQkJEdlBQcTVDTmNfeG9jLUw4SE9hb0hWOHVHQ0E2MExwamtRS0xhc3FRblVDYzhRakF0SWMyVmhfb1B5Y3M0RzB6Z2NQdkgtQTNiVFZqV256cGNwQXp2YzFiSVI1ZU5RY0VUYWhDYnhkdFpPa1hwQVNPX014UDk?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-07T05:00:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "2ff8066acd46076a",
+   "k": "deutschland",
+   "titel": "Russischer Angriffskrieg - BND bereitet sich auf Ukraine-Einsatz vor",
+   "t": "Ein neues Gesetz soll dem Bundesnachrichtendienst ab Januar operative Einsätze erlauben. Nach WDR-Recherchen laufen im Dienst bereits konkrete Vorbereitungen für die Ukraine-Unterstützung.",
+   "e": "Die Ausweitung der BND-Befugnisse ist ein sicherheitspolitisch bedeutsamer Schritt im Zusammenhang mit dem Ukraine-Krieg.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-07T05:00:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "5a9c1c4e55106e41",
+   "k": "deutschland",
+   "titel": "F.A.Z. Frühdenker: Wie geht es in Sachsen-Anhalt weiter?",
+   "t": "Bei der Ministerpräsidentenwahl in Sachsen-Anhalt könnten morgen vier Namen auf dem Stimmzettel stehen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wie-geht-es-vor-der-ministerpraesidentenwahl-in-sachsen-anhalt-weiter-faz-fruehdenker-201750537.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-07T04:58:12+00:00",
    "tag": null
   },
   {
@@ -6472,71 +6541,6 @@
    "quelle": "FOREX.com",
    "zeit": "2026-12-06T09:15:17+00:00",
    "tag": null
-  },
-  {
-   "id": "012766069c4b1ac4",
-   "k": "welt",
-   "titel": "Kanadische Goldmine: Tödliche Geiselnahme in Pakistan",
-   "t": "Separatisten in der pakistanischen Provinz Belutschistan haben ein kanadisches Bergbauprojekt angegriffen. Dabei wurden acht Mitarbeiter getötet.",
-   "e": "Der Angriff zielt laut Bericht darauf, Investoren abzuschrecken, und betrifft damit auch die Sicherheitslage für ausländische Rohstoffprojekte in der Region.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ausland/angriff-auf-goldmine-in-belutschistan-acht-mitarbeiter-getoetet-accg-201748586.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-06T09:13:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "b5f9e9ea91ebdb38",
-   "k": "finanzen",
-   "titel": "FED hat Zinsen weiter gesenkt - AktienCheck.de",
-   "t": "Die US-Notenbank Fed hat den Leitzins erneut gesenkt.",
-   "e": "Zinssenkungen der Fed wirken auf Dollar, Anleihen und Risikoanlagen weltweit.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTDVyZlBqWi1Yc0Npb0Y0QzY2T3Ffb3VoQmNQQl90ZEtlT0NZa2J3V3F6d29NMjNXS1ZDV2VCOEpWaGcxLXowNmloTkQwdEVkX096cm5UeGdzY28ySnhaTGo4dEwwcFZtZk4wb2cxTFRCVlpKenAyZjRhVnpIdUhDUV9B?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-06T09:13:26+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "7002748eb05cc552",
-   "k": "trading",
-   "titel": "Frieden auf Zeit: Mercedes-Werke gesichert - was das für Beschäftigte bedeutet",
-   "t": "Mercedes und die Arbeitnehmer haben sich im Streit um die Arbeitskosten geeinigt. Der Kompromiss sichert die Werke vorerst ab.",
-   "e": "Die Einigung beseitigt ein Kostenrisiko für den Autobauer und könnte, wie der Bericht andeutet, Signalwirkung für die übrige Autoindustrie haben.",
-   "tk": "MBG",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/frieden-auf-zeit-mercedes-werke-gesichert-was-das-fuer-beschaeftigte-bedeutet/100275421.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-06T09:11:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "f8ba5b653be1ec11",
-   "k": "trading",
-   "titel": "Cisco Systems-Aktie: Quartalszahlen bieten wenig Spektakel! - Aktienanalyse - AktienCheck.de",
-   "t": "Cisco hat Quartalszahlen vorgelegt, die laut Bericht wenig Überraschendes enthalten.",
-   "e": "",
-   "tk": "CSCO",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3ZsS0gzUEd2UGtucUZkckVRNjJKNExTdGwwY1VTMWN1cmJqZ3g4dVRTdnAzaXBicnVFWjFRYTg5X2xPYU1xcEV6cnNhTUgtODBkWjgyNmUxRWVpX29NcG12MUQ5RTZpSFBSdG4wSVE5NjdEOWxUNGtDUDU3Vk0tdkwwUjZ2VDJZVDNUYXYzTm43Yk8wSnZfTGI0Y1VkdjB0d0NwZmxIRXFaM1dNamt3MlY1aWM0UnI1c3ZN?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-06T09:09:35+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6574,7 +6578,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 32
+    "n": 33
    },
    {
     "name": "FAZ Finanzen",
@@ -6629,7 +6633,7 @@
    {
     "name": "New York Post Politik",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "CoinDesk",
@@ -6702,7 +6706,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 38
+    "n": 39
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6722,7 +6726,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Google News Fed",
@@ -6730,9 +6734,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
