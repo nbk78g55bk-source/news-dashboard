@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-08T10:01:29.639495+00:00",
+ "aktualisiert": "2026-12-08T10:16:34.297987+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,58 €",
-   "delta": 0.6497064579256362
+   "wert": "128,47 €",
+   "delta": 0.5596868884540251
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,46 €",
-   "delta": 1.3311413432582242
+   "wert": "44,38 €",
+   "delta": 1.1579101316762763
   },
   {
    "name": "Deka S&P 500",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.535 $",
-   "delta": -1.1548877799647874
+   "wert": "47.473 $",
+   "delta": -1.0059864029794303
   },
   {
    "name": "Ethereum",
-   "wert": "1.444 $",
-   "delta": -3.92960074474689
+   "wert": "1.442 $",
+   "delta": -3.7547950000307773
   },
   {
    "name": "Gold",
    "wert": "3.807 $",
-   "delta": 0.5891976031542123
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,50 %",
-   "delta": null
+   "delta": 0.5865554556507835
   },
   {
    "name": "Fed Funds",
@@ -65,13 +60,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.893",
-   "delta": 0.36214319759635405
+   "wert": "25.868",
+   "delta": 0.26721835995200394
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,01",
-   "delta": -5.374033605252137
+   "wert": "22,24",
+   "delta": -4.385211602944472
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.535 $",
-   "delta": -1.1548877799647874
+   "wert": "47.473 $",
+   "delta": -1.0059864029794303
   },
   {
    "name": "Ethereum",
-   "wert": "1.444 $",
-   "delta": -3.92960074474689
+   "wert": "1.442 $",
+   "delta": -3.7547950000307773
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -4.296103858541852
+   "delta": -4.4680732047182685
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,84 $",
-   "delta": 0.3064146014592595
+   "wert": "81,92 $",
+   "delta": 0.40446583762883126
   },
   {
    "name": "EUR/USD",
@@ -153,6 +148,86 @@
    "tag": null
   },
   {
+   "id": "d623a0a3cf592303",
+   "k": "deutschland",
+   "titel": "Ilse Neumann: Älteste Frau Deutschlands gestorben",
+   "t": "Die älteste Deutsche, Ilse Neumann aus Taucha, ist im Alter von 112 Jahren gestorben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/gesellschaft/menschen/ilse-neumann-gestorben-deutschlands-aelteste-frau-wurde-112-jahre-alt-accg-201754760.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-08T10:11:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "9ebc0830a3409503",
+   "k": "usa",
+   "titel": "Polymarket: Wetten auf Maduros Absetzung: US-Soldat wegen mutmaßlichen Insiderhandels vor Gericht",
+   "t": "Ein US-Soldat aus einer Spezialeinheit muss sich vor Gericht wegen mutmaßlichen Insiderhandels verantworten. Er soll auf der Prognoseplattform Polymarket auf die Absetzung von Nicolás Maduro gewettet haben, kurz nachdem das US-Militär Maduro festgenommen hatte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/video/politik/polymarket-wetten-auf-maduros-absetzung-us-soldat-wegen-mutmasslichen-insiderhandels-vor-gericht/100275972.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T10:08:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "c9f3e970b43e1e37",
+   "k": "trading",
+   "titel": "Geklaute Daten: Nestlé untersucht möglichen Hackerangriff",
+   "t": "Nestlé untersucht einen möglichen Hackerangriff, bei dem laut Bericht interne Daten gestohlen worden sein sollen. Die Täter fordern demnach 80 Millionen Dollar, Nestlé äußert sich nicht dazu.",
+   "e": "Erpressung mit gestohlenen Unternehmensdaten kann bei Bekanntwerden Druck auf den Kurs ausüben, bisher ist die Tragweite aber offen.",
+   "tk": "NESN",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/hackerangriff-nestle-untersucht-moegliche-cyberattacke/100275968.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T10:08:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "77e889e00695b735",
+   "k": "trading",
+   "titel": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "t": "Bram Cohen schlägt ein Design für post-quantensichere Bitcoin-Signaturen vor, das laut seiner Schätzung die Signaturgröße von 5.777 auf 3.429 Bytes senken würde, ohne Signier- oder Prüfaufwand zu erhöhen.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-08T10:03:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "56052e429173bd40",
+   "k": "finanzen",
+   "titel": "Auskunftei Creditreform: Jahr der Pleiten: Mehr als 26.000 Firmen insolvent",
+   "t": "Laut Creditreform sind in diesem Jahr mehr als 26.000 Unternehmen insolvent geworden, so viele wie zuletzt 2012. Besonders betroffen sind Kleinstbetriebe, junge Firmen verzeichnen ebenfalls mehr Pleiten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/auskunftei-creditreform-jahr-der-pleiten-mehr-als-26000-firmen-insolvent/100275978.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T10:00:07+00:00",
+   "tag": null
+  },
+  {
    "id": "e343537abd2a05fa",
    "k": "finanzen",
    "titel": "Deutschlands Insolvenzwelle erreicht neues Ausmaß – Ende nicht in Sicht",
@@ -166,6 +241,38 @@
    "link": "https://www.welt.de/wirtschaft/plus6b12a096d08af517bfabd64a/deutschlands-insolvenzwelle-erreicht-ein-neues-ausmass-und-ein-ende-ist-nicht-in-sicht.html",
    "quelle": "Welt",
    "zeit": "2026-12-08T10:00:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "566ab3009ff62548",
+   "k": "finanzen",
+   "titel": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "t": "Fed-Chef Kevin Warsh will die Debatten im Offenmarktgremium offener gestalten und die Kommunikation der Notenbank umbauen. Dabei stößt er laut CNBC auf erheblichen Widerstand.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "quelle": "CNBC Markets",
+   "zeit": "2026-12-08T10:00:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "3589e887e9dcbb29",
+   "k": "trading",
+   "titel": "Elon Musks Fusion geplatzt: Warum jubeln SpaceX-Anleger und Tesla verliert? - BTC-ECHO",
+   "t": "Nach Berichten über eine geplatzte Fusion im Musk-Konzern legen SpaceX-Anleger zu, während die Tesla-Aktie verliert.",
+   "e": "Gescheiterte Großtransaktionen im Musk-Umfeld können Kurse von Tesla und privaten Anlegern in SpaceX-Anteilen gleichzeitig bewegen.",
+   "tk": "TSLA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOWVLNl9FRzhYQjk5clhxRzBmVV9tSWZKQm0tampLdHQtQ0VwOUNtMVdZVUl4OE5EQk9yck1NRGNFMEd2N1hhUDB0eFNMWlFrdDZmLXRTV0VsQXZCb0ZTcHg2OTlWVzY3Y1djeUZ2QmFWV3pKUFU1UmRWeEp4UE4xbkE3azBhdG9uc0R1Y00ybGdJS1BRUTVOalQ2MzRTcTR3N1BxVGZGQzdLTnlyZENJTnFTUXd3alVIUXlRLQ?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-08T10:00:00+00:00",
    "tag": null
   },
   {
@@ -1144,6 +1251,22 @@
    "link": "https://www.welt.de/politik/ausland/article6b17aaaf7dc4abf2161dedc1/ukraine-krieg-flugdaten-verraten-us-regierungsflugzeug-erneut-in-moskau-gelandet.html",
    "quelle": "Welt",
    "zeit": "2026-12-08T08:22:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "ea638ba017d77810",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Nach Streit um Regelung: Aachener Kioske dürfen sonntags wieder öffnen - tagesschau.de",
+   "t": "Nach einem Streit um die Regelung dürfen Kioske in Aachen wieder sonntags öffnen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdEVqbVhkeTBnSEM1OTVmZkFRXzlXQlJ2WVdQY3BJczBLS25LMFM4MlIycEhDdVVVOGRYMVpWN3hWLXl3eEZvZElLbUNYYjIzMVQyR2RxT0p6UF9VSzVkTldHQWdxdVotc3hEcmE5ODNWM3Eta0huZ25LUks4a0FneGJrZ1ZVVjR4dFdXRzBEU1J6NVBfR3M3aXFqaC1lX3psenpXMXk0Q3pMbVZoSjJIZm9oSDdnbG9sUVk0RHNQLTlXdkp0ZHROS0dBclVkaEpnWUtqb3ZEUDlwOHdIN1E?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-08T08:22:00+00:00",
    "tag": null
   },
   {
@@ -2681,7 +2804,10 @@
    "link": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
    "quelle": "The Block",
    "zeit": "2026-12-08T05:13:03+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "Decrypt"
+   ]
   },
   {
    "id": "aa9f5062ab444ed1",
@@ -6422,134 +6548,6 @@
    "quelle": "tagesschau.de",
    "zeit": "2026-12-07T19:42:39+00:00",
    "tag": null
-  },
-  {
-   "id": "961658044cafebf6",
-   "k": "trading",
-   "titel": "Deutsche Telekom-Aktie: Deutsche Telekom-Chart signalisiert GD 50 nach unten gekreuzt - Finanzen.net",
-   "t": "Laut einer Chartanalyse hat die Telekom-Aktie den 50-Tage-Durchschnitt nach unten gekreuzt. Es handelt sich um eine technische Signalmeldung ohne neue Unternehmensnachricht.",
-   "e": "",
-   "tk": "DTE",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFFqY2RMVEM5WjFJckZsREVWZjhGdVJ2WGhmYjlCVHdCbDljQ3NXYnMyXzQ1R2piaHJTdHNfSDk5dkpkY2stdnJ6b2R3ajRMZElOREtaRTJ6aVhBRXdvelRjeWM1VHEtUGFOeHNFOWJRbldRa2ZyeWo5cDItNHp1Tkp2ZmlEZGMyZ1NPdnhmSFA5VllRdzh5ZUEzbjU?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T19:39:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "81fcd7ba6d24b4f7",
-   "k": "usa",
-   "titel": "Kirsten Gillibrand weighs bid to to succeed fellow New Yorker Schumer as Senate Democrat leader",
-   "t": "Senatorin Kirsten Gillibrand erwägt laut Berichten eine Kandidatur für den Vorsitz der Senats-Demokraten, nachdem Chuck Schumer den Posten aufgibt. Gillibrand gilt als offen für eine Bewerbung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/07/us-news/kirsten-gillibrand-weighs-bid-to-to-succeed-chuck-schumer-as-senate-democrat-leader/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-07T19:36:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "16895ab359105131",
-   "k": "welt",
-   "titel": "Trump’s 51st state talk scoffed at by Canadian conservative leader pitching more oil for US",
-   "t": "Der kanadische Konservative Pierre Poilievre weist Trumps Gerede von einem 51. US-Bundesstaat zurück und schlägt vor, die Ölexporte in die USA um zwei Millionen Barrel pro Tag zu steigern, zollfrei.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/trumps-51st-state-talk-scoffed-canadian-conservative-leader-pitching-more-oil-us",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-07T19:35:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "b3dbe21d984ff356",
-   "k": "welt",
-   "titel": "Eklat in der Schweiz: Ein Schubser zu viel",
-   "t": "Ein von der SVP aufgestellter Kandidat in der Schweiz zieht sich zurück, nachdem Bilder einer privaten Rangelei bekannt wurden. Die Partei dürfte so eine größere Blamage vermeiden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ausland/schweiz-svp-muss-regierungskandidat-nach-pruegelaffaere-austauschen-201740165.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-07T19:35:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "8d2f759798896a10",
-   "k": "trading",
-   "titel": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-   "t": "Nestlé untersucht einen Einbruch in seine Systeme. Die Hacker fordern 80 Millionen Dollar in Bitcoin oder Monero, andernfalls drohen sie mit der Veröffentlichung interner Daten. Die Gruppe soll dieselbe sein wie beim Holcim-Hack im Vormonat.",
-   "e": "Erpressungsversuche gegen Konzerne dieser Größe können Reputations- und Kostenrisiken haben, Kursauswirkungen sind in der Meldung aber nicht belegt.",
-   "tk": "NESN",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-   "quelle": "Decrypt",
-   "zeit": "2026-12-07T19:33:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "8c84fbdda6e1e07a",
-   "k": "usa",
-   "titel": "Chris Murphy says he’ll be a better senator after his stroke as he shares on-camera health update",
-   "t": "Der Senator aus Connecticut zeigt sich erstmals seit seinem Schlaganfall im Oktober öffentlich und will nach der Reha-Entlassung zurückkehren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/07/us-news/chris-murphy-says-hell-be-a-better-senator-after-his-stroke-as-he-shares-on-camera-health-update/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-07T19:33:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "eeb762833c3b1079",
-   "k": "trading",
-   "titel": "XRP Kurs: Der XRP Ledger zieht das Kreditprotokoll vor dem Start zurück, XRP-ETFs sind die einzigen Krypto-Fonds im Plus – trägt das bei 0,79 Dollar? - AktienCheck.de",
-   "t": "Der XRP Ledger hat ein Kreditprotokoll vor dem Start zurückgezogen. XRP-ETFs gehören laut Meldung zu den einzigen Krypto-Fonds im Plus.",
-   "e": "Ein Rückzug vor dem Start betrifft die Nutzung des Netzwerks, während ETF-Zuflüsse ein eigenständiger Treiber für den Kurs sind.",
-   "tk": "XRP",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb01rd3IwMTNoVFFxVTBXcDViSzd2U3h6TGpYbllrSjFVcFZPWnBsSTRRWWxUX0lpNldNNUxubjUwRVRRWVkzNE45cUhlT2pXQ1hBaE9EaXo3aHljVHVvMGJLeElMcG1UOVVJeDBqN0RiM3VGVGFxUGtYZmR6WXpQb0lsUHVLNWVPMG5uOU5lSmdmQVlReEVXWmdqRTFRMnE3UUczT0V4dGJjcmgwUWhv?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T19:33:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "1f59e9cc666a3f02",
-   "k": "trading",
-   "titel": "Bitcoin Kurs: Funding dreht ins Negative, Optionshändler kaufen Calls bei 50.000 Dollar – wetten die Profis gegen die Angst? - AktienCheck.de",
-   "t": "Die Funding-Rate bei Bitcoin ist ins Negative gedreht, und Optionshändler kaufen Calls mit Strike bei 50.000 Dollar. Die Meldung deutet auf Absicherungs- oder Gegenwetten am Markt hin.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSG1RT3ljVkhLYzdWZjZfQTkzcUZERjFwNTVISkNKS0pnMUJFXzdPM0Z5NHhwU3hHWUtZSXlXY04zLXV4QlBEeExaZHlnV1FSYmZ0QjV0NEs0dEVNaUtNbkswTWlJYXRzTTV6V0tBT1R3VXIyRGtBTGNXZnk4N1lzMGNCcVlod2c4X2JMWk80WEtfcmhfWUZ3R2l6cFluT3dxUi00WGZkTkVSM2dRNXc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T19:33:05+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6582,7 +6580,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "FAZ",
@@ -6612,7 +6610,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "CNBC Finance",
@@ -6653,12 +6651,12 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 29
+    "n": 30
    },
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "The Block",
@@ -6674,7 +6672,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 2
+    "n": 3
    },
    {
     "name": "CNBC Investing",
@@ -6743,7 +6741,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
