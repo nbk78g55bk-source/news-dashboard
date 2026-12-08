@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-08T11:46:21.446895+00:00",
+ "aktualisiert": "2026-12-08T12:01:27.308124+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,42 €",
-   "delta": 0.5244618395303213
+   "wert": "128,55 €",
+   "delta": 0.6262230919765299
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,40 €",
-   "delta": 1.2034972926188825
+   "wert": "44,44 €",
+   "delta": 1.301509688645508
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.888 $",
-   "delta": 0.19837078648249468
+   "wert": "47.820 $",
+   "delta": 0.5143242936736487
   },
   {
    "name": "Ethereum",
-   "wert": "1.461 $",
-   "delta": -1.520067175145617
+   "wert": "1.458 $",
+   "delta": -1.4244069780346844
   },
   {
    "name": "Gold",
-   "wert": "3.806 $",
-   "delta": 0.5601339806164729
+   "wert": "3.808 $",
+   "delta": 0.618261225691974
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.797",
-   "delta": -0.010075347074389729
+   "wert": "25.834",
+   "delta": 0.13341658798455835
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,30",
-   "delta": -4.1272580371250704
+   "wert": "22,20",
+   "delta": -4.557180646824066
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.888 $",
-   "delta": 0.19837078648249468
+   "wert": "47.820 $",
+   "delta": 0.5143242936736487
   },
   {
    "name": "Ethereum",
-   "wert": "1.461 $",
-   "delta": -1.520067175145617
+   "wert": "1.458 $",
+   "delta": -1.4244069780346844
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -3.203443299183015
+   "delta": -3.0794068953077987
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,48 $",
-   "delta": 1.090824490815745
+   "wert": "82,49 $",
+   "delta": 1.1030808953369275
   },
   {
    "name": "EUR/USD",
@@ -148,6 +153,70 @@
    "tag": null
   },
   {
+   "id": "15223ebdf8157514",
+   "k": "welt",
+   "titel": "China’s Industrial Spending Is Stoking a Costly ‘Arms Race’ for Everyone",
+   "t": "Eine Analyse beschreibt, dass Chinas industrielle Investitionen einen kostspieligen Rüstungswettlauf anheizen. Taiwan setzt zudem auf einen Schwarm hochtechnischer Waffen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-08T11:55:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "9c4f54f03e7e9de9",
+   "k": "deutschland",
+   "titel": "Hamburg startet Initiative für AfD-Verbotsverfahren",
+   "t": "Der Hamburger Senat will Bund und Länder an einen Tisch bringen, um die Prüfung eines AfD-Verbotsverfahrens voranzutreiben.",
+   "e": "Die Initiative folgt auf die Wahl eines AfD-Ministerpräsidenten in Sachsen-Anhalt und setzt die Debatte über ein Parteiverbot fort.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/regionales/hamburg/article6b17eb4a30bdf775a197e349/bund-laender-arbeitsgruppe-soll-kommen-hamburg-startet-initiative-fuer-afd-verbotsverfahren.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-08T11:48:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "da3b2f87a5c44361",
+   "k": "trading",
+   "titel": "Rentokil Initial plc Announces Transaction in Own Shares dated 08 December 2026 - Nasdaq",
+   "t": "Rentokil Initial meldet eine Transaktion mit eigenen Aktien vom 8. Dezember 2026.",
+   "e": "",
+   "tk": "RTO",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTDVhWEJaTUE1UDEtcGlyeG1QbHlFN1pHdVVaS1gzNy1BbGNGa3A0NnJOSDhpX0lKdWpvclVFRWZDNDNGbUlUN2tQV19OVHFQeE1GUkpMZVNOQ0pPQ0h0N3pyZTFSZHlyRWp2NkpTWWxXblBJV0otT0Y4ckRqeGVjTzRKTGJBT2FrcFQ2ci0tUGdFdVlIdlltTFdjQU5xSmxMcjJUaWx2Zmo5ckM3?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-08T11:48:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "98f6f3bfde74b8ad",
+   "k": "trading",
+   "titel": "Bitcoinkurs & Co. aktuell: So steht es am Dienstagmittag um die Kurse der Digitalwährungen - finanzen.ch",
+   "t": "Eine Übersicht der Digitalwährungskurse zum Dienstagmittag liegt vor, ohne konkrete Einzelangaben in der Meldung.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMzdPNHQ1eEFGZUVtbFlMblIyRXRYZDBqWGo3c2dnblo2M0gtNi1RWXFEZ2VlNkFDRzJmc0pISjVXSjlrLXd3QXc5SFA4MlBWQVBZWmlnaEtXYTBQVVFBZDFHX2lhcGhFV2I5Wk96MEl4V0NZeHBZZ0ZldmZycWp4dHd3eHIxVk5RWERZWXpMcEEwcEZDSk9xTnpkSjVSSTNSTHhoalhCOGE1U1N2TndVd1dpclQ4SUIwU1kzSFNkblJKZEx5Q3BSRF9udkQ5UXJwejlWNGoyQnFsNkU?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-08T11:43:06+00:00",
+   "tag": null
+  },
+  {
    "id": "cc1d32ca5824544b",
    "k": "finanzen",
    "titel": "Japanese Yen weakens as US Dollar regains ground, Fed policy in focus - tmgm.com",
@@ -177,6 +246,38 @@
    "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-sanktionen-eu-plant-verbot-von-kryptoboerse-kucoin/27982126.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-08T11:39:19+00:00",
+   "tag": null
+  },
+  {
+   "id": "3bd99f1df68a4295",
+   "k": "trading",
+   "titel": "Fresenius Medical Care AG exceeds € 1 billion in share buybacks in 2026 - Nasdaq",
+   "t": "Fresenius Medical Care hat im Jahr 2026 Aktienrückkäufe über 1 Milliarde Euro ausgeführt.",
+   "e": "",
+   "tk": "FME",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1I2c0tEM1NMNWZHMHd5RjZhQzc3eGJzQ2xWb3psaEhpWnkwNTFOZzRWZ19VWU9wSDhqazQtYVQ4S1VtNWdkVGYxTy1fRVpVX2IwYWNxT2Rnb2dSSFJCbTBvZzJpQnlaaUNCVFJveDhOcUFIQnhLcEVCVW1ZUXRvU2RMdWRmaVRLcVU0d0d3a1RsUDAtUjhBeVVYSEdaZm8?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-08T11:38:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "fae00fc63564d3db",
+   "k": "trading",
+   "titel": "T-Mobile US, Inc. 8-K: Srini Gopalan Updates Shareholders at the UBS Global Media and Communications Conference on Dec. 7 - Nasdaq",
+   "t": "T-Mobile US hat auf der UBS-Konferenz am 7. Dezember Aktionäre über seine Entwicklung informiert (8-K-Meldung).",
+   "e": "",
+   "tk": "TMUS",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNGZxRHMxWEg2NVIzaWRIdERvdjhQUFQ4OC1SYkZRRFBORDJTSDZTX3ZxU0hBNFhyVm5NV1hGMmZ3X2hyT01ESUpXR1A0c0R2MUtUSkpuQjE3LVQzQUZpemRVTDVKamRUUnFqZmVYQnA0cG5oZmlvNjI1c29aUGF3NXVXbDROR09MTWtjN0RvTDgyeTZ6T096cmVseVZTR3F6S180YVVORDU2b1kzNGFHeDJrT2pvN2RtTEFyNkpsaw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-08T11:38:00+00:00",
    "tag": null
   },
   {
@@ -224,6 +325,22 @@
    "r": "neutral",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdE9jMzBoR1VudzZTZDd5enNBY3VNdzg4ZmxVSkprT1RqZW9ncVFJZWVrc3h1YXowRmUzQ2hwRXdvdHhIVmI2b19MWW5FNDBiUW5JSEtIQmpNTUJuSFJPdnU1b2k2NzdVb2Iyamo1Q0tmbjVGUV9NczRyeDBETDZSNDNKQnR0VE1PRGd6dzI5am9qLW9mRDBZTWFFX0l5WTZ4akY1OEJsTTc5Yk0yQVdhNnFSQmQ?oc=5",
    "quelle": "Finanztrends",
+   "zeit": "2026-12-08T11:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "96245030215b3f13",
+   "k": "trading",
+   "titel": "BKV Corporation Announces Withdrawal of Public Offering of Common Stock - Nasdaq",
+   "t": "BKV Corporation hat die Platzierung eines öffentlichen Angebots von Stammaktien zurückgezogen.",
+   "e": "",
+   "tk": "BKV",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWJ2WkdhSV9zRWVPaUcyYzNPZzhHbU1COGtNYzdOaGR3NU1fTlptbjBLSUhvQTZPQTV0bU9XUjdaQ0JrbmFVLW1NcV95MVc2UmpObWR1S3hpZ1I4cm44UXFiMXdiRWstY21Nd1NyUDZ0Sk1icEFuaE9EUFVnVG9URkszMS1KVXVLdG5QTG5ieUF3d0oyNkxiOHIzUjBJZw?oc=5",
+   "quelle": "Nasdaq",
    "zeit": "2026-12-08T11:30:00+00:00",
    "tag": null
   },
@@ -337,6 +454,38 @@
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY0htLXdiamNiVWN2N3UzVTBjTS1lVkt2allRb3BMcU5LbXlJRlBGbzYwSXpqZzJPaGctbTVOLW03WkxBZzNIbmdBZjdyMTYyUVdhcGZUeW5vSkdRSEdtY0p3M2JQT2wzaTBrV2xNQ1JZRnFYQjRxQUZfMERmT3laa2lQdElQS1JrVkFLMWtpOFBSZFhGRDduYTJ1cUxQdnBpc2x1eXA0U3pVYmlELTNsS2tKYU1Pd29WVklwcEpxa1pQNUpGTTVwT2d2ZHZuaWVja094Smxxdy1aVGFf?oc=5",
    "quelle": "www.tmgm.com",
    "zeit": "2026-12-08T11:19:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "2f3cfb6b39654329",
+   "k": "trading",
+   "titel": "Rezolute, Inc. Reports Voting Results and Articles Amendment - Nasdaq",
+   "t": "Rezolute meldet die Ergebnisse einer Abstimmung und eine Änderung der Satzung.",
+   "e": "",
+   "tk": "RZLT",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNendhREZPYlRLRXRfMEV3UWVRZGpaV3UwbmY1TjJRU3hnelZzSUxQV3MyRFpWeUZRZnBSSHFwek9MaTAwYm1PUDhlb09EMGNvUWdmRC00VF9ScXpLMGJDSUo5X0ZCWHJPMmxKbzNYWkZTM1BqYU1uamdNQmxYc3hkQWM4bXc3N1V5MWlKMXZSbklJUjVi?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-08T11:19:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "0c2e3b87727b62ef",
+   "k": "trading",
+   "titel": "Vivic Corp. Enters into Amendment to Employment Agreement with CEO and CFO - Nasdaq",
+   "t": "Vivic Corp. hat einen Nachtrag zu den Anstellungsverträgen von CEO und CFO vereinbart.",
+   "e": "",
+   "tk": "VIVC",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUFo1SHdrM2pObHJRbTVXYTU4MDgxT1V4TjhrcURUS3ZuaVlhQ1plRlkwUkcydEJfNlFPZ1A0NFlFZzNISnNFRXVCS0hCVEkxaFBKUU1MVW50NVg3ajctblBsV1NXNE0wTEZWbEhFS2FNZWkyeG5NQnRFZnN1UFVtdHhWUlBGZXpfRXNocnMzdXZONjBjSUJZ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-08T11:19:00+00:00",
    "tag": null
   },
   {
@@ -737,6 +886,22 @@
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPb2NFUmFXd1NZRFdvdTEzSEl4dndNUjZwU0kybEtZTUpNZ3BWdnd5Q1kwMEtPdnRLYTlxY1VQU1pnUlV2ZXFCYlQyWjZaZ2ZNUjYtN2lwbnU3czJoT18xdDFsYl9oTWxkMUJzWmJzZ3J5Z3RaNWVDNmFEZndMaGVDV3VtOEhHZnI4QlNmazFkQjB6WVMzZnpDUGpETEUwam1EMmxSd3VSRTllU2xmUENQRFZPTS1WNkRCc3I5LWIyV3BTbk80YU5qeUR6LVhBV0ladGs0d0dyaGVlMTFNSzNxZw?oc=5",
    "quelle": "Soester Anzeiger",
    "zeit": "2026-12-08T11:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "82265d30454758bb",
+   "k": "nrw",
+   "titel": "Wetter in NRW: Wo die Chancen auf weiße Weihnachten am größten sind - RP Online",
+   "t": "Ein Wetterbericht ordnet ein, in welchen Regionen von NRW die Chancen auf weiße Weihnachten am größten sind.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMDBFQUtTZjc5NlFxQ3p0SXRRVlRlNFBkVEpqdWNVSnRvZEdETmstcGZlX2FtbzgxZTI5aXMzUHRsMXZWeVpiRjBFeTRRLWNQcDdOVDYwY21xcmg4cVplVnJTYmZzbWg3bkFKVW4zczNDNjZkLUwzdmZ4bzU1dFZld2xVWG1WR0tTQ3Z2d0Nyd1NaVV9EVEJUZ0Y3TVJXNWFYR0FFUkY5MlE?oc=5",
+   "quelle": "RP Online",
+   "zeit": "2026-12-08T10:58:00+00:00",
    "tag": null
   },
   {
@@ -1617,7 +1782,10 @@
    "link": "https://www.welt.de/politik/deutschland/article6b17caf97dc4abf2161df163/sachsen-anhalt-mehrheit-im-zweiten-wahlgang-ulrich-siegmund-ist-neuer-ministerpraesident.html",
    "quelle": "Welt",
    "zeit": "2026-12-08T09:23:49+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "Handelsblatt"
+   ]
   },
   {
    "id": "e94691306270121b",
@@ -2194,7 +2362,8 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOG5Rdm01VHNFa3pjQTRPektxYkpKLUpKc3JiV1p6clNneXRDZzdfeURLNXlQaExqOW5SMXFkalFhUUgxendzR1VNbXotQXpaYmpyWVNtNWVrNFhDeWZKaUdlbU42cXIyQWpJaUk0WnJaeWJiRTBqZmt5OE5lTmRHM1Y2M1NyX2o0bmR2bXlWY2psaHN1blpvdkp0YXdJRjBu?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-08T08:26:10+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "b343a61078d47880",
@@ -6390,166 +6559,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-07T22:26:20+00:00",
    "tag": null
-  },
-  {
-   "id": "d26b23aaae437999",
-   "k": "finanzen",
-   "titel": "Gold Wavers Near $3,790 as Markets Await Federal Reserve Decision - BigGo Finance",
-   "t": "Gold pendelt um 3.790 Dollar, während die Märkte auf die Zinsentscheidung der Fed warten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnSVFDdXp1RVozb0NpUDY3N2RZblVzem5yQUd3OE52bF9zMkdWM0tpY3lmVTRsMkFrWllTRWxkR3B0T2Fndm90bkhHNV9ZaFBOejMxaTZQaUJ4LUhRcVotNTFSWGtteWxiM3JOak51NV9KQWFSR3c?oc=5",
-   "quelle": "BigGo Finance",
-   "zeit": "2026-12-07T22:25:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "bbdbe3f66590009b",
-   "k": "finanzen",
-   "titel": "FED verunsichert Märkte - AktienCheck.de",
-   "t": "Vor der Zinsentscheidung der US-Notenbank Fed zeigen sich die Märkte verunsichert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01QWd5QlF0WFR5YnUwNkg4YS05N2Y5OGlzWG4wQkdoam5wZFYwODJKRGF3TmxKZTRoX1V0WUZLNUxiTm9Kek5JTmlxM3NUWk5RWDkzUE9xMVYwNTl0V3NtbXNPYTdBMDJ6T182Ql9nTTVMS3M0Nnc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T22:21:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "619ed3ca759800be",
-   "k": "trading",
-   "titel": "Bitcoin treasury firms split on strategy amid market downturn",
-   "t": "Mehrere Bitcoin-Treasury-Firmen handeln uneinheitlich: Strive und Strategy kauften weiter Bitcoin, Smarter Web verkaufte BTC zur Schuldentilgung, Metaplanet strich sein Ziel für Zukäufe zum Jahresende.",
-   "e": "",
-   "tk": "BTC, MSTR",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-07T22:18:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "3a7b932b3369d4da",
-   "k": "welt",
-   "titel": "Wiederaufbau in Syrien zwei Jahre nach Sturz des Regimes von Assad",
-   "t": "Der Wiederaufbau in Syrien wird zwei Jahre nach dem Sturz des Assad-Regimes thematisiert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesthemen/video-1697030.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-07T22:15:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "d0401d6cdcb4b897",
-   "k": "deutschland",
-   "titel": "22-Jähriger im \"White Tiger\"-Prozess wegen seiner Taten im Internet verurteilt",
-   "t": "Ein 22-Jähriger wurde im White-Tiger-Prozess wegen seiner Taten im Internet verurteilt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesthemen/video-1697038.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-07T22:12:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "ca85fea6c9e6b118",
-   "k": "trading",
-   "titel": "ATN International, Inc. Announces Appointment of New Board Members and Planned Board Transition - Nasdaq",
-   "t": "ATN International kündigt die Berufung neuer Verwaltungsratsmitglieder und einen geplanten Wechsel im Board an.",
-   "e": "",
-   "tk": "ATNI",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTW1BcWtFd2hJRWNCTTU2N1M3NWY5T253WkZyV0p3aGNuNWRlX1RNQ25lWXE4QUZ0NzlEa1lLc1RLLUhlMjVOVThQWENWcnptYk1VRmhSYlNXVXJDTDlyZmQ0NlJ6M2lxaFJEXzNRdEJDM2ZOc1NNSGVMZUhrTXFIeUZ3Ym1yYlVpLVN1VzNNWEZUVlk2QmxXdnByQWZsS2dnSkJNM2tQYWxXdEtxRGFnb3ZuSlZZaHFiRDBnSlpUZw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-07T22:09:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "49b47e0f059d1d37",
-   "k": "trading",
-   "titel": "Acura Pharmaceuticals, Inc. Received Additional Loans of $100,000 from Abuse Deterrent Pharma, LLC - Nasdaq",
-   "t": "Acura Pharmaceuticals hat zusätzliche Darlehen über 100.000 Dollar von Abuse Deterrent Pharma erhalten.",
-   "e": "",
-   "tk": "ACUR",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR29HZWVzM19OTmdKNWpsc0pad1NQZHdTOGhJMFpxbFRZcVRsb0NDMFJVTnJZRnk5MXQ3ZXBKanF1WFdyc0Rqc0dBSnp1aVlUcmxVSHF6c2FNZzdpRTd1akVxMGp1YnFmY25UT0RsWWpVNGQ4bWNTYTllQUdiSkFDeTdDSDdMT1ZiZ0pEX1RGNjB5TVJieE9HZWNSdGFXUGJKYUhpdFpkY2dtRWZpdDBwM1A0NXNpdDlS?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-07T22:09:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "b565c70947465241",
-   "k": "finanzen",
-   "titel": "U.S. Fed interest rate decision looms, global markets brace - Ticker News",
-   "t": "Die Märkte warten vor dem Zinsentscheid der US-Notenbank Fed. Laut mehreren Berichten wird eine Zinserhöhung erwartet.",
-   "e": "Die Fed-Entscheidung ist für die globale Risikostimmung zentral, weil Zinsniveau und Dollar Aktien- und Kryptomärkte beeinflussen.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUhBa3B6WFplYTJIeHRwdTE0SGhVM3c1UHhsNzlMYl9rWmJSR1Nkb19pLVJ3empjX1R4ZUJfY3Z5QmtOOXlxWGYzZlNJbEJDaWRZRk1wMnMzZFJWX1pPV3BaWS1CQU03Z2Z2dnllRFJLUXpCQkdmektuaU0xVUQzdUJlRWQ0OHdNTUhWQ0lWU1FMT3c?oc=5",
-   "quelle": "Ticker News",
-   "zeit": "2026-12-07T22:08:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "97e2973aa2352e07",
-   "k": "deutschland",
-   "titel": "Gesetzesänderung beim BND hilft laut WDR-Recherchen der Ukraine bei der Verteidigung",
-   "t": "Laut WDR-Recherchen unterstützt eine Gesetzesänderung beim BND die Ukraine bei ihrer Verteidigung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesthemen/video-1697028.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-07T22:06:53+00:00",
-   "tag": null
-  },
-  {
-   "id": "0b0264581e62ac8d",
-   "k": "trading",
-   "titel": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
-   "t": "Die Bankenlobby unterstützt laut Bloomberg den Versuch von Maxine Waters, den Vorsitz im Finanzausschuss des Repräsentantenhauses zurückzuerlangen. Hintergrund sind Lobbyarbeit gegen Stablecoin-Prämien, die mit klassischen Bankeinlagen konkurrieren könnten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-07T22:05:31+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6562,12 +6571,12 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6627,7 +6636,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 27
+    "n": 28
    },
    {
     "name": "WSJ USA",
@@ -6658,7 +6667,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "The Block",
@@ -6705,7 +6714,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6720,7 +6729,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Google News NRW",
@@ -6734,18 +6743,18 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 30
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
