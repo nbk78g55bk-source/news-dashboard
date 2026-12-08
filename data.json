@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-08T12:31:38.588613+00:00",
+ "aktualisiert": "2026-12-08T12:46:11.363082+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,57 €",
-   "delta": 0.6418786692759193
+   "wert": "128,60 €",
+   "delta": 0.6653620352250478
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,38 €",
-   "delta": 1.1624688477705147
+   "wert": "44,39 €",
+   "delta": 1.1875417862889703
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,28 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "225,50 €",
-   "delta": 0.06656041376607025
+   "wert": "225,70 €",
+   "delta": 0.15531124340133484
   },
   {
    "name": "Bitcoin",
-   "wert": "47.815 $",
-   "delta": 1.410816915966809
+   "wert": "47.763 $",
+   "delta": 1.771879905249886
   },
   {
    "name": "Ethereum",
-   "wert": "1.455 $",
-   "delta": -0.7534942982157895
+   "wert": "1.454 $",
+   "delta": -0.6460968052989395
   },
   {
    "name": "Gold",
-   "wert": "3.796 $",
-   "delta": 0.29327708276984943
+   "wert": "3.795 $",
+   "delta": 0.27478205024582536
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.835",
-   "delta": 0.13880431866342136
+   "wert": "25.813",
+   "delta": 0.054189814548455395
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,20",
-   "delta": -4.557180646824066
+   "wert": "22,15",
+   "delta": -4.77214195167357
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.815 $",
-   "delta": 1.410816915966809
+   "wert": "47.763 $",
+   "delta": 1.771879905249886
   },
   {
    "name": "Ethereum",
-   "wert": "1.455 $",
-   "delta": -0.7534942982157895
+   "wert": "1.454 $",
+   "delta": -0.6460968052989395
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.2436376400651445
+   "delta": -2.3934279248514874
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,24 $",
-   "delta": 0.7966707823070518
+   "wert": "82,17 $",
+   "delta": 0.710875950658707
   },
   {
    "name": "EUR/USD",
@@ -145,6 +150,102 @@
    "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-thyssenkrupp-legt-operativ-zu-dividende-soll-gleich-bleiben/24098412.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-09T06:20:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "4ce79fd676a1c90c",
+   "k": "finanzen",
+   "titel": "Experts agree: The Fed might halt the US Dollar rally - tmgm.com",
+   "t": "Laut einem Bericht sehen Experten die Chance, dass die Fed die Rally des US-Dollars bremst.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjYwdjh1dlJZS3pybE1DZGpiN2ZZRmF5cXV4X1RpdDZpa1pPVVRiNm1uODJic1pUYkM0djRXT0FidXROb204d2JyT195V054bndtTGtNd0gwQ0dHVFhUMmxDWTJXS3VERUlwYXJhRTJTTDVsR2dkeU5YVnE0MUpxN21oMGowemlqdjhPMGxVSU9TeE5VdTVWcGF1ZHlfYXhvY3ZJbWd4N29rWjdNZDFJNFZFNzhrRU1CSXc?oc=5",
+   "quelle": "tmgm.com",
+   "zeit": "2026-12-08T12:38:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "d5879bc9af02425f",
+   "k": "finanzen",
+   "titel": "Steuerregelung bei Aktienverkäufen verfassungswidrig",
+   "t": "Das Bundesverfassungsgericht hält die eingeschränkte Verrechnung von Verlusten aus Aktienverkäufen für grundgesetzwidrig und verlangt Nachbesserungen.",
+   "e": "Das Urteil betrifft die steuerliche Verlustverrechnung bei Aktiengeschäften und damit viele Privatanleger.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-08T12:38:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "e4f9aa669f9c020a",
+   "k": "trading",
+   "titel": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+   "t": "Qivalis startet den Rollout seines Euro-Stablecoins EURqi auf Ethereum mit ausgewählten Partnern. Öffentliche Listings sind für Anfang 2027 geplant.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-08T12:33:11+00:00",
+   "tag": null
+  },
+  {
+   "id": "b2725deec41ce8a9",
+   "k": "deutschland",
+   "titel": "Das 100 Tage-Programm der AfD in Sachsen-Anhalt",
+   "t": "Die AfD hat für Sachsen-Anhalt ein Programm für die ersten 100 Tage vorgelegt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1697466.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-08T12:32:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "9219a1a0d7ed6af4",
+   "k": "trading",
+   "titel": "911 und Panamera betroffen: KBA: Porsche ruft weltweit mehr als 51.000 Fahrzeuge zurück",
+   "t": "Porsche ruft weltweit mehr als 51.000 Fahrzeuge zurück, darunter den 911. Ursache sind eingeklemmte Kabelsätze, die den Airbag auslösen könnten.",
+   "e": "",
+   "tk": "P911",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/911-und-panamera-betroffen-kba-porsche-ruft-weltweit-mehr-als-51000-fahrzeuge-zurueck/100276039.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T12:31:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "0781245105615bd2",
+   "k": "trading",
+   "titel": "S&P 500 Futures Climb in Premarket Trading; Cogent Biosciences, Ollie's Bargain Outlet Lag - Barron's",
+   "t": "S&P-500-Futures legen im vorbörslichen Handel zu, während Cogent Biosciences und Ollie's Bargain Outlet nachgeben.",
+   "e": "",
+   "tk": "SPX",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQXB1THEzRjlIZGFGcExjMHE4bW1pQlJLSGF3WWZPVlpNUWlHZEJVS20teExROHB6TEpxQm8tRWlHR1VLYmRNRG5rSnB3OXNjUS1yZG1DNUZhYjdCV3JxMzdXX3h1UHF3MkNWNFRYNDdQbEFqSl85dVJNT3I1UFRzdUVQQ1V3d3FhTkc4NXEzR0ZnUXFuc2dwOXB1Nm5FakdSeFNxbFRaeVktSEFVeHFHMFB1MFRGVlJFZnp5U0o2OHpXaDg5WDFtTXNB?oc=5",
+   "quelle": "Barron's",
+   "zeit": "2026-12-08T12:30:00+00:00",
    "tag": null
   },
   {
@@ -1012,6 +1113,22 @@
    "tag": null
   },
   {
+   "id": "0b867613c3de9153",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Bund-Länder-Arbeitsgruppe geplant: NRW will AfD-Verbotsverfahren prüfen lassen - tagesschau.de",
+   "t": "Nordrhein-Westfalen will eine mögliche AfD-Verbotsverfahren prüfen lassen, geplant ist dafür eine Bund-Länder-Arbeitsgruppe.",
+   "e": "Die Debatte um ein Verbotsverfahren gewinnt nach der Wahl in Sachsen-Anhalt und Hamburgs Initiative an Gewicht.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObUlxWEJVUWV5bXdISWpkV0pEbnpZV0I1a3hBUGVCNmllQXBaOHBVcmtwTERSbUFJVGxhY2hCazVnT2JxczFFSWpybjJmQk1uemxNTU5WZUg4eGJyTTlMTmdQQV9YNmlnVE5kcGs4dGZlMU9lWXlNUWQ0SDdDZUlUTHFwbkY0RkNrRjBCNnVHVjIydlVBQ2g3NUFXVVRhRDdGVmJUUVdzdEFMV0hWWHNya3puMmpZVkZCS3Yxc25DVVRfLTdsY281Yy1lS3pmNnh6alpETVJLYmNENHQybGh4QkdRa1hHczBp?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-08T11:17:00+00:00",
+   "tag": null
+  },
+  {
    "id": "2e7b22a9209eb94c",
    "k": "nrw",
    "titel": "Einbruch in Wohnung - meinestadt.de",
@@ -1089,6 +1206,22 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa29lSXpqNVhsTV9jR09KUC14MHMtSmR0Rlc4a0o5Sm1KMW9udVdocEtLQk41emJDX0hRSWpPZWpfQy15aktvQWt6VVVMOXowYURZRy1UWm1qczhvNnFEcUYwVjhVbmtrUWxxdk42MU5YMWoxLS1QTXFxWTBrQnkzQWNVOEhKWkJkZ19BM0R0X3NkV0tVVzBNQ0NjNjlac0xjOVhmSHZ6NWViTFU?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-08T11:11:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "ed787027e0bcdb86",
+   "k": "finanzen",
+   "titel": "Gold konsolidiert unter 3.800 USD angesichts der Vorsicht vor der Fed und der Erholung des US-Dollars - TradingView",
+   "t": "Gold bewegt sich unter 3.800 US-Dollar, während Anleger vorsichtig auf die Fed blicken und der US-Dollar sich erholt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aalRDZUhVdnRlMlU1ZUtWTU9HU1BDXzJhTk9tM2dDdlp4T3IxWTZ5Uy14Q2o5WXhJOU01ektkNUh1RmxkcUFEdGlqYm9jTE9DallqUlB4TnBPMTJhVHk2S01XUFdCZFFPckE?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-08T11:11:43+00:00",
    "tag": null
   },
   {
@@ -4790,6 +4923,22 @@
    "tag": null
   },
   {
+   "id": "fbffe3e51231c254",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Jung und wohnungslos - tagesschau.de",
+   "t": "Ein Bericht befasst sich mit jungen wohnungslosen Menschen in Nordrhein-Westfalen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN1ZfQlQzQk13b0E0ZWI1MXhYRG4xUURBRU5GSnl4cXZRU2R4eTdhMWtXaW1aVWptZlBrUlpQZkpoUVZ5UFFXLW9kMHBkTGJ1YjJIcFFhWWVDX1BJTjl3S3NUYTdndTdZRl9LMlR2LVdkWFY4TnB4cnBIWGFoejVndGtrYUF1ZTlGbzdUazAyWURtbHNrY0Q4TTNfY2V1cWhNVjk3SVhSR2xJaWZlUE1QZWpyck9zcnM?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-08T05:05:00+00:00",
+   "tag": null
+  },
+  {
    "id": "629db5ecd43963ab",
    "k": "finanzen",
    "titel": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Daily Reflector",
@@ -6409,151 +6558,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-08T00:35:59+00:00",
    "tag": null
-  },
-  {
-   "id": "88fa0a67f2b5698b",
-   "k": "deutschland",
-   "titel": "Merz' Zeitplan geplatzt – Koalition verschiebt Rentenreform ins nächste Jahr",
-   "t": "Die Koalition hat die Rentenreform ins kommende Jahr verschoben, die Bundesregierung hatte sie bis Weihnachten angestrebt. Knackpunkt ist die Kapitalrente.",
-   "e": "Die Verschiebung betrifft ein zentrales Reformvorhaben von Kanzler Merz und zeigt, wie schwierig die Abstimmung in der Koalition bleibt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b174de65f60270cb3822370/rente-merz-zeitplan-geplatzt-koalition-verschiebt-rentenreform-ins-naechste-jahr.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-08T00:35:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "fab484426af0db85",
-   "k": "usa",
-   "titel": "Erstmals nicht im Kennedy Center: Trump vergibt renommierte Kultur-Preise im Weißen Haus - Yahoo Nachrichten",
-   "t": "Trump vergibt die renommierten Kulturpreise erstmals nicht im Kennedy Center, sondern im Weißen Haus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMDkzbGpBRlRray1mYXdxbnJfMDR2NkQ3WHhpNHg2aTZMZVE5eEtyLTJ3WXJaUnRxZDFTUHNXVUF5ajczNnpCRmJkMTB5UVJ0YjliS182Z25CdlVkdEJfMm5VdllhNW12UkgybkFVRTdISF9PT1lYNTVWTVk5RUQ3NnJzMmFaZDdVV1E5Mi1n?oc=5",
-   "quelle": "Yahoo Nachrichten",
-   "zeit": "2026-12-08T00:34:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "66346b3a4cf14349",
-   "k": "finanzen",
-   "titel": "EZB erhöht Leitzinsen - AktienCheck.de",
-   "t": "Die Europäische Zentralbank erhöht ihre Leitzinsen.",
-   "e": "Eine Zinserhöhung der EZB wirkt direkt auf Kreditkosten, Sparzinsen und die Erwartungen an die Geldpolitik im Euroraum.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52b1FxUmNpM25RbjZjd1RWLXBHNmg0RnludUhCc01tVElsbV9TdW9YZDhLRDFZbC1QVVhYdUJwWDZwcmlmMXlLaW5PNDI4VjhqRnZQUVI0ejV6MXd1ZDIyam1SZGo2RTNlLUVxUEpXQVFZd3pj?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-08T00:33:45+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "c415b9c8ec640581",
-   "k": "trading",
-   "titel": "Nvidia lawyer says Megaspeed — firm linked to Chinese ‘spy’ who had affair with Jensen Huang — raised no ‘red flags’",
-   "t": "Ein Anwalt von Nvidia sagt, das Unternehmen habe bei der Prüfung des Partners Megaspeed keine Warnsignale erkannt. Der House China Committee hat ein 183-seitiges Protokoll einer Befragung veröffentlicht.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/07/business/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-08T00:32:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "4992909fce6b6b01",
-   "k": "usa",
-   "titel": "AOC finally responds to NYC chef’s murder 12 days after attack following Daniel Penny callout",
-   "t": "Alexandria Ocasio-Cortez hat sich Stunden nach einer Aufforderung von Daniel Penny zum Mord an einem Brooklyner Koch geäußert, rund zwölf Tage nach der Tat.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/aoc-finally-responds-nyc-chefs-murder-12-days-after-attack-following-daniel-penny-callout",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-08T00:30:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "e6401d535c545d3a",
-   "k": "trading",
-   "titel": "World Acceptance Corporation Board Approves Share Repurchase Program - Nasdaq",
-   "t": "Der Vorstand von World Acceptance hat ein Aktienrückkaufprogramm genehmigt.",
-   "e": "",
-   "tk": "WRLD",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONkFzaHJSV0RxZi1TbVV0czlCaHVfVW91dmE3ZmdteGVQRVIyczFqaHJES1MyV2tud2dhcEZ2WXctcHlRcGQ3Q2w0RjNUSXdUNjZybWZCTXk5SWtOaC1aUlVITEZMOURNdzVkTUdJcjNsN0hTNEcxZkw1UXQtd1o5OU4zQlpFUURaYWd2UXFjOExYNVJqb0toOXluS0JDTVlUZ0E?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-08T00:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c0eeed5f04191a4b",
-   "k": "trading",
-   "titel": "ProPetro Holding Corp. Appoints Olesya Chernega as Chief Accounting Officer - Nasdaq",
-   "t": "ProPetro hat Olesya Chernega zur Chief Accounting Officer ernannt.",
-   "e": "",
-   "tk": "PUMP",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjMzUGxGeGRFQUVlc1ppY0RtbFhENkd3VGdrcExlVWJWWHZXYm5nVVgzQ050T1VkLUU3Q1pFTldSRVluWVkxa1VscG5vNzQ2dy1YRnY2bFJiYjh5X2VNWmM0M29XdUZZdFNlcjhJamRJMnk0MC01Qk04RHdSYUt2RGdpaFd1OWlGSFhuQUpEUlloS3ZDenBJME0wNDlfVU11Q0RwU1Bn?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-08T00:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a2a4d0c791223442",
-   "k": "trading",
-   "titel": "USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands - Nasdaq",
-   "t": "USANA erwartet rund 180 Millionen Dollar vor Steuern aus dem Verkauf von Built Brands.",
-   "e": "",
-   "tk": "USNA",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZUpSNzZxMHhIRDFwVjFpOWRldUJMbnNaMXloYnNHNkRsX2N2alNwSkdyeklURDMzSUtvdmZjRUZsRzM0M1hrcmlfNXpzSm1ORngwZFZpSy1jYXZ5dnd4dHVEd2theUh5ZFYtUmVJWEc3cGdvc0FHam5IWl9Lb0I5MHNoalVrdkRTZzlBODQwV2dzbkNNVUpRNDQ3RGwyTnBnSGJXNnR5VlRrNlZKZjR4YkVB?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-08T00:19:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "2ae6835988aa330e",
-   "k": "welt",
-   "titel": "Tiktok, Twitch & Co.: Großbritannien verbietet soziale Medien für unter 16-Jährige ab Mai 2027",
-   "t": "Großbritannien verbietet soziale Medien für unter 16-Jährige ab Mai 2027. Ausgenommen sind Bildungs- und Gesundheitsdienste sowie reine Musikplattformen.",
-   "e": "Eine der bisher weitreichendsten Altersbeschränkungen für soziale Netzwerke in Europa, die auch die Debatte in Deutschland beeinflussen kann.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/tiktok-twitch-co.-grossbritannien-verbietet-soziale-medien-fuer-unter-16-jaehrige-ab-mai-2027/100275822.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T00:15:46+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6576,7 +6580,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Welt",
@@ -6709,7 +6713,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 12
+    "n": 10
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6739,7 +6743,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "Google News Fed",
@@ -6747,9 +6751,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
