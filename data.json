@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-08T17:46:35.960048+00:00",
+ "aktualisiert": "2026-12-08T18:02:25.330620+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.813 $",
-   "delta": -1.5220797097071668
+   "wert": "46.888 $",
+   "delta": -0.9536666415459336
   },
   {
    "name": "Ethereum",
-   "wert": "1.421 $",
-   "delta": -2.5446252633046744
+   "wert": "1.426 $",
+   "delta": -1.7645234749439402
   },
   {
    "name": "Gold",
-   "wert": "3.798 $",
-   "delta": 0.3540464753487793
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,50 %",
-   "delta": null
+   "wert": "3.796 $",
+   "delta": 0.303845672783587
   },
   {
    "name": "Fed Funds",
@@ -55,13 +50,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.241",
-   "delta": 0.2578034990016631
+   "wert": "7.250",
+   "delta": 0.3777059149545403
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.653",
-   "delta": 0.753057984988792
+   "wert": "26.678",
+   "delta": 0.8449678468223976
   },
   {
    "name": "DAX",
@@ -70,33 +65,33 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,42",
-   "delta": -3.611350905486277
+   "wert": "22,10",
+   "delta": -4.987103256523051
   },
   {
    "name": "US 10J Rendite",
-   "wert": "4,98 %",
+   "wert": "4,99 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "46.813 $",
-   "delta": -1.5220797097071668
+   "wert": "46.888 $",
+   "delta": -0.9536666415459336
   },
   {
    "name": "Ethereum",
-   "wert": "1.421 $",
-   "delta": -2.5446252633046744
+   "wert": "1.426 $",
+   "delta": -1.7645234749439402
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -1.1286786433454215
+   "delta": -0.028171377995501866
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,58 $",
-   "delta": -0.012251916091809978
+   "wert": "81,80 $",
+   "delta": 0.2573889833744847
   },
   {
    "name": "EUR/USD",
@@ -106,32 +101,28 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 12,
-  "stand": "2026-12-08T11:02:03.557068+00:00",
+  "slot": 19,
+  "stand": "2026-12-08T18:02:25.330598+00:00",
   "punkte": [
    {
+    "k": "deutschland",
+    "t": "In Sachsen-Anhalt wurde Ulrich Siegmund (AfD) Ministerpräsident, nachdem er im ersten Wahlgang gescheitert war. Bundeskanzler Merz spricht von einer tiefen Zäsur, und laut Bericht ist damit auch die Brandmauer gegenüber der AfD infrage gestellt."
+   },
+   {
     "k": "finanzen",
-    "t": "Die Europäische Zentralbank erhöht laut Meldung ihre Leitzinsen. Der Deka DAX notiert bei 225,70 €, der iShares MSCI World bei 128,26 €."
+    "t": "Die Fed dürfte laut Berichten trotz des Drucks von Präsident Trump auf Zinssenkungen den Leitzins weiter anheben; die Fed Funds liegen laut Marktdaten bei 3,89 %. Die Bank of Japan plant laut Kyodo eine Anhebung auf 1,5 %."
+   },
+   {
+    "k": "finanzen",
+    "t": "Märkte: Deka DAX 225,00 €, iShares MSCI World 127,59 € und Deka S&P 500 138,07 €. Bitcoin notierte bei 46.888 $ und fiel laut Decrypt auf den tiefsten Stand seit Januar 2024, Gold stand bei 3.796 $."
    },
    {
     "k": "deutschland",
-    "t": "Bei der Ministerpräsidentenwahl in Sachsen-Anhalt hat der AfD-Kandidat Ulrich Siegmund im ersten Wahlgang die Mehrheit knapp verfehlt, es fehlte eine Stimme. Eine Neuwahl ist laut Bericht nicht ausgeschlossen."
-   },
-   {
-    "k": "finanzen",
-    "t": "Die US-Notenbank Fed wird laut NZZ und weiteren Berichten voraussichtlich den Leitzins erhöhen; der Fed Funds liegt aktuell bei 3,89 %. Bitcoin notiert bei 47.514 $ und ist laut Meldung auf ein nahezu Dreijahrestief gefallen."
-   },
-   {
-    "k": "finanzen",
-    "t": "Tesla hat die Gespräche über einen Zusammenschluss mit SpaceX vorerst beendet, die Tesla-Aktie verlor laut Meldung etwa zehn Prozent. SpaceX-Bezugswerte gaben ebenfalls nach."
+    "t": "Das Bundesverfassungsgericht hält die beschränkte Verrechnung von Aktienverlusten für verfassungswidrig. Der Gesetzgeber muss bis Ende 2027 eine neue Regelung schaffen."
    },
    {
     "k": "welt",
-    "t": "Katar wirft dem Iran einen Angriff auf einen Gastanker vor, ein LNG-Tanker wurde in der Straße von Hormus angegriffen. Laut Liveblog schließen die USA einen größeren Kampfeinsatz derzeit aus."
-   },
-   {
-    "k": "usa",
-    "t": "Die Trump-Regierung droht laut Bericht mit einem Truppenabzug aus Europa und der Streichung von Ukraine-Hilfen, falls bis Freitagnacht keine Einigung im Shutdown-Streit gefunden wird. Beschlossene Schritte nennt die Meldung nicht."
+    "t": "Katar macht den Iran für einen Angriff auf einen LNG-Tanker verantwortlich und spricht von einer ernsten Eskalation. US-Beamte erwarten laut Bericht, dass Iran wegen einer Blockade bald keine Ölexporte mehr verkaufen kann."
    }
   ]
  },
@@ -150,6 +141,167 @@
    "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-thyssenkrupp-legt-operativ-zu-dividende-soll-gleich-bleiben/24098412.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-09T06:20:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "c073e8e452ff6e32",
+   "k": "deutschland",
+   "titel": "Die Union scheut den Bruch mit der teuren Subventionspolitik",
+   "t": "Der Bundestag soll in dieser Woche die Reform der Ökostromförderung (EEG) beschließen. Nach zähem Ringen in der Union wird die Zeit knapp, weil der neue AfD-Ministerpräsident in Sachsen-Anhalt Einfluss nehmen könnte.",
+   "e": "Die Reform der EEG-Förderung betrifft Stromkosten und Energiepolitik bundesweit und steht unter politischem Zeitdruck.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/plus6b180d115967ff3b659aa509/eeg-reform-die-union-scheut-den-bruch-mit-der-teuren-subventionspolitik.html",
+   "quelle": "Welt Wirtschaft",
+   "zeit": "2026-12-08T17:57:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "6da03430cef5e747",
+   "k": "trading",
+   "titel": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+   "t": "Am Dienstag werden hunderte Millionen SpaceX-Aktien zum Handel freigegeben. Ein Analyst sieht wegen des bereits gesunkenen Kurses aber eine begrenzte Verkaufswelle.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-08T17:56:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "111a0ecb302fadfb",
+   "k": "trading",
+   "titel": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "t": "Bitcoin fiel wegen Sorgen um die Kryptographie auf den tiefsten Stand seit Januar 2024. Gehandelt wurden laut Decrypt außerdem starke Schwankungen bei Silber und Nvidia.",
+   "e": "",
+   "tk": "BTC, ETH, NVDA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-08T17:54:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "152c9025dfdf61c3",
+   "k": "trading",
+   "titel": "Autobranche: Volkswagen senkt Umsatzprognose für 2026",
+   "t": "Volkswagen rechnet für 2026 mit weniger Umsatz als bisher erwartet. Ein geplanter Verkauf soll allerdings Milliarden in die Kasse bringen.",
+   "e": "Die Umsatzprognose ist eine Firmennachricht zum Konzern; der geplante Verkauf wirkt im Gegensatz dazu als Gegengewicht auf die Bilanz.",
+   "tk": "VOW3",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/autobranche-volkswagen-senkt-umsatzprognose-fuer-2026/100276145.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T17:54:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "176517d64c436c8e",
+   "k": "deutschland",
+   "titel": "„Wirklich kalt lässt diese Wahl niemanden“",
+   "t": "Eine Civey-Umfrage zur Wahl von Ulrich Siegmund (AfD) zum Ministerpräsidenten in Sachsen-Anhalt zeigt ein gespaltenes Bild: 42 Prozent bewerten die Wahl positiv, 46 Prozent negativ.",
+   "e": "Die Umfrage zeigt, wie stark die Wahl die Bevölkerung polarisiert, direkt nach der ersten AfD-Regierungsübernahme in einem Bundesland.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b183cecb5206dfde86162ea/ministerpraesident-siegmund-wirklich-kalt-laesst-diese-wahl-niemanden.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-08T17:48:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "2570b0ea5ca754c8",
+   "k": "trading",
+   "titel": "Streit mit EU-Kommission: Apple-Chef: Wollen KI-Siri für alle verfügbar machen",
+   "t": "Apples neue KI-gestützte Siri ist wegen eines Streits mit der EU-Kommission in der EU nicht verfügbar. Apple-Chef John Ternus hält an den Grundsätzen des Unternehmens fest.",
+   "e": "",
+   "tk": "AAPL",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/technik/it-internet/streit-mit-eu-kommission-apple-chef-wollen-ki-siri-fuer-alle-verfuegbar-machen/100276146.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T17:46:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "b67b016ddd4641cf",
+   "k": "deutschland",
+   "titel": "Verfassungswidrig: Karlsruhe kippt die Verlustverrechnung bei Aktien",
+   "t": "Das Bundesverfassungsgericht hält die beschränkte Verrechnung von Verlusten aus Aktiengeschäften für verfassungswidrig. Der Gesetzgeber muss bis Ende 2027 eine neue Regelung schaffen.",
+   "e": "Für Anleger mit Aktienverlusten könnte die künftige Steuerregel die Verrechnungsmöglichkeiten verändern; die konkrete Ausgestaltung ist noch offen.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/finanzen/bundesverfassungsgericht-erklaert-verlustverrechnung-bei-aktien-fuer-verfassungswidrig-201755603.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-08T17:44:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "3aab8f26fc278280",
+   "k": "deutschland",
+   "titel": "„Ich dachte erst, es ist ein Witz – auch das hat Signalwirkung nach Berlin“",
+   "t": "Thüringens früherer CDU-Chef Mike Mohring wird Staatssekretär im Kabinett von Ulrich Siegmund in Sachsen-Anhalt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/mediathek/talk/meine-welt-meine-meinung/video6b183e9fb5206dfde861631a/sachsen-anhalt-ich-dachte-erst-es-ist-ein-witz-auch-das-hat-signalwirkung-nach-berlin.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-08T17:43:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "4da9ed93f795167e",
+   "k": "trading",
+   "titel": "Bitcoin Kurs bei 42.673,00 Euro – 3,23 % gefallen - tixio - Nachrichten",
+   "t": "Bitcoin notiert bei 42.673 Euro und ist damit um 3,23 Prozent gefallen.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONmlDRlA5OHBHSkFPV01Vc21XcEJWdC1vYlE3SUpzc2hENlpZQ0tCWDVUZmQwWC1JcURKSUstbF96eVZVdjlNRmtrNHl2Q1FzYkI0MENHNmJtSjNRUjNUUkVFQUxkZUdnTVhMc0NONHdtR2pDOHZ4YVNWY01qTzk1U2dYQQ?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2026-12-08T17:39:57+00:00",
+   "tag": null,
+   "auch": []
+  },
+  {
+   "id": "585a3f9199d79667",
+   "k": "trading",
+   "titel": "Cenntro Inc. Subsidiary Enters Subscription Agreement to Sell 80% Stake in Cennatic Power, Inc. - Nasdaq",
+   "t": "Eine Tochtergesellschaft von Cenntro Inc. hat eine Vereinbarung zum Verkauf von 80 Prozent der Anteile an Cennatic Power unterzeichnet.",
+   "e": "",
+   "tk": "CENN",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVzNRbVJPMFJTVmFleV8tVnhpVERzVXRfSkt4YTR5bVcwN1N1bzZ1Zi1CUEVUUUwyeGxUbFZwdDRKMnFiSHNpZmVaMHRPSTFOOW1lWU1WdUZoNzUzb0FQZzF0R2ZFNllEc21jQVVRMWhpUG14SkF1ZGRRRWNXcTZmNjQzdUJGU0lNR212MXhFSllZdTN1a3AzOEVBdEFtT0NVRGtfZjZFaXhHUFp1bGJpOGhFaHZheFVm?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-08T17:38:00+00:00",
    "tag": null
   },
   {
@@ -201,6 +353,22 @@
    "tag": null
   },
   {
+   "id": "ebf8086079cd820a",
+   "k": "welt",
+   "titel": "Regierung Babiš: Gedenkstättenleiter wegen Kritik an Minister entlassen",
+   "t": "In Tschechien muss ein Gedenkstättenleiter gehen, nachdem er den Verteidigungsminister Zůna kritisiert hatte. Im Streit um dessen Agieren war ihm Landesverrat-Nähe vorgeworfen worden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/leiter-von-gedenkstaette-lidice-wegen-kritik-an-minister-in-prag-entlassen-201755325.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-08T17:33:28+00:00",
+   "tag": null
+  },
+  {
    "id": "7676ac31d2091fea",
    "k": "usa",
    "titel": "Records linked to Ilhan Omar’s husband under subpoena in fraud suit tied to cannabis business: report",
@@ -214,6 +382,38 @@
    "link": "https://www.foxnews.com/politics/records-linked-ilhan-omars-husband-under-subpoena-fraud-suit-tied-cannabis-business-report",
    "quelle": "Fox News Politik",
    "zeit": "2026-12-08T17:29:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "899caaf0727943a5",
+   "k": "trading",
+   "titel": "CDT Environmental Technology Investment Holdings Limited Clarifies False Market Rumors - Nasdaq",
+   "t": "CDT Environmental Technology Investment Holdings weist falsche Marktgerüchte zurück.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMnJXbWJ6YlluMlQyWlg3NFktM3hjU2lKNnRRNHpGZkQ1dHE1VGJkeHBnOUl4N0RLeHpsNHpKUjMta0xNbWZYY2NVM083aDdQajFmUGZEZld5RWtlVVlNQVJSSkdUS0ZlLUw4VEZGcU1LMzk2TmNEU1ZVSjlYUjFRa1YyLVEwMU95bG5CUVBtSGtVUWpkNkZ4aEYzOXp0d2NpYjItZkcyYV9wVkFvMmk4SEhBd213MndHcHc?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-08T17:29:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "f322e31e9ad47a8d",
+   "k": "trading",
+   "titel": "Grown Rogue International Inc. Announces Debt Refinancing and Upsize and Executive Appointment to Support Growth - Nasdaq",
+   "t": "Grown Rogue International hat die Refinanzierung seiner Schulden erweitert und eine Führungskraft berufen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXZrTWxrV0dlZWhxRDdETjQwdXNpQ2t3TEZ2bUxlRExReGJDTWRsRGNVVW5WNG1OclR6eWhpSWJua3Y4NHRoQ1YzdVlkS1hDX1VxTXYzcm9xaVJsUVFudUNVX2dNdzFvMkY0S0pfa1ZzOVJvUVdXLXE1bTFwTEdPSU42TzZ1TDZUd28wSlFwQkpJWTFlUG5yRGJJcjNLOUxQZUh4UmViTElobHlabGsySGh0aw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-08T17:28:00+00:00",
    "tag": null
   },
   {
@@ -3701,22 +3901,6 @@
    "tag": null
   },
   {
-   "id": "eac0edaad552a3eb",
-   "k": "trading",
-   "titel": "Bitcoin Kurs bei 44.096,00 Euro – 1,04 % gestiegen - tixio - Nachrichten",
-   "t": "Bitcoin notiert laut Meldung bei rund 44.096 Euro und liegt damit 1,04 Prozent im Plus.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlFpLURsWFpTU25yamRSTDRma24tclFuZWFscF9zMEdXZlJOTHdtYS1CRkh5VTdHUUVGcVVlRUQxRzd2LUNUTU1aNGtsTkxrTDdlcXdZWjZHSVVxT0FNVjNyYVlKMnVUNV85cWxSRlJVZEZaM0xJUl9CYXhPN0Q4cndERnE?oc=5",
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-12-08T13:00:00+00:00",
-   "tag": null
-  },
-  {
    "id": "dff334342cb12b9f",
    "k": "finanzen",
    "titel": "The Federal Reserve could be the stock market's next big problem - Yahoo Finance",
@@ -6357,202 +6541,6 @@
    "quelle": "Business Insider Deutschland",
    "zeit": "2026-12-08T09:31:11+00:00",
    "tag": null
-  },
-  {
-   "id": "537ee89554616c69",
-   "k": "finanzen",
-   "titel": "Konjunktur: Iran-Krieg treibt Umsatz der Chemie hoch - Produktion sinkt",
-   "t": "Die deutsche Chemieindustrie hat ihren Umsatz wegen der Folgen des Nahost-Kriegs gesteigert, die Produktion sinkt jedoch. Die Branche sieht darin keine Trendwende.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/konjunktur-iran-krieg-treibt-umsatz-der-chemie-hoch-produktion-sinkt/100275962.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T09:30:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "78274c46566d0c41",
-   "k": "finanzen",
-   "titel": "Luftfahrt: Teures Kerosin drückt Gewinne der Airlines",
-   "t": "Hohe Kerosinpreise, Zinsen und Lieferprobleme belasten die Gewinne der Airlines. Die IATA-Chefin nennt eine Zahl zu fehlenden Flugzeugen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/kerosinpreise-airlines-verdienen-2027-nur-noch-139-milliarden-dollar/100275953.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T09:29:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "9cc8162f1d1d261b",
-   "k": "finanzen",
-   "titel": "Der Börsen-Tag: Experte registriert leicht falkenhafte Töne bei EZB-Kandidaten - n-tv.de",
-   "t": "Ein Experte beobachtet leicht falkenhafte Töne bei Kandidaten für die EZB-Spitze.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNmhaV0ZNZmN6Z2w5WE05WGdhQkl4c2pmOVNRa0ljTi0tRDZoR20tS094Zlp0VFlKOWtjMFNEQ0wxMFhOMzFUMHA0Yl9zMkhLWWhEZlBkbldIS0hqRFlLa0ZRVk5xTTNNWnFzNHo0QV83cnBteTBrOUxXZmZEdmpRSHhqU0VDTWc0cVV0ZHMxd3NsM0xvbDJyNzcxX1R4aFlSRkMwaUlJMmRVeDA0cTBjNnpkX2JGbXRYRzFjUGJ1TEx0QTVG?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-08T09:27:53+00:00",
-   "tag": null
-  },
-  {
-   "id": "cc26817c545358d1",
-   "k": "deutschland",
-   "titel": "Ulrich Siegmund ist neuer Ministerpräsident Sachsen-Anhalts",
-   "t": "Ulrich Siegmund (AfD) ist im zweiten Wahlgang im Landtag von Sachsen-Anhalt mit 44 Stimmen zum Ministerpräsidenten gewählt worden. Erstmals übernimmt damit ein AfD-Politiker in einem Bundesland diesen Posten.",
-   "e": "Die Wahl ist ein politischer Präzedenzfall und dürfte die Debatte über den Umgang mit der AfD in Bund und Ländern weiter anheizen.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b17caf97dc4abf2161df163/sachsen-anhalt-mehrheit-im-zweiten-wahlgang-ulrich-siegmund-ist-neuer-ministerpraesident.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-08T09:23:49+00:00",
-   "tag": null,
-   "auch": [
-    "Handelsblatt",
-    "Tagesschau"
-   ]
-  },
-  {
-   "id": "e94691306270121b",
-   "k": "deutschland",
-   "titel": "Sachsen-Anhalt: Siegmund verfehlt Mehrheit im ersten Wahlgang knapp – Ihm fehlt nur eine Stimme",
-   "t": "Der AfD-Kandidat Ulrich Siegmund hat im ersten Wahlgang der Ministerpräsidentenwahl in Sachsen-Anhalt die Mehrheit knapp verfehlt, es fehlte eine Stimme. Im Landtag gab es Störungen, Abgeordnete wurden verwarnt; die Veranstalter sprechen von 1500 Demonstranten in Magdeburg.",
-   "e": "Der Ausgang der Ministerpräsidentenwahl ist mit dieser knappen Verfehlung noch offen.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-siegmund-verfehlt-mehrheit-im-ersten-wahlgang/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T09:22:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "7b4baf5673b588e9",
-   "k": "welt",
-   "titel": "Alleged Spy for China Is Arrested in Australia",
-   "t": "In Australien wurde ein mutmaßlicher chinesischer Spion festgenommen. Er soll im Auftrag des chinesischen Ministeriums für Staatssicherheit Demokratie-Aktivisten, Religionsvertreter und Regierungsmitglieder in Hongkong überwacht haben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/china/alleged-spy-for-china-is-arrested-in-australia-4679e11f?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-08T09:20:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "621a8fadd7764d54",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Razzia in Bonner Burschenschaft: Verdacht auf Verwendung von NS-Symbolen - tagesschau.de",
-   "t": "In einer Bonner Burschenschaft gab es eine Razzia wegen des Verdachts auf die Verwendung von NS-Symbolen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMklvcE5jckpvWWwwZ21GejFmTDE5WmlEeGJrV0FPcnljT1lNel9SYlZBNGQ0Nkt0SWduNXdwc2lnR0RWeFlMUVdlUUs0MjlVdEQxSmFlYlVsZjUybm1LdzJkUVp3R0NtWXZ4N1VaVmZSZ0tHRFpBTGhqWUdLMXdOWEtCaU91MkV0SWlSRkRiZHVaRU9WZldWaWp0eEw3SVJPR2lmR1FNMTByQUUzb3NsQmF4cEdJb2tfakFnNE41b0RrUkQ1Z2QzUTBNLXdBZ3NuLW01VUJtUkpzUlY4WWc?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-08T09:18:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "6b569cf480f8bd67",
-   "k": "trading",
-   "titel": "BNB Chain: Flash-Loan-Angriff räumt PancakeSwap-Pool leer, rund 2,6 Millionen Dollar abgeflossen – wie sicher sind die kleinen Krypto-Pools? - AktienCheck.de",
-   "t": "Bei einem Flash-Loan-Angriff auf einen PancakeSwap-Pool auf der BNB Chain sind rund 2,6 Millionen Dollar abgeflossen.",
-   "e": "",
-   "tk": "BNB",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMk1iRnluUWxMRk9UTU9mZmZnOVNnS1JIVFdqd2pWdGV3cDFlOEN4cHhlWU9lVm16Zm1CUDlRckZBTzBmSG5ROFZuUXU0S0t0ajJhMXB1N2d2a3BSNlVxaXdmRWNUaWNvUzM1QmRVa1MtZXN4Z2MwRllvTEU2WnY0TVBoQkdFY3d6emExMEhBRWJ4M18wNHlkbE5aWXFxMFIxQ1lUag?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-08T09:18:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "c51dae2f43a710df",
-   "k": "trading",
-   "titel": "Coinbase Aktie: Erst minus 12 Prozent am Crash-Tag, dann Erholung – Strategy Aktie liegt 23 Prozent unter dem Stand vor dem Absturz – wer holt auf? - AktienCheck.de",
-   "t": "Coinbase verlor am Crash-Tag zunaechst 12 Prozent und erholte sich danach. Die Strategy-Aktie liegt laut Bericht 23 Prozent unter dem Stand vor dem Absturz.",
-   "e": "Die Kursverluste beider Werte haengen eng an der schwachen Bitcoin-Entwicklung und zeigen die Abhaengigkeit der Krypto-Aktien vom Coin.",
-   "tk": "COIN, MSTR",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUXppY2dmSkZGQnNuR3o5eWJibmJBSGJWMG1TSFZpRE5ta2tJbTMzZ1hsX1RzblBnTlN2UzlEMmJwQ2FqUmxRYks2b2JPY1dtczlxUWZ0TzdCVVZrQ2Q0bnJBXzBmZThtMFVYVTR0R2ZoMGVWU0w3Mk1WUmkxZ0I4SWcxYjdGNkdSTHdwdllZVkk2Y1VfMnNoU1FkaHNTZmtDcGc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-08T09:18:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "52d76667bc2e3756",
-   "k": "trading",
-   "titel": "Bitcoin Kurs: BlackRocks IBIT verliert Rekordsumme von 1,54 Milliarden Dollar in einer Woche – kommen die Käufer vor der Fed zurück? - AktienCheck.de",
-   "t": "Der Bitcoin-ETF IBIT von BlackRock hat in einer Woche laut Bericht rekordverdaechtige 1,54 Milliarden Dollar an Abflüssen verzeichnet.",
-   "e": "Grosse Abfluesse aus dem groessten Bitcoin-ETF signalisieren schwindende institutionelle Nachfrage vor der Fed-Sitzung.",
-   "tk": "IBIT, BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdEE4UDVWeDN5djJ1OHROUzVqQTBJYVBmay1ZZWtVTmw4d2JDQlE1TTFrZnpkcTltemg4NTdFMkdoaG9MMjQ2cE5GVW5TajEtRG5ISHluekZPVFh4SnduWTA4NWZzTG5acy1fNjljM25hRTNlc1hiMm1oME1fbTFLUG1oV3NyMjZQQ1lNUFVFcU5TYXdaS3paMGJR?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-08T09:18:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "2f055fa162b82bbc",
-   "k": "trading",
-   "titel": "Ether Kurs: Post-Quanten-Testnetz mit 65.536 Validatoren – wie ernst nimmt Ethereum die Quantenfrage? - AktienCheck.de",
-   "t": "Ethereum testet ein Post-Quanten-Netzwerk mit 65.536 Validatoren.",
-   "e": "",
-   "tk": "ETH",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWUNqQ1c4MFRWQkNxanVSNWFQR0Z0VGJMU3BMclQweTFjN2hNWk5aZ1JVZy13R1lFN3pjZkJNZ3EzRWQ5OE90dmE5ODJZUVNfVGRZb2JIb1l4VDBoa01wdHpTbHVOTlFwRy1teThRRFZJQWxFX01kV0VmcFItTDVsblZfSzE5bnpHbUpQbThkNUQwdW9I?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-08T09:18:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "46ef58737be2b513",
-   "k": "finanzen",
-   "titel": "Konjunkturerwartung: Ifo: Unternehmen gehen mit wenig Zuversicht ins Jahr 2027",
-   "t": "Laut ifo-Konjunkturerwartung gehen die Unternehmen mit wenig Zuversicht ins Jahr 2027, in den meisten Sektoren ueberwiegen negative Erwartungen.",
-   "e": "Die Stimmung der Unternehmen ist ein wichtiger Frühindikator fuer die deutsche Konjunktur und die Investitionsbereitschaft.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/konjunkturerwartung-ifo-unternehmen-gehen-mit-wenig-zuversicht-ins-jahr-2027/100275954.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T09:16:20+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6585,7 +6573,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 27
+    "n": 28
    },
    {
     "name": "FAZ",
@@ -6630,7 +6618,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 30
+    "n": 29
    },
    {
     "name": "WSJ USA",
@@ -6660,9 +6648,8 @@
    },
    {
     "name": "Decrypt",
-    "ok": false,
-    "n": 0,
-    "fehler": "HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=20)"
+    "ok": true,
+    "n": 21
    },
    {
     "name": "The Block",
@@ -6698,8 +6685,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6709,7 +6697,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 14
+    "n": 13
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6739,7 +6727,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "Google News Fed",
@@ -6747,7 +6735,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
+  ],
   "briefing": null
  }
 }
