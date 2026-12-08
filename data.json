@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-08T05:01:29.876389+00:00",
+ "aktualisiert": "2026-12-08T05:16:23.830253+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.294 $",
-   "delta": -0.3016859697973224
+   "wert": "47.253 $",
+   "delta": -0.8961095247533709
   },
   {
    "name": "Ethereum",
    "wert": "1.445 $",
-   "delta": -2.243338326488855
+   "delta": -3.135461271443857
   },
   {
    "name": "Gold",
-   "wert": "3.792 $",
-   "delta": 0.24052945984798235
+   "wert": "3.804 $",
+   "delta": 0.5099331780512584
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.294 $",
-   "delta": -0.3016859697973224
+   "wert": "47.253 $",
+   "delta": -0.8961095247533709
   },
   {
    "name": "Ethereum",
    "wert": "1.445 $",
-   "delta": -2.243338326488855
+   "delta": -3.135461271443857
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -3.4314859401072604
+   "delta": -3.728884663548313
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,18 $",
-   "delta": -2.3692140586019983
+   "wert": "81,24 $",
+   "delta": -0.4289696698124401
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,118 @@
  },
  "items": [
   {
+   "id": "0e3d0b15df40fa59",
+   "k": "trading",
+   "titel": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
+   "t": "Laut einem NYT-Bericht haben Anthropic und OpenAI eine ernsthafte Schwachstelle in der elliptischen Kryptografie entdeckt. Die Schwere ist noch nicht bestimmt, einige Quellen sehen eine praktische Bedrohung.",
+   "e": "",
+   "tk": "BTC, ETH",
+   "p": false,
+   "s": 7,
+   "x": "Der Kursdruck hat laut Meldung einen klaren Auslöser: ein NYT-Bericht über eine Schwachstelle in der elliptischen Kryptografie, deren Schwere noch offen ist. Kurzfristig spricht die Unsicherheit eher für eine Fortsetzung der Schwäche, solange unklar ist, ob Bitcoin und Ethereum praktisch betroffen sind. Für eine Gegenbewegung bräuchte es eine Entwarnung oder einen klar begrenzten Befund; wichtig sind Stellungnahmen der Entwickler und weitere Berichte zur Schwere des Fehlers. Die Einschätzung ist unsicher, der Ausgang offen.",
+   "r": "baerisch",
+   "link": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+   "quelle": "The Block",
+   "zeit": "2026-12-08T05:13:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "aa9f5062ab444ed1",
+   "k": "trading",
+   "titel": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+   "t": "Bitcoin-Entwickler stellen ein Post-Quantum-Upgrade vor, das auf dem Signaturverfahren SHRINCS aufbaut. Große Industrieunternehmen sagen Unterstützung zu.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+   "quelle": "The Block",
+   "zeit": "2026-12-08T05:11:37+00:00",
+   "tag": null
+  },
+  {
+   "id": "2b014e06db5c4075",
+   "k": "welt",
+   "titel": "KOMMENTAR - Israels prekäre Regierungsbildung: Eisenkot spielt Vabanque gegen Netanyahu",
+   "t": "Oppositionsführer Eisenkot kündigt eine Minderheitsregierung in Israel an, ohne die dafür nötigen Stimmen sicher zu haben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/meinung/israels-prekaere-regierungsbildung-eisenkot-spielt-vabanque-gegen-netanyahu-ld.10085272",
+   "quelle": "NZZ",
+   "zeit": "2026-12-08T05:09:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "660c80fd761250bc",
+   "k": "deutschland",
+   "titel": "Vater verlässt Familie: „Sechs Wochen nach der Geburt sagte mein Ex-Mann, ihm sei alles viel zu viel“",
+   "t": "Vier Frauen berichten, wie sie nach der Geburt von ihren Partnern verlassen wurden und in eine Krise gerieten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/besser-leben/familie/wenn-der-partner-sich-kurz-nach-der-geburt-des-kindes-trennt-vier-muetter-berichten-accg-201750139.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-08T05:07:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "2c351ce0f053a719",
+   "k": "deutschland",
+   "titel": "F.A.Z. Frühdenker: Der Streit um die Rente geht weiter",
+   "t": "In Magdeburg könnte heute der erste AfD-Ministerpräsident gewählt werden. Die Koalition verschiebt den Zeitplan für die Rentenreform.",
+   "e": "Die mögliche Wahl eines AfD-Ministerpräsidenten wäre ein politischer Einschnitt, und die Verschiebung der Rentenreform betrifft alle Beitragszahler.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/wird-die-rentenreform-zur-belastungsprobe-fuer-die-union-faz-fruehdenker-201753900.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-08T05:06:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "629db5ecd43963ab",
+   "k": "finanzen",
+   "titel": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Daily Reflector",
+   "t": "Eine Zinserhöhung der Fed wird erwartet, während die Inflation hartnäckig hoch bleibt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaTRkZl9kNzBCNWpjRTZMWlgyYzVMdDBDS09XMEZDQ2QxcTZ0UGhkd1ZtaTkzOXF2akVSbzBqSVRVdjVjbnd0YVAtQjNJWmZWWE9mdkhlcUNnLXlHSVY2V2JUanpkV015VWNRS3pmSEw0UGRSNXl3dEg0S1p3WExZLTgtVklUZk5CREQ5ODZjMS1YS2lOM0FEQnRoaThMVWRpRGl1ODkzY2pLR3F3a1h0aFA4SGFZcFdSZGFCTmw0eWpxb05BQnVYUnRIa3ZTODl1dFVQMk82OENpX01mSld5U2pDR3BYZHNOdWxaZExrNU90WmVtanpsbVZmclFLeWM?oc=5",
+   "quelle": "The Daily Reflector",
+   "zeit": "2026-12-08T05:01:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "9667d4aca1630fbb",
+   "k": "trading",
+   "titel": "Warum ist der Bitcoin-Kurs wegen Sorgen um Quantencomputer stärker gefallen als der Ethereum-Kurs? Tom Lee gibt eine Einschätzung - BeInCrypto",
+   "t": "Der Bitcoin-Kurs ist wegen Sorgen um Quantencomputer stärker gefallen als Ethereum. Tom Lee äußert dazu eine Einschätzung.",
+   "e": "",
+   "tk": "BTC, ETH",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfbVpiUFFHSTd2N2tFUGFXS1dwU2NUak9jUlZXbHZhcElKbFVxdGhQQWptb3o1VVFuT1hQZFNZbFo0THBQTW1vdVJGbTFwa3M4T1VoZlVMb05PaktrNXhJQnN1WEJVQzVKWGFDOUtrTnRsZG8?oc=5",
+   "quelle": "BeInCrypto",
+   "zeit": "2026-12-08T05:01:00+00:00",
+   "tag": null
+  },
+  {
    "id": "cd334f4573694b20",
    "k": "finanzen",
    "titel": "Der Elektroindustrie gehen die Chips für Künstliche Intelligenz aus",
@@ -145,6 +262,38 @@
    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html",
    "quelle": "Tagesschau Wirtschaft",
    "zeit": "2026-12-08T05:00:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "b715d4757b00e17b",
+   "k": "trading",
+   "titel": "iPhone-Konzern: Apple eröffnet Zentrum für App-Entwickler in Berlin",
+   "t": "Apple eröffnet in Berlin ein Zentrum für App-Entwickler, den ersten Standort dieser Art in Europa.",
+   "e": "",
+   "tk": "AAPL",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/technik/it-internet/iphone-konzern-apple-eroeffnet-zentrum-fuer-app-entwickler-in-berlin/100275879.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T05:00:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "f891a29f5d497960",
+   "k": "trading",
+   "titel": "Börse heute: Fed-Sitzung beginnt, AutoZone, GameStop und Lululemon legen Zahlen vor - AktienCheck.de",
+   "t": "Vor der Fed-Sitzung legen AutoZone, GameStop und Lululemon Zahlen vor.",
+   "e": "",
+   "tk": "AZO, GME, LULU",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWmdPY3djNXNXMEJvNXRCR0p4RlNtTTA1OEd0Mlo5Yzh0RERoOVk5dnp6aXFJaVV1M01uWWtSU1FyMC1Gc2dCcmRvZTI4NDJhdDQ1WmNabUkyZnBqYS1aY2dwMnQtM19oMTJOV0lRVnRoTkl6NEVldnpwODdCbGptSjVBNlplT0k2aWc?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-08T04:57:20+00:00",
    "tag": null
   },
   {
@@ -337,6 +486,22 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSmp1LTZ0bndiSGtpTHdUOHVFZmx5TDgzdnhXU1hncS11VWRFR0ZtS0R4RUlBSzM4U3AxeDhRUEJCcnp1Q0NLZXlHanZSdV90Y1ZtU25Id2ZiZFNDTmtzUlN0TkhGZWNDTXYzaHZkQjlkVkozM1NFV21HbER1emhXc0wtR0lib0FWX25jdmtxcnpRYnNuYTRRWlhYMk1NRWUxTFNJ?oc=5",
    "quelle": "Frankfurter Rundschau",
    "zeit": "2026-12-08T04:10:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "09afc51005d9db6d",
+   "k": "trading",
+   "titel": "Valneva vor Halbjahreszahlen: Was für die Aktie jetzt auf dem Spiel steht - Finanztrends",
+   "t": "Vor den Halbjahreszahlen von Valneva wird erörtert, was für die Aktie auf dem Spiel steht. Es handelt sich um eine Vorschau.",
+   "e": "",
+   "tk": "VALN",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckZJajBRaXg1Y0I1MHpSc0owTDVmOFBLeGlDLWVxQjd0VUFrYWlBbHp4ME9USnBkc19WQUpMS0NQNzZoWlB0ZXJQZ3MwWVJmR1dIcjQxcDhOTW5kZkxkdk5GSTVrU2N2WG5HOTRTT1JLUnVMX1RHSTBMVE5qRFo4UG5qc0Q3Zm5oLUY1RlhIclEtRWVmeG9zLU9Gd1JjNWh2?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-08T04:08:20+00:00",
    "tag": null
   },
   {
@@ -4171,6 +4336,22 @@
    "tag": null
   },
   {
+   "id": "d692bddc509c6b71",
+   "k": "usa",
+   "titel": "TikTok-Vergleich: 300 Millionen Dollar für Trumps Bauprojekte? – Wer entscheidet über das Geld, und was heißt das für Anleger? - AktienCheck.de",
+   "t": "Im Zusammenhang mit einem TikTok-Vergleich sollen 300 Millionen Dollar für Trumps Bauprojekte vorgesehen sein. Offen ist, wer über das Geld entscheidet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU3JXZDU3MzM1UElia3ZzWHVvMlRNVGFrV1ZjTENjSWJhVi1LMThzVV9aSlRtTkEzbG5GcTdoRHZzMy1pZFRSeXVNaURfb0xuRWJTT1hhNFhvUzM4VkQxRmdQMEgyRldpMFpjc0V6eXhTdXdrMkt6UWR1dmVGbGdZLTRSU0lkSG8zMk1fZmlKRDlBMEVlQmw2emxGcEpDelpf?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-07T18:20:37+00:00",
+   "tag": null
+  },
+  {
    "id": "b8fd6fc69250b4b2",
    "k": "deutschland",
    "titel": "ARD-Umfrage: Leichte Verschiebung nach rechts",
@@ -6368,182 +6549,6 @@
    "quelle": "Tagesschau",
    "zeit": "2026-12-07T14:54:23+00:00",
    "tag": null
-  },
-  {
-   "id": "1f5ddce356a96386",
-   "k": "deutschland",
-   "titel": "Audi-Aufsichtsrat stimmt für US-Werk – und trifft Entscheidung über gefährdetes Werk in Neckarsulm",
-   "t": "Der Audi-Aufsichtsrat hat die milliardenschweren Pläne für ein neues Werk in den USA abgesegnet. Außerdem einigten sich Unternehmen und Arbeitnehmer auf eine Pe",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/article6b16c3e585c5a949b450c65c/audi-aufseher-stimmen-fuer-us-werk-und-treffen-entscheidung-ueber-gefaehrdetes-werk-in-neckarsulm.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T14:53:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "89a9d62e6c976e7a",
-   "k": "trading",
-   "titel": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision - CNBC",
-   "t": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision CNBC",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2ZRdmF3UWQ4VWdITjlqTU5SVUxrWlNBcG13U1JsWVNzSWF5N0UtVWdNdnlnNnZkb09sVFNQSjhJMEw3UXJsMk5KZWNZZjdoQWlCMVVrWUhFdGlZUW52ZE54Wm1QUkhYc0ZGVTRER01QUjlObUVVQkNtdlpQZ2g4NHh2S3lNbXZSRmpLSG4wSGJPZTYyVENrVTVsQnlEd0RJN0FmcE1PNWlJdloxZnljTDlRamUzdG9kei13?oc=5",
-   "quelle": "CNBC",
-   "zeit": "2026-12-07T14:53:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "2281d8538bba9d2f",
-   "k": "deutschland",
-   "titel": "Wirtschaftsweise: Der Sachverständigenrat überschreitet seine Befugnis",
-   "t": "Der Verhaltenskodex der Wirtschaftsweisen eröffnet die Möglichkeit, dass die Mehrheit Beiträge unliebsamer Ratsmitglieder entwertet. Rechtens ist das nicht, wer",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/verwaltungsgericht-urteilt-gegen-verhaltenskodex-sachverstaendigenrat-ueberschreitet-befugnisse-201752037.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-07T14:53:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "45be926d92676c67",
-   "k": "nrw",
-   "titel": "Borussia Dröschede belohnt sich für starkes Spiel gegen Fleckenberg/Grafschaft - Ikz-online",
-   "t": "Borussia Dröschede belohnt sich für starkes Spiel gegen Fleckenberg/Grafschaft Ikz-online",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3NwOGxqLU9UZ1g5SWw0R29HeDRQSWFFYkpka0VBYURrNld2NHp4M3hpVUtGVUFQTXVaYlZoV1FiSE5McWJlMTNlNktsd2JWdjBXdkR1ZlhoTEdaRGNJeFFITVBlcjJWM3lYYnAteTdJaUtpaUhYZnltdDNLSklEdlFsX1FqMDdhTWxaWlNYVWpsYWo1azdHWWlWQ01zVGtlanJUWnFIZ0tkaloyT1NLZmlES0Jmb1JTWW9SeWFlbGo3WnN1bGJJb3o5UTN5NWZBVnBmRzB3WWRLSDZaX2pOT3I4Ml9ZZjY0ZVF4NHZCSUYwd0twZDFUaS1HZjI?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-07T14:52:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "77583199d4a9592a",
-   "k": "welt",
-   "titel": "DIE NEUESTEN ENTWICKLUNGEN - Krise bei Volkswagen: Neue Hoffnung für das Werk der VW-Tochter Audi in Neckarsulm",
-   "t": "Der Volkswagen-Konzern steht vor einem einschneidenden Umbau. Bis 2030 wird Europas grösster Autobauer 50 000 weitere Stellen abbauen. Die wichtigsten Fragen un",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/umbruch-bei-vw-was-in-den-kommenden-tagen-zu-erwarten-ist-ld.10020783",
-   "quelle": "NZZ",
-   "zeit": "2026-12-07T14:50:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "cddeada0474220ad",
-   "k": "finanzen",
-   "titel": "Federal Reserve: Market pricing above expected rate path - Rabobank - www.tmgm.com",
-   "t": "Federal Reserve: Market pricing above expected rate path - Rabobank www.tmgm.com",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNm0ySW9lYkdRdjg4WEhzSDJLQVp6WlRFS2dYV0s5Y0xDaVhhODFDNGJsUjRnYzF3SFdvNkd2dHdXZE9qVzh3M051SUo4dTV3OU9UMzhsY21tdENabE9HdmxYTDJVZU1RUGhlRVhlS0FESnlKdUpmQ010RTEyOV95d284ZHZUeThlOU0xdWxkSXJkNEw5d0lBbzZUNXJBd3dISjlUNE9jd1ZlWlNWOVAyeExIeUd5RjlLdUhhY0ZGVFVTeGFPZlcyQg?oc=5",
-   "quelle": "www.tmgm.com",
-   "zeit": "2026-12-07T14:49:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "9dd281f7699ea4c4",
-   "k": "nrw",
-   "titel": "Erleichterung über Dreier nach sechs sieglosen Spielen - Ikz-online",
-   "t": "Erleichterung über Dreier nach sechs sieglosen Spielen Ikz-online",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTFRtSldpZTFzdzBnNUg0OHUySlhzY0hPeG82NUR2SWVzODFoNmtEOFF5QWVBaEFEenNGZTZ1NXVnbWpnYVFGUGItNUtreXRsSThjSUJuUFoyZ3NmUmhwQnh0WHB4T1paU2FESDVYRzdQcHUzXzk4aUg3NzU0UFpkbTZJQUlRSy14U2FvUkhXTE1mNElMUjBNWE1PTC1SREdpVjNyTUJmVzh5clJQTFhUcm5KcU9PbUdaRkFjUVcya19fTXFVRlhwZ24tUTIzdGU0WGpNU0pranVrU0kw?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-07T14:49:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "1fe9f942224092a9",
-   "k": "finanzen",
-   "titel": "Federal Reserve meeting and Medicare open enrollment - KTVU",
-   "t": "Federal Reserve meeting and Medicare open enrollment KTVU",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kZmI1Tl9RYkZ6Ty1GeXJXS0V6SUJJWkNheFQ2dVk2X1lhZUZkZVRydFZjNDdRaVBKejZ5OV95STVYUEZGVXNoVUFJejZBdFBwWW80Mld5VnZxMkXSAWBBVV95cUxQb0pGbi1JaWV4SWpGUFAwUjdGTWR2SFRvOXNIZGtEcGtmMm5udWk3U05QS1lJLVhUaGtFb2RpZVVqZEVPOU5vbUxzR2swNW11bUtwNXlFbWgzVmJ3cVUzYlk?oc=5",
-   "quelle": "KTVU",
-   "zeit": "2026-12-07T14:48:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "949b0076af6cfb0b",
-   "k": "trading",
-   "titel": "Bitcoin-Kurs: Fallendes Messer oder historische Kaufchance? - sharedeals.de",
-   "t": "Bitcoin-Kurs: Fallendes Messer oder historische Kaufchance? sharedeals.de",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa1JlWlVxSkZXZFdxR3VsWjZNU1R6OENsenJvTW0zWFhJaE1DWW5BazhLOXpUbW1NZ0dITjBfdmVsT2JGbVFmMUJJa3FEeGdBbUdNZTlLOEFTbXVBYzVXa3puV09KRGtYX3hfRmFqRl94Qk5MSzNnSFpRbGZkbmthOWowQQ?oc=5",
-   "quelle": "sharedeals.de",
-   "zeit": "2026-12-07T14:47:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "2e9961c64495b389",
-   "k": "finanzen",
-   "titel": "Eigenheimrente: Das bringt der Nachfolger des Wohn-Riesters",
-   "t": "Die neue Eigenheimrente erleichtert ab Januar den Schritt in die eigenen vier Wände. Was die einzelnen Produktvarianten auszeichnet und warum Gutverdienern hohe",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/eigenheimrente-das-bringt-der-nachfolger-des-wohn-riesters/100274243.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T14:47:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "d4db0f7934190e74",
-   "k": "finanzen",
-   "titel": "Industrie: Audis Aufseher stimmen für US-Werk – Der Standort Neckarsulm soll bleiben",
-   "t": "Der Audi-Aufsichtsrat gibt seine Zustimmung für den Bau einer Fabrik im US-Bundesstaat Georgia. Parallel soll das Werk in Neckarsulm auch nach 2031 bestehen ble",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/audi-aufseher-stimmen-fuer-us-werk-neckarsulm-soll-bleiben/100275746.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T14:47:13+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6581,7 +6586,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 33
+    "n": 34
    },
    {
     "name": "FAZ Finanzen",
@@ -6647,7 +6652,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "Decrypt",
@@ -6657,7 +6662,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "Yahoo Finance",
@@ -6699,13 +6704,12 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6730,7 +6734,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 35
+    "n": 33
    },
    {
     "name": "Google News Fed",
@@ -6738,9 +6742,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
