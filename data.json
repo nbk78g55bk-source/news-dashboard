@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-08T11:16:33.015047+00:00",
+ "aktualisiert": "2026-12-08T11:31:27.982523+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,21 €",
-   "delta": 0.3600782778865108
+   "wert": "128,35 €",
+   "delta": 0.47358121330722813
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,30 €",
-   "delta": 0.9687234137643719
+   "wert": "44,37 €",
+   "delta": 1.1396752672992116
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.784 $",
-   "delta": 0.3386156855046975
+   "wert": "47.855 $",
+   "delta": 0.34452805252646035
   },
   {
    "name": "Ethereum",
-   "wert": "1.457 $",
-   "delta": -1.5893881190095542
+   "wert": "1.461 $",
+   "delta": -1.3659403755955588
   },
   {
    "name": "Gold",
-   "wert": "3.806 $",
-   "delta": 0.5733447181336171
+   "wert": "3.810 $",
+   "delta": 0.6790306182709038
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.803",
-   "delta": 0.016010571967939313
+   "wert": "25.814",
+   "delta": 0.057096863475902815
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,47",
-   "delta": -3.3963896006367955
+   "wert": "22,33",
+   "delta": -3.9982812542153856
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.784 $",
-   "delta": 0.3386156855046975
+   "wert": "47.855 $",
+   "delta": 0.34452805252646035
   },
   {
    "name": "Ethereum",
-   "wert": "1.457 $",
-   "delta": -1.5893881190095542
+   "wert": "1.461 $",
+   "delta": -1.3659403755955588
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -3.141244154852549
+   "delta": -2.637230460723213
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,46 $",
-   "delta": 1.0663116817733354
+   "wert": "82,37 $",
+   "delta": 0.9560040410826032
   },
   {
    "name": "EUR/USD",
@@ -148,6 +153,150 @@
    "tag": null
   },
   {
+   "id": "9e699c799ff29630",
+   "k": "finanzen",
+   "titel": "Finanzen - Designierter EZB-Chef Hernández de Cos will Preis- und Finanzstabilität bewahren - Deutschlandfunk",
+   "t": "Der designierte EZB-Chef Hernández de Cos will die Preis- und Finanzstabilität bewahren.",
+   "e": "Die Personalie an der Spitze der EZB ist für Zinserwartungen und den Kurs der Notenbank relevant.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZUtJb09QNjVqSjRPMlo4aGdybWZEQ3ZBQmtOSWVPcmRuQVdIZFBsSDI3SHR0aTFxVGgzeUh6RWE1bWh3dThTSHNjbF9WNXl6UmpGakNxLU9kQ0FIcVVNZHJVZlpER1FDTkxMSXBWQ1lWbkgwSGpaTmRLT2ZIZklIVFZrM3JtY3JBLXJkZHVTM1U3SkU0c0xqRjVsYW1VMlNqNFN5Z1NVSW5SUm1ZS3RnNEpMYXBJMHZTOVFWSw?oc=5",
+   "quelle": "Deutschlandfunk",
+   "zeit": "2026-12-08T11:28:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "9c9f1f2d4d34e079",
+   "k": "deutschland",
+   "titel": "Rentenreform der Bundesregierung kommt später als geplant",
+   "t": "Die Rentenreform der Bundesregierung kommt später als ursprünglich geplant.",
+   "e": "Die Verzögerung betrifft die Planungssicherheit bei Renten und Beiträgen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1697390.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-08T11:27:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "1517d6c9a64dac02",
+   "k": "deutschland",
+   "titel": "Kanzler Merz hat vor Brandenburger Tor in Berlin das vierte Chanukka-Licht entzündet",
+   "t": "Bundeskanzler Merz hat vor dem Brandenburger Tor in Berlin das vierte Chanukka-Licht entzündet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1697392.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-08T11:25:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "dbb75966473eb351",
+   "k": "finanzen",
+   "titel": "Schufa-Umfrage: Buy now, pay later: Fast jeder Dritte zahlt Mahngebühren",
+   "t": "Laut einer Schufa-Umfrage nutzten 38 Prozent 'Buy now, pay later' in den vergangenen sechs Monaten, fast jeder Dritte zahlte schon Mahngebühren.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/schufa-umfrage-buy-now-pay-later-fast-jeder-dritte-zahlt-mahngebuehren/100276007.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T11:23:37+00:00",
+   "tag": null
+  },
+  {
+   "id": "097575a0fca20c89",
+   "k": "welt",
+   "titel": "EU: Wie Ankara gegen „Made in Europe“-Regeln lobbyiert und Brüssel verärgert",
+   "t": "Die Türkei wirbt dafür, in der Türkei hergestellte Autos als 'Made in Europe' anzuerkennen, stößt in Brüssel aber auf wenig Unterstützung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/eu-wie-ankara-gegen-made-in-europe-regeln-lobbyiert-und-bruessel-veraergert/100274006.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T11:21:19+00:00",
+   "tag": null
+  },
+  {
+   "id": "435db106867ed487",
+   "k": "finanzen",
+   "titel": "US Dollar faces downside risks from hawkish Federal Reserve pricing - BNY - www.tmgm.com",
+   "t": "Laut BNY bestehen für den US-Dollar Abwärtsrisiken, falls die Fed-Erwartungen restriktiv bleiben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY0htLXdiamNiVWN2N3UzVTBjTS1lVkt2allRb3BMcU5LbXlJRlBGbzYwSXpqZzJPaGctbTVOLW03WkxBZzNIbmdBZjdyMTYyUVdhcGZUeW5vSkdRSEdtY0p3M2JQT2wzaTBrV2xNQ1JZRnFYQjRxQUZfMERmT3laa2lQdElQS1JrVkFLMWtpOFBSZFhGRDduYTJ1cUxQdnBpc2x1eXA0U3pVYmlELTNsS2tKYU1Pd29WVklwcEpxa1pQNUpGTTVwT2d2ZHZuaWVja094Smxxdy1aVGFf?oc=5",
+   "quelle": "www.tmgm.com",
+   "zeit": "2026-12-08T11:19:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "62d542c36d5ef695",
+   "k": "nrw",
+   "titel": "Vor 60 Jahren: Wie Heinz Kühn NRW und die Bundespolitik veränderte - FAZ",
+   "t": "Ein Rückblick auf die Amtszeit von Heinz Kühn in NRW und seinen Einfluss auf die Bundespolitik.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGpjLS03MlFlTGhRSWl3cXNhV1A3cWRURGw1TTg0a2xhN3MtNGl5UFRxZmxJcHloSjVMUzFJSGQyemU1MmUwa21BTVJoaDJzaWV4ZHNaY2tDa3ZrRVZTSE5XU0hRY1lNWlN3OElSTk5KeVVRWWlRaEFuME1pTzZyc2JCSDIyeVBMV05zZWx1T1J1NWRlZlRNLVNTN2tsVlc0VW5XRTQ2aUxfbTBsYnVmU1pJME8tQXIxano0ZlJzc0U1Yzc0OVZtUEd3?oc=5",
+   "quelle": "FAZ",
+   "zeit": "2026-12-08T11:13:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "f2dcf0f3265f40fe",
+   "k": "nrw",
+   "titel": "Vor 60 Jahren: Ein sozialliberales Vorbild für den Bund",
+   "t": "Vor 60 Jahren entstand in Düsseldorf eine sozialliberale Koalition auf Landesebene, die als Modell für die Bundesregierung in Bonn diente.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/vor-60-jahren-wie-heinz-kuehn-nrw-und-die-bundespolitik-veraenderte-accg-201747335.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-08T11:13:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "383526835b883e86",
+   "k": "deutschland",
+   "titel": "SPD-Chef Klingbeil beteiligt sich an Protest vor Magdeburger Landtag",
+   "t": "SPD-Chef Klingbeil beteiligt sich an einem Protest vor dem Magdeburger Landtag.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1697386.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-08T11:13:47+00:00",
+   "tag": null
+  },
+  {
    "id": "8c06566de64c91c7",
    "k": "finanzen",
    "titel": "Super-Mittwoch am 9. Dezember: Fed-Entscheid um 20:00 Uhr, Bundestag ab 10:30 Uhr, Kabinett – welche Termine DAX und Anleger jetzt im Blick haben – wo liegt der größte Überraschungsfaktor? - AktienCheck.de",
@@ -161,6 +310,38 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa29lSXpqNVhsTV9jR09KUC14MHMtSmR0Rlc4a0o5Sm1KMW9udVdocEtLQk41emJDX0hRSWpPZWpfQy15aktvQWt6VVVMOXowYURZRy1UWm1qczhvNnFEcUYwVjhVbmtrUWxxdk42MU5YMWoxLS1QTXFxWTBrQnkzQWNVOEhKWkJkZ19BM0R0X3NkV0tVVzBNQ0NjNjlac0xjOVhmSHZ6NWViTFU?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-08T11:11:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "34d850efb76f09b0",
+   "k": "nrw",
+   "titel": "Umwege fahren: Brückencheck sorgt für Sperrungen der B1 bei Neuss an zwei Terminen - WDR",
+   "t": "Wegen eines Brückenchecks kommt es bei Neuss an zwei Terminen zu Sperrungen der B1.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWjNpQ0REaTNOTGlQUnlBY1d6OXVRNndsNHBtakV5QkRGLXFnNmxGNjdNcUN4T1ktTElkMkhieWNMYVJMM0cxNS1Wd0VzRG1Gc3QxMXdsWXdaYVZkSkExaTE4T2NJT0hQbEJHQnAxRmw2Z0JoNGpFX0JOcjZUeGh4cU9zSkEycWVROVdmaEJR?oc=5",
+   "quelle": "WDR",
+   "zeit": "2026-12-08T11:10:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "c94ae38b2011fc86",
+   "k": "deutschland",
+   "titel": "Sachsen-Anhalt: Zweiter Wahlgang im Magdeburger Landtag",
+   "t": "Im Magdeburger Landtag scheitert der AfD-Kandidat Siegmund im ersten Wahlgang der Ministerpräsidentenwahl, danach wird die Sitzung unterbrochen.",
+   "e": "Das Ergebnis zeigt, dass der AfD-Kandidat im ersten Wahlgang keine absolute Mehrheit erreicht.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-zweiter-wahlgang-im-magdeburger-landtag/100275839.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T11:08:54+00:00",
    "tag": null
   },
   {
@@ -308,6 +489,70 @@
    "tag": null
   },
   {
+   "id": "812bd9d9b8831680",
+   "k": "trading",
+   "titel": "Daimler Truck Aktie News: Daimler Truck gewinnt am Dienstagmittag - Finanzen.net",
+   "t": "Daimler-Truck-Aktie gewinnt am Dienstagmittag an Wert.",
+   "e": "",
+   "tk": "DTG",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcHhJbHNOLTU3Uk9zbUpWOXVxN1g4c2pYSFZ5MjR5UmlZZ0RxNUNNcUYwWk1tRTdRZjJBQXRuNVJkY3RFYi10cjl6RUJudGo5YmpIRVRBMElNcU90SlVDOVgwYVNyNGNENkdWUWJkOU1tUEd3X3Y1ckxTcXFQUG5KQzNyQnVwc0Y2WUh2LUc2NGZDeVF4bHdQcV9B?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T11:04:37+00:00",
+   "tag": null
+  },
+  {
+   "id": "99efbe4c550ac880",
+   "k": "trading",
+   "titel": "Münchener Rückversicherungs-Gesellschaft Aktie News: Münchener Rückversicherungs-Gesellschaft am Dienstagmittag im Plus - Finanzen.net",
+   "t": "Die Aktie der Münchener Rück liegt am Dienstagmittag im Plus.",
+   "e": "",
+   "tk": "MUV2",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT0VGdi03b29KX1I1dlpqTFZQS1Fod1h3RnNfeWJlRkxQOV9LYTVrWXJ4SzdNOEM3MzRnaUNMNEItZ0FzQlh6c1F0YURpTGZ5Q1ZwXy1JU2NsTjVFYmhFeldXeGxhVkJfVXBMNDVuNzdDNzNZNHB0eGxUMXV2LU1vZk1mQkktanRiT0NWMmpUeUpmQ2Rt?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T11:04:37+00:00",
+   "tag": null
+  },
+  {
+   "id": "6c57b74ac5bd69e8",
+   "k": "trading",
+   "titel": "Henkel vz Aktie News: Henkel vz am Mittag mit KursVerlusten - Finanzen.net",
+   "t": "Henkel-Vorzugsaktien geben am Mittag nach.",
+   "e": "",
+   "tk": "HEN3",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFZGckxaWGxCaVF5eUUwdGpWNzNTS0tnTFAxZ1NzQU90RFNReUU4TFpyNGxvbWtVdENEWDdYWHlVTHJ3VTRhd3JrRm9QcTNacEJWUTJweEtBWGJEeWlIQ1BneHMtM01yQVdFdU4tREk2SzBDbVVROEVLWVUxaThvSEJESWp4RmFtOU9qUi1KemRmZDlE?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T11:04:37+00:00",
+   "tag": null
+  },
+  {
+   "id": "9abaf3c3f4adaf78",
+   "k": "trading",
+   "titel": "Heidelberg Materials Aktie News: Heidelberg Materials am Mittag fester - Finanzen.net",
+   "t": "Die Aktie von Heidelberg Materials notiert am Mittag fester.",
+   "e": "",
+   "tk": "HEI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGdncWVTNTlDWktlQURNSW5oZ0dlVUF1X04tNk5VRzdicTgyM0pJWDlyaGJWYmdBVG9DS3E1cXJUYUZ4Y0VFaHptNjhxYnE2aEdsUThwbEszWUJFTTR4aFliMThUQ0g1Uy01T1BpYTZOd3RGNDR5SXBEQ1lMR3J2S1dBU0xDUGtteEhscFZReEN2WWZhbW16WE4xYkNXbi1Wa3g0?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T11:04:37+00:00",
+   "tag": null
+  },
+  {
    "id": "86465bc76d7d9cce",
    "k": "deutschland",
    "titel": "Versorgung: Kasse zahlt Facharzt nur mit Überweisung – ab 2030 geplant",
@@ -449,6 +694,22 @@
    "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
    "quelle": "Decrypt",
    "zeit": "2026-12-08T10:52:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "e5a4f67b48e88f11",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Feuerwehr rettet fünf Bewohner - tagesschau.de",
+   "t": "Die Feuerwehr hat in Nordrhein-Westfalen fünf Bewohner aus einem Gebäude gerettet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRGpvZnYteU15Tzd1dlRKUjNoRlVzU3I3X2V2TjVfRmQ0dTYwem9yajJITmV3WFdYRXNINjhiUkF0ZEVjUE1tOV96aF9ETWRwVHlFcU9kb2VVQ1BxRGdIQVVXYVZCaS1jVks5Y0RObnRvODZ3MWRYWEsxMnhpRmJkNHphQVpoUllfYy0yTDVfbGZYQi1kQmFyV19sS3JPdUdoT1laQzBNMjBxUWFrSS1BR25VdWtIYXNIQU9KazVSRFdUN2piQWlncnRPUktRenl4UEhQWlRR?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-08T10:50:33+00:00",
    "tag": null
   },
   {
@@ -2455,7 +2716,8 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZXpOQm56cllQS3A0U2FDd2s0ZHUwSksxaE56Mkd2OWVUeG5fWXBseENpbzZIeTVVbmY0clkxZlVYampYSXNnMUprZHlSaGR6dFlnRE5Bb2FyTFY1Y1hweVMwaGYySFc0dklMYjhHbEcyV0JMdFE0ZFd6bzA5VVdPR2lPZVdYUnRDSTUtQWlmT2lNYWt1ZGRUUHlKQjlZLUg1S1lna0hla1dhU0tEU1E4cA?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-08T07:21:22+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "b0b78d0c7860413f",
@@ -6293,262 +6555,6 @@
    "zeit": "2026-12-07T21:49:00+00:00",
    "tag": null,
    "auch": []
-  },
-  {
-   "id": "0603910d08c9b47d",
-   "k": "trading",
-   "titel": "Philip Morris International Inc. Extends $2.0 billion and €1.5 billion Revolving Credit Facilities - Nasdaq",
-   "t": "Philip Morris International hat zwei Kreditlinien über 2,0 Milliarden Dollar und 1,5 Milliarden Euro verlängert.",
-   "e": "",
-   "tk": "PM",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQai1HSUhDcHF4UTBMR1M1TkQxU25wOVg4V2t6R1A4d2FSVi01bzhFX3laNENhbWNtY3RlenJsRUNOYjJjMm1NNENsS1kzTjdMZW4xLWl0dlhETEtVWUNueXpDa1lBazFHcmNVQm9lTUZhMDNyMnR4VktNQkZDNzVQS0RzdkxOVnYzbUl1NFZFQWNZYUIzaWx1OWVycXBWZ1J4azhPeFF2Q1plbkVTVG85Xy0tUGhWYWc?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-07T21:49:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "7117b31cc273d671",
-   "k": "trading",
-   "titel": "Lantern Pharma Inc. Reports Results from 2026 Annual Meeting of Stockholders - Nasdaq",
-   "t": "Lantern Pharma hat die Ergebnisse seiner Hauptversammlung 2026 veröffentlicht.",
-   "e": "",
-   "tk": "LTRN",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORzZrMHFrYzgwRi1uR3B1VUNxOHdhYy1sNkdsNEZ5SElaekduV0V0YlB6ZDlGMDVOOUNKSU5WWnlUYmxlRUN0R05KVUV5RGhSdFRHc0ZVOUJudGdxS0ZTMU55WjM1cDd3S2FKcEhoQ3c0aFVIZWJMMEpaNm1kelh2OGhOWE9ZVFpFal9VdXd5eV9kRVBPNVJoUnpHeElRR3hw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-07T21:49:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "8da524693d0d8e19",
-   "k": "trading",
-   "titel": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers - Investor's Business Daily",
-   "t": "Die Dow-Jones-Futures zeigen einen schwächeren Handelsstart; Nasdaq nähert sich einem bärischen Signal, Tesla, Nvidia, Anthropic und CrowdStrike gehören zu den größten Verlierern.",
-   "e": "",
-   "tk": "TSLA,NVDA,CRWD",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLUhjR21JcWJVYmR1SW9hQy1EaTdDelROVWxGcTh1WnBzUDJNdmJyc2pEY2Y2eTJiMDQxUDQ3WUZ3TTBDMEdZdXlYbncxeGphV2liQ1lhd1pud2VMNm1qVzhrdXlpZjMtbWF3MHhKYUtDejRhN3RLSVR1YlhfR1RpcE55WmNMR2hndlZRbG1NbWE4Z3RsREtzaFBORl9wLXBLbTc1TzcxQ0NFcy1QYk5JWmh5Mmd0QWlIWnlxTkdoUVNVQXEwRUVsaWo3WWJha2QwcGo5MzNYcGFia09P?oc=5",
-   "quelle": "Investor's Business Daily",
-   "zeit": "2026-12-07T21:41:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ad225f72daa28ca5",
-   "k": "trading",
-   "titel": "Etsy, Inc. Announces Board Leadership Update - Nasdaq",
-   "t": "Etsy hat eine Mitteilung zu einer Veränderung in der Führung des Verwaltungsrats veröffentlicht.",
-   "e": "",
-   "tk": "ETSY",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mVHRpYlBydnYxOVBieXlJVlVEZHU1ZzV2ZW9PQngyckNtT0ZkWS1LQmFaZUwxNGlYVHlnQXZqbXh4OGJPZGdzRk94RnhyTFdpMm5KVmREOXZLekpiMS1GelhBRjdUamw3ZTF4bXBsblI1WWQxM2VaNlNNYjJQQlk?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-07T21:39:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "826ba245b850af93",
-   "k": "trading",
-   "titel": "PRF Technologies Ltd. Provides Update on Supreme Court Appeal and Stay Motion Regarding Annual General Meeting Proposals - Nasdaq",
-   "t": "PRF Technologies informiert über ein Berufungsverfahren vor dem Obersten Gericht und einen Antrag auf Aufschub im Zusammenhang mit Beschlüssen der Hauptversammlung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWVRBSHF6aXMxYTM0UFVJQ0lTVW9SOWRqVGRWT0pnNUpuRDFCcklqOTlBTW00VFd0c2VKT29KZlVFWUxUT2kwRG5ydnlQckNQekZSdWpOOGNCOVRRZDVwR0tGSnlNckhQNzNsalBFamdJZVl1U3Q1bHhBNDhOalRxVFBEbkNkcmN0LVkxY3plcnRBcjVFUDE5OVpsUFJUWXB6NGZ0RVpYSUZHaE83QnozUTgyYkotelVQOWpmZ3B3TQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-07T21:39:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "b2dc6520a406970c",
-   "k": "trading",
-   "titel": "Capital One Financial Corporation Announces Presentation Schedule for Goldman Sachs 2026 U.S. Financial Services Conference - Nasdaq",
-   "t": "Capital One gibt die Präsentationstermine für die Goldman Sachs U.S. Financial Services Conference 2026 bekannt.",
-   "e": "",
-   "tk": "COF",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONHVyQ3ZPeGJLekxYdmQycHBCbmx0MmJQREZ2ZEJxVzMwdHlsVXh0N2lxdGRDWXRlMnotaC0zNVhrYkIwOVJjbmljVmlIT1JVYmZIZUxnLXEtSGxCbXd5VkJWRmdEbE5KWl9aQ3BybUNjNkxvbnBmRmpKQ1pRVkhEajRHRkpDbEY0VDVhZkd5VUtTSWZWMUJsTUY5Q2JLajJxS0YxOHg5bDhYRThFaVlOMGFwaG5yazRtZDZz?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-07T21:39:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ca271c5de1f56308",
-   "k": "trading",
-   "titel": "Strategy Aktie: Nasdaq100 Gewinner am Abend – Bitcoin-Vehikel hält sich knapp im Plus - AktienCheck.de",
-   "t": "Die Strategy-Aktie, ein Bitcoin-Vehikel, hält sich am Abend im Nasdaq 100 knapp im Plus.",
-   "e": "",
-   "tk": "MSTR",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOFk1V1A5ekZldHFFNG9WRFlKMmlzWjJSd1dzeGpITlZzbGtUWVNPT2lzS2c4R1BFZzJZWlpjTzlmT1c2ekhZaTRBX29aZUFqanhzTWFteUp6dWZjN0hkdzB0QlRkVDRxM0lFZHU5RXJaWUxMS1QyRGJIX3dXUkJLZjVvaVZCZGcwLVVHYg?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T21:37:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "115c69508964c35c",
-   "k": "trading",
-   "titel": "Coinbase Aktie springt um fast 8 Prozent: S&P 500 Gewinner des Tages Nummer eins - AktienCheck.de",
-   "t": "Die Coinbase-Aktie ist um fast acht Prozent gestiegen und war damit einer der stärksten Werte im S&P 500 an diesem Tag. Die Meldung nennt keinen konkreten Auslöser.",
-   "e": "Coinbase reagiert als Krypto-Handelsplattform oft stark auf die Stimmung im Bitcoin- und Krypto-Markt.",
-   "tk": "COIN",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbGV4ZTczazdkby1pY0l3UWkydUNVMFNZSUlCQ203X04xQ25GOXE2X3RnNHJEN0ZjUUdOa2hPNXJYOXBGSFNONzVubzNtaWNuSHVDYV9fTGI0WU5rcWxaODFhSThRa25MRXZqVHVubFpGUkVUb2pMWjhKdWV5dUlfNnBZVFEySjdWbUE?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T21:37:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "277afee4075b7167",
-   "k": "trading",
-   "titel": "Shopify Aktie: Nasdaq100 Gewinner am Abend – vom Kurssprung bleibt die Hälfte - AktienCheck.de",
-   "t": "Shopify gehört am Abend zu den Gewinnern im Nasdaq 100, ein Teil des Kurssprungs ging jedoch wieder verloren.",
-   "e": "",
-   "tk": "SHOP",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbm9DNERSbjFvUElEMHI4RUh3NUlRSmdFNGRtVGNiai1LTjZNejJGYmMybHlSZFBYdENLemQtVHQzUWJ4WnNQVDBRTVl3YW9YQk43M1BLV0RmM1VRMlkxU2VhS1dVVXNwS2FxanhYNnYtalB2dG10MXN6RmwyZ2FhaHVuSjNqZTFyOEtJ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-07T21:37:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "c81f1c688c979c0a",
-   "k": "welt",
-   "titel": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
-   "t": "Eine Untersuchung zeigt, dass Hisense-Smart-TVs einen Fingerprint des Bildschirminhalts an eine Werbefirma senden. Die übliche Datenschutzeinstellung soll das nicht verhindern.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
-   "quelle": "Decrypt",
-   "zeit": "2026-12-07T21:36:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "3538db0f617eaac9",
-   "k": "usa",
-   "titel": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike - HousingWire",
-   "t": "Trump kritisiert die Fed und sagt, der Immobilienmarkt sei wegen der Notenbank tot, kurz vor einer wahrscheinlichen Zinserhöhung.",
-   "e": "Der politische Druck auf die Fed vor einer möglichen Zinserhöhung betrifft auch Hypothekenzinsen und den US-Immobilienmarkt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96MXZMRkJBMDBCY2Q3dmlIWXlQWk1lX1hlckVNXzBpMnA2cEdodzhMcWNTUDZxSnVrV1Q0M0RtanJwMUprY19nTlRUWjhjRXMtMG1YcGJKV1I0a01XRW9HZ0V6VE13bHFLNENKdnFGWQ?oc=5",
-   "quelle": "HousingWire",
-   "zeit": "2026-12-07T21:32:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ce5220a5f0f525da",
-   "k": "trading",
-   "titel": "Materialise NV Reports Share Buy-Back Program Progress - Nasdaq",
-   "t": "Materialise meldet den Fortschritt seines Aktienrückkaufprogramms.",
-   "e": "",
-   "tk": "MTLS",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdDg1eld2SGJ5SlhhdUlsZFJjNnFWT2hEOHBVWFo0dEdia2tTclRUMjVqT0FnX1FzRHYwZGhteHdUSzhkQnppemxHSHVQX3RmUWlmSjREa3VJS1FqR09TaTMzenhkTjlwTTc2eThYOVhMbzI0LXV3aUhPaXkyM2NTcXp3UkRaUkdiYjZTeEdDMA?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-07T21:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "2438094c566b57b5",
-   "k": "trading",
-   "titel": "Opera Limited Ordinary Shares Begin Trading on Nasdaq, Replacing ADSs - Nasdaq",
-   "t": "Die Opera-Aktien werden als ordentliche Aktien an der Nasdaq gehandelt und ersetzen die bisherigen ADS.",
-   "e": "",
-   "tk": "OPRA",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOG1aX3o1b05KbjVna0E5aGRwVUNRTlpHVEE3RkNOM0VzWkMzeWRKWm1tWW9zeXIwMGEwVDJmcEtGLWdUaEFqZ18ycEphY2sxZFNzRlMtRWJNaDB4QTdSb0NTY3ZXRFRib0ozeF9HaGtVLWVVZThnTkdsR0s0OEtoMlNqenRrZ0V5TjBPcG5kNVlFb2tpbFhISXBJVHdoZw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-07T21:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "7751f042b02ae127",
-   "k": "trading",
-   "titel": "Bright Minds Biosciences Presents Data at AES 2026 Showing Sustained Seizure Reduction with Long-Term BMB-101 Treatment in Drug-Resistant DEE and Absence Seizures - Nasdaq",
-   "t": "Bright Minds Biosciences stellt auf der AES 2026 Daten zu BMB-101 vor, die eine anhaltende Reduktion von Anfällen bei Langzeitbehandlung zeigen.",
-   "e": "",
-   "tk": "BMBI",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbzVsQk16N3hXbnFZcXBKV05TYTUwUXlDTl9US3VtVlNLV2ZEV0RYb0xzTmtKVUdYUC1lZ0UyMkZ5NGlQQ0pJTkdXeEI4SGd3dFAzRHA0NUZWdW1nRjhoMXNGbUNFanVzRllhR1FCcGg1R20zQ19EM0p4RldrMjByYU5ubGZFS0E0VE9tNnNzU3N6Q2prSHJHS0Q1TEVaQ1VtQm4tV0xFdGJFMXBKZ0REekVBbEd6ZWIzWFpubw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-07T21:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a36b2577ef05708b",
-   "k": "usa",
-   "titel": "Grand Jury Indicts 17-Year-Old on Murder Charge in Subway Beating Death",
-   "t": "Eine Grand Jury hat einen 17-Jährigen wegen Mordes angeklagt, nachdem ein Mann in einer U-Bahn geschlagen wurde und später starb. Laut Polizei hatten drei Jugendliche ihn auf dem Heimweg von der Arbeit angegriffen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/us-news/grand-jury-indicts-17-year-old-on-murder-charge-in-subway-beating-death-81266db1?mod=rss_usnews",
-   "quelle": "WSJ USA",
-   "zeit": "2026-12-07T21:26:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a2d3b96b1b2bc0fc",
-   "k": "usa",
-   "titel": "NBC hit with FCC referral over 'patently false' and ‘antisemitic’ ad",
-   "t": "Jüdische Abgeordnete haben bei der FCC eine Beschwerde gegen NBC eingereicht. Sie werfen einer Werbung, die während einer Thanksgiving-Sendung von „Saturday Night Live“ lief, antisemitische Inhalte und falsche Behauptungen vor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/nbc-hit-fcc-referral-patently-false-antisemitic-ad",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-07T21:22:24+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6703,15 +6709,13 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 10
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6744,9 +6748,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
