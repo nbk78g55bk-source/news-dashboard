@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T23:45:59.359068+00:00",
+ "aktualisiert": "2026-12-08T00:01:21.817998+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.681 $",
-   "delta": 2.886605009571034
+   "wert": "47.501 $",
+   "delta": 2.3645726611691607
   },
   {
    "name": "Ethereum",
-   "wert": "1.452 $",
-   "delta": 1.448588097331408
+   "wert": "1.444 $",
+   "delta": 0.9598767454438193
   },
   {
    "name": "Gold",
-   "wert": "3.811 $",
-   "delta": 0.7348069360897158
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,50 %",
-   "delta": null
+   "wert": "3.803 $",
+   "delta": 0.5233513312804305
   },
   {
    "name": "Fed Funds",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.681 $",
-   "delta": 2.886605009571034
+   "wert": "47.501 $",
+   "delta": 2.3645726611691607
   },
   {
    "name": "Ethereum",
-   "wert": "1.452 $",
-   "delta": 1.448588097331408
+   "wert": "1.444 $",
+   "delta": 0.9598767454438193
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -2.4318533517988143
+   "delta": -3.178095102584414
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,21 $",
-   "delta": -2.333134684639926
+   "wert": "81,13 $",
+   "delta": -2.429346348538819
   },
   {
    "name": "EUR/USD",
@@ -136,6 +131,22 @@
   ]
  },
  "items": [
+  {
+   "id": "1cc29429543d9555",
+   "k": "usa",
+   "titel": "Trump gedenkt der Opfer von Pearl Harbor und ihrer Hinterbliebenen zum 85. Jahrestag : International : JKN - 재경일보",
+   "t": "US-Praesident Donald Trump hat zum 85. Jahrestag des Angriffs auf Pearl Harbor der Opfer und ihrer Hinterbliebenen gedacht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zODJ3Z0JCaUJJSWhjcnc4TlRiZHQ5Z0JKWWFZZkdzUTFsb3o0TnBHaDJZZkswX1NuYWF1ckFZMVJweDIweGl0Sm15RVVNbzM3M0dYTU42Rl9BVVd0RmhtRQ?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-07T23:46:00+00:00",
+   "tag": null
+  },
   {
    "id": "36c857f2997a7b76",
    "k": "trading",
@@ -6533,22 +6544,6 @@
    "quelle": "UNTERNEHMEN-HEUTE.de",
    "zeit": "2026-12-07T12:02:00+00:00",
    "tag": null
-  },
-  {
-   "id": "a70dea93f0c1f30d",
-   "k": "usa",
-   "titel": "Venezuelan nationals accused of using wigs, dresses in $730M healthcare fraud scheme, official says",
-   "t": "Bundesermittler werfen 31 Personen Krankenversicherungsbetrug vor. Dabei sollen 536.000 fiktive Versicherte angemeldet worden sein, was dem Staat einen Schaden von 730 Millionen Dollar verursacht haben soll.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/venezuelan-nationals-accused-using-wigs-dresses-730m-healthcare-fraud-scheme-official-says",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-07T12:01:11+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6704,7 +6699,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 11
+    "n": 10
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6734,7 +6729,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 30
+    "n": 31
    },
    {
     "name": "Google News Fed",
@@ -6742,7 +6737,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
+  ],
   "briefing": null
  }
 }
