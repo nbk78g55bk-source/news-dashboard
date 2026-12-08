@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-08T10:16:34.297987+00:00",
+ "aktualisiert": "2026-12-08T10:31:12.932389+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,47 €",
-   "delta": 0.5596868884540251
+   "wert": "128,41 €",
+   "delta": 0.5127201565557682
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,38 €",
-   "delta": 1.1579101316762763
+   "wert": "44,34 €",
+   "delta": 1.062177093696759
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,28 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "226,10 €",
-   "delta": 0.33281290267188623
+   "wert": "225,70 €",
+   "delta": 0.15531124340133484
   },
   {
    "name": "Bitcoin",
-   "wert": "47.473 $",
-   "delta": -1.0059864029794303
+   "wert": "47.530 $",
+   "delta": -0.7621389654106678
   },
   {
    "name": "Ethereum",
-   "wert": "1.442 $",
-   "delta": -3.7547950000307773
+   "wert": "1.445 $",
+   "delta": -3.2381212993307895
   },
   {
    "name": "Gold",
-   "wert": "3.807 $",
-   "delta": 0.5865554556507835
+   "wert": "3.806 $",
+   "delta": 0.5469232430993065
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.868",
-   "delta": 0.26721835995200394
+   "wert": "25.846",
+   "delta": 0.18074334452344853
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,24",
-   "delta": -4.385211602944472
+   "wert": "22,21",
+   "delta": -4.5141883858541565
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.473 $",
-   "delta": -1.0059864029794303
+   "wert": "47.530 $",
+   "delta": -0.7621389654106678
   },
   {
    "name": "Ethereum",
-   "wert": "1.442 $",
-   "delta": -3.7547950000307773
+   "wert": "1.445 $",
+   "delta": -3.2381212993307895
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -4.4680732047182685
+   "delta": -4.120148238583142
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,92 $",
-   "delta": 0.40446583762883126
+   "wert": "81,90 $",
+   "delta": 0.37995302858644386
   },
   {
    "name": "EUR/USD",
@@ -148,6 +153,86 @@
    "tag": null
   },
   {
+   "id": "aa02b5eb2cfb22d9",
+   "k": "trading",
+   "titel": "Bitcoin Kurs, 8. Dezember 2026: BTC stabil vor der Fed - Admirals",
+   "t": "Bitcoin notiert am 8. Dezember 2026 stabil vor dem Zinsentscheid der Fed.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzBfQThMc1Q1Z3V2QlljQ3ZCU2V6MWhmS05saUlRbUM2Mms3ZWdsRndHT1VRUXZnR19sVjhadUVQLUp5c00xMzBrMGtVQWhUenNSSl9waTFTWlFHLVYxaFhKNjYyN3ZBd3drbHdjaXQyZ0xVWElRNm10NWJpTmhmeUZPNVZwUmh4ZExPZUE2Rkw?oc=5",
+   "quelle": "Admirals",
+   "zeit": "2026-12-08T10:27:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "9185acd3e2950245",
+   "k": "deutschland",
+   "titel": "Synagoge in Köln: Anklage in Schweden wegen Terrorplänen erhoben",
+   "t": "In Schweden wurde Anklage wegen Terrorplänen erhoben. Zuvor waren in Deutschland zwei Iraker festgenommen worden, die einen Anschlag auf eine Synagoge in Köln geplant haben sollen.",
+   "e": "Die Ermittlungen führen über Köln hinaus nach Malmö und zeigen eine grenzüberschreitende Spur.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/schweden-erhebt-anklage-wegen-terrorplaenen-gegen-synagogen-accg-201755299.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-08T10:20:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "b3fb9f4e6f57fd2e",
+   "k": "trading",
+   "titel": "Thyssenkrupp erwartet weiter schwierige Bedingungen",
+   "t": "Thyssenkrupp rechnet im neuen Geschäftsjahr mit weiterhin schwierigen Marktbedingungen. Das laufende Restrukturierungsprogramm mit Einsparungen soll das Ergebnis stützen.",
+   "e": "",
+   "tk": "TKA",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/thyssenkrupp-jahreszahlen-ausblick-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-08T10:19:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "eae5df8d40256e9d",
+   "k": "welt",
+   "titel": "Ein Jahr Regierung Babis: Der rechtspopulistische Umbau Tschechiens",
+   "t": "Die Regierung Babis in Tschechien regiert seit knapp einem Jahr. Kritiker werfen ihr vor, Ukraine-Hilfen gestrichen und Medien sowie Kulturschaffende unter Druck gesetzt zu haben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-08T10:18:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "64825c0e6905366c",
+   "k": "trading",
+   "titel": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+   "t": "JPMorgan senkt das Kursziel für einen stark gefallenen Marktliebling und bleibt beim globalen KI-Zyklus konstruktiv. Die Bank verweist auf das Risiko einer Verlangsamung der KI-Investitionsausgaben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-08T10:18:00+00:00",
+   "tag": null
+  },
+  {
    "id": "d623a0a3cf592303",
    "k": "deutschland",
    "titel": "Ilse Neumann: Älteste Frau Deutschlands gestorben",
@@ -193,6 +278,22 @@
    "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/hackerangriff-nestle-untersucht-moegliche-cyberattacke/100275968.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-08T10:08:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "2c49381a449c39d7",
+   "k": "finanzen",
+   "titel": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zero Iran - Benzinga",
+   "t": "US-Aktienfutures steigen, nachdem Iran ein Angebot zur Straße von Hormus signalisiert hat. US-Finanzminister Bessent sieht dagegen keine Annäherung mit Iran.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPR0QzUjI1dGpDdkxxNXBYTURBWTEyRUNZUzJwb0NCcW9WN0l5M0xkV3UtbS1DTUFHUHgwNTBPWllCM3REcENhMFA2Q05BS29nSjFSUEc2Vk00ZnNFMzdnM3lEdmI1LVVESXZVbDh4anFab3VRZ3BVRUlrT0JpN0Vja01LZXdmOWFxeVZ6Z0p3YWxTYkFFOTNfdXFJMm1UalBnZXhkeG1kVW9vYjFXUmVSdkh1Z09NRVBxdTYxZUpOTHFHUVZ1dERFS1pyLUxRVVlLNVVlM2xsSDg0RFRsRnNmUEV6Y1h1blk4TGNXX19ReUJ5d2RmeWRNQkl0OFc1VUdJQ05qYVNJczBHM3lacXlSZUpIRHlfNmhNSkppdg?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-08T10:07:44+00:00",
    "tag": null
   },
   {
@@ -596,6 +697,22 @@
    "tag": null
   },
   {
+   "id": "621a8fadd7764d54",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Razzia in Bonner Burschenschaft: Verdacht auf Verwendung von NS-Symbolen - tagesschau.de",
+   "t": "In einer Bonner Burschenschaft gab es eine Razzia wegen des Verdachts auf die Verwendung von NS-Symbolen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMklvcE5jckpvWWwwZ21GejFmTDE5WmlEeGJrV0FPcnljT1lNel9SYlZBNGQ0Nkt0SWduNXdwc2lnR0RWeFlMUVdlUUs0MjlVdEQxSmFlYlVsZjUybm1LdzJkUVp3R0NtWXZ4N1VaVmZSZ0tHRFpBTGhqWUdLMXdOWEtCaU91MkV0SWlSRkRiZHVaRU9WZldWaWp0eEw3SVJPR2lmR1FNMTByQUUzb3NsQmF4cEdJb2tfakFnNE41b0RrUkQ1Z2QzUTBNLXdBZ3NuLW01VUJtUkpzUlY4WWc?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-08T09:18:32+00:00",
+   "tag": null
+  },
+  {
    "id": "6b569cf480f8bd67",
    "k": "trading",
    "titel": "BNB Chain: Flash-Loan-Angriff räumt PancakeSwap-Pool leer, rund 2,6 Millionen Dollar abgeflossen – wie sicher sind die kleinen Krypto-Pools? - AktienCheck.de",
@@ -817,6 +934,22 @@
    "link": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
    "quelle": "MarketWatch",
    "zeit": "2026-12-08T09:06:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "0df73464b38e06eb",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Nach Akku-Brand im August: B54 am Donnerstag teilweise voll gesperrt - tagesschau.de",
+   "t": "Nach einem Akku-Brand im August wird die Bundesstraße B54 am Donnerstag teilweise voll gesperrt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR0JtY0hRSkptTHVPdy14bXJFbHFISkxqRjdkNzFkWWRGd3J0ekVmd1labkF5VWhMQlI4Q09pTjlOUGZiT3FCZXhjeFBWUC11bmRENmpNZTFfdDctWlVhZkpiREVIdFBmYXhobXlNZzh4Skd3dWt1WThDZ00zUEViS004RHpDemdZdktSSGliTmNDS2F4eFNkSGI2OTN6Um1KOHRFd29MOEtPTVlWaEtnbUxFVHAyb0pvejZfVXUxM2tNTWRPdTZNcVBUMlZ5LVdtb3ludjZHaFY?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-08T09:05:00+00:00",
    "tag": null
   },
   {
@@ -1283,6 +1416,22 @@
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSVVBSjZwUkVxZ2RLQnhQQnhnNkh4cVpXOHpsd1BaWjlFN1NZb3Y0VkVwQllvUW93Q1psX2pIcVdJR2dRbWRJT1dDZmltakNoUHFJMVRZcjBIVVlER2xGMXRIMXhrc2lOdXY3eWtnV3NoYXlWOTMtOEx0b1VxNWRjLTFlYXhDMWVyQ3ZvQlZLR0JMdkpDMzJrNGJBWEtUdFQwUUVwZ0Y0ZGw5Q05YQ21rYUtHZG42U0VkeXFwLXg1UkdpdnNZOXlLRG03Sy1WYlFiQmtNRGV6OG0yZHRaa0tBZm02VE83T3FVU0ppdGJtb0gxNUhybEh0d0FR?oc=5",
    "quelle": "MarketScreener Deutschland",
    "zeit": "2026-12-08T08:21:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "790bda35573db3dc",
+   "k": "trading",
+   "titel": "Cloud-Sektor: EU überwacht Dienste von Amazon und Microsoft strenger",
+   "t": "Die EU-Kommission unterwirft das Cloud-Geschäft von Amazon und Microsoft künftig strengerer Aufsicht im Rahmen des Digitalgesetzes DMA. Ein stark wachsender US-Techkonzern ist davon nicht erfasst.",
+   "e": "Die Regulierung nach dem DMA betrifft zentrale Cloud-Geschäfte der beiden Konzerne und kann Margen und Wettbewerb beeinflussen.",
+   "tk": "AMZN, MSFT",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/cloud-sektor-eu-ueberwacht-dienste-von-amazon-und-microsoft-strenger/100275924.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T08:20:13+00:00",
    "tag": null
   },
   {
@@ -6404,150 +6553,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-07T19:59:00+00:00",
    "tag": null
-  },
-  {
-   "id": "e793969a0f7e0fc4",
-   "k": "finanzen",
-   "titel": "Cattle Getting a Monday Rally to Start the Week - Nasdaq",
-   "t": "Rinderpreise legen zum Wochenstart zu.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wSVdkVkVDb3ZBMkl3X2p2M2dxYWVNdWhJVEdUcFpLbWVCTkEteWVTMlIxMmI1eTZXRWczTWluamJONDNEeU5Rd2Y2OXdNTERnRDA1dmdyWkcySDZsY254Ul9TUC1sV3V2R3Bjek1yaDBRNF9WY0hLOHZ3?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-07T19:59:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e792cdef2b3cf35d",
-   "k": "trading",
-   "titel": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
-   "t": "Die Meta-Aktie entwickelt sich gegen die Schwäche des Techsektors. Analysten sehen laut Bericht frühe Zeichen einer Nachfrage nach dem KI-Gerät Muse Charm für 299 Dollar.",
-   "e": "",
-   "tk": "META",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-07T19:55:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "da3facefcba42b9d",
-   "k": "welt",
-   "titel": "+++ Iran-Krieg +++: Iran: Drei Öltanker nach Kollision mit Seeminen in Brand",
-   "t": "Nach Kollisionen mit Seeminen stehen drei Öltanker in Brand. Laut Bericht gab es nach einem F-16-Vorfall am Golf keinen größeren Kampfeinsatz; ein US-Kampfjet-Absturz wurde durch eigene Streitkräfte verursacht.",
-   "e": "Die Lage im Golf betrifft Öltransporte und damit Energiepreise, die wiederum Inflation und Notenbankpolitik beeinflussen.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-drei-oeltanker-nach-kollision-mit-seeminen-in-brand/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T19:54:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "8597de5a337a4e1f",
-   "k": "trading",
-   "titel": "Bitcoin volatility surpasses FTX collapse turmoil",
-   "t": "Die Volatilität von Bitcoin hat laut CNBC den Stand während des FTX-Zusammenbruchs übertroffen. Wie sich die Lage weiter entwickelt, sehen die großen Trader unterschiedlich.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-07T19:53:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "ff8e7ca9f7202d7d",
-   "k": "welt",
-   "titel": "China und Pakistan: Wadephuls vorsichtiger Optimismus",
-   "t": "Außenminister Wadephul besucht Pakistan und reist anschließend nach China, wo er nach Angaben der FAZ freundlicher empfangen wird als vor einem Jahr.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ausland/china-und-pakistan-wadephuls-vorsichtiger-optimismus-201752240.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-07T19:53:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "7f8c41d61cbfa0cc",
-   "k": "trading",
-   "titel": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
-   "t": "Eli Lilly argumentiert laut CNBC für Wachstum jenseits von Abnehmmitteln, während zyklische Sorgen die KI-Aktien belasten.",
-   "e": "",
-   "tk": "LLY",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-07T19:47:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "b701ccd360d19412",
-   "k": "usa",
-   "titel": "Supreme Court transgender case takes bizarre turn as Justice John Roberts questions child sacrifice in NYC",
-   "t": "Im Supreme-Court-Verfahren zu einem Transgender-Fall stellte Richter John Roberts eine hypothetische Frage zu Kindern in New York.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/07/us-news/justice-roberts-in-transgender-runaway-case-asks-if-parents-could-sue-over-a-nyc-child-sacrifice-law/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-07T19:47:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "06d370c56ad46b4d",
-   "k": "trading",
-   "titel": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
-   "t": "CNBC berichtet, dass Bitcoin nach früheren Rückgängen Anzeichen einer Bodenbildung zeigt. Trader Mike Khouw erläutert seine Vorgehensweise.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-07T19:44:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "f7a723918bc97bc5",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Schwarzarbeitern auf der Spur: Zoll stoppt Uber-Fahrer am Flughafen Köln - tagesschau.de",
-   "t": "Der Zoll hat am Flughafen Köln einen Uber-Fahrer angehalten, um Schwarzarbeit zu prüfen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbW4tOVpnb3VPMmpTR3JpWEtmOVFRd3ZIVzk1aFJNVTk1eGhfbThiZXUtX2tYM3RqUjVUN01kZ1JBZDlQek5hZy1QMHpLUjFFUXF5SnVfTF9LWDEwXzRkenBXMDhYODg4RUlQR2pOdzNmUzFNeUFrYmtyQmJMWUxSZlZjdTZIUkkxM2w1T1ZWZWRTRkpLOUtPaEJtMk1yRGhIMU5ZaU9TUWZzeFM0RGo0LWhia2NZQWR2Wl8zczhDUzgyd1ZLaW5rdkgwdDR4REl5WkluVU91THJBb0hjd3R3?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-07T19:42:39+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6560,17 +6565,17 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 18
+    "n": 17
    },
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Welt",
@@ -6585,7 +6590,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 37
+    "n": 36
    },
    {
     "name": "FAZ Finanzen",
@@ -6733,7 +6738,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 31
+    "n": 32
    },
    {
     "name": "Google News Fed",
@@ -6741,9 +6746,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
