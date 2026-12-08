@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-08T14:16:23.352122+00:00",
+ "aktualisiert": "2026-12-08T14:31:15.246032+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,15 €",
-   "delta": 0.31311154598825386
+   "wert": "128,21 €",
+   "delta": 0.3600782778865108
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,16 €",
-   "delta": 0.6678481515430823
+   "wert": "44,18 €",
+   "delta": 0.7020385222500591
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.617 $",
-   "delta": 2.157998026253301
+   "wert": "47.506 $",
+   "delta": 2.37134901406706
   },
   {
    "name": "Ethereum",
-   "wert": "1.448 $",
-   "delta": -0.6189783147284171
+   "wert": "1.445 $",
+   "delta": -0.36423121613431847
   },
   {
    "name": "Gold",
-   "wert": "3.797 $",
-   "delta": 0.3329092953213264
+   "wert": "3.802 $",
+   "delta": 0.45444808047918617
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.223",
-   "delta": -1.0213664664601052
+   "wert": "7.232",
+   "delta": 0.13582425136371423
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.454",
-   "delta": -1.6404544226618745
+   "wert": "26.527",
+   "delta": 0.27386716713893033
   },
   {
    "name": "DAX",
-   "wert": "25.756",
-   "delta": -0.166474579371223
+   "wert": "25.781",
+   "delta": -0.07236371542655995
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,68",
-   "delta": -2.493552120268905
+   "wert": "22,52",
+   "delta": -3.181428295787292
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.617 $",
-   "delta": 2.157998026253301
+   "wert": "47.506 $",
+   "delta": 2.37134901406706
   },
   {
    "name": "Ethereum",
-   "wert": "1.448 $",
-   "delta": -0.6189783147284171
+   "wert": "1.445 $",
+   "delta": -0.36423121613431847
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -1.8361757741704274
+   "delta": -1.5225848579958883
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,85 $",
-   "delta": 0.31867100598044207
+   "wert": "81,61 $",
+   "delta": 0.024517297471771116
   },
   {
    "name": "EUR/USD",
@@ -145,6 +150,118 @@
    "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-thyssenkrupp-legt-operativ-zu-dividende-soll-gleich-bleiben/24098412.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-09T06:20:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "713a03f74b521090",
+   "k": "usa",
+   "titel": "Mamdani Seeks Tax Hikes on Wealthy New Yorkers and Businesses",
+   "t": "New Yorks Bürgermeister Mamdani schlägt höhere Steuern für Wohlhabende und Unternehmen vor. Laut Vorschlag sollen jährlich rund 8 Milliarden Dollar für kostenlose Busse und Wohnungsbau zusammenkommen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/us-news/mamdani-seeks-tax-hikes-on-wealthy-new-yorkers-and-businesses-53d6cf84?mod=rss_usnews",
+   "quelle": "WSJ USA",
+   "zeit": "2026-12-08T14:29:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "aa6433a819fa9159",
+   "k": "deutschland",
+   "titel": "Aktienrecht: Bundesregierung will Anfechtung von Hauptversammlungen erschweren",
+   "t": "Die Bundesregierung plant eine Reform, um die Anfechtung von Hauptversammlungen zu erschweren. Hintergrund ist eine wachsende Klageindustrie, die gegen kleine Verfahrensfehler vorgeht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/hauptversammlungen-bundesregierung-will-anfechtung-erschweren/100276087.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T14:26:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "3769e5d26176b1e8",
+   "k": "finanzen",
+   "titel": "ECB to start Pontes testing on May 3, 2027, as participants reach 34",
+   "t": "Die EZB startet die Tests für ihre DLT-Plattform Pontes am 3. Mai 2027, mittlerweile haben 34 Teilnehmer zugesagt. Ein Upgrade Mitte 2027 soll die Abwicklungsendgültigkeit und die Abwicklungszeiten erweitern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-08T14:20:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "2bbb383f0abd9edb",
+   "k": "usa",
+   "titel": "House Dem backtracks after using the word 'genocide' to describe Israel's actions in Gaza",
+   "t": "Der demokratische Abgeordnete Jerry Nadler hat seine Aussage relativiert, wonach Israels Vorgehen im Gazastreifen Völkermord sei.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/house-dem-backtracks-after-using-word-genocide-describe-israels-actions-gaza",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-08T14:19:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "19136c1f070a3bbc",
+   "k": "trading",
+   "titel": "Earnings call transcript: Brady tops Q1 2026 estimates, shares rise 6.35% - Investing.com UK",
+   "t": "Brady hat im ersten Quartal 2026 die Erwartungen übertroffen, die Aktie stieg daraufhin um 6,35 Prozent.",
+   "e": "",
+   "tk": "BRC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLU5CN2NmNl9qV1BBWTVMMmNqRzdTcGZub2NMOGRJZFpic3NzbFg0YS1nU19kazVvTW1qTjRjQkNQdnlhSW84dTFIZ1Q1Mzl1T3BpNEYwVDdTQXpiV1FHSC1tMnFSRXRMa2pqU2JfZmdZMGVhMDR6YjdtQUZyX2JfRllSYnVxS2hYcjZnMTRBTWo4dnpRdjBFNzNEZXJjdGo4bFR1SmxiOXlrR3lHOER0QkZGeGo3T1RjUFpqemR0ZU1taV9FX0xTeDR3?oc=5",
+   "quelle": "Investing.com UK",
+   "zeit": "2026-12-08T14:16:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e8e0c6b9c0cde439",
+   "k": "deutschland",
+   "titel": "Schwarz-rote Reformpläne: Koalition kippt Merz-Zeitplan zur Rente - Reform erst 2027",
+   "t": "Die Koalition verschiebt die Rentenreform, sie soll nicht mehr in diesem Jahr ins Bundeskabinett. Damit weicht sie vom Zeitplan von Kanzler Merz ab.",
+   "e": "Die Verschiebung betrifft ein zentrales Reformvorhaben der Koalition und zeigt, dass der Zeitplan für die Rente unsicher ist.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/schwarz-rote-reformplaene-koalition-kippt-merz-zeitplan-zur-rente-reform-erst-2027/100275824.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T14:14:56+00:00",
+   "tag": null
+  },
+  {
+   "id": "a759e3a69cb057f7",
+   "k": "trading",
+   "titel": "Sparpläne und Fusion: Umbau bei VW-Finanzsparte – Folgen für Beschäftige unklar",
+   "t": "Der Autofinanzierer von Volkswagen baut sein Geschäft um. Ein Programm soll Hunderte Millionen Euro pro Jahr einsparen, und zwei Gesellschaften werden fusioniert. Wie viele Stellen betroffen sind, ist offen.",
+   "e": "",
+   "tk": "VOW3",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sparplaene-und-fusion-umbau-bei-vw-finanzsparte-folgen-fuer-beschaeftige-unklar/100276083.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T14:14:24+00:00",
    "tag": null
   },
   {
@@ -276,6 +393,22 @@
    "tag": null
   },
   {
+   "id": "faf32c580f16885d",
+   "k": "deutschland",
+   "titel": "Grüne beantragen „bundesweites Demokratie-Notfallprogramm“ – Journalistin wird Regierungssprecherin",
+   "t": "Die Grünen beantragen ein bundesweites Demokratie-Notfallprogramm. Im Zuge der Regierungsbildung in Sachsen-Anhalt werden erste Namen für die neue Landesregierung bekannt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-gruene-beantragen-bundesweites-demokratie-notfallprogramm-journalistin-wird-regierungssprecherin-liveticker.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-08T14:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "2e2561a5e86d814b",
    "k": "trading",
    "titel": "Avantor, Inc. Announces Investor Day Conference and Reaffirms Financial Guidance - Nasdaq",
@@ -353,6 +486,22 @@
    "link": "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8?mod=mw_rss_topstories",
    "quelle": "MarketWatch",
    "zeit": "2026-12-08T13:55:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "f04b3de21a8f9c41",
+   "k": "finanzen",
+   "titel": "Industrie: Chemie unter Druck: „Deindustrialisierung beginnt nicht mit der Schließung eines Werks“",
+   "t": "Die deutsche Chemieindustrie hatte 2026 nur eine Atempause, für 2027 wird eine stagnierende Produktion erwartet. Jeder zweite Hersteller will weniger in Deutschland investieren.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/chemie-deindustrialisierung-beginnt-nicht-mit-der-schliessung-eines-werks/100275928.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T13:51:22+00:00",
    "tag": null
   },
   {
@@ -6405,150 +6554,6 @@
    "quelle": "NZZ",
    "zeit": "2026-12-08T04:30:00+00:00",
    "tag": null
-  },
-  {
-   "id": "b603868b4723399a",
-   "k": "welt",
-   "titel": "China präsentiert einen humanoiden Kriegsroboter. Er soll künftig Schwärme von autonomen Kampfmaschinen lenken",
-   "t": "China hat einen humanoiden Kampfroboter vorgestellt, der künftig Schwärme autonomer Kampfmaschinen steuern soll. Die Technik gilt laut Bericht noch nicht als einsatzreif.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/technologie/china-praesentiert-einen-humanoiden-kriegsroboter-er-soll-kuenftig-schwaerme-von-autonomen-kampfmaschinen-lenken-ld.10085303",
-   "quelle": "NZZ",
-   "zeit": "2026-12-08T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "35be594912dca6ee",
-   "k": "trading",
-   "titel": "Nach der KI-Flaute und dem Anthropic-IPO: Wird Sam Altman Open AI noch an die Börse bringen?",
-   "t": "Nach einer KI-Flaute und dem Anthropic-IPO wird geprüft, ob OpenAI an die Börse geht. Eine Öffnung würde Kapital bringen, die Vorzeichen gelten laut Bericht jedoch als schlecht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/nach-der-ki-flaute-und-dem-anthropic-ipo-wird-sam-altman-open-ai-noch-an-die-boerse-bringen-ld.10080787",
-   "quelle": "NZZ",
-   "zeit": "2026-12-08T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c6ce79028b45f6ca",
-   "k": "welt",
-   "titel": "Eisenkots Aussenpolitik: Weniger Krieg, mehr Diplomatie",
-   "t": "Eine mögliche Regierung unter Gadi Eisenkot in Israel könnte außenpolitisch pragmatischer auftreten. Einen Durchbruch im Friedensprozess mit den Palästinensern bedeutet das laut Bericht nicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/pro/israel-was-eine-eisenkot-regierung-fuer-die-aussenpolitik-bedeutet-ld.10085379",
-   "quelle": "NZZ",
-   "zeit": "2026-12-08T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "93ce46cb98439d5a",
-   "k": "finanzen",
-   "titel": "«Aktien erreichen gut 5 Jahre nach dem Durchbruch der Technologie ihren Höchststand», sagt Top-Ökonom Jim Reid",
-   "t": "Laut Jim Reid (Deutsche Bank) haben Aktien rund fünf Jahre nach dem Durchbruch der Technologie ihren Höchststand erreicht. Ein Großteil der Gewinne sei bereits eingepreist.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/aktien-erreichen-gut-5-jahre-nach-dem-durchbruch-der-technologie-ihren-hoechststand-sagt-top-oekonom-jim-reid-ld.10081174",
-   "quelle": "NZZ",
-   "zeit": "2026-12-08T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ab589b2274e8a5ff",
-   "k": "trading",
-   "titel": "Atlassian Aktie News: Atlassian am Montagabend schwächer - Finanzen.net",
-   "t": "Die Atlassian-Aktie war am Montagabend schwächer. Die Meldung nennt keine Ursache.",
-   "e": "",
-   "tk": "TEAM",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTlFhOU9CdkdSQ0FsVU52TWNBOEtSRGNhWUE3Y3hhMmFYeXVZcHlRX29xbUhwUDFJLWlWWjlNZkEydmJEeTRONjNhUHBZaEpXaTBYMi1sZlN5MnlYUE10NDlfMHB0aVRhSGtwNFhweThvMjJMMVpLQWMtZTYyVjFmeUY0Ni1LVm1vOVlBejFEMVZiQ3ky?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-08T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "dea73fff5b7e75cd",
-   "k": "trading",
-   "titel": "SoundHound AI Aktie News: SoundHound AI verliert am Abend - Finanzen.net",
-   "t": "SoundHound AI hat am Abend im Handel nachgegeben.",
-   "e": "",
-   "tk": "SOUN",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWVwSm5PZmFJdTA5S0pCaHJrbExBSWxmQlRZb2xkSjVFZ3ZoX05rU3VkaS00VjQyRjhhLTk5RlZPV2NVTW1TSWVXSzJOVkhjZU1lTGN6ejJGWkJRYklrNFFXdFNnZUNDcjBXQ1NRa2VTQTlhc2pCSWg2SzY4ODZoVjhhbFZRUEZnVFY2dk5PMVFHYnNsbEE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-08T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "86d5a9523e26aa13",
-   "k": "trading",
-   "titel": "Broadcom-Aktie vor den Zahlen: 34,8 Milliarden Dollar im Visier – reicht das nach dem Absturz? - AktienCheck.de",
-   "t": "Vor den Quartalszahlen von Broadcom steht ein Umsatz von 34,8 Milliarden Dollar im Fokus, nach einem zuletzt schwachen Kursverlauf.",
-   "e": "",
-   "tk": "AVGO",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDZ4WFBvX2dPUzlkbGVvcUFaLUt4RmlYcUpybHV5VFV0ektOV3NFb2NTN0F0ZnNCZXl6R1d6ZWRYT1ljS0Q4SXZaMF9QX0hFWkxqa2JRNW1vTHlUZmYzWHM0bE5TM0llSjVLVi1tUFNRUlFEejJQbVBKWEZUcHQxLV9oaXdwTGJ4RnBoYTZPQXRWVG53WVR5c3RFbDF6dVRWZ003cV9GZlRZa2hN?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-08T04:27:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "80a0470081efd50f",
-   "k": "finanzen",
-   "titel": "Institution: Inflationary pressures are easing; the Federal Reserve should pause rate hikes in line with data. - Moomoo",
-   "t": "Eine Institution argumentiert, der Inflationsdruck lasse nach, und die Fed solle die Zinserhöhungen daher pausieren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLXo4clI5U1dHd2hWVFF0SFVFTThTdmNvdzQwZC1HN1J2RFYzZE9XYVd0azNoVldjVDBnU3FUbGp1TzEtamoyWVllbk1OX3ZkWnhUcEhMb2lYNy1NdEt1M1ZuTVR5WEotRDRNNjRnbHhFWllrUFgzcW5zNzQzVURyS25EWXhnSFlVNWx2Rk81LUJFZjVuRjlla1o4RjYtXy1EWWFqeEo2YkdVV3Nta2x1S25QMDZZWVphNlJGVDRnbw?oc=5",
-   "quelle": "Moomoo",
-   "zeit": "2026-12-08T04:16:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "5d64147fe9baa041",
-   "k": "usa",
-   "titel": "Trump teilt Video über Zäune am Weißen Haus – Anhänger spekulieren über Effekt auf Zwischenwahlen - Frankfurter Rundschau",
-   "t": "Trump hat ein Video über Zäune am Weißen Haus geteilt. Anhänger diskutieren, welche Wirkung dies auf die US-Zwischenwahlen haben könnte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSmp1LTZ0bndiSGtpTHdUOHVFZmx5TDgzdnhXU1hncS11VWRFR0ZtS0R4RUlBSzM4U3AxeDhRUEJCcnp1Q0NLZXlHanZSdV90Y1ZtU25Id2ZiZFNDTmtzUlN0TkhGZWNDTXYzaHZkQjlkVkozM1NFV21HbER1emhXc0wtR0lib0FWX25jdmtxcnpRYnNuYTRRWlhYMk1NRWUxTFNJ?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "zeit": "2026-12-08T04:10:02+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6631,7 +6636,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Fox News Politik",
@@ -6704,7 +6709,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6734,7 +6739,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 25
+    "n": 16
    },
    {
     "name": "Google News Fed",
@@ -6742,9 +6747,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
