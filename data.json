@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-08T16:16:37.122195+00:00",
+ "aktualisiert": "2026-12-08T16:31:55.064026+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "127,50 €",
-   "delta": -0.195694716242667
+   "wert": "127,64 €",
+   "delta": -0.09001956947162215
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,84 €",
-   "delta": -0.07294321377450119
+   "wert": "43,89 €",
+   "delta": 0.04102468858204755
   },
   {
    "name": "Deka S&P 500",
@@ -18,28 +18,33 @@
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "173,92 €",
-   "delta": 0.8582681150776761
+   "wert": "172,94 €",
+   "delta": 0.28995450679354384
   },
   {
    "name": "Deka DAX",
-   "wert": "225,30 €",
-   "delta": -0.022190415869194346
+   "wert": "224,40 €",
+   "delta": -0.4215691492279072
   },
   {
    "name": "Bitcoin",
-   "wert": "46.380 $",
-   "delta": -3.036274080329217
+   "wert": "46.369 $",
+   "delta": -2.1234207872970567
   },
   {
    "name": "Ethereum",
    "wert": "1.413 $",
-   "delta": -3.7866759719578216
+   "delta": -3.0019188004451816
   },
   {
    "name": "Gold",
-   "wert": "3.799 $",
-   "delta": 0.3804679503830899
+   "wert": "3.801 $",
+   "delta": 0.42010016293456687
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.215",
-   "delta": -0.10134992707426793
+   "wert": "7.210",
+   "delta": -0.17902343209686977
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.480",
-   "delta": 0.09745270049776877
+   "wert": "26.472",
+   "delta": 0.06696602468596602
   },
   {
    "name": "DAX",
-   "wert": "25.721",
-   "delta": -0.30322216091848153
+   "wert": "25.720",
+   "delta": -0.30593540658410134
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "23,40",
-   "delta": 0.6018906695638204
+   "wert": "23,09",
+   "delta": -0.7308694205030442
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.380 $",
-   "delta": -3.036274080329217
+   "wert": "46.369 $",
+   "delta": -2.1234207872970567
   },
   {
    "name": "Ethereum",
    "wert": "1.413 $",
-   "delta": -3.7866759719578216
+   "delta": -3.0019188004451816
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -3.5241455714588246
+   "delta": -2.3152683411303414
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,48 $",
-   "delta": -0.13481596130374696
+   "wert": "81,31 $",
+   "delta": -0.343174838164062
   },
   {
    "name": "EUR/USD",
@@ -145,6 +150,70 @@
    "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-thyssenkrupp-legt-operativ-zu-dividende-soll-gleich-bleiben/24098412.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-09T06:20:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "065d0c0132b44287",
+   "k": "trading",
+   "titel": "Canada’s Antitrust Watchdog Eyes GFL Deal for Secure Waste",
+   "t": "Kanadas Kartellbehörde hat eine Gerichtsanordnung erwirkt, um ihre Prüfung der 4,5-Milliarden-Dollar-Übernahme von Secure Waste Infrastructure durch GFL Environmental auszuweiten.",
+   "e": "",
+   "tk": "GFL",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/world/americas/canadas-antitrust-watchdog-eyes-gfl-deal-for-secure-waste-2de467d1?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-08T16:29:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "899ee0c2d99fe42c",
+   "k": "trading",
+   "titel": "Manchester United-Aktie an der NYSE mit Kurssprung nach Übernahmespekulationen - Finanzen.net",
+   "t": "Die Manchester-United-Aktie ist an der NYSE nach Spekulationen über eine Übernahme deutlich gestiegen.",
+   "e": "Die Übernahmespekulationen sind unbestätigt, ohne offizielles Angebot bleibt die Lage offen.",
+   "tk": "MANU",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXBhX2IyWjNfaTEzS090cHVfSzRMVjdGRGd1M2FIYm5PdFM0MDJDb0tFN29lT1g4R2RfN1ZnRWVsU2JmSkFhVy15VEdvQlVhTmJGVWdXLXBjQlUyQUlUZHdacTFOWmtqM0tKYmEtR1I2azNpc1NfWk4zNkpjWjJBYVZPNXRKdF9wb1doYmVhN24yZDUydkZvR183UDhjdzFZZ2lQMFN3ejMtWU9iakE1Zi1SZ2Fsd1BqbjAtX3A0cDEzNGlR?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T16:22:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "4e08ed6109cf492b",
+   "k": "trading",
+   "titel": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+   "t": "Die US-Börsenaufsicht SEC schlägt vor, Broker-Dealer-Regeln für die Verwahrung und Eigenkapitalunterlegung von Krypto anzuwenden. Für Krypto-Rohstoffe ist ein 20-Prozent-Abschlag vorgesehen, für Zahlungs-Stablecoins 2 Prozent.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 7,
+   "x": "Der Auslöser ist ein Regulierungsvorschlag der SEC, der Krypto in den klassischen Broker-Rahmen einbindet. Direkte Kursreaktionen sind in der Meldung nicht belegt, der Effekt auf den Kurs bleibt daher unklar. Kurzfristig dürfte der Vorschlag eher als strukturell positiv für die Akzeptanz von Krypto gelten, er bleibt jedoch ein Entwurf mit Konsultationsphase und dürfte den Impuls begrenzen. Zu beobachten sind die Kommentierungsfrist und Reaktionen großer Broker. Die Einschätzung ist unsicher, bei Krypto sind schnelle Ausschläge in beide Richtungen möglich.",
+   "r": "neutral",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+   "quelle": "The Block",
+   "zeit": "2026-12-08T16:18:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "04f59d979cfe942c",
+   "k": "trading",
+   "titel": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+   "t": "Analyst Ben Reitzes von Melius spricht von einem möglichen großen Aktienrückkaufprogramm bei Micron, glaubt aber laut Bericht, dass der Markt das nicht erwartet.",
+   "e": "",
+   "tk": "MU",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-08T16:18:00+00:00",
    "tag": null
   },
   {
@@ -966,22 +1035,6 @@
    "tag": null
   },
   {
-   "id": "a764772dd9bc7747",
-   "k": "trading",
-   "titel": "Henkel vz Aktie News: Henkel vz verzeichnet am Nachmittag kaum Ausschläge - Finanzen.net",
-   "t": "Die Henkel-Vorzugsaktie verzeichnet am Nachmittag kaum Ausschläge, so Finanzen.net.",
-   "e": "",
-   "tk": "HEN3",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM0pRVzgxSDJocHFDZ1hYaHdBQm1SODNNVXB3UmZrX1h1SW1pOWZHeEwtTGRHS1BUZDdINEZIeXhkLWR0d0JfZ1VqajB3bUFTcU9IVE9qQ2oxMlljb3ZBQVRRa2NldGNEOGl0UmhGRUY0LXlZUDU2ZTJyUWFhN3liWm00VVItbFhibjgzTTVBNHg4c3Y3?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-08T15:08:46+00:00",
-   "tag": null
-  },
-  {
    "id": "3bbbc98132b8c380",
    "k": "trading",
    "titel": "Johnson Johnson Aktie News: Anleger schicken Johnson Johnson am Dienstagnachmittag auf rotes Terrain - Finanzen.net",
@@ -993,6 +1046,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa2VKNGNDZmxJT1IyX2txckwwbGFackVhLWU2ajc2dnRXY3NZVzl0eTRnZTdQVkVNdFcwMWRrLTgtUWNicDRqWnFKeTFLZGNrdEwxN3llZmZ1bi1ldnE3blhtODJ2aEY4S25lV3A1ZklLVXc4a0g2UTNFejZxVEdwREZYXzhoUXlQMzJQbTRmZjZsNmdrLVBMYXNtNEM?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T15:08:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "a764772dd9bc7747",
+   "k": "trading",
+   "titel": "Henkel vz Aktie News: Henkel vz verzeichnet am Nachmittag kaum Ausschläge - Finanzen.net",
+   "t": "Die Henkel-Vorzugsaktie verzeichnet am Nachmittag kaum Ausschläge, so Finanzen.net.",
+   "e": "",
+   "tk": "HEN3",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM0pRVzgxSDJocHFDZ1hYaHdBQm1SODNNVXB3UmZrX1h1SW1pOWZHeEwtTGRHS1BUZDdINEZIeXhkLWR0d0JfZ1VqajB3bUFTcU9IVE9qQ2oxMlljb3ZBQVRRa2NldGNEOGl0UmhGRUY0LXlZUDU2ZTJyUWFhN3liWm00VVItbFhibjgzTTVBNHg4c3Y3?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-08T15:08:46+00:00",
    "tag": null
@@ -1427,6 +1496,22 @@
    "link": "https://www.foxnews.com/politics/house-dem-backtracks-after-using-word-genocide-describe-israels-actions-gaza",
    "quelle": "Fox News Politik",
    "zeit": "2026-12-08T14:19:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "479e51c68a77c4c6",
+   "k": "trading",
+   "titel": "Korn Ferry Announces Strong Second Quarter Fiscal 2027 Results - Nasdaq",
+   "t": "Korn Ferry hat die Ergebnisse für das zweite Quartal des Geschäftsjahres 2027 vorgelegt und spricht von starken Zahlen.",
+   "e": "",
+   "tk": "KFY",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc0hmSHNPcWwxNnZ6bDQzNFBLaERINHBSTkxpYU1fbVJIYlh4ZWxrYlVtZ1NZOWM2cGpUd1VwdjIzcThFQXptOGt1X2RzZGdMLVVhX25mNGJqR2FuOC13bmw3RmVkTDBVb1lCZWFHWDF5amQyejlaMlkwdEcyQWU5eXppVHpFYURmZUxHNVhzajBpb2JJMmN4cjh3?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-08T14:18:00+00:00",
    "tag": null
   },
   {
@@ -6470,87 +6555,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-08T07:21:23+00:00",
    "tag": null
-  },
-  {
-   "id": "551bbe92497370d7",
-   "k": "trading",
-   "titel": "Bitcoin ETF: Rekord-Abfluss von 6,2 Milliarden Dollar im November – was passiert, wenn der wichtigste Käufer der letzten Jahre geht? - AktienCheck.de",
-   "t": "Bitcoin-ETFs verzeichneten im November Abflüsse von 6,2 Milliarden Dollar, der höchste Wert bisher.",
-   "e": "Der Rekordabfluss zeigt, dass mit den ETFs einer der wichtigsten Käufer der letzten Jahre zuletzt deutlich Kapital abgezogen hat.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZXpOQm56cllQS3A0U2FDd2s0ZHUwSksxaE56Mkd2OWVUeG5fWXBseENpbzZIeTVVbmY0clkxZlVYampYSXNnMUprZHlSaGR6dFlnRE5Bb2FyTFY1Y1hweVMwaGYySFc0dklMYjhHbEcyV0JMdFE0ZFd6bzA5VVdPR2lPZVdYUnRDSTUtQWlmT2lNYWt1ZGRUUHlKQjlZLUg1S1lna0hla1dhU0tEU1E4cA?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-08T07:21:22+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "b0b78d0c7860413f",
-   "k": "deutschland",
-   "titel": "IG Bau und BIV: Tarifverhandlungen für Gebäudereiniger gescheitert",
-   "t": "Die Tarifverhandlungen für die rund 700.000 Beschäftigten der Gebäudereinigung sind gescheitert. Warnstreiks werden nun möglich.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/gebaeudereiniger-tarifverhandlungen-gescheitert-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-08T07:17:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "05395995ad6825a0",
-   "k": "welt",
-   "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
-   "t": "NATO-Generalsekretär Rutte geht davon aus, dass seit Kriegsbeginn 700.000 russische Soldaten gefallen sind. Weder Russland noch die Ukraine veröffentlichen eigene Angaben zu Gefallenen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
-   "quelle": "Tagesschau Ausland",
-   "zeit": "2026-12-08T07:17:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "53b3723bc4ffb4a5",
-   "k": "finanzen",
-   "titel": "BoJ plant, den Leitzins in der kommenden Woche auf 1,5 % anzuheben - MarketScreener Deutschland",
-   "t": "Die Bank of Japan plant laut MarketScreener, den Leitzins in der kommenden Woche auf 1,5 Prozent anzuheben.",
-   "e": "Eine Zinserhöhung der BoJ wäre ein weiterer Schritt in der Zinswende in Japan und kann Carry-Trades und Anleihenrenditen weltweit beeinflussen.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSFE5UFJ6RF9Yb2RVMTZXbnpLd09yeUxHR3ZDYTdxMGJaQTA1WjRZYUxSdWZsUW01dFZDOExfYi1TZzh2LWkyNDZRVFhGVjhLdjM0c3lyd3dDWFJ3bE5uVlR0dHR6VTJKSk93M0tHUm9XeEUxb1RHLTczUENxZlZSQ2hZSE1LWFQyQ0ptczhQNzBueGpKYy0xeHp2dUhIZnBBUml0UU0wbXpwTGJNZnZtekZMSFZIUWM4ZmhNTWhqbVdZVFdtZUV4Vg?oc=5",
-   "quelle": "MarketScreener Deutschland",
-   "zeit": "2026-12-08T07:14:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "716df2b220f323d7",
-   "k": "welt",
-   "titel": "„Dieses Jahr war für die ukrainischen Streitkräfte an der Front ein erfolgreiches Jahr“",
-   "t": "Der Welt-Korrespondent Christoph Wanner berichtet über ukrainische Geländegewinne an der Front und russische Offensiven.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/video6b17a6ca4074003d55e3e244/ukraine-krieg-dieses-jahr-war-fuer-die-ukrainischen-streitkraefte-an-der-front-ein-erfolgreiches-jahr.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-08T07:13:39+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6568,12 +6572,12 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 19
+    "n": 18
    },
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 15
+    "n": 16
    },
    {
     "name": "Welt",
@@ -6628,7 +6632,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 29
+    "n": 30
    },
    {
     "name": "WSJ USA",
@@ -6701,13 +6705,14 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6716,8 +6721,9 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6726,8 +6732,9 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6745,9 +6752,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
