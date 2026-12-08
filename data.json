@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-08T05:46:12.890856+00:00",
+ "aktualisiert": "2026-12-08T06:01:38.970143+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.345 $",
-   "delta": -0.4934871710032892
+   "wert": "47.548 $",
+   "delta": -0.5314620816257173
   },
   {
    "name": "Ethereum",
-   "wert": "1.447 $",
-   "delta": -2.443094630176033
+   "wert": "1.450 $",
+   "delta": -2.337706881226391
   },
   {
    "name": "Gold",
-   "wert": "3.803 $",
-   "delta": 0.4782274080100901
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,50 %",
-   "delta": null
+   "wert": "3.808 $",
+   "delta": 0.6103347831816652
   },
   {
    "name": "Fed Funds",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.345 $",
-   "delta": -0.4934871710032892
+   "wert": "47.548 $",
+   "delta": -0.5314620816257173
   },
   {
    "name": "Ethereum",
-   "wert": "1.447 $",
-   "delta": -2.443094630176033
+   "wert": "1.450 $",
+   "delta": -2.337706881226391
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.7930893577682943
+   "delta": -2.3595981479130153
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,34 $",
-   "delta": -0.30640562460048093
+   "wert": "81,37 $",
+   "delta": -0.26963641103688873
   },
   {
    "name": "EUR/USD",
@@ -106,36 +101,68 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 19,
-  "stand": "2026-12-07T18:01:31.761728+00:00",
+  "slot": 7,
+  "stand": "2026-12-08T06:01:38.970131+00:00",
   "punkte": [
    {
     "k": "finanzen",
-    "t": "Die US-Notenbank Fed wird laut Analysten in dieser Woche voraussichtlich die Zinsen um 25 Basispunkte anheben; der Leitzins (Fed Funds) liegt bei 3,89 %. Offen ist, wie es danach weitergeht. Die US-Beschäftigung sank im November überraschend um 6.000 Stellen."
+    "t": "Zur EZB melden die Quellen Unterschiedliches: Eine Meldung spricht von einer Erhöhung der Leitzinsen, eine andere von einem überraschend ausgefallenen Zinsentscheid ohne Details. Die Eurozone-Inflation ist laut Bericht auf 3,7 Prozent gefallen, eine EZB-Zinserhöhung gilt weiterhin als wahrscheinlich."
    },
    {
     "k": "finanzen",
-    "t": "Bitcoin notiert mit 47.370 $ unter 50.000 Dollar und ist auf den tiefsten Stand seit Januar 2024 gefallen. Ethereum kostet 1.451 $, Gold 3.778 $; der Deka S&P 500 steht bei 138,25 €."
+    "t": "Die Deka DAX 225,35 € und der iShares MSCI World 127,75 € liefern den Marktstand, der Fed Funds liegt bei 3,89 %. Vor dem Zinsentscheid der US-Notenbank Fed warten die Märkte, laut mehreren Berichten wird eine Zinserhöhung erwartet."
    },
    {
     "k": "deutschland",
-    "t": "In Sachsen-Anhalt könnte am Dienstag ein AfD-Ministerpräsident gewählt werden. SPD und Grüne unterstützen nun die CDU-Kandidatin Tamara Zieschang, nachdem SPD-Politikerin Petra Grimm-Benne ihre Kandidatur zurückgezogen hat."
+    "t": "In Sachsen-Anhalt könnte am Dienstag der erste AfD-Ministerpräsident gewählt werden: Ulrich Siegmund fehlen laut Bericht drei Stimmen zur absoluten Mehrheit. SPD und Grüne unterstützen nun die CDU-Kandidatin, und in NRW sind Proteste gegen die Wahl geplant."
+   },
+   {
+    "k": "welt",
+    "t": "Im Iran-Krieg stehen laut Bericht drei Öltanker nach Kollisionen mit Seeminen in Brand. Einen größeren Kampfeinsatz am Golf gab es laut Meldung nach einem F-16-Vorfall nicht."
+   },
+   {
+    "k": "usa",
+    "t": "Die Trump-Regierung droht laut Bericht mit einem Truppenabzug aus Europa und einer Streichung der Ukraine-Hilfen, falls bis Freitagnacht keine Einigung gefunden wird. Beschlossene Schritte nennt die Meldung nicht."
    },
    {
     "k": "nrw",
-    "t": "Gegen die Wahl in Sachsen-Anhalt sind in NRW Proteste geplant, berichtet der WDR."
-   },
-   {
-    "k": "finanzen",
-    "t": "Die geplante Fusion von Tesla und SpaceX ist geplatzt; die Tesla-Aktie steht an der NASDAQ unter Druck. Der Streitpunkt, der zum Scheitern führte, wird laut Meldung nur im Titel genannt."
-   },
-   {
-    "k": "finanzen",
-    "t": "Der Audi-Vorstand will laut Sparkatalog bis zu 12.500 zusätzliche Stellen streichen und die Grundgehälter um 20 Prozent senken. Betriebsrat und IG Metall kündigen Widerstand an."
+    "t": "In der Iserlohner Fußgängerzone wurden laut Radio MK rechte Parolen gerufen und Menschen geschlagen."
    }
   ]
  },
  "items": [
+  {
+   "id": "ea1815e6e7346a90",
+   "k": "trading",
+   "titel": "Nvidia-Affäre: „Ich weiß nicht, was Jensen sich dazu gedacht hat“",
+   "t": "Nvidia-Chefjustiziar Tim Teter äußert sich zum Umgang mit privaten Geräten bei Chinareisen und zu einem Lieferstopp an Megaspeed. Er sagt, er wisse nicht, was Konzernchef Jensen Huang sich dabei gedacht habe.",
+   "e": "Die Aussage belastet Huang in einer laufenden Untersuchung rund um Chinageschäfte und Exportfragen, die für Nvidia als Halbleiterwert im Fokus stehen.",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/nvidia-chefjurist-tim-teter-widerspricht-jensen-huang-in-wichtigen-punkten-accg-201754276.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-08T05:44:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "dd42c396c6e82f24",
+   "k": "finanzen",
+   "titel": "Morning Bid: The Fed after 'peak Trump' - Reuters",
+   "t": "Reuters-Marktkommentar zur Fed vor der Zinsentscheidung, der die Notenbank nach dem Ende des sogenannten Peak Trump einordnet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEenpzUGFqdVp0aXExUFpyWU9hcXI3MmJMQ2Q5bWtSbXg2YVdFdjJEVjF3QjZleGkxWlM0aUo2al9feU5tNTRhSlVDQWJZX2RjcTYzRXB2RmZkQ3FKR21iNGEyU1NkNVZYb1owUUdlNUtmNmNIeXlxY3NUS0ZPWVE?oc=5",
+   "quelle": "Reuters",
+   "zeit": "2026-12-08T05:39:14+00:00",
+   "tag": null
+  },
   {
    "id": "a1b522ba570f6e01",
    "k": "usa",
@@ -230,6 +257,22 @@
    "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-08T05:20:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "61c83765074daf2f",
+   "k": "deutschland",
+   "titel": "CDU plant Expertenregierung unter Führung von Tamara Zieschang – Landtag wird zur Sperrzone",
+   "t": "In Sachsen-Anhalt plant die CDU laut Bericht eine Expertenregierung unter Tamara Zieschang, falls AfD-Kandidat Ulrich Siegmund Ministerpräsident werden könnte. Für den Landtag gelten strenge Einlasskontrollen, mehrere Parteien kündigen Proteste an.",
+   "e": "Die Lage zur Ministerpräsidentenwahl ist politisch ungewöhnlich zugespitzt, weil eine AfD-geführte Regierung im Raum steht.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-cdu-plant-expertenregierung-unter-fuehrung-von-tamara-zieschang-landtag-wird-zur-sperrzone-liveticker.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-08T05:19:00+00:00",
    "tag": null
   },
   {
@@ -409,6 +452,22 @@
    "tag": null
   },
   {
+   "id": "0c979f2f852f4e89",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Alice Schwarzers letzte \"Emma\": Das steht in der finalen Ausgabe - tagesschau.de",
+   "t": "Das Magazin „Emma“ erscheint mit einer finalen Ausgabe, die Gründerin Alice Schwarzer hat die letzte Nummer verantwortet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc1J3UzhwbU5NMEVScDBOVDB6c0NKU09ZWmlTSlFUUEVPc2dBNEJ3N01pMzBPT1dYakR1dElMc2txQ3NiN2ticE9MVU9MN3Nya1BiNnQ0akFmOHNvamhTbjBicGVUMEZlMGFVTlRONm5fZjlzQzNGbzJKMjBENGtHb2xoZ29JRWo4YlJMYkoyRHFSNGZqamdiVWRCMGJtb0JfYnF2Q1NvTUlYMVk0TUFHRXRKMmJ1eldRd0FUSUlPZlAxenRVb2ZCWU9udjc5aGJB?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-08T05:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "f891a29f5d497960",
    "k": "trading",
    "titel": "Börse heute: Fed-Sitzung beginnt, AutoZone, GameStop und Lululemon legen Zahlen vor - AktienCheck.de",
@@ -454,6 +513,22 @@
    "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
    "quelle": "CNBC",
    "zeit": "2026-12-08T04:48:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "8078d08f1bc79b01",
+   "k": "finanzen",
+   "titel": "Gold konsolidiert sich unter 3.800 $; wartet am Mittwoch auf den Fed-Entscheid für neue Impulse - TradingView",
+   "t": "Gold notiert unter 3.800 Dollar und wartet vor dem Zinsentscheid der Fed am Mittwoch auf neue Impulse.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nV0ltd0NyTlFsbUNzdFE0TjVFcVRrTEN1cFdub1JSRTJpVGwyRXRNQU9LXzB3X1BCUGxxazRVWW9CbGMxYjNBTmFfLWMyQkFLT3Q2ZWZ2YTQ4WnFiVlpwcDgwQzRuUUpiYXc?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-08T04:35:00+00:00",
    "tag": null
   },
   {
@@ -6468,87 +6543,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-07T15:09:23+00:00",
    "tag": null
-  },
-  {
-   "id": "70faab7926c127d9",
-   "k": "trading",
-   "titel": "Daimler Truck Aktie News: Daimler Truck am Nachmittag mit Kurseinbußen - Finanzen.net",
-   "t": "Die Daimler-Truck-Aktie verliert am Nachmittag an Wert. Konkrete Auslöser nennt die Meldung nicht.",
-   "e": "",
-   "tk": "DTG",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2cwNUZoLUV5TWhqMUFkOXcwVHYzZktiYWlxakdlUzJCTXJUSlhQckYwbzlYN1BuU2FfTllkcm9BNm0tVGwtNWg4cXZvTVRkd0pnc3Y1RVFHT3ZBaGRsWlE3bXFxWmhuYjlkTVliV25wS01BSlNDU0hXbUx0ajQ1a0kxRlJSb1FjYXVNSFpUSTI4MXFoNm50U3Jn?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-07T15:09:23+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "c4a1dc1d41820f3b",
-   "k": "deutschland",
-   "titel": "Wohl drei weitere Kandidaten neben AfD-Wahlsieger Siegmund bei Ministerpräsidentenwahl in Sachsen-Anhalt",
-   "t": "Neben dem AfD-Wahlsieger Siegmund werden bei der Ministerpräsidentenwahl in Sachsen-Anhalt wohl drei weitere Kandidaten antreten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1696736.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-07T15:08:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "fe818ca3a94d3a1f",
-   "k": "welt",
-   "titel": "„Putin erhielt rosigere Einschätzungen über Ukraine-Lage“, sagt der CIA-Chef – und gibt Prognose ab",
-   "t": "CIA-Chef Ratcliffe sagt, Putin habe rosigere Einschätzungen zur Ukraine-Lage erhalten. Zudem gibt er eine Prognose zu Friedensverhandlungen ab.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/article6b16c4dab7d040826c9237c4/putin-erhielt-rosigere-einschaetzungen-ueber-ukraine-lage-sagt-der-cia-chef-und-gibt-prognose-ab.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-07T15:08:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "eb2b66cd7f4be3c1",
-   "k": "nrw",
-   "titel": "Polizei-News Iserlohn, 07.12.26: Betrüger und Diebe - News.de",
-   "t": "Polizeimeldung aus Iserlohn vom 07.12.26 zu Betrug und Diebstählen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUGxXUkF6VkhMM0N6akxJR3hZOTZmMDQ3N1RnUHJRTkNkNUJpTGlFLUxFUUN0aWhOblppbHZpbGdVV2ExZERoTXJzQkJ0bE1yUEF0ZXJIQjI1Tzd5TnpYWUlSU3VWUlZiVUd1OFIzbGZaU0t5cmdsQi1VVjl6QVktNGlhTFp0Z3FoRDF3anR4blVZMlNWVUhSRWo0Mm5rS1Vra3ZoYVJ1MDZNa3VLMThGbHhGRW8?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-07T15:06:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "0f1f5aa596e11bdd",
-   "k": "deutschland",
-   "titel": "Sachsen-Anhalt: Frei rechnet nicht mit CDU-Stimmen für Siegmund",
-   "t": "Unionsfraktionschef Frei erwartet keine CDU-Stimmen für den AfD-Kandidaten Siegmund. CDU, SPD, Grüne und Linke haben bis morgen Zeit, sich auf eine gemeinsame Kandidatin zu einigen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-07T15:04:09+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6742,7 +6736,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
+  ],
   "briefing": null
  }
 }
