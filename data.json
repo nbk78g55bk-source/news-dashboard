@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-08T19:16:40.372398+00:00",
+ "aktualisiert": "2026-12-08T19:31:48.565512+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.543 $",
-   "delta": -0.13380326593191344
+   "wert": "47.447 $",
+   "delta": -0.2562539234456805
   },
   {
    "name": "Ethereum",
-   "wert": "1.439 $",
-   "delta": -1.295503060623614
+   "wert": "1.437 $",
+   "delta": -1.1822808486518641
   },
   {
    "name": "Gold",
-   "wert": "3.793 $",
-   "delta": 0.21401265766689548
+   "wert": "3.794 $",
+   "delta": 0.2298655426874907
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.258",
-   "delta": 0.493593122982916
+   "wert": "7.252",
+   "delta": 0.41301205360118054
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.693",
-   "delta": 0.9038281108106894
+   "wert": "26.664",
+   "delta": 0.7924241650141051
   },
   {
    "name": "DAX",
@@ -65,33 +70,33 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,76",
-   "delta": -6.448840129499612
+   "wert": "21,57",
+   "delta": -7.265693087927705
   },
   {
    "name": "US 10J Rendite",
-   "wert": "4,99 %",
+   "wert": "5,00 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "47.543 $",
-   "delta": -0.13380326593191344
+   "wert": "47.447 $",
+   "delta": -0.2562539234456805
   },
   {
    "name": "Ethereum",
-   "wert": "1.439 $",
-   "delta": -1.295503060623614
+   "wert": "1.437 $",
+   "delta": -1.1822808486518641
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 1.3486973481900635
+   "delta": 1.077782877452873
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,93 $",
-   "delta": 0.41672224215003606
+   "wert": "82,17 $",
+   "delta": 0.710875950658707
   },
   {
    "name": "EUR/USD",
@@ -144,6 +149,216 @@
    "tag": null
   },
   {
+   "id": "f8553a6d2ada06b7",
+   "k": "trading",
+   "titel": "D-Wave Quantum Aktie News: Investoren trennen sich am Dienstagabend vermehrt von D-Wave Quantum - Finanzen.net",
+   "t": "Am Dienstagabend verkaufen Anleger D-Wave-Quantum-Aktien vermehrt.",
+   "e": "",
+   "tk": "QBTS",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1dJY0JnbmhHZHlaSU93d3lQRnRUQkpSOWJCODhVVDFXVHVYVnpTTGRZRURsRjlfdkI0QkNxeE93R2ZZYzBDdmEtWjFGV0xVZmQ1WHV3WFdqcnpUZVhNajFGdEVpcm1qMFNyakdyN1Bzbm1kOG5kYXpyejE1QnhLZE42ODNBSWFMS3lRZ051TFE2NUlPU1laVGZodw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T19:24:11+00:00",
+   "tag": null
+  },
+  {
+   "id": "7097b71eece85306",
+   "k": "trading",
+   "titel": "Super Micro Computer Aktie News: Super Micro Computer gibt am Abend ab - Finanzen.net",
+   "t": "Super Micro Computer gibt am Abend nach.",
+   "e": "",
+   "tk": "SMCI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcW96OEVLUzNkdW5wS1lCODQ2dWt5QnV5QkpqNlFyaFhvS2NQaWJlZGF1ZUQtTVYwekk3NlQyNVJocXFPUl9TQTFRLUgxWVZTT29RZ2F0QUVmRlJ3YktkM1JxaUY2a2pHSjU4aVZoYnl0aFZuZHhPTHNIc241NEpVOHFVYVl2b0lLdHk2WTNIbDdvSjA2eEs0?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T19:24:11+00:00",
+   "tag": null
+  },
+  {
+   "id": "69e0bf4c3c0c950a",
+   "k": "trading",
+   "titel": "Arm Aktie News: Arm am Abend mit Abschlägen - Finanzen.net",
+   "t": "Die Arm-Aktie notiert am Abend mit Abschlägen.",
+   "e": "",
+   "tk": "ARM",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdk5QUGkyVGlpdXdGZTI1R1dOWkxBanV6WWFEbzZQTTZZN2UtQllNTEFlMG5qZWJoR0Exb2oxdXZJVFU0VlFhZ3FTMmF5VS1sSTUyQmh5X3dJdC1kM21NYjJrc0ZhTndfN09qTHhkUkxzYU9tZlVxbXFNS0t6STFuQ1l0WGV4SjBOUks1OHI0aGJVQ3VLQjlLdA?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T19:24:11+00:00",
+   "tag": null,
+   "auch": []
+  },
+  {
+   "id": "185d8a45677965fe",
+   "k": "trading",
+   "titel": "GE Aerospace (ex General Electric) Aktie News: Investoren trennen sich am Abend vermehrt von GE Aerospace (ex General Electric) - Finanzen.net",
+   "t": "Investoren trennen sich am Abend vermehrt von GE Aerospace.",
+   "e": "",
+   "tk": "GE",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNblAteXBRWUdyWXJ6OC16NWFHZzJyZXZvLV9sOE8wQUw5WGs4b195djF1SUxOMnNndWJPR3Rzc0VQcmkxTnJVcTNxaFZ3ejNNMVRaMmpVS3pmVE9pbUtKa0JTS2hSZWhuc3BUOEhuVDB1Szdsd2VGSlA4eG1JWGVxb1ZHY0VWRW9rUTd6d1EyRzVmMkJqMWYtTQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T19:24:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "13c26b5965746545",
+   "k": "trading",
+   "titel": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Abend in Rot - Finanzen.net",
+   "t": "Taiwan Semiconductor Manufacturing notiert am Abend im Minus.",
+   "e": "",
+   "tk": "TSM",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQamhNdERUT2QtWTFPRkZoQ2ZQVXhkTDJkdU41SkhybG9xTlNjbkRfdVpKcG95UEkxRU1rdklyOGVjLUZUZllTUDRsSkNwUE5hdm41UkJuNmtzWG9vRXVzOTZKMGtPZ2F1WlotNkxSQmZxT2t4cFIzMkluUFdwOWFhRnlqRGlmek93OWREYnF4T0hyVGFjVnpFT3ozdEM2NGh3NXcwQlJicGVOdEp2b1dyME9fbjJfUQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T19:24:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "e32b4b233f13094e",
+   "k": "trading",
+   "titel": "Alphabet A (ex Google) Aktie News: Alphabet A (ex Google) am Dienstagabend mit Kurseinbußen - Finanzen.net",
+   "t": "Alphabet A (ex Google) verliert am Dienstagabend an Wert.",
+   "e": "",
+   "tk": "GOOGL",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY1ptLXlJUVdWZEpLYXZrTFNWX25sWEljZXVoMXZWSTRBcDZLSmVlRzZsVDZLQ1hRU2YzT2EtM1padDgwRXpzUDBoTXRhZUE0VE9WQkFHTlBqR09meU1TbFVUSmNXcExTQThLeEl0dkZuYWx2Mi01MkpkTGdVMUNGeElsdWpyMVMzeDYxS2NoYU4xZnRHMmc?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T19:24:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "0b810a684b11cf87",
+   "k": "trading",
+   "titel": "Hims Hers Health Aktie News: Hims Hers Health büßt am Dienstagabend ein - Finanzen.net",
+   "t": "Hims & Hers Health verliert am Dienstagabend an Wert.",
+   "e": "",
+   "tk": "HIMS",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdnJoRUstT3BfYmVndWllVFoyWGltVDNVbE1yVFN1dkVEVk1oVUFrMHRCZUh2cXlLNi1yRjlzYWlRNHFNZXZ6RXVaOS1Zdm54dk9VczR4b2N4aWw5aFZ5VWk5TlhDYmtuNjdfSUR6RXk2dXVORE5vVHdNdHlMdHZVY3JvaWMtVm1sWEdqUmNJQ3ZWbk5YTmg1d1o0MUY?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T19:24:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "3ef146c2dba5e974",
+   "k": "trading",
+   "titel": "Gilead Sciences Aktie News: Gilead Sciences am Dienstagabend im Minusbereich - Finanzen.net",
+   "t": "Gilead Sciences notiert am Dienstagabend im Minus.",
+   "e": "",
+   "tk": "GILD",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTElKelFuU1M4MXpnNmxaOUxDaUQweUZ6QkVCcWxQeHNINnRjNkRtZ3R6MUhJVVhpSkZXSW13ZWE4RDZCeTJFUG95ZC0zQkZ2OFpZWk5ldVhqUG5tRmlVaGYyNVcxVjhMUk15UEczcWpXOXBJN0ZLQzRCVHhPbGhiQUw0V0w2QXVhR3ZtWGlaOTZVa2d3SGFSSFNkMFc?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-08T19:24:10+00:00",
+   "tag": null,
+   "auch": []
+  },
+  {
+   "id": "0555fd935c0546b9",
+   "k": "welt",
+   "titel": "Nachfolger des Hubble-Teleskops: Nancy Grace Roman-Weltraumteleskop liefert neue Einblicke",
+   "t": "Das Nancy Grace Roman-Weltraumteleskop liefert erste neue Einblicke und gilt als Nachfolger des Hubble-Teleskops.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1697894.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-08T19:20:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "b658281acbabb2db",
+   "k": "deutschland",
+   "titel": "Fraktionsspitzen von CDU und SPD kündigen Verschiebung der Abstimmung über die Rentenreform an",
+   "t": "Die Fraktionsspitzen von CDU und SPD verschieben die Abstimmung über die Rentenreform.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1697890.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-08T19:17:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "57a52b07b4db7f21",
+   "k": "trading",
+   "titel": "Federal Reserve Approves First Bancorp Acquisition of First Carolina Bancshares - FF News",
+   "t": "Die Federal Reserve hat die Übernahme von First Carolina Bancshares durch First Bancorp genehmigt.",
+   "e": "",
+   "tk": "FBNC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSExTaXhMT2hYMzdBajloZWRZczg3MFRXaGRBUXFVdG5DWVBNMHJmbDJpNUR6UXZybHdrdHJJZWtJdmw4NVJMT2oxVkhONFVwenBYU0xiS3phZFZBNXhGalU1Z3hDdmhwMlpGX0d2eEF1MUZPd0puR1Z4RGEwQ1BaX20tMlg5REJUWllzdzcwU1FVa0J5aHlTc0I3NXpDbWJOTmRoSUVWS0c?oc=5",
+   "quelle": "FF News",
+   "zeit": "2026-12-08T19:16:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "9afa7fec248757aa",
+   "k": "finanzen",
+   "titel": "US-Inflation und Euro-Inflation bei 3,7 Prozent: Fed und EZB im Vergleich – wer hat nach der Zinserhöhung mehr Spielraum? - AktienCheck.de",
+   "t": "Die US- und die Euro-Inflation liegen laut Bericht bei jeweils 3,7 Prozent. Verglichen werden Fed und EZB nach der Zinserhöhung.",
+   "e": "Der Vergleich zeigt, wie unterschiedlich der Spielraum der beiden Notenbanken nach Zinsschritten ausfallen kann.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc3pDZmJ2NUJTTllkbkFEaEptT21abzdBVzVUOXBKVHdIcWp3NmRkUFpYSzY5WFAtWVg2OWxEb05fV2pOTjZKVGdOUTRueDA4eGtvcHdSM08zWWd0eVJuaUNIOG12eFBSbG1HOXBGcGxMd2tfUHRvYjlPWk1ienFYb25TQnY3Z2hZNkkzeGVZcDYyVU1INzJfVmtKMjNNNTNFMExpclNGcm9jTGN0bWxR?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-08T19:16:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "8ef1c24da9893b14",
+   "k": "deutschland",
+   "titel": "Mögliche rechtliche Folgen der AfD-Landesregierung in Sachsen-Anhalt",
+   "t": "Es geht um mögliche rechtliche Folgen der AfD-Landesregierung in Sachsen-Anhalt.",
+   "e": "Die Frage betrifft die Handlungsspielräume einer Landesregierung unter AfD-Führung nach der Wahl von Ulrich Siegmund.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1697888.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-08T19:12:40+00:00",
+   "tag": null
+  },
+  {
    "id": "2a116b0aa39c7183",
    "k": "nrw",
    "titel": "Nordrhein-Westfalen: Menschen demonstrieren in mehreren NRW-Städten gegen AfD - n-tv.de",
@@ -157,6 +372,22 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWVd0dzZ1NHpaNl9lQUM4cW9aaUs2X0NwOTNvTVJQZVY3Tk1EM09zejF3dFQ2cURtV2RkZmRudEw1YU96Q2VWQXZ3ZG5wclJXdUJEYldlb1B5WF9RWVVUclR1Z3NsVTA0enJkTUd0cFdkOHNjWW02QllYTGxIMUJZZTBNblc3Tm41dTVzdXVGYjhGbmxpUFN2bGc2amh6Q01IVktlN3k0ZzEwek80LS1jR1NTekE5STNIcG5TTFdxTm82QQ?oc=5",
    "quelle": "n-tv.de",
    "zeit": "2026-12-08T19:08:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "04822d3fe6a81355",
+   "k": "trading",
+   "titel": "ArcelorMittal S.A. Announces Share Transactions by Lumen Investments - Nasdaq",
+   "t": "ArcelorMittal meldet Aktientransaktionen der Lumen Investments.",
+   "e": "",
+   "tk": "MT",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVkFHRmVMX1cxdEdOZkxoYjlILW5KS2FrcTlCelpvUEZEU3MzQXJLTENaWFk3T181aU9xU0tvSXN0bkdIY21sSmVyajJMUUFnMVRkN3RmT0lzMlNKS0l1dk85V3lCVkhfTVFYSWNEc2FzMmFJVWFJWkhIYTVmX3lsMVB6ekNFZDZOd2lHNU1nNEJ3M1lETHdVamJ4MA?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-08T19:08:00+00:00",
    "tag": null
   },
   {
@@ -6267,7 +6498,8 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS19xSEVhUmtabDJXU0pkT3VKMWdxTU5yejJrcWUwck14WVM3MFRfME5QekRjMjRLYmVXdTBqMllCRTVmZFJWQXNzV18xTEk3Q1JOSG5UZFdkX0YyQkdEMFljMWMtMzRldlZhMVVvRXhiN2EyWHFnOEU5MHpCaHNKREdYZmFmOV9scV9KZw?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-08T11:04:38+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "927557858e7f3fea",
@@ -6315,232 +6547,6 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1k1NFF5WEVIUXVCZ3pwYXc5eEZzdzVfLUJ3TFM5bGhqckxYcnZZZGRtU0NTRmF4QmRRRGQzT1B2RzhVV29mSmYxcGxNaDJUeGRGMmlTU2R5bjA1am1fdFpmWHlCSE1xc25YUXotUTRyenYyZWRNZXRobEx6Qmg5bU5CdDZGRzFMN2NfLTgzcDJQa3lmVDB1SDdRcTRFdw?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-08T11:04:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "c5088d4b1c8a2f79",
-   "k": "trading",
-   "titel": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz am Dienstagmittag schwächer - Finanzen.net",
-   "t": "Die Vorzugsaktie von Volkswagen notiert am Dienstagmittag etwas schwächer.",
-   "e": "",
-   "tk": "VOW3",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXlIdEFqcFZjYmYyRmhXSVVtY3QxRk43TU1oOXR4YWg4bGE3UTY1VkpnZVl0aTFuOVpSY1c4UHFJZ09TdjNhUEpYenhYeGV2UXNEWFlOYXJkSUN4TndnOVVoVHFiel9SQmN0YmQ5OHFMbkJiMElxbFM4S2NoZk51YzdreERwVkVqYmdWa2pFdnRJZ2QzSWM1ZjNn?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-08T11:04:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "812bd9d9b8831680",
-   "k": "trading",
-   "titel": "Daimler Truck Aktie News: Daimler Truck gewinnt am Dienstagmittag - Finanzen.net",
-   "t": "Daimler-Truck-Aktie gewinnt am Dienstagmittag an Wert.",
-   "e": "",
-   "tk": "DTG",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcHhJbHNOLTU3Uk9zbUpWOXVxN1g4c2pYSFZ5MjR5UmlZZ0RxNUNNcUYwWk1tRTdRZjJBQXRuNVJkY3RFYi10cjl6RUJudGo5YmpIRVRBMElNcU90SlVDOVgwYVNyNGNENkdWUWJkOU1tUEd3X3Y1ckxTcXFQUG5KQzNyQnVwc0Y2WUh2LUc2NGZDeVF4bHdQcV9B?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-08T11:04:37+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "99efbe4c550ac880",
-   "k": "trading",
-   "titel": "Münchener Rückversicherungs-Gesellschaft Aktie News: Münchener Rückversicherungs-Gesellschaft am Dienstagmittag im Plus - Finanzen.net",
-   "t": "Die Aktie der Münchener Rück liegt am Dienstagmittag im Plus.",
-   "e": "",
-   "tk": "MUV2",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT0VGdi03b29KX1I1dlpqTFZQS1Fod1h3RnNfeWJlRkxQOV9LYTVrWXJ4SzdNOEM3MzRnaUNMNEItZ0FzQlh6c1F0YURpTGZ5Q1ZwXy1JU2NsTjVFYmhFeldXeGxhVkJfVXBMNDVuNzdDNzNZNHB0eGxUMXV2LU1vZk1mQkktanRiT0NWMmpUeUpmQ2Rt?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-08T11:04:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "6c57b74ac5bd69e8",
-   "k": "trading",
-   "titel": "Henkel vz Aktie News: Henkel vz am Mittag mit KursVerlusten - Finanzen.net",
-   "t": "Henkel-Vorzugsaktien geben am Mittag nach.",
-   "e": "",
-   "tk": "HEN3",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFZGckxaWGxCaVF5eUUwdGpWNzNTS0tnTFAxZ1NzQU90RFNReUU4TFpyNGxvbWtVdENEWDdYWHlVTHJ3VTRhd3JrRm9QcTNacEJWUTJweEtBWGJEeWlIQ1BneHMtM01yQVdFdU4tREk2SzBDbVVROEVLWVUxaThvSEJESWp4RmFtOU9qUi1KemRmZDlE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-08T11:04:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "9abaf3c3f4adaf78",
-   "k": "trading",
-   "titel": "Heidelberg Materials Aktie News: Heidelberg Materials am Mittag fester - Finanzen.net",
-   "t": "Die Aktie von Heidelberg Materials notiert am Mittag fester.",
-   "e": "",
-   "tk": "HEI",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGdncWVTNTlDWktlQURNSW5oZ0dlVUF1X04tNk5VRzdicTgyM0pJWDlyaGJWYmdBVG9DS3E1cXJUYUZ4Y0VFaHptNjhxYnE2aEdsUThwbEszWUJFTTR4aFliMThUQ0g1Uy01T1BpYTZOd3RGNDR5SXBEQ1lMR3J2S1dBU0xDUGtteEhscFZReEN2WWZhbW16WE4xYkNXbi1Wa3g0?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-08T11:04:37+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "cdeb22c7af9e1c0b",
-   "k": "trading",
-   "titel": "Deutsche Börse Aktie News: Deutsche Börse zeigt sich am Dienstagmittag freundlich - Finanzen.net",
-   "t": "Die Deutsche Börse zeigt sich am Dienstagmittag freundlich. Eine konkrete Ursache nennt die Meldung nicht.",
-   "e": "",
-   "tk": "DB1",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcWx4YUJPalU2THNGTk54eGw3NG1uVTA2SkJrT2NwZTgza1c0LXdPMUFpWHdXcTRPeUwwWWxzbEVYOXpzdTZCR3Z0VEtuVG9WU0NrYURMR2o5NjlnM2pIeTJfSTM0cC1udEZiNFVHQlFGTmQ1QjYzdjlFZW96Vno2VUczS3lxM29mdkdEY3ZPMXhpcENmY3lXakM2T2c?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-08T11:04:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "678430ee3eaeb232",
-   "k": "usa",
-   "titel": "AOC vor Schicksalsentscheidung 2028: Beerbt sie Chuck Schumer im Senat oder wagt sie das Weiße Haus? - BuzzFeed.de",
-   "t": "Die Demokratin Alexandria Ocasio-Cortez steht vor der Frage, ob sie 2028 für den Senat oder für das Präsidentenamt kandidiert. Eine Entscheidung ist laut Bericht noch offen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR0FLZUR2M0I0cGZYbzlIeHVFUGQ0WnhlLWJRaWItVEphN0pxZFZoNDRNUjlyWjJzRmFlNV9Cd3Z4STdTSzZIZEk1bDRFUl9uNVJRZVNLRnRreTFMTEwzbV85V0tJZjN0V200WmJmdE5GeXVGSElXY2U3MFJmTnZ2cHJjX2FzNnltbU5aVkJIOFNvQ3hTLVJQVG14RU9ONVBBcWdOeWNYM0Q1V0JFUzBR?oc=5",
-   "quelle": "BuzzFeed.de",
-   "zeit": "2026-12-08T11:02:48+00:00",
-   "tag": null
-  },
-  {
-   "id": "86465bc76d7d9cce",
-   "k": "deutschland",
-   "titel": "Versorgung: Kasse zahlt Facharzt nur mit Überweisung – ab 2030 geplant",
-   "t": "Gesetzlich Versicherte sollen ab 2030 nur mit Überweisung zu Fachärzten gehen können. Ein steuerndes Instrument für Termine ist vorgesehen, greifen soll es aber erst später.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/versorgung-kasse-zahlt-facharzt-nur-mit-ueberweisung-ab-2030-geplant/100275934.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T11:01:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "e59b90965d3b1b1d",
-   "k": "trading",
-   "titel": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-   "t": "Die ApeChain plant einen Neustart, eine Woche nach einem Exploit mit rund 9,9 Millionen Dollar Schaden. Yuga Labs erklärt, ein Patch habe erste Tests bestanden und werde extern geprüft.",
-   "e": "",
-   "tk": "APE",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-08T11:00:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "f78ecce802c4a028",
-   "k": "finanzen",
-   "titel": "Wird die EZB die Zinsen 2027 weiter anheben? - Morningstar",
-   "t": "Wird die EZB die Zinsen 2027 weiter anheben? Morningstar",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN0NFV180Sm1yYmV4Zjgya2J1TlQwUi1JM3FvanZjS1ZjaVVpQ2U4M0hkNnRUeU9ya2xMcDA1M1VuR0J6U3dQVDBtRGdFUllFcHF6dEI1SS1IVkt6ZXI1OTdnQ0QwZTFRaHlDRk5ONFFzMXRQOVZmSmVpSU84dlBXUXdsZk1BalZYRmFBUUlJSG1mQQ?oc=5",
-   "quelle": "Morningstar",
-   "zeit": "2026-12-08T11:00:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "3f6237c72294f7e0",
-   "k": "usa",
-   "titel": "Subway homicides tie NYC record during first year of Mamdani reign after chef's beating death",
-   "t": "In New York wurden in Zohran Mamdanis erstem Amtsjahr zehn U-Bahn-Morde verzeichnet, so viele wie seit fast 30 Jahren nicht. Ein Experte führt dies auf eine geschwächte Strafverfolgung zurück.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/subway-homicides-tie-nyc-record-first-year-mamdani-reign-after-chefs-beating-death",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-08T11:00:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "6035f23e58ebc40a",
-   "k": "usa",
-   "titel": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-   "t": "Eine CNBC-Analyse beziffert Trumps mögliche Verluste aus Nvidia-bezogenen Aktien auf bis zu 104 Millionen Dollar, bevor er Jensen Huang wieder einsetzte. Seine Söhne haben über KI-Startups finanzielle Verbindungen zum Chiphersteller.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-08T11:00:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "7f36c5828dc713ca",
-   "k": "nrw",
-   "titel": "Einiges wird teurer, woanders gibt es mehr Geld: Das ändert sich in NRW ab 2027 - Soester Anzeiger",
-   "t": "Ab 2027 ändern sich in NRW mehrere Regeln: Einige Leistungen werden teurer, an anderer Stelle steigen Einnahmen oder Förderungen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPb2NFUmFXd1NZRFdvdTEzSEl4dndNUjZwU0kybEtZTUpNZ3BWdnd5Q1kwMEtPdnRLYTlxY1VQU1pnUlV2ZXFCYlQyWjZaZ2ZNUjYtN2lwbnU3czJoT18xdDFsYl9oTWxkMUJzWmJzZ3J5Z3RaNWVDNmFEZndMaGVDV3VtOEhHZnI4QlNmazFkQjB6WVMzZnpDUGpETEUwam1EMmxSd3VSRTllU2xmUENQRFZPTS1WNkRCc3I5LWIyV3BTbk80YU5qeUR6LVhBV0ladGs0d0dyaGVlMTFNSzNxZw?oc=5",
-   "quelle": "Soester Anzeiger",
-   "zeit": "2026-12-08T11:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "82265d30454758bb",
-   "k": "nrw",
-   "titel": "Wetter in NRW: Wo die Chancen auf weiße Weihnachten am größten sind - RP Online",
-   "t": "Ein Wetterbericht ordnet ein, in welchen Regionen von NRW die Chancen auf weiße Weihnachten am größten sind.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMDBFQUtTZjc5NlFxQ3p0SXRRVlRlNFBkVEpqdWNVSnRvZEdETmstcGZlX2FtbzgxZTI5aXMzUHRsMXZWeVpiRjBFeTRRLWNQcDdOVDYwY21xcmg4cVplVnJTYmZzbWg3bkFKVW4zczNDNjZkLUwzdmZ4bzU1dFZld2xVWG1WR0tTQ3Z2d0Nyd1NaVV9EVEJUZ0Y3TVJXNWFYR0FFUkY5MlE?oc=5",
-   "quelle": "RP Online",
-   "zeit": "2026-12-08T10:58:00+00:00",
    "tag": null
   }
  ],
@@ -6717,8 +6723,9 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6736,9 +6743,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
