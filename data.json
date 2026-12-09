@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-09T14:46:16.771753+00:00",
+ "aktualisiert": "2026-12-09T15:01:48.434901+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "127,90 €",
-   "delta": 0.24296862685724285
+   "wert": "128,51 €",
+   "delta": 0.7210625350853928
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,30 €",
-   "delta": 0.908927971669482
+   "wert": "44,45 €",
+   "delta": 1.246073181047258
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "226,35 €",
-   "delta": 0.6000000000000005
+   "wert": "227,05 €",
+   "delta": 0.911111111111107
   },
   {
    "name": "Bitcoin",
-   "wert": "50.143 $",
-   "delta": 6.570747241232144
+   "wert": "50.520 $",
+   "delta": 8.112459384458852
   },
   {
    "name": "Ethereum",
-   "wert": "1.506 $",
-   "delta": 5.21848751888258
+   "wert": "1.521 $",
+   "delta": 7.151719861819757
   },
   {
    "name": "Gold",
-   "wert": "3.810 $",
-   "delta": 0.33973037349508406
+   "wert": "3.819 $",
+   "delta": 0.56885259245818
   },
   {
    "name": "EZB Zins",
@@ -55,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.272",
-   "delta": 0.19897702270816886
+   "wert": "7.281",
+   "delta": 0.3345687468460756
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.758",
-   "delta": 0.2500662703689205
+   "wert": "26.837",
+   "delta": 0.5439476563236845
   },
   {
    "name": "DAX",
-   "wert": "25.940",
-   "delta": 0.7023946357320732
+   "wert": "26.024",
+   "delta": 1.0307460160867699
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,89",
-   "delta": 0.2748514727606066
+   "wert": "21,10",
+   "delta": -3.344021650285567
   },
   {
    "name": "US 10J Rendite",
@@ -80,27 +80,27 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.143 $",
-   "delta": 6.570747241232144
+   "wert": "50.520 $",
+   "delta": 8.112459384458852
   },
   {
    "name": "Ethereum",
-   "wert": "1.506 $",
-   "delta": 5.21848751888258
+   "wert": "1.521 $",
+   "delta": 7.151719861819757
   },
   {
    "name": "Solana",
    "wert": "63 $",
-   "delta": 5.158369091626462
+   "delta": 6.610102167343851
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,07 $",
-   "delta": 0.9478661754704909
+   "wert": "83,06 $",
+   "delta": 0.9357140307521439
   },
   {
    "name": "EUR/USD",
-   "wert": "1,0846",
+   "wert": "1,0880",
    "delta": null
   }
  ],
@@ -137,6 +137,246 @@
  },
  "items": [
   {
+   "id": "f9fe98f3b3a8445b",
+   "k": "deutschland",
+   "titel": "Sachsen-Anhalt: Was die AfD-Regierung für die Wirtschaft bedeutet",
+   "t": "Experten warnen vor Folgen der AfD-Regierung für die Wirtschaft in Sachsen-Anhalt: weniger Migration, mehr inländische Fachkräfte als Ziel.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-09T14:59:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "f0e6a7414c7448e5",
+   "k": "trading",
+   "titel": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+   "t": "Megaspeed weist zurück, dass ein chinesischer Manager Nvidia-Chips nach China umgeleitet habe. Zuvor hatten US-Behörden den Manager wegen Verstößen gegen Exportkontrollen angeklagt.",
+   "e": "Der Fall betrifft Exportkontrollen für Nvidia-Chips nach China und könnte die Debatte über Chip-Exporte verschärfen.",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-09T14:57:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "340e571df4d983af",
+   "k": "welt",
+   "titel": "Landwirtschaft und Tierschutz: EU-Kommission will Kükentöten und Hühner-Käfige verbieten",
+   "t": "Die EU-Kommission will das Töten männlicher Küken und Hühnerkäfige verbieten. Derzeit leben rund 150 Millionen Hennen in Käfigen, jährlich werden etwa 240 Millionen männliche Küken getötet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/landwirtschaft-und-tierschutz-eu-kommission-will-kuekentoeten-und-huehner-kaefige-verbieten/100276456.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T14:55:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "73c74305fe6e1bcb",
+   "k": "deutschland",
+   "titel": "Autonomes Fahren: Bilger will Geschäft mit autonomen Autos erleichtern",
+   "t": "Verkehrsminister Bilger will das Geschäft mit autonomen Autos erleichtern, Genehmigungen sollen über das Kraftfahrt-Bundesamt laufen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/autonomes-fahren-bilger-will-geschaeft-mit-autonomen-autos-erleichtern/100276449.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T14:54:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "987a26ef766d064a",
+   "k": "trading",
+   "titel": "Earnings call transcript: Perma-Pipe tops Q3 2026 estimates, shares jump 18.5% - Investing.com Canada",
+   "t": "Perma-Pipe hat im dritten Quartal 2026 die Erwartungen übertroffen; die Aktie legte um 18,5 Prozent zu.",
+   "e": "Starke Zahlen und ein Kurssprung von 18,5 Prozent zeigen, dass die Quartalsabweichung den Markt deutlich überzeugt hat.",
+   "tk": "PPIH",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORExxQjhvbnVzZG1aQnpCWlNzelRSUF91Yl9Jcy1JXzFQYUFwUnhzZjduUDV3WGxvdDRPRGRfZnRROE91VTBOdk1JVm9GZ1hVdVdTcHVCQnBNN2JMTHNTeDA2TmRpZUVFZWExdVMwcVFTRzdjNV96NDI5UTlLbDFoZXlOOHpZUjdxaVFnLVVQRi1WTDhGRjNURkFXWWNfYUQ1M1A2WHF6cUwyZjNiM0FJX21aWlJwYnRUMmJXb3dtb3VXTDFmcEhCUnkwRFBfNE0?oc=5",
+   "quelle": "Investing.com Canada",
+   "zeit": "2026-12-09T14:54:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "06d8effd7453e551",
+   "k": "deutschland",
+   "titel": "Schulbus kippt in Straßengraben – mehrere Kinder schwer verletzt",
+   "t": "In Obernzell (Niederbayern) ist ein Schulbus mit 19 Kindern umgekippt. Mehrere Kinder wurden verletzt, einige schwer. Die Unfallursache ist unklar.",
+   "e": "Schwerer Schulbusunfall mit vielen betroffenen Kindern; die Ursache ist noch nicht geklärt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/article6b1964eec5abb272d628f25b/obernzell-schulbus-kippt-in-strassengraben-mehrere-kinder-schwer-verletzt.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-09T14:53:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "0892b1b07112357f",
+   "k": "trading",
+   "titel": "Wall Street: US-Börsen sind kaum bewegt – Für Nvidia endet später eine wichtige Frist",
+   "t": "Die wichtigsten US-Indizes bewegen sich vor der Fed-Entscheidung kaum. Die Nvidia-Aktie steht im Fokus, eine wichtige Frist endet später.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-kaum-bewegt-fuer-nvidia-endet-eine-wichtige-frist/100276328.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T14:53:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "69fbdc00653beea6",
+   "k": "deutschland",
+   "titel": "Medien: Vorbild Donald Trump? Was dem MDR in Sachsen-Anhalt jetzt droht",
+   "t": "Die AfD will die Medienstaatsverträge kündigen. Der DJV befürchtet Einschränkungen der Pressefreiheit, bis zu 1000 Stellen beim MDR stehen auf dem Spiel.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/it-medien/medien-vorbild-donald-trump-was-dem-mdr-in-sachsen-anhalt-jetzt-droht/100276110.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T14:51:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "8febca6b9ad23115",
+   "k": "trading",
+   "titel": "„Singulus ist am Ende eine Wette auf Elon Musk“",
+   "t": "Elon Musk setzt für die Solarzellen-Produktion seiner geplanten Weltraum-Rechenzentren auf den deutschen Anlagenbauer Singulus Technologies.",
+   "e": "",
+   "tk": "SNG",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/video6b1964ac84185c01b82b7d80/der-business-insider-singulus-ist-am-ende-eine-wette-auf-elon-musk.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-09T14:50:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "98ce249774f5299a",
+   "k": "usa",
+   "titel": "Rubio faces questions amid 2028 Vance chatter as Iran war, shutdown loom over Trump agenda",
+   "t": "Außenminister Rubio wird vor dem G20-Gipfel zu Iran, Russland-Ukraine, China und möglichen Vance-Ambitionen für 2028 befragt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/rubio-faces-questions-amid-2028-vance-chatter-iran-war-shutdown-loom-trump-agenda",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-09T14:50:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "371c464901fadf0b",
+   "k": "finanzen",
+   "titel": "Oil Little Changed Amid Gulf Shipping Risks, Resilient Exports",
+   "t": "Der Ölpreis bewegt sich kaum, obwohl es weiter Tanker-Angriffe im Persischen Golf gibt; stabile Exporte und erwarteter Angebotsüberschuss im nächsten Jahr wirken dämpfend.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/business/energy-oil/oil-little-changed-amid-gulf-shipping-risks-resilient-exports-72af0849?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-09T14:47:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "8b2028e23616c335",
+   "k": "finanzen",
+   "titel": "Kommentar: Verlustverrechnung-Urteil macht endlich Schluss mit Steuernachteil für Aktionäre",
+   "t": "Das Bundesverfassungsgericht hat die Regeln zur Verlustverrechnung gekippt. Wann Anleger davon profitieren, hängt von einer Gesetzesänderung ab.",
+   "e": "Das Urteil betrifft die steuerliche Verlustverrechnung bei Wertpapieren und ist für Aktionäre direkt relevant.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-verlustverrechnung-urteil-beendet-steuernachteil-fuer-aktionaere/100276099.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T14:46:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "952b5dd5013e41dc",
+   "k": "welt",
+   "titel": "Teile von umstrittener Justizreform von israelischem Parlament gekippt",
+   "t": "Das israelische Parlament hat wesentliche Teile der umstrittenen Justizreform zurückgenommen. Die Reform hatte vor drei Jahren monatelange Proteste ausgelöst.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/asien/israel-parlament-kippt-justizreform-teilweise-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-09T14:45:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "749fce13c722a1c6",
+   "k": "finanzen",
+   "titel": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates - Idaho State Journal",
+   "t": "US-Aktien tendieren vor der Zinsentscheidung der Fed kaum verändert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQcTctVkJ3LWJKdUJjenVlOXN1VnFMelh2UWE5Q1N2S0xaRTBMTXJwajBXQXpvQ09kOU5yVTk4ZDNEeFJfZ21VcmZLbThJWFZGbjByXzJKN3Z1cTFaOG1UMWx4dHlFS3NVU2FoRUh3ckRlbW9zaElTbkNGeDkyanpJYzhWQ1JtRVB4Ul9TSW1LN0pXaTJTUDdMT2ZsNDQzcFQ3NFBBWGJLYmw4Snl4TUoxRFZqV2JKMWlHWjhEV0xGWUg3TmtDRFRkQTdsdTludXZzeFpkNURnWGNVWUozb01vZDlISEQ5WG5ySjhjNjJKcDhublN5TG5JLWd4OFNZREY4enM5eEF5SlJSdHBIYk9MSUpVTQ?oc=5",
+   "quelle": "Idaho State Journal",
+   "zeit": "2026-12-09T14:43:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "fdb4352d47efe1da",
+   "k": "trading",
+   "titel": "Polymarket says funding commitments exceed target amid delay report",
+   "t": "Polymarket erklärt, die zugesagten Mittel übersteigen das Finanzierungsziel, trotz Berichten über Verzögerungen und Gegenwind.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-09T14:41:15+00:00",
+   "tag": null
+  },
+  {
    "id": "bc7c573e0ebf62b1",
    "k": "trading",
    "titel": "Earnings call transcript: Cognyte tops Q3 2026 EPS estimates, revenue nearly flat - Investing.com India",
@@ -150,6 +390,22 @@
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcklWOWZpUHF1bnl4bGJKcnVjUkpheTYtZ2RLcXV4S1JYbTJ0Y0E4RGQ1ZkNNczV1bEdMN2tqaVNLOWtDdjR3MXllSzVTM0JSUk9XekJSRlNEcjlHaFY4N040aHZXR2RwVU82bWFDamwySzhhZFl2Y2NHX2IzcWZXZ254OWV0SUV2VGpmRVJHV0J6dlpURlp5TzVDZVZxMS1mRHNPQkg0Vk16YlpuOVBHd2VPMTJTSDNZeFBSNFJ3RWVVRjcwVUJWNVpzSF9TT1ZYRkZzUGVDZw?oc=5",
    "quelle": "Investing.com India",
    "zeit": "2026-12-09T14:38:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "fcc8a5bf72ac7f19",
+   "k": "trading",
+   "titel": "Genuine Parts Company Announces Motion Spin-Off Targets and Early February 2027 Separation Timeline - Nasdaq",
+   "t": "Genuine Parts nennt Zielwerte und einen Zeitplan für die Abspaltung von Motion, mit Trennung Anfang Februar 2027.",
+   "e": "",
+   "tk": "GPC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU2lPVUFwd1hJOUIta2VkN3l2a3NvV0pWSmJZYldpSFNab3V1MEI1bWpuN01iRzJpQlhoYUplNGpXLXBCT0tpR2NOWHF3ZG9lREtnemYtUXhLeWRNQmJ2Y2pGMWRidjRFWGpidWl2ZDBUTzhtTnhzakpnc3BwY0oteFZMc3h2dUVLN3pJbkxBNVdGNGxHelcxWjRVdldrdzdWOEFQOXF2U3gydHAwMUREcWlEajFneDNLeVE?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-09T14:38:00+00:00",
    "tag": null
   },
   {
@@ -4656,7 +4912,8 @@
    "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-tech-werte-bewegen-sich-gegensaetzlich-dax-nah-an-26.000-punkten/100276239.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-09T08:25:42+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "9df644ec4db26fc7",
@@ -5850,6 +6107,22 @@
    "tag": null
   },
   {
+   "id": "5567969b970618cd",
+   "k": "finanzen",
+   "titel": "Karlsruhe verschafft der EZB mehr Beinfreiheit - Börsen-Zeitung",
+   "t": "Das Bundesverfassungsgericht hat den Spielraum der EZB erweitert.",
+   "e": "Ein Urteil aus Karlsruhe, das den Handlungsspielraum der EZB vergrößert, ist für die Geldpolitik im Euroraum relevant.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckdIWjhjZTdablg4UHpDNVNpQXpUcHJqb1lGMTh0QUpocXlwOEJ5WWhURTFseXF1bUJveUM4UzdyclFjcFBwZzVBWVRhbUhVWjRXeDU1Rmk0VGpDMlZVM3ZyZy05OXVDcTZsYjA4d0xxQ0hsdEx3UDNralpRYnhaQ0l1UWxzWUMtWHBzWDF4ckFtdHp0c2RsNlVwdw?oc=5",
+   "quelle": "Börsen-Zeitung",
+   "zeit": "2026-12-09T05:49:00+00:00",
+   "tag": null
+  },
+  {
    "id": "20b104a096d99ff8",
    "k": "finanzen",
    "titel": "US-Notenbank: Trumps Schonzeit für Fed-Chef Warsh ist vorbei",
@@ -6280,278 +6553,6 @@
    "quelle": "Tagesschau",
    "zeit": "2026-12-09T04:38:59+00:00",
    "tag": null
-  },
-  {
-   "id": "63f7d863608d8ee8",
-   "k": "usa",
-   "titel": "Mann der Skandale am Mikrofon: Trump setzt auf Mike Waltz als Sprecher - Augsburger Allgemeine",
-   "t": "Trump setzt auf Mike Waltz als Sprecher.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0ZEajBHY3JpV0tZS0lmY1F1UWdHVEF0dGZVTDRYU29kMVRiTUtwN2FTaWhhdGk3VnVLb0J5Z1had2tJREdNbk5RcVVlZ3YtM2JrdXUzRE9CVjlkVGFUOTJjZmYxTHpXUi1wWGtmNS03Z1dmZ0JTZjUzV0NIRjdxcFp4TmdLTkEzZ1YxYkFiLVIwa1RGSjlqV1hfS0JXa0FTUUlta1hhcUE4NGZEWHVTaTZTcDY5cjJqb2JsLTI4RVFYczg?oc=5",
-   "quelle": "Augsburger Allgemeine",
-   "zeit": "2026-12-09T04:38:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "e4bea613397ae19c",
-   "k": "trading",
-   "titel": "Vertiv-Aktie: Achterbahn-Fahrt mit Potenzial - Finanztrends",
-   "t": "Die Vertiv-Aktie schwankt stark. Die Meldung beschreibt sie als Achterbahn-Fahrt mit Potenzial, nennt aber keinen konkreten Auslöser.",
-   "e": "",
-   "tk": "VRT",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdk1hUWtHZlNBZTZYY2dFRkVuaXVJMW1zTGJKVU5qVXFVczlXSGo1VjhLMVQwN1JkZzUxUEw4R1ZTamdmQXhIcnNfU1QtNDBiYkh5bl90Nko4dXJXTXhhMGE4dkZLemI2SGlMNjlQWFVvaDd1VHRJUWZrT3JpNjlobE9Baw?oc=5",
-   "quelle": "Finanztrends",
-   "zeit": "2026-12-09T04:38:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "b80c2c203e7e2fdd",
-   "k": "usa",
-   "titel": "USA aktuell | Hochkarätiger Abgang: Trump-Vertrauter schmeißt hin - T-Online",
-   "t": "Ein enger Vertrauter von Präsident Trump verlässt seine Position.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGdYNUp2WTdpTk93WkR4VDJMVGtPWlRWaDZqUlJyNUZQbTgxXzdhZzlUNkE1N1NQamxCM0lVNnNLZlFDam9maVpKdVdmTzNuOEdyOFFSR2lJU2RjMHdUeGVJbEZwQV9adXhMdVRiUWNXaGZIUUhGQWVUOE1hdU1pTk00Wk85SXk0d2thUDNuR18tUkdKNW5MTTlDSUxucUZrMEUtSFJUVFhSNjQ5d3BBVzZWZDRoYzE1?oc=5",
-   "quelle": "T-Online",
-   "zeit": "2026-12-09T04:37:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "4e7671d8c686431f",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: 82-jähriger nach tödlichem Unfall vor Gericht - tagesschau.de",
-   "t": "Nordrhein-Westfalen: 82-jähriger nach tödlichem Unfall vor Gericht tagesschau.de",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObldfTlVhc0RQSnlOczk0MU13dFBxdTFSa05pajV0bnFRX2hVVW5FR0sydWd4bVhQRGNfN2U3eEQ3dWM3ZDZPUExiMjF2RktXa3ZLQ1NwcHhrdkxEMGFDLW9FUTc2Vi14Q2VqN0J5c1hmejZ3YWQ5cXlrdlQ1NVNQWTdhenZ6X2ExVDdzcDR6SVdTaU5nSU5IMXdKS1BzQkJjTVlfeXdkVGs5YUNvdXNFZW8xRktMaEQ0b1VWeGtBV2N0WXJHcUpLd2lZQnEzeTdESmNtZU05V0p5OWp6bjM0eGZpZXlHZFI2UnN4V0dLYzhwVFZmUHVV?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-09T04:36:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "bd938e697301dfc5",
-   "k": "welt",
-   "titel": "PODCAST «NZZ GEOPOLITIK» - «Genozid»: Ein mächtiges Wort bringt das Völkerrecht ins Wanken",
-   "t": "Der Internationale Gerichtshof hat erstmals einen Staat, Myanmar, wegen Völkermords verurteilt. Das Urteil könnte auch Folgen für Israel haben.",
-   "e": "Die rechtliche Bewertung des Begriffs Völkermord könnte künftige Verfahren beeinflussen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/podcast/genozid-ein-maechtiges-wort-bringt-das-voelkerrecht-ins-wanken-ld.10086523",
-   "quelle": "NZZ",
-   "zeit": "2026-12-09T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "b5bc5e19ea27a486",
-   "k": "usa",
-   "titel": "Hegseth droht bei einem Shutdown mit sofortigem Rückzug der Truppen aus Europa",
-   "t": "US-Verteidigungsminister Hegseth droht im Haushaltsstreit des Kongresses mit sofortigem Truppenabzug aus Europa, falls es zu einem Shutdown kommt. Eine Einigung vor dem Wochenende gilt laut Bericht noch als möglich.",
-   "e": "Die Sicherheit Europas wird als Druckmittel im US-Haushaltsstreit eingesetzt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/international/trump-droht-mit-truppenrueckzug-aus-europa-bei-us-shutdown-ld.10086461",
-   "quelle": "NZZ",
-   "zeit": "2026-12-09T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "7bb6c14763476415",
-   "k": "welt",
-   "titel": "Am Himmel fliegen die Raketen, am Boden stottern die Generatoren – das Leben in Kiew hängt an einem seidenen Faden",
-   "t": "Kiew leidet unter Raketenangriffen und Stromausfällen. Russland versucht laut Bericht, die Moral der Stadt zu brechen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/international/am-himmel-fliegen-die-raketen-am-boden-stottern-die-generatoren-das-leben-in-kiew-haengt-an-einem-seidenen-faden-ld.10082459",
-   "quelle": "NZZ",
-   "zeit": "2026-12-09T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "72f2551d7907e7a6",
-   "k": "finanzen",
-   "titel": "Ein Milliardenbetrug in der Türkei bringt den Kleinanleger Üzeyir um sein Erspartes: Er verliert seine Lebenslust und das Vertrauen in die Regierung",
-   "t": "In der Türkei hat ein Börsenskandal laut Bericht rund eine halbe Million Kleinanleger geschädigt, während ein Teil der politischen Elite profitiert haben soll.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/ein-milliardenbetrug-in-der-tuerkei-bringt-den-kleinanleger-uezeyir-um-sein-erspartes-er-verliert-seine-lebenslust-und-das-vertrauen-in-die-regierung-ld.10075333",
-   "quelle": "NZZ",
-   "zeit": "2026-12-09T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "73cb8601bec5ba77",
-   "k": "welt",
-   "titel": "Lana Nusseibeh ist die neue Favoritin auf den Posten der Uno-Generalsekretärin – ihre Familie hält die Schlüssel zur Grabeskirche in Jerusalem",
-   "t": "Die Diplomatin Lana Nusseibeh aus den Vereinigten Arabischen Emiraten gilt als Favoritin für das Amt der UN-Generalsekretärin. Die Wahl könnte bald anstehen, die Charta sieht für den Fall fehlender Einigung keine Regel vor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/international/lana-nusseibeh-ist-die-neue-favoritin-auf-den-posten-der-uno-generalsekretaerin-ihre-familie-haelt-die-schluessel-zur-grabeskirche-in-jerusalem-ld.10086391",
-   "quelle": "NZZ",
-   "zeit": "2026-12-09T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "80f2bd9c7804a060",
-   "k": "welt",
-   "titel": "Ein KI-Erdbeben bedroht die Privatsphäre im Internet. Was ist nun sicher?",
-   "t": "Die bisherige Verschlüsselung der Online-Kommunikation gerät durch KI unter Druck. Die NSA rät laut Bericht zum Umstieg auf moderne Alternativen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/technologie/ein-ki-erdbeben-bedroht-die-privatsphaere-im-internet-was-ist-nun-sicher-ld.10081150",
-   "quelle": "NZZ",
-   "zeit": "2026-12-09T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "576996c6829f4dd6",
-   "k": "finanzen",
-   "titel": "Philipp Hildebrand: «In Europa mangelt es an Innovation, an grossen Unternehmen und an einem funktionierenden Kapitalmarkt»",
-   "t": "Der frühere Schweizer Nationalbankchef fordert im Interview Reformen in Europa, etwa bei Innovation, Großunternehmen und Kapitalmarkt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/blackrock-vize-philipp-hildebrand-kritisiert-hohe-inflationsraten-das-ist-eigentlich-nicht-akzeptabel-ld.10086173",
-   "quelle": "NZZ",
-   "zeit": "2026-12-09T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "48274fee7ab04863",
-   "k": "deutschland",
-   "titel": "Zahl der Anträge auf Kriegsdienstverweigerung steigt",
-   "t": "Die Zahl der Anträge auf Kriegsdienstverweigerung in Deutschland steigt weiter deutlich. Von Anfang Januar bis Ende November gingen laut Meldung über 18.000 Anträge beim zuständigen Amt ein.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/kriegsdienstverweigerer-130.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-09T04:26:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "c2e43bb8a500b39d",
-   "k": "finanzen",
-   "titel": "Asiatische Aktien geben nach - KI-Sorgen belasten vor erwarteter Fed-Zinserhöhung - MarketScreener Deutschland",
-   "t": "Asiatische Aktien geben nach. Belastet werden sie durch Sorgen rund um künstliche Intelligenz vor der erwarteten Zinserhöhung der Fed.",
-   "e": "Die Fed-Zinsentscheidung ist ein zentraler Impuls für die Weltbörsen, zusätzlich belastet die KI-Debatte die Stimmung.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeThSU21UTTdDN2Z5MmZhZmwtQmQzeWlNblFzRDROblJYajlkLVZWbGRzeTI0UDNaR1NCS3NZYmpHRkV4ZU5nUVFYbDNmbmN3d3BOQ0ZlcnFNSkZzYkFtZ0Y0WlJZTlFycjA5X2ZDcHpfVUxUMGVrSnV1bWhRYTlhSWtYcjBPdHhEY3ZqZGh6NkJFUDNxWjdkQnUyU011TFc2OGlxOThHNEw4UThOeGVtMk4tTVFhbzg4bTAtME1CQ0pudG9PZFNsVUoycHptS0J4X0I4MXJxTjU2SlRfRUVv?oc=5",
-   "quelle": "MarketScreener Deutschland",
-   "zeit": "2026-12-09T04:23:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "17d8a8001bef880f",
-   "k": "trading",
-   "titel": "Broadcom-Aktie vor den Zahlen: Die 21,7-Milliarden-Latte – reicht der Beweis? - AktienCheck.de",
-   "t": "Vor den Zahlen von Broadcom wird geprüft, ob der Konzern die Messlatte von 21,7 Milliarden Dollar erreicht.",
-   "e": "Die Vorab-Erwartung dient als Maßstab für die anstehenden Quartalszahlen.",
-   "tk": "AVGO",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeFV0bHZXWjBhUXI3dldidndydVUySjc1SDV3d2l0ODRqaEdxRGxHUE1zMjJ1aEtYV29WV2F0bFJONXlXY1ZySFMxOW5Ib3dqX0xDNTRBMFVZYlJEN2l5SXl5RUp6YXNVUE14SnRPUkVwTTB4QjRzc2lkdmREZDFsUHFfUFdIbk1HVmFCeEE1aWhEeXFOMEdOSUtud09TbE9BeTdrN0hB?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-09T04:23:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "e7bc1da89992edaf",
-   "k": "trading",
-   "titel": "Microsoft-Aktie: Kurssprung nach KI-Sicherheitsplan – Erholung oder Strohfeuer? - AktienCheck.de",
-   "t": "Die Microsoft-Aktie ist nach der Ankündigung eines KI-Sicherheitsplans gestiegen. Ausmaß und Kurshöhe nennt die Meldung nicht.",
-   "e": "",
-   "tk": "MSFT",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMXlYWE5xQTFCbzVSc29pd0RYNzVOQ2tBUkw2ZVhFLWJaWk9IVVFnMkFFN1kxS0ZzR0lpd0FmclI5bGVpRC1YZmtQREdmOVBGMWJma0dxcWgxWGNPUDJHd09GZWtaU25IZDNtYkNJMkhxUnVZZHVKNEk1MlRFOUc1akR0a3JfdjU5eGlwMllHYlZVN3gwS2ZmeXdVUFowUHVRZzdHSENKRTVGUQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-09T04:23:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "a9c2a09041aa9457",
-   "k": "trading",
-   "titel": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
-   "t": "GameStop hat im Quartal bis zum 31. Oktober seinen gesamten Bitcoin-Bestand verkauft, rund 3.858 BTC zu etwa 85.200 USD je Coin, insgesamt 328,7 Mio. USD.",
-   "e": "Der Verkauf eines grossen Unternehmens-Bitcoin-Bestands ist ein Signal dafür, dass Firmen Krypto-Positionen abbauen, was zusätzliches Angebot am Markt bedeutet.",
-   "tk": "GME, BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
-   "quelle": "The Block",
-   "zeit": "2026-12-09T04:14:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "c4c1a4a73464b0d9",
-   "k": "finanzen",
-   "titel": "Invest: Kenfo-Chefin: „Wir haben momentan keine Krise“",
-   "t": "Anja Mikus, Chefin des Staatsfonds Kenfo, erklärt im Handelsblatt-Podcast, welche Schwerpunkte sie setzt und wann sie wie eine Privatanlegerin handelt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/audio/handelsblatt-invest/invest-kenfo-chefin-wir-haben-momentan-keine-krise/100276059.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T04:05:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6569,7 +6570,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6599,7 +6600,7 @@
    {
     "name": "NZZ",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Handelsblatt",
@@ -6696,8 +6697,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6707,7 +6709,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 25
+    "n": 26
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6726,8 +6728,9 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6736,8 +6739,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 32
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
