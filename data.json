@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09T05:46:18.987554+00:00",
+ "aktualisiert": "2026-12-09T06:02:04.600876+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.605 $",
-   "delta": 0.534558352924168
+   "wert": "47.546 $",
+   "delta": 0.10025594828613985
   },
   {
    "name": "Ethereum",
-   "wert": "1.421 $",
-   "delta": -1.7795953333459884
+   "wert": "1.419 $",
+   "delta": -2.0310520656046744
   },
   {
    "name": "Gold",
-   "wert": "3.796 $",
-   "delta": -0.028972047824837865
+   "wert": "3.781 $",
+   "delta": -0.41874317893448865
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.605 $",
-   "delta": 0.534558352924168
+   "wert": "47.546 $",
+   "delta": 0.10025594828613985
   },
   {
    "name": "Ethereum",
-   "wert": "1.421 $",
-   "delta": -1.7795953333459884
+   "wert": "1.419 $",
+   "delta": -2.0310520656046744
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -0.4210037532756678
+   "delta": -0.5262390070167539
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,31 $",
-   "delta": 0.024303176874651555
+   "wert": "82,27 $",
+   "delta": -0.024305401998814258
   },
   {
    "name": "EUR/USD",
@@ -101,28 +106,32 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 19,
-  "stand": "2026-12-08T18:02:25.330598+00:00",
+  "slot": 7,
+  "stand": "2026-12-09T06:02:04.600854+00:00",
   "punkte": [
    {
-    "k": "deutschland",
-    "t": "In Sachsen-Anhalt wurde Ulrich Siegmund (AfD) Ministerpräsident, nachdem er im ersten Wahlgang gescheitert war. Bundeskanzler Merz spricht von einer tiefen Zäsur, und laut Bericht ist damit auch die Brandmauer gegenüber der AfD infrage gestellt."
+    "k": "finanzen",
+    "t": "Die US-Notenbank Fed entscheidet am Mittwoch über den Leitzins. Laut Berichten gilt eine Zinserhöhung als nahezu sicher, obwohl Präsident Trump Zinssenkungen fordert. Die Fed Funds liegen laut Marktdaten bei 3,89 %, der EZB-Zins bei 2,50 %."
    },
    {
     "k": "finanzen",
-    "t": "Die Fed dürfte laut Berichten trotz des Drucks von Präsident Trump auf Zinssenkungen den Leitzins weiter anheben; die Fed Funds liegen laut Marktdaten bei 3,89 %. Die Bank of Japan plant laut Kyodo eine Anhebung auf 1,5 %."
-   },
-   {
-    "k": "finanzen",
-    "t": "Märkte: Deka DAX 225,00 €, iShares MSCI World 127,59 € und Deka S&P 500 138,07 €. Bitcoin notierte bei 46.888 $ und fiel laut Decrypt auf den tiefsten Stand seit Januar 2024, Gold stand bei 3.796 $."
+    "t": "Zum Morgen notieren Deka DAX 225,00 €, iShares MSCI World 127,59 €, Deka S&P 500 138,07 € und Deka Nasdaq-100 172,86 €. Bitcoin kostet 47.546 $, Ethereum 1.419 $ und Gold 3.781 $."
    },
    {
     "k": "deutschland",
-    "t": "Das Bundesverfassungsgericht hält die beschränkte Verrechnung von Aktienverlusten für verfassungswidrig. Der Gesetzgeber muss bis Ende 2027 eine neue Regelung schaffen."
+    "t": "In Sachsen-Anhalt ist Ulrich Siegmund (AfD) zum Ministerpräsidenten gewählt worden, als erster AfD-Ministerpräsident Deutschlands. Merz bestreitet die Vermutung, dass CDU-Abgeordnete für ihn gestimmt haben, und der Politikwissenschaftler Oliver Lembcke sieht darin eine Zäsur, aber keine Staatskrise."
    },
    {
-    "k": "welt",
-    "t": "Katar macht den Iran für einen Angriff auf einen LNG-Tanker verantwortlich und spricht von einer ernsten Eskalation. US-Beamte erwarten laut Bericht, dass Iran wegen einer Blockade bald keine Ölexporte mehr verkaufen kann."
+    "k": "deutschland",
+    "t": "Das Bundesverfassungsgericht hält die beschränkte Verrechnung von Verlusten aus Aktiengeschäften für verfassungswidrig. Der Gesetzgeber muss bis Ende 2027 eine neue Regelung schaffen."
+   },
+   {
+    "k": "finanzen",
+    "t": "Samsung übernimmt den US-Kühltechnikhersteller Modexus Solutions für rund 14,5 Milliarden Dollar, den größten Kauf der Konzerngeschichte. Volkswagen korrigiert seine Prognose erneut, während der Verkauf des Motorenbauers Everllence noch in diesem Jahr Milliarden bringen soll."
+   },
+   {
+    "k": "finanzen",
+    "t": "Die US-Börsenaufsicht SEC schlägt Regeln für Verwahrung und Eigenkapital bei Krypto vor, mit einem 20-Prozent-Abschlag für Krypto-Rohstoffe und 2 Prozent für Zahlungs-Stablecoins. Die Ratingagentur S&P prüft laut Meldung das AA-Rating von Nvidia wegen der Governance-Debatte um CEO Jensen Huang."
    }
   ]
  },
@@ -157,6 +166,150 @@
    "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-thyssenkrupp-legt-operativ-zu-dividende-soll-gleich-bleiben/24098412.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-09T06:20:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "692b692c3b96ff29",
+   "k": "deutschland",
+   "titel": "Regierung in Sachsen-Anhalt: Eine Sonderwirtschaftszone für Patrioten?",
+   "t": "Der neue AfD-Ministerpräsident Ulrich Siegmund steht vor großen Herausforderungen und hat für seine Ankündigungen nur wenig finanziellen Spielraum.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/afd-regiert-sachsen-anhalt-ulrich-siegmund-hat-wenig-finanziellen-spielraum-fuer-seine-grossen-ankuendigungen-201755621.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-09T05:56:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "5c38bf4b92dd4070",
+   "k": "welt",
+   "titel": "Pakistan: Leben mit Wasserknappheit in Karatschi",
+   "t": "Reportage über Wassermangel in der pakistanischen Metropole Karatschi. Als Ursachen werden Klimawandel, Überbevölkerung und marode Leitungen genannt, zudem spielt Indien eine Rolle.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/pakistan-wassermangel-karatschi-100.html",
+   "quelle": "Tagesschau Ausland",
+   "zeit": "2026-12-09T05:51:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "396454eb69e23507",
+   "k": "deutschland",
+   "titel": "Wie sicher sind wir?: Wenn Deutschland angegriffen wird: Wie bereiten wir uns auf den Ernstfall vor?",
+   "t": "Ein Bericht fragt, wie gut Deutschland auf einen Angriff vorbereitet ist. Genannt wird die Empfehlung, dass Haushalte sich 72 Stunden selbst versorgen können sollten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/audio/wie-sicher-sind-wir-podcast/wie-sicher-sind-wir-wie-bereiten-wir-uns-auf-den-ernstfall-vor/100276182.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T05:50:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "cb8b427bcd2c4a92",
+   "k": "finanzen",
+   "titel": "Fed vor dem Zinsentscheid: Notwendiger Schritt oder „großer Fehler“? Die Experten sind gespalten - AktienCheck.de",
+   "t": "Vor dem Zinsentscheid der US-Notenbank sind sich Experten uneinig, ob eine Zinserhöhung ein notwendiger Schritt oder ein großer Fehler wäre.",
+   "e": "Die Entscheidung der Fed beeinflusst Zinserwartungen, Dollar und Aktienmärkte gleichzeitig.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWg0b0JBcl83MEJKb2N1M05vbmZZanF6MHhvSS11R2tlNjlTaHlmR0RTLXBCM1Ffd056MEgwNUJQVVRLUHVoY3FoSkFObjdrbl9BbHdWVVZmS19CZ2tSY2FkUG5FblVwRmRSMXdJeDJLMGtXWUFyS2RLTmhOTDM2V1Y5LUU4Sk93bjlLQ1FIUXJPaTVSSktNY25DbERobEhfTlZ6ei1n?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-09T05:49:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "20b104a096d99ff8",
+   "k": "finanzen",
+   "titel": "US-Notenbank: Trumps Schonzeit für Fed-Chef Warsh ist vorbei",
+   "t": "US-Präsident Trump kritisiert Fed-Chef Warsh deutlich und fordert niedrigere Zinsen. Die US-Notenbank erwägt dagegen eine Zinserhöhung.",
+   "e": "Der offene Konflikt zwischen Präsident und Notenbank ist ein Thema für Zinserwartungen und die Unabhängigkeit der Fed.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/finanzen/naechste-zinserhoehung-donald-trumps-schonzeit-fuer-fed-chef-kevin-warsh-ist-vorbei-accg-201757877.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-09T05:48:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "5acc94bf7ea83840",
+   "k": "trading",
+   "titel": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
+   "t": "Ethereum-Entwickler testen, ob das Netzwerk größere quantenresistente Validator-Signaturen verarbeiten kann, ohne die Blockfinalisierung zu verlangsamen. Der Testnet läuft seit 18 Stunden.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-09T05:44:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "0d5f7e7bc32dbb87",
+   "k": "trading",
+   "titel": "Quartalszahlen heute: Diese Unternehmen legen am Mittwoch ihre Bilanz vor - AktienCheck.de",
+   "t": "Übersicht über Unternehmen, die am Mittwoch ihre Quartalszahlen vorlegen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2pBd05ranhNaUo2YUJCUk9majdSVW9TUllGczZiZHg5bmNMX0J2SFVtOEhwckNfQjkwWWRyS3NxM05qRTFJV1BxQVkyOFlPVWdhTnVJTmRraXVrVklqNVhDQVUzY1dkRXlEN2FnQU1TT0FVeGc0aFNxTFFWbU9tWmFxUXBidU9OeEFSSkZidk4yTi1McDJF?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-09T05:43:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "bb40e43b0b67f7cb",
+   "k": "trading",
+   "titel": "Ether Kurs: Tornado Cash verliert 44 Millionen Dollar nach Ethereum-Warnung – wie sicher ist die Kryptografie hinter Krypto-Mixern? - AktienCheck.de",
+   "t": "Der Krypto-Mixer Tornado Cash hat nach einer Ethereum-Warnung laut Meldung 44 Millionen Dollar verloren. Die Meldung stellt die Sicherheit der Kryptografie hinter Krypto-Mixern infrage.",
+   "e": "Ein Verlust in dieser Größenordnung betrifft das Vertrauen in Ethereum-nahe Dienste; Auswirkungen auf den ETH-Kurs nennt die Meldung nicht.",
+   "tk": "ETH",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPXzBZT1lLV0hUNmxmT2lGME9tMXRUSG5XSnJMSzgyOUZyZHFjbGVlV0U5VTlvVXBJb3FWejZJb3BKcU1RNGV5X2NRQ0lRSWlBN3VBNG1XTFlrM2dDYlFTZXd6TlYwRUVzQ3lZUHh0ZUtfLXBXOWlUZUpwbFl6VzJoZHRPT3gzVUNpaHlCRHVFeU5iei1NRmVPWGk1TEZ6OVFDWlF4RnhscGQyeE42NlE?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-09T05:43:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "1a90b1deddf5d224",
+   "k": "trading",
+   "titel": "BNB Kurs: Abu Dhabi nimmt Binance nach dem Hackerangriff unter die Lupe – wie viel Kontrolle fehlt der größten Krypto-Börse? - AktienCheck.de",
+   "t": "Die Regulierungsbehörde in Abu Dhabi prüft die Kontrollmechanismen der Krypto-Börse Binance nach einem Hackerangriff.",
+   "e": "Ein Hackerangriff auf die größte Krypto-Börse rückt Sicherheits- und Aufsichtsfragen in den Fokus; Auswirkungen auf den BNB-Kurs nennt die Meldung nicht.",
+   "tk": "BNB",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM0JXQzRPMFNxNmRPZkI0NjJHekhTUkNVWmVqenhLNFpRSjl1UldmQUVZbC1ONDNfWVZIanAzdDV6SWY3cW5WVDFsWUdVY0ZWZFJJbWxBLWhsQ0FJeU1xY0JwLXhLMmFzSmxoQzk3TXNYSkcwcGJPbkt5UWtyNDExT0V0UlBVQVJhUWtDSU5KOEhuMTEtNl9GR3Zla0ZGWmdwTHpyWUl2Q0syeDNNeU4w?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-09T05:43:21+00:00",
    "tag": null
   },
   {
@@ -1425,6 +1578,22 @@
    "tag": null
   },
   {
+   "id": "9feabf2996a0dbe0",
+   "k": "deutschland",
+   "titel": "„Besser wäre es, sie würden sich bekennen und aus der Partei austreten“, sagt Söder über Abweichler",
+   "t": "Markus Söder sagt, es sei nicht auszuschließen, dass Ulrich Siegmund auch mit Stimmen aus der CDU gewählt wurde. Es dürfe keine Kooperation mit der AfD geben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b18a2e3b5206dfde8616872/siegmund-wahl-besser-waere-es-sie-wuerden-sich-bekennen-und-aus-der-partei-austreten-sagt-soeder-ueber-abweichler.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-09T02:16:34+00:00",
+   "tag": null
+  },
+  {
    "id": "2df7e2c9fb9d2e7d",
    "k": "usa",
    "titel": "Gavin Newsom’s 2028 presidential nomination odds suddenly surge — and his PAC is cashing in",
@@ -1870,6 +2039,22 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWotTEgzb0wzckhjQ2hNcDRpb2VBUXUzdlY0ZmdfY2xlYTllRHBDcTRhdl9LTDQ5SUtwUm9ITlg1N1JNcW5waHMtRHFPWmhLckgyWWU2dlNwV3gwNkh5a1VVMVBVTWlOQWZVVnBzZGVNajl6ajB0Ml9jZTJiWm1BNDhObTFhMk9DaDZtTjB5OGZucFhWbnUwMVBwWE00UQ?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-09T00:58:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "703b151f209806ab",
+   "k": "finanzen",
+   "titel": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day - Yahoo Finance",
+   "t": "Trump verlangt laut Meldung keine Zinserhöhung. Laut Überschrift liegen die Marktwahrscheinlichkeiten am Entscheidungstag bei 100 Prozent.",
+   "e": "Der öffentliche Druck des US-Präsidenten auf die Fed erhöht die Spannung vor der Zinsentscheidung.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWThTc3Zrd2ZKV1ZaWFRaODlMM3VoS3lzRk1oX2d2SmpzaDRxTl93M3FZNElvUGxpblRZR0xlSUpTR3ptdE9aanEtOWl1a2M2Wm10LVAyajZuQlFLMkZXcEZGSU1KT2tIajdHZWkyYU4tUVdaWFhCMHpZaENKMC0wZ3RqcjdhSDdfNTlaXzctMU5pQk1NWWc?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-09T00:54:00+00:00",
    "tag": null
   },
   {
@@ -6361,183 +6546,6 @@
    "quelle": "Nau",
    "zeit": "2026-12-08T15:47:12+00:00",
    "tag": null
-  },
-  {
-   "id": "7936a40b7f39ac7d",
-   "k": "nrw",
-   "titel": "Iserlohn: Einschränkungen auf der A46 bei Nußberg am Mittwoch, 09.12.2026 - News.de",
-   "t": "Auf der A46 bei Nußberg gibt es am Mittwoch, 09.12.2026, Einschränkungen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPYUkxbTU5ajljSGpldVlXdEh5NGNncXc2Z2gtMUZhOXc5MTY3ZXRUYmJiQldjUFBQYXFIUFVaYUxwSnVDNnVEU2pKRnVVU3JFak1odFlxU0xnZlRyLW54a09pV1hQRkRKaV9MN1VMNFdMbVdBdnNSQWdfcGE4WkotbmtOa3FLRjR0MktORUlLaTJ4ZUlJRTlOTkJNUzU2RDNYNi1xMnRoOWNxcEIwaXFlcTFDNGtFQnV6T1c0Y2tFQWlkUFhMNWw3TEg4SHpCOGQtZUtOTWFUUHVFSTlhZDZFZDItTG04czFyeHg3R0FrOTZ1T0Z2OVFoVVpaTzRudHBRb0NPM3l6Q2dnajdJZW03VFV4RnVacUttcktuMFFpdjg0SGFRcGM0ang3NVYtRjdrVXNQSjVXSlkwUlMycW1Z?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-08T15:47:02+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "4a6602117fcb5f06",
-   "k": "trading",
-   "titel": "Remixpoint schließt BTC-Käufe über Warrants aus, öffnet Tür für Verkauf von 441 BTC - Cryptonews.net",
-   "t": "Remixpoint schließt Bitcoin-Käufe über Warrants aus und öffnet die Tür für den Verkauf von 441 BTC.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTdk03QXFUMGU1UXJFczdWNmVGcVhoWGJGNWpDelFCZ0dpMGVnUEpSVEZJZGR3cTNLRVhaeG9FQVNzMWVyNXcxVjl2elpBV3Z5WjBqbEFtMXFQQUx0?oc=5",
-   "quelle": "Cryptonews.net",
-   "zeit": "2026-12-08T15:44:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "ccc5dcc692059e81",
-   "k": "trading",
-   "titel": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "t": "BlackRock, Fidelity Digital Assets und Coinbase unterstützen einen quantenresistenten Weg, Bitcoin auszugeben. Offen ist, wie mit Coins alter Schlüssel umgegangen wird, die nie bewegt wurden.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-08T15:43:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "1e755dc55e278deb",
-   "k": "trading",
-   "titel": "SailPoint (SAIL) Stock Is Up 11.2% Today: AI ARR Tops $120 Million - GuruFocus",
-   "t": "Die SailPoint-Aktie steigt am Tag um 11,2 Prozent, nachdem das Unternehmen meldete, der AI-ARR habe 120 Millionen Dollar überschritten.",
-   "e": "Ein Kurssprung nach konkreten Umsatzkennzahlen ist ein belegter Ausloeser, die Dauer der Bewegung ist offen.",
-   "tk": "SAIL",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWVpN3JZUWVxaXVUTk5jZDNINGV1R0J6QmVtR2ZsNTk3MTRoWl8zVmVqVkJvLXRhWTR5ZEhkZ21ZdkpTaHVqay1DTjN1bXZ0TmpxM21qV3YzU1BzRXV5RUZFdFZlUmhWYjJiTjJUa0FoaGJ3dEowdlkxekJraW9wUFpFQ3NDLWJpZFZwWHFwZWgxMUxic01iLXlrN3FhN3I0?oc=5",
-   "quelle": "GuruFocus",
-   "zeit": "2026-12-08T15:42:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "c7b2542fafbbfe50",
-   "k": "trading",
-   "titel": "Thyssenkrupp bereitet den radikalsten Schritt seiner Geschichte vor",
-   "t": "Thyssenkrupp will sich laut Bericht von der Mehrheit seines Stahlgeschäfts trennen.",
-   "e": "Ein Verkauf der Stahlmehrheit würde das historische Kerngeschäft des Konzerns grundlegend verändern.",
-   "tk": "TKA",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b17f4e765acc5264b6b9076/konzernumbau-thyssenkrupp-bereitet-den-radikalsten-schritt-seiner-geschichte-vor.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-08T15:40:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "fcc7cea23961afda",
-   "k": "trading",
-   "titel": "Autozulieferer: „Zu wenig Arbeit für zu viele Leute“ – Schaeffler will Arbeitszeit kürzen",
-   "t": "Schaeffler will die Arbeitszeit kürzen und dafür auch weniger Gehalt zahlen. Der Konzernchef begründet dies mit zu wenig Arbeit für zu viele Beschäftigte.",
-   "e": "",
-   "tk": "SHA",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/schaeffler-rosenfeld-will-arbeitszeit-auf-35-stunden-kuerzen-gehalt-sinkt-mit/100276109.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T15:39:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "88ac7ed0d7fd6253",
-   "k": "trading",
-   "titel": "SpaceX-Aktie: Droht mit Ende der Sperrfrist nun der Kurssturz? - WirtschaftsWoche",
-   "t": "Die WirtschaftsWoche fragt, ob nach Ende der Sperrfrist ein Kurssturz droht.",
-   "e": "",
-   "tk": "SpaceX",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOXhpSEZPLTFxLV9ISzY2eUZNQkVLM05VSDUtQlREeFJGTExONmJyTVMzbzVld25fZXpxRVRfVzFOT2F6ZXJXdkE4cS0wODdmcE0ydFFudHR3OGhsTWRFTXFpQWxKY2RuYlplZ01OOVAyX2JxdEFBR3JkMXFxVFlsd254di1DSHIwOTVBN3Z2MUNzcTlsUWpiSnMtZGhaamZ1U29TWFgyX1EwUFQ2WE1NQw?oc=5",
-   "quelle": "WirtschaftsWoche",
-   "zeit": "2026-12-08T15:38:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "a4921126de667de0",
-   "k": "trading",
-   "titel": "BuzzFeed, Inc. Received Notice of Deficiencies from Nasdaq - Nasdaq",
-   "t": "BuzzFeed hat von der Nasdaq eine Mitteilung über Mängel erhalten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTkNwUVd1clZWYnFuX1FuUkdpYS1ROGgtVURUT0RGYURpX2x3ZG1vOG5MUlJCZVFac25TN1AxbEJtTE03WVl6UVVjQTFjMkVIT1BaYW04UXd0SHJSU2JteXg4dm5vWC1LMF9FSWR2MjQxTXBCMUZaSDc0UzZHWmdFYjI4LWQyOFk?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-08T15:38:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "eccac40fe7f2eddb",
-   "k": "usa",
-   "titel": "‘AI is veering off course,’ Microsoft executive says. Why this warning is different.",
-   "t": "Microsoft-Präsident Brad Smith fordert Washington auf, bei der KI-Regulierung zu handeln, statt Entscheidungen den führenden KI-Entwicklern zu überlassen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-08T15:37:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "68b0caecd145c072",
-   "k": "trading",
-   "titel": "Anlage in Namibia: Toyota steigt in deutsches Start-up für „Grünes Eisen“ ein",
-   "t": "Der japanische Autokonzern Toyota steigt als strategischer Partner bei einem deutschen Start-up ein, das in Namibia Grünes Eisen mit Sonnenenergie und Wasserstoff produziert.",
-   "e": "",
-   "tk": "TM",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/toyota-investiert-in-deutsches-start-up-hyiron-fuer-gruenes-eisen-aus-namibia-201754047.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-08T15:33:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "a144a135ba4188f5",
-   "k": "deutschland",
-   "titel": "+++ Sachsen-Anhalt +++: CDU will Ex-Landeschef Mohring ausschließen, weil er Staatssekretär unter Siegmund wird",
-   "t": "Die CDU will Ex-Landeschef Mohring ausschließen, nachdem er Staatssekretär unter Ministerpräsident Siegmund werden soll. Siegmund kündigt eine grundsätzliche Trendwende an.",
-   "e": "Die Personalentscheidungen in Sachsen-Anhalt zeigen die Spannungen zwischen CDU und der ersten AfD-Landesregierung.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-will-ex-landeschef-mohring-ausschliessen/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T15:32:59+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6575,12 +6583,12 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 39
+    "n": 40
    },
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "NZZ",
@@ -6650,8 +6658,9 @@
    },
    {
     "name": "The Block",
-    "ok": true,
-    "n": 20
+    "ok": false,
+    "n": 0,
+    "fehler": "HTTPSConnectionPool(host='www.theblock.co', port=443): Read timed out. (read timeout=20)"
    },
    {
     "name": "Yahoo Finance",
@@ -6692,8 +6701,9 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 11
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6722,8 +6732,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 23
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
@@ -6731,9 +6742,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
