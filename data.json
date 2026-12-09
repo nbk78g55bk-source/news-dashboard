@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09T05:01:30.625650+00:00",
+ "aktualisiert": "2026-12-09T05:15:59.278608+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.509 $",
-   "delta": 0.4338514846644959
+   "wert": "47.510 $",
+   "delta": 0.3551419698248043
   },
   {
    "name": "Ethereum",
-   "wert": "1.422 $",
-   "delta": -1.5863744045278552
+   "wert": "1.420 $",
+   "delta": -1.8961119218711984
   },
   {
    "name": "Gold",
-   "wert": "3.806 $",
-   "delta": 0.5522075381061642
+   "wert": "3.801 $",
+   "delta": 0.0948066221897026
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.509 $",
-   "delta": 0.4338514846644959
+   "wert": "47.510 $",
+   "delta": 0.3551419698248043
   },
   {
    "name": "Ethereum",
-   "wert": "1.422 $",
-   "delta": -1.5863744045278552
+   "wert": "1.420 $",
+   "delta": -1.8961119218711984
   },
   {
    "name": "Solana",
-   "wert": "60 $",
-   "delta": -0.15056223831911245
+   "wert": "59 $",
+   "delta": -0.6350957530601591
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,40 $",
-   "delta": 0.9927732546461954
+   "wert": "82,41 $",
+   "delta": 0.14582462405832164
   },
   {
    "name": "EUR/USD",
@@ -253,6 +258,22 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0ZEajBHY3JpV0tZS0lmY1F1UWdHVEF0dGZVTDRYU29kMVRiTUtwN2FTaWhhdGk3VnVLb0J5Z1had2tJREdNbk5RcVVlZ3YtM2JrdXUzRE9CVjlkVGFUOTJjZmYxTHpXUi1wWGtmNS03Z1dmZ0JTZjUzV0NIRjdxcFp4TmdLTkEzZ1YxYkFiLVIwa1RGSjlqV1hfS0JXa0FTUUlta1hhcUE4NGZEWHVTaTZTcDY5cjJqb2JsLTI4RVFYczg?oc=5",
    "quelle": "Augsburger Allgemeine",
    "zeit": "2026-12-09T04:38:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "e4bea613397ae19c",
+   "k": "trading",
+   "titel": "Vertiv-Aktie: Achterbahn-Fahrt mit Potenzial - Finanztrends",
+   "t": "Die Vertiv-Aktie schwankt stark. Die Meldung beschreibt sie als Achterbahn-Fahrt mit Potenzial, nennt aber keinen konkreten Auslöser.",
+   "e": "",
+   "tk": "VRT",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdk1hUWtHZlNBZTZYY2dFRkVuaXVJMW1zTGJKVU5qVXFVczlXSGo1VjhLMVQwN1JkZzUxUEw4R1ZTamdmQXhIcnNfU1QtNDBiYkh5bl90Nko4dXJXTXhhMGE4dkZLemI2SGlMNjlQWFVvaDd1VHRJUWZrT3JpNjlobE9Baw?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-09T04:38:04+00:00",
    "tag": null
   },
   {
@@ -6521,22 +6542,6 @@
    "quelle": "CNBC",
    "zeit": "2026-12-08T15:16:54+00:00",
    "tag": null
-  },
-  {
-   "id": "20986918c37f99c0",
-   "k": "deutschland",
-   "titel": "Unruhe im DLF: Brandbrief an die Chefs des Deutschlandfunks",
-   "t": "Mehr als 200 Mitarbeiter des Deutschlandfunks haben einen Brandbrief an die Senderleitung geschrieben und fordern einen Kurswechsel.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/mitarbeiter-des-deutschlandfunks-schreiben-brandbrief-201755910.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-08T15:16:23+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6579,7 +6584,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "NZZ",
@@ -6701,9 +6706,8 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6731,9 +6735,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
