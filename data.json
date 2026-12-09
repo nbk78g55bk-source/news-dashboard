@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-09T16:17:16.725046+00:00",
+ "aktualisiert": "2026-12-09T16:31:36.144965+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,45 €",
-   "delta": 0.6740369047678829
+   "wert": "128,46 €",
+   "delta": 0.6818745098208012
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,52 €",
-   "delta": 1.4214798102505588
+   "wert": "44,49 €",
+   "delta": 1.3485835487634823
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,28 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "227,25 €",
-   "delta": 1.0000000000000009
+   "wert": "227,55 €",
+   "delta": 1.1333333333333417
   },
   {
    "name": "Bitcoin",
-   "wert": "50.665 $",
-   "delta": 9.138727223273829
+   "wert": "50.646 $",
+   "delta": 9.286581731801022
   },
   {
    "name": "Ethereum",
-   "wert": "1.524 $",
-   "delta": 7.785747462010511
+   "wert": "1.513 $",
+   "delta": 7.135633189692518
   },
   {
    "name": "Gold",
-   "wert": "3.813 $",
-   "delta": 0.40820368031164733
+   "wert": "3.807 $",
+   "delta": 0.26862347795482133
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.263",
-   "delta": 0.08171222876367512
+   "wert": "7.254",
+   "delta": -0.04933221194280968
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.844",
-   "delta": 0.5699560522046454
+   "wert": "26.799",
+   "delta": 0.4032580449549572
   },
   {
    "name": "DAX",
-   "wert": "26.071",
-   "delta": 1.212507799347673
+   "wert": "26.037",
+   "delta": 1.0788069062356298
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,19",
-   "delta": -2.9317449653815775
+   "wert": "21,20",
+   "delta": -2.8859364448366898
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.665 $",
-   "delta": 9.138727223273829
+   "wert": "50.646 $",
+   "delta": 9.286581731801022
   },
   {
    "name": "Ethereum",
-   "wert": "1.524 $",
-   "delta": 7.785747462010511
+   "wert": "1.513 $",
+   "delta": 7.135633189692518
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 5.889705814654484
+   "delta": 5.708357346708779
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,56 $",
-   "delta": 0.32810679483381566
+   "wert": "82,40 $",
+   "delta": 0.1336724793399524
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,38 @@
   ]
  },
  "items": [
+  {
+   "id": "e1f8e31405fa393f",
+   "k": "deutschland",
+   "titel": "„Die geplante Rentenreform ist ein ausgestreckter Mittelfinger an junge Menschen“",
+   "t": "Der frühere Generalsekretär der Bundesschülerkonferenz, Quentin Gärtner, kritisiert die geplante Rentenreform scharf.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/mediathek/talk/meinungsfreiheit/video6b197b3337afdf25982fe2c7/gaertner-bei-meinungsfreiheit-die-geplante-rentenreform-ist-ein-ausgestreckter-mittelfinger-an-junge-menschen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-09T16:24:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "61521178c6fab553",
+   "k": "welt",
+   "titel": "Alkoholverbot in Iran: „Du machst einen Anruf, und sie bringen dir den Alkohol nach Hause“",
+   "t": "In Iran sind Dutzende Menschen nach dem Konsum gepanschter Alkoholika gestorben, obwohl Alkohol verboten ist und der Konsum trotzdem verbreitet ist.",
+   "e": "Das Verbot treibt den Konsum in den Schwarzmarkt, wo Betrüger gefährliche Ersatzgetränke verkaufen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/gesellschaft/gesundheit/dutzende-iraner-sind-an-alkohlvergiftung-gestorben-201758655.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-09T16:18:33+00:00",
+   "tag": null
+  },
   {
    "id": "6929c52beb38c98b",
    "k": "deutschland",
@@ -321,6 +358,22 @@
    "link": "https://www.handelsblatt.com/finanzen/steuern-recht/klarheit-erst-zum-jahresende-umfrage-unter-kassen-keine-anzeichen-fuer-hoehere-beitraege/100276476.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-09T15:49:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "ebf7fd92203ad192",
+   "k": "trading",
+   "titel": "The Descartes Systems Group Inc. Announces TSX Acceptance of Normal Course Issuer Bid to Repurchase Up to 8,529,825 Common Shares - Nasdaq",
+   "t": "Die TSX hat das Aktienrückkaufprogramm (Normal Course Issuer Bid) von Descartes Systems Group genehmigt. Das Unternehmen kann bis zu 8.529.825 eigene Stammaktien zurückkaufen.",
+   "e": "",
+   "tk": "DSGX",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMUhWelkzOENqd2JOYlF5TmFva1d1bFk2MWNCUjZSeERDZ2ZDc2JfdkZjbTNuaUhOU21YOU1HcEcxUEdxX0s2NGZ6Wk5ZWkNmbGNRVUJpN2NrNnZ0MjhhY0YwelZZcmNoT09qU1VrQmtqR29WOGhydjJfanVSRi1vdWp5eEZVbTB2Um10RkNNTzI2clh5ZkxsRms3NEJQakhxNTFWLVU3WURmTUxDdXZQejlFTnZ1OFBtVVdzdA?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-09T15:48:00+00:00",
    "tag": null
   },
   {
@@ -6502,54 +6555,6 @@
    "quelle": "Ruhr Nachrichten",
    "zeit": "2026-12-09T08:00:00+00:00",
    "tag": null
-  },
-  {
-   "id": "6faa0e00c76ac661",
-   "k": "deutschland",
-   "titel": "Autobahnen: ÖPP-Comeback bei Autobahnen? Kanzlerwunsch trifft auf Realität",
-   "t": "Die Bundesregierung will die Reform der Autobahn GmbH noch 2026 verabschieden. Sie soll auch öffentlich-privaten Projekten (ÖPP) den Weg ebnen, was erneut Debatten auslöst.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/mobilitaet/background-verkehr-und-smart-mobility/oepp-comeback-bei-autobahnen-kanzlerwunsch-trifft-auf-realitaet/100276038.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T07:58:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "3437554a82641327",
-   "k": "trading",
-   "titel": "Bitcoin: Kurs klettert vor dem Zinsentscheid - Börse Global",
-   "t": "Der Bitcoin-Kurs steigt vor dem Zinsentscheid der Fed. Die Meldung nennt keine über den Termin hinausgehenden Ausloeser.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUXZmOXlWa1o5TFBscDY0NjhMYjZEUF82a2tMZ1MyVFQ2SmtadG9IaWkyM3ZXclMtbnBCX0FsdWdOTlJJLXZzUXRsVEc0TDc2MFIwejdxUEg3U1NsRk0zdWloMlcwdXZoN09fNmsxNzl1SHZySS1IUkMtXzk0emREelUzcVdJdw?oc=5",
-   "quelle": "Börse Global",
-   "zeit": "2026-12-09T07:57:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "e7113dc74c66eecc",
-   "k": "welt",
-   "titel": "Boykott-Debatte: IOC-Chefin Kirsty Coventry will Russland mitspielen lassen",
-   "t": "Nach einem Urteil dürfen russische Eishockey-Teams wieder an internationalen Turnieren teilnehmen. Mehrere Länder wollen nicht gegen sie antreten, IOC-Chefin Coventry will Russland mitspielen lassen und warnt vor Boykotten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/sport/sportpolitik/ioc-chefin-kirsty-coventry-will-russland-mitspielen-lassen-accg-201758475.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-09T07:56:26+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6562,7 +6567,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 29
+    "n": 30
    },
    {
     "name": "Tagesschau Ausland",
@@ -6694,68 +6699,56 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 25
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
+    "ok": true,
+    "n": 29
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
+    "ok": true,
+    "n": 35
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 500 Server Error: Internal Server Error for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
