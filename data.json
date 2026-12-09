@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09T17:16:16.148289+00:00",
+ "aktualisiert": "2026-12-09T17:31:19.348830+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.946 $",
-   "delta": 9.75504982536365
+   "wert": "50.711 $",
+   "delta": 8.464617893390935
   },
   {
    "name": "Ethereum",
-   "wert": "1.512 $",
-   "delta": 7.148583996328026
+   "wert": "1.501 $",
+   "delta": 5.884104637933666
   },
   {
    "name": "Gold",
-   "wert": "3.811 $",
-   "delta": 0.37133343817965514
+   "wert": "3.808 $",
+   "delta": 0.29759295391567075
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.239",
-   "delta": -0.24858590412111248
+   "wert": "7.244",
+   "delta": -0.1854751219512174
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.717",
-   "delta": 0.0962076138371959
+   "wert": "26.732",
+   "delta": 0.1518885097724798
   },
   {
    "name": "DAX",
@@ -70,33 +70,33 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,79",
-   "delta": -0.18323373268828158
+   "wert": "21,76",
+   "delta": -0.3206592943229336
   },
   {
    "name": "US 10J Rendite",
-   "wert": "4,96 %",
+   "wert": "4,97 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "50.946 $",
-   "delta": 9.75504982536365
+   "wert": "50.711 $",
+   "delta": 8.464617893390935
   },
   {
    "name": "Ethereum",
-   "wert": "1.512 $",
-   "delta": 7.148583996328026
+   "wert": "1.501 $",
+   "delta": 5.884104637933666
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 5.08690872538289
+   "delta": 4.004392896490061
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,20 $",
-   "delta": -0.10937041502737666
+   "wert": "82,33 $",
+   "delta": 0.04860746631139001
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,70 @@
  },
  "items": [
   {
+   "id": "6eac8d8ca1fb5df4",
+   "k": "trading",
+   "titel": "Oracle’s stock sentiment is ‘near max negative.’ But that could be a good thing for the bulls, analysts say.",
+   "t": "Die Stimmung zur Oracle-Aktie ist laut Analysten nahe dem negativsten Stand; ein Analyst argumentiert, die Aktie sei übermäßig abgestraft worden, da Geschäftsbereiche außerhalb der Rechenzentren übersehen würden.",
+   "e": "",
+   "tk": "ORCL",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-09T17:23:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "eb6c6dee71a2f1bb",
+   "k": "welt",
+   "titel": "Mutmaßliche sexuelle Handlungen mit 15-Jähriger – vier zusätzliche Anklagepunkte gegen Andrew Tate",
+   "t": "Gegen Andrew Tate, der in Florida in Haft sitzt und in Großbritannien auf ein Auslieferungsverfahren wartet, werden vier zusätzliche Anklagepunkte im Zusammenhang mit mutmaßlichen sexuellen Handlungen mit einer 15-Jährigen erhoben. Sein Anwalt weist alle Vorwürfe zurück.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/kriminalitaet/article6b1983cab0bb399312200c7a/frauenverachtender-influencer-mutmassliche-sexuelle-handlungen-mit-15-jaehriger-vier-zusaetzliche-anklagepunkte-gegen-andrew-tate.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-09T17:22:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "0dd6cc064ea92dbf",
+   "k": "trading",
+   "titel": "Wall Street already has the customers crypto wants",
+   "t": "Eine vorgeschlagene SEC-Regel könnte es Brokern erleichtern, Kryptohandel anzubieten, da diese bereits Billionen Dollar an Kundenvermögen verwalten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-09T17:21:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "5f3bf2bf39d0c028",
+   "k": "trading",
+   "titel": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+   "t": "Die Cloudflare-Aktie verlor vor Handelsbeginn mehr als 5 Prozent, nachdem in Krypto-Kreisen Gerüchte über einen angeblichen Hack verbreitet wurden; ein Hack wird in der Meldung als Gerücht eingeordnet.",
+   "e": "",
+   "tk": "NET",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-09T17:19:04+00:00",
+   "tag": null
+  },
+  {
    "id": "2647b3eedcfe4d86",
    "k": "usa",
    "titel": "Ailing Sen. Mitch McConnell, 84, struggles through first Senate speech since release from hospital",
@@ -153,6 +217,38 @@
    "tag": null
   },
   {
+   "id": "703595fd04cd2e21",
+   "k": "finanzen",
+   "titel": "Dollar Pressured by Lower T-note Yields - Nasdaq",
+   "t": "Der Dollar steht unter Druck, da die Renditen amerikanischer Staatsanleihen gesunken sind.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zaTRqVENyRmg2RmhEeFgybmFmcnAyLUlraTFsVFZKaGxWMFNOMHNwRVpjZHB1RWVNVHgwZW82NDdNWkx2QkJFalZEdUxOT25vdzVqSkRrT0tNbzh4d2trb2hkbXY1aHk4Wkd5WnpWbTR1RlpjT2p5UUdR?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-09T17:14:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6c6612aedf9afcb7",
+   "k": "usa",
+   "titel": "ASRA NOMANI: Behind the $1.8B tax-exempt network powering Mamdani's 'Tax the Rich' campaign",
+   "t": "Ein Bericht beziffert die Einnahmen von 73 steuerbefreiten Non-Profit-Organisationen, die Mamdanis \"Tax the Rich\"-Kampagne in New York unterstützen, auf geschätzt 1,8 Milliarden US-Dollar pro Jahr.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/asra-nomani-behind-1-8b-tax-exempt-network-powering-mamdanis-tax-rich-campaign",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-09T17:12:19+00:00",
+   "tag": null
+  },
+  {
    "id": "57b61480b8ce6f5e",
    "k": "usa",
    "titel": "Trumps Politik zur Abschiebung von Migranten in Drittstaaten wird vor Gericht geprüft - Zamin.uz",
@@ -166,6 +262,54 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3NDV0U5WlBPeXI5NW9KeXhfSVZYVndQSS0wdnVmdU9QeUFuTHhfNWtReURVcU9tZWE2MzV3eEtESmRMZl9ZUFFJa25mR0R6enlVZnJTMHY3VDFrd1JJV3RPRTd2d2pQTkNnblpVWWs0dG5zTGNSMWtKVmJ6N0hmdjZaWTRSNzN1TnFsWU1PVVdTWXhZckUtMG42LWRFemc5VU5PRThoTm9wRnluV0Q1LW55SVd6bkFoaHZ4dVVyOA?oc=5",
    "quelle": "Zamin.uz",
    "zeit": "2026-12-09T17:11:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e761496d2471c8e6",
+   "k": "trading",
+   "titel": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
+   "t": "Broadcom legt Quartalszahlen vor, während die Sorge an der Wall Street wächst, dass der Ausbau der KI-Infrastruktur übertrieben sein könnte, und die Aktie im Zuge dessen unter Druck steht.",
+   "e": "Broadcom gilt als wichtiger Indikator für die Nachfrage nach KI-Chips und Rechenzentrums-Hardware, daher werden die Zahlen auch als Test für die gesamte KI-Trade-Stimmung gesehen.",
+   "tk": "AVGO",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-09T17:10:11+00:00",
+   "tag": null
+  },
+  {
+   "id": "306ca8ea0f309682",
+   "k": "trading",
+   "titel": "Enerflex Ltd. Announces Approval of Normal Course Issuer Bid - Nasdaq",
+   "t": "Enerflex hat die Genehmigung für ein Aktienrückkaufprogramm im Rahmen einer Normal Course Issuer Bid erhalten.",
+   "e": "",
+   "tk": "ENF",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWWhoNDlaZkdDTlIwTm5ZcUlzbGppVzJBWWVkVl9WUVllU3lsLUVSQlYyQlJzSjlsRi1LSGNpck9PSnNtWEdTOFdOVDhOc0FJbzQ4TEZTeTM1ZzBfeWEzVE93UVg1ejhtQ2RGNExJSG93ODdENlVka25zMDhrUFBEclhTTjBiWmYxLVU1Mi1xLS10QQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-09T17:08:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "20aa794e98cd5582",
+   "k": "deutschland",
+   "titel": "Sachsen-Anhalt: Warum war die Wahl von Ulrich Siegmund geheim?",
+   "t": "Die Wahl von Ulrich Siegmund zum Ministerpräsidenten in Sachsen-Anhalt fand geheim statt, weshalb unbekannt ist, woher die Stimmen für die absolute Mehrheit kamen; die Geheimwahl hat laut Bericht vor allem zwei Gründe.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/premium/einspruch/exklusiv/warum-sind-personenwahlen-geheim-201760004.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-09T17:07:17+00:00",
    "tag": null
   },
   {
@@ -729,6 +873,22 @@
    "tag": null
   },
   {
+   "id": "b087fbfbb1e4309f",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Vorwürfe ans Veterinäramt Kleve: Warnung vor Kontrolle im Schweinestall? - tagesschau.de",
+   "t": "Nach Vorwürfen gegen das Veterinäramt Kreis Kleve geht es um die Frage, ob vor einer Kontrolle eines Schweinestalls gewarnt wurde.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQnN0Y1pRbGVyNy1RYkd2eUhJNjJsb2FvSzlvS1FES0t3cERkNU40QkI5OFpaLXRVWEVNQlM0TTB5T3puSlFRWTdqWUVFczNGMXgtNkY5RmlzLW93TEcydmtsNUwtVFNqQ05RaHJxQlluYWJFY2R0d3BxdHI5ZFdLR0NRT0xtVmFIVGVaZW9Md1Vqc0FTaFlSYlVmdVZBbzRLYjU4bXZOVHdOVkFSbmRzYWFWV3FoU1JUX2VmSFlONjdheC1RNlJFM0xoVmRJZFd0b2MzU3g1Y3N1Zy00UjRV?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-09T16:07:00+00:00",
+   "tag": null
+  },
+  {
    "id": "6929c52beb38c98b",
    "k": "deutschland",
    "titel": "Von der SPD aussortiert – Jetzt soll Svenja Schulze einen der wichtigsten UN-Posten besetzen",
@@ -1097,6 +1257,22 @@
    "tag": null
   },
   {
+   "id": "cddc115479f4c106",
+   "k": "trading",
+   "titel": "Rave Restaurant Group, Inc. Announces Executive Leadership Changes - Nasdaq",
+   "t": "Rave Restaurant Group hat Veränderungen in der Geschäftsführung bekanntgegeben.",
+   "e": "",
+   "tk": "RAVE",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSU9naWw1SjA2aWttQlJXa0VWTFdFVkVxc1ZhWl82eTZvWVA2QXJxSnpMVjlnTnpfdm5YU01SNFZmVmdLNXN6UXAwVFRwNkUyOHdQQ0tjeWhsVjNNQVJIWm5KaWhYNkk1NElqZkFJOGhqUHZuVWFaV0tUSklNb3dXZ1QzZmk2a19CcDRHZWJqb1dVajZZVEhWWGgtR0Q?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-09T15:28:00+00:00",
+   "tag": null
+  },
+  {
    "id": "e2b173de413ff771",
    "k": "finanzen",
    "titel": "Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post",
@@ -1382,7 +1558,10 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUxTdWEtS294eGJaMi1MbW5FZUs2ZnY4UU9JQlpfdFRDVG9NTC1valVLNFVjTS03WkdBdFpxOFVib0ZqdkhybENEMWJUMndHbTkxckd3NjRucDd3eUZiNnhmLWFyN2ZxUE42QldxNTBycHZtWGFHbGdRbTZnaE9mZlJlazB6YkxCV0VlT1ViZU9mWmtTQVBVOWhraEx6Wm1rbE1EYjItRQ?oc=5",
    "quelle": "Nau",
    "zeit": "2026-12-09T15:09:14+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "AktienCheck.de"
+   ]
   },
   {
    "id": "484f003d2dd220d1",
@@ -6379,185 +6558,6 @@
    "quelle": "LokalDirekt",
    "zeit": "2026-12-09T09:19:37+00:00",
    "tag": null
-  },
-  {
-   "id": "3fc3b63554d0a455",
-   "k": "welt",
-   "titel": "Der Joker aus dem Tessin: Wenn die SVP ihn braucht, ist Marco Chiesa bereit – jetzt wird er Bundesrat",
-   "t": "Der Tessiner Marco Chiesa steht bereit, für die SVP in den Bundesrat einzutreten. Die Schweizer Volkspartei hatte im Wahlkampf interne und externe Kritik wegen angeblichen Chaos in der Partei erlebt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/schweiz/der-joker-aus-dem-tessin-wenn-die-svp-ihn-braucht-ist-marco-chiesa-bereit-jetzt-wird-er-bundesrat-ld.10086351",
-   "quelle": "NZZ",
-   "zeit": "2026-12-09T09:19:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "4b8af7d801ffd232",
-   "k": "finanzen",
-   "titel": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
-   "t": "US-Präsident Trump hat laut Berichten Mitglieder des Fed-Boards direkt per E-Mail seine Ansichten zur Geldpolitik übermittelt, um die Zinspolitik der Notenbank zu beeinflussen.",
-   "e": "Direkte Einflussnahme des Präsidenten auf Fed-Mitglieder berührt die Unabhängigkeit der US-Notenbank, deren Zinsentscheide für die Märkte zentral sind.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-09T09:19:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "58cafcefd7776137",
-   "k": "finanzen",
-   "titel": "Private Investitionen fehlen: DIW-Prognose: Steigende Inflation und kaum noch Wachstum",
-   "t": "Das DIW prognostiziert steigende Inflation und kaum noch Wachstum. Der Staat stützt die Konjunktur, während Unternehmen zu wenig investieren und der Konsum schwächelt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/private-investitionen-fehlen-diw-prognose-steigende-inflation-und-kaum-noch-wachstum/100276292.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T09:17:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "e4452173b6e05779",
-   "k": "finanzen",
-   "titel": "Goldpreis vor der Fed-Entscheidung: 3.756 Dollar trotz Zinserhöhung - kippt Gold nach dem Fed-Abend? - AktienCheck.de",
-   "t": "Der Goldpreis liegt vor der Fed-Entscheidung bei 3.756 Dollar.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVkxhcDUwYy1KUjhKdzBEWmE4VllQaF9Nd21sS1VpS29sRXRjUFRaWXh0SzJGSkxxSUlYT2hGYXdvQXZrX3RSWDJfdktiZ3pSM21TUmpMaTVJVDd5Y05mRm1MNHc2dEZGQm1JRlN0MjJsNHFFNE9Da0FZb2lNUlBoVy1ZZXROSF9GdlZFUHF6S19PZEZOa0VfbGluaFpCUDNKb0tBam1HOTJaQ0pO?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-09T09:10:51+00:00",
-   "tag": null,
-   "auch": [
-    "n-tv.de"
-   ]
-  },
-  {
-   "id": "d4277bf821d0f9e0",
-   "k": "welt",
-   "titel": "Polizeiaffäre Uster: «Kultur der Angst» bei der Stadtpolizei – Sicherheitsvorsteherin zieht die Konsequenzen",
-   "t": "Die drei externen Untersuchungen zur Polizeiaffäre in Uster liegen vor. Sie zeigen laut Bericht strukturelle Missstände und mangelhafte Führung bei der Stadtpolizei; die Sicherheitsvorsteherin zieht Konsequenzen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/zuerich/polizeiaffaere-uster-kultur-der-angst-bei-der-stadtpolizei-stadtpraesidentin-entschuldigt-sich-ld.10087230",
-   "quelle": "NZZ",
-   "zeit": "2026-12-09T09:05:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "20e1b6051124845b",
-   "k": "trading",
-   "titel": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
-   "t": "Stanford-Forscher David Tse stellt ein neues Verschlüsselungsverfahren (Praxis) vor, mit dem Bitcoin komplexe Regeln ohne Soft Forks durchsetzen könnte.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
-   "quelle": "The Block",
-   "zeit": "2026-12-09T09:01:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "f9e7b69df3792c61",
-   "k": "nrw",
-   "titel": "Sicherheit von Anfang an: Nordrhein-Westfalen und BSI vertiefen Zusammenarbeit für Cyber- und Informationssicherheit - Land.NRW",
-   "t": "Nordrhein-Westfalen und das BSI vertiefen ihre Zusammenarbeit bei Cyber- und Informationssicherheit.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVh3UkNkTWlGeTFCeklQaXM1NVRhMmRzVU5yVF81X2pVbzVRMWRMeEh5eUFPcTRGcjhOS2tTTjJVNE1xbm9wQloxZFRDSXFaUUpWeXRCR3dxZGlZdUdFemVUMEJvVGtLWjM1MUMyMTVOY2tzZkdiMVRqWERaNjd2ZVhDWjV3REpwaldMM1JIMF90UWZEUWNPM2dwa1J0WVdYZ1BLSWNiWktHNEtMVjFDYXV1Q0pydFZQ?oc=5",
-   "quelle": "Land.NRW",
-   "zeit": "2026-12-09T08:59:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "564a56ab15417403",
-   "k": "deutschland",
-   "titel": "Bundesweite Proteste nach Ministerpräsidentenwahl in Sachsen-Anhalt",
-   "t": "Nach der Ministerpräsidentenwahl in Sachsen-Anhalt gibt es bundesweit Proteste.",
-   "e": "Die Proteste reihen sich in die Debatte um den AfD-Erfolg in Sachsen-Anhalt ein.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1698084.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-09T08:58:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "93ebd9bd0760a599",
-   "k": "finanzen",
-   "titel": "Fed Zinsentscheid heute: Uhrzeit, Ablaufplan und Prognose - LBBW",
-   "t": "Der Zinsentscheid der US-Notenbank Fed steht an. Die Meldung nennt Uhrzeit, Ablaufplan und eine Prognose.",
-   "e": "Die Fed-Entscheidung gilt als Taktgeber für Märkte weltweit, weshalb Zinsentscheid und Prognose die Kurse in den kommenden Stunden beeinflussen dürften.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGFZbEk0ZEt5UEpxYTdKb2hCU0hhcjdjeklZbUZhUXhqWERwNW82WV9tbWtQTDRqb2V6OU5FS3MwaHhLeWgtcVhuMHJYWGxiMFRXeDNwZ19CeGlhdDh5STExRnE0cW1KaWpqU3JncmQ2c0lyVEppZHN3YlduT0txYUoydE5SaFhDRndZTEpmUGtSUVFXUmtGUEZvRUhZdDlJdVd5U2ZkazVxTVhzamFxLWdkcjY2bW8?oc=5",
-   "quelle": "LBBW",
-   "zeit": "2026-12-09T08:58:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "2886c039be006519",
-   "k": "trading",
-   "titel": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
-   "t": "Die Ethereum Foundation hat einen „War Mode“ ausgerufen, um die Quantensicherheit des Netzwerks zu beschleunigen. Angestrebt wird ein Upgrade (Hegotá) im ersten Quartal 2027.",
-   "e": "",
-   "tk": "ETH",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-09T08:56:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "294d18931133a1ab",
-   "k": "usa",
-   "titel": "US-Politik: Mamdanis neue Reichensteuer soll acht Milliarden Dollar bringen",
-   "t": "New Yorks Bürgermeister Mamdani plant eine neue Reichensteuer, die laut Bericht acht Milliarden Dollar einbringen soll.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/us-politik-mamdanis-neue-reichensteuer-soll-acht-milliarden-dollar-bringen/100276276.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T08:52:24+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6666,7 +6666,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "The Block",
@@ -6702,8 +6702,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6713,7 +6714,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 24
+    "n": 26
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6728,7 +6729,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "Google News NRW",
