@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-09T13:16:17.209985+00:00",
+ "aktualisiert": "2026-12-09T13:31:24.968558+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "127,78 €",
-   "delta": 0.15283616874863792
+   "wert": "127,87 €",
+   "delta": 0.21945581169848793
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,15 €",
-   "delta": 0.562670729605852
+   "wert": "44,22 €",
+   "delta": 0.7335213424662035
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.565 $",
-   "delta": 4.395072340595496
+   "wert": "49.672 $",
+   "delta": 4.708956003625641
   },
   {
    "name": "Ethereum",
    "wert": "1.474 $",
-   "delta": 1.8362023852445242
+   "delta": 1.997297965407225
   },
   {
    "name": "Gold",
-   "wert": "3.797 $",
-   "delta": 0.005264605583454873
+   "wert": "3.801 $",
+   "delta": 0.0948066221897026
   },
   {
    "name": "EZB Zins",
@@ -65,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.883",
-   "delta": 0.4811514911776449
+   "wert": "25.897",
+   "delta": 0.5371707678212712
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,29",
-   "delta": 2.107192294556137
+   "wert": "22,02",
+   "delta": 0.870362239844158
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.565 $",
-   "delta": 4.395072340595496
+   "wert": "49.672 $",
+   "delta": 4.708956003625641
   },
   {
    "name": "Ethereum",
    "wert": "1.474 $",
-   "delta": 1.8362023852445242
+   "delta": 1.997297965407225
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 3.3041877279589036
+   "delta": 3.924322595389547
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,64 $",
-   "delta": 0.4253239525807473
+   "wert": "82,34 $",
+   "delta": 0.06075961102975924
   },
   {
    "name": "EUR/USD",
@@ -150,6 +150,102 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-soeder-nach-afd-erfolg-wir-muessen-mehr-liefern/100137034.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-09T13:28:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "edeb99fc94ded4f9",
+   "k": "deutschland",
+   "titel": "Unternehmer Hans Peter Stihl ist tot",
+   "t": "Der Unternehmer Hans Peter Stihl ist gestorben.",
+   "e": "Stihl ist als Motorsägen- und Gerätehersteller aus Waiblingen ein bekanntes Familienunternehmen, das er lange geführt hat.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/article6b1956bbc5abb272d628eff1/motorsaegen-unternehmer-hans-peter-stihl-94-gestorben.html",
+   "quelle": "Welt Wirtschaft",
+   "zeit": "2026-12-09T13:27:19+00:00",
+   "tag": null
+  },
+  {
+   "id": "fb7a7b78eecc6e19",
+   "k": "trading",
+   "titel": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
+   "t": "Die Aktie von Madrigal steigt, nachdem der Konkurrent Inventiva die Veröffentlichung der Phase-3-Ergebnisse seines MASH-Medikaments verschoben hat.",
+   "e": "",
+   "tk": "MDGL",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-09T13:27:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "07e3594506e0c5fb",
+   "k": "usa",
+   "titel": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
+   "t": "Kristijan Krstic hat sich in einem Betrugsfall über Krypto-Plattformen mit 62 Mio. Dollar Schaden schuldig bekannt. Er nutzte falsche Identitäten und Verkleidungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-09T13:23:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "0dd9c86df293d427",
+   "k": "finanzen",
+   "titel": "Marktbericht: Trump attackiert US-Notenbank vor Zinsentscheid",
+   "t": "Vor dem Zinsentscheid der US-Notenbank erwarten die Märkte laut Bericht eine weitere Zinserhöhung. Gleichzeitig wächst der politische Druck aus Washington auf die Fed.",
+   "e": "Ein Fed-Entscheid gegen den Wunsch des Präsidenten wäre ein Signal für die Unabhängigkeit der Notenbank und beeinflusst Zinsen und Dollar weltweit.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-fed-100.html",
+   "quelle": "Tagesschau Wirtschaft",
+   "zeit": "2026-12-09T13:22:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "9a2b31e3a9b6a6a0",
+   "k": "finanzen",
+   "titel": "EZB: 3000 Euro – Lagarde bestätigt Obergrenze für digitalen Euro",
+   "t": "EZB-Präsidentin Lagarde hat die häufig vermutete Obergrenze von 3000 Euro für Nutzer des digitalen Euro bestätigt. Das Pilotprojekt wird damit weiter vorangetrieben.",
+   "e": "Die Obergrenze ist ein wichtiger Baustein für die Ausgestaltung des digitalen Euro und betrifft die künftige Nutzung im Alltag.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-3000-euro-lagarde-bestaetigt-obergrenze-fuer-digitalen-euro/100276408.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T13:17:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "445cde2f3e6b9218",
+   "k": "trading",
+   "titel": "Modexus Solutions-Aktie an der NYSE mit Kurssprung: Samsung besiegelt größte Übernahme der Firmengeschichte - Finanzen.net",
+   "t": "Die Modexus-Solutions-Aktie an der NYSE springt, nachdem Samsung die bisher größte Übernahme der Firmengeschichte besiegelt hat.",
+   "e": "Die Übernahme durch Samsung ist laut Meldung der Auslöser des Kurssprungs; Details zum Kaufpreis gehen aus dem Text nicht hervor.",
+   "tk": "Modexus Solutions",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTVZHZS1BOEFHY0ZFZmg0alVNaFc3STNiR1lpMl9PZ1hZaXNxX05uLXFha0FIOG5yMTNuQmFLNl82eEtMeVVUVUwxVFVhLUZHN1lpZGpPYjkwSU1oVDdoZWZiVF9YNG05VmZQTDdZR2NsRXFOR2Z5U2ktbGR3c2hRQ3Q1OWxHRE83TFNNWS1qcDBxMTlpSDJRVUc0X0lMUWVWR1E?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-09T13:17:00+00:00",
    "tag": null
   },
   {
@@ -6455,102 +6551,6 @@
    "quelle": "Investing.com",
    "zeit": "2026-12-09T01:26:00+00:00",
    "tag": null
-  },
-  {
-   "id": "fad77a8997d7258f",
-   "k": "usa",
-   "titel": "Trump declares Nidal Hasan’s Fort Hood rampage ‘act of terrorism’ — 16 years after Obama admin called it ‘workplace violence’",
-   "t": "Präsident Trump hat das Attentat von Nidal Hasan in Fort Hood 2009 als Terrorakt eingestuft. Zudem hat er die offizielle Opferzahl auf 14 erhöht, weil ein ungeborenes Kind mitgezählt wird.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/08/us-news/trump-declares-nidal-hasans-fort-hood-rampage-act-of-terrorism-16-years-after-obama-admin-called-it-workplace-violence/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-09T01:22:27+00:00",
-   "tag": null
-  },
-  {
-   "id": "ee0073ceb1dd5d89",
-   "k": "deutschland",
-   "titel": "Fahrerflucht nach Unfall – Mann sprang von Brücke in frostigen Rhein",
-   "t": "Ein Mann ist nach einem Unfall von einer Brücke in den Rhein gesprungen, um der Polizei zu entkommen. Die Polizei hat ihn völlig unterkühlt aufgegriffen und in ein Krankenhaus gebracht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/article6b18abc2b5206dfde861688a/im-krankenhaus-fahrerflucht-nach-unfall-mann-sprang-von-bruecke-in-frostigen-rhein.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-09T01:20:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "c50f64b4009838f6",
-   "k": "trading",
-   "titel": "NBIS, CRWV Stocks Pull Back After Post-Earnings Rally: Analysts Stay Firmly Optimistic About Cloud Opportunity - Stocktwits",
-   "t": "Die Aktien von Nebius (NBIS) und CoreWeave (CRWV) geben nach einer Kursrally nach Quartalszahlen nach. Analysten bleiben laut Bericht optimistisch zum Cloud-Geschäft.",
-   "e": "",
-   "tk": "NBIS, CRWV",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTk1TWExkR2NyWmJ5Z0RrNHBGdWVHWVhhQ0hCOVJrcE5JYUtzdnVwdFBaaUpuWVhpQ2xuUVRSdmE5MlNDWW9xYTRweGVoemZPdGE0N0EyWlFENTQ5M1JMeHhCaUk3ZlhQQjZzRndzdG9iMk1HWkVsWWgzUXloUnB3U3RpcVM3bDVPYkRRQ2JFNE9hcEUzM1hPT1U4RnNSZzRQR3YxYWRuOVRodVNPYVVzdXdXSjF4V1poQXpUWUVBNHhkWEhjQlNOSlR3UXpVbHV6eUpLUU9rYUt6cTc5RkhCTHVDQnJKSGVoRHdSQU5uemlHUVQ3cTVhcUQ1YU5lMnVkbkE?oc=5",
-   "quelle": "Stocktwits",
-   "zeit": "2026-12-09T01:17:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "5f77a63ba6c64c85",
-   "k": "finanzen",
-   "titel": "Trump Scolds US Federal Reserve on Eve of Expected Rate Hike - Bloomberg.com",
-   "t": "Präsident Trump hat die US-Notenbank Fed vor der erwarteten Zinserhöhung öffentlich kritisiert.",
-   "e": "Die Kritik aus dem Weißen Haus an der Fed vor einer Zinsentscheidung wirft Fragen zur Unabhängigkeit der Notenbank auf.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenQyV2VXYnFzNFo3d1owNnlIYy15SEVsVlBHN2hRS2E2MVNRSnFSYk9WM2FMODNibk40WEJQTmpRdDIyckk1enRNVjQzaFlGcTF1TnRVRUhqRlJJVXNuZnRmeWEtNkEwQjBoUmozTDBZdXBIc21hTWtjTVVKU0JuaXZkMldoVUxrUmJfNGdBaFZHdUpLUkN0RzFvU29TR2FLc1JHcVBRMEpuWWlicDVaWQ?oc=5",
-   "quelle": "Bloomberg.com",
-   "zeit": "2026-12-09T01:09:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "7a27eea7e72833ae",
-   "k": "finanzen",
-   "titel": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus - Yahoo Finance",
-   "t": "US-Aktienfutures geben vor der Fed-Zinsentscheidung nach. Im Fokus steht außerdem eine Einreichung von Nvidia.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEdBMEdzZy1oWmNnRkRqS2s1OE5rRHduQzM5QmlGWDBSMkxWTUpaOEpRQlhNTGxpaGw0RGZSUDJtaHBOc1UzUUliM1FmV3phbE5PM1VpVTQwUlliLXRWemg2Qi02ZlUtQWdXNV84X0ZRSUZmR3QwMHNaeHdabUZaR0J1SDYtNkhWYi1fdk1JNUliZw?oc=5",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-09T01:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "40322b6c4e0e8e5a",
-   "k": "finanzen",
-   "titel": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict",
-   "t": "US-Präsident Trump fordert vor der Fed-Zinsentscheidung die niedrigsten Zinsen aller Länder.",
-   "e": "Politischer Druck auf die Notenbank kurz vor einer wichtigen Zinsentscheidung.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-09T01:06:26+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6563,7 +6563,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 25
+    "n": 26
    },
    {
     "name": "Tagesschau Ausland",
@@ -6573,7 +6573,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 19
+    "n": 18
    },
    {
     "name": "Welt",
@@ -6583,7 +6583,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 29
+    "n": 30
    },
    {
     "name": "FAZ",
@@ -6613,7 +6613,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 25
+    "n": 23
    },
    {
     "name": "CNBC Finance",
@@ -6659,7 +6659,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "The Block",
@@ -6706,7 +6706,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6736,7 +6736,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "Google News Fed",
