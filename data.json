@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09T02:31:18.025399+00:00",
+ "aktualisiert": "2026-12-09T02:45:53.711359+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.311 $",
-   "delta": 0.3593703507972649
+   "wert": "47.124 $",
+   "delta": 0.08332319415873764
   },
   {
    "name": "Ethereum",
-   "wert": "1.424 $",
-   "delta": -0.895966513457829
+   "wert": "1.417 $",
+   "delta": -1.20326265230509
   },
   {
    "name": "Gold",
-   "wert": "3.772 $",
-   "delta": -0.6531325753450057
+   "wert": "3.766 $",
+   "delta": -0.829583019833835
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.311 $",
-   "delta": 0.3593703507972649
+   "wert": "47.124 $",
+   "delta": 0.08332319415873764
   },
   {
    "name": "Ethereum",
-   "wert": "1.424 $",
-   "delta": -0.895966513457829
+   "wert": "1.417 $",
+   "delta": -1.20326265230509
   },
   {
    "name": "Solana",
-   "wert": "60 $",
-   "delta": 0.04071530729119084
+   "wert": "59 $",
+   "delta": -0.07809971951401014
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,45 $",
-   "delta": 0.19443320293179855
+   "wert": "82,41 $",
+   "delta": 0.14582462405832164
   },
   {
    "name": "EUR/USD",
@@ -6579,7 +6579,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "FAZ",
@@ -6702,7 +6702,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6721,9 +6721,8 @@
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
