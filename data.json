@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-10T18:31:18.393912+00:00",
+ "aktualisiert": "2026-12-10T18:46:00.282357+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.502 $",
-   "delta": -6.45515319618357
+   "wert": "47.473 $",
+   "delta": -6.389163075661742
   },
   {
    "name": "Ethereum",
-   "wert": "1.466 $",
-   "delta": -2.880881929561314
+   "wert": "1.465 $",
+   "delta": -2.7567218235445723
   },
   {
    "name": "Gold",
-   "wert": "3.749 $",
-   "delta": -1.3835564246557075
+   "wert": "3.739 $",
+   "delta": -1.657111053158733
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.067",
-   "delta": -2.6344445403476358
+   "wert": "7.072",
+   "delta": -2.5648668134546138
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.065",
-   "delta": -2.933064813347308
+   "wert": "26.095",
+   "delta": -2.819965219349474
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "25,52",
-   "delta": 23.10661149800939
+   "wert": "26,04",
+   "delta": 25.61505342508481
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.502 $",
-   "delta": -6.45515319618357
+   "wert": "47.473 $",
+   "delta": -6.389163075661742
   },
   {
    "name": "Ethereum",
-   "wert": "1.466 $",
-   "delta": -2.880881929561314
+   "wert": "1.465 $",
+   "delta": -2.7567218235445723
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -4.89936937047886
+   "delta": -4.878951527615791
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,75 $",
-   "delta": -0.3170371045699616
+   "wert": "81,84 $",
+   "delta": -0.20729439312544562
   },
   {
    "name": "EUR/USD",
@@ -150,6 +150,70 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-siegmund-wirbt-fuer-grossansiedlungen-in-sachsen-anhalt/100137034.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-10T22:29:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "97801fe88c861933",
+   "k": "trading",
+   "titel": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+   "t": "Ethereum-Entwickler streichen laut Vitalik Buterin nicht-kritische Upgrades aus dem geplanten H*-Fork, um die post-quantensichere Konsensus-Lösung Orbit schneller voranzubringen.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+   "quelle": "The Block",
+   "zeit": "2026-12-10T18:41:19+00:00",
+   "tag": null
+  },
+  {
+   "id": "b5b726778b17110a",
+   "k": "trading",
+   "titel": "Caterpillar’s stock weighs down the Dow and shows that AI pressures now extend far beyond tech",
+   "t": "Die Caterpillar-Aktie belastet den Dow Jones. Laut Bericht liegt sie rund 50 Prozent unter ihrem Juni-Hoch, und die Schwäche wird mit AI-Druck auf Industriewerte in Verbindung gebracht.",
+   "e": "",
+   "tk": "CAT",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-10T18:41:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "a1cee2bb72ccd55b",
+   "k": "trading",
+   "titel": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+   "t": "Die scheidende Senatorin Cynthia Lummis will einen Gesetzentwurf durchbringen, der verhindern soll, dass ein einzelner Vermögensverwalter bei einer quantenbedingten Bitcoin-Abspaltung entscheidet, welche Coins ETF-Halter behalten. Die Zeit bis zum Ende ihrer Amtszeit wird knapp.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-10T18:36:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "82abc5fe95be8e47",
+   "k": "welt",
+   "titel": "Nobelpreise in Stockholm und Oslo verliehen - auch Deutsche geehrt",
+   "t": "In Stockholm und Oslo wurden die diesjährigen Nobelpreise verliehen, darunter zwei deutsche Forscher. Die Friedensnobelpreisträgerin Pillay äußerte bei der Verleihung Kritik.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wissen/forschung/nobelpreise-in-stockholm-und-oslo-verliehen-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-10T18:26:09+00:00",
    "tag": null
   },
   {
@@ -454,6 +518,22 @@
    "link": "https://www.nzz.ch/schweiz/die-eroeffnung-der-saentis-schwebebahn-verschiebt-sich-wegen-eines-sicherheitsproblems-ld.10089124",
    "quelle": "NZZ",
    "zeit": "2026-12-10T17:46:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "5a641da8b4576eef",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Friedhof geschändet: Gräber in Goch mit Hakenkreuzen beschmiert - tagesschau.de",
+   "t": "In Goch wurden Gräber auf einem Friedhof mit Hakenkreuzen beschmiert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU1pUV2hWU29wblFjOHFTOUhjQzZHM0F0MUVNX1FCcFQ2Z0hzU2hTTjh2T01vZ2ZPTS1uYXFJQ2VvWm52dldsOU1LcTgxbHg1c0d1UTUtd1Zid3JFTkFrMmZoZE1uOGFYVFBNVmgwcm9KU29yblpIQ1k3eDVWUi1EWEU4dzJoOWN2bnN3MDVPVjl6U1JJLUhaTDVKZzhGUVRfTUNER1NBQWFkdFQ1TE5YZjNHQU0wZWxuZENCY01aLXhVbDRIVThTQkFfTGh1UkhlcElfbQ?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-10T17:46:32+00:00",
    "tag": null
   },
   {
@@ -2345,6 +2425,22 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMl8ybjMxU2FCTkRzSmlzcHJkMnVpdU5XdHNxZmJyRWRCUXpENF9QQ3haMVplZ2haQXpoZjRWVm1xNE1Ia3NYMVJTNnpENkJ4YkF4ak4wY1FZMURqQXFiSGM5ZDVueHhzT0JsOEozWkFULVVsb0RHYkRnX2FPVUt5ZWVIY0cyZ3NmcFVwQ1p4UGZweXhYeHl2RU5pbU05R05xUUs1SFNac2Fma28?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-10T15:23:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "f2dd6076df180433",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Altenheim-Prozess Lippstadt: Pflegekraft von Vorwürfen freigesprochen - tagesschau.de",
+   "t": "Im Altenheim-Prozess in Lippstadt wurde eine Pflegekraft von den Vorwürfen freigesprochen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeWNJOTd0aWlsRXgtekhnVk00OFVnVlA4T242ZkVPbFhObkJMZWdQc3pnR044a3l3cnhVRG5KcnBpSDFpb2NxSHIwb2RoQ2Q3RU5lSzItcTZJX3dUeG1aa1EtVXhoN2tOR2l3OEJUZmxzSkVvX19SM3BpTnBIa2lGVWhfS19yZmFVQktscGt1am1XNHlFbmdfVGI4Q2ZhNHZmM1BjbXhVeXVqY0d5NF9aN2hBWFlSNXZlME5laXg5SnNWTEpFZ2hma2dQYWJDNGZqQmpEMUZqRkFBQU1YTlE?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-10T15:22:00+00:00",
    "tag": null
   },
   {
@@ -6450,102 +6546,6 @@
    "quelle": "WKYC",
    "zeit": "2026-12-10T10:35:00+00:00",
    "tag": null
-  },
-  {
-   "id": "b007771c96f14481",
-   "k": "trading",
-   "titel": "SAP-Aktie: Adobe-Ausblick sorgt für Kursdruck bei Softwarewerten - Finanzen.net",
-   "t": "SAP-Aktie: Adobe-Ausblick sorgt für Kursdruck bei Softwarewerten Finanzen.net",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGloWWlJUTVJT3lFNHdDLThyVlJyRG42a1dIZkVSb2tudGdqOWtmb1BjaE1udE5yZ2g3YjQxb3dDZEZCNkRpN2NCY3lSTExYWHIzeG1kaG1EZnZsYVduTG9FZFUyZ2lYZ1I2WU8tTDZMLUh1VG5MUl8zaVpZWDBSWFdmeW9kMEVUbGpVT0JwNlhJdVlLWGxKTWY0YnhBMHI1YzFhLV9vaGp5TXFLcTVoVlUxdG9ocXVZUHYtMEhieVpwMHBxSXc?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-10T10:34:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "e8ac417e6b6054b4",
-   "k": "finanzen",
-   "titel": "Insight Innovation: Millionen Aufrufe, offenes Geschäftsmodell: Wie die 60-Sekunden-Serien den Medienmarkt revolutionieren",
-   "t": "In China sind superkurze Serien fürs Smartphone längst ein Milliardenmarkt. Nun testen RTL2 und Radio Bremen das Format. Doch ein Geschäftsmodell für Deutschlan",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/it-medien/china-werden-ki-generierte-mikrodramen-in-der-deutschen-medienwelt-erfolg-haben/100272007.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T10:34:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "34e56ca70b1fde95",
-   "k": "deutschland",
-   "titel": "Arne Bartram, HR, zur Merkur-Mission der ESA",
-   "t": "Arne Bartram, HR, zur Merkur-Mission der ESA",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1698854.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-10T10:33:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "78e0b932f7b27874",
-   "k": "finanzen",
-   "titel": "+++ Sachsen-Anhalt +++: Siegmund will mit der AfD gegen den Bundeshaushalt klagen",
-   "t": "Ministerpräsidenten lehnen Zusammenarbeit mit Siegmund ab +++ Mike Mohring wehrt sich gegen Ausschluss aus CDU +++ Merkel schließt CDU-Stimmen für Siegmund nich",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-siegmund-will-mit-der-afd-gegen-den-bundeshaushalt-klagen/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T10:33:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "65abb16b071ddaf8",
-   "k": "deutschland",
-   "titel": "Mohring will auch als Teil der AfD-Regierung in CDU bleiben",
-   "t": "Der ehemalige Thüringer CDU-Landeschef Mohring wird im Nachbarland Staatssekretär unter dem neuen AfD-Ministerpräsidenten. Die CDU will ihn deshalb ausschließen",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-102.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-10T10:33:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "8cc4e801e440eb6b",
-   "k": "finanzen",
-   "titel": "„You Can See Everything“: Was fasziniert die Menschen an der Betrügerin Holmes?",
-   "t": "Eine ungewöhnliche Dokumentation über die Theranos-Betrügerin Elizabeth Holmes wird zum weltweiten Kinohit. Was ist das Besondere an dem Film – und was macht di",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/finanzbetrug-warum-die-menschen-von-der-betruegerin-holmes-fasziniert-sind/100272154.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T10:33:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6563,12 +6563,12 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 16
+    "n": 15
    },
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Welt",
@@ -6628,7 +6628,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 23
+    "n": 24
    },
    {
     "name": "Fox News Politik",
@@ -6701,7 +6701,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6731,13 +6731,12 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
   "markt": [],
