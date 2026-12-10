@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-10T12:46:36.522329+00:00",
+ "aktualisiert": "2026-12-10T13:02:02.094759+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "127,69 €",
-   "delta": -0.4948349607195479
+   "wert": "127,72 €",
+   "delta": -0.4714568187258239
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,28 €",
-   "delta": -0.3869334689227677
+   "wert": "44,27 €",
+   "delta": -0.4206777326528077
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.371 $",
-   "delta": -2.1780854922338375
+   "wert": "48.230 $",
+   "delta": -2.8186980190535396
   },
   {
    "name": "Ethereum",
-   "wert": "1.477 $",
-   "delta": 0.7638559625390514
+   "wert": "1.474 $",
+   "delta": 0.03782840448529491
   },
   {
    "name": "Gold",
-   "wert": "3.805 $",
-   "delta": 0.09206036948086194
+   "wert": "3.800 $",
+   "delta": -0.034195612905152384
   },
   {
    "name": "Fed Funds",
@@ -60,13 +60,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.789",
-   "delta": -0.7174895162035622
+   "wert": "25.793",
+   "delta": -0.703206694651537
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,25",
-   "delta": 2.5084441352938525
+   "wert": "21,27",
+   "delta": 2.6049226709506046
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.371 $",
-   "delta": -2.1780854922338375
+   "wert": "48.230 $",
+   "delta": -2.8186980190535396
   },
   {
    "name": "Ethereum",
-   "wert": "1.477 $",
-   "delta": 0.7638559625390514
+   "wert": "1.474 $",
+   "delta": 0.03782840448529491
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -3.0194883828131838
+   "delta": -2.933094338104172
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,49 $",
-   "delta": 0.5852918561960019
+   "wert": "82,46 $",
+   "delta": 0.5487109523811595
   },
   {
    "name": "EUR/USD",
@@ -148,6 +148,166 @@
    "tag": null
   },
   {
+   "id": "7c1a330e2618a021",
+   "k": "welt",
+   "titel": "Putin beantwortet Klagen vieler Russen – und weicht Frage nach Kriegsende aus",
+   "t": "Bei seiner jährlichen Pressekonferenz kündigt Putin zusätzliche Streitkräfte an der Nato-Grenze an. Er weicht der Frage nach einem Kriegsende aus; auch Bürger und die Mutter eines Soldaten kommen zu Wort.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b1a73abfea5b9236a1980fe/putin-beantwortet-klagen-vieler-russen-und-weicht-frage-nach-kriegsende-aus.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-10T12:55:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "474226efa6bac109",
+   "k": "trading",
+   "titel": "Volkswagen-Konzern: Audi vor Ja zu US-Werk – doch in Deutschland spitzt sich der Jobstreit zu",
+   "t": "Der VW-Aufsichtsrat dürfte dem US-Werk von Audi zustimmen, während in Deutschland der Stellenabbau beschleunigt wird. Die letzte Entscheidung über das US-Werk liegt bei Donald Trump.",
+   "e": "",
+   "tk": "VOW3",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-audi-vor-ja-zu-us-werk-doch-der-jobstreit-spitzt-sich-zu/100275956.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T12:54:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "7320160c174330a7",
+   "k": "trading",
+   "titel": "Marktbericht: Münchener Rück wird für 2027 etwas vorsichtiger",
+   "t": "Die Münchener Rück bleibt in ihrer Gewinnprognose für 2027 leicht unter dem laufenden Rekordjahr, liegt aber weiter auf hohem Niveau. Der Rückversicherer zahlt so viel Dividende wie kein anderer DAX-Konzern.",
+   "e": "",
+   "tk": "MUV2",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-munichre-100.html",
+   "quelle": "Tagesschau Wirtschaft",
+   "zeit": "2026-12-10T12:49:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "256fb39398bb8326",
+   "k": "trading",
+   "titel": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+   "t": "Laut Bitquery hat World Liberty Financial rund 88 Prozent seines USD1-Kredits zurückgezahlt. Die Gläubiger haben die Mittel aber innerhalb von Sekunden nach jeder Rückzahlung abgezogen, so dass im Dolomite-Pool kaum noch Liquidität für Auszahlungen verfügbar ist.",
+   "e": "",
+   "tk": "USD1",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-10T12:49:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "316135eebfa65ee0",
+   "k": "finanzen",
+   "titel": "Federal Reserve raises interest rates as inflation remains elevated - NJBIZ",
+   "t": "Die US-Notenbank Federal Reserve erhöht die Leitzinsen, weil die Inflation weiterhin erhöht bleibt. Die Entscheidung fiel vor dem Hintergrund eines als deutlich restriktiv beschriebenen Sitzungsergebnisses.",
+   "e": "Eine Zinserhöhung in den USA bedeutet strengere Finanzierungsbedingungen und belastet typischerweise Aktien und Krypto.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XUTNyUVYwaEZxTWtja3QtN3FsMmZrNXpMa1JzZjVrdzRnTzczWlMxOUx2MXp6akhIWWVyZVZtc0hTQWNTMWN3OUxLLWIza0pFMzR2ZExkb0ZnU1p1dEw5Q0x4d295dzRGck85eVQyM1k2d0trWXR3?oc=5",
+   "quelle": "NJBIZ",
+   "zeit": "2026-12-10T12:48:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "7cb73dc61512ea16",
+   "k": "welt",
+   "titel": "Shopping: Online-Bestellungen könnten teurer werden",
+   "t": "Die EU-Kommission schlägt Maßnahmen für Pakete aus dem Ausland vor, weil viele Sendungen als unsicher gelten. Das könnte Online-Bestellungen verteuern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/shopping-online-bestellungen-koennten-teurer-werden/100276766.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T12:48:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "8593df1fd84f8a9d",
+   "k": "finanzen",
+   "titel": "Türkische Notenbank lässt Leitzins unverändert auf 36 Prozent - Finanzen.net",
+   "t": "Die türkische Notenbank hält den Leitzins unverändert bei 36 Prozent.",
+   "e": "Nach früheren Zinserhöhungen signalisiert die Entscheidung, dass die Notenbank die Inflationsbekämpfung vorerst ohne weitere Schritte fortsetzt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0V2ZktWNy1jWE9vUW1JMldTd3B6WXdQVE0tRnRYM3lOalBZc2g1OTZGTU4tdk5vSzRvaFJHRnNmSk03akZSSzc0aEs1TkNJOGlwYU1CVThIamVSVG9rUHF0emdySVE1eHlWWXp6WXV4Y2hUUkhIM0w5QW1iakE5cDJYXzFuYjZ5VXQ4WFF5MWxtVm5YRmFNcmU2MjNndFBVNWZ5LTdyNm1tWU12SDk4VmFCRURYQQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-10T12:45:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "b0261a5847dca9b7",
+   "k": "trading",
+   "titel": "Zcash Mining: Warum ZEC Miner den Bitcoin-Crash gelassener sehen - BTC-ECHO",
+   "t": "BTC-ECHO berichtet, dass Zcash-Miner den jüngsten Bitcoin-Kursrückgang gelassener sehen als andere Marktteilnehmer.",
+   "e": "",
+   "tk": "ZEC, BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdkx3NFRPNElGMThrVjN3ZGR4bXdHeDMtR3A0YzI4X1duYk53eWw0aFB2ZDhlVXpvbUxLRE1sTGo3RGtJUmQwcEctQWlralh0X1I4SnFYV1RnMXg1MTlHU19uNmdBanBBT2p4XzYyTE03SFZ0SkVyR0M0Vlk4aGotSmZoZDFzTEVQR0s2M3FEM1g0OTNCcUF0Z2FqSzZFS25pUnVkbTFVN3oxbU50dE5Z?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-10T12:45:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "63575aaa352225c3",
+   "k": "deutschland",
+   "titel": "Sachsen-Anhalts neuer Finanzminister erlässt Haushaltssperre",
+   "t": "Sachsen-Anhalts neuer Finanzminister erlässt eine Haushaltssperre. Parallel kündigt Ministerpräsident Ulrich Siegmund Schritte zur Kündigung der Medienstaatsverträge an.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-neuer-finanzminister-erlaesst-haushaltssperre-liveticker.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-10T12:44:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "297f8d46200e7c20",
+   "k": "deutschland",
+   "titel": "Kaum Überstellungen aus Deutschlands neuen Asylzentren in andere EU-Länder",
+   "t": "Seit dem Inkrafttreten der EU-Asylreform vor einem halben Jahr werden nur wenige Asylbewerber aus Deutschlands neuen Asylzentren in andere EU-Länder überstellt. Die Bundesländer können diese Zentren freiwillig einrichten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b1a8b80638220b07f487644/erste-bilanz-kaum-ueberstellungen-aus-deutschlands-neuen-asylzentren-in-andere-eu-laender.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-10T12:42:55+00:00",
+   "tag": null
+  },
+  {
    "id": "64b5fe36cba90c9c",
    "k": "deutschland",
    "titel": "Schneller Wohnungen planen: Bundestag beschließt neues Baurecht",
@@ -161,6 +321,38 @@
    "link": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
    "quelle": "Tagesschau Inland",
    "zeit": "2026-12-10T12:42:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "528912bf33a6ff95",
+   "k": "trading",
+   "titel": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due - Investor's Business Daily",
+   "t": "Die Dow-Jones-Futures geben nach dem Nvidia-Quartalsbericht (10-Q) nach, während starke Broadcom-Zahlen zu Buche schlagen. Am Tag steht zudem die US-Inflationsveröffentlichung (CPI) an.",
+   "e": "",
+   "tk": "NVDA, AVGO",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
+   "quelle": "Investor's Business Daily",
+   "zeit": "2026-12-10T12:41:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "562dc75c38a40918",
+   "k": "deutschland",
+   "titel": "Proteste geplant: Demonstrationen gegen AfD-Regierung an bundesweit 40 Orten",
+   "t": "Nach dem Amtsantritt der AfD-Regierung in Sachsen-Anhalt rufen Kirchen und Initiativen an bundesweit rund 40 Orten zu Protesten auf.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/proteste-geplant-demonstrationen-gegen-afd-regierung-an-bundesweit-40-orten/100276762.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T12:39:27+00:00",
    "tag": null
   },
   {
@@ -2292,6 +2484,22 @@
    "tag": null
   },
   {
+   "id": "3241457e4710210c",
+   "k": "nrw",
+   "titel": "«Tabubruch» im Bahnverkehr: Fernzüge verlieren Vorrang auf NRW-Hauptstrecke - DIE ZEIT",
+   "t": "Auf der NRW-Hauptstrecke verlieren Fernzüge ihren Vorrang gegenüber dem Regionalverkehr. Das wird als Tabubruch im Bahnverkehr bezeichnet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSGZ2TmxKbFRyaGhCd3V6Si11WG5LbVFpQzZYS0FkTmQxd0R5QWJfQkVWdGJZSjlxNEZYbXhFUTBuLWI4anBwTU51M1FVR0tXRmtGYUNsMWk2U1hxUWVUcFhjZGVkNGZibUN3b194QUYtV0xSVkZYT1R0OVk4eVI1b2NIa2hhSTBjNm5sUVIyZVpNWE1N?oc=5",
+   "quelle": "DIE ZEIT",
+   "zeit": "2026-12-10T09:59:47+00:00",
+   "tag": null
+  },
+  {
    "id": "2451480fce2725ea",
    "k": "deutschland",
    "titel": "Mehrheit für „Brandmauer“ gegen AfD – doch im Osten kippt die Stimmung",
@@ -3494,6 +3702,22 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYldXUUNjSzF3emFCS2RxMmRZMklVSEFiQXFTVlhLd2Rra21NVkZmMk9mYWVGc254eHR0Z1g5NXRZSk84OGxmRks0Mk0wM0Q2RE1yTEhOSS1PUlB1NWtOX1Y5ZGVKQkFSWFFidFFMaXh1aklmODdzalJUaURRcy1rbkd3TmRzMEthUlRUamZ6OUY?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-10T07:17:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "aa2847e9c59103f7",
+   "k": "finanzen",
+   "titel": "Fed: Nur eine Zinserhöhung für 2027 erwartet - Rabobank - www.tmgm.com",
+   "t": "Laut Rabobank erwarten Marktteilnehmer für 2027 nur noch eine weitere Zinserhöhung der Fed.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbW1SMXhoU3hLTGdCYVc3dWhKakdET2xqLVRkOGcxejNCSjZZOTBaTFlkaTJ2dzBrMFNrM3dpT0R0SDNCOTc5RWZWNEI0dVRnS2pabmtMT3FwLXczVWNFb21WN1h4VUNyNHVkS3BiRWxrUTBQYzdMSjZJTkRRZG1CSy1SdDN1OTVLQmpJdGdpUEJwMnBoSHVLaTVKa0JzU2NfdHJPTENmNTZXVEtNSHo4R0U5ZFhpaFllZUJGN3JwT3JRcXZt?oc=5",
+   "quelle": "www.tmgm.com",
+   "zeit": "2026-12-10T07:16:07+00:00",
    "tag": null
   },
   {
@@ -6316,230 +6540,6 @@
    "quelle": "Investing.com",
    "zeit": "2026-12-09T22:55:07+00:00",
    "tag": null
-  },
-  {
-   "id": "dd88d5b4ffa8b511",
-   "k": "usa",
-   "titel": "Stock trading ban for all three government branches clears House panel in final weeks of GOP majority",
-   "t": "Der Stop Insider Trading Act, der Aktiengeschäfte aller drei Regierungszweige einschränken soll, hat den Geschäftsordnungsausschuss des Repräsentantenhauses passiert. Ob er im Plenum eine Mehrheit findet, ist offen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-09T22:53:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "aab7cc06eeb8d55a",
-   "k": "trading",
-   "titel": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
-   "t": "Jensen Huang bezieht nach seiner Rückkehr zu Nvidia laut Bericht ein Gehalt von nur einem Dollar, während andere Führungskräfte Bonuszahlungen erhalten, wenn sie bleiben.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-09T22:52:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "b37a12aab22ccc0d",
-   "k": "usa",
-   "titel": "House defeats Rep. Al Green’s last-ditch bid to impeach Trump over Iran war",
-   "t": "Das Repräsentantenhaus hat ein Amtsenthebungsverfahren gegen Präsident Trump, das Abgeordneter Al Green eingebracht hatte, mit 232 zu 149 Stimmen abgelehnt. Der Antrag bezog sich auf den Iran-Krieg.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/09/us-news/house-defeats-rep-al-greens-last-ditch-bid-to-impeach-trump-over-iran-war/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-09T22:50:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "e00cc84e3c98bd7d",
-   "k": "usa",
-   "titel": "Trump administration launches probe into foreign-owned meatpacking 'cartel'",
-   "t": "Die US-Regierung hat eine Untersuchung gegen die Fleischkonzerne JBS und National Beef eingeleitet. Ihnen wird vorgeworfen, ein „Big Four“-Fleischkartell zu bilden, das Lebensmittelpreise treibt und Viehzüchter benachteiligt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/trump-admin-launches-probe-foreign-owned-meatpacking-cartel",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-09T22:44:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "fda56e7738fd8e74",
-   "k": "trading",
-   "titel": "DIE NEUESTEN ENTWICKLUNGEN - Nvidia-Affäre: Nvidia fürchtet «erhebliche» Strafen wegen Taiwan-Lieferungen",
-   "t": "Nvidia rechnet laut Bericht mit möglichen erheblichen Strafen wegen Lieferungen nach Taiwan. Hintergrund ist eine Affäre von CEO Jensen Huang mit einer mutmasslichen chinesischen Spionin; er trat zurück und kehrte später als CEO zurück.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 7,
-   "x": "Ausloeser ist laut Meldung die Affäre um CEO Jensen Huang und die Sorge vor erheblichen Strafen wegen Taiwan-Lieferungen. Wie stark der Kurs darauf reagiert, geht aus der Meldung nicht hervor, der konkrete Kursgrund ist daher nur teilweise belegt. Kurzfristig spricht die offene Strafhoehe fuer anhaltende Unsicherheit und moegliche Nachrichtenschuebe; dagegen spricht, dass noch keine Strafen verhaengt sind. Konkrete Kursmarken oder Termine nennt die Meldung nicht. Bei Einzelwerten mit Nachrichtenrisiko koennen Ausschlaege schnell ausfallen.",
-   "r": "neutral",
-   "link": "https://www.nzz.ch/wirtschaft/nvidia-affaere-nvidia-fuerchtet-erhebliche-strafen-wegen-taiwan-lieferungen-ld.10058640",
-   "quelle": "NZZ",
-   "zeit": "2026-12-09T22:37:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "2a2d8ad29f29963c",
-   "k": "usa",
-   "titel": "Judge convenes secret hearing with feds over redacted docs in Ilhan Omar immigration case",
-   "t": "Ein Richter hat eine nicht öffentliche Anhörung mit Bundesbehörden angesetzt. Hintergrund ist eine Klage mehrerer Medien auf mehr Offenlegung geschwärzter Dokumente zur Durchsuchung am 12. Oktober im Haus der Abgeordneten Ilhan Omar.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/09/us-news/judge-convenes-secret-hearing-with-the-feds-in-ilhan-omar-case/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-09T22:34:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "9fc10d4984664ad2",
-   "k": "finanzen",
-   "titel": "Fed raises rates 25 basis points at December meeting, projects two or more hikes in 2027. Warsh says ‘we’re on the right track’ - Chase Bank",
-   "t": "Die US-Notenbank Fed hat die Leitzinsen um 25 Basispunkte angehoben. Die Projektion sieht für 2027 zwei oder mehr Zinserhöhungen vor, Notenbankchef Warsh sagt, man sei „auf dem richtigen Weg“.",
-   "e": "Die Projektion weiterer Zinsschritte ist für Zinserwartungen, Anleihenrenditen und den Dollar relevant.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUl81M1lGckxfMXRsdENPNWt3bFo1U25CUDVsRk1teEptc0toamU1Y0U2cXF5RUxuUzM2d1Z4dzJITmRGc2pYTklKNHhKc25BSF8xMjFHZ3VoWGZBZ2lqcDRTZlVkUzFBZnAxTkdqX2lmdGlNU3gtaUJrSDFjVzhvY1hueGluUkJyYlpRTFF5UTM4T1djN2thX2lhRVdtanZheldnbGhoZTZHLWo4T0JMRnFvMXJpNW82TE1LV20yNFFHaGhRdWJiT3I0aw?oc=5",
-   "quelle": "Chase Bank",
-   "zeit": "2026-12-09T22:34:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "4afbe81d8a360538",
-   "k": "finanzen",
-   "titel": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC7 Chicago",
-   "t": "Die US-Notenbank hat den Leitzins erneut angehoben. Laut Berichten werden für 2027 zwei weitere Zinserhöhungen erwartet.",
-   "e": "Die Erwartung weiterer Schritte im Jahr 2027 ist neu gegenüber der Entscheidung selbst und zeigt, dass der Zinszyklus laut Notenbank noch nicht abgeschlossen ist.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00WmdsbHVjRGpXQmEyU1R3UHBxN2YyZ05OYldkd01Ibm1fRFE2cmctMEt2N0hETWN3VjdnTERlRUttSnpiYjdacG5YMjRzb3NRcHJRTHln?oc=5",
-   "quelle": "ABC7 Chicago",
-   "zeit": "2026-12-09T22:30:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "6b0df5d3fdd4eced",
-   "k": "trading",
-   "titel": "Star Holdings prepays and terminates margin loan facility - Nasdaq",
-   "t": "Star Holdings hat seine Margin-Loan-Fazilität vorzeitig zurückgezahlt und beendet.",
-   "e": "",
-   "tk": "STHO",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPXzQ5cm1odGY4cnhhaU9MNlgzajZ5a3M0bm9ZT29CbTJwdXdodERwNnRzYk1MUG84Q0k2OVIwWEd1U2dZMmY5YTA0X0Rtc3VvN2pxVUVHVVVzUVN3MUE2VTRpOHFabUM3T09FYUZmSzYxZ1BLNnlpYWY3eXNxZjZYa3BadmhjTTNndUYySENGX1R4ZnM?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-09T22:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a67fb7f2a049a420",
-   "k": "trading",
-   "titel": "Sentage Holdings Inc. Announces Unaudited Financial Results for the First Six Months of Fiscal Year 2026 - Nasdaq",
-   "t": "Sentage Holdings hat ungeprüfte Finanzergebnisse für die ersten sechs Monate des Geschäftsjahres 2026 veröffentlicht.",
-   "e": "",
-   "tk": "SNTG",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaHZtaEVNa001dUp2ZGUxMk15d1JDdFJGclREQkRvYVZXd0Z3N2JIUksyLVlMMElvdmU4TWtpRm0yTG5tcWZyeXhMRURDMS1QMzNNQ0k5WFZrdmZpMzFYZ2RORFAtVXpQSk5sTGMwWV8tSWQ1cGRMcmxHSlV2SW1rN3JDMzRZcUIzUG00dUJsdGRjYmVuWnBlMVFYWGNCRW9QaEEwV0VMRHFwMk9DV2ZiZUFYSm1WeVdOeDlF?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-09T22:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "32ad3578e47bbf40",
-   "k": "usa",
-   "titel": "Trump blasts Fed for trying to ‘kill’ the economy - The Hill",
-   "t": "Trump kritisiert die Fed scharf und wirft ihr vor, die Wirtschaft abwürgen zu wollen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcWRYRXdVcmFVZlZMb1NxdUpfTEtSZFgwNnZGdmNlam9ELXZqTnptUUI2MTlOM25OVVVMLXpEXzhDTWcyXzg1cFlxTjZWNWJxcXE0RUQ0MHVZeUluaXlkWU5lbVFBTFdKajlJSkdxamZPc1ZvYkFYT295eWNGbUI3enJ1YljSAYoBQVVfeXFMTTY1cmVURnM1X2JheHRDUE1TSTlabzZidW5MdnpaUldIaVQtU2tXTzJrSEJkY0ZjNWVlSGpqdVpxb0VxWTJpODNYNkcwZ0RjUXdHSUk3NmJEYVpaX2dUM2ZiaS02V0RnX2VUeVRWblBKMEF5ZjJEcWlTd3ltSXN0anFiOThRTkVQS1ZR?oc=5",
-   "quelle": "The Hill",
-   "zeit": "2026-12-09T22:25:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e31a5a346c030f69",
-   "k": "trading",
-   "titel": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
-   "t": "Die Senatorin Cynthia Lummis hat einen Gesetzentwurf eingebracht, der Kundenvermögen in Krypto-ETFs schützen soll. Hintergrund sind Warnungen vor Risiken durch Quantencomputer für die Kryptografie.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
-   "quelle": "The Block",
-   "zeit": "2026-12-09T22:20:42+00:00",
-   "tag": null
-  },
-  {
-   "id": "f44674a7f4883766",
-   "k": "deutschland",
-   "titel": "Nach der Wahl in Sachsen-Anhalt wächst der Druck auf Merz",
-   "t": "Nach der Landtagswahl in Sachsen-Anhalt steigt der Druck auf Bundeskanzler Merz.",
-   "e": "Das Ergebnis der Wahl in Sachsen-Anhalt wird bundesweit als Signal für die Bundesregierung gewertet.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesthemen/video-1698666.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-09T22:15:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "ce8cf328652941df",
-   "k": "trading",
-   "titel": "Salesforce Aktie: Software-Ausverkauf und Fed-Zinsschritt belasten den Kurs - Goldesel",
-   "t": "Die Salesforce-Aktie steht unter Druck durch den Ausverkauf im Softwaresektor und den jüngsten Zinsschritt der Fed.",
-   "e": "",
-   "tk": "CRM",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZzhNOUFodXQ5LUc3Sk9zNVRueUlRV3lpWEpzQlhHODB5aVdkeVpDdDJOMTFsWmYyOVlzWW12QlNibFBjZThSSkNST1lRSms3SzVWNTh0THZsNE0xdS1qWXd3ZGZxVkwxWFEzSVZpTVptYVBOM0pqLWxycUNqSmZOTks0ZEk5ZjN6V1l1STk0TGhtX0w2QUVnUklCdi1VdXBXNFZtNEN3YWNLQQ?oc=5",
-   "quelle": "Goldesel",
-   "zeit": "2026-12-09T22:11:01+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6547,7 +6547,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 36
+    "n": 37
    },
    {
     "name": "Tagesschau Inland",
@@ -6622,7 +6622,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 24
+    "n": 23
    },
    {
     "name": "Fox News Politik",
@@ -6699,8 +6699,9 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
@@ -6724,8 +6725,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 37
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
