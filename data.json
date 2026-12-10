@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-10T12:01:56.967051+00:00",
+ "aktualisiert": "2026-12-10T12:16:16.978408+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "127,64 €",
-   "delta": -0.5337985307090842
+   "wert": "127,79 €",
+   "delta": -0.4169078207404642
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,30 €",
-   "delta": -0.3509395876107324
+   "wert": "44,31 €",
+   "delta": -0.3239441766267004
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.243 $",
-   "delta": -0.6127106177597681
+   "wert": "48.192 $",
+   "delta": -0.9143547170580482
   },
   {
    "name": "Ethereum",
-   "wert": "1.473 $",
-   "delta": 2.2312138189366038
+   "wert": "1.471 $",
+   "delta": 1.915510652921291
   },
   {
    "name": "Gold",
    "wert": "3.800 $",
    "delta": -0.04997761070340001
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.809",
-   "delta": -0.6391072394382524
+   "wert": "25.825",
+   "delta": -0.5797430592947794
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,41",
-   "delta": 3.2802724205478473
+   "wert": "21,39",
+   "delta": 3.183793884891095
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.243 $",
-   "delta": -0.6127106177597681
+   "wert": "48.192 $",
+   "delta": -0.9143547170580482
   },
   {
    "name": "Ethereum",
-   "wert": "1.473 $",
-   "delta": 2.2312138189366038
+   "wert": "1.471 $",
+   "delta": 1.915510652921291
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -1.102693850053993
+   "delta": -1.5871381576532124
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,18 $",
-   "delta": 0.20728918344270486
+   "wert": "82,31 $",
+   "delta": 0.36580643330699214
   },
   {
    "name": "EUR/USD",
@@ -148,6 +153,134 @@
    "tag": null
   },
   {
+   "id": "e4145a6636224016",
+   "k": "deutschland",
+   "titel": "Teure Rückreise aus dem Weihnachtsurlaub – Spritpreisdeckel wird erst ab 6. Januar greifen",
+   "t": "Der Spritpreisdeckel wird später greifen als erwartet. Laut Bundeskartellamt kann der Höchstpreis erst am 6. Januar gelten, auch wenn der Bundestag dem Gesetz noch zustimmt.",
+   "e": "Die Verzögerung betrifft Autofahrer zum Jahreswechsel, weil der Preisdeckel erst mit einiger Verzögerung wirksam wird.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/plus6b1a8be1638220b07f487657/benzinpreise-teure-rueckreise-aus-dem-weihnachtsurlaub-spritpreisdeckel-wird-erst-ab-6-januar-greifen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-10T12:09:19+00:00",
+   "tag": null
+  },
+  {
+   "id": "ec436e88b1fb3514",
+   "k": "trading",
+   "titel": "Omterra: Siemens-Energy-Chef Bruch verdoppelt Einkommen im Rekordjahr",
+   "t": "Der in Omterra umbenannte Konzern meldet hohe Vorstandsbezüge im Rekordjahr. Für CEO Bruch könnten die Bezüge für 2026 auf knapp 40 Millionen Euro steigen.",
+   "e": "",
+   "tk": "ENR",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/omterra-siemens-energy-chef-bruch-verdoppelt-einkommen-im-rekordjahr/100276649.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T12:08:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "652fac2ddd2bfa69",
+   "k": "usa",
+   "titel": "US bill targets anonymous access to foreign AI hacking tools",
+   "t": "Ein überparteilicher Gesetzentwurf in den USA sieht vor, dass Plattformen wie GitHub und Hugging Face Nutzer identifizieren müssen, die auf bestimmte KI-Werkzeuge ausländischer Gegner zugreifen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-10T12:06:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "666864cf4ad202c9",
+   "k": "finanzen",
+   "titel": "Hohe Renditen: Wie sicher sind US-Staatsanleihen wirklich?",
+   "t": "Anleger sorgen sich um einen Aktiencrash, der Anleihemarkt steht weniger im Fokus. Der Beitrag untersucht die Sicherheit von US-Staatsanleihen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/finanzen/us-staatsanleihen-wie-sicher-sind-sie-wirklich-201752256.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-10T12:04:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "c116a397e92a6a22",
+   "k": "trading",
+   "titel": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "t": "Nvidia hat seine Quartalsunterlagen verspätet eingereicht, die Aktie stieg daraufhin. CEO Jensen Huang muss erneut vor dem US-Kongress aussagen.",
+   "e": "Die verspätete Einreichung hat Sorgen vor den schlimmsten Szenarien teilweise ausgeräumt, die Anhörung bleibt aber ein Unsicherheitsfaktor.",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-10T12:02:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "75dda29e262a7e30",
+   "k": "usa",
+   "titel": "Bill Gates pushes back on Musk's taxpayer money claims — but won't answer one question: 'Not today'",
+   "t": "Bill Gates weist zurück, dass seine Stiftung jemals Steuergelder erhalten habe. Zuvor hatte Elon Musk USAID als Bill-Gates-Schmiergeldtopf bezeichnet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/bill-gates-pushes-back-musk-taxpayer-money-claims-wont-answer-question",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-10T12:00:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "b3f94ea5d848a2f5",
+   "k": "finanzen",
+   "titel": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "t": "Eine Studie von Implan schätzt, dass wegfallende Einstiegsjobs in KI-betroffenen Branchen das US-BIP um rund 11 Milliarden Dollar pro Jahr senken könnten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-10T12:00:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "dca0ff4887dffba3",
+   "k": "deutschland",
+   "titel": "Bauern leiden unter geringen Preisen und hohen Kosten",
+   "t": "Die deutschen Landwirte haben im vergangenen Wirtschaftsjahr deutlich weniger verdient. Als Hauptgründe werden geringe Erzeugerpreise und hohe Kosten genannt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/bauern-landwirtschaft-gewinneinbruch-krise-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-10T11:58:59+00:00",
+   "tag": null
+  },
+  {
    "id": "835d287a945587a1",
    "k": "deutschland",
    "titel": "„Ich rechne mit einem erheblichen Aufstand von Schülern und Lehrern“",
@@ -196,6 +329,22 @@
    "tag": null
   },
   {
+   "id": "8b58335fdbec1955",
+   "k": "nrw",
+   "titel": "Iserlohner Polizei fasst zwei mutmaßliche Einbrecher während der Tat - Ikz-online",
+   "t": "Die Iserlohner Polizei hat zwei mutmaßliche Einbrecher während der Tat festgenommen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLXhDbUkxcXFHa3BDQmFkcTRQbDUyRnZjOUpIQVlMSWdySkFUZzlJeU54bWhuTUpId0pPSFk2RTN5NGZubHBDY3hNUE9VM0tSejJmZGxSV25ucU1iMHUybTc3eU9PcDR4M3VXVWRTbUxkM1l6cGJKclYxZVhhSXV6VXpMSTlmVGtLM0FlZXBpOHNPdGtIVUF1aGFKaU5VaFl0MFh4S3BiZ0Jicl9YNjRVNGNoS1d6UGlGS1lPaWRVdHBrUXk5amFXN3dMZFVwZUhB?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-10T11:53:30+00:00",
+   "tag": null
+  },
+  {
    "id": "091862075fe7af02",
    "k": "deutschland",
    "titel": "Immobilien: Gericht sieht Täuschung von Krankenkassen im Anlageskandal um Verius-Fonds",
@@ -209,6 +358,38 @@
    "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-gericht-sieht-taeuschung-von-krankenkassen-bei-verius-fonds/100274487.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-10T11:50:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "a2fdde4528b60401",
+   "k": "trading",
+   "titel": "Uranium Energy Corp Reports First Quarter Fiscal 2027 Results - Nasdaq",
+   "t": "Uranium Energy Corp hat die Ergebnisse für das erste Quartal des Geschäftsjahres 2027 veröffentlicht.",
+   "e": "",
+   "tk": "UEC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLXBDeU9Rd2F3MDdjbEZkYU9sdHZ2RWFKVEZ3UFl3MnlHNjhWVG9GMmpzbDJJYVRqeGdMaU5ZcnpyQVk0eVR4UXUwTjAyNGY3bG9ROGg0elo5Q054LWtQM1pNN0ZyellsdEEtX3hyOGJpbTNyVGpZMWNOUkc3QlktMGg2TGJIcTEtUE40RHJmNDBkcG01U0xjNw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-10T11:50:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "d4637b99e69f52f1",
+   "k": "trading",
+   "titel": "Organigram Global Inc. Announces Fourth Quarter and Fiscal 2026 Results Date - Nasdaq",
+   "t": "Organigram Global gibt den Termin für die Veröffentlichung der Zahlen zum vierten Quartal und Geschäftsjahr 2026 bekannt.",
+   "e": "",
+   "tk": "OGI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGlYYllFQjFoamFqWENZcDNSUU52QjY4VGhZUkRTdFZpNWpFVWhkYThGUjhtQk1SRnZYa3lMQVE4NEZuYTVZZmdLelZhaGtkZU9PQWZ4MktzaGJhUGYzQjJwT0lzNVZxWDhHLWxnYXdHd242WmhrQ2tCc1I0Q2ZiQ2JoNGE3YXZwMHczOUVmLWdSSjk4dXhmb0FPU05JT0xUSnVrRm50ZVhEVlk?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-10T11:50:00+00:00",
    "tag": null
   },
   {
@@ -337,6 +518,22 @@
    "link": "https://www.handelsblatt.com/technik/it-internet/dringender-handlungsbedarf-teamviewer-unsicher-fernzugriffs-software-braucht-update/100276740.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-10T11:38:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "e5f05e81c864a382",
+   "k": "welt",
+   "titel": "LIVE-TICKER - Krieg in der Ukraine: Putin verweist auf sein Atomwaffenarsenal +++ Ukraine trifft russische Drohnenfabrik",
+   "t": "Putin verweist im Zusammenhang mit dem Krieg in der Ukraine auf das russische Atomwaffenarsenal. Die Ukraine meldet einen Treffer auf eine russische Drohnenfabrik.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/international/ukraine-krieg-aktuelle-news-und-entwicklungen-im-live-ticker-ld.10021245",
+   "quelle": "NZZ",
+   "zeit": "2026-12-10T11:36:14+00:00",
    "tag": null
   },
   {
@@ -625,6 +822,22 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcE5YVlNlVkU2NE9LYUlRNW9LTTdmQjRyWHJpOHNTZUpjRjFCN2F4ai1Qaks2aUNmcVNQOXNvVlljRTdlcHB3bzlHWU1nWE1ldzBiVmp3ZWtyaE5jbW1PZUk1TU84bzhzTkhHS0V3ajJMRXk3anZ6WkdqR0VSMUp1aU5DdUNoa1lXUVE?oc=5",
    "quelle": "domradio.de",
    "zeit": "2026-12-10T11:11:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "5fbc60e746aae0f1",
+   "k": "trading",
+   "titel": "Western Alliance Bancorporation Announces $400 Million Share Repurchase Program - Nasdaq",
+   "t": "Western Alliance Bancorporation hat ein Aktienrückkaufprogramm über 400 Millionen Dollar angekündigt.",
+   "e": "",
+   "tk": "WAL",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0d6aFZqYjZNRHRLX1pMblloWGtaS2U0SDJoMWZRcmswZ1JHV1o2N3lWYmIyT2lBWGUteE1vUUoybEI3Z1EyZ0ZhdGZtckljNEEzQXZPR3hIejBkSVlzRkJieW9tZXdCVU9CVkFEVF9xMjdNSzlKM1dhS2tSMVp1MXU4bWFFTGJVYUt1ZjU4R2RnZjk5TGhKOGptM0g0a3N4MDRrai1tTXM4NlhzWTlJ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-10T11:09:00+00:00",
    "tag": null
   },
   {
@@ -2213,6 +2426,22 @@
    "tag": null
   },
   {
+   "id": "ab9e59606d490b8f",
+   "k": "trading",
+   "titel": "Bitcoin-Schlüssel in 21 Sekunden? Was die Google-Studie für Anleger bedeutet - BTC-ECHO",
+   "t": "Eine Google-Studie zeigt, dass Bitcoin-Schlüssel unter bestimmten Bedingungen in 21 Sekunden geknackt werden könnten. Die Einordnung für Anleger wird diskutiert.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbmFORFFITjJsNkRXOW5KRnI5ZndCVmJHZV9hTmFGMlRMUm00UmRSNWZCY3JjbUNCWUhhX0trQ1JZM0JwZm1lb0RmMlRTYkZvTkV4NXV6LVRUSVYxOUpId3ZfZGZ5dE5JclMyYjVEWlZRSHAxdmRkX0lUcUFmYXZhdUtRXzRIbENyNGU3N1p2bjBobzlZNEczV0ZHYzFDcGRxa3JGZlJYZw?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-10T09:09:27+00:00",
+   "tag": null
+  },
+  {
    "id": "ffb028aa07395790",
    "k": "deutschland",
    "titel": "„Unterste Schublade“ – Michel Friedman wehrt sich gegen Chrupallas Holocaust-Vorwurf",
@@ -2678,6 +2907,22 @@
    "link": "https://www.welt.de/politik/deutschland/video6b1a45541a299695ab2406d9/afd-in-sachsen-anhalt-wir-moechten-liefern-siegmund-startet-mit-100-tage-programm.html",
    "quelle": "Welt",
    "zeit": "2026-12-10T07:38:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "64c258da80e212c6",
+   "k": "usa",
+   "titel": "FBI-Chef Patel heimlich in Moskau: Die USA baten Kiew offenbar, die Hauptstadt zu verschonen - Frankfurter Rundschau",
+   "t": "Laut Berichten ist FBI-Chef Kash Patel heimlich nach Moskau gereist. Die USA sollen Kiew gebeten haben, die Hauptstadt zu verschonen.",
+   "e": "Ein Besuch eines US-Sicherheitschefs in Moskau wäre politisch ungewöhnlich, die Berichte sind bisher nicht offiziell bestätigt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWI4azVTeW00X29Zd2RrZHc4TU1RYzlvRmtTUDhQWWs4b1hFXzFJY1ZGYnI4YTl0eXhva2VuR3dXc2Y3U0IwWklFWW1CajZVNjZlNlhOSEtZYnBjWWZkdm5halRPbnpTOTdiZXpWUFF3bVhmNWdSRkNVNUN0YlZxbU5lTUk5ckxHN3dWOXh6YnVTNzgtY1N1VHpGa3FXVU0?oc=5",
+   "quelle": "Frankfurter Rundschau",
+   "zeit": "2026-12-10T07:37:53+00:00",
    "tag": null
   },
   {
@@ -3492,6 +3737,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOG8yS3g1Q3h3ckVZVWlhNnRtNk14UDlWTlc5V2NnakdOVS1nZkNvdUJxZ2JnNjhBVVp0YjZOeFJka21WZnRJbzNUaHpENmtrYVVPX1lLTHBjOEtYYWxZLVB4TTQ1NnhFVnNseWtPcnFLeXF3WkR6VWZOT29WbGktcFlneHdQdGhhLW8zOURlcmNraExwckhDRlJQQTJhNWN3NUVmb1FwdHdpVHptUnpROWJhSzE5QW10TVRWYQ?oc=5",
+   "quelle": "FAZ",
+   "zeit": "2026-12-10T05:46:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "fb411ba59683aac9",
+   "k": "trading",
+   "titel": "Nach dem Kurseinbruch: Der Bitcoin-Absturz trifft vor allem Asien",
+   "t": "Nach dem Kurseinbruch von Bitcoin trifft der Verlust vor allem Anleger in Asien und den Schwellenländern. Die Rolle von KI als langfristiger Risikofaktor wird diskutiert.",
+   "e": "Der Kursrückgang betrifft besonders Privatanleger in Schwellenländern, die den Markt stark über Kryptowerte verteilt halten.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/premium/weltwirtschaft/finanzwelt/bitcoin-unter-druck-droht-ein-globaler-absturz-accg-201755715.html",
    "quelle": "FAZ",
    "zeit": "2026-12-10T05:46:00+00:00",
    "tag": null
@@ -6285,262 +6546,6 @@
    "quelle": "Fox News Politik",
    "zeit": "2026-12-09T21:36:13+00:00",
    "tag": null
-  },
-  {
-   "id": "146f5f31fb5f9ed4",
-   "k": "trading",
-   "titel": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
-   "t": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
-   "quelle": "Decrypt",
-   "zeit": "2026-12-09T21:36:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "b847752f468b61a7",
-   "k": "trading",
-   "titel": "WisdomTree Managed Futures Strategy Fund (WTMF) Enters Oversold Territory - Nasdaq",
-   "t": "Der WisdomTree Managed Futures Strategy Fund (WTMF) ist laut einer automatisch erstellten technischen Auswertung in den überverkauften Bereich gerutscht.",
-   "e": "",
-   "tk": "WTMF",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWk5fRTZ3aHFNYUQ2bG1hbXBFTkJ5STNZRnhMQ19RTzBXZFB1el8zdTNpbkZuZjIzYi1YMEdxNEs2azFUVVptZ0hRM3lrdEctc2pWQUU2QVZsSmVpSjgyX3hJaWJmNWctanU2TGZ4YzNYSHJFdUNmNkNGMmVHdWZ0VHZsaDdfSVJIQUcweW9hODhxQmYwV3lBQ3VRWnJyTG1tN2Z4aFZn?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-09T21:34:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e54b7dc9c6432ad7",
-   "k": "finanzen",
-   "titel": "Fed erhöht Leitzins zum zweiten Mal: Das sagen Ökonomen zur Entscheidung - Finanzen.net",
-   "t": "Fed erhöht Leitzins zum zweiten Mal: Das sagen Ökonomen zur Entscheidung Finanzen.net",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUEwzcm95WlJrWjdPNjYtVlpMMmgweFRpZDUxRXlpblNodUd2amF3RmI5UmY4YUpfRUFkdTlDSV94eHhHMmdYcEhzd2tXVXNwYWQ0bV9STk11NkpDVlo2aHV5SWJrOVR5a19uaG1xcVZzNExFLVc5b01MbnYzMDhhbUtUWmk1QnhrYzZ3YjFRb1hjVTViZm9LcFI5dWxva0F3VmN1TU1YcDY2cXJFdFN1UzFYZUlEbHVsMEtRbTdKLTV0eXRqTVYwRHlxZy1aeU0?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-09T21:30:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "452694f96aae60e1",
-   "k": "trading",
-   "titel": "Strategy Aktie: Nasdaq100 Gewinner am Abend – Bitcoin über 50.000 Dollar, der Saylor-Konzern hebt ab - AktienCheck.de",
-   "t": "Strategy Aktie: Nasdaq100 Gewinner am Abend – Bitcoin über 50.000 Dollar, der Saylor-Konzern hebt ab AktienCheck.de",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNFozWmJ2M0VXa1FWSGJHRWhVeTEwQ1g3d0o4enhVRHZoazJDZjhYeTNpdlBaTUlvbWRqclBuem43ajFQWU9rTXljLVBqaUY3MXFKZlNtNFhxQlBqdUhmakRpVGZRbEhULTRLczZveXRTaG84ZXpvM2ZkQjNsLWs0NGdVZ0RrOWs0cllLdg?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-09T21:29:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "fe90e24db8ea3d06",
-   "k": "trading",
-   "titel": "CoreWeave Announces the Pricing of a $3.0 Billion Equity Offering - Nasdaq",
-   "t": "CoreWeave Announces the Pricing of a $3.0 Billion Equity Offering Nasdaq",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUHJmRml6a2o5S1Z2Z29FeUZJRk45Nm5Na2ZYbVZtZ05ZM2R6X0RGNGxVbjZaRmFDSzdwQjhTcUw4M1dPQnBmUGo0MUtvbDBRVFZ3QjVybnlDRllib3NEMGJuZE1ieVV5amhPZ1ZEbi1NNUk4VlVrTEc5dU1hOTA1dXZMMEhFR0YzZFVmNkN1cw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-09T21:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "4ff29fbdce9210fa",
-   "k": "deutschland",
-   "titel": "Die Unterwerfung der Zentralbank ist gescheitert – an den Folgen von Trumps eigener Politik",
-   "t": "Kevin Warsh ist bereits der zweite Fed-Chef von Trumps Gnaden – der aber einfach nicht tun will, was der Präsident von ihm verlangt. Die Bevormundung der Zentralbank misslingt spektakulär.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b197736da32e55e6b5fb2a9/fed-zinserhoehung-die-unterwerfung-der-zentralbank-ist-gescheitert-an-den-folgen-von-trumps-eigener-politik.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-09T21:28:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "7f315af7cc28ca35",
-   "k": "finanzen",
-   "titel": "The Fed - December 8-9, 2026 FOMC Meeting - Federal Reserve (.gov)",
-   "t": "Die nächste Zinssitzung der US-Notenbank Fed ist für den 8. und 9. Dezember 2026 angesetzt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VZzgwbnRRTU0yUmFqZGxacGEwcmlZY0VoVjZ5R1UxT0NSWmtkX3ozTWRtTWdacVpmOEMzUktZNXIySkhnM3VueGlZN21sekMtNE9ETDF4WlBZNS15eXJtb1lXcTZFME5hMER6b2lRUGdQd3AzVkdRbEl3?oc=5",
-   "quelle": "Federal Reserve (.gov)",
-   "zeit": "2026-12-09T21:25:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "09cf645c080aa987",
-   "k": "trading",
-   "titel": "Broadcom-Aktie an der NASDAQ gefragt: Deutlicher Gewinn- und Umsatzssprung überzeugt Anleger - Finanzen.net",
-   "t": "Broadcom-Aktie an der NASDAQ gefragt: Deutlicher Gewinn- und Umsatzssprung überzeugt Anleger Finanzen.net",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaUN2T0ZGQXp2clRkN3FNVDJSQnd6VkhDY2RPQ295cjVPYmszdndzNzgxbnBibGxCNHVNMk1ULWdXT2RRM1czOV9BWnlwS1hUdTcyTVRQVkx0bUwwV0ZfYU9fd2dPZnp2LUluTk1lNTFlUXZYWnlHQllQLVg0MzB6Y3NCQVJBbXpHaFBlakZlQzdVQWp1Vmw1RHZ1RkROZ0ZCX3N1czNMTFVRcEpNMXRUR0owV2JnNHhoV25YNzg0YjhubHdkSUhpRzlEZWxZQUR5eExGZXdtNGVEOHhPcTBPZHBB?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-09T21:22:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c098d32e638b234f",
-   "k": "finanzen",
-   "titel": "Bond Market Reacts to Fed’s ‘Hawkish Hike’ - RealMoney Pro",
-   "t": "Der Anleihenmarkt reagiert auf die als 'hawkish' bezeichnete Zinserhöhung der Fed. Die Renditen bewegen sich entsprechend der veränderten Zinserwartungen.",
-   "e": "Die Reaktion am Anleihenmarkt zeigt, wie stark die Fed-Entscheidung die Renditeerwartungen verschiebt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLUdBbXNmQ2NnRTkyYWlBdmtXY3c5VWdxanYxcWxyekt1dzNQR1dEOENzZUZEWm1renhjMWFubGFUZjJFV3dyTEJOVEM0OHk3YkpZUlIwNnlGeWN1M0dtTmVqZFR4VENlSDl1Q2FXRVB3RWpIcXNnakRwR1Y3QXoxaXdfLWRtOHUyUC1XeXM1UklLVXM?oc=5",
-   "quelle": "RealMoney Pro",
-   "zeit": "2026-12-09T21:20:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "35514bcd02e636cf",
-   "k": "usa",
-   "titel": "American Bar Association Stripped of Ability to Accredit Law Schools",
-   "t": "Die Trump-Regierung hat der American Bar Association die Befugnis entzogen, Rechtswissenschaftliche Fakultäten zu akkreditieren. Der Schritt verschärft einen länger andauernden Streit mit der Organisation.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/us-news/education/american-bar-association-stripped-of-ability-to-accredit-law-schools-7b13da4f?mod=rss_usnews",
-   "quelle": "WSJ USA",
-   "zeit": "2026-12-09T21:20:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "0d5c52ef72b29a8e",
-   "k": "trading",
-   "titel": "Strategy Aktie: 853.000 Bitcoin zu durchschnittlich 75.409 Dollar – wie weit ist der Break-even bei 49.555 Dollar entfernt? - AktienCheck.de",
-   "t": "Strategy hält laut Bericht 853.000 Bitcoin zu einem durchschnittlichen Kaufpreis von 75.409 Dollar. Der Break-even liegt bei 49.555 Dollar je Bitcoin.",
-   "e": "",
-   "tk": "MSTR, BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTDlnYjRjNVJ4SU9SRTZ4SENVTmRiVXZJLXc4UGtCbUluOTRGRnJLeUU0TVUyT09vaW5rcWRrcG5vemFyMExxN0xXZTY3djQ4M3d6c1l0d0dRb055YkVkOGJUMlNwdHVMWlFOZG1WcUNWdG9OczFQeWlFaTFhcDdiSDlobmhUME9DYU1zaldNM2l6eFAwaUROelpDTFhNdnRCV0RKYWVBejVwdE92RC1Z?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-09T21:19:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "94371102ecaab741",
-   "k": "trading",
-   "titel": "Bitcoin Kurs nach der Fed-Erhöhung: Short-Squeeze, Zinsschock und 50.000 Dollar – wer behält am Donnerstag die Nerven? - AktienCheck.de",
-   "t": "Bitcoin reagiert nach der Zinserhöhung der Fed mit starken Bewegungen, Analysten nennen Short-Squeeze und Zinsschock als Faktoren. Der Markt beobachtet die Marke von 50.000 Dollar.",
-   "e": "Die Kursreaktion von Bitcoin nach dem Fed-Schritt zeigt, wie empfindlich Krypto auf Zinsentscheidungen reagiert.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmRmSTY2aFZmbnczWUxoQ2oyN0oxaG1kd2FZR09qUG5mYV9qLUhZRWhuNDNPTFp3anZsSkY1dG1EZ29SeWlSRGlJQm1GeWs0X2ZDdHNraWFINkhMeXg0SFc1WTJfSTk0RzlwR2VoYUJvUzVmYW42X21Hd2xMTFpwRWxpcnRUVXRFTDNTX3JvQjlDbzBsalFGQnU0c2FGcmVYYk1iSzVwT2pDcWJrQVN5WFR3?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-09T21:19:54+00:00",
-   "tag": null
-  },
-  {
-   "id": "3b7614be2e4996cf",
-   "k": "trading",
-   "titel": "Cypherpunk moves to shore up share price with reverse stock split",
-   "t": "Das Zcash-Treasury- und Mining-Unternehmen Cypherpunk will den Aktienkurs mit einem Reverse Stock Split stützen. Die Aktie hat im letzten Monat rund 41 Prozent verloren und nähert sich der Nasdaq-Mindestgebotsgrenze von 1 Dollar.",
-   "e": "",
-   "tk": "ZEC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-09T21:19:34+00:00",
-   "tag": null
-  },
-  {
-   "id": "2874f5cb229ce39e",
-   "k": "usa",
-   "titel": "AG Todd Blanche offers to send feds into NYC subways as transit murders ‘doubled’ under Mamdani",
-   "t": "Justizminister Todd Blanche bietet an, Bundesbehörden in die New Yorker U-Bahn zu schicken. Er begründet das mit einem Anstieg von Tötungsdelikten im Nahverkehr unter Bürgermeister Mamdani.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/09/us-news/ag-todd-blanche-offers-to-send-federal-agents-into-nyc-subways-as-transit-murders-doubled-under-mamdani/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-09T21:15:45+00:00",
-   "tag": null
-  },
-  {
-   "id": "96b72ebdb76f1fff",
-   "k": "usa",
-   "titel": "Duh? Supreme Court offers support for Orthodox Jew's effort to pray at home with friends",
-   "t": "Der US-Supreme-Court deutet Unterstützung für die Klage eines orthodoxen Juden an, der zu Hause mit Freunden beten will. Die Religionsfreiheitsklage darf nach Signalen der Richter voraussichtlich weiterverfolgt werden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/supreme-court-offers-support-orthodox-jew-effort-pray-home-friends",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-09T21:15:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "b0153ff3b761fd4b",
-   "k": "finanzen",
-   "titel": "Sugar Prices Edge Higher on Modest Short Covering - Nasdaq",
-   "t": "Zuckerpreise legen leicht zu, getragen von moderatem Short-Covering am Markt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdmVaMEIxQzlUSTVxejdmMkQzR3Y1VWdtY0JUTl9fOWNTWnFhNnZfU1hrbHUxTjNZdDctb3FEYkpnejVWOHVlNlZUd2c5VnFLemI2eWFfWFcxS0VDdlFGZ1FSUThxc2xSRUEzNUtuZXhRUUVzYm5ma1JNVXZaUHBWRU11b3A?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-09T21:13:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6563,7 +6568,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 18
+    "n": 20
    },
    {
     "name": "Welt",
@@ -6665,7 +6670,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 8
+    "n": 9
    },
    {
     "name": "CNBC Investing",
@@ -6711,12 +6716,13 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 31
+    "n": 32
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6726,17 +6732,16 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 33
+    "n": 38
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
