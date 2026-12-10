@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-10T01:45:59.095437+00:00",
+ "aktualisiert": "2026-12-10T02:01:13.286826+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.268 $",
-   "delta": 3.803172559558453
+   "wert": "48.945 $",
+   "delta": 2.59104380266578
   },
   {
    "name": "Ethereum",
-   "wert": "1.483 $",
-   "delta": 3.8482971441533826
+   "wert": "1.475 $",
+   "delta": 2.8177314805007523
   },
   {
    "name": "Gold",
-   "wert": "3.808 $",
-   "delta": 0.2949593651919713
+   "wert": "3.783 $",
+   "delta": -0.3660714044602109
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.268 $",
-   "delta": 3.803172559558453
+   "wert": "48.945 $",
+   "delta": 2.59104380266578
   },
   {
    "name": "Ethereum",
-   "wert": "1.483 $",
-   "delta": 3.8482971441533826
+   "wert": "1.475 $",
+   "delta": 2.8177314805007523
   },
   {
    "name": "Solana",
-   "wert": "61 $",
-   "delta": 1.6492549629360727
+   "wert": "60 $",
+   "delta": 0.7091346307234451
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,42 $",
-   "delta": -1.0572377030599656
+   "wert": "81,39 $",
+   "delta": -1.0936941372150621
   },
   {
    "name": "EUR/USD",
@@ -146,6 +146,22 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-siegmund-wirbt-fuer-grossansiedlungen-in-sachsen-anhalt/100137034.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-10T22:29:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "d2563b58172f4dd4",
+   "k": "usa",
+   "titel": "Top California Dem makes stunning announcement that could upend presidential race",
+   "t": "Ein ranghoher kalifornischer Demokrat hat laut New York Post eine überraschende Ankündigung gemacht, die das Präsidentschaftsrennen beeinflussen könnte. Er verfügt über 16,4 Millionen Dollar Wahlkampfgeld, seine Finanzoffenlegungen könnten sich aber als Belastung erweisen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/09/us-news/ro-khanna-weighs-a-2028-run-as-stock-trading-disclosures-draw-scrutiny/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-10T01:50:23+00:00",
    "tag": null
   },
   {
@@ -6535,22 +6551,6 @@
    "quelle": "NZZ",
    "zeit": "2026-12-09T14:13:51+00:00",
    "tag": null
-  },
-  {
-   "id": "f9c65cdd043d30fe",
-   "k": "deutschland",
-   "titel": "Berufsausbildung: Niedrigster Stand seit der Wiedervereinigung: Zahl neuer Ausbildungsverträge weiter gesunken",
-   "t": "Die Zahl neuer Ausbildungsverträge ist weiter gesunken und liegt auf dem niedrigsten Stand seit der Wiedervereinigung. Industrie und Handel verzeichnen mit 6,6 Prozent den deutlichsten Rückgang.",
-   "e": "Der Rückgang beim Nachwuchs betrifft vor allem Industrie und Handel und ist ein Signal für den Fachkräftebedarf.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/arbeitsmarkt-zahl-neuer-ausbildungsvertraege-weiter-gesunken/100275804.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T14:10:28+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6563,7 +6563,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "Tagesschau Ausland",
@@ -6695,23 +6695,26 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
@@ -6730,13 +6733,15 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 35
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
