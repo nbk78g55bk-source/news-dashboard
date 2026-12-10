@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-10T05:45:56.569506+00:00",
+ "aktualisiert": "2026-12-10T06:01:27.240875+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.591 $",
-   "delta": 2.0570194135988222
+   "wert": "48.629 $",
+   "delta": 2.355724866771587
   },
   {
    "name": "Ethereum",
-   "wert": "1.475 $",
-   "delta": 3.86884413604148
+   "wert": "1.477 $",
+   "delta": 4.092499467893998
   },
   {
    "name": "Gold",
-   "wert": "3.809 $",
-   "delta": 0.19727368813589052
+   "wert": "3.802 $",
+   "delta": -0.002631617308646028
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.591 $",
-   "delta": 2.0570194135988222
+   "wert": "48.629 $",
+   "delta": 2.355724866771587
   },
   {
    "name": "Ethereum",
-   "wert": "1.475 $",
-   "delta": 3.86884413604148
+   "wert": "1.477 $",
+   "delta": 4.092499467893998
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 1.9489386020970552
+   "delta": 2.0614086403229064
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,93 $",
-   "delta": -0.09755168168092965
+   "wert": "82,13 $",
+   "delta": 0.1463210104179602
   },
   {
    "name": "EUR/USD",
@@ -106,28 +106,28 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 19,
-  "stand": "2026-12-09T18:01:36.093919+00:00",
+  "slot": 7,
+  "stand": "2026-12-10T06:01:27.240855+00:00",
   "punkte": [
    {
+    "k": "finanzen",
+    "t": "Die US-Notenbank hat den Leitzins einstimmig um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent angehoben, den höchsten Stand seit mehr als einem Jahr. Laut Dot Plot erwarten die Fed-Mitglieder zwei weitere Erhöhungen im Jahr 2027."
+   },
+   {
+    "k": "finanzen",
+    "t": "Im Markt notieren Deka DAX 226,90 €, Deka S&P 500 138,90 € und Deka Nasdaq-100 174,90 €, Bitcoin liegt bei 48.629 $ und Gold bei 3.802 $. Die EZB liegt laut Marktdaten bei 2,50 %, und die Nasdaq meldet, dass US-Aktien nach dem Zinsschritt nachgeben, während Asiens Börsen zulegen."
+   },
+   {
+    "k": "deutschland",
+    "t": "Nach der Wahl Siegmunds zum Ministerpräsidenten von Sachsen-Anhalt gerät die Koalition von Union und SPD unter Druck. Merz kündigt Parteiausschluss bei einer Zusammenarbeit mit der AfD an."
+   },
+   {
     "k": "usa",
-    "t": "Die US-Notenbank Fed entscheidet heute über den Leitzins, eine Zinsanhebung gilt laut Meldungen als sehr wahrscheinlich (95 % der Marktteilnehmer laut Finanzen.net). Der Leitzins liegt aktuell bei 3,89 %, erwartet wird eine Anhebung auf 4,00 bis 4,25 %. US-Präsident Trump kritisiert die Fed-Gouverneure scharf und drängt auf Zinssenkungen."
+    "t": "US-Präsident Trump hat die Fed kurz vor der erwarteten Zinserhöhung scharf kritisiert und laut New York Times schriftlich für niedrigere Zinsen vor der Dezember-Sitzung geworben. Die Notenbank steht damit unter politischem Druck."
    },
    {
     "k": "finanzen",
-    "t": "Ökonomen erwarten laut Reuters-Umfrage einstimmig eine Zinserhöhung der EZB in der kommenden Woche. Der EZB-Zins liegt derzeit bei 2,50 %. Bundesbank-Präsident Nagel rechnet mit einem Inflationsgipfel im Euroraum im ersten Quartal 2027."
-   },
-   {
-    "k": "finanzen",
-    "t": "Im Markt hält sich Bitcoin bei 50.830 $ und legte nach einer Nachricht aus den USA zu, wonach 401(k)-Altersvorsorgepläne für Kryptoanlagen geöffnet werden. Der Deka DAX notiert bei 226,90 €, der iShares MSCI World bei 128,32 €. Gold kostet 3.810 $."
-   },
-   {
-    "k": "deutschland",
-    "t": "Die AfD hat die Landtagswahl in Sachsen-Anhalt gewonnen und stellt damit erstmals einen Ministerpräsidenten. Bundesinnenminister Dobrindt warnt die neue Landesregierung, dass der Bund bei Gesetzesverstößen bis hin zum Bundeszwang Maßnahmen bereithält."
-   },
-   {
-    "k": "deutschland",
-    "t": "Bei einem Schulbus-Unfall im niederbayerischen Obernzell wurden 19 Kinder verletzt, einige davon schwer. Laut Polizei kam der Bus von der Straße ab und kippte in einen Straßengraben."
+    "t": "Nvidia rechnet laut Bericht mit möglichen erheblichen Strafen wegen Lieferungen nach Taiwan und muss einen überfälligen Quartalsbericht bis 23.30 Uhr einreichen. Hintergrund ist eine Affäre von CEO Jensen Huang."
    }
   ]
  },
@@ -146,6 +146,70 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-siegmund-wirbt-fuer-grossansiedlungen-in-sachsen-anhalt/100137034.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-10T22:29:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "26a3ceca0972536f",
+   "k": "trading",
+   "titel": "TSMC’s November sales jump as AI chip demand stays strong",
+   "t": "Der Chipfertiger TSMC hat für November deutlich höhere Umsätze gemeldet. Das Unternehmen verweist auf anhaltend starke Nachfrage nach KI-Chips.",
+   "e": "Monatsumsätze gelten als früher Hinweis auf die Entwicklung bei Chipzulieferern im KI-Umfeld.",
+   "tk": "TSM",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-10T05:56:26+00:00",
+   "tag": null
+  },
+  {
+   "id": "4376cf4683c39f16",
+   "k": "deutschland",
+   "titel": "Bundestag beschließt Widerspruchslösung",
+   "t": "Der Bundestag hat eine Neuregelung der Organspende beschlossen. Künftig gilt: Wer nicht widerspricht, kommt als Spender infrage. Bis zur Umsetzung dauert es noch.",
+   "e": "Die Widerspruchslösung ändert das Grundprinzip der Organspende in Deutschland, die Umsetzung steht aber noch aus.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b1a34cb1a299695ab240615/organspende-bundestag-beschliesst-widerspruchsloesung.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-10T05:50:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "e337ddefdef27ae0",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Regen, Wind und Schnee: Wetter in NRW bleibt unbeständig - n-tv.de",
+   "t": "In NRW bleibt das Wetter mit Regen, Wind und Schnee unbeständig.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZGJYRUZFT2dZOVVZRmY5RFZ1aFB3WUQ5bDFEUFF4RGdhcWxkSHFTeElXUjFGblI4RzhqYmtwblJ4b1AxTFB1aTlLajA1TGVOank1UXdaQlk3NkpEcFRVMUhfZzdWUi1nMGhpYjVJbnJITVFBOHlRNDEtaWxxYWdwQzBUMzc3YkJqYjRGTFpLanRHSHh3cTA2NUNQM29DVkVKUFVaU3J4RlVZOHRLbmM4a1FVTkhqYUFQS1VjekkwVQ?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-10T05:48:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "52a01003e6f34b0d",
+   "k": "trading",
+   "titel": "Bitcoin unter Druck: Droht ein globaler Absturz? - FAZ",
+   "t": "Bitcoin steht laut FAZ unter Verkaufsdruck, und es wird die Frage nach einem globalen Absturz gestellt. Die Kurzmeldung nennt keinen konkreten Auslöser.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOG8yS3g1Q3h3ckVZVWlhNnRtNk14UDlWTlc5V2NnakdOVS1nZkNvdUJxZ2JnNjhBVVp0YjZOeFJka21WZnRJbzNUaHpENmtrYVVPX1lLTHBjOEtYYWxZLVB4TTQ1NnhFVnNseWtPcnFLeXF3WkR6VWZOT29WbGktcFlneHdQdGhhLW8zOURlcmNraExwckhDRlJQQTJhNWN3NUVmb1FwdHdpVHptUnpROWJhSzE5QW10TVRWYQ?oc=5",
+   "quelle": "FAZ",
+   "zeit": "2026-12-10T05:46:00+00:00",
    "tag": null
   },
   {
@@ -802,6 +866,22 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
    "quelle": "The Block",
    "zeit": "2026-12-10T03:17:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "6aa56ef1f8723dcc",
+   "k": "finanzen",
+   "titel": "Ergänzung zu Münzen und Scheinen – EU stellt Weichen für digitalen Euro",
+   "t": "Die EU hat das Regelwerk für einen digitalen Euro beschlossen. Er soll künftig als gesetzliches Zahlungsmittel im gesamten Währungsraum gelten.",
+   "e": "Mit dem Regelwerk ist ein rechtlicher Rahmen für den digitalen Euro geschaffen, der konkrete Starttermin ist aber noch offen.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/article6b1a159306dc7895683badeb/online-geldboerse-ergaenzung-zu-muenzen-und-scheinen-eu-stellt-weichen-fuer-digitalen-euro.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-10T03:16:59+00:00",
    "tag": null
   },
   {
@@ -6462,86 +6542,6 @@
    "quelle": "FAZ",
    "zeit": "2026-12-09T15:17:57+00:00",
    "tag": null
-  },
-  {
-   "id": "f3829e649eb33bb6",
-   "k": "deutschland",
-   "titel": "Teurer als die Steinkohle – Der milliardenschwere Preis der deutschen Solarpolitik",
-   "t": "Die Koalition will Dachsolaranlagen weiterhin über Jahre mit einer festen Einspeisevergütung fördern. Die Kosten gehen laut Welt zulasten der Steuerzahler.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b1815b27d0b967444a5d4df/solarstrom-vom-dach-wird-laenger-gefoerdert-der-milliardenschwere-preis-der-deutschen-solarpolitik.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-09T15:17:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "77f54816ec796bce",
-   "k": "deutschland",
-   "titel": "AfD-Minister soll Subventionen streichen – seine Firma bekam selbst 40.000 Euro",
-   "t": "René Meiß (AfD), designierter Energieminister Sachsen-Anhalts, soll laut AfD-Wahlprogramm Subventionen streichen. Seine eigene Firma erhielt früher selbst 40.000 Euro Förderung von Land und EU.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b1945c2d74bc3c36a9613c5/rene-meiss-afd-minister-soll-subventionen-streichen-seine-firma-bekam-selbst-40-000-euro.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-09T15:17:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "1d61938ec990dfe2",
-   "k": "deutschland",
-   "titel": "AfD-Sieg in Sachsen-Anhalt belastet CDU und Merz",
-   "t": "Die AfD hat die Landtagswahl in Sachsen-Anhalt gewonnen. Das Ergebnis belastet nach Berichten die CDU und Bundeskanzler Merz.",
-   "e": "Ein Wahlsieg der AfD in einem ostdeutschen Bundesland verschiebt die politischen Machtverhältnisse und erhöht den Druck auf die Bundesregierung.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1698356.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-09T15:16:16+00:00",
-   "tag": null
-  },
-  {
-   "id": "63a3f916a59b0cef",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Hochhausbrand in Ratingen - Verdacht auf Brandstiftung - n-tv.de",
-   "t": "In Ratingen hat ein Hochhaus gebrannt. Die Polizei geht laut Meldung von Brandstiftung aus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdzNWVWpBVTBHUnBVMDBCZ25VN1Y3aXBhY0ROTkk1bk9pTFZNNDVhSmNudmhYbDFpS0xQSk10UGNWeDZTa3VnTjR1d21uMF8xc0toWlFhMDlZc0xMOTRweFk5WnR5aDl6V2ZGVGRhZzlIM1YzNGJ6OXB1YmdfUmRLUktBU0I3WVV1YV9CcWpNay1fVFJqSXVSUlU2U0FBVHV5TXdhc2ZhMGdrcVhtbmwtXzBCU1NNNG9FTFQ0?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-09T15:15:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "6ef9f68b29336d60",
-   "k": "nrw",
-   "titel": "Jagdschein oder WBK zurückbekommen: Neuer NRW-Erlass gegen pauschale Sperrfristen im Waffenrecht - Anwalt.de",
-   "t": "In NRW gibt es einen neuen Erlass, der pauschale Sperrfristen im Waffenrecht ablehnt. Betroffene können Jagdschein oder Waffenbesitzkarte unter Umständen zurückbekommen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVS1VLXhtUzNXT0ttcFUwTzRNanlFcWt2SkJqOVA1dDV0enJJdHFoNmNSV21BME9iaGJ4YzR4UExubzMzR0VVUFJ2bmFYVGl6Y3JydTREcW1IRGRRN2xLa29BY0lGSV9JSVdBMnhhcnY5UUI0X1h6YjZpVXRweGxINEdtX2c1ZFVCUTZoNlFQWXJNQlA5bVBuTjlRUlIxa1RsRVEzdUNJczhaQTdHbGpjSEo5Z2VXbnlzU21BMk9MNHlVcnkyRURNWTJYQjgyNnpKb0c4ZHFkRGFDdw?oc=5",
-   "quelle": "Anwalt.de",
-   "zeit": "2026-12-09T15:14:11+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6686,8 +6686,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6697,7 +6698,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 28
+    "n": 27
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6727,7 +6728,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 37
+    "n": 35
    },
    {
     "name": "Google News Fed",
