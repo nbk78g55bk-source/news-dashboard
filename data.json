@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-10T13:02:02.094759+00:00",
+ "aktualisiert": "2026-12-10T13:16:17.852947+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "127,72 €",
-   "delta": -0.4714568187258239
+   "wert": "127,84 €",
+   "delta": -0.37794425075092786
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,27 €",
-   "delta": -0.4206777326528077
+   "wert": "44,28 €",
+   "delta": -0.3779349985947644
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.230 $",
-   "delta": -2.8186980190535396
+   "wert": "48.407 $",
+   "delta": -2.3153867864820414
   },
   {
    "name": "Ethereum",
-   "wert": "1.474 $",
-   "delta": 0.03782840448529491
+   "wert": "1.477 $",
+   "delta": 0.2850403199338639
   },
   {
    "name": "Gold",
-   "wert": "3.800 $",
-   "delta": -0.034195612905152384
+   "wert": "3.808 $",
+   "delta": 0.17623102440487148
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,8 +65,8 @@
   },
   {
    "name": "DAX",
-   "wert": "25.793",
-   "delta": -0.703206694651537
+   "wert": "25.781",
+   "delta": -0.7489040239837652
   },
   {
    "name": "VIX (Angstbarometer)",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.230 $",
-   "delta": -2.8186980190535396
+   "wert": "48.407 $",
+   "delta": -2.3153867864820414
   },
   {
    "name": "Ethereum",
-   "wert": "1.474 $",
-   "delta": 0.03782840448529491
+   "wert": "1.477 $",
+   "delta": 0.2850403199338639
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.933094338104172
+   "delta": -2.8654264087289985
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,46 $",
-   "delta": 0.5487109523811595
+   "wert": "82,58 $",
+   "delta": 0.695034567640529
   },
   {
    "name": "EUR/USD",
@@ -148,6 +153,102 @@
    "tag": null
   },
   {
+   "id": "abc1ec1c9ba4a804",
+   "k": "welt",
+   "titel": "EU-Gipfel: EU vertagt Entscheidung über Haushalt auf Januar",
+   "t": "Der EU-Gipfel hat die Entscheidung ueber den naechsten Haushalt auf Januar verschoben. Grund ist die Regierungsbildung in Spanien.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/eu-gipfel-eu-vertagt-entscheidung-ueber-haushalt-auf-januar/100276769.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T13:08:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "af02c954c2132d01",
+   "k": "trading",
+   "titel": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
+   "t": "BitGo bietet mit Managed Security einen KI-gestuetzten Service fuer Unternehmen an, der Code und Infrastruktur prueft.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+   "quelle": "The Block",
+   "zeit": "2026-12-10T13:01:19+00:00",
+   "tag": null
+  },
+  {
+   "id": "5e35309460aca9d8",
+   "k": "welt",
+   "titel": "„Propaganda innerhalb Russlands“ – Ronzheimer über Putins neue Drohungen",
+   "t": "Putin kuendigt mehr Soldaten an der NATO-Grenze an und warnt vor einem angeblichen Angriff. Kriegsreporter Ronzheimer sieht darin auch innenpolitische Propaganda.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/video6b1a988b1a5bf36a2c77efb8/wladimir-putin-droht-der-nato-mit-aufruestung-in-kaliningrad-und-atomwaffen-paul-ronzheimer-sieht-propaganda-zur-ablenkung-vom-ukraine-krieg.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-10T13:00:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "234a9b0c17c6fc3b",
+   "k": "trading",
+   "titel": "Avalanche gewinnt Chinas JD als Partner: Kann das den AVAX-Kurs beflügeln? - BTC-ECHO",
+   "t": "Avalanche hat den chinesischen Konzern JD als Partner gewonnen. Ein direkter Kurssprung wird in der Meldung nicht belegt.",
+   "e": "",
+   "tk": "AVAX",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVEljSEo1Mnhfb09zUENzb2dXcnNwLUZwZGFDc2hCMGN0VmsyeDBsVERJOVNobEc5ZVVWV2tJNVFPZl9qZDh3dmJrQnBxcXM1VzFLMW1qMkx0X2RwQWExWUdjaGY3bWxpb2JDaE1LN0JfZWppZGM3N0hERmdyZ09xc0JtbEFFMW1xY1VKVF9keWJkX3ZiRFR3aTgwQ3pYQUtrZ2hVSnZrUmVXVW5KMzJOZ1BBYmprenc?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-10T13:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "52a6fadf88630285",
+   "k": "nrw",
+   "titel": "Lions Club Iserlohn-Hemendis unterstützt Kinder- und Jugendtheater - Ikz-online",
+   "t": "Der Lions Club Iserlohn-Hemendis unterstuetzt das Kinder- und Jugendtheater.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcGhKYWxoNTlLTUhaS0Z4S1N2bHljaHlqUEFwNDNlZlNEZmhoOHU3NlI3aHhyR191dEpIcEdjNDVvWW12ZzFwRDFueWFGTWJvY2dxN29nc0x3RnF0RVVicFFQM3JtakhqcDhSdTVMNDFXMmlmQjZpOTN4ZTB4YWpSd1ZLUm9EXzBzclhCNnlXTHJ4UjdZWmlqaGZtdnNZNmpfWi1wbXhwdDJoZERjeVRKZnh4Y1FveHk5d0kyWHQ0X1JZa3JGT1VycTZpUQ?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-10T13:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "00973b842cc9a02b",
+   "k": "welt",
+   "titel": "Mission im Weltall: Merkur-Sonde BepiColombo erfolgreich getrennt",
+   "t": "Die Raumsonde BepiColombo hat sich erfolgreich in zwei Teilsonden getrennt. Beide sollen nun den Merkur umkreisen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wissen/weltraum/weltraumsonde-bepicolombo-getrennt-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-10T12:56:00+00:00",
+   "tag": null
+  },
+  {
    "id": "7c1a330e2618a021",
    "k": "welt",
    "titel": "Putin beantwortet Klagen vieler Russen – und weicht Frage nach Kriegsende aus",
@@ -177,6 +278,22 @@
    "link": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-audi-vor-ja-zu-us-werk-doch-der-jobstreit-spitzt-sich-zu/100275956.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-10T12:54:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "dbcdeb7de1cc822d",
+   "k": "deutschland",
+   "titel": "Manuela Schwesig: Sie weiß, wie man ein linkes Bündnis schmiedet",
+   "t": "Manuela Schwesig regiert Mecklenburg-Vorpommern mit einer rot-rot-gruenen Koalition. Sie strebt den SPD-Vorsitz an.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/manuela-schwesig-die-frau-die-weiss-wie-man-ein-linkes-buendnis-schmiedet-201762305.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-10T12:52:36+00:00",
    "tag": null
   },
   {
@@ -356,6 +473,22 @@
    "tag": null
   },
   {
+   "id": "b526fbe2b7e40d12",
+   "k": "trading",
+   "titel": "ChipMOS REPORTS 28.6% YoY INCREASE IN NOVEMBER 2026 REVENUE - Nasdaq",
+   "t": "ChipMOS meldet fuer November 2026 einen Umsatzanstieg von 28,6 Prozent im Jahresvergleich.",
+   "e": "",
+   "tk": "IMOS",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb0lvZ2NGd3R6dVVsd3ZJa0xXcWRFYUkxS2I2U3RnWUdHXzZTQ2RnT2czVktJeVh5S2otbVhtMjFKX0xoMklSYUhjT0tFSmthaUlaZlVCT3VmM0NWSlFaeDU1TUtlbWdPVlY0WXZNYlZOYWpyLW9lRThJSlFEZGZwaExDdnU2RHowYXVrcUp2bw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-10T12:38:00+00:00",
+   "tag": null
+  },
+  {
    "id": "55c9ed906309a49f",
    "k": "welt",
    "titel": "Scared of getting fired by AI? In Europe, it could soon be banned",
@@ -369,6 +502,22 @@
    "link": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
    "quelle": "CNBC",
    "zeit": "2026-12-10T12:35:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "e0b152929affb368",
+   "k": "trading",
+   "titel": "Nasdaq 100 futures slide as Nscale pauses its Anthropic data center - Quartz",
+   "t": "Nasdaq-100-Futures geben nach, nachdem Nscale ein Rechenzentrum fuer Anthropic pausiert hat.",
+   "e": "Die Pause eines KI-Rechenzentrums sorgt fuer Unsicherheit bei KI-Infrastrukturwerten.",
+   "tk": "NDX",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBic3R5R1BqVnBBSlhTdjE1bF85WDRWQU9TQndGczVkMjNYZEVvT19kWWxCUUxtWU9kRm5SYlNqNFpwTzVGbzNpQVNqdFpMTkZVV014Q092X3FaOGVxNUhabDdUdHRDWjBYaER3UFJhcFl0dWhWcWl3cmlZVV8?oc=5",
+   "quelle": "Quartz",
+   "zeit": "2026-12-10T12:33:36+00:00",
    "tag": null
   },
   {
@@ -564,6 +713,22 @@
    "tag": null
   },
   {
+   "id": "45b689d3eb267f6d",
+   "k": "trading",
+   "titel": "Costco Wholesale Aktie: Quartalszahlen kommen nach US-Börsenschluss - Goldesel",
+   "t": "Costco veroeffentlicht seine Quartalszahlen nach Boersenschluss in den USA.",
+   "e": "",
+   "tk": "COST",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWNGLW5JNUdybTM5VXJqbTU3R0U1d0U4RTNCaWFZdzA1VldkQ2VXbkQ5eUJEXzg5SHlBaHpQY3dDME4yVnBoRTcyRjh5bmZqdVhCMG95LWJCWW12U3VQNGw0bC1TUkE3dnlwSmFmZGREdlZ2dVJTdnJuNmt4VUFZTU5OSGp0eTV2WkVmQ21jU3pINEdwR3l4VFhEM3FWNXc?oc=5",
+   "quelle": "Goldesel",
+   "zeit": "2026-12-10T12:22:06+00:00",
+   "tag": null
+  },
+  {
    "id": "7174163e12ae33fb",
    "k": "deutschland",
    "titel": "Gerichtsurteil: Hessens Grundsteuerreform Bundesfinanzhof zufolge verfassungsgemäß",
@@ -577,6 +742,22 @@
    "link": "https://www.handelsblatt.com/finanzen/immobilien/gerichtsurteil-hessens-grundsteuerreform-bundesfinanzhof-zufolge-verfassungsgemaess/100276746.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-10T12:21:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "1f1e778a183b276b",
+   "k": "trading",
+   "titel": "Nayax Ltd. Announces Consideration of Notes Offering in Israel - Nasdaq",
+   "t": "Nayax prueft die Ausgabe von Anleihen (Notes) in Israel.",
+   "e": "",
+   "tk": "NYAX",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZDFOWEZ5dHJCYWQ0elFXczFwQ2FkY2RadVFrRWhQaGlVU2FsNTE4Rkk0UEZyVVh5S280TnVqUFB5dEpuWTN2a3hPOFFtT0VZN1V0WmNHU1pmUFFucHZSTURQQ0ZDYjY3YzBCN2UzN2ZlR01XbmlwMk5LZGZYaDJ4T2FRdlBtZm1VWUEwS2E5bE8?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-10T12:20:00+00:00",
    "tag": null
   },
   {
@@ -1201,6 +1382,22 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzJQeFdGb0ZhdlhfVlRvUEhjZVZhUFQ2S3VtR0pSMXJ3UmZpdWNyeHZVSS02S3F1QV9YckJ4QS1SdVNYaDlLdnVWNnNSTFltbERMWHBQR1JSYjUzNzZNMF93WGZNaUp6TVVpSUpmcnM0bXpZVEhCeGNSVnBvVnJ2N2hjUHVFaEZfZlJVOGRyLTFLZkpRNU52M0ZENk9FenpmT2xnZ253?oc=5",
    "quelle": "come-on.de",
    "zeit": "2026-12-10T11:28:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "43739c36f56cfded",
+   "k": "finanzen",
+   "titel": "The long road to the US Basel III capital reforms - Reuters",
+   "t": "Ein Bericht beschreibt den langen Weg der US-Regierung zur Umsetzung der Basel-III-Kapitalreformen bei Banken.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU082eWRxdXVLOGhvMm1XbEhBYWRIM3kxcEZSbVdBZjBFV1RMYnNOVklvMTdMQW5na2JTSTRLM0E3VWVTdzQxWUdmMVItRDZjQ3ZaLUtRSGZJVjhQdi1LWVZYd01tWTZLQ2c4Y0pJcHU3a3RCWmpMdUxYTW5BUUJPX2M0ZkM0MERZQWxHbmQ1QVlwdlZwaWdkTjN3?oc=5",
+   "quelle": "Reuters",
+   "zeit": "2026-12-10T11:27:00+00:00",
    "tag": null
   },
   {
@@ -2196,6 +2393,22 @@
    "tag": null
   },
   {
+   "id": "719e6fd01c54eaf8",
+   "k": "welt",
+   "titel": "„Sie wollen nicht, dass wir gewinnen“ – Selenskyjs scharfe Kritik an den USA - WELT",
+   "t": "Selenskyj kritisiert die USA scharf und wirft ihnen vor, einen ukrainischen Sieg nicht zu wollen.",
+   "e": "Die Kritik zeigt die wachsenden Spannungen zwischen Kiew und Washington in der Unterstuetzungsfrage.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbG5ia1d1M0IwUmVHWHJZSXlXUHVtX0RjU0R6OEhQS3g4QjBpZkFyVjRSRmVKYTJ1WWlobGM2TjlmM3B3MUJPZF9kUVI0Z01TYXo0alJORzJUYnNPYWwwSXl0c3EzN3J3TEVOQ0lEZGNNOXhvSVA2X0d1MWs3cmg3ek9NUHhfMzBzMkctY01HLWplbkM1MTViZDA5UkhTVGVfZHY4X1hQREhJUWhPNlc1eEdwLWxEVWtOZXFuNzRXaUoxOHNWQV9OemxXeDdPeW80UEU1WmpIbw?oc=5",
+   "quelle": "WELT",
+   "zeit": "2026-12-10T10:28:07+00:00",
+   "tag": null
+  },
+  {
    "id": "45921e02d6375e43",
    "k": "finanzen",
    "titel": "The Federal Reserve finds itself in a tricky position over rate decisions - Reuters",
@@ -2769,6 +2982,22 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/immobilien-bauen-soll-schneller-gehen-bundestag-billigt-wohnungsbaupaket/100276666.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-10T09:44:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "66e25c5fcbeaec63",
+   "k": "nrw",
+   "titel": "Kürzungen im ÖPNV: Städte bemängeln fehlende Beteiligung - Ikz-online",
+   "t": "Staedte kritisieren, dass sie bei geplanten Kuerzungen im oeffentlichen Nahverkehr nicht beteiligt wurden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNkVDZjh6ZUVzN3RyQjdNeW1CczU2QjRmQ3hqMTc3OW5JdmVjN0g5UmVfQVJYSFU3czgzUVA0aFhBT0hqMnhIa3hrbVcyNTlIMjF3TjlabmlVd1FuUS1XU3lEbEJseUFXOTBmaExfbWxKM19OMFNyaEZoM3J0QzNSWTJhc1B3dW04VEV1VmhVR2laNm9pMS1ISmowMlN1cjVfNDNLNUhIRENLbGpveWFVX2lmY3dtU19BbU5aYW4tWmxwRFZnRHZkbG9LTUFZWFo2SUI1UFhWYzRqbTJ0eGNN?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-10T09:43:13+00:00",
    "tag": null
   },
   {
@@ -6316,230 +6545,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-09T23:29:00+00:00",
    "tag": null
-  },
-  {
-   "id": "99086eab967c9a05",
-   "k": "welt",
-   "titel": "The Houthis Are Destabilizing the Middle East. Who Are They?",
-   "t": "Die Huthi-Miliz greift zunehmend offensiv Saudi-Arabien an. Die Angriffe erschweren laut Bericht den Konflikt der USA mit dem Iran.",
-   "e": "Die Lage im Nahen Osten kann Ölpreise und Risikostimmung an den Märkten beeinflussen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/middle-east/the-houthis-are-destabilizing-the-middle-east-who-are-they-a54b57eb?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-09T23:24:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "9be0d95d9e2d6a51",
-   "k": "trading",
-   "titel": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
-   "t": "Coinbase-Finanzchefin Alesia Haas sagt, der Bitcoin-Ausverkauf sei stärker von Schlagzeilen als von echten Problemen getrieben. Laut Haas ist der Großteil der von Coinbase verwahrten Bitcoins bereits 'postquantum resilient'.",
-   "e": "",
-   "tk": "BTC,COIN",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-09T23:24:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ffb1bf64e8916897",
-   "k": "finanzen",
-   "titel": "Stocks Recover as Chipmakers Rally and Bond Yields Fall - Nasdaq",
-   "t": "Die US-Aktienmärkte erholen sich, getragen von steigenden Chipwerten, während die Anleihenrenditen fallen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX3NsdEZNSWpIUXlFOWM2M2EwTS11WDJlTzhQclBOZW5hVlNwTzlRamhhZ3laSGpVanI0YXh0OWVPQjM5NGNBQTJUc1ZjeUEzd3R1SXBkMFdPNDJ0TExuXzZ6eUY4d3ZnU1dMa2VQcHVSTTN3VGQ2Ry1RalJueG5yMzFSc0phRl9CRnNFOQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-09T23:24:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3c06149677b1f191",
-   "k": "finanzen",
-   "titel": "Gold erholt sich trotz Zinserhöhung der Fed über 3.800 USD, US-VPI-Inflationsdaten im Fokus - TradingView",
-   "t": "Gold steigt trotz der jüngsten Zinserhöhung der Fed wieder über 3.800 USD, der Blick richtet sich auf die US-Inflationsdaten (VPI).",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yTkpkT3FRVjM2RG1rakJKcWQwM1hMUGtVSkdNTnpIZ0RDSWZXYjhiakpUVXJZUlVOT040dElXMUJWd1RUcTAyUERQR2NndGp5Uko5akJkTlM2X0pibTJJUEg4UVFxYzNI?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-09T23:23:27+00:00",
-   "tag": null
-  },
-  {
-   "id": "649c1e8f379ee132",
-   "k": "trading",
-   "titel": "Broadridge pilots stock tokenization for employee shareholders",
-   "t": "Broadridge testet die Tokenisierung von Aktien für Mitarbeiteraktionäre. Die Pilotphase soll auf alle registrierten Aktionäre ausgeweitet werden, ohne Eigentums- oder Stimmrechte zu verlieren.",
-   "e": "",
-   "tk": "BR",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-09T23:10:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "8db8ba57420406cc",
-   "k": "trading",
-   "titel": "Sabra Health Care REIT, Inc. Enters Into Seventh Amended and Restated Credit Agreement with $1.0 billion Revolving Credit Facility - Nasdaq",
-   "t": "Sabra Health Care REIT hat eine siebte geänderte Kreditvereinbarung mit einer revolvierenden Kreditlinie über 1,0 Milliarden Dollar abgeschlossen.",
-   "e": "",
-   "tk": "SBRA",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcWJqSWFxTVpfZ2ZQT3NBdGxIaXJPSFd0S3ZXamNyRW5EU25Hb2o0MmV5ZFdSVjBxX0I0S213clJZd2hQUDBPTXl2V0NyZk1BRzU1OWYtN0ZIQWhuSUxFcV84OWMzN3N4R1dIbUVnQnZtT1B0c01MQTdCejRmNlBfV2p2VW4xZk9FRDRhRVNlLTl5N0hUMFJxZWRVa3JDZk94Y2FPd2pLSlF5X3BrYnFSM1BHZW45QnRLblhTRzhWTQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-09T23:09:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d4dcaefeeb1a76ca",
-   "k": "trading",
-   "titel": "Streamex Corp. Furnishes Investor Presentation - Nasdaq",
-   "t": "Streamex Corp. hat eine Investorenpräsentation veröffentlicht. Inhaltliche Details gehen aus der Meldung nicht hervor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZkltaHFwUU8wWGNTa2pxM29vejdRTFpBZFlTUHV0UDJtSGg2ZzRzWFpnSXVmU3JYaDAyUDFLMUpjZVNYbTVKTlBSVFU5c2dKREF0bnE4WVB4RmtUVnpQdDRucjk0eHVGZS0tRWNLal9PTnVfT2tQOEtTcG9qZUZDaEJ3QQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-09T23:09:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3f37856fc5943f2f",
-   "k": "finanzen",
-   "titel": "US-Notenbank: Der trügerische Vergleich mit dem Weihnachtscrash von 2018",
-   "t": "Eine Analyse zieht den Vergleich zum Weihnachtscrash von 2018 und argumentiert, die Ausgangslage sei heute eine andere. Die Fed dürfte deshalb trotz Marktangst weiter straffen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/us-notenbank-der-truegerische-vergleich-mit-dem-weihnachtscrash-von-2018/100276082.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T23:07:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "fec90ead969daf62",
-   "k": "trading",
-   "titel": "Jack in the Box (NASDAQ:JACK) Q4 Earnings Miss but Stock Rallies After-Hours on Sales and Margin Gains - ChartMill",
-   "t": "Jack in the Box hat im vierten Quartal die Erwartungen bei den Zahlen verfehlt, die Aktie steigt nachbörslich dennoch. Als Stützen werden Umsatz und Marge genannt.",
-   "e": "",
-   "tk": "JACK",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYUNHcG9DMjgwUjhPWHRQYzZNbDJHdmNJaHMzcklMaXNBNmtXa2ZMQ29KSzlrVmF2b3BFVTNidnNkRW9hcm9rZXFfbXI0dk83V2tCSDRhN0E1WVMtTC10Vm9IMkZBNERfdlFYLWpHTUFna0lrdjZTSzVmZnFKLXJaNXlOOUVFZXdmWldUVDNtU3k1RlQxT0tfMElXdVlFdXNMTm94SEFzSUpkbU9GQWZ2S0VZQXFiYmVseDMtT21OUWFRQy1hS3JKTmNtQ2QzMjdVM21oNUZmaFdnNURFMmw2U2hyWXpGUQ?oc=5",
-   "quelle": "ChartMill",
-   "zeit": "2026-12-09T23:03:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "213d6bf9e5cd3c39",
-   "k": "nrw",
-   "titel": "Seilerseebad: Solebad und Sauna an drei Wochentagen nur für Erwachsene - LokalKlick",
-   "t": "Das Seilerseebad in Iserlohn bietet Solebad und Sauna an drei Wochentagen nur für Erwachsene an.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcUREVWZaSkU4RGpodlBDM3VINGxaT1JyYUFPMklicmJxcmU0Q1l1STVJZEJjd3RWc2NNdUlFNy1LQlo3UllYTDM0cG5xWWJvV09vM1ZsUEpuQ1h5SWZNLVU4aHM1OVpQOTNwb0hUaXNPLTZNV3o1OGI1R3VWTTJGNXFnMjA3d3FlVmRQZjRiMk9JT1lneWR6ZnBCSkx2STA?oc=5",
-   "quelle": "LokalKlick",
-   "zeit": "2026-12-09T23:03:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "b351f664e191c127",
-   "k": "usa",
-   "titel": "Five Takeaways From Marco Rubio’s Marathon End-of-Year Briefing",
-   "t": "Außenminister Marco Rubio hat bei einer langen Jahresabschluss-Pressekonferenz über Iran, Venezuela und den Krieg in der Ukraine gesprochen. Zu eigenen Ambitionen für 2028 äußerte er sich nicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/politics/national-security/five-takeaways-from-marco-rubios-marathon-end-of-year-briefing-1f98a766?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-09T23:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "8d92d60d30e8a8b7",
-   "k": "usa",
-   "titel": "Erstmals seit 13 Jahren – FBI-Direktor offenbar nach Moskau gereist",
-   "t": "FBI-Chef Kash Patel ist laut US-Medien am Sonntag zu einem Treffen nach Russland gereist. Die Bundespolizei bestätigt nur „eine Reihe von Treffen mit Amtskollegen“ und nennt keine Details.",
-   "e": "Ein Besuch dieser Art ist ungewöhnlich, weil die US-Bundespolizei seit 13 Jahren keinen vergleichbaren Schritt nach Moskau gemacht hat; Zweck und Inhalt sind bisher offen.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/article6b19db641a299695ab2403ce/usa-und-russland-erstmals-seit-13-jahren-fbi-direktor-offenbar-nach-moskau-gereist.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-09T22:59:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "2a408b34dd4b0ae1",
-   "k": "finanzen",
-   "titel": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "t": "Fed-Chef Kevin Warsh verteidigt die jüngste Zinserhöhung trotz Schwankungen am Aktienmarkt und Forderungen von Präsident Trump nach niedrigeren Zinsen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-09T22:59:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "5143c4138ab5b1de",
-   "k": "trading",
-   "titel": "Earnings call transcript: Amtech Systems misses Q4 2026 EPS forecast, shares fall 4% - Investing.com",
-   "t": "Amtech Systems hat das EPS-Ziel für das vierte Quartal 2026 verfehlt. Die Aktie fiel daraufhin um 4 Prozent.",
-   "e": "",
-   "tk": "ASYS",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR3dPSlZOVnlqbXFtTmdwd2c5Nm5aenpkZ3k0WGRXRHlFZWxJY0EwdW1pNnZPdi1wLXM4U1BfekpnUy1lYUtJN1M2NEdDWGxERlJkNS1FekxRckF6d3dfcTd1WkRQUzJqb3BDZFpGT1FkSEJYVUxyTV9jMjY2RV9lRWQtRjBXZEJNTVdSaFhoaFdmWjB3NnFjaXJGQUkzVjU4ZFQxYVZYcklQaDFVSEQ3M0E4RGQyRldaQndLTU53T1l4RFF0RWVsS3lCQkl2VGotNmFN?oc=5",
-   "quelle": "Investing.com",
-   "zeit": "2026-12-09T22:55:07+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6547,7 +6552,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 37
+    "n": 38
    },
    {
     "name": "Tagesschau Inland",
@@ -6577,7 +6582,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 39
+    "n": 40
    },
    {
     "name": "FAZ Finanzen",
@@ -6602,7 +6607,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 24
+    "n": 23
    },
    {
     "name": "CNBC Finance",
@@ -6695,13 +6700,12 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6711,23 +6715,24 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 32
+    "n": 33
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 36
    },
    {
     "name": "Google News Fed",
@@ -6735,9 +6740,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
