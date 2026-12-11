@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-11T09:46:41.741161+00:00",
+ "aktualisiert": "2026-12-11T10:02:21.822238+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "124,23 €",
-   "delta": -2.13872125830169
+   "wert": "124,32 €",
+   "delta": -2.067824413040864
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,01 €",
-   "delta": -2.0228685450142225
+   "wert": "43,07 €",
+   "delta": -1.8861880547259346
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.585 $",
-   "delta": -2.7141970018555273
+   "wert": "46.831 $",
+   "delta": -1.9944083212447172
   },
   {
    "name": "Ethereum",
-   "wert": "1.445 $",
-   "delta": -1.1177836248604767
+   "wert": "1.453 $",
+   "delta": -0.5028687440715808
   },
   {
    "name": "Gold",
-   "wert": "3.744 $",
-   "delta": -0.03737649660618958
+   "wert": "3.753 $",
+   "delta": 0.18954431841859964
   },
   {
    "name": "EZB Zins",
@@ -65,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "24.901",
-   "delta": -2.7501245252973594
+   "wert": "24.909",
+   "delta": -2.719818004656982
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "27,28",
-   "delta": 4.003051757865772
+   "wert": "26,96",
+   "delta": 2.7830746111459304
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.585 $",
-   "delta": -2.7141970018555273
+   "wert": "46.831 $",
+   "delta": -1.9944083212447172
   },
   {
    "name": "Ethereum",
-   "wert": "1.445 $",
-   "delta": -1.1177836248604767
+   "wert": "1.453 $",
+   "delta": -0.5028687440715808
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -4.532954004838867
+   "delta": -3.908238039233557
   },
   {
    "name": "Rohöl WTI",
-   "wert": "77,82 $",
-   "delta": -4.99328956079802
+   "wert": "78,04 $",
+   "delta": -4.724702098749367
   },
   {
    "name": "EUR/USD",
@@ -133,6 +133,182 @@
  },
  "items": [
   {
+   "id": "3aa2a1e807f6ee1f",
+   "k": "trading",
+   "titel": "Volkswagen: Erst Phaeton, jetzt Lambda 51°: VW entwickelt Chips in „Gläserner Manufaktur“",
+   "t": "Volkswagen entwickelt Autochips in der Gläsernen Manufaktur, mehrere Hundert Entwickler sollen beteiligt sein. VW arbeitet mit Partnern zusammen und verhandelt laut Bericht bereits über Subventionen.",
+   "e": "",
+   "tk": "VOW3",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/technik/it-internet/volkswagen-vw-entwickelt-chips-in-der-glaesernen-manufaktur-in-dresden/100276722.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T10:00:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "b3a5b0633815932a",
+   "k": "welt",
+   "titel": "Deep Read: Beging Anthropic „einen der größten und dreistesten Diebstähle der Geschichte“?",
+   "t": "US-Buchautoren erhalten Geld von Anthropic, weil das KI-Modell Claude mit Raubkopien trainiert worden sein soll. Ähnliche Klagen der Musikindustrie könnten das Geschäftsmodell der Branche berühren.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-wie-musikverlage-zum-milliardenrisiko-fuer-anthropic-werden/100273930.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T09:59:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "0c2786dbb0938011",
+   "k": "deutschland",
+   "titel": "Torso in Müllbeutel gefunden – Polizei klärt Identität der Leiche, Verdächtiger festgenommen",
+   "t": "In Schleswig-Holstein hatte ein Jäger im Sommer eine zerstückelte Leiche gefunden. Die Ermittler haben die Identität geklärt, einen Zusammenhang mit einem Vermisstenfall aus NRW hergestellt und einen Verdächtigen festgenommen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/article6b1bb7fdcb5b5040a94f57d2/schleswig-holstein-torso-in-muellbeutel-gefunden-polizei-klaert-identitaet-der-leiche-verdaechtiger-festgenommen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-11T09:58:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "e77f495c73d4b4b5",
+   "k": "nrw",
+   "titel": "KI-basierte Robotik: NRW fördert Forschungsverbund mit 100 Millionen Euro - DVZ - Deutsche Verkehrs-Zeitung",
+   "t": "Das Land Nordrhein-Westfalen fördert einen Forschungsverbund zur KI-basierten Robotik mit 100 Millionen Euro.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdUZHNnI2ekhrbWNDaE02YkZSQ0JOeDlxM3dIcmd1Rk5Hc2FJUnVuUTI5WjQ4LW1WVHctc3A1MS1zWmFxQ1VKMlotS2xNRE1HVzBFTF8zX2FCQlcxSmlTYlFFSnp5eGJfWGdsVXk3UnNlcS16Yl9nRExSVVYwWkdzaUYtSktRZnZJWm5zMG1FZmdUNTJxRWtEVEptMWJuZVQtYWpsUWhFYm4tQjJYZTRXYzVVRXRFaVRhU1JPUnFR?oc=5",
+   "quelle": "DVZ - Deutsche Verkehrs-Zeitung",
+   "zeit": "2026-12-11T09:56:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "3a9d7b2880d6c5d8",
+   "k": "trading",
+   "titel": "Allianz-Aktie unter Druck: Diese Abhängigkeit könnte zum Problem werden - Finanzen.net",
+   "t": "Die Allianz-Aktie steht unter Druck. Der Artikel nennt eine Abhängigkeit, die zum Problem werden könnte.",
+   "e": "",
+   "tk": "ALV",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNmNrb2VPRU5mdE1VckRoRkg3WFVZNk1HV2Q3ZHFGeFdjWG4tTExSQklMWERFMjA4NnR6MTR4dUxoVjBGbHVLb0dwMWxaTmk3TDZaM0FNRTFZQUMyZE5pWWxXUG9RTzNEWlNsNjBoc3U3TEhOYXZta1JjWmlBMnhXNmNWZ3ZmWENkNXR2VkwyQ244X3hDY0RXTWVxWU5wbUl4dHdUdVlKZFNid3VqbGJEcE11c1NpMGFEeWxuLVJDbG1YM0ZaQ211akEyeGg1WE9faTRyRXljS2t0Z2VnVm1MYldiZkdpYm5QeHhMVkdB?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-11T09:55:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "11dd6a70bde56615",
+   "k": "trading",
+   "titel": "Bitcoin: Binance räumt eine Cold Wallet mit 248.600 Bitcoin leer, insgesamt 340.526 BTC wandern in neue Adressen – schützt ein Adresswechsel vor dem Quantencomputer? - AktienCheck.de",
+   "t": "Binance hat eine Cold Wallet mit 248.600 Bitcoin geleert, insgesamt wandern 340.526 BTC in neue Adressen. Als Hintergrund wird die Frage genannt, ob ein Adresswechsel vor einem Quantencomputer schützt.",
+   "e": "Große Wallet-Umschichtungen dieser Größenordnung sind Thema für Anleger, weil sie Sicherheitsfragen und Verwahrungsrisiken berühren, ohne dass daraus allein ein Kursausschlag folgt.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeUNIMFpaSFB4Ul9GeW5WeUhsQXhuRHBKcm1qWjd6eDJGa21jVlo1Z2JDOFI3V19tNjRDTnBGRzhkWjJnc2RzSUNPdXhtV3ZYbzB3MGJxZWFDNlEybjdlM0dHV1hsRmhocU9UcldhYm1WZ2FYdkllYVRneGJhd0ViY185NkpkNmJVSURQcjVXb1BsY2hrdGtHdzFvT1Z3SXhzTk9kbWFZNUdiaV84U1dhSQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-11T09:54:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "9feda0b81d9b157f",
+   "k": "trading",
+   "titel": "Metaplanet Aktie: Bis zu 15 Prozent der Bitcoin dürfen verkauft werden, das 100.000-Bitcoin-Ziel ist gestrichen – was bleibt vom Bitcoin-Versprechen? - AktienCheck.de",
+   "t": "Metaplanet darf laut Bericht bis zu 15 Prozent seiner Bitcoin verkaufen, das Ziel von 100.000 Bitcoin ist gestrichen. Die Mitteilung betrifft die Bitcoin-Strategie des japanischen Unternehmens.",
+   "e": "",
+   "tk": "3350, BTC",
+   "p": false,
+   "s": 7,
+   "x": "Der Auslöser ist klar: Das Unternehmen hat sein 100.000-Bitcoin-Ziel gestrichen und Verkäufe von bis zu 15 Prozent der Bestände erlaubt. Ob und wie stark der Kurs darauf reagiert, geht aus der Meldung nicht hervor. Kurzfristig dürfte die Nachricht als Abkehr vom reinen Akkumulationsversprechen belastend wirken, eine Gegenbewegung wäre möglich, falls der Markt sie als Risikomanagement einstuft. Der Bitcoin-Markt ist insgesamt schwach, die Lage bleibt unsicher und stark schwankungsanfällig; bei Hebel können schnelle Ausschläge in beide Richtungen auftreten.",
+   "r": "baerisch",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGdQNW50ek9WeG1PTF9xWkFSMVRpZDBoaS1zVUlhR0h0Ukx0QmFnU2xSUVN3dkphVVpIQ203c2JYd1MxUUhGYjYxTjh3SjhxOUFrdjFkb1lfd1lMVS0tSjA3c05GemRGZHBObml5ZXF3VUE1ZDhXU1BLb1JVTmE4YzNQZUVIVzB1WndVV0ZZV25sSnpQaXdQanVncHNwTG9ELW4wTWpacWE?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-11T09:54:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "1a39b3af0eb5d66a",
+   "k": "trading",
+   "titel": "Robinhood Aktie: Krypto macht nur noch 8,5 Prozent vom Umsatz, bei Coinbase hängen rund 51 Prozent an Handelsgebühren – wer leidet stärker, wenn der Bitcoin weiter fällt? - AktienCheck.de",
+   "t": "Bei Robinhood macht Krypto nur noch 8,5 Prozent des Umsatzes aus, bei Coinbase hängen rund 51 Prozent an Handelsgebühren. Der Artikel fragt, welches Unternehmen bei weiter fallendem Bitcoin stärker leidet.",
+   "e": "",
+   "tk": "HOOD, COIN",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFE3MHBPQ0p6SFBFSi1KZjZMNEwxODJEYUFpTnozOTJTbk5ERjV1elhRemRxYm1fX3RBeVR0MjlnMG90SHNQT2hHcXh1Nnh3OU9qN0ZMcktndFhuU21rVXIzOTJfNmJEdVBEdnJqanFpbGRDcVF4WHBnLTc0djhycEpLRDJKMmZlOHgxSnEwTEpMM0hMallweUJ2TmxsSXdmRjVDbXhyUkVYZVloUUpBcA?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-11T09:54:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "c3e51cd8a31b4c3f",
+   "k": "finanzen",
+   "titel": "China 25 Jahre nach WTO-Beitritt weiter schwieriger Handelspartner",
+   "t": "China ist 25 Jahre nach dem WTO-Beitritt laut Bericht weiter ein schwieriger Handelspartner. Ausländische Unternehmen werden nach wie vor benachteiligt, und Peking setzt im internationalen Handel auf harte Mittel.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/china-25-jahre-welthandelsorganisation-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-11T09:49:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "a6bf4599da94b044",
+   "k": "finanzen",
+   "titel": "Digitaler Euro: Notwendige Infrastruktur",
+   "t": "Der digitale Euro überwindet laut Kommentar eine wichtige Hürde. Der Aufbau der Infrastruktur wird grundsätzlich für sinnvoll gehalten, einzelne Punkte sollten aber genau geprüft werden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/finanzen/finanzmarkt/digitaler-euro-sinnvolle-infrastruktur-mit-wichtigen-vorbehalten-201763544.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-11T09:43:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "e8cfcd631cd8094e",
+   "k": "finanzen",
+   "titel": "Staatsfinanzen: Wie die Europäische Zentralbank Frankreich retten würde - Finanz und Wirtschaft",
+   "t": "Ein Beitrag beschreibt, wie die Europäische Zentralbank Frankreich im Fall einer Staatsfinanzkrise stützen könnte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWNyNUh6SnRxRWhFNUxoNjFMMXVCS0ExakpucW9hdWYzWUs4Z1ROTkRBRTY0TjVYUTZVZ3JCYlFMUFZwam5RSGYyTndnNlFmaVZpMnktbDF3S01Ic1dVWGxuT19kaFVNM1E4NmMxUFpvVjBLaDNsSU9nc0c0aU8yaGxBeXB6N3duT25DeGEwbVVkZS1naEt3?oc=5",
+   "quelle": "Finanz und Wirtschaft",
+   "zeit": "2026-12-11T09:42:48+00:00",
+   "tag": null
+  },
+  {
    "id": "404bfa8ea6d12391",
    "k": "deutschland",
    "titel": "Zu volksfremd: AfD verbietet Krippenspiele in Sachsen-Anhalt",
@@ -146,6 +322,22 @@
    "link": "https://www.welt.de/satire/article6b1bc27cdada07c247d815d9/siegmund-konsequent-afd-verbietet-krippenspiele-in-sachsen-anhalt.html",
    "quelle": "Welt",
    "zeit": "2026-12-11T09:41:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "5b2a47e16f205526",
+   "k": "deutschland",
+   "titel": "Ifo-Studie: Industrie schrumpft in gut jeder vierten Region dauerhaft",
+   "t": "Laut einer Ifo-Studie schrumpft die Industrie in gut jeder vierten Region in Deutschland dauerhaft. Im Süden und Norden wächst sie noch, im Ruhrgebiet, in Rheinland-Pfalz und im Saarland sieht es schlecht aus.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/konjunktur/ifo-studie-industrie-schrumpft-in-gut-jeder-vierten-region-dauerhaft/100277034.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T09:40:58+00:00",
    "tag": null
   },
   {
@@ -194,6 +386,22 @@
    "link": "https://www.tagesschau.de/video/video-1699416.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-11T09:29:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "e48384edeb8f542d",
+   "k": "deutschland",
+   "titel": "Ostbeauftragte: „Die CDU sollte sich nicht ihrer Verantwortung entziehen“",
+   "t": "Die Ostbeauftragte der Bundesregierung, Elisabeth Kaiser, warnt nach der Wahl Siegmunds vor Schuldzuweisungen. Alle Demokraten müssten prüfen, was sie falsch gemacht hätten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/die-cdu-sollte-sich-nicht-ihrer-verantwortung-entziehen-kaiser-zum-afd-sieg-accg-201759789.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-11T09:29:43+00:00",
    "tag": null
   },
   {
@@ -501,6 +709,22 @@
    "tag": null
   },
   {
+   "id": "f5b0c41af3e2bf9a",
+   "k": "trading",
+   "titel": "AKTIE IM FOKUS 2: Nvidia im Tech-Kursrutsch vor neuem Tief seit Mai 2025 - Finanzen.net",
+   "t": "Nvidia-Aktie fällt im Tech-Kursrutsch auf ein neues Tief seit Mai 2025.",
+   "e": "Der Rückgang reiht sich in eine allgemeine Schwäche bei Technologiewerten ein, die auch durch den restriktiven Fed-Ausblick belastet wird.",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWE1ZUDdLSG5WTkkzLXZ0b1NxLXZyRjNiM1A2aTVsQXpJcmo4V29iQ21LckpIRmhjR0Z1aWYzR1QwQmpqNUNOWHRrMkh5Rm54Vm9UT1dhWGZpWVAxdkRkUWVMRDZmVEJzLUxYX3FrQ2M2RTBWaTAwNllYUGx4M1YtZXB2eTNhWGRhTlpGZTlUWU1VZVBOQTR0MkhzdHJJNlM0Ylh1cVQxYTNMT195RjlHZjc0S0QwZGJXNGszY2JIaw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-11T08:27:20+00:00",
+   "tag": null
+  },
+  {
    "id": "babae81500edc065",
    "k": "trading",
    "titel": "Steyr Motors Aktie News: Steyr Motors präsentiert sich am Vormittag fester - Finanzen.net",
@@ -609,6 +833,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdzhuVUFQVzhOR01faks1VUVCRi1OQUt5SzRmdGYxYVAwOUJNX3ZMTnc2THZrZDF0djZnUTBZdFFpN2MxVEZ6WnRfNGxTT1loTGd3TDZjeTJjWUNDVmJkaHBsblJJSTJHTnJYaHBjcmZJend1NHNEamNTOHpiQVVUUjJXbkc0NVRYWFhvVzZwM253cXNhQlY3THZsVjM?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-11T08:26:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "1e40c033876e1701",
+   "k": "trading",
+   "titel": "Fresenius Medical Care (FMC) St Aktie News: Fresenius Medical Care (FMC) St am Freitagvormittag mit Kurseinbußen - Finanzen.net",
+   "t": "Die Aktie von Fresenius Medical Care verliert am Freitagvormittag an Wert.",
+   "e": "",
+   "tk": "FME",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2Z5N18ySllhdWxPSnJvWGtmYWhrTDZONGZLNTlHYWRrb2l6TFNKbUs0WFV0d1lyeDlsRk56X1VSdkQyVnBmcXdMbUx3b2RrNTVjcXZHd1hVRDNSVlJIb254TDM3VTlTVXQtTXVfTVU0djZWS2h3VzI0c08zY3htZzZZT2s2VjJaYU92TkQyRjdyVXZDQllrRTdPMk4tOUptMTlQdnl3?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-11T08:26:30+00:00",
    "tag": null
@@ -6309,246 +6549,6 @@
    "quelle": "WSJ USA",
    "zeit": "2026-12-10T17:29:00+00:00",
    "tag": null
-  },
-  {
-   "id": "33b3b923f034c1eb",
-   "k": "usa",
-   "titel": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
-   "t": "Die demokratische Abgeordnete Maxine Waters übernimmt wieder den Vorsitz im Finanzausschuss des Repräsentantenhauses. Sie hat sich zuvor für strengere Krypto-Regeln eingesetzt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256",
-   "quelle": "The Block",
-   "zeit": "2026-12-10T17:28:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "55cac69196c8b25c",
-   "k": "trading",
-   "titel": "Bitcoin Kurs testet 50.000 $ nach Google Quanten-Paper - FinanceFeeds",
-   "t": "Der Bitcoin-Kurs hat die Marke von 50.000 Dollar angetestet, nachdem ein Google-Paper zu Quantencomputern erschienen ist.",
-   "e": "Das Paper rückt das Risiko von Quantencomputern für Krypto-Verschlüsselung in den Fokus, was seit Wochen als Belastungsthema gilt.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObk5OVlVDSzZ6d0RDN01SZHhIbGNXY3lXX21jLTBFZ1oxNHQ5YWkyc2gyS1YteG1Cc2VwY013bmpRR0FmdDBRd2p0Z180RjI2RHdJOTJiMHVtOFRpT2hhd2ZobGxESmUwWEJlWjBidmZvN3Jtc2FLZFREcFVqbDBjMVhMMm0tMzA?oc=5",
-   "quelle": "FinanceFeeds",
-   "zeit": "2026-12-10T17:25:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "7dec8522ce4c5e48",
-   "k": "welt",
-   "titel": "Medienfreiheit: Jetzt nimmt die Türkei auch Youtube-Kanäle ins Visier",
-   "t": "Die türkische Justiz hat die Sperrung des YouTube-Senders Onlar TV angeordnet. Damit geht sie gegen ein verbreitetes Geschäftsmodell unabhängiger Journalisten vor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ausland/ein-tuerkisches-gericht-sperrt-den-youtube-kanal-onlar-tv-201762750.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-10T17:25:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "702b12e1541f0b14",
-   "k": "trading",
-   "titel": "Hyperliquid Kurs: 28 Prozent besser als Bitcoin in 30 Tagen, HYPE bei 64 Dollar – warum hält der Token im Ausverkauf? - AktienCheck.de",
-   "t": "Der Token HYPE notiert laut Meldung bei 64 Dollar und lag in den vergangenen 30 Tagen 28 Prozent über Bitcoin, während er im Ausverkauf steht.",
-   "e": "",
-   "tk": "HYPE",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUzQ4M1BiMUhEdnZJa2hjTFRyNnFOck1DbzhnZ2xudmozWi1neUhHVi1VYThYejhBck1HdU5DenI0NE5XWG53bzFHUXlKUlVuWkh3UWFTM01iTWRDSDAwTTdWQTB1QzZNZ29WSnN6RmtOa1FhbzdwbWlPTWxPbUNfSzlhdHJoODZuYW1wNVJ4UGtqYzY0ZGJ3b0UycTgwRkZlYWllSlgzSHlXN0g2?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-10T17:25:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "3cbf5407e2f1903e",
-   "k": "finanzen",
-   "titel": "Stocks Fall on AI Funding Concerns - Nasdaq",
-   "t": "US-Aktien geben nach, Anleger sorgen sich um die Finanzierung von KI-Projekten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SVXM2WEhBdGhnV2p0S1huWU9tcVRhdUZOaWQ0dG9OeC0xWUN4WlBkQVppNTg3UllVeFFmRDdrWC1vSkwxZGY3X01xanBhRjVvX01iVHplNGxfZ3VLZmU5SmF1RzdCMjFDd0EtNHVVTTg?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-10T17:20:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d5b73474c8fcfebc",
-   "k": "welt",
-   "titel": "Kim Jong Un’s Invisible Army: How North Korea Hacks the World",
-   "t": "Ein WSJ-Video beleuchtet, wie Nordkorea gezielt Elite-Hacker ausbildet, die spektakuläre Diebstähle begehen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/asia/kim-jong-uns-invisible-army-how-north-korea-hacks-the-world-c8d91c7f?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-10T17:19:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d82d235f1399b1e0",
-   "k": "usa",
-   "titel": "Morning Business Report: Federal Reserve raises interest rates as FBI warns of accelerating AI cyberattacks - 41NBC News",
-   "t": "Das FBI warnt vor einer Zunahme KI-gestützter Cyberangriffe, während die Fed die Zinsen anhebt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1RLODRtQlMzcEFpTVpfSlVkM3BocWJKYXkyQ3A2VjZyNllYMkRWQjFpTklzQXhoMHVfTVo5U0k3QlBSSnNtYWtwckVkcjZpcEMtQjUzMENJX3hRamhWd0FMaVNjYkJTRjZRTkY4UGxjU0pjQUVRV2phb3JnTkg0bHdVRQ?oc=5",
-   "quelle": "41NBC News",
-   "zeit": "2026-12-10T17:18:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "510a03c53a9e22d2",
-   "k": "finanzen",
-   "titel": "Märkte Insight: Frankreichs politische Risiken überdecken die fundamentalen Stärken des Landes",
-   "t": "Die Präsidentschaftswahl 2027 gilt als größtes politisches Risiko für die Eurozone. Zugleich hat Frankreichs Wirtschaft in vielen Bereichen Deutschland überholt.",
-   "e": "Politische Unsicherheit in Frankreich kann Spreads und die Stimmung im Euroraum belasten, unabhängig von der wirtschaftlichen Stärke des Landes.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/meinung/kolumnen/maerkte-frankreichs-politische-risiken-ueberdecken-die-staerken-des-landes/100275559.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T17:18:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "910dc83e82823d3f",
-   "k": "trading",
-   "titel": "Strategy Aktie: 419,6 Millionen Dollar Vorzugsdividenden, ab Januar täglich – wie lange trägt Saylors Bitcoin-Bestand die Last? - AktienCheck.de",
-   "t": "Strategy muss ab Januar täglich Vorzugsdividenden zahlen, insgesamt 419,6 Millionen Dollar. Die Meldung stellt die Frage, wie lange der Bitcoin-Bestand des Unternehmens diese Belastung tragen kann.",
-   "e": "",
-   "tk": "MSTR",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbWJFTjhIYkFUWDNLSzEwNkk3S1llblJUTnlXV0g0eGhJckEyVXY3b2VLVDZfQ2lFa3hCM1lkUU5qcW5RSFBtOU1hZWZrRUZLb01lTVBJNG9fZTNEUGxGNGhBYURQR18ydDFUSldmY0lESjBFaWdiX1JYcnlfc0cyeDdmWHpreUFZWlAtcTZiTE1PUVMtVUFHQ3hxODB5enhrX3lXZ3RuOVFndkpJ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-10T17:18:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "89da7836631a6419",
-   "k": "trading",
-   "titel": "Fortuna intersects 2.1 g/t gold over 29.1 meters in final results from Phase 1 drilling at Kabewest, Bambadji Project, Senegal - Nasdaq",
-   "t": "Fortuna meldet die Endergebnisse der Phase-1-Bohrungen am Projekt Kabewest in Senegal, mit 2,1 g/t Gold auf 29,1 Metern.",
-   "e": "",
-   "tk": "FSM",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXFBZGNrcWRSUXNuSTF3cndxRzVoS2Fjc3NuTUVUQlROa0MyQW9FY2VOZUtrTE9GU0VHb1NzTTJzMVVUNkxpMUMtNmNPSllvQWU3YkhTVjdMckYxSkVUNEhFZmlfZWFNNzFVUVRsU05GNjg2bHdpSUEzbkppYklTd2g2ekFuRTdFU2FpQ2d0NGdZVHpSZkw2aUd3Y1ZESjM5VmxHVzAtNzRGR3F4bUNpWEEyQV95dDEwNmc?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-10T17:18:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ae0c638b434055e0",
-   "k": "trading",
-   "titel": "Bitcoin Kurs: Langzeit-Halter stellen Rekordanteil der Börsen-Einzahlungen, 9,6 Prozent – verkaufen die Alten bei 48.000 Dollar? - AktienCheck.de",
-   "t": "Langzeit-Halter stellen laut Daten einen Rekordanteil von 9,6 Prozent der Bitcoin-Einzahlungen an Börsen. Die Frage ist, ob sie bei rund 48.000 Dollar verkaufen.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSXVobWotNkNuMm1QQ0FVa3VaUDBXckpreVhXMW4yR1U3MklwSXFaSVV0SzBEVGF4THBRelZNRW1yQkhKMDItbVZPb3VtaWh5ZEMzck1DVFl1c2hHQkcxS3JOZ2w1NmN0T3N6YTU5dzNnMWdQLXczNzRTQXVVRndiV2dVdEFaVTZBMEc5RnNybDNlNEx1LTNKMUM0Q0JBRTRLcmNxTW5yWGFEN0Mz?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-10T17:15:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "5f9ae281a3af2f58",
-   "k": "trading",
-   "titel": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
-   "t": "Der Bitcoin-Core-Entwickler Matt Corallo erwägt, seine seit 2011 gehaltenen Bitcoins zu verkaufen, falls bis März zu wenige Coins auf stärkere Kryptografie umgestellt sind.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244",
-   "quelle": "The Block",
-   "zeit": "2026-12-10T17:15:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "8d5e7c9c3808a826",
-   "k": "finanzen",
-   "titel": "Wall Street: US-Börsen nach Leitzins-Erhöhung im Minus",
-   "t": "Die US-Börsen notieren nach einer Leitzins-Erhöhung der Fed im Minus. Die weiterhin hohe Inflation drückt auf die Stimmung, weitere Zinsschritte gelten als erwartbar.",
-   "e": "Eine Fed-Zinserhöhung verteuert Finanzierungen und setzt Aktienbewertungen unter Druck, besonders bei wachstumsstarken Werten.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-nach-leitzins-erhoehung-im-minus/100276733.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T17:06:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "1ccd04e11c67a9dc",
-   "k": "usa",
-   "titel": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
-   "t": "Musikverlage werfen dem Anthropic-Chef Dario Amodei in einer Klage über 3 Milliarden Dollar vor, das Herunterladen urheberrechtlich geschützter Bücher genehmigt zu haben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
-   "quelle": "Decrypt",
-   "zeit": "2026-12-10T17:06:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "b98e37e641bed84b",
-   "k": "deutschland",
-   "titel": "Integrationsbericht: Einwanderer vertrauen der Bundeswehr",
-   "t": "Das Integrationsbarometer 2026 zeigt, dass Einwanderer der Bundeswehr überraschend großes Vertrauen entgegenbringen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/inland/integration-einwanderer-vertrauen-der-bundeswehr-201758816.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-10T17:06:08+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6571,7 +6571,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 19
+    "n": 13
    },
    {
     "name": "Welt",
@@ -6704,9 +6704,8 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 24
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6715,14 +6714,13 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 28
+    "n": 26
    },
    {
     "name": "Google News NRW",
@@ -6731,14 +6729,13 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 29
+    "n": 27
    },
    {
     "name": "Google News Fed",
