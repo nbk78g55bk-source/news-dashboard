@@ -1,45 +1,45 @@
 {
- "aktualisiert": "2026-12-11T08:16:14.893561+00:00",
+ "aktualisiert": "2026-12-11T08:31:55.856757+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "126,94 €",
-   "delta": -0.5055226556966996
+   "wert": "124,38 €",
+   "delta": -3.074223294026912
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,90 €",
-   "delta": 2.711252400366959e-06
+   "wert": "43,02 €",
+   "delta": -3.210203534336098
   },
   {
    "name": "Deka S&P 500",
-   "wert": "137,17 €",
-   "delta": -0.6518485380429873
+   "wert": "134,50 €",
+   "delta": -3.1642637512286242
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "173,14 €",
-   "delta": 0.1619804400438296
+   "wert": "168,56 €",
+   "delta": -3.624925167371207
   },
   {
    "name": "Deka DAX",
-   "wert": "223,45 €",
-   "delta": -0.6888888888888944
+   "wert": "218,85 €",
+   "delta": -3.547815827688794
   },
   {
    "name": "Bitcoin",
-   "wert": "46.378 $",
-   "delta": -3.7178822557329134
+   "wert": "46.554 $",
+   "delta": -3.430063786824277
   },
   {
    "name": "Ethereum",
-   "wert": "1.435 $",
-   "delta": -2.567616816223102
+   "wert": "1.441 $",
+   "delta": -2.0478320442651805
   },
   {
    "name": "Gold",
    "wert": "3.730 $",
-   "delta": -0.4164677405299799
+   "delta": -0.4271463671193687
   },
   {
    "name": "EZB Zins",
@@ -65,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.605",
-   "delta": -1.4250474065128027
+   "wert": "25.060",
+   "delta": -2.1269271672321732
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "26,23",
-   "delta": 26.531599513823913
+   "wert": "27,52",
+   "delta": 4.918034617905631
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.378 $",
-   "delta": -3.7178822557329134
+   "wert": "46.554 $",
+   "delta": -3.430063786824277
   },
   {
    "name": "Ethereum",
-   "wert": "1.435 $",
-   "delta": -2.567616816223102
+   "wert": "1.441 $",
+   "delta": -2.0478320442651805
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -5.3549472181465605
+   "delta": -5.17469728389355
   },
   {
    "name": "Rohöl WTI",
-   "wert": "78,12 $",
-   "delta": -4.627033930731694
+   "wert": "77,69 $",
+   "delta": -5.152000333826745
   },
   {
    "name": "EUR/USD",
@@ -132,6 +132,54 @@
   ]
  },
  "items": [
+  {
+   "id": "babae81500edc065",
+   "k": "trading",
+   "titel": "Steyr Motors Aktie News: Steyr Motors präsentiert sich am Vormittag fester - Finanzen.net",
+   "t": "Die Steyr-Motors-Aktie notiert am Vormittag fester. Eine konkrete Ursache nennt die Meldung nicht.",
+   "e": "",
+   "tk": "STM",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2ZDN1hMWVZsU19heDNBV3BNY3BHTEhqRk44UFQxbUpnYmpqTXhUV0RhLXJHbV9GVnRSXzQyNENXMW5iM1dzLUJEQjl2Zms4RHllY2xGUVZqaU45NU5QdkNYX2xQZ2pwcUNhWXVkbU9ja2RHdXd1TmhRUmhrdzAwemdlREhlT0VmMnZyN3ZtR2pFZEdudWtHSQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-11T08:26:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "006bc8cd6090a2e6",
+   "k": "finanzen",
+   "titel": "Europäische Aktien steuern auf Wochenverlust zu - restriktiver Fed-Ausblick und KI-Sorgen belasten - MarketScreener Deutschland",
+   "t": "Europäische Aktien steuern auf einen Wochenverlust zu. Belastet werden sie durch den restriktiven Fed-Ausblick und Sorgen um KI-Investitionen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYUVESFhKelJMYUhKbGo2bHN6NG94WkNEbG1fZnFiVzUxVDdPcGp4MDlaOUQwYl9Ecy05Q0U5eldzU2k0X2lDT0MzNUFTckxwX3FYcVlqR3lGMGFDVXJzcGJBVVdpSWFhbHdkM0VxNkM0MHlwcWZXc2wtNC1jRUFBeF8tRTNEVjZHRzJuWmlUOWdjV19WLTVSczFvQ195UHQwOFQxOVZZcS1DOFZXZlhfU1ZqeVdWcWZ3NTdFNUJYMTVTOWd1Zl8wcmR5ZHFHazk0ZnNoRGRKZWFZS2pGV012NUVyRmhMc2lDM2twRk1kZENmZThTcXc?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-12-11T08:25:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "52e7ef9b07f369d8",
+   "k": "finanzen",
+   "titel": "Frankreich: Hohe Inflation schwächt sich stärker ab als erwartet",
+   "t": "Die französische Inflation ist erstmals seit Juni wieder gesunken und fällt stärker als erwartet. Sie liegt aber weiter deutlich über dem Ziel der EZB.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/konjunktur/frankreich-hohe-inflation-schwaecht-sich-staerker-ab-als-erwartet/100277013.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T08:24:39+00:00",
+   "tag": null
+  },
   {
    "id": "32a5c27b153e6e62",
    "k": "usa",
@@ -1138,7 +1186,10 @@
    "link": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-hubig-wirbt-fuer-arbeitsgruppe-zu-afd-verbotsverfahren-faz-110093143.html",
    "quelle": "FAZ",
    "zeit": "2026-12-11T05:49:51+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "Tagesschau"
+   ]
   },
   {
    "id": "ca55b9121e95c6ce",
@@ -6499,54 +6550,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-10T16:25:03+00:00",
    "tag": null
-  },
-  {
-   "id": "14326a65f3fa2216",
-   "k": "welt",
-   "titel": "Wichtige Auszeichnungen: Zwei Deutsche unter den Preisträgern: Nobelpreise verliehen",
-   "t": "In Stockholm wurden die diesjährigen Nobelpreise verliehen. Zum 125. Jubiläum der Preise wurden auch zwei Deutsche ausgezeichnet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/wichtige-auszeichnungen-zwei-deutsche-unter-den-preistraegern-nobelpreise-verliehen/100276871.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T16:24:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "e593bf63af643934",
-   "k": "deutschland",
-   "titel": "54.000 Euro gefordert: Scheuer kann auf glimpflichen Ausgang im Maut-Prozess hoffen",
-   "t": "Im Maut-Prozess fordert die Staatsanwaltschaft für Ex-Verkehrsminister Scheuer 54.000 Euro, aber keine Freiheitsstrafe. Sie hält es für erwiesen, dass er bei der Pkw-Maut gelogen hat.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/andreas-scheuer-staatsanwaltschaft-fordert-54-000-euro-geldstrafe-im-maut-prozess-201763057.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-10T16:23:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "650d31e9e62492c1",
-   "k": "trading",
-   "titel": "Die wichtigsten Kryptos: Bitcoin, Dogecoin, Ethereum am Donnerstagnachmittag - Finanzen.net",
-   "t": "Überblick über den Kurs der wichtigsten Kryptowährungen wie Bitcoin, Dogecoin und Ethereum am Donnerstagnachmittag.",
-   "e": "",
-   "tk": "BTC, DOGE, ETH",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOXpQV3NPcHVWa2hCcERwenBtTFJQeFo5Q0U4SWR0Nmg2ZGFHb0R2RFliSnpKbzkwZXhEZE9JM2FIcXF0WFZzbVI4dVlBeGlzdEY5c21KV2diY3M4NlBnaEhodVBNTFpWNlhwdzNaTWVMa0dLUE4wRTNpZXlocVlMTUFOWDM5Wi13MTZHRzl0cDk3UXVRWFZOOEl3b0NFVmd6UzE5dHBkbV9JUDNQTGdRdjZKeExTVUxfQm40U0RPZGFyZHJKdWNleQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-10T16:23:14+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6559,7 +6562,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 29
+    "n": 30
    },
    {
     "name": "Tagesschau Ausland",
@@ -6732,7 +6735,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "Google News Fed",
