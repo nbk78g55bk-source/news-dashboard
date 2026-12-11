@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-11T15:31:34.696383+00:00",
+ "aktualisiert": "2026-12-11T15:46:09.879247+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "125,36 €",
-   "delta": -1.2525106925413199
+   "wert": "125,59 €",
+   "delta": -1.067391152138042
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,50 €",
-   "delta": -0.9134785655076416
+   "wert": "43,70 €",
+   "delta": -0.4419308740130523
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.134 $",
-   "delta": -3.0065092185156894
+   "wert": "46.364 $",
+   "delta": -2.8209526786334886
   },
   {
    "name": "Ethereum",
-   "wert": "1.426 $",
-   "delta": -2.0544349273929465
+   "wert": "1.432 $",
+   "delta": -2.11396912988885
   },
   {
    "name": "Gold",
-   "wert": "3.714 $",
-   "delta": -0.8596307439901585
+   "wert": "3.726 $",
+   "delta": -0.5205843497766316
   },
   {
    "name": "EZB Zins",
@@ -55,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.080",
-   "delta": 0.4722890230487442
+   "wert": "7.082",
+   "delta": 0.501665018059616
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.240",
-   "delta": 1.0015460589944736
+   "wert": "26.227",
+   "delta": 0.9514616081512495
   },
   {
    "name": "DAX",
-   "wert": "25.087",
-   "delta": -2.0232366874638585
+   "wert": "25.161",
+   "delta": -1.7348951386391698
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "25,50",
-   "delta": -2.783071120763314
+   "wert": "24,51",
+   "delta": -6.557375418427791
   },
   {
    "name": "US 10J Rendite",
-   "wert": "4,86 %",
+   "wert": "4,87 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "46.134 $",
-   "delta": -3.0065092185156894
+   "wert": "46.364 $",
+   "delta": -2.8209526786334886
   },
   {
    "name": "Ethereum",
-   "wert": "1.426 $",
-   "delta": -2.0544349273929465
+   "wert": "1.432 $",
+   "delta": -2.11396912988885
   },
   {
    "name": "Solana",
    "wert": "56 $",
-   "delta": -5.025518022079437
+   "delta": -5.202263784163922
   },
   {
    "name": "Rohöl WTI",
-   "wert": "76,18 $",
-   "delta": -6.995487005160516
+   "wert": "76,39 $",
+   "delta": -6.739108064114108
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,70 @@
  },
  "items": [
   {
+   "id": "eae58aec0f20a95f",
+   "k": "trading",
+   "titel": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+   "t": "TD Cowen senkt die Jahresend-2027-Prognose für Bitcoin auf rund 104.000 Dollar und reduziert fünf Zielwerte für Krypto-Treasury-Aktien. Begründet wird dies mit einem Ausverkauf nach Quanten-Sorgen.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+   "quelle": "The Block",
+   "zeit": "2026-12-11T15:39:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "f4510ffe5443f4f2",
+   "k": "deutschland",
+   "titel": "Förderbanken: Brandenburg wird alleiniger Bankeneigentümer",
+   "t": "Brandenburg wird laut Meldung alleiniger Eigentümer der ILB, nachdem das Land die Anteile der NRW-Bank übernimmt. Mecklenburg-Vorpommern plant ebenfalls eine eigene Förderbank.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/finanzen/finanzmarkt/ilb-brandenburg-kauft-von-nrw-bank-201760944.html",
+   "quelle": "FAZ Finanzen",
+   "zeit": "2026-12-11T15:34:19+00:00",
+   "tag": null
+  },
+  {
+   "id": "1a1528e92c6e5916",
+   "k": "trading",
+   "titel": "Bitcoin Mining: Schwierigkeit sinkt am Samstag um rund 6 Prozent – verschafft die Entlastung den Minern Luft? - AktienCheck.de",
+   "t": "Die Mining-Schwierigkeit im Bitcoin-Netz sinkt am Samstag um rund 6 Prozent. Die Meldung fragt, ob dies die Miner entlastet.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUxnVjBQeV9lc1U2azhjclhIZ1FqZ2JreDlmSGIxWHZPUU1OeVF0dDhpUDVabDAzb2l4SDNwcjRGRzJQamhTVXhHX2kxdFZXVFcwRWotQmJ6d3BGWEdPaHBocTJWYjFEc2N0LWZsU1RIVmNZZFh5LUlyNVRaVkZEampBcjBwejBsdnprUWFOUjUwcmI1cTFZZUZnb1hkVFljc3BfM3hpQTZrRXNBM3c?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-11T15:32:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "f62050e0c007911e",
+   "k": "welt",
+   "titel": "Brief an Kiew: Brüssel sieht Ukraine bei Reformen für EU-Beitritt im Verzug",
+   "t": "Brüssel sieht die Ukraine bei den für einen EU-Beitritt nötigen Reformen im Verzug. Kritisiert wird der schleppende Kurs in Kiew.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/brief-an-kiew-bruessel-sieht-ukraine-bei-reformen-fuer-eu-beitritt-im-verzug/100277157.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T15:31:13+00:00",
+   "tag": null
+  },
+  {
    "id": "38da141e64deb380",
    "k": "deutschland",
    "titel": "Senkung der Zigaretten-Freimengen aus dem EU-Ausland",
@@ -166,6 +230,22 @@
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxON2g1VTRHUHBiSk54NHk1TjNGYmo3elpucWVRZ3M0RzVqTkdEOUZJTF9tSm02OXRFSzdmLUF3VThUTHN1WWVZdlliZzlDTjdFa0N3VEpLLTNnSGYzMkxQV21Na1B1RW53ZTlDZjJldlFXclVlTFhpczk0MWl0LVBBQW5VREdsckFJM2VMRGV6b3VZS3hnY0xlQ1kxY0VVa29peWdPRHJHbmtBNG52ZGxCNkRGZVVYMDBoMk9XVmlfV3FFOXN4bnlreFpHbzNuUXo2T0ZQY3I1VmJhMm1wUFlTSlhUUTMwcUdpZ1ZoMUpR?oc=5",
    "quelle": "FinanzNachrichten.de",
    "zeit": "2026-12-11T15:27:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6f7e4bcc660955c1",
+   "k": "nrw",
+   "titel": "Iserlohn: Ein Gewinn, der doppelt Freude macht - Ikz-online",
+   "t": "Lokalbericht aus Iserlohn über einen Gewinn. Einzelheiten nennt die Überschrift nicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbnRoRGJmTDJCMmpzUTJGT0Ezc3I3SGhpazVoMXBadWljdkt6NlVOdnRNNW8yY3dZcnVLVnZOVlBaWkxSbjE4c0IzNU5vUW51MGJoYk5FTVJCaUxSZG8wOGZGVFZFbUthWjdzQ2xvMU16YTRicjBJc2pVLU9xUFViTnlUTUFvTVp1TUpBM013aFFzYlFlWE5WX25uTG5fUUN1Z3M4N3dlMGtOemR3WUE?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-11T15:26:55+00:00",
    "tag": null
   },
   {
@@ -5048,7 +5128,8 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFQ1aExTeGp6ckdxeE1UN2ZTejhrMTdjeVJ6eTVObkE4WlFTZXZkVWllUXJOZTJNMG0wcjBwZHc0X1BxU3dVZHBRMmxWbmhBekhFMm1mY0NlWmdGNWNSWVBUX2NJbWUwd0JMZHdLNk1YNENSNjBDYW9nRGRDeUNQLUZrNUZzX0FvMVpFalcyM215bVBQVkg3MXFMX2JsbTBBOGFJ?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-11T08:26:30+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "f7ce0e39a4551574",
@@ -6481,86 +6562,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-11T05:47:10+00:00",
    "tag": null
-  },
-  {
-   "id": "937a825dcfd011f8",
-   "k": "deutschland",
-   "titel": "„Viel, viel schlimmer als vermutet“ – Siegmund beklagt Ausgrenzung",
-   "t": "Der AfD-Politiker Ulrich Siegmund beklagt bei seinem ersten Auftritt in Berlin Ausgrenzung. Bundeskanzler Friedrich Merz betont dagegen einen sachlichen Umgang.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b1b8977cb5b5040a94f5188/viel-viel-schlimmer-als-vermutet-afd-ministerpraesident-ulrich-siegmund-beklagt-ausgrenzung-bei-ministerpraesidentenkonferenz.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-11T05:34:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "5a393d6dfd236ec0",
-   "k": "finanzen",
-   "titel": "Industrie: Ost-Chemie baut binnen eines Jahres 2600 Stellen ab",
-   "t": "Die ostdeutsche Chemieindustrie hat binnen eines Jahres rund 2.600 Stellen abgebaut.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/industrie-ost-chemie-baut-binnen-eines-jahres-2600-stellen-ab/100276970.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T05:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "44648c647a6e3611",
-   "k": "usa",
-   "titel": "Für die Kuriere, vor allem aber gegen Jeff Bezos: New York legt sich mit Amazon an",
-   "t": "New York unter Bürgermeister Zohran Mamdani will ein strenges Gesetz zum Schutz von Kurieren beschließen. Betroffen ist vor allem Amazon, das einen Präzedenzfall befürchtet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/fuer-die-kuriere-vor-allem-aber-gegen-jeff-bezos-new-york-legt-sich-mit-amazon-an-ld.10088913",
-   "quelle": "NZZ",
-   "zeit": "2026-12-11T05:26:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "246e319bc8cd2715",
-   "k": "trading",
-   "titel": "Solana Kurs: 60 Dollar nach 30 Prozent Minus in einem Monat – Spot-ETFs verlieren Geld, bei 63 Dollar warten Short-Positionen – wo fällt die Entscheidung für SOL? - AktienCheck.de",
-   "t": "Der Solana-Kurs liegt bei rund 60 Dollar nach einem Minus von 30 Prozent im Monatsverlauf. Spot-ETFs verzeichnen Verluste, bei 63 Dollar liegen laut Bericht Short-Positionen.",
-   "e": "Der Kurs steht nach dem starken Monatsminus nahe an einer Marke, an der laut Bericht Short-Positionen liegen.",
-   "tk": "SOL",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWpGdkFLcjBZc2ZGMktoTVk4RjhwZUV5U0dFTUdkT0RNRzd6QW4yUzFRN1dJWF9FOURIRWJuVm4tN0VEMVJ6eDJEVFZtYlp0ZW5KQ3Fub2JXV2VwZjNPejNtOUhicjVSQS1QVVlCZEY2NVJmdGVLRUh4WGlfc09ZQ2xCX2hKS29veTItREt6eWRsb25DOF9fS2dZNENodDFUM1lHaG5wcDA5bTFvZ1E?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-11T05:24:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "c2382148d050dcd6",
-   "k": "trading",
-   "titel": "Galaxy Digital Aktie: 445 Millionen Dollar werden am 15. Dezember fällig – die Anleihe ist bei 10 Dollar Aktienkurs weit von der Umtauschschwelle entfernt – reicht die Kasse? - AktienCheck.de",
-   "t": "Eine Anleihe der Galaxy Digital über 445 Millionen Dollar wird am 15. Dezember fällig. Der Aktienkurs liegt bei etwa 10 Dollar und damit weit unter der Umtauschschwelle.",
-   "e": "Die Fälligkeit eines hohen Betrags bei einem Aktienkurs weit unter der Umtauschschwelle macht die Liquiditätslage des Unternehmens zum Thema.",
-   "tk": "GLXY",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSnNSTEhXeUNkMTlhajVIWE9lNkFVVGl2YzlXVTNFUGNBVGE5dlZ6NnJpNHZ6RDJld01EaHJ0eUZNU19QOG9oQU8xZVFaRzRNd092ODJKQUg4S3FDNGNTcVRPcWlyM3JsLUZjTTRvRDFjNW1ISTlhTzhudkVKMkduTGxKa0Q0VmNzVkVZaGNoTDA4Mk9xRjZsbTZIUTBteDFQaE9MSTlaeWZVUQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-11T05:24:30+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6578,7 +6579,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6716,7 +6717,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6731,7 +6732,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "Google News NRW",
