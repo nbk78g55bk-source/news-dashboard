@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-11T05:46:19.080902+00:00",
+ "aktualisiert": "2026-12-11T06:01:38.426670+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.605 $",
-   "delta": -4.084290332737034
+   "wert": "46.599 $",
+   "delta": -4.291404519608796
   },
   {
    "name": "Ethereum",
-   "wert": "1.445 $",
-   "delta": -2.084937516835061
+   "wert": "1.444 $",
+   "delta": -2.32552142582992
   },
   {
    "name": "Gold",
-   "wert": "3.678 $",
-   "delta": -1.807358853799601
+   "wert": "3.674 $",
+   "delta": -1.911475463046275
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.605 $",
-   "delta": -4.084290332737034
+   "wert": "46.599 $",
+   "delta": -4.291404519608796
   },
   {
    "name": "Ethereum",
-   "wert": "1.445 $",
-   "delta": -2.084937516835061
+   "wert": "1.444 $",
+   "delta": -2.32552142582992
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": -5.230328664383987
+   "delta": -5.385185270070935
   },
   {
    "name": "Rohöl WTI",
-   "wert": "79,53 $",
-   "delta": -2.9056324694200164
+   "wert": "79,35 $",
+   "delta": -3.125385847459816
   },
   {
    "name": "EUR/USD",
@@ -106,36 +106,80 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 19,
-  "stand": "2026-12-10T18:01:34.532278+00:00",
+  "slot": 7,
+  "stand": "2026-12-11T06:01:38.426649+00:00",
   "punkte": [
    {
-    "k": "usa",
-    "t": "Die US-Notenbank Fed hat den Leitzins um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent angehoben, entgegen den Wünschen von Präsident Trump. Fed-Chef Kevin Warsh hat laut Handelsblatt für das kommende Jahr bis zu drei weitere Erhöhungen angekündigt."
+    "k": "finanzen",
+    "t": "Die US-Notenbank Fed hat den Leitzins erhöht und Fed-Chef Kevin Warsh hat für das kommende Jahr bis zu drei weitere Erhöhungen angekündigt. Präsident Trump kritisiert die Entscheidung."
    },
    {
     "k": "finanzen",
-    "t": "Nach der Zinsentscheidung notieren die US-Börsen im Minus, und die S&P-500-Futures geben nach. Als ETF-Kurse notieren der Deka S&P 500 bei 137,17 € und der Deka Nasdaq-100 bei 173,14 €."
+    "t": "Die Wall Street hat nach der Zinserhöhung deutlich nachgegeben: Der Dow Jones schloss 3,1 Prozent niedriger, der Markt litt zudem unter KI-Sorgen. Zum Stand 7 Uhr notieren Deka S&P 500 bei 137,17 €, Deka Nasdaq-100 bei 173,14 € und Deka DAX bei 223,45 €. Die EZB liegt beim Leitzins bei 2,50 %, die Fed Funds Rate bei 3,89 %."
    },
    {
     "k": "finanzen",
-    "t": "Der Deka DAX steht bei 223,45 €, der iShares MSCI World bei 126,94 €. Der EZB-Leitzins liegt laut Marktdaten bei 2,50 %. Bitcoin notiert bei 47.537 $ und liegt laut Meldung deutlich unter 50.000 US-Dollar."
-   },
-   {
-    "k": "finanzen",
-    "t": "Die EU-Institutionen haben sich auf einen Rechtsrahmen für den digitalen Euro geeinigt, Grenzen für Haltebeträge und Gebühren sind festgelegt. Die formelle Zustimmung steht noch aus, ein Pilotprojekt ist für 2027 vorgesehen."
+    "t": "Bitcoin notiert bei 46.599 $ und Ethereum bei 1.444 $, Gold bei 3.674 $. Der Bitcoin hat nach einem Einbruch an den asiatischen Börsen weniger nachgegeben als der Kospi und Taiwan, die fast 5 Prozent verloren."
    },
    {
     "k": "deutschland",
-    "t": "Der Bundestag hat die Widerspruchslösung bei der Organspende beschlossen, künftig gilt also jeder geschäftsfähige Erwachsene als Organspender, sofern er nicht widerspricht. Patientenschützer üben scharfe Kritik."
+    "t": "Die Bundesländer schließen auf der Ministerpräsidentenkonferenz eine Zusammenarbeit mit einer AfD-Regierung in Sachsen-Anhalt aus. Laut ARD-Hauptstadtstudio erwägt SPD-Chef Lars Klingbeil zudem einen Rückzug vom Parteivorsitz und hat Bremens Bürgermeister Bovenschulte als möglichen Nachfolger angesprochen."
    },
    {
     "k": "welt",
-    "t": "In Kolumbien ist bei einem Besuch des Präsidenten eine Drohne explodiert, wobei laut Meldungen zwei Zivilisten getötet wurden. Die Behörden fahnden nach den Tätern, die USA haben Unterstützung zugesagt."
+    "t": "In Israel ist Gadi Eisenkot mit 58 von 120 Stimmen zum neuen Ministerpräsidenten gewählt worden und hat Benjamin Netanjahu abgelöst. Netanjahu nimmt die Oppositionsrolle nach Angaben der Berichte nicht hin."
    }
   ]
  },
  "items": [
+  {
+   "id": "672ba649299492a5",
+   "k": "trading",
+   "titel": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+   "t": "Ein Richter in Washington hat entschieden, dass der Staking-Dienst von Coinbase nach dortigem Landesrecht kein Wertpapierangebot ist. Damit endet ein Rechtsstreit von dreieinhalb Jahren.",
+   "e": "Das Urteil betrifft einen Bundesstaat, ist aber ein Signal für die rechtliche Einordnung von Staking-Diensten in den USA.",
+   "tk": "COIN",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+   "quelle": "The Block",
+   "zeit": "2026-12-11T06:00:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "a2d67bc27b89a5bb",
+   "k": "deutschland",
+   "titel": "Deutschland Liveblog: Hubig wirbt für Arbeitsgruppe zu AfD-Verbotsverfahren",
+   "t": "Bundesjustizministerin Hubig wirbt für eine Arbeitsgruppe zum AfD-Verbotsverfahren. Merz äußerte sich nach der Ministerpräsidentenkonferenz zur Atmosphäre. Der Finanzminister von Sachsen-Anhalt hat eine Haushaltssperre erlassen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-hubig-wirbt-fuer-arbeitsgruppe-zu-afd-verbotsverfahren-faz-110093143.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-11T05:49:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "ca55b9121e95c6ce",
+   "k": "deutschland",
+   "titel": "Neue Hoffnung für die SPD – neue Gefahr für Friedrich Merz",
+   "t": "In der SPD wächst die Hoffnung auf einen politischen Neustart. Manuela Schwesig will laut Welt mehr Verantwortung übernehmen und könnte damit die Kräfteverhältnisse in Berlin verändern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b1b8a5acb5b5040a94f5199/manuela-schwesig-will-spd-vorsitz-uebernehmen-moeglicher-linkskurs-koennte-friedrich-merz-und-die-schwarz-rote-koalition-unter-druck-setzen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-11T05:47:10+00:00",
+   "tag": null
+  },
   {
    "id": "937a825dcfd011f8",
    "k": "deutschland",
@@ -6506,54 +6550,6 @@
    "quelle": "qz.com",
    "zeit": "2026-12-10T15:19:32+00:00",
    "tag": null
-  },
-  {
-   "id": "5fc30083429ee641",
-   "k": "finanzen",
-   "titel": "Natixis IM zur EZB-Sitzung: Kein Bedarf für weitere Zinserhöhungen 2027 - e-fundresearch.com",
-   "t": "Natixis IM erwartet nach der EZB-Sitzung keinen Bedarf für weitere Zinserhöhungen im Jahr 2027.",
-   "e": "Die Einschätzung eines großen Vermögensverwalters zu den künftigen EZB-Zinsen ist für Zinsfantasie und Anleihenmärkte relevant.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPME4tVXdFeDNacHJTZnBIdVlrLVNYZS05Z0JNQTBSdzFhYXU3b29mYlVhLWJXb1RiUEtTREhyZUZyWS1oYVlncV9Vd0tvU21Uc2Q0LUI2MW8xZmJWTzRqdVpiWmVITkFvM0YxZFdqN2t0QjNUSVlvTFpTTXpJd1BxWElWaDVONUc0aFJBZ2FpU1pCMnRORkpkZ2xjeDNCeXlYTXE4cnZTNVRSMVo0NHp3VGp3Z0hQUHdWcEpRblNIV0NfMmt1YjVXS0dsVFFSTENOdG5VeFhKX3pEaFhlYXhfVHFtVHFZLUlNUkJPeA?oc=5",
-   "quelle": "e-fundresearch.com",
-   "zeit": "2026-12-10T15:19:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "8dd5263739aabbb7",
-   "k": "trading",
-   "titel": "Ballard Power Aktie News: Ballard Power fällt am Donnerstagnachmittag - Finanzen.net",
-   "t": "Die Ballard-Power-Aktie hat am Donnerstagnachmittag nachgegeben. Gründe nennt die Meldung nicht.",
-   "e": "",
-   "tk": "BLDP",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVDFYMXZWT3AwMklYWHF4MzVveUpLUXJSWVlhanoyY1U0U2Uwb1VMcGxHMUJlUzE5SlRPZ3JrTHpxd3JfdER4c0RrV0xsUzZrUFZxVzN0ZHFRUlNkTERxUlo2Y180eld3dF9UNk8tQXVMaktoVmxPVWNnUjFtWFoySGU2eEhFUzJyTVcwMUthSFRFVUExN01KVW1R?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-10T15:18:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "14dbfcb4e8968459",
-   "k": "trading",
-   "titel": "Cyberangriffe: Finanzbranche unter Druck: Hacker greifen deutsche Fintechs und Konzerne an",
-   "t": "Hacker greifen zwei deutsche Fintechs und Konzerne an. Auch Munich Re meldet einen Angriff und reagiert laut Bericht drastisch.",
-   "e": "Cyberrisiken für Finanzkonzerne nehmen laut Bericht zu, KI erhöht die Gefahren.",
-   "tk": "MUV2",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-wie-hackerangriffe-deutsche-finanzunternehmen-unter-druck-setzen-01/100275700.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T15:18:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6571,7 +6567,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 15
+    "n": 14
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6591,7 +6587,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 34
+    "n": 35
    },
    {
     "name": "FAZ Finanzen",
@@ -6699,8 +6695,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6740,7 +6737,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Google News Fed",
