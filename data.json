@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-11T11:31:10.492114+00:00",
+ "aktualisiert": "2026-12-11T11:45:59.580559+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "125,16 €",
-   "delta": -1.4061205239397911
+   "wert": "125,14 €",
+   "delta": -1.417936664816588
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,38 €",
-   "delta": -1.1913955624271555
+   "wert": "43,36 €",
+   "delta": -1.2187316604848064
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "219,20 €",
-   "delta": -1.9019901572102649
+   "wert": "219,50 €",
+   "delta": -1.7677319320604568
   },
   {
    "name": "Bitcoin",
-   "wert": "46.946 $",
-   "delta": -2.633005913130646
+   "wert": "46.855 $",
+   "delta": -2.706533645750555
   },
   {
    "name": "Ethereum",
-   "wert": "1.460 $",
-   "delta": -0.8827629401168405
+   "wert": "1.458 $",
+   "delta": -0.8252265500163789
   },
   {
    "name": "Gold",
-   "wert": "3.756 $",
-   "delta": 0.28565195772323193
+   "wert": "3.754 $",
+   "delta": 0.2295891681288742
   },
   {
    "name": "EZB Zins",
@@ -65,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.134",
-   "delta": -1.8393667143002834
+   "wert": "25.116",
+   "delta": -1.9094310158838668
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "25,67",
-   "delta": -2.134958261568398
+   "wert": "25,72",
+   "delta": -1.944336832393434
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.946 $",
-   "delta": -2.633005913130646
+   "wert": "46.855 $",
+   "delta": -2.706533645750555
   },
   {
    "name": "Ethereum",
-   "wert": "1.460 $",
-   "delta": -0.8827629401168405
+   "wert": "1.458 $",
+   "delta": -0.8252265500163789
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -4.235340651222927
+   "delta": -4.298480761629343
   },
   {
    "name": "Rohöl WTI",
-   "wert": "77,59 $",
-   "delta": -5.27408554384885
+   "wert": "77,29 $",
+   "delta": -5.640341173915154
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,70 @@
   ]
  },
  "items": [
+  {
+   "id": "59b6498d54b38377",
+   "k": "deutschland",
+   "titel": "Irak drängt auf Rücknahme von IS-Gefangenen – auch durch Deutschland",
+   "t": "Die Regierung in Bagdad verhandelt mit europäischen Staaten über die Rücknahme verurteilter IS-Anhänger. Auch Deutschland soll betroffen sein.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/plus6b1af1ea7d6861a3dd48b82a/umgang-mit-terroristen-irak-draengt-auf-ruecknahme-von-is-gefangenen-auch-durch-deutschland.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-11T11:44:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "4dffbcc873802e18",
+   "k": "trading",
+   "titel": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+   "t": "Baltimore verklagt die Bitcoin-Automaten-Betreiber Bitstop und Express BTM, da sie Betrug an ihren Geräten nicht verhindert hätten. Mehrere Städte und Bundesstaaten wollen Krypto-Automaten einschränken oder verbieten.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-11T11:35:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "dcdad7fd888659bd",
+   "k": "welt",
+   "titel": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+   "t": "Bill Gates warnt, dass Cyberangriffe mit der Verbreitung von KI jede Woche stattfinden werden. Mehr Akteure der Tech-Branche fordern inzwischen KI-Regulierung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-11T11:34:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "842595cfa18f28f1",
+   "k": "usa",
+   "titel": "US-Politik: Außenminister mit Ambitionen – Rubio bringt sich für die Trump-Nachfolge in Stellung",
+   "t": "Berichten zufolge richtet US-Außenminister Marco Rubio seine Planung auf einen Wahlkampf um das Weiße Haus 2027 aus. Er dementiert die Spekulationen öffentlich.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/us-politik-rubio-bringt-sich-fuer-die-trump-nachfolge-in-stellung/100277059.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T11:30:44+00:00",
+   "tag": null
+  },
   {
    "id": "3cfa987f06568ddf",
    "k": "welt",
@@ -214,6 +278,22 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/strompreis-hoehere-entgelte-drohen-reform-schreckt-mittelstand-auf/100276879.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-11T11:22:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "3df3ddd3174424d5",
+   "k": "deutschland",
+   "titel": "Feinstaub und Stickoxide: Wie Deutschland bei der Luftreinheit zaudert",
+   "t": "Deutschland hat die Frist vom 11. Dezember verstreichen lassen, bis zu der die neuen EU-Grenzwerte für Luftschadstoffe hätten beschlossen werden müssen. Die Grenzwerte gelten ab 2030.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wissen/erde-klima/neue-grenzwerte-fuer-luftschadstoffe-deutschland-hinkt-hinterher-accg-201760270.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-11T11:22:01+00:00",
    "tag": null
   },
   {
@@ -299,6 +379,38 @@
    "auch": []
   },
   {
+   "id": "fde28060bf1b5850",
+   "k": "trading",
+   "titel": "Heidelberg Materials Aktie News: Heidelberg Materials behauptet sich am Freitagmittag - Finanzen.net",
+   "t": "Die Heidelberg-Materials-Aktie behauptet sich am Freitagmittag. Konkrete Ursachen nennt die Meldung nicht.",
+   "e": "",
+   "tk": "HEI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUXFNT2FYYUtVQU40MnRsd3FuRDAtV0RwcDhOb0t6UVF0TzAxWC1JWWQ3YmxCNW02SDVSUU9lZGdqV2F4cEItVXVaN1FYZXRCRF9aNXJabEh2dXhHaE84cTRWdDlCcmloc19XejRzZVJyMjgtbTI5TkRRbkRDYk00OGk1aGltZ2Z5OU1TUlgwZy1qQ2NlRE9mbkJnNmZsazJ0ZjRN?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-11T11:05:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "1ce8cbf4f247852d",
+   "k": "trading",
+   "titel": "Daimler Truck Aktie News: Daimler Truck am Mittag auf rotem Terrain - Finanzen.net",
+   "t": "Die Daimler-Truck-Aktie notiert am Mittag im Minus. Konkrete Ursachen nennt die Meldung nicht.",
+   "e": "",
+   "tk": "DTG",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSzhwcFBXbnRCdkxhNXduZnZzVGctXzI0c20xVjNhYmlUM2FBX3JDRldTT2tYLWpuU0xGajRjT2N6QXlwU2JkczJ6N01TazQtSmoxb3BfdnJhekNBMFY4c0FsejRfTjQ2MDlOLWd3SGJJODBURHd4UldDNU1GZ1hLUTd1SVE4NnFxOGVULVdsY19DeTZOT09EVGN3?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-11T11:05:34+00:00",
+   "tag": null
+  },
+  {
    "id": "408af2d29a5b46f8",
    "k": "trading",
    "titel": "Siemens Energy Aktie News: Siemens Energy tendiert am Mittag südwärts - Finanzen.net",
@@ -328,6 +440,22 @@
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZjVvc0g3Z2ZXckdEQWRQU3dmcFJXdHVBd0JrQ3R3Zk5SUEUycEhYMjhpYWJNWVkwUU5xTVpOU25lLXVDWkRBSUo0SHFVX2lraDNWS2l2TmJaZHk2ekM4TXMwVU4xem0ySzdPUkxzdl9BU3J4UU51eVIwcG1jQzNyZS1iejRYcXJvNmY5NE1URDRjMjJ5TG9fZ2FYSDdQMUtmY0lZeGhiV2tZc1k2d2NsQkNNUXBlZk5VSWhCUHl2TkxVSDBsX1pNem1UWV9WTmJ4bFpMWnhMbw?oc=5",
    "quelle": "Ikz-online",
    "zeit": "2026-12-11T11:05:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "c6818b4e249fe457",
+   "k": "usa",
+   "titel": "„Man muss ein Idiot sein“: Kongress stimmt zum vierten Mal gegen Trumps Iran-Kurs - OP Online",
+   "t": "Der US-Kongress hat zum vierten Mal gegen die Iran-Politik von Präsident Trump gestimmt.",
+   "e": "Die wiederholte Abstimmung zeigt, wie umstritten der Iran-Kurs der Regierung im Kongress ist.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaGdwY2tLTGJuQlBPRTlLUElmNTQ3ek5SVDRISklRN3pGSGI1TW51MGpIVzhOMU9hMFNma1MydFFQU3A1U3EwU203cDZrTEMzeU9nOGN6TXVENWp1VDU5WWRJME1vX3RqM0loV1NFOHYwOHVzaV9CdVl5UUVZWWFqVU12RGQzOHViX0VPWDJUamJzcXczVHN3Yy1lSUtOSHFtMkliOUZJRWVDZ3I3QlQxWA?oc=5",
+   "quelle": "OP Online",
+   "zeit": "2026-12-11T11:05:00+00:00",
    "tag": null
   },
   {
@@ -4672,6 +4800,22 @@
    "tag": null
   },
   {
+   "id": "0c2f9f5e89855308",
+   "k": "nrw",
+   "titel": "Ein Zugang. Hunderte Verwaltungsleistungen. Für 18 Millionen Menschen: Nordrhein-Westfalen-Portal geht mit allen Funktionen an den Start - Land.NRW",
+   "t": "Das Nordrhein-Westfalen-Portal ist mit allen Funktionen gestartet. Es bündelt hunderte Verwaltungsleistungen für rund 18 Millionen Menschen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4ybmhuazM3UzFWTTZtV1VvQl9kWkFLUXpDcmlCNjVMQkRSSGNTeGsyNU1TLUlZNC1IRzQ3T2pQMDB0NGF0X2c?oc=5",
+   "quelle": "Land.NRW",
+   "zeit": "2026-12-11T00:20:14+00:00",
+   "tag": null
+  },
+  {
    "id": "fa768b38c796041b",
    "k": "trading",
    "titel": "OKX ACE Rückkauf zu 0,086 USDT: Was passiert jetzt mit deinen ACE? - CryptoTicker.io",
@@ -6407,152 +6551,6 @@
    "zeit": "2026-12-10T19:23:52+00:00",
    "tag": null,
    "auch": []
-  },
-  {
-   "id": "31b4ce7f96a64ca8",
-   "k": "trading",
-   "titel": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Abend leichter - Finanzen.net",
-   "t": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Abend leichter Finanzen.net",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUmJ6RWVEcEt5SWdWZXNtTWhiUS1Xc2U2aFNWWHc3SDV2THRva29BQzJicUhTY3dZZ0s1QWRuTDRLbzFhUDh2RU5ZVVhaeUdmWG9xRDJmRU9DbndfSzNCZUxCVWFXWG8tUTNuQVd6QTBkWHJsVnh5UGtGR3RIdENMeGtJRG5VeUtpMWh5eVV2LXhfRV9mVEUtM0p3cXFHUWpwT2xoUDI1ZmRRWnBOclk0V0psX2NiZw?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-10T19:23:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "351019925beef61f",
-   "k": "trading",
-   "titel": "Trump Media Technology Aktie News: Trump Media Technology am Donnerstagabend massiv unter Druck - Finanzen.net",
-   "t": "Die Aktie von Trump Media Technology gerät am Donnerstagabend stark unter Druck. Ursache wird in der Meldung nicht genannt.",
-   "e": "",
-   "tk": "DJT",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN1hSLXhDM3czYTAzSkpLN0E2eGhUY3dlN25OLW5YblpfZTg3dDgzRDVQeU5Pc1kxTTVPa0o1NUZUM2JnWWhKZ2NleDJuSk9rMjE2dG83LS1rTWxsQ29IZTluMTByN0xXeUZLSXJqUmVzX1lvSEdhNWRNN2NlU1k4OHE0clc4YW5La2E4ZG0tSkw1VDc4MC1lVm9jU0ROMlJEQTlKcHB3?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-10T19:23:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "461163a0112e9048",
-   "k": "trading",
-   "titel": "Gilead Sciences Aktie News: Gilead Sciences am Donnerstagabend mit Kurseinbußen - Finanzen.net",
-   "t": "Die Gilead-Sciences-Aktie notierte am Donnerstagabend mit Kursverlusten.",
-   "e": "",
-   "tk": "GILD",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWVVweG1qQTFiNmVrT2dRcFRqSWJFeVpUdTR3LWJ4RXdLSVJvRWhKQVBvVVlCXzIyMVZnSnVGUEtxTC1QZnJOS3lCa1BhSDBRUHVrY0hBSVViaHRZdDAyVmplQ2hJdG5YdFJVcy1NaUZmay1mT2s3S0dqa0FHd1N3NlBPRldDbS1LX0owaHhPLUdKR2lvZWh4UDREVWg?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-10T19:23:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "b7d26a5de066ccd2",
-   "k": "trading",
-   "titel": "Alphabet A (ex Google) Aktie News: Alphabet A (ex Google) am Donnerstagabend tiefer - Finanzen.net",
-   "t": "Die Alphabet-A-Aktie notiert am Donnerstagabend tiefer. Ursache wird in der Meldung nicht genannt.",
-   "e": "",
-   "tk": "GOOGL",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYzFFdXlCaXZ1OGxyaEtrdUM5ZUxSZF96T3o1QmFDNmpiZ0hfNDRDeFhmWUp3MG91SUliRXlVck5OWUxPTThlY3VJd1FESmt2am04THJpM25YcHBtdUtaWGxNNEZwdDF1eE9vXzNvYTI2akF2VDFZRjdHVzFCR0VEQlE1emx3akRFMThnY2J6UnVveTNWV1E?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-10T19:23:51+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "56ad5bdf1a862589",
-   "k": "trading",
-   "titel": "Eli Lilly Aktie News: Eli Lilly am Abend mit Abschlägen - Finanzen.net",
-   "t": "Die Eli-Lilly-Aktie gibt am Abend nach. Konkrete Ursachen nennt die Meldung nicht.",
-   "e": "",
-   "tk": "LLY",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmk1T2o1cGhkRkRoY01PQnRBN21rUjNlRkMtX09VUlQtWldEem41MjVoMWtzWWxxRDllUW5zNFZhWnBuWEkwNF9jOWZ6cnR6bjEzUFFrSnFaR0RNbHdhdzVqWURvdDhpZmFOalZkM05jTldoSjlyQVZablVvSWRzWkxyYk1zNjFjMTQ2VDNlX3o3YjVN?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-10T19:23:51+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "76b7d5e32442e6be",
-   "k": "welt",
-   "titel": "Golfstrom-Abschwächung: Konjunktur für Klimamärchen",
-   "t": "Forscher haben 72 Szenarien zu einer möglichen Abschwächung des Golfstroms durchgespielt; einige Beobachter sehen darin Entwarnung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wissen/erde-klima/klimaberichterstattung-was-passiert-wenn-der-golfstrom-schwaechelt-201764078.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-10T19:23:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "fc9ea873912e5609",
-   "k": "finanzen",
-   "titel": "Nach Fed & US-Inflationsdaten: Goldpreis und Goldminenaktien: Wie stehen jetzt die Chancen für 2027? - FinanzNachrichten.de",
-   "t": "Nach Fed & US-Inflationsdaten: Goldpreis und Goldminenaktien: Wie stehen jetzt die Chancen für 2027? FinanzNachrichten.de",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbHIyc3Bwd0drRXVIdFhjOGNVQzJ4OXZ0a0dmMUN4VmJKbXlia1hoYTV6V3RzemRWenAtWVlrMF81MTJaQjd4bXB2dWNfUy14Q2c1dFFVd09TdzNSdjVPYnpNdDgtaFFkTElZY2sxek83V05ocmdDT0RBNGxGTDF1ZncxR0ZWMmlNaTBPM3dGb0V4SzNWVEJiUTFkQmszS2t2ZXVKTy15Y0hURnk0ZE5OZjNKc0czb09EQ3o0YUowdzFFdmR4ZUxDU1ZxRG9DOGJUVEFLcV9wQllIc1MtMTdfeC14SEtfZk9zN0hzVVhuN3FHOXVaX3pvcGN3?oc=5",
-   "quelle": "FinanzNachrichten.de",
-   "zeit": "2026-12-10T19:23:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "08bc0eb4f82488d1",
-   "k": "deutschland",
-   "titel": "„Der Deutsche Bundestag ist der Ort der Debatte und nicht des Aktivismus“",
-   "t": "Bei der Befragung des Bundeskanzlers im Bundestag kam es in dieser Woche zu mehreren Tumulten im Plenarsaal.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b1af96d7d6861a3dd48b8c9/tumulte-bei-merz-befragung-der-deutsche-bundestag-ist-der-ort-der-debatte-und-nicht-des-aktivismus.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-10T19:22:16+00:00",
-   "tag": null
-  },
-  {
-   "id": "d2bd2e14ddf709ef",
-   "k": "finanzen",
-   "titel": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-   "t": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-10T19:21:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6575,7 +6573,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Welt",
@@ -6590,7 +6588,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 36
+    "n": 35
    },
    {
     "name": "FAZ Finanzen",
@@ -6661,7 +6659,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "The Block",
@@ -6708,7 +6706,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 22
+    "n": 21
    },
    {
     "name": "Google News Nasdaq Futures",
