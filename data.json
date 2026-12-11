@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-11T17:31:16.847948+00:00",
+ "aktualisiert": "2026-12-11T17:46:17.000953+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.690 $",
-   "delta": -1.962745302805695
+   "wert": "46.840 $",
+   "delta": -1.7003558271275305
   },
   {
    "name": "Ethereum",
-   "wert": "1.439 $",
-   "delta": -2.3979591412520365
+   "wert": "1.442 $",
+   "delta": -2.2239850167309334
   },
   {
    "name": "Gold",
    "wert": "3.735 $",
-   "delta": -0.29900284804654786
+   "delta": -0.2856545648098008
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.101",
-   "delta": 0.7785373188625488
+   "wert": "7.104",
+   "delta": 0.8117449653965769
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.396",
-   "delta": 1.6024863362692932
+   "wert": "26.412",
+   "delta": 1.6620819059285141
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "23,24",
-   "delta": -11.399159719472141
+   "wert": "23,44",
+   "delta": -10.636674002772228
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.690 $",
-   "delta": -1.962745302805695
+   "wert": "46.840 $",
+   "delta": -1.7003558271275305
   },
   {
    "name": "Ethereum",
-   "wert": "1.439 $",
-   "delta": -2.3979591412520365
+   "wert": "1.442 $",
+   "delta": -2.2239850167309334
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -4.383524461048831
+   "delta": -4.219643549646954
   },
   {
    "name": "Rohöl WTI",
-   "wert": "77,11 $",
-   "delta": -5.860094551954953
+   "wert": "77,09 $",
+   "delta": -5.884511593959374
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,102 @@
   ]
  },
  "items": [
+  {
+   "id": "d5ce324214896840",
+   "k": "welt",
+   "titel": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+   "t": "Trump erklärt, Putin habe einer Waffenruhe über die Feiertage zugestimmt. Laut Trump wurden außerdem Details eines Gefangenenaustauschs mit 3.404 Personen zwischen Russland und der Ukraine festgelegt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-11T17:44:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "4cdf12f70adc1cef",
+   "k": "welt",
+   "titel": "Israel’s new administration revives detention policy for violent West Bank settlers",
+   "t": "Die neue israelische Regierung will eine alte Praxis wieder einführen, gewalttätige Siedler im Westjordanland in Haft zu nehmen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/11/us-news/israels-new-administration-revives-detention-policy-for-violent-west-bank-settlers/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-11T17:35:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "6b370581088d8eb4",
+   "k": "usa",
+   "titel": "Stopgap spending bill passes Senate test, all but avoiding government shutdown",
+   "t": "Der US-Senat stimmt mit 85 zu 14 Stimmen für ein Übergangshaushaltsgesetz, das die Regierung bis zum 19. März finanziert. Ein Shutdown wird damit vorerst abgewendet.",
+   "e": "Die Übergangsfinanzierung verschiebt den Streit über den Haushalt; die endgültige Verabschiedung im Repräsentantenhaus ist damit noch nicht sicher.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/11/us-news/stopgap-spending-bill-passes-senate-test-all-but-avoiding-government-shutdown/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-11T17:34:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "32c81249a413814e",
+   "k": "usa",
+   "titel": "Fed's Cook fears White House hearing into fraud allegations 'an ambush': lawyer - France 24",
+   "t": "Die Anwältin der Fed-Gouverneurin Lisa Cook bezeichnet eine geplante Anhörung des Weißen Hauses zu Betrugsvorwürfen als Falle. Cook soll damit aus dem Amt gedrängt werden.",
+   "e": "Der Streit um Cook ist ein Teil des Konflikts zwischen dem Weißen Haus und der unabhängigen Notenbank Fed.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZFFCRU5zUXdwU0MyRi03cjRKM0dYNlpmcnZ0TXhBOEJCVkNGZDhzSm52WnhvOVpXNkp2bS04dVh4Qnl5YVhVbmJENXVEZWxIU0tQdDEzVV8zYk5qZV8weVBfa21tN1JHekdmUV9WZFFHYWRacEpPODEyR0Z0V2Nwd3JHTWZWVG5YUzZCeDBUMEd4cEtSVHZhZ2pqeFpKVDBjWUpOeFM1LVFTcG5YM25KUWs1TVRSN0hlTXB4MjV3OVk?oc=5",
+   "quelle": "France 24",
+   "zeit": "2026-12-11T17:33:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "7768fc8f0ad25adc",
+   "k": "finanzen",
+   "titel": "Higher rates do pose a threat to US fiscal sustainability - The Hill",
+   "t": "Ein Beitrag von The Hill argumentiert, dass höhere Zinsen die Tragfähigkeit der US-Staatsfinanzen gefährden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjVUl3NHZFYjM4Qy1ReHlILW1zYTM4dDlpbFBIX3FhQU9PN1lra3dWcDM4OTdHQ0lad3ZjUUl5OENTRGpFdDZDSkFQLTJ3TjV2RjRYVzhreWRxeVpWakxWQWt2eGlnYlV0Z0xQYUtNcmhCeE1kZFow0gF8QVVfeXFMT0hyWTNkZFllS1BYSTlsUEMzdVJBVEloVEtTMFRIWmRMS1FTekVDUTd1b3ZxVl9SUFpiQkxjbzBJdURleXZvWkRrVHJkZkNQOVFUM1lUYlgxVXJLVGpld0lCODZodERCVnJSRHkyNXdGN0FfRkZGakxNN3F2eA?oc=5",
+   "quelle": "The Hill",
+   "zeit": "2026-12-11T17:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "d52a9246ed84ddeb",
+   "k": "welt",
+   "titel": "+++ Ukraine-Krieg +++: Putin stimmt laut Trump zwei zeitlich begrenzten Waffenruhen zu",
+   "t": "Laut Trump stimmt Putin zwei zeitlich begrenzten Waffenruhen zu. Bei einem russischen Angriff auf Busse in Saporischschja starben 25 Menschen, und der ukrainische Notenbankchef ist zurückgetreten.",
+   "e": "Der Rücktritt des ukrainischen Notenbankchefs fällt in eine Phase, in der Krieg und Grenzschließungen die Wirtschaft und das Finanzsystem belasten.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-putin-stimmt-laut-trump-zwei-zeitlich-begrenzten-waffenruhen-zu/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T17:24:44+00:00",
+   "tag": null
+  },
   {
    "id": "f191de927f862de7",
    "k": "usa",
@@ -198,6 +294,22 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenJFQ3NDcW9aZ2J1NG1JYzl6by1Tc1pkWFB6R2IyWFRqU3FKT2dBLVdwaTZ5VW1rMjcxX2d3aGZrNGlxb0tXczNnV2VxaEpFR2NNdVBialBONnBxU0JrU2c5YjFXdjdFMFpxZEQxOENFYVdvQnd0RmgxMzA0LXJtQTZKbHNRenR3UkF6VE9NUHloZ2prb3c?oc=5",
    "quelle": "www.krmsradio.com",
    "zeit": "2026-12-11T17:21:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "15a9089da825af52",
+   "k": "trading",
+   "titel": "The CoreWeave panic is overdone. Here's why",
+   "t": "Ein CNBC-Kommentar argumentiert, dass die Angst vor einem Kursrutsch bei Neocloud-Anbietern wie CoreWeave übertrieben sei.",
+   "e": "",
+   "tk": "CRWV",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-11T17:21:08+00:00",
    "tag": null
   },
   {
@@ -438,6 +550,22 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LalE0T0FyeWxWYi0tZWVhQjc4VFVjTzZGWlBuTzEzQ1JJcWtucXJoWmtMZEVCdVI5T3ZWQi1HdG9ldURLcXRyUndFbTdlZlZPQnhRN1ZseWFLeXpaenh4cFZUdGY0alFkcVJ2ZGdsWQ?oc=5",
    "quelle": "Axios",
    "zeit": "2026-12-11T16:56:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "aa4ecac9b7d760e3",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Haus an Heliumballons: Moerser Ballonfahrer fliegt wie bei Pixar - tagesschau.de",
+   "t": "In Moers ist ein Ballonfahrer mit einem Haus an Heliumballons unterwegs. Die Meldung ist eine Lokalnachricht ohne weitere Folgen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM0dFVjNtT1pTNUlsdklzSERNSzU1czZ4cnl2eHpCU3FleGdLeU5SZVZZYTBMZ1ZGYl80NGVxOGxoN08xR0R4ZFpwRWJiUXFVQzFvRVNkck1DUU1jTG9nY1RORXdOUG5VVGlMcGFfZjZFOEpxeTBTbXNWN2hvY19DLWtlT2w5YnZvXzBpTDVuX0kzTDhwLWxnYk9FRFVMeDlHUmVoX09yM0VVdm5kSW1ycWxkOWNvZEZnZzRNMHhaSFAxVUlhOWE2dlA1TG1CTlNyOEhz?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-11T16:54:34+00:00",
    "tag": null
   },
   {
@@ -934,6 +1062,22 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjB2T0lGaGhiYk1YRFRMa2pQYVpSWmJRODRUOEZnTXhVSnhWbHoyV1ZKWjVaanhITHZZNzhHZGdwSHFXX2VqeV9iaFBCeGxXd1dkeVRjdU01UnZyQmRvTnlPdEh5QzZsVGt4UW0zY0Uwbm1OWE9WSzBJelFUWWlkekh4Szg4b1lQMzVMOTJRdw?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-11T16:16:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "c0b91aab1ae84a49",
+   "k": "finanzen",
+   "titel": "Sam Dickie: Fisher Funds expert on the US Federal Reserve raising interest rates in final meeting of the year - Heather du Plessis-Allan Drive - iHeart",
+   "t": "Ein Experte von Fisher Funds kommentiert eine von ihm genannte Zinserhöhung der US-Notenbank in deren letzter Sitzung des Jahres. Die Angabe stammt aus einem einzelnen Radiointerview.",
+   "e": "Vor einer Übernahme dieser Angabe sollte die offizielle Mitteilung der Fed geprüft werden.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFdIYXBGbnVNZ3dybFJyMFU2cEFSTDJoTlRSUGt2bHZQZmxZTUF6WWZTTTRjdDVidDN2cm9oOHhpbkpPZ2dsd2xEOUNUUlhpOUZSTnBWcW1tVVVfWmZNVG1lNVlRbk9CNGZ1TWhRZmhob2h6RjRJLUtLWk4wMEQtUGdXdG5EeTlPVURrSWZGZWRsQWowQjFhVktmOEp6Vm9CTFU4LW1mX1luOUx1dHQ0Yk1uSlFGZw?oc=5",
+   "quelle": "iHeart",
+   "zeit": "2026-12-11T16:15:33+00:00",
    "tag": null
   },
   {
@@ -2396,6 +2540,22 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbFFtOEw1akpfR1pINFdYUGRmSjNjeHNCTDdOT1dkQ3dIRVkzV3ROZnZFaGsyaHlkUXdlQmFSZlhFd29HR2NNSThTMVVaemdwT1hiU3Y0cDRqbGxUZmZUNno3STJkRnpHM01MUDdCYXcycnFxYU5kbFJyY0pYVFVDdzFrWE84VTVERDBqbnJ4dGpUWlVOU3R1X3FoNWVTM0JTeFdUYnR0WkR2M2VSVnA2WEtuWW16NWU1akln?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-11T14:29:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "fcac55bee675b6f6",
+   "k": "finanzen",
+   "titel": "Globaler Devisenmarkt-Überblick: Fed-Zinserhöhungen und Öl bei 76 $ - FinanceFeeds",
+   "t": "Ein Marktüberblick zum globalen Devisenmarkt nennt Erwartungen zu Fed-Zinsen und einen Ölpreis von 76 Dollar.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVWFTUTJ1a0xxNHFOZ1BIX3VJN3R6Sk1NSzMwTk1VazZmVDdxbXEtQnJSU1RaMFJsR0IzVU1DZmFnV29tR2VxWDVmNVR4R1B5ckFiWXhGVXl6WGVNTkVxb1NvYUZxQlFxcURyTGFmdXRDenZVcnFKVzRrUGVIbVNzNHJVTGZOdTE3NXlDQWMwV0h1NWFLQnc?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-11T14:27:45+00:00",
    "tag": null
   },
   {
@@ -6398,168 +6558,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-11T08:34:24+00:00",
    "tag": null
-  },
-  {
-   "id": "e088d1063e1c0561",
-   "k": "trading",
-   "titel": "Stellantis Scraps Sale of Canada Plant After Reaching Deal With Government",
-   "t": "Stellantis verzichtet auf den Verkauf seines Werks in Brampton (Kanada) nach einer Einigung mit der Regierung. Vereinbart ist eine dreijährige Vereinbarung zur Wiederaufnahme der Produktion.",
-   "e": "",
-   "tk": "STLA",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/americas/stellantis-scraps-sale-of-canada-plant-after-reaching-deal-with-government-7d5796ba?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-11T08:33:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "9655a4db54a97346",
-   "k": "deutschland",
-   "titel": "Einstellungsstopp für Polizisten – Sachsen-Anhalts Finanzminister verteidigt Haushaltssperre",
-   "t": "In Sachsen-Anhalt gilt wegen einer Haushaltslücke von einigen Millionen Euro ein Einstellungsstopp für Polizisten. CDU und SPD kritisieren den Sparkurs.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b1ba334ab5ac9bfce4cd801/afd-in-sachsen-anhalt-einstellungsstopp-fuer-polizisten-finanzminister-verteidigt-haushaltssperre.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-11T08:31:18+00:00",
-   "tag": null
-  },
-  {
-   "id": "ed6d1659c6737a71",
-   "k": "trading",
-   "titel": "Dax aktuell: Dax rutscht zeitweise unter die Marke von 25.000 Punkten",
-   "t": "Der Dax fällt zeitweise unter 25.000 Punkte und verliert mehr als 600 Punkte. Als Gründe nennen die Berichte Zinssorgen und Zweifel an der Finanzierung von KI-Projekten.",
-   "e": "Ein Rückgang von über 600 Punkten ist ein deutlicher Tagesverlust im Leitindex und betrifft den Gesamtmarkt.",
-   "tk": "DAX",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-leitindex-faellt-zeitweise-unter-marke-von-25.000-punkten/100277000.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T08:30:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "f5b0c41af3e2bf9a",
-   "k": "trading",
-   "titel": "AKTIE IM FOKUS 2: Nvidia im Tech-Kursrutsch vor neuem Tief seit Mai 2025 - Finanzen.net",
-   "t": "Nvidia-Aktie fällt im Tech-Kursrutsch auf ein neues Tief seit Mai 2025.",
-   "e": "Der Rückgang reiht sich in eine allgemeine Schwäche bei Technologiewerten ein, die auch durch den restriktiven Fed-Ausblick belastet wird.",
-   "tk": "NVDA",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWE1ZUDdLSG5WTkkzLXZ0b1NxLXZyRjNiM1A2aTVsQXpJcmo4V29iQ21LckpIRmhjR0Z1aWYzR1QwQmpqNUNOWHRrMkh5Rm54Vm9UT1dhWGZpWVAxdkRkUWVMRDZmVEJzLUxYX3FrQ2M2RTBWaTAwNllYUGx4M1YtZXB2eTNhWGRhTlpGZTlUWU1VZVBOQTR0MkhzdHJJNlM0Ylh1cVQxYTNMT195RjlHZjc0S0QwZGJXNGszY2JIaw?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-11T08:27:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "babae81500edc065",
-   "k": "trading",
-   "titel": "Steyr Motors Aktie News: Steyr Motors präsentiert sich am Vormittag fester - Finanzen.net",
-   "t": "Die Steyr-Motors-Aktie notiert am Vormittag fester. Eine konkrete Ursache nennt die Meldung nicht.",
-   "e": "",
-   "tk": "STM",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2ZDN1hMWVZsU19heDNBV3BNY3BHTEhqRk44UFQxbUpnYmpqTXhUV0RhLXJHbV9GVnRSXzQyNENXMW5iM1dzLUJEQjl2Zms4RHllY2xGUVZqaU45NU5QdkNYX2xQZ2pwcUNhWXVkbU9ja2RHdXd1TmhRUmhrdzAwemdlREhlT0VmMnZyN3ZtR2pFZEdudWtHSQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-11T08:26:31+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "b3930dbd5d94eeae",
-   "k": "trading",
-   "titel": "Heidelberg Materials Aktie News: Heidelberg Materials tendiert am Freitagvormittag tiefer - Finanzen.net",
-   "t": "Die Heidelberg-Materials-Aktie notiert am Freitagvormittag im Minus.",
-   "e": "",
-   "tk": "HEI",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFQ1aExTeGp6ckdxeE1UN2ZTejhrMTdjeVJ6eTVObkE4WlFTZXZkVWllUXJOZTJNMG0wcjBwZHc0X1BxU3dVZHBRMmxWbmhBekhFMm1mY0NlWmdGNWNSWVBUX2NJbWUwd0JMZHdLNk1YNENSNjBDYW9nRGRDeUNQLUZrNUZzX0FvMVpFalcyM215bVBQVkg3MXFMX2JsbTBBOGFJ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-11T08:26:30+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "f7ce0e39a4551574",
-   "k": "trading",
-   "titel": "Deutsche Bank Aktie News: Investoren trennen sich am Freitagvormittag vermehrt von Deutsche Bank - Finanzen.net",
-   "t": "Investoren trennen sich am Freitagvormittag vermehrt von der Deutsche-Bank-Aktie.",
-   "e": "",
-   "tk": "DBK",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVWU5OUFSUXlYZ2sxVFNBRXRTa1k5SkR0SkJaeVRXdGh3bkJFaFZ0Tm9DZDQ1cWY1LUx0OHdac0xpUXJDbzdXQkx2eDI0UEJvNzZOcV9xcFkwS0doenRqNjhpcGdVUkpDZXJTY3FhSjMzdUhsQVN5d0lGd3BIWGdGR2FVcXFJUUY5aS15LXFYNDV3RDV2VEtzQlRB?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-11T08:26:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "c00725a80b899b72",
-   "k": "trading",
-   "titel": "Henkel vz Aktie News: Henkel vz am Freitagvormittag billiger - Finanzen.net",
-   "t": "Die Henkel-Vorzugsaktie notiert am Freitagvormittag im Minus.",
-   "e": "",
-   "tk": "HEN3",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHpvbFhFalpQcmYtdndxMzB0QUVKM2dGVkx6Q3lIR28xaDNEWVdfbXRZVFN3bXUzWHJrLUdaelJzZ21kTDFSZE1XVmtfMmkycmllb0Fja1c0bEZ6ODR0Rk0xbTBSaFJEYkMxN0dPWEhNWnRwY3BKa0J1OTlwZzZ3cU13YlpRX3dTODZhVWt3WXgxUXhQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-11T08:26:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "13343222796dbdb5",
-   "k": "trading",
-   "titel": "Daimler Truck Aktie News: Daimler Truck verliert am Vormittag - Finanzen.net",
-   "t": "Die Daimler-Truck-Aktie verliert am Vormittag an Wert.",
-   "e": "",
-   "tk": "DTG",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOWJYV2J1S3d4Wml0d2FFd2hoS1Nhd3FvU2VqTVl2Vk94LUZVT3RmM1BrZUQzZWlxS29hWXVYVEdYR0huYWc5VUt1V0ItN2RuRVZ4T0FaQ0JoakZ5YWs5UG5CZ3BJQlZMeHhlUXpFQ1lZUEpuWHUzVEUtQjFFeHpPdE54US1ycUg3WkJjWVZmTUhLSE1YNDVXVnRn?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-11T08:26:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "1e40c033876e1701",
-   "k": "trading",
-   "titel": "Fresenius Medical Care (FMC) St Aktie News: Fresenius Medical Care (FMC) St am Freitagvormittag mit Kurseinbußen - Finanzen.net",
-   "t": "Die Aktie von Fresenius Medical Care verliert am Freitagvormittag an Wert.",
-   "e": "",
-   "tk": "FME",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2Z5N18ySllhdWxPSnJvWGtmYWhrTDZONGZLNTlHYWRrb2l6TFNKbUs0WFV0d1lyeDlsRk56X1VSdkQyVnBmcXdMbUx3b2RrNTVjcXZHd1hVRDNSVlJIb254TDM3VTlTVXQtTXVfTVU0djZWS2h3VzI0c08zY3htZzZZT2s2VjJaYU92TkQyRjdyVXZDQllrRTdPMk4tOUptMTlQdnl3?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-11T08:26:30+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6622,7 +6620,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "CNBC Finance",
@@ -6684,7 +6682,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 9
+    "n": 8
    },
    {
     "name": "CNBC Investing",
@@ -6715,7 +6713,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 9
+    "n": 10
    },
    {
     "name": "Google News Nasdaq Futures",
