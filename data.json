@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-11T20:31:24.471771+00:00",
+ "aktualisiert": "2026-12-11T20:45:59.001528+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.493 $",
-   "delta": -1.973017960477414
+   "wert": "46.561 $",
+   "delta": -1.7781876379084678
   },
   {
    "name": "Ethereum",
-   "wert": "1.437 $",
-   "delta": -2.270369265759278
+   "wert": "1.439 $",
+   "delta": -2.0435766976073393
   },
   {
    "name": "Gold",
-   "wert": "3.741 $",
-   "delta": -0.12547516596875807
+   "wert": "3.744 $",
+   "delta": -0.042715809900895074
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.071",
-   "delta": 0.350527652423982
+   "wert": "7.081",
+   "delta": 0.48747371612198886
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.272",
-   "delta": 1.1223499699777983
+   "wert": "26.320",
+   "delta": 1.3093160101913748
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "23,93",
-   "delta": -8.768583996857494
+   "wert": "24,05",
+   "delta": -8.311092566837551
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.493 $",
-   "delta": -1.973017960477414
+   "wert": "46.561 $",
+   "delta": -1.7781876379084678
   },
   {
    "name": "Ethereum",
-   "wert": "1.437 $",
-   "delta": -2.270369265759278
+   "wert": "1.439 $",
+   "delta": -2.0435766976073393
   },
   {
    "name": "Solana",
    "wert": "56 $",
-   "delta": -5.260051355805833
+   "delta": -5.075350304107159
   },
   {
    "name": "Rohöl WTI",
-   "wert": "76,87 $",
-   "delta": -6.1530990560080046
+   "wert": "76,94 $",
+   "delta": -6.067639408992531
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,70 @@
   ]
  },
  "items": [
+  {
+   "id": "3c2302f5ca60c7b9",
+   "k": "usa",
+   "titel": "Multiple Casualties in Milwaukee Mosque Shooting",
+   "t": "Bei einer Schießerei an einer Moschee in Milwaukee gibt es mehrere Verletzte. Polizei und Sheriff sind vor Ort im Einsatz.",
+   "e": "Die Lage ist frisch; Hintergrund, Täter und Motiv sind laut Meldung noch unklar.",
+   "tk": "",
+   "p": false,
+   "s": 8,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/us-news/multiple-casualties-in-milwaukee-mosque-shooting-711c299e?mod=rss_usnews",
+   "quelle": "WSJ USA",
+   "zeit": "2026-12-11T20:42:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "b50aee56c6c189f7",
+   "k": "trading",
+   "titel": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+   "t": "Nvidia-Chef Jensen Huang verärgert erneut den US-Kongress. Handelsminister Howard Lutnick steht ebenfalls unter Druck und soll nächste Woche im Kapitol aussagen.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-11T20:31:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e95d621cbc336363",
+   "k": "finanzen",
+   "titel": "Arbeitsplätze verschwinden: Was bleibt übrig von der deutschen Autoindustrie?",
+   "t": "Die deutsche Autoindustrie baut Arbeitsplätze ab. Die FAZ beschreibt die Krise der größten Industriebranche des Landes und nennt erste Hoffnungszeichen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/was-bleibt-uebrig-von-der-deutschen-autoindustrie-201755400.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-11T20:29:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "9ae13f2ce9795b9d",
+   "k": "deutschland",
+   "titel": "AfD: Siegmund erwägt Cybertruck von Tesla als Dienstwagen",
+   "t": "Sachsen-Anhalts Regierung will prüfen, ob der in Deutschland nicht regulär zugelassene Tesla Cybertruck als Dienstwagen genutzt werden kann. Zugleich wirbt Ministerpräsident Siegmund bei Tesla um Investitionen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/afd-siegmund-erwaegt-cybertruck-von-tesla-als-dienstwagen/100277190.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T20:29:54+00:00",
+   "tag": null
+  },
   {
    "id": "d229fbb205ab0944",
    "k": "finanzen",
@@ -1447,6 +1511,22 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYkVIWE5SeUV3WjlqZ1l1OUNLeUFzUllPV1BnRmQ1ZjBFMHBackVuTUFLNzNKaFBRMkxXMnI1VzRTR3p3UVNQZFNqeXVDVFBWUWU0VHRGb0ZjMl9GVmVhcS1vMnhUYm1hbWZDSUlmempfbjN1SXFpbEtSTkxOQWx1aERrWHAtZF9jNDNNUmNSWmtHMUF6em1JUDJERlVlU3M?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-11T17:26:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "d71f2f31f1be7cc2",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: 2.500 Menschen gegen AfD auf dem Domplatz - tagesschau.de",
+   "t": "Auf dem Domplatz haben rund 2.500 Menschen gegen die AfD demonstriert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ0dQZnhudGc5RWxLemttek5NVnpXVzdlaUNteXJqYjhrQS1MRV9oVk0xYXh5aV9oVmRsZ1c1N1R1Z3c1S1pQX2tod0Y0NmtTQUlGcWZXek8ybmhwak1NajJvU2ptQmpUM2VHc09VWE01LVdyWXVvSlE3OU5BUkFFbi1xazlJMmJhSzQyWExwdENEVHVIdkhrVFJ1OXVqVW1ueVBlRk1vUHdLOFFvNC0zTmt3ZUlyQi16cEFVMkxNNUFHWHlfWnJEaWk4cDA4RUtT?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-11T17:26:00+00:00",
    "tag": null
   },
   {
@@ -6475,86 +6555,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-11T11:01:56+00:00",
    "tag": null
-  },
-  {
-   "id": "cf1955fbca9d5873",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Nach Sanierung: Bahn fährt wieder zwischen Wiesbaden und Troisdorf - tagesschau.de",
-   "t": "Die Bahnstrecke zwischen Wiesbaden und Troisdorf ist nach einer Sanierung wieder in Betrieb.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ0V3djRmVHJCTWlLOXZ1Vm92dTlXTjJGSmtEaEx1OFFhOUZaR2tuXzJuNEhCemRpTEVZYldkNTlFT0Z4N2VZbEh4MV9yc2Vjb3dmaEVnb0RIdzlvQ01RQTZ4bFRZYnlnb0hTVk1xTFhraGs5ZGV5ZE5hdWhQeEpxek9VTnJFVkFocTc3bEo4TWNmU0s4M2xNMlM2YlZTOVV1dVY2aVlncDgtMW5idGRyNU5MRzRFdmJ6SmhvMGs1dlNtLVhhOFR6ZGJjX0dHYjY5c2d1SXo1bw?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-11T11:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5178cbbad5efa153",
-   "k": "trading",
-   "titel": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Donnerstagnachmittag - Finanzen.ch",
-   "t": "Am Donnerstagnachmittag zeigten Bitcoin, Ripple, Bitcoin Cash und Ethereum laut Finanzen.ch unterschiedliche Kursbewegungen.",
-   "e": "",
-   "tk": "BTC,XRP,ETH",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONG5VRzhGZjZERVBRNVNxNzRvcVQ2dzllZUN0cExqVnhzanAtdkg1VXBNSnNGSDlKZG14eGV3WEVIRFdRZjRQUVNYc1lOUGwwVEpQdmhtbGFLcV9qSjZuNDJDRkZNRjBtMHpMeWNVVUdjdktFX3p6WlVsSlkxYzFUbXY1emRabG1BTlhET2VhbGNkT1dfckJET2NUcDNTVklIRWphZ0ZMOWFIbXUyZDl6WXRodWdsejMzcElKYVQ5MlFjMnJLd0JwNTVUMGhLQ2luSGtRdl9Vd3RzTVdWamRuNEZ5RQ?oc=5",
-   "quelle": "Finanzen.ch",
-   "zeit": "2026-12-11T10:57:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "997757be12cbd9d8",
-   "k": "deutschland",
-   "titel": "Reform: Wie viel Netto bleibt Ihnen 2027 vom Gehalt?",
-   "t": "Ein Handelsblatt-Überblick zeigt, wie sich das Nettogehalt 2027 durch das Reformpaket der Bundesregierung für Singles, Ehepaare und Eltern verändert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/deutschland-wie-viel-nettogehalt-ihnen-nach-den-reformen-2027-bleibt/100260104.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T10:52:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "f7aa5834e2d99034",
-   "k": "usa",
-   "titel": "„Stärke, Gewalt und Macht“ – Das radikale Weltbild des neuen Strippenziehers im Weißen Haus",
-   "t": "Ein Porträt von Stephen Miller, der seit vier Wochen Stabschef im Weißen Haus ist und dort die Politik des Präsidenten maßgeblich lenkt. Der Beitrag beschreibt seine Ideologie und deren Einfluss auch auf Europa.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/plus6b1122cb353db69bd541f306/stephen-miller-staerke-gewalt-und-macht-das-radikale-weltbild-des-neuen-strippenziehers-im-weissen-haus.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-11T10:51:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "1b69855a14290189",
-   "k": "welt",
-   "titel": "Auf Druck von Vox: Spanien steht vor einem außenpolitischen Kurswechsel",
-   "t": "Die spanische Partei Vox drängt auf eine ‚Mittelmeerallianz‘ mit Italien und Frankreich. Vox-Chef Abascal besucht dafür Ministerpräsidentin Meloni.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ausland/vox-pp-koalition-spanische-allianz-mit-le-pen-und-meloni-accg-201766387.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-11T10:50:53+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6577,7 +6577,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 15
+    "n": 14
    },
    {
     "name": "Welt",
@@ -6592,7 +6592,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 35
+    "n": 34
    },
    {
     "name": "FAZ Finanzen",
