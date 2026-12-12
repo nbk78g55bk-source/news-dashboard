@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12T05:15:44.722057+00:00",
+ "aktualisiert": "2026-12-12T05:31:02.176523+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.623 $",
-   "delta": 2.00538958715391
+   "wert": "47.545 $",
+   "delta": 1.9035350680453205
   },
   {
    "name": "Ethereum",
    "wert": "1.459 $",
-   "delta": 0.6569740643188419
+   "delta": 0.7604987550696513
   },
   {
    "name": "Gold",
-   "wert": "3.753 $",
-   "delta": 0.20289260165535783
+   "wert": "3.744 $",
+   "delta": -0.05606409313765326
   },
   {
    "name": "EZB Zins",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.623 $",
-   "delta": 2.00538958715391
+   "wert": "47.545 $",
+   "delta": 1.9035350680453205
   },
   {
    "name": "Ethereum",
    "wert": "1.459 $",
-   "delta": 0.6569740643188419
+   "delta": 0.7604987550696513
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": 0.17721116624308753
+   "delta": 0.5681965907484554
   },
   {
    "name": "Rohöl WTI",
@@ -1398,6 +1398,22 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1VwYlVxS3h5d3lDUVlYQ3JWU1VWeGFQNE05MDM1dmJsMkYtYS1PSEZzakZsdkZNYnZGVW9scGVLbW5IcXZXSmM1NUdfal9hR1c3Q21qMVZ5dnBrRjhTTFJrOGR0UTh0VW9kRERZVzJaYUpoOWFzZUVrNnFWekhiOUlFTmtXTENZTEUtMw?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-11T23:48:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "a1805f5f2dac3188",
+   "k": "trading",
+   "titel": "Nasdaq 100 futures price on December 14, 2026 - Robinhood",
+   "t": "Reine Kursseite für Nasdaq-100-Futures zum 14. Dezember 2026. Die Meldung enthält keine Nachricht und keinen Kursauslöser.",
+   "e": "",
+   "tk": "NQ",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdFdFcTF1bGtITzVRVzZCYW5XQzFTTWpLQzN6ZjJFZk4xWmRyU3ZQWHRfZTlId1dERHliMVBMVGlJNURaT1N2b1J4SG04RDZ5RThCVHZoLTRlUzBvTmRhdjg0ZmhyNEV6dnFSbzRDU0h5Z0N1Q1ZNMFc4dm9RYXpSbWtTdEUyQmNrR2V0U0lwM2tvaDJZdjN2ZXFrOGF3czAzdjRjcWJFblRldGlteWVfWVo0SzM2MFlnaFZieVJ3?oc=5",
+   "quelle": "Robinhood",
+   "zeit": "2026-12-11T23:43:03+00:00",
    "tag": null
   },
   {
@@ -6530,22 +6546,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-11T14:09:00+00:00",
    "tag": null
-  },
-  {
-   "id": "b3327743ca8026c2",
-   "k": "welt",
-   "titel": "Wie stark El Niño jetzt schon wirkt - und was noch droht",
-   "t": "El Niño ist in Asien und Ozeanien die stärkste je gemessene Saison. Südostasien leidet unter Dürre und Waldbränden, in Australien wird eine heftige Hitzewelle erwartet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/wissen/klima/el-nino-auswirkungen-asien-ozeanien-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-11T14:08:33+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6588,7 +6588,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 14
+    "n": 12
    },
    {
     "name": "NZZ",
@@ -6695,13 +6695,14 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 9
+    "n": 8
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6731,7 +6732,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "Google News Fed",
