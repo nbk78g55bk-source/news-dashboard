@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12T23:01:11.041834+00:00",
+ "aktualisiert": "2026-12-12T23:17:09.821868+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.051 $",
-   "delta": 2.7479837550807744
+   "wert": "47.528 $",
+   "delta": 1.4698937488965733
   },
   {
    "name": "Ethereum",
-   "wert": "1.469 $",
-   "delta": 1.638043337363146
+   "wert": "1.456 $",
+   "delta": 0.7181717011292417
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.051 $",
-   "delta": 2.7479837550807744
+   "wert": "47.528 $",
+   "delta": 1.4698937488965733
   },
   {
    "name": "Ethereum",
-   "wert": "1.469 $",
-   "delta": 1.638043337363146
+   "wert": "1.456 $",
+   "delta": 0.7181717011292417
   },
   {
    "name": "Solana",
-   "wert": "58 $",
-   "delta": 0.8724433754334328
+   "wert": "57 $",
+   "delta": -0.35715672042611696
   },
   {
    "name": "Rohöl WTI",
@@ -6620,7 +6620,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 13
+    "n": 12
    },
    {
     "name": "CNBC Finance",
@@ -6702,53 +6702,63 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 1
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 36
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 16
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 15
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [],
