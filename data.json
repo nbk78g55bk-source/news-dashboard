@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12T02:15:59.355095+00:00",
+ "aktualisiert": "2026-12-12T02:31:03.393527+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.424 $",
-   "delta": 0.834068402933957
+   "wert": "47.419 $",
+   "delta": 0.5306890996971857
   },
   {
    "name": "Ethereum",
-   "wert": "1.456 $",
-   "delta": 0.21882323364406436
+   "wert": "1.455 $",
+   "delta": -0.21702553543005187
   },
   {
    "name": "Gold",
@@ -66,7 +66,7 @@
   {
    "name": "DAX",
    "wert": "25.316",
-   "delta": -2.53956946562659
+   "delta": -1.1304440820010364
   },
   {
    "name": "VIX (Angstbarometer)",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.424 $",
-   "delta": 0.834068402933957
+   "wert": "47.419 $",
+   "delta": 0.5306890996971857
   },
   {
    "name": "Ethereum",
-   "wert": "1.456 $",
-   "delta": 0.21882323364406436
+   "wert": "1.455 $",
+   "delta": -0.21702553543005187
   },
   {
    "name": "Solana",
-   "wert": "58 $",
-   "delta": -0.9115522708306097
+   "wert": "57 $",
+   "delta": -1.2653612165591284
   },
   {
    "name": "Rohöl WTI",
@@ -137,6 +137,22 @@
  },
  "items": [
   {
+   "id": "dc8342d6918394a5",
+   "k": "welt",
+   "titel": "Cyberangriffe: Hacker erbeuten Daten von mehr als 575.000 Billigflieger-Kunden",
+   "t": "Hacker haben Daten von mehr als 575.000 Kunden von Billigfluggesellschaften erbeutet. Betroffen sind laut Meldung Ryanair, Wizz Air und Jet2 über einen Datenleck beim Zahlungsdienstleister Apexx. Gestohlen wurden unter anderem Namen und Kontaktdaten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/cyberangriffe-hacker-erbeuten-daten-von-mehr-als-575.000-billigflieger-kunden/100277225.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-12T02:21:38+00:00",
+   "tag": null
+  },
+  {
    "id": "ca58dc74e780624d",
    "k": "usa",
    "titel": "USA unter Trump: Auch Senat billigt Übergangsetat: Shutdown in Washington abgewendet",
@@ -166,6 +182,22 @@
    "link": "https://www.handelsblatt.com/politik/international/atom-abkommen-trump-macht-atomdeal-mit-riad-von-israel-annaeherung-abhaengig/100277223.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-12T01:58:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "207b40879a0c9da1",
+   "k": "nrw",
+   "titel": "Faire Unterkünfte für Saisonarbeitskräfte: Ministerium für Heimat, Kommunales, Bau und Digitalisierung und Landwirtschaftsverbände unterzeichnen Branchenvereinbarung - Land.NRW",
+   "t": "Das NRW-Ministerium für Heimat, Kommunales, Bau und Digitalisierung und Landwirtschaftsverbände haben eine Branchenvereinbarung zu fairen Unterkünften für Saisonarbeitskräfte unterzeichnet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14TDVRUXJvQUNNWURIWFZwbkZLSzgxdHJ2Z2JaS2tjcHVBbTVBMDVVbHJ2ZnE0Nm1kcklFYVFneXlWdFdDQ1E?oc=5",
+   "quelle": "Land.NRW",
+   "zeit": "2026-12-12T01:58:54+00:00",
    "tag": null
   },
   {
@@ -4766,7 +4798,8 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWmZtLVJLU3poUUlCdUI1T0FDb3MwZjBiSVMtNk9MT0hiam5GaXdoZ09JUWRkRkhsQThvcE8wNjlzY2hWVGhmaWIzWi00TFBjYXdROE5hZXNGVVYwTGs3eXh3MTBFWmRPZ2MtUlpXVjNWVVMxTk9mM0lVb2E5V3NxSUFRTzJnZS15MWJzMDRrU1NTblY2cU5F?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-11T15:09:04+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "c476f83d660204ae",
@@ -6516,38 +6549,6 @@
    "quelle": "Cointelegraph",
    "zeit": "2026-12-11T13:15:00+00:00",
    "tag": null
-  },
-  {
-   "id": "2c2c61116227050a",
-   "k": "finanzen",
-   "titel": "Das große Weihnachts-Paradox der deutschen Wirtschaft",
-   "t": "Der deutsche Einzelhandel erwartet im Weihnachtsgeschäft Umsätze von 129 Milliarden Euro, zwei Prozent mehr als 2025. Viele Händler rechnen dennoch mit schlechteren Geschäften als im Vorjahr.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b15925174f0c32b51819cb3/einzelhandel-das-grosse-weihnachts-paradox-der-deutschen-wirtschaft.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-11T13:12:27+00:00",
-   "tag": null
-  },
-  {
-   "id": "9e2b700a3129606d",
-   "k": "trading",
-   "titel": "US Stock Market Today: S&P 500 Futures Edge Higher On AI Funding Concerns - Yahoo Finance",
-   "t": "S&P-500-Futures notieren vorbörslich leicht höher. Im Fokus stehen weiter Sorgen über die Finanzierung des KI-Booms.",
-   "e": "",
-   "tk": "SPX",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGUtNVlnWTJXazVNZ29kaHlHMThPd1pvbm1WWkwwR0F4Rmg3WFZ4dTg0T252d3JHemU2S2ZHbkNwMmxXNFBnZVBlSGpDeklKUExoVG9GbXRXRDNCcE80TEtHbHB4YWNnVHlrRDVWMjR6MzhzYVV3UVJSZlh5dEtLT05XTGdObld6T3huOThfTXJWQQ?oc=5",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-11T13:11:17+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6565,7 +6566,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6718,7 +6719,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 26
+    "n": 25
    },
    {
     "name": "Google News NRW",
