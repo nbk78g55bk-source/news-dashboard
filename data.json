@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12T12:01:20.247208+00:00",
+ "aktualisiert": "2026-12-12T12:16:23.209720+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.664 $",
-   "delta": 1.6325621446632954
+   "wert": "47.670 $",
+   "delta": 1.7804669602326715
   },
   {
    "name": "Ethereum",
-   "wert": "1.464 $",
-   "delta": 0.34188055263250017
+   "wert": "1.465 $",
+   "delta": 0.6152196639629152
   },
   {
    "name": "Gold",
    "wert": "3.744 $",
    "delta": -0.05606409313765326
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,50 %",
-   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -80,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.664 $",
-   "delta": 1.6325621446632954
+   "wert": "47.670 $",
+   "delta": 1.7804669602326715
   },
   {
    "name": "Ethereum",
-   "wert": "1.464 $",
-   "delta": 0.34188055263250017
+   "wert": "1.465 $",
+   "delta": 0.6152196639629152
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": 1.06250812435314
+   "delta": 0.9746460105872389
   },
   {
    "name": "Rohöl WTI",
@@ -137,6 +132,118 @@
  },
  "items": [
   {
+   "id": "774efb1383e86c4e",
+   "k": "deutschland",
+   "titel": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt",
+   "t": "Nach der Ministerpräsidentenwahl in Sachsen-Anhalt wächst in der Union die Unsicherheit über die Führung von Kanzler Merz. Viele Parteistimmen halten die Union mit Merz als Kanzler nicht mehr für gut aufgestellt.",
+   "e": "Die Stimmungslage in der CDU kann die Stabilität der Bundesregierung beeinflussen, auch für Zinsen- und Konjunkturerwartungen relevant.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-12T12:10:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "49eef354a4987a34",
+   "k": "usa",
+   "titel": "Vance Warns of ‘Revolution’ if GOP Rejects Populism",
+   "t": "US-Vizepräsident Vance warnt, dass es eine 'Revolution' geben könnte, falls die Republikaner den Populismus ablehnen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/articles/vance-warns-of-revolution-if-gop-rejects-populism-07e37327?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-12T12:02:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "b76c242b78255dcd",
+   "k": "trading",
+   "titel": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+   "t": "Coinbase-Chef Brian Armstrong sagt, Krypto werde zur bevorzugten Währung für KI. Er verweist auf mathematische Beweise und Garantien, die Fiatwährungen nicht bieten könnten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-12T12:02:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "4947d466a780436b",
+   "k": "deutschland",
+   "titel": "Dresdner Staatsanwalt wird Staatssekretär im Justizministerium",
+   "t": "Ein Dresdner Staatsanwalt wechselt nach einer Abschiedsmail ins sächsische Justizministerium als Staatssekretär. Der Vorgang sorgt wegen des Zusammenhangs mit der neuen AfD-Landesregierung in Sachsen-Anhalt für Aufsehen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-dresdner-staatsanwalt-und-gleichstellungsbeauftragter-wird-staatssekretaer-liveticker.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-12T12:01:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "c284e3d549c3e5af",
+   "k": "usa",
+   "titel": "Watch: Far-left 2028 hopeful backs Congress stock ban, faces questions on shady trade allegations",
+   "t": "Die Kongressabgeordnete Ro Khanna unterstützt ein Aktienhandelsverbot für Amtsträger. Gleichzeitig werden Fragen zu Geschäften des Familientrusts gestellt, die in einer Georgetown-Analyse aufgefallen sind.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/watch-far-left-2028-hopeful-backs-congress-stock-ban-faces-questions-shady-trade-allegations",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-12T12:00:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "ec544206a02175e8",
+   "k": "usa",
+   "titel": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+   "t": "Sicherheitsfirmen in den USA stellen wegen der zunehmenden Cyberangriffe und Warnungen aus Washington ein, ihre Teams aufzustocken und suchen intensiv nach Fachkräften.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-12T12:00:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "05e29f5d6181ce51",
+   "k": "welt",
+   "titel": "Suche nach Todesopfern: Mehr als 1000 Verletzte nach Explosion in serbischer Munitionsfabrik",
+   "t": "Nach der Explosion in einer Munitionsfabrik nahe Belgrad steigt die Zahl der Verletzten auf mehr als 1000. Die Suche nach Todesopfern läuft, die Ursache ist noch unklar, Unfall oder Anschlag wird geprüft.",
+   "e": "Neue Zahlen zu den Verletzten zeigen das Ausmaß der Katastrophe; die Ursache ist weiterhin offen.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/mehr-als-1000-verletzte-und-viele-tote-nach-explosion-in-munitionsfabrik-in-serbien-accg-201769306.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-12T12:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "60900c563cfa1e34",
    "k": "deutschland",
    "titel": "SPD-Präsidium: Schwesig darf ihren Ko-Chef selbst vorschlagen",
@@ -150,6 +257,38 @@
    "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html",
    "quelle": "Tagesschau Inland",
    "zeit": "2026-12-12T11:59:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "8059e94a5136785d",
+   "k": "deutschland",
+   "titel": "Hohe Wurzel: Windpark hat wenig Chancen",
+   "t": "Die Pläne für einen Windpark im Taunus haben kaum Chancen, nach einem langen Streit um die Ansiedlung von Windrädern. Ein Streit um Kosten könnte folgen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/windpark-hohe-wurzel-warum-das-projekt-im-taunus-kaum-noch-chancen-hat-accg-201767030.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-12T11:55:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "8a2c95a47a8053f8",
+   "k": "nrw",
+   "titel": "Unfall bei Gütersloh: 19-Jährige stirbt nach Unfall mit Auto - BILD",
+   "t": "Bei einem Unfall nahe Gütersloh ist eine 19-jährige Autofahrerin gestorben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTjdBNHFFZDgwT0lfY0dONGJQYzNOSENZMXllS3BmbktaQ2lZX3NGR2NPaUcwNzFRYVJXVklrUUV5cUdVVTRvRldrcDdoaFBqRm5iS05PSzg0SWZfeExxV29rc2ZQaEppZTNJMU1MS3U2bkRvaXhaaC1PdFE4Y0FLRWphdGwtM0wtY1hYejZOUnlfV3FSTU5idm9sd0RiNVQ3enRQcjAtN2M4N0h1R0kzM3NXTVJWeWFITHVJa0FnUTRPX1B6LXBTa044NTEzVnJi?oc=5",
+   "quelle": "BILD",
+   "zeit": "2026-12-12T11:51:22+00:00",
    "tag": null
   },
   {
@@ -6398,150 +6537,6 @@
    "quelle": "FAZ",
    "zeit": "2026-12-11T16:45:42+00:00",
    "tag": null
-  },
-  {
-   "id": "0cb320d742565ffd",
-   "k": "finanzen",
-   "titel": "Inflation ‘has remained too high,’ Warsh says - CFO Brew",
-   "t": "Fed-Chef Warsh sagt, die Inflation sei weiterhin zu hoch geblieben.",
-   "e": "Die Aussage deutet darauf hin, dass die Fed die Inflationsbekämpfung nicht als abgeschlossen betrachtet.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdkx1S19ydE8tOWJxSEw2RUJKQWZ0SExDdmJLXzVGd0ZTVnhkS0hwNl9sN3RsZG5SNjhQT2VXMXFjNWhuSnlZOW5CbmVsSVZ5eGptUE1KZ09Ia3BBYjQ4V29qQ0pmSzhrSl9TLWJUeGFBdlZuN0VrVHZ0WEl2YXBuR2JvaWNmbjg?oc=5",
-   "quelle": "CFO Brew",
-   "zeit": "2026-12-11T16:44:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "369657e666783e0e",
-   "k": "deutschland",
-   "titel": "AfD-Verbot: Bundesweite Demonstrationen gegen AfD am Wochenende erwartet",
-   "t": "Nach der Wahl des ersten AfD-Ministerpräsidenten sind am Wochenende bundesweite Demonstrationen geplant. Veranstalter rechnen an 40 Orten mit mehr als 100.000 Teilnehmern.",
-   "e": "Die Proteste zeigen, wie stark die politische Debatte um die AfD nach der Landeswahl aufgeladen ist.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/afd-verbot-bundesweite-demonstrationen-gegen-afd-am-wochenende-erwartet/100277175.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T16:44:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "2dc2cab24af9b94c",
-   "k": "trading",
-   "titel": "How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’",
-   "t": "Wells Fargo ist bei Uber und Lyft bearish geworden und erwartet, dass Tesla und Waymo im nächsten Jahr deutlich mehr Marktanteile gewinnen.",
-   "e": "",
-   "tk": "UBER,LYFT",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/how-tesla-and-waymo-threaten-to-topple-uber-and-lyfts-rideshare-duopoly-747743d8?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-11T16:42:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "9f3309e454812a84",
-   "k": "trading",
-   "titel": "Bitcoin: Wie tief fällt der Kurs noch? Analyse zeigt drei Szenarien - Berliner Morgenpost",
-   "t": "Eine Analyse beschreibt drei mögliche Szenarien für den weiteren Bitcoin-Kursverlauf.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYnlwWTFRb1dyNzZxUFE1TGQ0aFd3SUVabnQxZkdpS0lPLW5ycVFEd0tMblV5U0ZYRUlseWZBcXZwVkxTYm4zNFJTdm50cEFrOUt5WGhSaDIwWTgyM3ZXc1FyUmVaVjV5bE5wdTZkbTJxdTRxel9IcGVSNDljc0F3WWJvQnJjazhuY2VTMlB2TU54X3BBRGRPQzBWcXA1X2xDMkgtMHppU2RxTHphRS10RlVjYkNadmhSTGoxVGZheUNhb0pPYUp4Uzd4RjZSS2FITzBOMGJR?oc=5",
-   "quelle": "Berliner Morgenpost",
-   "zeit": "2026-12-11T16:39:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3dac4bc2dcf9a74f",
-   "k": "nrw",
-   "titel": "Einsatz in Haus: Ermittlungen nach Polizeischuss auf Mädchen in Bochum eingestellt",
-   "t": "Die Ermittlungen zu einem Polizeischuss in Bochum, bei dem eine gehörlose Zwölfjährige schwer verletzt wurde, wurden eingestellt. Die Staatsanwaltschaft hatte monatelang gegen einen Beamten und seinen Kollegen ermittelt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/bochum-ermittlungen-nach-schuss-auf-maedchen-bei-polizeieinsatz-eingestellt-201768436.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-11T16:38:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "acf162152d24c066",
-   "k": "trading",
-   "titel": "Turkcell Iletisim Hizmetleri A.S. Announces Capital Increase of Subsidiary Turktell Bilisim Servisleri A.S. - Nasdaq",
-   "t": "Turkcell erhöht das Kapital seiner Tochter Turktell Bilisim Servisleri.",
-   "e": "",
-   "tk": "TKC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR1ozM21mNTJESnhMMTVfYjJIamNaWU1XVW5yWDY3TFdtUTJ2YWU2Y1JWWkZGQ2xiRHFIbV9ENmhhSVdGNjlJTEt5bWRhY0ZYR1hQSzNfb2tLN2lJdksxdjJFVWMzNEsyTlN6WXV0c2V4MzJmNlhadjR0QVBGR1ZSY1dLT1h5cExsclRsUzNQUGJ0TWpXWTdzR21Yb0FlUklQNEZzb1hrcDlNVVZsNkhVb1J4X0RfZw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-11T16:38:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3d327dec76654217",
-   "k": "trading",
-   "titel": "Analyse enthüllt: So denkt Jefferies & Company Inc. über die BASF-Aktie - Finanzen.net",
-   "t": "Jefferies & Company hat die BASF-Aktie analysiert. Die Meldung beschreibt die Einstufung des Analysehauses.",
-   "e": "",
-   "tk": "BAS",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamxMZTBsSGlLVW9kNWl5N2wteW9PNTF4NHlNYkg4czU1bDA1b3REdkp2bkVBQ2lTa0RoRzVUaGpKQ0txbEc4cUpxb2lybXBRZS1TZEdoYzBpRmVuTjRzdHQ5djQ4cTNialRyQXc3SnVsYl9kM2dWdi0yYk8tOE8yeDk2cUtCWlQ4QzBDXzJQVGdYSWVmRDR4V3AyQkVZcDVZM3g0TG9DSlpRNWk5aDhiUk9CR3RTYW5VanlkeG5YekJkU0ty?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-11T16:37:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "b8994ac8b80ba7bb",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Brand in Rietberg-Mastholte: Feuerwehr warnt vor Brandrauch - tagesschau.de",
-   "t": "In Rietberg-Mastholte brennt es, die Feuerwehr warnt vor Brandrauch.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT0xBM3BFUWllc0RFZVU3NHNFNkhNVUNfODRHZ0lWeFJRT0JOSUp3amdyNEFmdEV3cWJIRHNDUFE0S3FmMGpGZ1A5ZDBNOTdmSmE3X3l6NXhGNXh0UHFCbkZhN1VFWW14ZWZ2Q2VSZXZ2T2F5VWlaNE1MY2YxNHZxdHFJRVgzanNYbjN0LV9VNkhVQ1FrZ2FRWmplMDk0WUkydkY5TmIxQVYtcHgxY0laMjJaM0xYU282aG1kVS1IOVVoR2Y1ZmNpSXl3UDc?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-11T16:37:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "9645120f1d4491a1",
-   "k": "usa",
-   "titel": "Militärdrohungen gegen Havanna: US-Regierung bietet Kubas Führung wohl Exil in der Türkei an - n-tv.de",
-   "t": "Die US-Regierung droht Kuba mit militärischen Mitteln und bietet der kubanischen Führung laut Berichten ein Exil in der Türkei an.",
-   "e": "Eine Eskalation im Karibik-Raum würde die Beziehungen zwischen Washington und Havanna grundlegend verschärfen.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYW9qb2FLd2U0VzZMdEcwY1lYM1RDZDJVbmg1Z2RCdDdoYzVteDloWFFOMzJ4eDhrSXV2QmRORi1MMjBQcWhEQVVvT3RhVmxJTG91eVROOWlHeTN3ZERVMU1YV1U4Z3lBalp6R2h6QTc5Rk9fTUVPOUV1RlB3SDhoY000eU5sUE54NFBaN3VaY0llSWxfNlVRTzlPeW9haDhmZjlNYjNmVFJ3UQ?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-11T16:34:13+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6554,7 +6549,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "Tagesschau Ausland",
@@ -6574,12 +6569,12 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 26
+    "n": 25
    },
    {
     "name": "FAZ",
     "ok": true,
-    "n": 35
+    "n": 34
    },
    {
     "name": "FAZ Finanzen",
@@ -6619,7 +6614,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "WSJ USA",
@@ -6697,7 +6692,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6735,7 +6730,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
