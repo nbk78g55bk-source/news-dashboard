@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12T00:15:56.788822+00:00",
+ "aktualisiert": "2026-12-12T00:31:11.859830+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.103 $",
-   "delta": 0.3754121949505395
+   "wert": "47.242 $",
+   "delta": 0.7768260515241683
   },
   {
    "name": "Ethereum",
-   "wert": "1.451 $",
-   "delta": 0.13502031487405755
+   "wert": "1.453 $",
+   "delta": 0.21795522196366418
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.103 $",
-   "delta": 0.3754121949505395
+   "wert": "47.242 $",
+   "delta": 0.7768260515241683
   },
   {
    "name": "Ethereum",
-   "wert": "1.451 $",
-   "delta": 0.13502031487405755
+   "wert": "1.453 $",
+   "delta": 0.21795522196366418
   },
   {
    "name": "Solana",
-   "wert": "57 $",
-   "delta": -1.0622801041751235
+   "wert": "58 $",
+   "delta": -0.683453101204457
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,38 @@
   ]
  },
  "items": [
+  {
+   "id": "47e0737f28d7a2e0",
+   "k": "trading",
+   "titel": "Procter & Gamble: Philips verklagt Gillette in den USA wegen limettengrüner Rasierer",
+   "t": "Philips verklagt Gillette in den USA wegen der limettengrünen Rasierer der OneBlade-Reihe. Der Konzern wirft Gillette die unerlaubte Nutzung des geschützten Farbtons vor und fordert einen Verkaufsstopp der betroffenen Produkte.",
+   "e": "",
+   "tk": "PG, PHG",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/procter-gamble-philips-verklagt-gillette-in-den-usa-wegen-limettengruener-rasierer/100277219.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-12T00:22:33+00:00",
+   "tag": null
+  },
+  {
+   "id": "9e624cefd0a5785b",
+   "k": "deutschland",
+   "titel": "„Ball liegt bei der SPD“ – Union wirbt für Entlastung von Familien noch vor Weihnachten",
+   "t": "Die Union will vor Weihnachten eine Erhöhung des Kindergelds beschließen und wirbt für Entlastung von Familien. Unionsfraktionschef Frei sieht die Koalition trotz Differenzen bei Reformen weiter arbeitsfähig.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b1c8f958324fcf23b7411fe/kindergeld-ball-liegt-bei-der-spdunion-wirbt-fuer-entlastung-von-familien-noch-vor-weihnachten.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-12T00:16:30+00:00",
+   "tag": null
+  },
   {
    "id": "e3a50c5a841049a3",
    "k": "usa",
@@ -6516,38 +6548,6 @@
    "quelle": "Reuters",
    "zeit": "2026-12-11T12:14:17+00:00",
    "tag": null
-  },
-  {
-   "id": "6b776a63324acb46",
-   "k": "trading",
-   "titel": "Marktbericht: Ist der KI-Boom noch zu bezahlen?",
-   "t": "Die Finanzierung eines US-Rechenzentrums ist geplatzt, was an den Börsen weltweit Sorgen um die Bezahlbarkeit des KI-Booms auslöst. Nvidia als Gesicht des KI-Booms gibt kräftig nach.",
-   "e": "Die Frage nach der Finanzierung der KI-Investitionen belastet den ganzen Sektor, nicht nur einzelne Projekte.",
-   "tk": "NVDA",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-nvidia-100.html",
-   "quelle": "Tagesschau Wirtschaft",
-   "zeit": "2026-12-11T12:12:34+00:00",
-   "tag": null
-  },
-  {
-   "id": "aad8a430db37cd57",
-   "k": "deutschland",
-   "titel": "Die Millionenaffäre um überhöhte Rechnungen hat bereits Folgen",
-   "t": "Das Beratungsunternehmen PWC muss 130 Millionen Euro Strafe zahlen, weil es dem Bund jahrelang zu hohe Rechnungen gestellt hat. Die Staatsanwaltschaft ermittelt.",
-   "e": "Der Fall betrifft öffentliche Auftraggeber und zeigt die Folgen überhöhter Beraterrechnungen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/article6b1bbaa4ab5ac9bfce4cda65/ermittlungen-und-entlassungen-die-millionenaffaere-um-ueberhoehte-rechnungen-hat-bereits-folgen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-11T12:12:30+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6610,7 +6610,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 16
+    "n": 15
    },
    {
     "name": "CNBC Finance",
@@ -6630,7 +6630,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "Fox News Politik",
