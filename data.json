@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-13T06:01:47.667322+00:00",
+ "aktualisiert": "2026-12-13T06:16:01.570575+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.422 $",
-   "delta": 2.040564739699587
+   "wert": "48.458 $",
+   "delta": 2.074723083029467
   },
   {
    "name": "Ethereum",
-   "wert": "1.487 $",
-   "delta": 2.0283461737321593
+   "wert": "1.489 $",
+   "delta": 2.0527969965124777
   },
   {
    "name": "Gold",
    "wert": "3.744 $",
    "delta": -0.05606409313765326
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.422 $",
-   "delta": 2.040564739699587
+   "wert": "48.458 $",
+   "delta": 2.074723083029467
   },
   {
    "name": "Ethereum",
-   "wert": "1.487 $",
-   "delta": 2.0283461737321593
+   "wert": "1.489 $",
+   "delta": 2.0527969965124777
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": 0.46839502273404154
+   "delta": 0.28466552875530554
   },
   {
    "name": "Rohöl WTI",
@@ -127,6 +132,38 @@
   ]
  },
  "items": [
+  {
+   "id": "15e670030764f9f4",
+   "k": "deutschland",
+   "titel": "Regierungsbildung: Berliner SPD vor Zerreißprobe: Was wird aus Rot-Grün-Rot?",
+   "t": "Nach dem schlechten Wahlergebnis in Berlin ist unklar, ob die SPD mit Linken und Grünen regiert. Die Mitglieder entscheiden bald, die Partei ist gespalten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/regierungsbildung-berliner-spd-vor-zerreissprobe-was-wird-aus-rot-gruen-rot/100277354.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-13T06:00:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "b63deb19e45a9e75",
+   "k": "deutschland",
+   "titel": "„30 bis 40 Prozent der Wähler ändern durch ein Verbot nicht plötzlich ihre Meinung. Im Gegenteil“",
+   "t": "Zehn Bundesländer wollen rechtliche Schritte gegen die AfD prüfen lassen, bis hin zu einem Parteiverbot. Kritiker bezweifeln, dass ein Verbot die Wählerschaft verändert.",
+   "e": "Das Verbotsverfahren ist ein politisch umstrittenes Vorhaben, dessen Wirkung auf Wähler laut Kritikern offen ist.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/plus6b1bdc9eab5ac9bfce4ce009/pruefung-von-verbotsverfahren-30-bis-40-prozent-der-waehler-aendern-durch-ein-verbot-nicht-ploetzlich-ihre-meinung-im-gegenteil.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-13T05:59:47+00:00",
+   "tag": null
+  },
   {
    "id": "12f2f1e0bc1b9696",
    "k": "welt",
@@ -333,6 +370,22 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWkt4cC0ycFNYZE1XZUY2MGpsT2RJRDZNYVN6NHZaTlBwN2doMEgtYnRrUFN5cFNXZWJ2cWd2U1pxS2xKSlJFemRZRUU2NzBpZmRhM1RCU2xfMDlPYWdOal8taURBS1YxVEJ1UVVfc2l0Q1JXOWZSRkdUNWZ4anpEWUhNMlM2cDhoWTV4NzJ1SEczRVdGdmV3Q0JiQzVic1JvcUNBcjN6SC1NclZvM2hBWjBBcVZPTm80VnRkeDNMT0FyUQ?oc=5",
    "quelle": "Der Standard",
    "zeit": "2026-12-13T05:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e70d82d881a99583",
+   "k": "finanzen",
+   "titel": "Gold crashes 29% from 2026 peak of ₹1.8 lakh to ₹1.27 lakh: Is worst behind or will 2027 bring a golden comeback? - Livemint",
+   "t": "Gold ist vom Höchststand 2026 von 1,8 Lakh auf 1,27 Lakh Rupien gefallen, ein Minus von 29 Prozent. Der Bericht fragt, ob der Tiefpunkt erreicht ist.",
+   "e": "Die Angabe bezieht sich auf den Rupien-Preis; der Rückgang ist groß, die Meldung nennt aber keine eindeutige Ursache.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQblM1SDZ3OUJGRklib2dGaXU0aXJyT2hpUElPNWpkTWRwS1NUSUZXQk5KZllYOUZEQU11eWtNWHBQMXI2QjY4dm5DcUNIT2xtNnBaV3Q4TVdpZ2V2T0d2ZVJ6ZlBRQkZGc21XQmFHM3FjTE1mbVFZV09jWVZPY01NRU4yN3N1bHc0eU9ySmx5N0F3NlBvTU9TM19helpqM3MzQkNhRFAxRE1lZnh4WkFOaUM4NXNTYUM3M2JQQVlMeTd6a3JxVUt6cVNkYkNuMGFDVm1jd0M4dnJvQ0lqT0dKMjRZTzRjWGkxNHZjb240cVpScDJZQlRvTjByd2NFX09xWDU1bjZueEh3Z9IBjwJBVV95cUxNczA5Um5OU2oybWF3NGRXQThUeV9RcWZnWEF4d25HLXlJMGhQQ2JkTlhBSTFLeURQMWpvTjFNVi1IVnpfWmc4bHRlanhxb2FNQWlPQVFqVmwxSHg3TkpYNTBHQm1aTzNaRHN5S1lfQ1VkV2FrVHM2VjFiWW9sMzJzNnE0QWRJV25PY2R4QWNncDM1M1RQV2JJaGhEcktEcmRQMkdOZ3FiVG90RFRFNkJwcnJUMG5IU3RBLWVoTTZsZ2dTc25QTjU4U1lSclF2VHBfMVBhZC1Jc0gzU0dLUnF0VDhmbUZyZGU3emJ0clM2dVRNNVFDZ3M0SXZ0QmV0VGc0X3IweldORFNGTlUyZ3hn?oc=5",
+   "quelle": "Livemint",
+   "zeit": "2026-12-13T04:42:20+00:00",
    "tag": null
   },
   {
@@ -653,6 +706,22 @@
    "link": "https://www.welt.de/politik/ausland/article6b1d2773c7eb3296e00ebaeb/mychajlo-federow-wladimir-putin-hat-nur-noch-wenige-karten-in-der-hand.html",
    "quelle": "Welt",
    "zeit": "2026-12-13T03:51:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "c9922d0510f6f308",
+   "k": "finanzen",
+   "titel": "Trump blames Fed for market fall - Telangana Today",
+   "t": "US-Präsident Trump macht die Federal Reserve für einen Kursrückgang an den US-Märkten verantwortlich.",
+   "e": "Politischer Druck auf die Notenbank kommt in einer Phase, in der die Zinspolitik der Fed im Fokus steht.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52THNRWkh4VVZBZDZoaElfTlVRbTZwTHhnOFh2UFJPWS1lZ2h6QXd6TnNTcXp1cHpFX2xiTDlWdmxjUV9FeXJyOUVVYzlXMXJhRHZvVGZHMjN1MUtlbjU2ZV9UdWpaQzdxY3hr?oc=5",
+   "quelle": "Telangana Today",
+   "zeit": "2026-12-13T03:49:03+00:00",
    "tag": null
   },
   {
@@ -3245,6 +3314,22 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSldiOV9vS0lucENYb1BxQkdVVjMzeWRvaTBhZldpVWhXT01JY0hkMzU5UUhQQVBHMGNwRFM0VkxEVkRxOG9GMDg3VXhGcVpOSWdQRlhtekxVbUc2b2hscVc4bWt5a0RtUG1UWjZiN0VRZ1NpNE4zYXdIOFV4N0RjYkRqOUdRU2drWVZZbjNYNXBjWEVMRlY3VUZsQ1NYRU1GTGc?oc=5",
    "quelle": "Business Insider Deutschland",
    "zeit": "2026-12-12T14:50:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "05a2efdfbea87671",
+   "k": "trading",
+   "titel": "Dogecoin-Kurs bei 0,048 Dollar: Blockchain wie im September - CryptoTicker.io",
+   "t": "Der Dogecoin notiert bei 0,048 Dollar. Die Blockchain-Aktivität soll laut Bericht etwa dem Stand vom September entsprechen.",
+   "e": "",
+   "tk": "DOGE",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLUxHXzFMREQxS05vSGctcmFCNXo0bWlFRUJWaGF1TXY2NE5NR0NsR01ETk5HQzBoeDNDUjFwR0Mtam84N0k4dU1Ma28tT0oyUTBSemVaXzBRcDR1dXppR1ZqemFyeWtFTktFX0p4cHRJMUdWcVBqN0dHR1gtTXk4ZQ?oc=5",
+   "quelle": "CryptoTicker.io",
+   "zeit": "2026-12-12T14:48:33+00:00",
    "tag": null
   },
   {
@@ -6146,6 +6231,22 @@
    ]
   },
   {
+   "id": "c4a3da1f24881417",
+   "k": "trading",
+   "titel": "Heidelberg Materials-Aktie: Heidelberg Materials-Chart signalisiert GD 200 nach oben gekreuzt - Finanzen.net",
+   "t": "Im Chart der Heidelberg Materials-Aktie hat die Kursentwicklung die 200-Tage-Linie (GD 200) nach oben gekreuzt.",
+   "e": "",
+   "tk": "HEI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMVpNNWNpSlU1WFdwSVZXVnpyNXV2MFdNdnpHNUpvV1JjUWYyUDVDVEx5T29GQlNCckRsVFJscDFfdm9yakNKX1dIeUNqdjQ1UElXX0tTek5aWXBIaC00NkpaTTVJaVpCeWtiQTlEUGItcXlOV2Nmc2RHNHltaGRuVWlxcE5EblFSa2tkVEJEV3hlYUZfbl9JbE12Y045alBSN1E?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-12T07:36:01+00:00",
+   "tag": null
+  },
+  {
    "id": "30c436b23e1e22c2",
    "k": "trading",
    "titel": "Münchener Rückversicherungs-Gesellschaft-Aktie: Technische Analyse zeigt long -Chartsignal - Finanzen.net",
@@ -6449,102 +6550,6 @@
    "quelle": "TradingView",
    "zeit": "2026-12-12T06:44:00+00:00",
    "tag": null
-  },
-  {
-   "id": "1f2770b20766e420",
-   "k": "welt",
-   "titel": "Charme, Machtwille und Härte – Das „neue Gesicht“ der europäischen Konservativen",
-   "t": "Roberta Metsola hat laut Welt gute Chancen auf eine dritte Amtszeit als Präsidentin des Europäischen Parlaments. Der Artikel beschreibt das Profil der EU-Politikerin und der europäischen Konservativen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/article6b1c0a16496b28e5683f25c3/roberta-metsola-charme-machtwille-und-haerte-das-neue-gesicht-der-europaeischen-konservativen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-12T06:43:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "7d6dfc719aaf37b7",
-   "k": "deutschland",
-   "titel": "Siegmund drückt bei AfD-Plänen aufs Tempo – doch die Mehrheiten sind offen",
-   "t": "Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund (AfD) will seine Pläne ohne Koalitionspartner vorantreiben. Für einige Vorhaben fehlen ihm laut Welt die Mehrheiten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b1ce6d1c7eb3296e00eb678/sachsen-anhalt-siegmund-drueckt-bei-afd-plaenen-aufs-tempo-doch-die-mehrheiten-sind-offen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-12T06:41:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "4fc689493a289bbf",
-   "k": "finanzen",
-   "titel": "Waller Backs Quarter Point Hike After Fed Signals January Increase - cwibc.co.id",
-   "t": "Fed-Gouverneur Waller unterstützt eine Zinserhöhung um einen Viertelprozentpunkt. Die Fed hat laut Meldung eine weitere Erhöhung im Januar angedeutet.",
-   "e": "Ein angedeuteter Zinsschritt im Januar ist für Anleihemärkte, Aktien und Krypto gleichermaßen ein wichtiger Ausblick auf die Geldpolitik.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DcjRWVGF3MHQzUFZhck1PRmdOMDhhWlhyQWlqeXBsSkgxZDM5d3BCcFNPZi1lZ0tzWVdHQjJ6bGxmWGNuSHZfV1hvV0xzRnJtclhGYXE2Qms1VVpEMDRYSA?oc=5",
-   "quelle": "cwibc.co.id",
-   "zeit": "2026-12-12T06:36:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d5c598ea6cfe9a0c",
-   "k": "deutschland",
-   "titel": "Schlechtes Englisch führte zur Katastrophe bei Schönefeld",
-   "t": "Die Welt berichtet über Ursachen der Katastrophe am Flughafen Schönefeld: Sprachprobleme und schwere Verstöße gegen Routine im Tower und im Cockpit einer anfliegenden Maschine.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/geschichte/article6b165a2b287b6caa5ee66e96/unglueck-im-advent-1986-schlechtes-englisch-fuehrte-zur-katastrophe-bei-schoenefeld.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-12T06:32:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "5b6f4ace4a349a18",
-   "k": "deutschland",
-   "titel": "Sparpreise, Sprinter, Sperrungen – das müssen Bahnfahrer ab dem 13. Dezember wissen",
-   "t": "Ab dem 13. Dezember gilt der neue Fahrplan der Deutschen Bahn. Änderungen betreffen Verbindungen, Sperrungen, Sparpreise und Pendler-Rabatte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b1bdea5cb5b5040a94f5dfa/bahncard-flixtrain-sparpreise-das-muessen-bahnfahrer-ab-dem-13-dezember-wissen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-12T06:29:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "cde2e60e3426fbbe",
-   "k": "nrw",
-   "titel": "Proteste gegen AfD: Gen-Z demonstriert am Samstag in Düsseldorf - RP Online",
-   "t": "In Düsseldorf ist für Samstag eine Demonstration der Generation Z gegen die AfD angekündigt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcVAzN2tadjBHejRWaFRnVHNXamNBcmFhY2M2TWJ2T095enlWbThpYWJhNjd2SmNEek5zM2ZvemhnWUpkRHpSRWxkdHhrTVh4QkdNajVSM2VvOFR1WmdJMDFiOWkzdVdJSk1KcThhTVRJc0FYbVJhbEYwdG1rWEs0ZjgtUXVKdVg5OHRrSG56VF9Yc0Ntcmp2Y2lFREdvQkZGZHh2b1RsZw?oc=5",
-   "quelle": "RP Online",
-   "zeit": "2026-12-12T06:28:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6689,9 +6694,8 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6700,9 +6704,8 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 1
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6712,7 +6715,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 38
+    "n": 37
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6726,25 +6729,21 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
