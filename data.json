@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-13T12:31:11.101826+00:00",
+ "aktualisiert": "2026-12-13T12:47:06.950088+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.641 $",
-   "delta": -0.06650174750839996
+   "wert": "47.735 $",
+   "delta": 0.26401675618767323
   },
   {
    "name": "Ethereum",
-   "wert": "1.469 $",
-   "delta": 0.31597109885590596
+   "wert": "1.473 $",
+   "delta": 0.7473377574208188
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.641 $",
-   "delta": -0.06650174750839996
+   "wert": "47.735 $",
+   "delta": 0.26401675618767323
   },
   {
    "name": "Ethereum",
-   "wert": "1.469 $",
-   "delta": 0.31597109885590596
+   "wert": "1.473 $",
+   "delta": 0.7473377574208188
   },
   {
    "name": "Solana",
-   "wert": "57 $",
-   "delta": -1.3772457013055275
+   "wert": "58 $",
+   "delta": -0.47883924078417006
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "e9b947c64fef2f0f",
+   "k": "usa",
+   "titel": "Trump and Xi Jingping to meet again after Nvidia scandal exposes tensions",
+   "t": "Trump und Xi Jinping treffen sich beim G20-Abendessen erneut. Das Treffen findet nach einem Nvidia-Skandal statt, der die Spannungen zwischen beiden Ländern sichtbar gemacht hat. Trump soll chinesische Spionagevorwürfe ansprechen.",
+   "e": "Die US-China-Handelspause läuft im Januar aus, weshalb das Treffen für Handels- und Chipfragen (und damit auch für Nvidia) von Bedeutung sein kann.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/trump-xi-jinping-meet-nvidia-scandal-exposes-tensions",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-13T12:29:36+00:00",
+   "tag": null
+  },
   {
    "id": "7cd77ecffcdd7544",
    "k": "nrw",
@@ -6524,22 +6540,6 @@
    "quelle": "n-tv.de",
    "zeit": "2026-12-12T13:35:19+00:00",
    "tag": null
-  },
-  {
-   "id": "3310c9dc011c8141",
-   "k": "finanzen",
-   "titel": "How Are Dow, S&P 500, Nasdaq Futures Moving Ahead Of CPI Data And Fed Policy Meeting? - Stocktwits",
-   "t": "Vor der Veröffentlichung der US-Inflationsdaten (CPI) und der Fed-Sitzung bewegen sich Dow-, S&P-500- und Nasdaq-Futures.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNQXhTSllnUE5mWXJyaVRjVVRZY2ZRS1k0YWlGOFg3X3RfbHRlNU5IQUM4dnhnSVdKQlpETUxOd0p3QTRDaThiZ09MbVlqbDcxYjFsWnRxdnRzXzliY1ZrNzM5MVY5MU5Hc2pveWRSWHQ4S0ZZVkJNSHRrM1c4WVQ1Smc3c18wN0tyeVIwbmNOY1RJSHQwU1NoUm1sSXNfR0FBVmFZR1dydFhLQTczNTB6ZktCZGduRlNJYnd6WEdPUzR6YW5JWHpPYkdGc1FUdFRnQkFaWmM0bXZZbnpmR2pTREFPWEF6SDZNbHlIWnk5dnFqdnZ5R09KQU42Y2lNTXV2ajB2MFctTHpEemRfZ3N2TC1NZ0RsZ18yem1VdHpHd2lNMFE4THRv?oc=5",
-   "quelle": "Stocktwits",
-   "zeit": "2026-12-12T13:28:25+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6552,7 +6552,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 14
+    "n": 13
    },
    {
     "name": "Tagesschau Ausland",
@@ -6643,12 +6643,12 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 14
+    "n": 13
    },
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 5
+    "n": 4
    },
    {
     "name": "The Block",
@@ -6684,53 +6684,63 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 3
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 38
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 10
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 16
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [],
