@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-13T05:45:54.733247+00:00",
+ "aktualisiert": "2026-12-13T06:01:47.667322+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.466 $",
-   "delta": 1.946949344664458
+   "wert": "48.422 $",
+   "delta": 2.040564739699587
   },
   {
    "name": "Ethereum",
    "wert": "1.487 $",
-   "delta": 1.9247519605442545
+   "delta": 2.0283461737321593
   },
   {
    "name": "Gold",
    "wert": "3.744 $",
    "delta": -0.05606409313765326
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,50 %",
-   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -80,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.466 $",
-   "delta": 1.946949344664458
+   "wert": "48.422 $",
+   "delta": 2.040564739699587
   },
   {
    "name": "Ethereum",
    "wert": "1.487 $",
-   "delta": 1.9247519605442545
+   "delta": 2.0283461737321593
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": 0.3162849879699952
+   "delta": 0.46839502273404154
   },
   {
    "name": "Rohöl WTI",
@@ -106,36 +101,48 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 19,
-  "stand": "2026-12-12T18:01:25.566476+00:00",
+  "slot": 7,
+  "stand": "2026-12-13T06:01:47.667299+00:00",
   "punkte": [
    {
+    "k": "finanzen",
+    "t": "Die US-Notenbank Fed hat die Zielspanne für den Leitzins auf 4,00 bis 4,25 Prozent angehoben und signalisiert weitere Zinserhöhungen im Jahr 2027. Laut Marktdaten liegt der Fed Funds Satz bei 4,14 %."
+   },
+   {
+    "k": "finanzen",
+    "t": "An den Märkten fiel der Bitcoin unter 47.000 US-Dollar, Marktdaten zeigen 48.422 $. Der Aktienmarkt geriet laut Meldung unter Druck, den Trump der Federal Reserve anlastet, und Sorgen um die KI-Finanzierung kommen hinzu. Die Nvidia-Aktie verlor laut Business Insider Deutschland 32 Prozent, die Intel-Aktie rund 29 Prozent nach den Quartalszahlen. Deka DAX 221,05 €, iShares MSCI World 126,64 €."
+   },
+   {
+    "k": "finanzen",
+    "t": "Die EZB steht laut Finanz und Wirtschaft vor einem weiteren Zinsschritt, eine Erhöhung könnte bereits im März folgen."
+   },
+   {
     "k": "welt",
-    "t": "Bei Explosionen in einer Sprengstofffabrik nahe Belgrad in Serbien sind laut Behörden sieben Menschen gestorben. Die Zahl der Verletzten wird je nach Bericht mit mehr als 1.000 bis über 1.600 angegeben, die Ursache ist noch unklar."
-   },
-   {
-    "k": "usa",
-    "t": "Bei einem Angriff auf eine Moschee in Milwaukee ist eine Person getötet worden. Die Polizei spricht von einem gezielten Angriff, der 19-jährige Tatverdächtige soll ein Hakenkreuz getragen haben."
-   },
-   {
-    "k": "finanzen",
-    "t": "Die US-Notenbank Fed deutet laut Meldungen zwei weitere Zinserhöhungen an, mehrere Fed-Vertreter warnen vor einer Verschlechterung der Inflation. Die Fed Funds liegen bei 4,14 %, der EZB-Zins bei 2,50 %."
-   },
-   {
-    "k": "finanzen",
-    "t": "Zu den Marktdaten zählen der Deka DAX mit 221,05 €, der iShares MSCI World mit 126,64 € und Gold mit 3.744 $. Bitcoin notiert bei 47.899 $."
-   },
-   {
-    "k": "finanzen",
-    "t": "Die Nvidia-Aktie ist laut Business Insider Deutschland um 32 Prozent gefallen, die Intel-Aktie verlor am Tag nach den Quartalszahlen rund 29 Prozent."
+    "t": "In einer Sprengstofffabrik nahe Belgrad in Serbien gab es mehrere Explosionen mit Toten und sehr vielen Verletzten. Die Angaben schwanken: Meldungen nennen sieben bis elf Tote und mehr als 1.000 bis knapp 1.800 Verletzte. Serbien hat Staatstrauer ausgerufen, die Ursache ist unklar."
    },
    {
     "k": "deutschland",
-    "t": "In Sachsen-Anhalt wird das Justizministerium künftig von der AfD geführt. Diskutiert wird, welche Folgen das für die Unabhängigkeit von Justiz und Staatsanwaltschaft hat."
+    "t": "In Sachsen-Anhalt wird das Justizministerium künftig von der AfD geführt. Diskutiert wird, welche Folgen das für die Unabhängigkeit der Gerichte und die Staatsanwaltschaft hat. Bundeskanzler Merz spricht von wehrhaften Institutionen."
    }
   ]
  },
  "items": [
+  {
+   "id": "12f2f1e0bc1b9696",
+   "k": "welt",
+   "titel": "Gerade als Politiker vor der Katastrophe warnen, kommt ihnen eine Studie dazwischen",
+   "t": "Politiker und Medien warnen seit Wochen vor einer Klimakatastrophe in Europa, ausgelöst durch schwächere Strömungen im Nordatlantik. Eine neue Studie stellt dieses Szenario nach Angaben des Artikels deutlich infrage.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wissenschaft/klimabilanz/plus6b1aac29cb5b5040a94f4259/amoc-kollaps-als-politiker-vor-der-katastrophe-warnen-kommt-ihnen-eine-studie-dazwischen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-13T05:54:10+00:00",
+   "tag": null
+  },
   {
    "id": "2bdba970f6077245",
    "k": "nrw",
@@ -6538,22 +6545,6 @@
    "quelle": "RP Online",
    "zeit": "2026-12-12T06:28:00+00:00",
    "tag": null
-  },
-  {
-   "id": "c70261c7f929920f",
-   "k": "deutschland",
-   "titel": "Siegmunds Mann für innere Sicherheit – und warum er die CDU in Nöte stürzt",
-   "t": "Polizei-Experte Maik Planert ist Staatssekretär in der von Ulrich Siegmund (AfD) geführten Landesregierung in Sachsen-Anhalt und hat einen CDU-Hintergrund. Die CDU will sich von ihm abgrenzen.",
-   "e": "Die Personalie zeigt, wie schwer sich die CDU in Sachsen-Anhalt von der AfD-geführten Regierung abgrenzen kann.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/plus6b19086db5206dfde8616cd8/afd-gefuehrte-regierung-siegmunds-mann-fuer-innere-sicherheit-und-warum-er-die-cdu-in-noete-stuerzt.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-12T06:27:46+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6611,7 +6602,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "CNBC Politik",
@@ -6667,7 +6658,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 14
+    "n": 13
    },
    {
     "name": "Yahoo Finance",
@@ -6698,8 +6689,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6708,8 +6700,9 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 0
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6719,12 +6712,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 37
+    "n": 38
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 18
+    "n": 16
    },
    {
     "name": "Google News NRW",
@@ -6733,8 +6726,9 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
@@ -6743,11 +6737,14 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
