@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-13T04:46:02.704328+00:00",
+ "aktualisiert": "2026-12-13T05:01:12.574774+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.995 $",
-   "delta": 0.9548440922639144
+   "wert": "48.085 $",
+   "delta": 1.0950099529681914
   },
   {
    "name": "Ethereum",
-   "wert": "1.473 $",
-   "delta": 0.9758353852216153
+   "wert": "1.474 $",
+   "delta": 1.0186457993947131
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.995 $",
-   "delta": 0.9548440922639144
+   "wert": "48.085 $",
+   "delta": 1.0950099529681914
   },
   {
    "name": "Ethereum",
-   "wert": "1.473 $",
-   "delta": 0.9758353852216153
+   "wert": "1.474 $",
+   "delta": 1.0186457993947131
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": -0.2469114401053117
+   "delta": -0.15594384959130847
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "d67409a28ae13779",
+   "k": "finanzen",
+   "titel": "Wirtschaftsexperte Truger: \"Das größte Konjunkturrisiko sitzt im Weißen Haus - Der Standard",
+   "t": "Der Ökonom Truger sieht das größte Konjunkturrisiko in der US-Regierung unter Präsident Trump. Die Aussage ist eine Einschätzung und keine belegte Maßnahme.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWkt4cC0ycFNYZE1XZUY2MGpsT2RJRDZNYVN6NHZaTlBwN2doMEgtYnRrUFN5cFNXZWJ2cWd2U1pxS2xKSlJFemRZRUU2NzBpZmRhM1RCU2xfMDlPYWdOal8taURBS1YxVEJ1UVVfc2l0Q1JXOWZSRkdUNWZ4anpEWUhNMlM2cDhoWTV4NzJ1SEczRVdGdmV3Q0JiQzVic1JvcUNBcjN6SC1NclZvM2hBWjBBcVZPTm80VnRkeDNMT0FyUQ?oc=5",
+   "quelle": "Der Standard",
+   "zeit": "2026-12-13T05:00:00+00:00",
+   "tag": null
+  },
   {
    "id": "e919a75409edd30c",
    "k": "deutschland",
@@ -6539,22 +6555,6 @@
    "quelle": "News.de",
    "zeit": "2026-12-12T05:35:27+00:00",
    "tag": null
-  },
-  {
-   "id": "f59201fd1e626c66",
-   "k": "finanzen",
-   "titel": "How The Fed's Rate Hike Could Affect Wallets In California - Patch",
-   "t": "Ein Bericht beschreibt, wie sich die jüngste Zinserhöhung der Fed auf die Haushaltskassen von Verbrauchern in Kalifornien auswirken könnte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdk1YbXhSQ2Y2YmJDZk8tWXRncDJwZ2pmWmQwWkNoMVpoclhtemQzZFpzb1UyeVNmazJRaUxwa2x5QV9lNnRNck0tNk95VG9rYkJoNmIybGQtZG1nWnQ1OTJ2R3ZhTmkyX1A1M3dMRzZsNlJwOWctMDdWUmx4LTFUNEZIUE5sdy0yYkVKQ2tfM1FZYWRj0gGvAUFVX3lxTFBOT0RlNElmQk11MVlicmk5eDZPbHR6ZkxET0ZlU215WHdudUk2UW5xQzNkbWZqbnFEVU1QbEV4Y0FCNE1ab0RfOGZxQXpQRHlDd1ZQRkI3eFFxRm93bTV4VTlGTEJ0SjM3SWxEZlNQcTI2MkhQSFFSNklvNnNTSHZSaExMSTN5Snlwcnp2b1JTUkNUVkp4WFl3VFhSUkxIamxyclJfMlFZVkFCbHpPLWs?oc=5",
-   "quelle": "Patch",
-   "zeit": "2026-12-12T05:23:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6592,7 +6592,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 37
+    "n": 36
    },
    {
     "name": "FAZ Finanzen",
@@ -6720,12 +6720,13 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 39
+    "n": 37
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 16
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
