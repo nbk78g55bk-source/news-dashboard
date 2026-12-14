@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-14T20:31:15.443441+00:00",
+ "aktualisiert": "2026-12-14T20:45:54.144351+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.518 $",
-   "delta": -2.9967159681348705
+   "wert": "46.570 $",
+   "delta": -2.9297335017988115
   },
   {
    "name": "Ethereum",
    "wert": "1.435 $",
-   "delta": -2.7751290210309194
+   "delta": -2.8868848156787763
   },
   {
    "name": "Gold",
-   "wert": "3.685 $",
-   "delta": -1.5733085434220695
+   "wert": "3.688 $",
+   "delta": -1.4851604534832141
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.015",
-   "delta": -0.7283991532055167
+   "wert": "7.012",
+   "delta": -0.7596749366134192
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.120",
-   "delta": -0.7336894796305837
+   "wert": "26.109",
+   "delta": -0.7763720479070257
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "23,98",
-   "delta": 3.139784946236568
+   "wert": "24,10",
+   "delta": 3.6559139784946293
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.518 $",
-   "delta": -2.9967159681348705
+   "wert": "46.570 $",
+   "delta": -2.9297335017988115
   },
   {
    "name": "Ethereum",
    "wert": "1.435 $",
-   "delta": -2.7751290210309194
+   "delta": -2.8868848156787763
   },
   {
    "name": "Solana",
    "wert": "56 $",
-   "delta": -2.6116598113724585
+   "delta": -2.548876037261531
   },
   {
    "name": "Rohöl WTI",
-   "wert": "77,70 $",
-   "delta": 0.6476723724393896
+   "wert": "77,59 $",
+   "delta": 0.5051853201746725
   },
   {
    "name": "EUR/USD",
@@ -132,6 +132,54 @@
   ]
  },
  "items": [
+  {
+   "id": "eb4f53bb0bbbb3d5",
+   "k": "usa",
+   "titel": "Judge dismisses criminal leak case against James Comey",
+   "t": "Ein US-Richter hat das Strafverfahren wegen angeblicher Weitergabe vertraulicher Informationen gegen den früheren FBI-Direktor James Comey eingestellt.",
+   "e": "Das Verfahren ist Teil der politisch stark aufgeladenen Auseinandersetzungen um ehemalige Behördenchefs in den USA.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-14T20:40:37+00:00",
+   "tag": null
+  },
+  {
+   "id": "678b58a3a6f526b1",
+   "k": "deutschland",
+   "titel": "Mietrechtskommission: Besserer Schutz gegen Wuchermieten",
+   "t": "Die Expertengruppe Mietrecht hat ihren Abschlussbericht vorgelegt. Vorgesehen sind eine verschärfte Bußgeldregelung bei überhöhten Mieten und strengere Regeln für Eigenbedarfskündigungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mietrechtskommission-legt-abschlussbericht-vor-schaerfere-regeln-gegen-mietwucher-201773439.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-14T20:36:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "9cc551377b3dce94",
+   "k": "trading",
+   "titel": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+   "t": "Die US-Aufsichtsbehörde OCC fordert Stablecoin-Emittenten auf, in den kommenden Wochen Anträge für eine bundesweite Lizenz einzureichen.",
+   "e": "Die Lizenzierung bereitet den rechtlichen Rahmen des GENIUS Act vor und könnte Emittenten vor dem Jahresende unter Zeitdruck setzen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+   "quelle": "The Block",
+   "zeit": "2026-12-14T20:32:08+00:00",
+   "tag": null
+  },
   {
    "id": "4d9cc5051e93ab8d",
    "k": "finanzen",
@@ -6502,54 +6550,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-14T12:18:43+00:00",
    "tag": null
-  },
-  {
-   "id": "aeca66d249d35785",
-   "k": "welt",
-   "titel": "G20-Gipfel in Miami: Xis seltenes Eingeständnis im Handelsstreit mit der EU",
-   "t": "Chinas Staatspräsident Xi hat beim G20-Gipfel erstmals ein Handelsungleichgewicht eingeräumt. Beobachter sehen darin eine Annäherung an die EU.",
-   "e": "Die Aussage gilt als möglicher Hinweis, dass der Druck auf Peking im Handelsstreit mit der EU wächst.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/g20-gipfel-in-miami-xis-seltenes-eingestaendnis-im-handelsstreit-mit-der-eu/100277528.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T12:17:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "4b37e4b17d572cdb",
-   "k": "trading",
-   "titel": "Bayer-Aktie dreht plötzlich auf – das ist der Grund - Der Aktionär",
-   "t": "Die Bayer-Aktie legt deutlich zu. Der genannte Grund geht aus dem Anriss nicht hervor.",
-   "e": "",
-   "tk": "BAYN",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNajVVUFZ5bkh0OXBiLVFzNGMyYlJHNXBQeTdlclN3RGl0V3RPNXp0bGpmU2czbklhS0tEZDduOF9yN3kyY1dKWHNXUXF5aHNqLTZEcU5IZGpoRWYtdGxxM1VOTXVwT0F2WEpldzY3cVFvRzNUUWJTVy1LbVQ5QWxBb29FWkJJbFhrMkJ6MFc1N2pmc0QyUnI4bXdDQzVGVVJjVHQyaWxZQzRqUW11bTRVQ0NDMF8yQQ?oc=5",
-   "quelle": "Der Aktionär",
-   "zeit": "2026-12-14T12:16:42+00:00",
-   "tag": null
-  },
-  {
-   "id": "5ceda6dd0c832e7e",
-   "k": "nrw",
-   "titel": "Autoreifen gestohlen - Taschendiebe - meinestadt.de",
-   "t": "Gemeldet wurden der Diebstahl von Autoreifen und ein Fall von Taschendiebstahl.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IYThGQUZMZnl1TGF5RnFGZUd5OGdZNGY2Q2hLRXhQNDY0aXhEY2hfTExMcFVwX3BZd050TjUxY2hMeThZQUtBY2l3RVdyOEtkcmlUMEotZXpVMWRWdnV6T3RrSDhnTDZwcy1zLVNpcWlwczZ4Q1lKWmhJdjNVam8?oc=5",
-   "quelle": "meinestadt.de",
-   "zeit": "2026-12-14T12:15:03+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6562,7 +6562,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "Tagesschau Ausland",
@@ -6658,12 +6658,12 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "The Block",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Yahoo Finance",
@@ -6719,9 +6719,8 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 13
    },
    {
     "name": "Google News NRW",
@@ -6735,9 +6734,8 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 31
    },
    {
     "name": "Google News Fed",
