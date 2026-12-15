@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-15T18:31:22.393449+00:00",
+ "aktualisiert": "2026-12-15T18:46:21.277859+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.460 $",
-   "delta": -2.5407537467403882
+   "wert": "45.260 $",
+   "delta": -3.097280524326084
   },
   {
    "name": "Ethereum",
-   "wert": "1.406 $",
-   "delta": -2.516399781762068
+   "wert": "1.401 $",
+   "delta": -3.1732788692039104
   },
   {
    "name": "Gold",
-   "wert": "3.741 $",
-   "delta": 1.3958125807852273
+   "wert": "3.738 $",
+   "delta": 1.3199235975380086
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "6.936",
-   "delta": -0.6998284446345981
+   "wert": "6.926",
+   "delta": -0.8358423480294919
   },
   {
    "name": "Nasdaq-100",
-   "wert": "25.957",
-   "delta": 0.022187972140175205
+   "wert": "25.892",
+   "delta": -0.229753805061772
   },
   {
    "name": "DAX",
@@ -70,33 +70,33 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "24,76",
-   "delta": 0.6095058347351134
+   "wert": "24,96",
+   "delta": 1.422183587842829
   },
   {
    "name": "US 10J Rendite",
-   "wert": "4,84 %",
+   "wert": "4,83 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "45.460 $",
-   "delta": -2.5407537467403882
+   "wert": "45.260 $",
+   "delta": -3.097280524326084
   },
   {
    "name": "Ethereum",
-   "wert": "1.406 $",
-   "delta": -2.516399781762068
+   "wert": "1.401 $",
+   "delta": -3.1732788692039104
   },
   {
    "name": "Solana",
    "wert": "56 $",
-   "delta": -1.5644694483725619
+   "delta": -2.242270643518415
   },
   {
    "name": "Rohöl WTI",
-   "wert": "76,02 $",
-   "delta": -1.9349802735067256
+   "wert": "75,73 $",
+   "delta": -2.309077296930595
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,86 @@
   ]
  },
  "items": [
+  {
+   "id": "2ce12251f5f6d845",
+   "k": "deutschland",
+   "titel": "VW: Volkswagen-Tarifrunde nach drei Stunden Gespräch ergebnislos beendet",
+   "t": "Die Tarifrunde bei Volkswagen ist nach drei Stunden ohne Ergebnis beendet worden. Laut Handelsblatt rücken Warnstreiks näher, der Konzern hält an weitreichenden Sparforderungen fest, und der Betriebsrat fordert personelle Veränderungen im Vorstand.",
+   "e": "Die Gespräche sollen auch den Weiterbetrieb von Werken betreffen, was den Konflikt um Standorte und Arbeitsplätze zuspitzt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/vw-volkswagen-tarifrunde-nach-drei-stunden-gespraech-ergebnislos-beendet/100278110.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T18:37:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "c979264798617c1a",
+   "k": "deutschland",
+   "titel": "„Brauchen AfD-Regierung, damit wir nicht mehr das Geld in die Welt verschenken“, sagt Siegmund",
+   "t": "Sachsen-Anhalts AfD-Ministerpräsident Ulrich Siegmund wirbt im Landtag um Zusammenarbeit und will die Medienstaatsverträge kündigen. Die Opposition reagiert laut Bericht unterschiedlich.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/videos/video6b218340db1dfc09dca91008/sachsen-anhalt-brauchen-afd-regierung-damit-wir-nicht-mehr-das-geld-in-die-welt-verschenken-sagt-siegmund.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-15T18:36:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "49531030c5e76d5b",
+   "k": "welt",
+   "titel": "Palast von Westminster: Von Mäusen und Milliarden",
+   "t": "Das britische Parlament muss dringend saniert werden. Die Abgeordneten tun sich schwer mit der Entscheidung, auch wegen Kosten in Milliardenhöhe.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/der-palace-of-westminster-muss-saniert-werden-doch-das-verschlingt-milliarden-201759294.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-15T18:34:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "8c68ce95a9ddffa8",
+   "k": "finanzen",
+   "titel": "US regulators tell Congress consumers' money is safe amid rising cyber risks - Reuters",
+   "t": "US-Aufsichtsbehörden versichern dem Kongress, dass Kundengelder trotz steigender Cyber-Risiken sicher seien.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdk1ZTlRsRldNYjhuRUltUlloXzNIUzlzSGIwd3JFZTk3RzVFOHExVTlmQjI5V3k4ZW1sc0EzN1RqUU4zWHlBTlhxd3dpa2hYdFdlS3Q3emFaOU11ekVjb245YWhEaUpfUFFZSTUzdUlvZFdUeW5yLUNUd3FNZUZwVVhPRUJCdVJlRHNicE9QS01zWUtKSzBzSV9OMEhHRmswR0prUENhQXdKcmJ2QnBkanhZTlpOTmJuMm0zSmpscUxxcDA2NVMw?oc=5",
+   "quelle": "Reuters",
+   "zeit": "2026-12-15T18:33:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "f10954a785ef01a6",
+   "k": "finanzen",
+   "titel": "Coffee Prices Edge Higher on Mild Short Covering - Nasdaq",
+   "t": "Die Kaffeepreise steigen leicht nach einer moderaten Short-Eindeckung, so Nasdaq.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX0ozZmdwR0J3RVdpQWpLeFVjVnJOWlg3YXR5amZ0aG9hX2NHOFBxSXRYOE9lOU9reGIyRnIyQllmM2lRZzFnRUc4aTFIX0RDT25GWUh4NmdFZ3M5ZEx0b1VuaDlIUnFicS02Nld4TTI4UzJINW9UNFo0cEQwYWVPVjF4RQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-15T18:33:00+00:00",
+   "tag": null
+  },
   {
    "id": "b7df185e45fd1e1c",
    "k": "trading",
@@ -246,6 +326,22 @@
    "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/erkaeltungen-und-corona-infektionen-anstieg-aber-werte-bleiben-unter-vorjahresniveau-201777851.html",
    "quelle": "FAZ",
    "zeit": "2026-12-15T18:14:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "c709edb16a8e7988",
+   "k": "trading",
+   "titel": "Bitcoin-ETF-Handel löst sich auf: Jetzt warten 250 Millionen USD bei 40.000 USD - BeInCrypto",
+   "t": "Laut BeInCrypto sollen rund 250 Millionen US-Dollar an Orders bei 40.000 US-Dollar liegen, während sich der Bitcoin-ETF-Handel auflöst.",
+   "e": "Ein sich auflösender ETF-Handel deutet auf schwindende Nachfrage nach dem Kursrückgang hin, die Meldung nennt aber keinen Zeitraum.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtTjByRHhkQmpNbHBHYU8tZnA2eXB2OFU1dlVMb09XWE02bU1TRkNXMU9HbUpTUGdldlBjbUxkTUVtTEFtWjY4VEFwSDdra1dYV1hWSXJ5a2JzYm9IOWxINklGUktSWTIxMmRoRVh0d0JVNE5uWVE?oc=5",
+   "quelle": "BeInCrypto",
+   "zeit": "2026-12-15T18:10:00+00:00",
    "tag": null
   },
   {
@@ -1225,6 +1321,22 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb29kU0NTY3R6RWRvN21BdkNJQVdNYndVbUJJYzR5QnFibzQ3UFVaQzR1NXhUdk4yVG9pNkw3M2ZZRl9ZRHJQblozTU16a2hIWjM5VGo0MUNDUU1tbkUtNEI4OS1tWEQ0UFZ5ZzRMQzdTTnVnNDZ3R0gxRDZPamZKMnZ0eUlYUXZYNUU0YVNDaGJaSm5jX3N6cA?oc=5",
    "quelle": "Joyn",
    "zeit": "2026-12-15T16:26:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "c2033e59e325c58e",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Siegen-Wittgenstein prüft Übernahme - tagesschau.de",
+   "t": "Der Kreis Siegen-Wittgenstein prüft laut Titel eine Übernahme. Die Vorschau nennt keine Details zum Gegenstand.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeWxLLTNKRDc0djFIRm5oT0t3STJlck04MHlMN1dGUi0zaURacXhsVzZiNFZQU081NWpoQW5ZeGk4TE1abEZrS0J1dXFIdWZqVUo3QW5WZ2ZZQUxsSm90ZHBQU1FyWndGdWN3RHNqdTByOFV1cVdZTGFMcFdsczg4MURiYmVQRXlCYWZrUlg1RnhwNlptNEI2b2VpaDhFVE9ISjgyQmUxMFI2d3pGSFFUVXIybDJhajlCUnJCanA1bmV3MkpfbnhCTEdobzQtTjF3cm8tQUVRaWE?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-15T16:25:00+00:00",
    "tag": null
   },
   {
@@ -6435,118 +6547,6 @@
    "quelle": "CNBC",
    "zeit": "2026-12-15T09:41:20+00:00",
    "tag": null
-  },
-  {
-   "id": "30914dffd4829bd8",
-   "k": "deutschland",
-   "titel": "Prien will AfD mit „zivilisierter Verachtung“ begegnen – und Demokratieprojekte breiter fördern",
-   "t": "Bundesbildungsministerin Karin Prien kündigt an, der AfD mit ziviler Verachtung zu begegnen und Demokratieprojekte breiter zu fördern. Anlass ist der erste AfD-Ministerpräsident in Sachsen-Anhalt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b20f31a0a225cf940a82144/nach-siegmund-wahl-prien-will-afd-mit-zivilisierter-verachtung-begegnen-und-demokratieprojekte-breiter-foerdern.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-15T09:37:48+00:00",
-   "tag": null
-  },
-  {
-   "id": "86bc037397676005",
-   "k": "welt",
-   "titel": "Deep Read: Beging Anthropic „einen der größten und dreistesten Diebstähle der Geschichte“?",
-   "t": "US-Buchautoren erhalten Zahlungen von Anthropic. Hintergrund ist der Vorwurf, dass das KI-Modell Claude mit Raubkopien trainiert wurde. Ähnliche Klagen der Musikindustrie betreffen das Geschäftsmodell der Branche.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-wie-sich-musikverlage-zum-milliardenrisiko-fuer-anthropic-entwickeln/100273930.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T09:37:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a21b147bdebd7593",
-   "k": "deutschland",
-   "titel": "Immobilien: Neuer Energieausweis kommt: Was Hauseigentümer wissen sollten",
-   "t": "Ab dem 1. Januar gelten neue Regeln für Energieausweise mit mehr Pflichtangaben. Die Ausweise müssen zudem häufiger vorgelegt werden. Bei Verstößen droht ein Bußgeld.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-vermieter-und-eigentuemer-ab-2027-beim-energieausweis-erwartet/100274393.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T09:37:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c63e5be578b96ab5",
-   "k": "finanzen",
-   "titel": "Lars Feld: Deutschlands Schuldenquote steuert auf 100 Prozent zu",
-   "t": "Ökonom Lars Feld erwartet, dass Deutschlands Schuldenquote auf 100 Prozent zusteuert. Er verweist auf ein abgeschwächtes Wachstum 2027 auf 1,0 Prozent und wachsende Zinslasten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/meinung/wirtschaftsforum/lars-feld-deutschlands-schuldenquote-steuert-auf-100-prozent-zu/100277413.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T09:33:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "594cbbb201e3eb3c",
-   "k": "welt",
-   "titel": "Russland: Lawrow ist seit zwei Jahrzehnten Putins Gesicht in der Außenpolitik",
-   "t": "Außenminister Sergej Lawrow ist seit 22 Jahren die Stimme von Putins Außenpolitik und gehört damit zu den am längsten amtierenden Außenministern.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/russland-lawrow-ist-seit-zwei-jahrzehnten-putins-gesicht-in-der-aussenpolitik/100277840.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T09:29:48+00:00",
-   "tag": null
-  },
-  {
-   "id": "2f681c288d6571d3",
-   "k": "trading",
-   "titel": "Warum ist der Bitcoin wieder gefallen? - Das steckt dahinter - Stuttgarter Nachrichten",
-   "t": "Ein Bericht erklärt, warum der Bitcoin erneut gefallen ist.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObGhhd3NobzBrVVpMZjJaWHFMYVhwLTYzS2llQUxaZFBPSjExV2d2VzNxTi15Xy1ZejAtRGMxbU9rbTBpY3E0Yi1WVlRCLUFXYnVXLUFGTVk4ZDNuM29tSk9HdzR6R1BWcE5LeXpycnRMRWx1ckw4OVZLMUFqb2QwaTVKcS1SbWFneXU5dlhiaVVYV0pqeGpqZTVNdWR1bGFEV3pTQUo1T2MyZXA0czZhcW1hdlJjZ2lWQ1NmWGR3?oc=5",
-   "quelle": "Stuttgarter Nachrichten",
-   "zeit": "2026-12-15T09:25:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "7f07a538977575aa",
-   "k": "finanzen",
-   "titel": "Kommentar: Sechs Prozent auf Tagesgeld sollten nur der Anfang sein",
-   "t": "Zwei Neobanken haben einen Zinswettkampf um Tagesgeld begonnen, laut Kommentar mit 6 Prozent als Startpunkt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-sechs-prozent-auf-tagesgeld-sollten-nur-der-anfang-sein/100277725.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T09:23:53+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6564,7 +6564,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 26
+    "n": 25
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6702,7 +6702,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 21
+    "n": 23
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6732,7 +6732,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 31
+    "n": 30
    },
    {
     "name": "Google News Fed",
