@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-15T15:46:10.378224+00:00",
+ "aktualisiert": "2026-12-15T16:01:25.181038+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "124,42 €",
-   "delta": -1.4690172270548252
+   "wert": "124,40 €",
+   "delta": -1.484855674695551
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "42,86 €",
-   "delta": -2.027571295256525
+   "wert": "42,84 €",
+   "delta": -2.0710028432124328
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.977 $",
-   "delta": -4.5493704973247295
+   "wert": "45.047 $",
+   "delta": -4.09070796577865
   },
   {
    "name": "Ethereum",
-   "wert": "1.383 $",
-   "delta": -5.59256143913909
+   "wert": "1.385 $",
+   "delta": -4.984350916942882
   },
   {
    "name": "Gold",
-   "wert": "3.705 $",
-   "delta": 0.42822804438309436
+   "wert": "3.721 $",
+   "delta": 0.8591690563941379
   },
   {
    "name": "EZB Zins",
@@ -55,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "6.959",
-   "delta": -0.36824086541084045
+   "wert": "6.947",
+   "delta": -0.5376139682699455
   },
   {
    "name": "Nasdaq-100",
-   "wert": "25.971",
-   "delta": 0.07476270269923813
+   "wert": "25.945",
+   "delta": -0.027042074592642518
   },
   {
    "name": "DAX",
-   "wert": "25.138",
-   "delta": -0.8676060156537546
+   "wert": "25.123",
+   "delta": -0.9275074594907728
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "25,13",
-   "delta": 2.112959677984372
+   "wert": "25,11",
+   "delta": 2.0316919026736047
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.977 $",
-   "delta": -4.5493704973247295
+   "wert": "45.047 $",
+   "delta": -4.09070796577865
   },
   {
    "name": "Ethereum",
-   "wert": "1.383 $",
-   "delta": -5.59256143913909
+   "wert": "1.385 $",
+   "delta": -4.984350916942882
   },
   {
    "name": "Solana",
    "wert": "55 $",
-   "delta": -4.435770650978124
+   "delta": -3.9091274364683395
   },
   {
    "name": "Rohöl WTI",
-   "wert": "76,33 $",
-   "delta": -1.5350834553639614
+   "wert": "76,20 $",
+   "delta": -1.7027821210367278
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,118 @@
  },
  "items": [
   {
+   "id": "25f76d036c571cdb",
+   "k": "trading",
+   "titel": "Ölindustrie: BP stellt Rückkehr der Aktienrückkäufe in Aussicht",
+   "t": "BP will seine Aktienrückkäufe 2027 wieder aufnehmen, vorausgesetzt, die Ölpreise bleiben hoch. Die Konzernchefin plant zugleich einen strikten Sparkurs.",
+   "e": "",
+   "tk": "BP",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/energie/oelindustrie-bp-stellt-rueckkehr-der-aktienrueckkaeufe-in-aussicht/100278077.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T15:57:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "17911b95f564d739",
+   "k": "welt",
+   "titel": "+++ Ukraine-Krieg +++: Etwa 1.000 Personen zu Beginn des Gefangenenaustauschs frei",
+   "t": "Zu Beginn eines Gefangenenaustauschs kommen etwa 1.000 Personen frei. Die UN werfen Russland Kriegsverbrechen an ukrainischen Kindern vor, der Kreml widerspricht Kritik von Kanzler Merz.",
+   "e": "Der Gefangenenaustausch ist einer der wenigen konkreten Schritte im Ukraine-Krieg, während die Vorwürfe der UN die Lage weiter belasten.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-etwa-1.000-personen-zu-beginn-des-gefangenenaustauschs-frei/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T15:56:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "05c266084c64d129",
+   "k": "trading",
+   "titel": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+   "t": "Der Hardware-Wallet-Hersteller Ledger führt eine Schwachstelle bei Bitcoin-Taproot-Schlüsseln auf einen Fehler bei der Zufallszahlengenerierung zurück. Acht Apps sind betroffen, Angreifer könnten damit private Schlüssel aus öffentlichen Signaturen rekonstruieren.",
+   "e": "Ein Fehler in der Zufallszahlenerzeugung kann die Sicherheit von Krypto-Wallets direkt gefährden und könnte Vertrauen in betroffene Apps und Hardware-Wallets belasten.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-15T15:54:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "7bf10740eb2b1ba7",
+   "k": "welt",
+   "titel": "Korruptionsverdacht – Hausdurchsuchung bei Polens Fußballchef",
+   "t": "Ermittler durchsuchen Räume des polnischen Fußballverbands. Untersucht wird die Zusammenarbeit mit dem Unternehmen Publicon Sport, dort soll es zu fragwürdigen Sponsorenverträgen gekommen sein. Im Fokus steht Verbandschef Cezary Kulesza.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/sport/fussball/article6b215e790a225cf940a83093/cezary-kulesza-korruptionsverdacht-hausdurchsuchung-bei-polens-fussballchef.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-15T15:50:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "5bcaee3948b4ff87",
+   "k": "deutschland",
+   "titel": "Trotz aller Proteste – Hamburg beschließt Schulhaushalt mit umstrittenen Einsparungen",
+   "t": "Der Hamburger Schulhaushalt ist beschlossen, obwohl die Ausgaben steigen und dennoch Lehrerstellen eingespart werden. Die Fraktionen streiten in der Bürgerschaft heftig darüber.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/regionales/hamburg/article6b2153ce0a225cf940a82f09/haushaltsberatungen-trotz-aller-proteste-hamburg-beschliesst-schulhaushalt-mit-umstrittenen-einsparungen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-15T15:50:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "648bc9e12471fd12",
+   "k": "trading",
+   "titel": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+   "t": "Die 401(k)-Pläne von Principal Financial sind nach einem Cybersicherheitsvorfall wieder online. Kunden können wieder Transaktionen durchführen, zuvor waren Tausende ausgesperrt.",
+   "e": "",
+   "tk": "PFG",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-15T15:47:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "1f43ffe42241f97c",
+   "k": "deutschland",
+   "titel": "„Und das mitten in Berlin“ – Versklavt und zu Straftaten gezwungen",
+   "t": "In Berlin muss sich eine 41-Jährige wegen Menschenhandels und Ausbeutung einer Minderjährigen vor Gericht verantworten. Der Fall kam nach Angaben des Berichts durch das Engagement einer Kommissarin vor Gericht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/plus6b213adb21942aee3d53523b/und-das-mitten-in-berlin-versklavt-und-zu-straftaten-gezwungen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-15T15:46:23+00:00",
+   "tag": null
+  },
+  {
    "id": "f68d2f3b4d31ee8a",
    "k": "finanzen",
    "titel": "Soybeans Extending Weakness to Tuesday - Nasdaq",
@@ -166,6 +278,22 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTDVhQ3g3VHp4WVVQdUw0T2x1U1p6V1pleDJTRHZ6N0stNlItMzhhUXhRVk4zRHJYVW1Nc1lzSzBHWmxfbEVxV3prclk5cTM3d0FzYm1zNG1hQXNLTjRQbU4wX2RZX3pSdGNXSkg1SFIzMWxrdjZvT0NYZWdacXV5bHVhd1ZTSmJnZF8wQnRTYV9RZXkxRUZqWQ?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-15T15:43:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "46968b8319885772",
+   "k": "deutschland",
+   "titel": "„Wir bleiben“ – ÖRR-Intendanten wehren sich gegen AfD-Rundfunkpläne",
+   "t": "Die Intendanten von ARD, ZDF und Deutschlandradio lehnen die Kündigung der Staatsverträge durch die AfD ab. Sie nennen dies ein falsches Signal für das deutsche Mediensystem und verweisen auf das Grundgesetz.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b21519a21942aee3d535617/sachsen-anhalt-wir-bleiben-oerr-intendanten-wehren-sich-gegen-afd-rundfunkplaene.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-15T15:41:45+00:00",
    "tag": null
   },
   {
@@ -616,6 +744,23 @@
    "link": "https://www.welt.de/politik/ausland/plus6b0c185639d357ec27be2b6c/ukraine-krieg-sonst-machen-die-russen-immer-weiter-und-wir-lassen-es-geschehen.html",
    "quelle": "Welt",
    "zeit": "2026-12-15T15:02:13+00:00",
+   "tag": null,
+   "auch": []
+  },
+  {
+   "id": "4b69ef3c4253dcbd",
+   "k": "trading",
+   "titel": "Arm Aktie: Warum sie heute 5 % steigt Chip-Erholung - AktienCheck.de",
+   "t": "Die Arm-Aktie steigt am Tag um rund 5 Prozent. Als Grund wird eine Erholung im Chipsektor genannt.",
+   "e": "",
+   "tk": "ARM",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aQWdlWEtXQm9xSnpXSE5QbW5Ud25tSk9leENZRFU5YjIzSkNqTVBnUkZKZXY4OHZHN25pcUVQb25xTDdGSnRIR2NyWjZFLTVnajVIZEl0VkpJWTF0ZGhweUNmTDVSa3A1ZlV4dndYU04?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-15T15:01:52+00:00",
    "tag": null
   },
   {
@@ -936,6 +1081,22 @@
    "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/intendantenwahl-im-deutschlandradio-bleibt-offen-201778415.html",
    "quelle": "FAZ",
    "zeit": "2026-12-15T14:40:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "353087c198aff4fa",
+   "k": "deutschland",
+   "titel": "Streit um Corona-Masken: Bundesgerichtshof hebt Urteile gegen den Bund auf",
+   "t": "Der Bundesgerichtshof hebt Urteile gegen den Bund zu Corona-Maskenverträgen auf. Der Bund hatte 2020 Masken gekauft und einige Verträge wegen Verspätung oder Mängeln gekündigt, mehrere Firmen hatten geklagt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1701596.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-15T14:40:15+00:00",
    "tag": null
   },
   {
@@ -3657,7 +3818,8 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/vor-verhandlungen-vw-tarifstreit-ig-metall-droht-mit-warnstreiks-ab-januar/100277775.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-15T11:04:07+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "0acd14ee9766a339",
@@ -6389,169 +6551,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-15T06:48:00+00:00",
    "tag": null
-  },
-  {
-   "id": "d2818be8ec3fdc7f",
-   "k": "trading",
-   "titel": "Synopsys, Inc. Reports Executive Departure and Appointment of Interim Principal Accounting Officer - Nasdaq",
-   "t": "Synopsys meldet den Abgang einer Führungskraft und die Ernennung eines kommissarischen Leiters des Rechnungswesens.",
-   "e": "",
-   "tk": "SNPS",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS1dzclZ5WkF6NUFCWVVTS3ZsT2JUbTV4Q2xGQXY4aEY3Ym83REZRWHhsNzYtUWgyZURnWkQwbldONFNHdkZfMFBRZmxRb19MRmVjUDR2VTlDM2lHMzhnSFdOa2dSNG42U3hBemNvR2psOGNMejlSckNDZkQ5RHNvbGZlY2ZYZ0ZlTWJFRU5QakZtclpVZnQ4ZlZUMmlxTnZHcHFtYjBBY2MyMXkyUFJrN0M0VGcyQk85?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T06:48:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "fbf3050107fc352c",
-   "k": "trading",
-   "titel": "Greystone Housing Impact Investors LP Announces Regular Quarterly Cash Distribution of $0.14 per BUC - Nasdaq",
-   "t": "Greystone Housing Impact Investors kündigt eine reguläre vierteljährliche Ausschüttung von 0,14 Dollar je BUC an.",
-   "e": "",
-   "tk": "GHI",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaS1nWDd5V3FZT0N2WFRrdU5uR1pfdmxvWTBUTU9QU29heTc0bElWQTRZZllFLWdsLU8zNzhoS0hSc3dGWTJIYmx0MFFNRFUxMEhOTWJlOGJYME9LV0dkVHFEaVQzajBsa014akwxVnRENzctS3hlSTVlcUZfTG5QS3pOdWR0TEZOZXRvN3lERnI2NlJHTUVZZW1hRXBHX2J3NEpXQ1piRlgzTm9RZXZTdkVnckNmYzVobjBj?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T06:48:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e2da739232cc0c24",
-   "k": "finanzen",
-   "titel": "Notenbanken diese Woche: EZB, BoE und BoJ vor Zinserhöhung - AktienCheck.de",
-   "t": "Diese Woche stehen Zinsentscheide von EZB, Bank of England und Bank of Japan an, alle drei gelten als mögliche Kandidaten für eine Zinserhöhung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zbW5xVmdNamZ1V0RZMzJJTXRRRjhlQWUtcjlJQWpZb2xxOEFOYVZXdVJiTEU1dktOSHc3N3pQcnhheEFJTy01a3hocTY0X2tVY2pIZHlSbm8wZ1JNc3JrYkZveV8?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-15T06:44:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "e32f66354fdaab0e",
-   "k": "welt",
-   "titel": "Klimaanpassung: Europas Wälder brauchen Milliarden neue Setzlinge",
-   "t": "Eine Studie kommt zu dem Ergebnis, dass Europas Wälder Milliarden neuer Setzlinge brauchen, weil viele Bestände bereits unter den Folgen des Klimawandels leiden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/europa/waelder-setzlinge-klimawandel-100.html",
-   "quelle": "Tagesschau Ausland",
-   "zeit": "2026-12-15T06:43:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "81624b5fc60e9300",
-   "k": "trading",
-   "titel": "Bitcoin-Kurs: Boden gefunden oder Bullenfalle? - sharedeals.de",
-   "t": "Ein Beitrag fragt, ob der Bitcoin-Kurs einen Boden gefunden hat oder ob es sich um eine Bullenfalle handelt. Belegte Daten nennt die Kurzmeldung nicht.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hUnc4MVBMMmpvTjJ0Uk5LYk1VTFdTSE9TZ1ZpSUdHNzlzbzdoejFkbWxxQWpxTk5lVHNQb0dhWk5TNlNDNlptS3VQR24wVlZqS2J1QTBDUERtWWk3N2pLNURnSXQwMV9VZjROVjhBWmpZNmJLazV3TlpKcw?oc=5",
-   "quelle": "sharedeals.de",
-   "zeit": "2026-12-15T06:39:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "42a95fa4add55bdf",
-   "k": "finanzen",
-   "titel": "Trotz höherer Zinsen: Unternehmen leihen sich so viel wie nie",
-   "t": "Unternehmen haben 2026 so viele Euro-Anleihen platziert wie nie, vor allem US-Konzerne finanzieren sich verstärkt in Europa.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/premium/meine-finanzen/zinsen/rekord-bei-euro-anleihen-unternehmen-leihen-sich-so-viel-wie-nie-accg-201773699.html",
-   "quelle": "FAZ Finanzen",
-   "zeit": "2026-12-15T06:38:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "b9b06a667b0107b2",
-   "k": "trading",
-   "titel": "Innovation Beverage Group Limited Reports Multiple Financing Agreements and Convertible Note Issuances - Nasdaq",
-   "t": "Die Innovation Beverage Group meldet mehrere Finanzierungsvereinbarungen und die Ausgabe von Wandelanleihen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY3g3Q2RKQ2EtbUVoT3F6REt3SC1LLWZVT1FhdmhJWVFBczlWSTREcFpKNWVZX0RjOHpGaVBnUEhMYWdZMWhfMF9Jc1JrS3NZdlk4Q2p3LTN6OXk0eGRUOVVYdjlmZDA1Znh6c2RIakF6N1h1bjBPeF9tWXNOQ2pLWWpGaDFuTUNBbGlJNG95azJXcHc4dllEMGpSYmRPTWQtY09fTmsweEptSjZwNTFuSjgyLU9sV1RlZGtr?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T06:38:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "1467dc4456375aaf",
-   "k": "finanzen",
-   "titel": "Hedgefonds: Das Etikett führt bei Hedgefonds in die Irre",
-   "t": "Eine Analyse beschreibt, dass Aktien und Anleihen sich als Absicherung nicht mehr so zuverlässig gegenseitig schützen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/premium/meine-finanzen/vermoegensaufbau/hedgefonds-warum-das-etikett-anleger-in-die-irre-fuehrt-accg-201774450.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-15T06:34:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "e76b2c22a4fea181",
-   "k": "trading",
-   "titel": "Rechenzentren: ABB baut Produktion in Europa für 200 Millionen Dollar aus",
-   "t": "ABB baut seine Produktion in Europa für 200 Millionen Dollar aus, weil sich die Aufträge im Rechenzentrumsgeschäft mehr als verdoppelt haben.",
-   "e": "",
-   "tk": "ABB",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/rechenzentren-abb-baut-produktion-in-europa-fuer-200-millionen-dollar-aus/100277830.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T06:32:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "e611ee4d102a7caa",
-   "k": "deutschland",
-   "titel": "Polizei räumt besetztes Haus in Berlin – Böller fliegen vom Dach, Räumfahrzeug reißt Tür heraus",
-   "t": "Die Polizei hat in Berlin-Friedrichshain mit der Räumung der besetzten Rigaer Straße 94 begonnen; im Laufe der Stunden sollen mehr als 2000 Beamte eingesetzt werden.",
-   "e": "Die Räumung ist ein großer Polizeieinsatz in Berlin mit mehreren tausend Einsatzkräften im Stadtgebiet.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b20d74cf68742fe093ef8e1/rigaer-strasse-94-polizei-raeumt-besetztes-haus-in-berlin-boeller-fliegen-vom-dach-raeumfahrzeug-reisst-tuer-heraus.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-15T06:32:36+00:00",
-   "tag": null,
-   "auch": [
-    "Tagesschau"
-   ]
   }
  ],
  "status": {
@@ -6660,7 +6659,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "The Block",
@@ -6707,12 +6706,13 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 24
+    "n": 22
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
@@ -6737,7 +6737,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "Google News Fed",
