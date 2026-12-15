@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-15T15:01:34.421699+00:00",
+ "aktualisiert": "2026-12-15T15:16:55.815604+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "124,98 €",
-   "delta": -1.025540693114546
+   "wert": "124,89 €",
+   "delta": -1.0968137074978124
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "42,97 €",
-   "delta": -1.7784113622463238
+   "wert": "42,94 €",
+   "delta": -1.8561309743779453
   },
   {
    "name": "Deka S&P 500",
@@ -18,28 +18,28 @@
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "172,48 €",
-   "delta": -0.9873691035443777
+   "wert": "172,26 €",
+   "delta": -1.1136607245857744
   },
   {
    "name": "Deka DAX",
-   "wert": "219,50 €",
-   "delta": -0.9029345372460473
+   "wert": "220,00 €",
+   "delta": -0.6772009029345383
   },
   {
    "name": "Bitcoin",
-   "wert": "45.009 $",
-   "delta": -3.5230762135056306
+   "wert": "44.689 $",
+   "delta": -4.733352181785655
   },
   {
    "name": "Ethereum",
-   "wert": "1.389 $",
-   "delta": -4.383110237029051
+   "wert": "1.374 $",
+   "delta": -6.134814842133794
   },
   {
    "name": "Gold",
-   "wert": "3.724 $",
-   "delta": 0.9431890021321276
+   "wert": "3.711 $",
+   "delta": 0.5908472941985821
   },
   {
    "name": "EZB Zins",
@@ -55,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "6.989",
-   "delta": 0.05741106595025247
+   "wert": "6.960",
+   "delta": -0.3504874717045414
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.057",
-   "delta": 0.4053662029760208
+   "wert": "25.949",
+   "delta": -0.010280122237626976
   },
   {
    "name": "DAX",
-   "wert": "25.155",
-   "delta": -0.8012767012799293
+   "wert": "25.165",
+   "delta": -0.7612898256705081
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "23,92",
-   "delta": -2.8037407283172944
+   "wert": "24,46",
+   "delta": -0.60951079492646
   },
   {
    "name": "US 10J Rendite",
-   "wert": "4,88 %",
+   "wert": "4,86 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "45.009 $",
-   "delta": -3.5230762135056306
+   "wert": "44.689 $",
+   "delta": -4.733352181785655
   },
   {
    "name": "Ethereum",
-   "wert": "1.389 $",
-   "delta": -4.383110237029051
+   "wert": "1.374 $",
+   "delta": -6.134814842133794
   },
   {
    "name": "Solana",
-   "wert": "56 $",
-   "delta": -3.1952910891910284
+   "wert": "55 $",
+   "delta": -5.119552624171285
   },
   {
    "name": "Rohöl WTI",
-   "wert": "76,99 $",
-   "delta": -0.6836902296406544
+   "wert": "76,50 $",
+   "delta": -1.3157852002534054
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,232 @@
   ]
  },
  "items": [
+  {
+   "id": "ec6f7954dfce2e36",
+   "k": "finanzen",
+   "titel": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+   "t": "Die Bank of England behält in ihrem finalen Rahmen für Stablecoins die Emissionsobergrenze von 40 Milliarden Pfund bei. Zudem gelten strenge Reserve- und Rückzahlungspflichten.",
+   "e": "Die Regulierung von Stablecoins in Großbritannien wird damit konkret und setzt Maßstäbe für den Krypto-Markt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+   "quelle": "The Block",
+   "zeit": "2026-12-15T15:10:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "ba2c9d741796ca30",
+   "k": "trading",
+   "titel": "Meta Platforms (ex Facebook) Aktie News: Meta Platforms (ex Facebook) macht am Nachmittag Boden gut - Finanzen.net",
+   "t": "Die Meta-Platforms-Aktie erholt sich am Nachmittag. Die Meldung nennt keinen konkreten Auslöser.",
+   "e": "",
+   "tk": "META",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2tfRUxSZTRwZ1pqcmhLdldUUXFsYzg5cHROWEJnTVNRRko3QkhsU0lrOVpTam9mQm5uU1Nwb0d6bjZfOXBMZ3RrQ05JZGIzNjN3ZXJlUVhVV2ZNZEFnLS1WQlVJUWwyTjJVenNobi1RUUlPaklzUEg4YTBpVDVzX2R0MjdvTnR6b2RDSEgxY0RTSmZwSWl6OWJxYw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-15T15:09:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "356e08b273f08817",
+   "k": "trading",
+   "titel": "Gilead Sciences Aktie News: Gilead Sciences tendiert am Dienstagnachmittag schwächer - Finanzen.net",
+   "t": "Gilead Sciences tendiert am Dienstagnachmittag schwächer. Die Meldung nennt keinen konkreten Auslöser.",
+   "e": "",
+   "tk": "GILD",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTENnSW85UnM4SHIxM2RxWXVzd0p1Qy1IR2NUa0xVT2pBUVEyd0dMMUlmUTN1MXdTY3BqM1RPTnBxdm01OGNyVUgtbVJLZmNsM04zVlp0bVRlQ2xKNU01RkMxT1pTRm5icVhKZkJjeFo3eDJpYUsyVjNKeHVyZk9fRXhHZzBuNWNqV2hzcnp0Mk84Yjg0SmEzd1FLcWw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-15T15:09:17+00:00",
+   "tag": null,
+   "auch": []
+  },
+  {
+   "id": "0957b8ec0378fb61",
+   "k": "trading",
+   "titel": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing kommt am Nachmittag kaum vom Fleck - Finanzen.net",
+   "t": "Taiwan Semiconductor Manufacturing tritt am Nachmittag auf der Stelle. Die Meldung nennt keinen konkreten Auslöser.",
+   "e": "",
+   "tk": "TSM",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObWhXd0JyeU94VW5kQXFKM0NDRkYyekJHYU1ZZ1lJX2FCQ0ItN0ZEMW51c1U2TlBuNEpBdEpnMFFsb0NNSm9uRGRPcE9VZjQ1Qi0yczdrSW05ckZyeHpMbWszcDg1eXhxZWgyNUtieXVXV3MzbUxvcmljQjJrZlVMMnF0UlpuU2szZWpsbGlYeHI0bW5rU2Q3OG5Za2hlTF9VektMWHV1ZGVWa0xtaHU5Y3VRZ3JoQQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-15T15:09:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "879716a6ad0e40a5",
+   "k": "trading",
+   "titel": "Deutsche Bank Aktie News: Deutsche Bank am Nachmittag mit roter Tendenz - Finanzen.net",
+   "t": "Deutsche Bank notiert am Nachmittag mit roter Tendenz. Die Meldung nennt keinen konkreten Auslöser.",
+   "e": "",
+   "tk": "DBK",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTWhxbzVubWlkeGtIT2NzMWpqdm5BUU1HYnFsbGlKUVRmME1qYk9jQzRnZFNaVGgwaUV3SjRzXzJMS2JENHRXWVNSdmRpb2VhZlZxM2JRQXMtR0NrMGNPMUx6NmlWOVZyRnU4TmtkVEpoVHRkVkJLX3FnemJzbklLaHZMRFJoSEEydmtpUmZjOFc3bmhldW9OeW5n?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-15T15:09:16+00:00",
+   "tag": null,
+   "auch": []
+  },
+  {
+   "id": "3fdfc195d973cdd3",
+   "k": "deutschland",
+   "titel": "Ehefrau vergewaltigt und Schwiegermutter misshandelt? 32-Jähriger vor Gericht",
+   "t": "Vor dem Landgericht Hamburg steht ein 32-Jähriger wegen mutmaßlicher Vergewaltigung seiner Ehefrau und Misshandlung seiner Schwiegermutter. Die 86-jährige Zeugin sitzt im Rollstuhl und braucht Pflege.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/regionales/hamburg/article6b2154ff0a225cf940a82f49/prozess-in-hamburg-ehefrau-vergewaltigt-und-schwiegermutter-misshandelt-32-jaehriger-vor-gericht.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-15T15:09:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "eff64382ff89952b",
+   "k": "finanzen",
+   "titel": "Nachfolge von Lagarde: Hernández de Cos bekommt grünes Licht als EZB-Präsident - n-tv.de",
+   "t": "Die Eurogruppe gibt dem spanischen Notenbanker Hernández de Cos grünes Licht als künftiger EZB-Präsident als Nachfolger von Christine Lagarde.",
+   "e": "Die Personalie bestimmt, wer die Geldpolitik des Euroraums nach Lagarde führt, und ist für Zinserwartungen relevant.",
+   "tk": "",
+   "p": false,
+   "s": 8,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmdNMy1ndjZqNldWVjJtV3o1WENQVnBiVE1oVnd4S3I3aWlrX2ltQjJaTHRYc25OdzZ3QjN5dmhlaUxxNmloMUZXRllOV2dsenNuQ253T1o1UDhidG1PWHRaUVpaOXQwVnBjNDBxSmczN1hoSG9HbFBuYlhhVHhheHBXODlNTjUycEI3YXZDbHVfTm0tZk1sc2FHUl9qblFlSlc2dG9QUQ?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-15T15:06:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "4e5a45fad157e799",
+   "k": "deutschland",
+   "titel": "„Wünsche mir sehr, dass ich nicht der Letzte war“ – Berlins Queerbeauftragter hört Ende 2026 auf",
+   "t": "Berlins Queerbeauftragter Alfonso Pantisano beendet Ende 2026 seine Amtszeit. Ob die Stelle nach der Regierungsbildung erhalten bleibt, ist offen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/article6b2150fff68742fe093f0805/alfonso-pantisano-wuensche-mir-sehr-dass-ich-nicht-der-letzte-war-berlins-queerbeauftragter-hoert-ende-2026-auf.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-15T15:04:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "dea69f4c074f21c9",
+   "k": "welt",
+   "titel": "„Sonst machen die Russen immer weiter – und wir lassen es geschehen“",
+   "t": "Viele in Deutschland glauben an Putins Friedenswillen, die baltischen Staaten fordern dagegen eine härtere Linie. Die Russland-Expertin Seselgyte warnt vor zwei gefährlichen Szenarien.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/plus6b0c185639d357ec27be2b6c/ukraine-krieg-sonst-machen-die-russen-immer-weiter-und-wir-lassen-es-geschehen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-15T15:02:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "1369d31d366bde7f",
+   "k": "welt",
+   "titel": "G20-Treffen in Miami: Gegen Gründungsgeist: Merz kritisiert bei Trump-Gipfel Zölle",
+   "t": "Bundeskanzler Merz kritisiert beim G20-Treffen in Miami die US-Zölle und warnt vor einer Schwächung des Gründungsgeists der Gruppe. Zuvor hatte er Russland scharf angegriffen.",
+   "e": "Der Streit um Zölle zwischen den großen Volkswirtschaften könnte die Zusammenarbeit im G20-Format belasten.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/g20-treffen-in-miami-gegen-gruendungsgeist-merz-kritisiert-bei-trump-gipfel-zoelle/100277758.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T15:01:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "83a7f8c45f3f405f",
+   "k": "usa",
+   "titel": "GOP congressman leads push urging Texas Gov-elect Gina Hinojosa to extend border crackdown",
+   "t": "Mehrere republikanische Abgeordnete aus Texas fordern die designierte Gouverneurin Gina Hinojosa auf, das Grenzprogramm Operation Lone Star unverändert fortzuführen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/gop-congressman-leads-push-urging-texas-gov-elect-gina-hinojosa-extend-border-crackdown",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-15T15:00:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "5d61734cce57deb2",
+   "k": "welt",
+   "titel": "Trump, Modi, Milei: Wer auf dem G-20-Gipfel welche Interessen vertritt",
+   "t": "Beim G20-Gipfel vertreten Trump, Modi und Milei unterschiedliche Interessen. Modi schließt ein Handelsabkommen ab, Europa zeigt Solidarität mit der Ukraine. Selenskyj und Ramaphosa nehmen nicht teil.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/international/trump-modi-milei-wer-auf-dem-g-20-gipfel-welche-interessen-vertritt-ld.10092987",
+   "quelle": "NZZ",
+   "zeit": "2026-12-15T15:00:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "b014a8dc15b2f67f",
+   "k": "nrw",
+   "titel": "Abschied der dritten Generation: So geht es weiter mit „Schönborn“ in Iserlohn - Ikz-online",
+   "t": "Die dritte Generation des Iserlohner Traditionsunternehmens Schönborn verabschiedet sich. Ikz-online berichtet, wie es weitergeht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbW01RDdxVFkwY3FwVzZuR2RleHgxenRGeGRRdFYyNFJ2TnE5b0NPQWhCQnU5ejBISGRJY1V4TTdBY2xNa3prQzM4VVNTbHlDRi1Jd0VSUU44ZTRZZnZxdzZZTUkzbGdiNEItQW9fZjY3ZlBYVW1IenV0cGxjTWo5Rm1nRm53NVdCa3djVDVUR3oydDVnVmhrd18xcXV6RUNZR2stVFdPTzd2cXJfYU9iVlpJb0x2blotRUVmbzR0UXpYcDRoUUFBTlpENmtQLTU2T2xqNWNkbU8?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-15T15:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "7d1fa54c06bff9a6",
+   "k": "deutschland",
+   "titel": "Schweinfurt: Mehrere Jugendliche sollen vier Mädchen missbraucht haben",
+   "t": "In Schweinfurt sollen mehrere Jugendliche vier Schülerinnen teils wiederholt sexuell missbraucht und vergewaltigt haben. Fünf der Verdächtigen sitzen in Untersuchungshaft.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/jugendliche-sollen-in-schweinfurt-vier-maedchen-missbraucht-haben-201778698.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-15T14:58:14+00:00",
+   "tag": null
+  },
   {
    "id": "2775bdfc5ec4742f",
    "k": "trading",
@@ -185,6 +411,22 @@
    "tag": null
   },
   {
+   "id": "868708dfcc98b5f1",
+   "k": "finanzen",
+   "titel": "Euro legt nach gemischten US-EPI-Daten leicht zu, EZB-Entscheidung steht bevor - TradingView",
+   "t": "Der Euro legt nach gemischten US-Inflationsdaten (EPI) leicht zu. Vor der anstehenden EZB-Entscheidung hält sich der Markt zurück.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wVFNiNXNqczdTeHJvd0hBRjVaWnFQbURFY1NPNkVsWVNPWkVZTEs5RkVUbjRydTNPLUdHR3NXZ2k4ZEs1LXN3ckhDaWJxQnMxbFJTRjZEYk1telFxZzhXeGZUQUFrYm5E?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-15T14:53:47+00:00",
+   "tag": null
+  },
+  {
    "id": "12ed65ff9d5f0a59",
    "k": "deutschland",
    "titel": "Suche nach neuer SPD-Spitze: Schwesig kürt ihren Favoriten als Co-Chef",
@@ -230,6 +472,38 @@
    "link": "https://nypost.com/2026/12/15/us-news/trump-tells-world-leaders-there-are-some-at-g20-i-dont-respect-even-in-the-slightest/",
    "quelle": "New York Post Politik",
    "zeit": "2026-12-15T14:49:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "d41d952c4df87066",
+   "k": "trading",
+   "titel": "EHang Announces RMB1.17 Billion Equity Financing for EHang Intelligent - Nasdaq",
+   "t": "EHang kündigt eine Eigenkapitalfinanzierung über 1,17 Milliarden RMB für die Tochter EHang Intelligent an.",
+   "e": "",
+   "tk": "EH",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQamhpdGprQWxVeVROaEVTclVFcXFpRzZxWEZyeVZscnp4OGR4S0g3MTlBX0xaNnpNYmQyajNsWkR1NGxJd2szSXE5ZDNZTDBpaVFnbVo1YXNRS0d0ck5fMUloR09iLUgxaERBY1V3Q29WVEVWeTRpNGlhMmFpUEpjSF9qU1JLalVNYzNIdW9tcEpoOGRBWlRHYVgzNmNRUQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-15T14:48:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "994e624af7a571d6",
+   "k": "trading",
+   "titel": "Encompass Health Chief Executive Officer Mark Tarr to retire at the 2027 Annual Meeting of Stockholders - Nasdaq",
+   "t": "Encompass-Health-Chef Mark Tarr kündigt an, sich zur Hauptversammlung 2027 zurückzuziehen. Die Nachfolge ist damit auf mittlere Sicht geregelt.",
+   "e": "",
+   "tk": "EHC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ1dwR2Z3QklqZzdzaGYxdVZTM2RVRUJxbTZkbHJhWklhLVRIcklPQTk2N2Q0ZkNrVjVYSlJ6NjJJU2JEaHR5MXlmbUw4SUN2dEJNMXg0V2d2UEYxbFB1VmZqc3hERkZuMFhPcVNzWUpYNm5xSWllWTZsLXRoeWNINHpocG5hVVh3MGRTa0tLZGxJckVBU1h5SGhKOW9GOWZUUm9MVVg4QXpRWGZOY0FDM3ZrajZ1T0tRNVBuRjF5QQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-15T14:48:00+00:00",
    "tag": null
   },
   {
@@ -358,6 +632,22 @@
    "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/neuer-bundeswehr-standort-in-friedberg-steht-fuer-die-zeitenwende-in-hessen-201777258.html",
    "quelle": "FAZ",
    "zeit": "2026-12-15T14:39:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "0b60ecdf0772b088",
+   "k": "trading",
+   "titel": "Business-Ticker: Apple startet Fertigung des Computers Mac Mini in den USA",
+   "t": "Nvidia setzt offenbar die Lieferung mehrerer KI-Chips nach China aus. Apple beginnt die Fertigung des Mac Mini in den USA, und Puma-Aktien geben weiter nach.",
+   "e": "Die Aussetzung der Chip-Lieferungen nach China betrifft das Geschäft mit KI-Hardware direkt.",
+   "tk": "NVDA, AAPL, PUM",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-apple-startet-fertigung-des-computers-mac-mini-in-den-usa-faz-200452404.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-15T14:38:00+00:00",
    "tag": null
   },
   {
@@ -6260,294 +6550,6 @@
    "quelle": "Ikz-online",
    "zeit": "2026-12-15T06:00:00+00:00",
    "tag": null
-  },
-  {
-   "id": "b8d37c3408d6a855",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Wuppertaler meldet sich mit Messerstich - n-tv.de",
-   "t": "Ein Wuppertaler hat sich nach einem Messerstich bei der Polizei gemeldet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa05UZEpTQlRtbG40N2dWdDJYTkdJdTRKcWROX0xEMjZDOW8weDlXR0xuUDVyellWNVY1Y01iS0lKNXFnUUttYjBBVnRoY1hIbzJPWG1jMlY5SHZFcGZOeVBVcWlNemhld19qRGxiQnN0QkRZd0ktaUZSc2t2bFF1ZDM2aHR4S2lVSnlmam1wbzNtemxYMmxZRGFtSDNkLTdCTzNaU0ZmbHRqUQ?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-15T05:58:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "07ca55e87c39191a",
-   "k": "trading",
-   "titel": "Ark Restaurants Corp. Reports Financial Results for the Fourth Quarter and Fiscal Year Ended October 3, 2026 - Nasdaq",
-   "t": "Ark Restaurants hat die Finanzergebnisse für das vierte Quartal und das Geschäftsjahr 2026 vorgelegt.",
-   "e": "",
-   "tk": "ARKR",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZUOTVPSVBTTzBubEhrVk5GTF9meWlkYnJVREU1TnIxd1o1QlZoMTFneXQ5bGw2bzlOb2h0Q0hlVHp6X21CTjJkSm52T1pITFdKNFVPR1FRRWlRWTR5cUQxMmpScW9MRW1ta3NjcGtBQ2RwTVh3eExSUmw2SnphcmZmdGpYY2JoT21KX3l3WkF5M0drcU5qYnpjUENBbWFVX3AtXzhDdHNSTk9JbzV1SWZCeVd5QQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T05:58:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "b15a6cc1f39e8f41",
-   "k": "welt",
-   "titel": "Testament: Familie, Freunde und eine Moderatorin – Das sind Buffetts Erben",
-   "t": "Warren Buffett hat sein Testament eingereicht, das offenlegt, wer von seinem Vermögen profitieren soll. In den USA wird darüber debattiert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/warren-buffett-familie-freunde-und-eine-moderatorin-das-sind-buffetts-erben/100277818.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T05:50:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "c915be4208ebaef5",
-   "k": "trading",
-   "titel": "Natural Alternatives International, Inc. Reports Voting Results from Annual Meeting - Nasdaq",
-   "t": "Natural Alternatives hat die Abstimmungsergebnisse der Hauptversammlung veröffentlicht.",
-   "e": "",
-   "tk": "NAII",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTh5dU9CdDZSbnJ1S2ZHTjM4dEVNYVlIazVFLU5tZi1BS0gwNXRKa2h2M08yejVmOHFZbG9ybW9FTnJjdGg4cUQ1MUlfcWRrbW9OUWJBOUFYSkxUQ1ZxWmJQTUVqZ1ZpamtLVVVrN0ZORThtS3VIdVZNdFR2X3pwd2pCQVM2cHhzY2RQV0NFNXQ3bnE1QU1xUEtqY2M0U3pudXhqSG85VXRiZF9s?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T05:49:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5c721bdf819964df",
-   "k": "nrw",
-   "titel": "Lüdenscheid: Einschränkungen auf der A45 nahe Horringhausen heute, am 15.12.2026 - News.de",
-   "t": "Auf der A45 nahe Horringhausen (Lüdenscheid) gibt es am 15.12.2026 Verkehrseinschränkungen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxObzdrOFg2aWN6R3JfYUhyeEJIWHRoZ1V1QVZDVHNsT016LTBacXIzODVpX1RZNHBoTXVvWFgwbWRpbnBoWjlweC1DYzlnU2M2a2p2bWZwZzZkVWZwTnZRTDJScm9xUFdUTWpCS0NuenlIRXNiandJT3p3SHlXS2RITm90d25hb1Zab1RSY00tZHpJd1RHLVpqQUVTTklBZHZ6N0hwZ0Y1NmJHTW9QdDItOXplZmNfamJfQ3ZoeXRBZllxV0ZVY0VQVF94YTN5cVpCLWtzbUMxeGFnTmlFaTU1NlhaV2JfUXpULXdHeTQ3a3UyNEhlbEZoUWNZa0Fzem5DbjM0ZHZEdFFjTDg0VmFoUVdVNTRaZnhRRU9TZ1ZZNFNQYnJXTVJxUXFwdldWbHh3SzZmMEN2bjEtYWVMOWZwM2tiZ05GVzNtMlE?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-15T05:48:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "5a6ede955d70adb7",
-   "k": "trading",
-   "titel": "Colruyt Quartalszahlen: Halbjahr im Gegenwind - AktienCheck.de",
-   "t": "Der belgische Handelskonzern Colruyt hat Quartalszahlen vorgelegt, das Halbjahr war laut Meldung vom Gegenwind geprägt.",
-   "e": "",
-   "tk": "COLR",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zc003VTVxS21FUUdTQ2NWVVhObDZnNzg1ZWZXcEFaMWlsWWxKbGhuaWF3aWpKZ1hwOVpyZlpkMlBKdmU4TzMtZ21pdUFqTkp6ZFoyT0s5Z2ZpMGxyRlpsaTdhbw?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-15T05:47:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "0152ce6c9a7a28f0",
-   "k": "deutschland",
-   "titel": "+++ Bundespolitik +++: Kevin Kühnert schließt Kandidatur für SPD-Vorsitz aus",
-   "t": "Kevin Kühnert schließt eine Kandidatur für den SPD-Vorsitz aus. Die Bundesregierung einigt sich außerdem auf eine Finanzreform für die Autobahn, und die BSW unterstützt in Sachsen-Anhalt die Kündigung der Medienstaatsverträge.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-kevin-kuehnert-schliesst-kandidatur-fuer-spd-vorsitz-aus/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T05:47:42+00:00",
-   "tag": null
-  },
-  {
-   "id": "e05aac6973ddb6f2",
-   "k": "welt",
-   "titel": "Frankreich: Le Pen verspricht niedrigere Steuern für Unternehmen",
-   "t": "Die französische Präsidentschaftskandidatin Marine Le Pen skizziert ein Konzept für die Unternehmensbesteuerung mit fünf Stufen der Körperschaftsteuer, von dem auch Großkonzerne profitieren könnten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/frankreich-le-pen-verspricht-niedrigere-steuern-fuer-unternehmen/100277819.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T05:46:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "5bfd8be18ecb8639",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Chemie-Einsatz in Bochum: Buttersäure im Supermarkt verschüttet - tagesschau.de",
-   "t": "In einem Supermarkt in Bochum wurde Buttersäure verschüttet, ein Chemie-Einsatz war nötig.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM2ZER29LWXVQR09CRG9BeXRyeVd5Q3RfS2l3WEdBV3dJeUZCZTI1anF3emdhc2lOZHhJRFZvay1uaE4ybm5QSnZlV3N2ZFBXZHBhcnptSjVfV3hPU2xmWVE0SktTeW1IQ3N4VnRiOTRJaVJLX2YxM2pramFkTVhwQ1RoN21VV0JIUndXdGFzT1czd3g3bmhwWUplUU9vQVg5TEJpNGxqLThLNFByR3VET2plUk9VekpEN3pXZlZVSkpsWnNFMVFUSnRiSVpzYkhJQjl1WQ?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-15T05:46:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "c4571645a94abb9f",
-   "k": "welt",
-   "titel": "Französische Region legt Partnerschaft wegen AfD auf Eis – Kühnert beklagt „Arbeitsverweigerung“",
-   "t": "Eine französische Region setzt die Partnerschaft mit Sachsen-Anhalt wegen der AfD aus. Ulrich Siegmund gibt indes seine erste Regierungserklärung ab.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-und-afd-franzoesische-region-legt-partnerschaft-wegen-afd-auf-eis-kuehnert-beklagt-arbeitsverweigerung-liveticker.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-15T05:43:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "b9f54b3196fde8f4",
-   "k": "finanzen",
-   "titel": "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern - KOKI FOX 23",
-   "t": "Die US-Notenbank Fed signalisiert weitere Zinserhöhungen, weil die Inflation weiterhin ein Problem darstellt.",
-   "e": "Weitere Zinserhöhungen der Fed wirken auf Dollar, Anleihenrenditen und Kapitalkosten weltweit und betreffen damit auch Aktien und Krypto.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjZNSVVSTW9mNlRkdEgtSFRyMGF5N2Q0c194OHAwdlhCZ2ZicHBpcWlsdUlZc1JwekVHVmVyTzdITmtZakVvUFoyd3ZhTHAydjNraFpYMWZMb0NaRTlDX1NNOHJvbTBUQWEyZnVSSklINnZGbEkteWRoYTlMc2VYMHRQRDB5cXJHdHgyM2VTZ3BGaXZZdTlGcGFiVUNhM2E0TG5xYWtrTlNaVHdDdndPdg?oc=5",
-   "quelle": "KOKI FOX 23",
-   "zeit": "2026-12-15T05:42:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "cd05ff1987da0909",
-   "k": "deutschland",
-   "titel": "„Die meisten sind vermummt – linke Szene hat ganz aktiv mobilisiert“",
-   "t": "In Berlin-Friedrichshain sollen acht Wohnungen in der Rigaer Straße 94 geräumt werden. Es gibt Proteste und ein großes Polizeiaufgebot.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/video6b20ce4df68742fe093ef852/grosseinsatz-in-rigaer-94-die-meisten-sind-vermummt-linke-szene-hat-ganz-aktiv-mobilisiert.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-15T05:40:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "171d3490dc942720",
-   "k": "trading",
-   "titel": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
-   "t": "Vitalik Buterin schlägt vor, die Sicherheit von Ethereum auf mindestens 160 Bit anzuheben, da KI kryptografische Standards leichter knacken könnte.",
-   "e": "",
-   "tk": "ETH",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-15T05:38:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "eab15ebe45b4ff6e",
-   "k": "trading",
-   "titel": "authID Inc. Enters Into Securities Purchase Agreement for Registered Direct Offering of Common Stock - Nasdaq",
-   "t": "authID hat eine Vereinbarung für eine registrierte Direktplatzierung von Stammaktien abgeschlossen.",
-   "e": "",
-   "tk": "AUID",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVEkyTGR6dlFMcHdSOXlwOFV6NmdKNVQ1empkTEJLaE1zWFkyVjNPWGlsQkN2Z0Z4Y194YW1JODhPZ1NKOXFSbHB0WURWaFV0bS01X2szcTU4eFl4a1hOVTliMEZYMF9tdUNSX1RsQTUzN3JvTGdOSFpEN1VwQTliLWtFR2RJMmpYdmhha2JmVVN2RWVwdmMwOXBQU09qSlMxdkdqQ2U4aFRpS1EzajFXMl8tdGtLUUdTZFVz?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T05:38:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "0e6df5e46364f2cc",
-   "k": "trading",
-   "titel": "Preformed Line Products Company Announces Executive Retirements and Appointments - Nasdaq",
-   "t": "Preformed Line Products kündigt Ruhestände und Neubesetzungen in der Geschäftsführung an.",
-   "e": "",
-   "tk": "PLPC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2M3eDFYVkJIajQ4N2d5ZkVWRGtVU1BBYlpiamxtOENWRWZ2am9QdGZzeG41bThmZWo1Y1g0RUxwVTZ0XzNyVUtwdnhLS3RicVF6cmc4TDYzdkNXYms3c0pBTnRXSFB6MVRTTEM1ekdRTWg0MGFTaDNWVnl1V2FPaXBDaVBENkc3c3VsQ0lxT2V4MjJucWF1MU5KUFFqRWMzWTNtLXdacER5UEpxWkktLWFB?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T05:38:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "686c904c8637d61d",
-   "k": "usa",
-   "titel": "Donald Trump: US-Präsident nimmt sich Auszeit – er kehrt dem Weißen Haus den Rücken - News.de",
-   "t": "US-Präsident Donald Trump nimmt sich eine Auszeit und verlässt das Weiße Haus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcF9MZllDSUFoZXBjNVpqa29EbUtoQlJJZEttaWl3bXFKVWpjMFVvV2REZUhQaTVPREZTNzVzNHNsV0Z1NG1iWlFaV1AwVFVUZXBLWUhrTnpsUGZLZ3NSNWZHWFE2RElZeGdpMGc1THkxc2NYYW5Oek1ldDZaN01PLVBGZUZhbWFnN0d1M2puQnJHZEZWZ0RKbUlseE5XZHhBbXU4NHZIeEhGOFhCQmZiRUlOU3VxY19xTGF3TGNTLW5iNThmY08tdGNfcGlfYm9Ic182VVh2YVlPS0ZialVGc3MwNEExbG5DNVhuMGFBZ0NtYmMzcW5VVA?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-15T05:37:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "392ead1b7db30167",
-   "k": "finanzen",
-   "titel": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook - WSET",
-   "t": "Das Weisse Haus erklaerte laut WSET, dass das Justizministerium nicht aktiv gegen die Fed-Gouverneurin Lisa Cook ermittelt.",
-   "e": "Die Unabhaengigkeit der Federal Reserve steht im Fokus, da Ermittlungen gegen Notenbanker die Glaubwuerdigkeit der Geldpolitik beruehren wuerden.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYm0zSTVCVUVfWWJuaW4zUjVSVDBYZk03NFZYZEdUbEdreVJtUklJYjFpcTFPX1dIUHprVk9kT24tMm9Odlg4Wjh5cUR1LWc0V25aZDU2cVJVQVZ1YkVnZlREVU9WYk51aG5ETnlZdmF1a29QRGpkbHJ5cFNTal83X0FKeExtMTF1VThxd1hqRDRtVVVZdThzZS1uX1ZsWGM3ai1SR0hJSnlaMnphel9SOFVkUGd6N1pj?oc=5",
-   "quelle": "WSET",
-   "zeit": "2026-12-15T05:37:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "2df9eb8e8f8735cc",
-   "k": "nrw",
-   "titel": "Plettenberg: Dauerbaustelle auf In den Mauern in Pasel ab heute - News.de",
-   "t": "In Plettenberg beginnt ab heute eine Dauerbaustelle auf der Straße In den Mauern in Pasel.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNR0FsYXhOT0EzaVMyZFlKSkdUcWdWY2NQODVwRkFCdVdORFlBa1V4b1NQUEd4dnE4aXZUbW5qckl0RE9qWTZVMk9jQXlLRnVpOHJEWmRiNEFQakk2ZTZ5QlRVR0JqbXpRVDhVVU5UWjNtSlpyQ054bS1jSDIwYVp3NVpYQmN2NDlBY2s5c1B3VnhJSDYtUUQxWXRXRlV1cS1ZY0NoZDF1b0ZYSC04STVvR0xuemFucmJWbEZlOENrZkhiZ1lwQlVSMTZhRWhEeXVYeHM0dGw5RHNkZV96U0FMT05penVvUGFVN3NnV3p6RzlGQTFkUm1XMEFCUkkxaHFHb19UQlVqZUpmMDRGWl96UERzSU5HQTlPWGw4VGJ4dlpYRFROMDEzemdSdG9hbndQQUhReGV5T1RfV1JDT1NRdDJJc3IyWHBPMFIwZjdkczU0MkxQNVBSeDl3?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-15T05:36:02+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6580,7 +6582,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "FAZ",
@@ -6625,7 +6627,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "WSJ USA",
@@ -6656,7 +6658,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "The Block",
@@ -6697,14 +6699,13 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 20
+    "n": 18
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6713,15 +6714,13 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 23
    },
    {
     "name": "Google News NRW",
@@ -6736,7 +6735,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 26
+    "n": 28
    },
    {
     "name": "Google News Fed",
