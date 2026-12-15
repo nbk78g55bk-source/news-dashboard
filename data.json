@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-15T20:46:17.104505+00:00",
+ "aktualisiert": "2026-12-15T21:01:16.758696+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.452 $",
-   "delta": -2.4005112599781495
+   "wert": "45.326 $",
+   "delta": -2.5084783700247226
   },
   {
    "name": "Ethereum",
-   "wert": "1.407 $",
-   "delta": -1.9165751526276606
+   "wert": "1.402 $",
+   "delta": -2.0970918695359635
   },
   {
    "name": "Gold",
    "wert": "3.730 $",
-   "delta": 1.1085185727778724
+   "delta": 1.08141536447528
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "6.931",
-   "delta": -0.7639697380250277
+   "wert": "6.894",
+   "delta": -1.3038733482378162
   },
   {
    "name": "Nasdaq-100",
-   "wert": "25.925",
-   "delta": -0.10078695830999518
+   "wert": "25.728",
+   "delta": -0.8598760539721084
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "24,46",
-   "delta": -0.60951079492646
+   "wert": "24,52",
+   "delta": -0.3657074689941586
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.452 $",
-   "delta": -2.4005112599781495
+   "wert": "45.326 $",
+   "delta": -2.5084783700247226
   },
   {
    "name": "Ethereum",
-   "wert": "1.407 $",
-   "delta": -1.9165751526276606
+   "wert": "1.402 $",
+   "delta": -2.0970918695359635
   },
   {
    "name": "Solana",
    "wert": "56 $",
-   "delta": -0.7369655130670859
+   "delta": -1.1054909858756445
   },
   {
    "name": "Rohöl WTI",
-   "wert": "76,00 $",
-   "delta": -1.9607800682256094
+   "wert": "75,84 $",
+   "delta": -2.1671784259767124
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,86 @@
   ]
  },
  "items": [
+  {
+   "id": "040dafb008094a4e",
+   "k": "welt",
+   "titel": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+   "t": "Der G20-Gipfel befasst sich am zweiten Tag mit sicheren Energiequellen, auch aus neuen Technologien, und mit dem Umgang mit KI. Zum Abschluss empfängt US-Präsident Trump noch einmal Chinas Präsidenten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-15T20:57:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "b484531f213cff27",
+   "k": "welt",
+   "titel": "+++ Ukraine-Krieg +++: Selenskyj bietet Rückzug bei Kriegsende an",
+   "t": "Der ukrainische Präsident Selenskyj hat laut Handelsblatt einen Rückzug für den Fall eines Kriegsendes angeboten. Parallel reisen US-Unterhändler für einen Gefangenenaustausch nach Belarus, und die UN werfen Russland Kriegsverbrechen vor.",
+   "e": "Ein solches Angebot wäre ein Schritt in den laufenden Verhandlungen, bei denen die USA vermitteln.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T20:54:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "976a88d922b47224",
+   "k": "trading",
+   "titel": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+   "t": "Die Zcash Foundation hat Zebra 8.0.0 veröffentlicht, das am Donnerstag ein Netzwerk-Upgrade vorbereitet. Es führt quantenresistente Signaturen für transparente Zahlungen ein und beginnt, ältere Adresstypen auszumustern.",
+   "e": "",
+   "tk": "ZEC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-15T20:46:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "015c25bfe9d49839",
+   "k": "trading",
+   "titel": "Bank of England lays out final terms for sterling stablecoins",
+   "t": "Die Bank of England hat die endgültigen Bedingungen für Stablecoins in Pfund veröffentlicht. Emittenten erhalten Zugang zu Zentralbank-Liquidität, unterliegen aber einer Emissionsobergrenze von 51,3 Milliarden Pfund und Einschränkungen bei Erträgen aus Reserven.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-15T20:44:48+00:00",
+   "tag": null
+  },
+  {
+   "id": "d216b9c123974244",
+   "k": "usa",
+   "titel": "Mamdani’s rent freeze faces an affordability reckoning as socialists eye 2028",
+   "t": "New Yorks Bürgermeister Zohran Mamdani hat einen Mietenstopp angekündigt. Experten warnen laut Fox News, dass Mietpreisregeln das Angebot an Mietwohnungen verringern und Mieten dadurch steigen könnten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/mamdani-rent-freeze-faces-affordability-reckoning-socialists-eye-2028",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-15T20:42:43+00:00",
+   "tag": null
+  },
   {
    "id": "828bc0664a38e5a0",
    "k": "deutschland",
@@ -3858,6 +3938,22 @@
    "tag": null
   },
   {
+   "id": "479e2947c9345c2c",
+   "k": "nrw",
+   "titel": "Einbruch in Viersen in Nordrhein-Westfalen: Polizei entdeckt Leiche - STERN.de",
+   "t": "In Viersen haben Polizisten nach einem Einbruch eine Leiche entdeckt. Weitere Details nannte die Meldung nicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeUI4N2w0aXRZcllCUGQzUi1WUlZ2djRBQnJtdEF1Z1F5cDc1VkQ3WkZEdGlfeU1hX3AxY0FTOHM1THl0OC03Q2UzemNSU01VRlpQbE0ybU4xX3hIc09zd3hGQnBqMkNUdFpjYzhSU3VHQmJHanljbmRfTkhBX1NaZ3ZnaXZBMUs3Y3FYcXphSG9FbG5RUHBGZTBndHNhWUdtRXhPQUV6TzUtZ2JCTWhsWGllWUlpWDN4TnhEa2hLOHkxVk0wcWlnTC1TOHRxcFl3ekUyc09PUU9DSzBI?oc=5",
+   "quelle": "STERN.de",
+   "zeit": "2026-12-15T14:23:00+00:00",
+   "tag": null
+  },
+  {
    "id": "b40495fd29f4751c",
    "k": "finanzen",
    "titel": "Federal Reserve: Markets see two hikes in first half of 2027 - BNY - FXStreet",
@@ -6454,102 +6550,6 @@
    "zeit": "2026-12-15T11:04:07+00:00",
    "tag": null,
    "auch": []
-  },
-  {
-   "id": "0acd14ee9766a339",
-   "k": "trading",
-   "titel": "TUI-Aktie im Minus: JPMorgan senkt Kursziel nach Geschäftsjahreszahlen - Finanzen.net",
-   "t": "Die TUI-Aktie notiert im Minus, nachdem JPMorgan das Kursziel nach den Geschäftsjahreszahlen gesenkt hat.",
-   "e": "",
-   "tk": "TUI1",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkplNkx4QWw0NlBLdUQwa3dkMUtRUkxMSGpJUURsRko1b3BVX09OMzZLZG9STUoxaER1ZTJmdFlKT1JPZW9ncjVqY1llTE52WDdqOHFRR2xoXzBlaTItQW1SblBBVEdrRmZWZEdJakVLT1k0dWMtVmpxbEFQbTEtSmJTWGFjRmlJUEkxSDZncUFSTVpWTmVyTC1BcmtGX1JGRmtSQm0tMTRJSGc?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-15T11:03:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "fa4b63b6d57eccbb",
-   "k": "deutschland",
-   "titel": "Bundesbank-Umfrage: Behörden-Gebühren bar zahlen geht nicht überall",
-   "t": "Laut Bundesbank-Umfrage können Behördengebühren etwa für Personalausweis oder Kfz-Zulassung in vielen Kommunen nicht bar bezahlt werden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundesbank-umfrage-behoerden-gebuehren-bar-zahlen-geht-nicht-ueberall/100277950.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T11:00:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "d4877cb102ad7edd",
-   "k": "usa",
-   "titel": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-   "t": "Trumps designierter Cyber-Chef hat in Anthropic investiert, nachdem Verteidigungsminister Hegseth den KI-Konzern wegen Einschränkungen bei der militärischen Nutzung auf eine Sperrliste gesetzt hat.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-15T11:00:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "8c2d0d9ade990f0f",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Hoffnung für Langenfelder: Kippt die Grundsteuererhöhung doch noch? - tagesschau.de",
-   "t": "Für Langenfelder Eigentümer besteht offenbar Hoffnung, dass die Grundsteuererhöhung noch gekippt wird.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNThmQzNwZXlHY0szVDZ4VHpOampqeEY3di1ZbjgySVNJQ3ZBYXRodWlIWFZIeW5oOGdabXpJTHJ1NzVra3BPTDNRX19BS2RYLXl0MlZsU3h0TEVQQXNGbjFGZDg4UTJUTTJwWUpzam9yUGd0aDg1amkwX0xNT0drdGtCcmhlMm1GNVA3QVd3d3h2dW04ZEM4RU1aenZROVl5cUxDMF9qWHU1ZlI3SlNOLVRoRmdSMTFCX0VCMFdBY0l6VzV2a3dSdkR4ZjUxaDBIckRVdndqcGI?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-15T10:59:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "3b8d848e057d4f91",
-   "k": "deutschland",
-   "titel": "Demo von VW-Mitarbeitern in Zwickau",
-   "t": "In Zwickau haben Tausende VW-Beschäftigte gegen die Sparpläne des Konzerns demonstriert. Die IG Metall verhandelt heute erneut mit Volkswagen und droht mit Streik.",
-   "e": "Die Sparpläne treffen einen der größten Arbeitgeber der Region, und ein Streik wäre ein wirtschaftlich relevanter Konflikt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/inland/regional/sachsen/news-demo-proteste-volkswagen,vw-tarifverhandlungen-108.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-15T10:59:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "a06e144c99c5d812",
-   "k": "trading",
-   "titel": "EU regulator urges crypto users to avoid unauthorized providers",
-   "t": "Die EU-Wertpapieraufsicht rät Krypto-Nutzern, die MiCA-Zulassung ihrer Anbieter zu prüfen, da sonst regulatorische Schutzrechte entfallen können.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-15T10:57:55+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6567,7 +6567,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 25
+    "n": 26
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6658,7 +6658,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "The Block",
@@ -6734,8 +6734,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 32
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
