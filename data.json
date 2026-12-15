@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-15T15:16:55.815604+00:00",
+ "aktualisiert": "2026-12-15T15:31:23.258006+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "124,89 €",
-   "delta": -1.0968137074978124
+   "wert": "124,32 €",
+   "delta": -1.5482094652584544
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "42,94 €",
-   "delta": -1.8561309743779453
+   "wert": "42,80 €",
+   "delta": -2.173867035739585
   },
   {
    "name": "Deka S&P 500",
@@ -18,8 +18,8 @@
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "172,26 €",
-   "delta": -1.1136607245857744
+   "wert": "171,82 €",
+   "delta": -1.3662439666685677
   },
   {
    "name": "Deka DAX",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.689 $",
-   "delta": -4.733352181785655
+   "wert": "44.894 $",
+   "delta": -4.722381844205435
   },
   {
    "name": "Ethereum",
-   "wert": "1.374 $",
-   "delta": -6.134814842133794
+   "wert": "1.381 $",
+   "delta": -5.818027852970904
   },
   {
    "name": "Gold",
-   "wert": "3.711 $",
-   "delta": 0.5908472941985821
+   "wert": "3.715 $",
+   "delta": 0.6965498065786502
   },
   {
    "name": "EZB Zins",
@@ -55,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "6.960",
-   "delta": -0.3504874717045414
+   "wert": "6.963",
+   "delta": -0.3125467512838709
   },
   {
    "name": "Nasdaq-100",
-   "wert": "25.949",
-   "delta": -0.010280122237626976
+   "wert": "25.997",
+   "delta": 0.1749028447227685
   },
   {
    "name": "DAX",
-   "wert": "25.165",
-   "delta": -0.7612898256705081
+   "wert": "25.142",
+   "delta": -0.8528179699402116
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "24,46",
-   "delta": -0.60951079492646
+   "wert": "25,29",
+   "delta": 2.763101880470553
   },
   {
    "name": "US 10J Rendite",
-   "wert": "4,86 %",
+   "wert": "4,85 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "44.689 $",
-   "delta": -4.733352181785655
+   "wert": "44.894 $",
+   "delta": -4.722381844205435
   },
   {
    "name": "Ethereum",
-   "wert": "1.374 $",
-   "delta": -6.134814842133794
+   "wert": "1.381 $",
+   "delta": -5.818027852970904
   },
   {
    "name": "Solana",
    "wert": "55 $",
-   "delta": -5.119552624171285
+   "delta": -4.302653382247006
   },
   {
    "name": "Rohöl WTI",
-   "wert": "76,50 $",
-   "delta": -1.3157852002534054
+   "wert": "76,46 $",
+   "delta": -1.367384789691195
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,70 @@
  },
  "items": [
   {
+   "id": "cccefa613d3268dc",
+   "k": "trading",
+   "titel": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+   "t": "Ein Analyst sieht Broadcom wegen zweier großer KI-Kunden gut aufgestellt, während Investoren sich um künftige KI-Ausgaben sorgen.",
+   "e": "",
+   "tk": "AVGO",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-15T15:28:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "89c0dac808144af3",
+   "k": "welt",
+   "titel": "Der Irrtum vom geretteten Verbrenner",
+   "t": "Das EU-Parlament hat den Weg für eine Lockerung des Verbrenner-Aus freigemacht. Kritiker sehen darin keinen dauerhaften Vorteil für Benzin- und Dieselfahrzeuge.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/plus6b213a600a225cf940a82b94/das-aus-vom-verbrenner-aus-so-viel-zukunft-haben-benziner-und-diesel-wirklich.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-15T15:22:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "465a096410f6c719",
+   "k": "welt",
+   "titel": "Die EU schwenkt auf protektionistische Industriepolitik um – und macht bei der Schweiz eine Ausnahme",
+   "t": "Bei öffentlichen Ausschreibungen sollen europäische Firmen künftig teilweise bevorzugt werden. Die Schweiz ist davon ausgenommen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/wirtschaft/die-eu-schwenkt-auf-protektionistische-industriepolitik-um-und-macht-bei-der-schweiz-eine-ausnahme-ld.10093018",
+   "quelle": "NZZ",
+   "zeit": "2026-12-15T15:16:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "233f0a18bbb5bae4",
+   "k": "usa",
+   "titel": "Schumer gets early Christmas gift as GOP's Senate majority shrinks",
+   "t": "Mit der früheren Vereidigung von Sherrod Brown schrumpft die republikanische Mehrheit im US-Senat auf 52 Sitze.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/schumer-gets-early-christmas-gift-gops-senate-majority-shrinks",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-15T15:14:17+00:00",
+   "tag": null
+  },
+  {
    "id": "ec6f7954dfce2e36",
    "k": "finanzen",
    "titel": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
@@ -153,6 +217,22 @@
    "tag": null
   },
   {
+   "id": "496cf6e3a409ccea",
+   "k": "deutschland",
+   "titel": "Nato-Ostflanke: Helsing liefert Drohnen an Litauen-Brigade",
+   "t": "Das deutsche Rüstungsunternehmen Helsing hat mit der Auslieferung von Kamikaze-Drohnen an die Panzerbrigade 45 in Litauen begonnen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/nato-ostflanke-helsing-liefert-drohnen-an-litauen-brigade/100278066.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T15:10:44+00:00",
+   "tag": null
+  },
+  {
    "id": "ba2c9d741796ca30",
    "k": "trading",
    "titel": "Meta Platforms (ex Facebook) Aktie News: Meta Platforms (ex Facebook) macht am Nachmittag Boden gut - Finanzen.net",
@@ -164,6 +244,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2tfRUxSZTRwZ1pqcmhLdldUUXFsYzg5cHROWEJnTVNRRko3QkhsU0lrOVpTam9mQm5uU1Nwb0d6bjZfOXBMZ3RrQ05JZGIzNjN3ZXJlUVhVV2ZNZEFnLS1WQlVJUWwyTjJVenNobi1RUUlPaklzUEg4YTBpVDVzX2R0MjdvTnR6b2RDSEgxY0RTSmZwSWl6OWJxYw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-15T15:09:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "69c89aa974ffb57d",
+   "k": "trading",
+   "titel": "SMA Solar Aktie News: Anleger schicken SMA Solar am Nachmittag ins Plus - Finanzen.net",
+   "t": "SMA Solar legt am Nachmittag zu. Eine konkrete Ursache nennt die Meldung nicht.",
+   "e": "",
+   "tk": "S92",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGRHbC1tS0lKanlYbnkyanZ5SjBEM2xIUGZ6RHlnUlEwYV9nbFpCZGhIM2ViZDhHZzhUVXpPbFo2Wks2RklSeHNCMkVuZV83aDExR2VkbmpMWGpnSEVWbU9YOXBTUEVWb3o1M25TRzlmTUg4SHJYZTNDRUs5Mkg3YVFZSVcxNDZNRExBYWdBZGktRDZ5?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-15T15:09:18+00:00",
    "tag": null
@@ -5969,7 +6065,10 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTQ3Nkx1TmE5MW9Mc3pwRDJsZmgyQ3MtUF85d3BDaE9oTG1leW5VcWpRZDI3RTZuaDNGamlnTlIwY3VpRDVvSWRHMDdhaW9peHBaVms3enU3Z3h2RkxueURmNFVjcGx1anpVcVNhOFRGOE9VbW42LVQ3VHBocjI3VkRneGR6Umx6QnpIRHZneGhtUzVuUjc1NUFodXpZbXlUZVc2Nk1qNVcyM3RH?oc=5",
    "quelle": "Finanzen.ch",
    "zeit": "2026-12-15T06:52:10+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "Joyn"
+   ]
   },
   {
    "id": "ecaefa1cae48d1d5",
@@ -6454,102 +6553,6 @@
    "quelle": "TradingView",
    "zeit": "2026-12-15T06:09:00+00:00",
    "tag": null
-  },
-  {
-   "id": "3ee564a8e743f7a0",
-   "k": "trading",
-   "titel": "Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company - Nasdaq",
-   "t": "Cloudflare hat eine Vereinbarung im Umfang von über 8,6 Milliarden Dollar mit einem führenden KI-Unternehmen bekanntgegeben.",
-   "e": "Ein Auftrag dieser Größenordnung ist für Cloudflare ein großes Einzelgeschäft, Details zur Laufzeit nennt die Meldung nicht.",
-   "tk": "NET",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaDJ3Zi1wa0p5YmhOdlJuUWQyX1pTTmRJVHVMT20yNExlMWtEd3FjV2c1alFjZzhwVE1IdFdydDBPVTRKTUQzRElON00yRmtwWE43akJqTXJHNVlfUmtmV1lhbzlNbC1SbmJOUzFJLVQzNkJDNFNhclFHQlU3VER2VzRmWHFuM09BVDZVNVVpbU9UVWJIVlNr?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T06:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "6d9b9216a41a8fca",
-   "k": "trading",
-   "titel": "RCI Hospitality Holdings, Inc. Reports Results for 4Q26 and FY26 - Nasdaq",
-   "t": "RCI Hospitality hat die Ergebnisse für das vierte Quartal und das Geschäftsjahr 2026 veröffentlicht.",
-   "e": "",
-   "tk": "RICK",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSElJdXo5TnVPYTMtMjhvQlNqNUJJQ1A3eDV1dnN5YU5xMThPSFRvV05EeGVkb0lXR250M3RzNTJMYjNWT1JRb1EwdU92N1Bob2FZeEpmcGVJUE1OX1MwTFZ3NThJeFNoMG5MNXd2MUViSi0tTDR0UVBDSnZvNUNjdlJTV2tKZzd2Qjg5Y2lPa0kwVXdf?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T06:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "cdadd7424154c43e",
-   "k": "trading",
-   "titel": "The Marzetti Company Reports Severance Agreement with Ms. Berman - Nasdaq",
-   "t": "Marzetti meldet eine Abfindungsvereinbarung mit einer Managerin.",
-   "e": "",
-   "tk": "MZTI",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHRzMXpOem9qbGFyN3lYOS1Zd3k2SThVQmRjQ1QtOGxudTlCckJZbElLQlh0ZzdPcXF3TzNGZ2pYUmhDNmQxRko4VklIZFptZjdSSFBGaXBwQWNnNVp5TjVwdkVuZVc2WVdxUDV5d1JlbVM5TXJfamg0NlVSZUdkcEN1N3BSQ1NDdDVIaVNOdw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T06:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c7abc10c79c75391",
-   "k": "nrw",
-   "titel": "Pläne für Rathaus-Abriss in Iserlohn im Stadtrat - Radio MK",
-   "t": "Im Iserlohner Stadtrat stehen Pläne für den Abriss des Rathauses zur Debatte.",
-   "e": "Der Stadtrat entscheidet über die Pläne; Kosten und Zeitplan nennt die Meldung nicht.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZWlhWjcxbVNtUFEwWENvd2dHYmttMEQ5MDAybkpvNTRINlNySzRCdlpOM1JFUzhocWdDaktGOWxtX2ptTDhYSm8wVlB6NTU1ZzFDSGJNdnIwRUJhenZhVTYxelFialAzNFdwNHN1TUloemJOeVVaUEFhcFo1ZXVra3lWRGxvUjRZSmNxR1JIcG50bG8?oc=5",
-   "quelle": "Radio MK",
-   "zeit": "2026-12-15T06:02:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "9bfa5bb5fd3df53e",
-   "k": "trading",
-   "titel": "Altersvorsorgedepot: Trade Republic wird Versicherer",
-   "t": "Die Berliner Bank Trade Republic gründet eine Versicherungsgesellschaft, um für das Altersvorsorgedepot eine günstige Garantielösung anzubieten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/finanzen/altersvorsorgedepot-trade-republic-wird-versicherer-accg-201775619.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-15T06:01:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "7a3d5d4ad522a252",
-   "k": "nrw",
-   "titel": "Iserlohn: Am Mittwoch schwärmen die Christkinder vom Fliedner-Kolleg wieder aus - Ikz-online",
-   "t": "Die Christkinder vom Fliedner-Kolleg in Iserlohn sind am Mittwoch wieder unterwegs.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbzlnckp5bzNZTUd3VXgwby1KMWQyOHNLRTBrc0pUNFdqaW1TWW5NUU5sWUE3NFJjRkVTLUtJbVlvTGlfQXgwUzZ2NDVPSDBac25ndnVTODVsQzBVQ04xQ1hjYkxXZmxsbnBMYXF3dkhyckY4V2VDLXl6U0IxclB6Q2JBTDRhdE1GaEh5dDFtZzVXLWZlT2lucWJzejRyaXF0cTdaa3hvcnRpZ2VZQTNoSVV0Y0M1VjZMQUc3RzhCTFRtRGg2QjRZYmQ1N3RDbl9Zc1RKY3R4TmNQMURV?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-15T06:00:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6562,7 +6565,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "Tagesschau Ausland",
@@ -6582,12 +6585,12 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "FAZ",
     "ok": true,
-    "n": 36
+    "n": 35
    },
    {
     "name": "FAZ Finanzen",
@@ -6705,7 +6708,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "Google News Nasdaq Futures",
