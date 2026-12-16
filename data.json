@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T04:31:10.343221+00:00",
+ "aktualisiert": "2026-12-16T04:46:09.839821+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.052 $",
-   "delta": 0.7365965491509956
+   "wert": "44.897 $",
+   "delta": 0.44152283977476703
   },
   {
    "name": "Ethereum",
-   "wert": "1.407 $",
-   "delta": 2.388089614112836
+   "wert": "1.404 $",
+   "delta": 2.027791611434611
   },
   {
    "name": "Gold",
-   "wert": "3.713 $",
-   "delta": -0.6821673307314202
+   "wert": "3.708 $",
+   "delta": -0.8159251186284022
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.052 $",
-   "delta": 0.7365965491509956
+   "wert": "44.897 $",
+   "delta": 0.44152283977476703
   },
   {
    "name": "Ethereum",
-   "wert": "1.407 $",
-   "delta": 2.388089614112836
+   "wert": "1.404 $",
+   "delta": 2.027791611434611
   },
   {
    "name": "Solana",
    "wert": "56 $",
-   "delta": 1.594889393608624
+   "delta": 0.9937165195917554
   },
   {
    "name": "Rohöl WTI",
-   "wert": "76,69 $",
-   "delta": 0.8017851659623876
+   "wert": "76,59 $",
+   "delta": 0.6703445802719976
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,118 @@
  },
  "items": [
   {
+   "id": "30db0dcff8c1a9ab",
+   "k": "trading",
+   "titel": "Nikkei, Topix, CSI 300: Zinssorgen und KI-Zweifel verunsichern Anleger in Asien",
+   "t": "Asiatische Börsen geben nach: In Japan fielen die Exportdaten schwächer als erwartet aus. Zudem setzt Nvidia die Lieferung mehrerer KI-Chips nach China aus.",
+   "e": "Der Lieferstopp betrifft den chinesischen Markt für Nvidia-Chips, während Zinssorgen und Zweifel am KI-Boom die Stimmung in Asien belasten.",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-zinssorgen-und-ki-zweifel-verunsichern-anleger-in-asien/100278172.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T04:38:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "a68e1d66b4937435",
+   "k": "trading",
+   "titel": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+   "t": "Krypto-Versicherer könnten bei den nächsten Vertragsverlängerungen die Pläne zur Quantenresistenz genauer prüfen. Die Branche treibt den Umstieg auf quantensichere Verfahren voran.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-16T04:32:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "38629d21dc269a12",
+   "k": "welt",
+   "titel": "Während Serbien um die Opfer der Explosion von Baric trauert, beginnen die Schuldzuweisungen und Sticheleien",
+   "t": "Nach der Explosion in Baric trauert Serbien um die Opfer. Politische Lager machen sich gegenseitig Vorwürfe, das Land befindet sich in einer politischen Übergangsphase.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/international/waehrend-serbien-um-die-opfer-der-explosion-von-baric-trauert-beginnen-die-schuldzuweisungen-und-sticheleien-ld.10093037",
+   "quelle": "NZZ",
+   "zeit": "2026-12-16T04:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "b908bd6672c81cde",
+   "k": "deutschland",
+   "titel": "«Ihr SS-Opa war wohl stolz darauf»: Polens Aussenminister attackiert Alice Weidel scharf",
+   "t": "Polens Außenminister Sikorski wirft AfD-Chefin Alice Weidel nach ihren Aussagen zu alliierten Luftangriffen im Zweiten Weltkrieg Geschichtsrevisionismus vor.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/international/polens-aussenminister-wirft-alice-weidel-geschichtsrevisionismus-vor-ld.10093020",
+   "quelle": "NZZ",
+   "zeit": "2026-12-16T04:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "9105a429b817a791",
+   "k": "finanzen",
+   "titel": "INTERVIEW - «Booms dauern immer länger, als es für den Finanzmarkt gesund ist»: Vier Experten diskutieren die grossen Börsentrends",
+   "t": "Vier Experten sehen den KI-Boom nicht unmittelbar vor dem Platzen. Die französischen Wahlen im Frühjahr 2027 dürften den Finanzmarkt aber testen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/wirtschaft/booms-dauern-immer-laenger-als-es-fuer-den-finanzmarkt-gesund-ist-vier-experten-diskutieren-die-grossen-boersentrends-ld.10087390",
+   "quelle": "NZZ",
+   "zeit": "2026-12-16T04:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "9cd1fd4ef56022a9",
+   "k": "trading",
+   "titel": "Cronos Group Inc. Completes Acquisition of CanAdelaar B.V. - Nasdaq",
+   "t": "Cronos Group hat die Übernahme der CanAdelaar B.V. abgeschlossen.",
+   "e": "",
+   "tk": "CRON",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXgyUkpLV3FvY2x1cTlIZG1mRlhrZGQ1a1FWQlp1NWRYV1RYOERFV0lrY2tHRVFSaVFfbExoQncyYzFCT3MtVlM3eWpZejVUZmRxQnczVmZWMFlPdlNWY3hnQ3hIT2VOYTVHb3ptUUZmMDU4eGtrYm1RdndPQVZjc180RURzRlJVSGtrTQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T04:28:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "61ff84622d1dcb2e",
+   "k": "trading",
+   "titel": "Edesa Biotech Reports Fiscal Year 2026 Results - Nasdaq",
+   "t": "Edesa Biotech hat die Ergebnisse für das Geschäftsjahr 2026 veröffentlicht.",
+   "e": "",
+   "tk": "EDSA",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmhmZ0J2ejZkclh3TlkyOWtFVk9LQTRCd1JDZG1GOTBQQXVMNE01TUtGb0V5bllSOG4tZ2dTci1nWDUxYjc4VFF5anRlSmZPMUNwVjFyT2xpSnpkMmJuTUdleXFDUmlSRk1iZ2dTcFlvOEFISDNvc0JQTHdxejZLb09MM0Y?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T04:28:00+00:00",
+   "tag": null
+  },
+  {
    "id": "6d5b419c3e2bbdb2",
    "k": "trading",
    "titel": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal",
@@ -150,6 +262,70 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
    "quelle": "The Block",
    "zeit": "2026-12-16T04:23:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "3edd4ca3fbbd6459",
+   "k": "trading",
+   "titel": "Bank7 Corp. Completed Acquisition of Century Financial Services Corporation - Nasdaq",
+   "t": "Bank7 Corp. hat die Übernahme der Century Financial Services Corporation abgeschlossen.",
+   "e": "",
+   "tk": "BSVN",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR1g4VVFmQlM2NkVLdXlicW8tSE8wRmg3RG4yVTdXazlfTzZzOGlfNWxGTjR5WlcyYy12aHdsYjJObFFzOFFtNFVmS1p3cTB2Tl9rQ3M0Mk1wTk1QU2w0eFhEbG9oQU4tamJmelVsZ3lzallkeDh6X0xLZm8zT2J3NmZjSllBVHR2RXpzUWJiMHhwdmp6dmVQaWs0a0pkTXZ1U0Z3cjZ3?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T04:18:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6febdfd79f28f5fb",
+   "k": "trading",
+   "titel": "Imperial Oil Limited Provided 2027 Corporate Guidance Outlook - Nasdaq",
+   "t": "Imperial Oil hat einen Unternehmensausblick für 2027 veröffentlicht.",
+   "e": "",
+   "tk": "IMO",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHByY3BKYlhaSUh5VFF3ZlV5T2FXT29LNU01UVp4QWpTOWlQd3N3RUZLM09UNDNEY3ZCdzZQdl9leWtyWFFlelphNTk4b25KS0dUZVZnYzJuLTdUTTdqVzZ4U0lnYndJZTlmck9wWUc5ekZleWpfeHhBWnJDSVU4cmpOQ0FCdzRaNXRYTnAxbDlHQ2ppSEJ1Zw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T04:08:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "caecbf657cd503a8",
+   "k": "trading",
+   "titel": "Pampa Energía S.A. Enters into Share Purchase Agreements to Acquire Interests in CTGB, TSM, and TMB - Nasdaq",
+   "t": "Pampa Energía hat Kaufverträge zum Erwerb von Anteilen an CTGB, TSM und TMB abgeschlossen.",
+   "e": "",
+   "tk": "PAM",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONzZQcjAwNXBBSUpFbVNuMXA5b1R0cXpyd3Z1NWg3bXdDbVg1T05jWW5KTmFJVnBZSUdUWUZ2U3k1Q0Nrai1vMDBVc19BLXllU2R0Wnlxemc1MlluUjNybndJeExxSG9nZnRsTzNIcE5SMHdRQ3dFOU5JN2xtaGtabVdab3Jia01UbFZzR2lWMjdYVjZ2aThjRmJ6Ukxnc21qSEVXcW56MzRxRWF3ZWNCOEgtR0ZqN3c?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T04:08:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e666e7f330a0b62a",
+   "k": "trading",
+   "titel": "Del Monte Corporation Announces Plan to Cease Operations at 11 Banana Farms in Costa Rica - Nasdaq",
+   "t": "Del Monte Corporation will den Betrieb von 11 Bananenplantagen in Costa Rica einstellen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeEI4ZUdJdW91aEZkV2xxRTY2NmhkU2gxbnhpWUZTRzEzSDNYVEU1dUU1a0ljSXd4UDF2OGxpU1ZvNkZKVHRnVzRMQWhjNkRfS3VXbzRqNF9pajBjdmZXYnF3YTZkTTdlbVJwRmlicG9WS1lkN3dpUC1jeXo5Q0FET1V6NlZLZUthcnZZMGtXSlNUYnZjeE5sY3NPTFhUV1pUcVl0elhRQmVPcDZiWVYwVmlB?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T04:08:00+00:00",
    "tag": null
   },
   {
@@ -278,6 +454,22 @@
    "link": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
    "quelle": "The Block",
    "zeit": "2026-12-16T03:49:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "6d4f188414260814",
+   "k": "trading",
+   "titel": "PRE-MARKET INDIAN STOCKS NEWS: Grasim Industries (GRASIM IS) approved a further INR 15bln investment by Global Infrastructure Partners in its subsidiary Aditya Birla Renewables - Newsquawk",
+   "t": "Grasim Industries hat eine weitere Investition von 15 Mrd. INR der Global Infrastructure Partners in der Tochter Aditya Birla Renewables genehmigt.",
+   "e": "",
+   "tk": "GRASIM",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQaXFIVGJWQ0NXRDNja3BIT2E3RWJscFo1cDVWTlJHNkZ4LUltTjAzMmlIb2Q0N0lHbzNGZEhiV0tnNDVnS0lKNmtRZm9BaDcyZXd2d0pGd3ktUWNjSXVKbnh2dFVyZE9WNDZZQXBZa2VQV21TRVVWcVNTQjF5VzRBcHpYNG04T28walF0d2dYa1UwYkVNN1dLYkQ0QU5uZDRsWGc1dzJPcVFBRHV6T0pjWmZzMUtZS1d2SXJ5dWp5WUt6cEVGWjVQY2VJSUNBZEZZS1NHTlREdUUyMzl1YXRjU2NRNi01bFVBUWN0SUVTWEJUeXhrczdiNU94WmV6M2hNbXNuWWpfYVd6RjRubEpHX0syVTgyN2JqazhScXVuTUhNSU5aVXhlMUtLNGhjTUVOOUJj?oc=5",
+   "quelle": "Newsquawk",
+   "zeit": "2026-12-16T03:40:00+00:00",
    "tag": null
   },
   {
@@ -6356,198 +6548,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-15T14:56:09+00:00",
    "tag": null
-  },
-  {
-   "id": "b9aafcd1d88f127d",
-   "k": "finanzen",
-   "titel": "Aktien: Ist die Börsenkorrektur vorbei? Die Profis sagen Ja, die Bank of America Nein",
-   "t": "Internationale Portfoliomanager haben ihre Aktienquoten wieder erhöht und halten wenig Cash, was nach Ansicht der Profis für das Ende der Börsenkorrektur spricht. Die Bank of America sieht die Stimmung dagegen als zu gut für eine Trendwende.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/aktien-boersenkorrektur-vorbei-profis-sagen-ja-die-bank-of-america-nein/100274106.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T14:55:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "ae1c0483872d4c1d",
-   "k": "deutschland",
-   "titel": "Steuern: Bürger müssen auf Einkommensteuerreform warten",
-   "t": "Im Streit zwischen Union und SPD über eine Einkommensteuerreform mit Entlastungen gibt es noch keine Einigung. Beide Seiten weisen sich gegenseitig die Verantwortung zu.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/steuern-buerger-muessen-auf-einkommensteuerreform-warten/100278058.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T14:54:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "868708dfcc98b5f1",
-   "k": "finanzen",
-   "titel": "Euro legt nach gemischten US-EPI-Daten leicht zu, EZB-Entscheidung steht bevor - TradingView",
-   "t": "Der Euro legt nach gemischten US-Inflationsdaten (EPI) leicht zu. Vor der anstehenden EZB-Entscheidung hält sich der Markt zurück.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wVFNiNXNqczdTeHJvd0hBRjVaWnFQbURFY1NPNkVsWVNPWkVZTEs5RkVUbjRydTNPLUdHR3NXZ2k4ZEs1LXN3ckhDaWJxQnMxbFJTRjZEYk1telFxZzhXeGZUQUFrYm5E?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-15T14:53:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "12ed65ff9d5f0a59",
-   "k": "deutschland",
-   "titel": "Suche nach neuer SPD-Spitze: Schwesig kürt ihren Favoriten als Co-Chef",
-   "t": "Vor dem SPD-Parteitag im Januar sieht Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig ihren Favoriten für die Doppelspitze als gesetzt. Offen ist, wer ihr als Co-Chef zur Seite stehen soll.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/suche-nach-neuer-spd-spitze-schwesig-kuert-ihren-favoriten-als-co-chef/100278057.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T14:53:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "6d597b5c71a7aaaa",
-   "k": "deutschland",
-   "titel": "Warum sich bald für Hunderttausende Ukrainer die Einbürgerungsfrage stellt",
-   "t": "Ukrainer der ersten Fluchtwelle von 2022 erfüllen 2027 eine Voraussetzung für die Einbürgerung. Einen gesetzlichen Anspruch gibt es nicht, ein Weg kann sich trotzdem ergeben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/plus6b1ee08bf3313e1952ccaf10/fluechtlinge-in-deutschland-warum-sich-bald-fuer-hunderttausende-ukrainer-die-einbuergerungsfrage-stellt.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-15T14:51:27+00:00",
-   "tag": null
-  },
-  {
-   "id": "6db22e11d7889bb7",
-   "k": "trading",
-   "titel": "Bitcoin Kurs $45.800: BTC erholt sich vom Tief bei $43.655 - FinanceFeeds",
-   "t": "Bitcoin hat sich nach einem Tief bei 43.655 US-Dollar auf rund 45.800 US-Dollar erholt.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWU9VZGpLc1VueHdaZXBjSXhrSEY3WENNZFhoQms5MFpuTVJsR01ZOTNObEZ4QWFXNXhBQ2pzR2hvVjhSVGlERF9jMms3S3VBUzloSjZFc0VjZEVmcDU5QkNJaW5GV0xubmNLQWt5MWxxVXV4Nms5WDFhOUtyRU50TUxZTTc?oc=5",
-   "quelle": "FinanceFeeds",
-   "zeit": "2026-12-15T14:50:34+00:00",
-   "tag": null
-  },
-  {
-   "id": "56c53c7345b2b058",
-   "k": "usa",
-   "titel": "Trump tells world leaders there are some at G20 ‘I don’t respect, even in the slightest’",
-   "t": "Trump sagte bei einem Gruppendinner des G20-Gipfels, er respektiere einige der anwesenden Staats- und Regierungschefs nicht. Die meisten anderen bezeichnete er als unglaubliche Menschen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/15/us-news/trump-tells-world-leaders-there-are-some-at-g20-i-dont-respect-even-in-the-slightest/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-15T14:49:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d41d952c4df87066",
-   "k": "trading",
-   "titel": "EHang Announces RMB1.17 Billion Equity Financing for EHang Intelligent - Nasdaq",
-   "t": "EHang kündigt eine Eigenkapitalfinanzierung über 1,17 Milliarden RMB für die Tochter EHang Intelligent an.",
-   "e": "",
-   "tk": "EH",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQamhpdGprQWxVeVROaEVTclVFcXFpRzZxWEZyeVZscnp4OGR4S0g3MTlBX0xaNnpNYmQyajNsWkR1NGxJd2szSXE5ZDNZTDBpaVFnbVo1YXNRS0d0ck5fMUloR09iLUgxaERBY1V3Q29WVEVWeTRpNGlhMmFpUEpjSF9qU1JLalVNYzNIdW9tcEpoOGRBWlRHYVgzNmNRUQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T14:48:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "994e624af7a571d6",
-   "k": "trading",
-   "titel": "Encompass Health Chief Executive Officer Mark Tarr to retire at the 2027 Annual Meeting of Stockholders - Nasdaq",
-   "t": "Encompass-Health-Chef Mark Tarr kündigt an, sich zur Hauptversammlung 2027 zurückzuziehen. Die Nachfolge ist damit auf mittlere Sicht geregelt.",
-   "e": "",
-   "tk": "EHC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ1dwR2Z3QklqZzdzaGYxdVZTM2RVRUJxbTZkbHJhWklhLVRIcklPQTk2N2Q0ZkNrVjVYSlJ6NjJJU2JEaHR5MXlmbUw4SUN2dEJNMXg0V2d2UEYxbFB1VmZqc3hERkZuMFhPcVNzWUpYNm5xSWllWTZsLXRoeWNINHpocG5hVVh3MGRTa0tLZGxJckVBU1h5SGhKOW9GOWZUUm9MVVg4QXpRWGZOY0FDM3ZrajZ1T0tRNVBuRjF5QQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T14:48:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "454172e77c36827c",
-   "k": "deutschland",
-   "titel": "Freie Wähler: Aiwanger-Partnerin kandidiert nicht für Freie-Wähler-Vorsitz",
-   "t": "Nach dem Tod von Hubert Aiwanger müssen sich die Freien Wähler neu aufstellen. Die Favoritin für einen der Spitzenposten verzichtet auf die Kandidatur.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/freie-waehler-aiwanger-partnerin-kandidiert-nicht-fuer-freie-waehler-vorsitz/100278056.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T14:47:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "bf1cb326d14bbf79",
-   "k": "welt",
-   "titel": "Die Senioren sind nicht schuld an der Wohnungsnot: Zehntausende Zürcher Kleinhaushalte sind gezwungen, auf zu grosser Fläche zu leben",
-   "t": "Eine NZZ-Analyse zum Zürcher Wohnungsmarkt sieht zu wenige kleine und zu viele große Wohnungen. Viele Kleinhaushalte wohnen auf zu großer Fläche.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/zuerich/die-senioren-sind-nicht-schuld-an-der-wohnungsnot-zehntausende-zuercher-kleinhaushalte-sind-gezwungen-auf-zu-grosser-flaeche-zu-leben-ld.10092981",
-   "quelle": "NZZ",
-   "zeit": "2026-12-15T14:46:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "282aeebbcefd590a",
-   "k": "trading",
-   "titel": "Infrastruktur: Siemens soll über 100 Züge an die Deutsche Bahn liefern",
-   "t": "Siemens soll im Rahmen eines Rahmenvertrags über 100 Züge für die Frankfurter S-Bahn an die Deutsche Bahn liefern. Die neuen Züge sollen bis 2033 kommen.",
-   "e": "",
-   "tk": "SIE",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/infrastruktur-siemens-soll-ueber-100-zuege-an-die-deutsche-bahn-liefern/100278049.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T14:46:10+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6610,7 +6610,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "CNBC Finance",
@@ -6703,7 +6703,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Google News Nasdaq Futures",
