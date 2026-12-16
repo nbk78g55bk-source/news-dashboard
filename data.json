@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-16T16:31:47.666918+00:00",
+ "aktualisiert": "2026-12-16T16:46:08.513161+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "123,84 €",
-   "delta": -0.3941139096261925
+   "wert": "123,92 €",
+   "delta": -0.32976902197091595
   },
   {
    "name": "iShares MSCI EM",
    "wert": "43,10 €",
-   "delta": 0.5271026966411574
+   "delta": 0.5247703894930789
   },
   {
    "name": "Deka S&P 500",
@@ -18,28 +18,33 @@
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "172,02 €",
-   "delta": 0.2097147443846259
+   "wert": "171,82 €",
+   "delta": 0.09320536786516787
   },
   {
    "name": "Deka DAX",
-   "wert": "216,40 €",
-   "delta": -1.4347542737292551
+   "wert": "216,65 €",
+   "delta": -1.3208849972432657
   },
   {
    "name": "Bitcoin",
-   "wert": "42.639 $",
-   "delta": -4.960281984582631
+   "wert": "42.659 $",
+   "delta": -4.973701785013249
   },
   {
    "name": "Ethereum",
-   "wert": "1.311 $",
-   "delta": -5.291010070306794
+   "wert": "1.309 $",
+   "delta": -5.307027240667224
   },
   {
    "name": "Gold",
-   "wert": "3.641 $",
-   "delta": -2.605604320690047
+   "wert": "3.634 $",
+   "delta": -2.7982155352617055
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "6.901",
-   "delta": 0.10981479700173935
+   "wert": "6.923",
+   "delta": 0.43389008178749133
   },
   {
    "name": "Nasdaq-100",
-   "wert": "25.853",
-   "delta": 0.483544029742089
+   "wert": "25.968",
+   "delta": 0.9298354465222758
   },
   {
    "name": "DAX",
-   "wert": "24.787",
-   "delta": -1.4121103560698622
+   "wert": "24.797",
+   "delta": -1.3704665092157842
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "25,23",
-   "delta": -0.6692898467850816
+   "wert": "25,17",
+   "delta": -0.9055103227736949
   },
   {
    "name": "US 10J Rendite",
-   "wert": "4,86 %",
+   "wert": "4,87 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "42.639 $",
-   "delta": -4.960281984582631
+   "wert": "42.659 $",
+   "delta": -4.973701785013249
   },
   {
    "name": "Ethereum",
-   "wert": "1.311 $",
-   "delta": -5.291010070306794
+   "wert": "1.309 $",
+   "delta": -5.307027240667224
   },
   {
    "name": "Solana",
-   "wert": "53 $",
-   "delta": -3.481819818040922
+   "wert": "54 $",
+   "delta": -3.2757600573492507
   },
   {
    "name": "Rohöl WTI",
-   "wert": "77,84 $",
-   "delta": 2.3133519014019166
+   "wert": "78,00 $",
+   "delta": 2.5236568385065494
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,134 @@
   ]
  },
  "items": [
+  {
+   "id": "4a0c22b6a109bfa2",
+   "k": "trading",
+   "titel": "Stablecoin Supply Lowest Level Since 2025",
+   "t": "Das Angebot an Stablecoins ist laut The Block auf dem niedrigsten Stand seit 2025. Zugleich ging das Handelsvolumen auf Hyperliquid stark zurück, nachdem es Ende November einen Rekord mit über 108 Mrd. Dollar gab.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
+   "quelle": "The Block",
+   "zeit": "2026-12-16T16:45:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "36de706058350bc0",
+   "k": "finanzen",
+   "titel": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+   "t": "Ein MarketWatch-Kommentar argumentiert, dass weitere Zinserhöhungen der Fed die Inflation nicht schnell senken und der Wirtschaft schaden könnten. Die Notenbank kann Angebotsfaktoren wie Konflikte, Handelskriege und Rohstoffknappheit nicht beeinflussen.",
+   "e": "Zinspolitik wirkt vor allem über die Nachfrage, während die Treiber der Inflation hier oft auf der Angebotsseite liegen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-16T16:42:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "c5af6ba6d6ea9736",
+   "k": "trading",
+   "titel": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+   "t": "Ein Analyst warnt, Salesforce könnte hinter Wettbewerbern zurückfallen, weil IT-Budgets zugunsten von KI-Investitionen und Cybersicherheit verschoben werden könnten.",
+   "e": "",
+   "tk": "CRM",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-16T16:41:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "c26d807bb6a411cc",
+   "k": "deutschland",
+   "titel": "SPD-Vorsitz: Mit Heil gegen die Langeweile?",
+   "t": "Hubertus Heil soll neben Manuela Schwesig an die SPD-Spitze rücken. Heil ist seit 1988 Parteimitglied und war zuvor Generalsekretär und stellvertretender Fraktionschef.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-16T16:31:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "a32ba0e4d1f74ae2",
+   "k": "trading",
+   "titel": "Chip-Kontroverse: Handelsminister Lutnick wird im US-Senat zu Nvidia befragt",
+   "t": "Im US-Senat wird Handelsminister Lutnick zu Nvidia befragt, nachdem zuvor Firmenchef Jensen Huang im Bankenausschuss angehört wurde.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/technik/it-internet/chip-kontroverse-handelsminister-lutnick-wird-im-us-senat-zu-nvidia-befragt/100278413.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T16:30:55+00:00",
+   "tag": null
+  },
+  {
+   "id": "dcab883777fec1f2",
+   "k": "usa",
+   "titel": "DHS to end temporary protected status for Sudan after 29 years",
+   "t": "Das US-Heimatschutzministerium beendet den temporären Schutzstatus für Sudanesen nach 29 Jahren. Laut Minister Markwayne Mullin erfüllt Sudan die Voraussetzungen nicht mehr.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-16T16:29:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "ed16d0d86249c73f",
+   "k": "trading",
+   "titel": "C&F Financial Corporation Authorized a New Share Repurchase Program - Nasdaq",
+   "t": "C&F Financial hat ein neues Aktienrückkaufprogramm genehmigt.",
+   "e": "",
+   "tk": "CFFI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlZpZjIzN2dVYzlUOEpTX0F4djdjZEpJSjl6NUlJRzl0bV9sUFBib2ZKdTRtdWZnRmtvYnk0MUNpb3UtOHM3WGI3WnhyRkVsUHNhZUR0RU01X240aFNwcjdmTUZPdExVdzJlYUhXaURiMDB6YWZWYko3YXV6ZHhJRC1WdFJBbU5HdElJckU5SjFaajZnSGZuaEtJOEw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T16:28:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "de48260defa01110",
+   "k": "trading",
+   "titel": "Eni: report on the purchase of treasury shares during the period from 8 to 11 December 2026 - Nasdaq",
+   "t": "Eni hat einen Bericht über den Kauf eigener Aktien im Zeitraum 8. bis 11. Dezember 2026 veröffentlicht.",
+   "e": "",
+   "tk": "ENI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR1ZxZHFsV09WME11RkNZSnVtOGc0SzdRVVNxSzlSRk45S2ZoYlZFbmdqdzB5WmM3TEVHcVNjbUZYZk5vZFNTaWdQeEVRRVdxakQwVWpUXzB3Ukx4SkhHNzEyNDY5WUZFdTM2RlRsU1lqcjJQYzd5eGt0X1Q5RlNfSEtyQm5MSm1pSXlBakdydFdCek5QM3Qwc3Q3RGdqVmpFelE?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T16:28:00+00:00",
+   "tag": null
+  },
   {
    "id": "77c1a7a752767993",
    "k": "usa",
@@ -449,6 +582,22 @@
    "link": "https://www.nzz.ch/schweiz/als-helden-des-widerstandes-gefeiert-bundesanwaltschaft-leitet-verfahren-gegen-mutmassliche-hamas-unterstuetzer-ein-ld.10094293",
    "quelle": "NZZ",
    "zeit": "2026-12-16T15:57:11+00:00",
+   "tag": null
+  },
+  {
+   "id": "cfacfe6a0ba2dc01",
+   "k": "deutschland",
+   "titel": "I-Kfz-App: Den Führerschein gibt es jetzt auch digital",
+   "t": "Der Führerschein kann jetzt zusätzlich zum Fahrzeugschein in einer App auf dem Smartphone gespeichert werden. Ab Januar kommen weitere Funktionen hinzu.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/digitaler-fuehrerschein-so-funktioniert-die-neue-i-kfz-app-in-deutschland-201781712.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-16T15:56:59+00:00",
    "tag": null
   },
   {
@@ -4901,6 +5050,22 @@
    "tag": null
   },
   {
+   "id": "5776aa6f39a86704",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Zollbeamte mit Großfund in Köln - dank Spürhund - tagesschau.de",
+   "t": "Zollbeamte haben in Köln mithilfe eines Spürhunds einen Großfund sichergestellt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaW1KUy1oVHJvX244TGFNeWE0ZUMtREhUcWVRNG0wRFdpS1lkaS1OZ3JyTDcyYlRxTFZNcjc5TEkzcXh4VEpnblpzaWVyNWNVNkJmWllLcTlxYUlxYjVuWEdlNVh5b3VCeHhHX2hGdGFGQkZUT3dMeDJMaExRanotUGhIQnVPcEZZWjhvclg0RGhNTlhyZmU4Q2Z5cWtSX2dXaDVyRUlMNGpnNXozd1g0Q01OVEw5ZGlOVkpFNDFjNUNkS0owZE44ampRWm5IRXZUbjB4MVVQTUVRRmdHSVE?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-16T09:32:00+00:00",
+   "tag": null
+  },
+  {
    "id": "f8cc17a2f1baad0e",
    "k": "nrw",
    "titel": "POL-MK: Schwerpunktkontrollen im Straßenverkehr - Presseportal",
@@ -6389,167 +6554,6 @@
    "quelle": "CNBC",
    "zeit": "2026-12-16T07:34:44+00:00",
    "tag": null
-  },
-  {
-   "id": "7d9b1656e7883b46",
-   "k": "trading",
-   "titel": "Volkswagen (VW) vz-Aktie: Chartanalyse zeigt Candlestick Hammer - Finanzen.net",
-   "t": "Eine Chartanalyse der Vorzugsaktie von Volkswagen sieht ein Candlestick-Hammer-Muster. Es handelt sich um eine rein technische Betrachtung.",
-   "e": "",
-   "tk": "VOW3",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQkx1WEhBMTBRQ2l5anU2VnJEd0x4a2xVdHoxSmt6QlE4OGcxeWxJLWd2dmZWcUM1amdYdVRpX3duRGp6dGJzWk9KSlpRU1F2RjJmaXN6QXlDQ0RhbmtvZ191emgwNEhUS01PVFNTNEh6SUVpY2x1aDU1QUYwUEVrV1dxeFo3bm5LU25QWlJ1eEFOVEt1SkEwVw?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-16T07:32:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "456237aa518685f8",
-   "k": "finanzen",
-   "titel": "Sparen fürs Alter: Das bietet der ETF-Markt",
-   "t": "Anleger setzen für die Altersvorsorge häufig auf breit gestreute ETFs. Es geht um deren Angebot im Kontext des staatlichen Altersvorsorgedepots.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-16T07:31:18+00:00",
-   "tag": null
-  },
-  {
-   "id": "98eaebc19967b44d",
-   "k": "finanzen",
-   "titel": "The View From the Valley | Citadel Securities’ Nohshad Shah on AI, Inflation and the Federal Reserve - The Dark Side Of The Boom",
-   "t": "Nohshad Shah von Citadel Securities äußert sich in einem Interview zu KI, Inflation und der Federal Reserve.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcjVfSDY2cVU1djFNT1BmYTUyWlJzRVRZYmlyNmxUQTdDWjljN0pLdFBTU1o2MjdhWDVIUEhkbkNxc20xZEotNjFlSktubkhjMVhFc21tZ194Q3h5Z21tdF8xTXRKSkU5UURObm9pcFdGbWhpcHV1eDNzbUMweWRmenFB?oc=5",
-   "quelle": "The Dark Side Of The Boom",
-   "zeit": "2026-12-16T07:31:03+00:00",
-   "tag": null
-  },
-  {
-   "id": "7b326ddf4e6823cb",
-   "k": "deutschland",
-   "titel": "„Man will den Menschen mal so ein bisschen wirtschaftliches Verhalten antrainieren“",
-   "t": "WELT-Wirtschaftsredakteur Holger Zschäpitz verteidigt die Vorschläge einer Expertenkommission für eine Gesundheitsreform. Er fordert ein wirtschaftlicheres Gesundheitssystem.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/mediathek/talk/meine-welt-meine-meinung/video6b2236e50a225cf940a83aa6/gesundheitsreform-man-will-den-menschen-mal-so-ein-bisschen-wirtschaftliches-verhalten-antrainieren.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-16T07:30:16+00:00",
-   "tag": null
-  },
-  {
-   "id": "cd9a2b63a6a9a31f",
-   "k": "finanzen",
-   "titel": "BI-Leitzins steigt auf 6,25 %, höchster Stand seit August 2024 - IDNFinancials",
-   "t": "Die indonesische Notenbank erhöht den BI-Leitzins auf 6,25 Prozent, den höchsten Stand seit August 2024.",
-   "e": "Es ist eine Zinserhöhung auf den höchsten Stand seit fast anderthalb Jahren und damit ein Schritt zu straffer Geldpolitik.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFEzNXhWc0hXMzgtald5ZkZmNWhTdjVuMEtUMmZaeGV1bkRvSmxfUktTdHlGRWxDYmY5cVNlOWVQaU5RR2ZNckZuZmNkT28xRF9YSEFNbkFWSzVrYzc3ZFBYSzZlVVZfYXR2WS13MDdoaDhudFhXMzJFakRSdTdiTU5tb1pKenNGOUtXLWs2RGliYVBrRWR2SWlBRWRfandPdDZyU2dRZWpsS2dx?oc=5",
-   "quelle": "IDNFinancials",
-   "zeit": "2026-12-16T07:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "50c38b3a028f2107",
-   "k": "usa",
-   "titel": "Neue Epstein-Ermittlungen geplant: US-Kongress macht Druck auf Trump wegen Akten-Freigabe - Merkur",
-   "t": "Der US-Kongress erhöht den Druck auf Präsident Trump, die Akten im Zusammenhang mit Epstein freizugeben. Neue Ermittlungen sind geplant.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXdsVHFWdGNrOTJmTG5LZTVWMTFIY0F0ZmxDb05XN2xiNlc5U3JkeHVYOVNRSF9SQ194QzdMWW1jdi1kZjBtd25zR2c1NEM3SExoZXc4NkZUeXowd1YtOFFlMVdXdHNSYlJvYlM5YXpDaU9makgxYUZ4RzFSYzR6eHM3NTllcHlNQ1JRV3FRSkZzNFcyYnBUN0hUdC1CVnFiYXo0QVlwNA?oc=5",
-   "quelle": "Merkur",
-   "zeit": "2026-12-16T07:27:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d803a08002332899",
-   "k": "usa",
-   "titel": "Josh Shapiro breaks from Democratic Party, joins Trump’s education tax credit program",
-   "t": "Der Demokrat Josh Shapiro bricht mit seiner Partei und tritt dem Bildungs-Steuergutschrift-Programm der Trump-Regierung bei. Pennsylvania ist damit der 34. Bundesstaat in diesem Programm.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/16/us-news/josh-shapiro-opts-pennsylvania-into-trump-education-tax-credit-program/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-16T07:24:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "05c8d7c9c3e484e0",
-   "k": "finanzen",
-   "titel": "U.K. Inflation Holds Steady, Raising Chances of BOE Rate Hold",
-   "t": "Die britische Inflation blieb im November unerwartet unverändert. Dadurch steigt die Wahrscheinlichkeit, dass die Bank of England vor ihrer Entscheidung am Donnerstag die Zinsen unverändert lässt.",
-   "e": "Die Entscheidung der Bank of England gilt als knapp, die Inflationsdaten sind daher ein zentraler Faktor vor dem Termin.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/uk/u-k-inflation-holds-steady-raising-chances-of-boe-rate-hold-c09e11b3?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-16T07:24:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c6445e466e5fcdd9",
-   "k": "trading",
-   "titel": "BitMine Aktie: Tom Lee sieht den Ausverkauf „weitgehend hinter uns“, Ether fällt weiter – wer hat bei 6,1 Millionen ETH recht? - AktienCheck.de",
-   "t": "Tom Lee von BitMine sieht den Ausverkauf nach eigener Aussage weitgehend hinter sich, während Ether weiter fällt. BitMine hält laut Bericht rund 6,1 Millionen ETH.",
-   "e": "",
-   "tk": "BMNR, ETH",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNm9NMUJOTFE0d0FiSzVLTEZPdGtqcHQ3cTlNZElYbTRpOXB0TWQySXFONG40bnp6QTRTQkZSV29COVFpd25ZejVZVEl6VGdvTEJhc1NoMUdpVXRzaTNrS3Bla3hBVTE0RUw1ZURzcENwOEhDWGxFNXlkQUVmeWJHQUxDdjFBdThBMGhZSzBTZ0dndGhoNXdZR05oSUM2R0gwS09hM2dZb3JzYjUxTWc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-16T07:23:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "99ea74b823848742",
-   "k": "trading",
-   "titel": "Gemini Aktie: Unter einem Dollar, Bitcoin-Verkauf nicht ausgeschlossen – wie viel Luft bleibt der Krypto-Börse? - AktienCheck.de",
-   "t": "Die Aktie der Krypto-Börse Gemini notiert laut Bericht unter einem Dollar. Ein Verkauf von Bitcoin durch das Unternehmen wird nicht ausgeschlossen.",
-   "e": "",
-   "tk": "GEMI, BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmd0dFNZX29Fazhua3Jja0dUUzBlR1NLcE8yUm9WeWczYllHb2IwMmJRd3dTSk5fUF9iM2tBWGNzbDdzNkhPSUFqR0pwUjJBdnpJekdrbUE2QzNObzNzWXk2ak1lRnZvcjR5WklESVRNSG03cktzYkJJdzRPVW5CU2xaSEZ5WW1Pa2lKbFphRUpFT01UMW5DWWhrV0lEbzR6?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-16T07:23:38+00:00",
-   "tag": null,
-   "auch": []
   }
  ],
  "status": {
@@ -6582,7 +6586,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 28
+    "n": 27
    },
    {
     "name": "FAZ",
@@ -6739,13 +6743,12 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
