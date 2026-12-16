@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T18:46:25.793730+00:00",
+ "aktualisiert": "2026-12-16T19:01:22.447939+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "42.884 $",
-   "delta": -5.268246759021686
+   "wert": "43.339 $",
+   "delta": -4.36795140163738
   },
   {
    "name": "Ethereum",
-   "wert": "1.324 $",
-   "delta": -5.516347401294378
+   "wert": "1.341 $",
+   "delta": -4.39458881262201
   },
   {
    "name": "Gold",
-   "wert": "3.639 $",
-   "delta": -2.661782591606776
+   "wert": "3.657 $",
+   "delta": -2.164203620630001
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "6.959",
-   "delta": 0.9465499100922647
+   "wert": "6.978",
+   "delta": 1.230152050538158
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.152",
-   "delta": 1.644288833006824
+   "wert": "26.255",
+   "delta": 2.047091478603713
   },
   {
    "name": "DAX",
@@ -65,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "24,03",
-   "delta": -5.393699366557492
+   "wert": "23,76",
+   "delta": -6.456691508506285
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "42.884 $",
-   "delta": -5.268246759021686
+   "wert": "43.339 $",
+   "delta": -4.36795140163738
   },
   {
    "name": "Ethereum",
-   "wert": "1.324 $",
-   "delta": -5.516347401294378
+   "wert": "1.341 $",
+   "delta": -4.39458881262201
   },
   {
    "name": "Solana",
-   "wert": "53 $",
-   "delta": -4.250448208038119
+   "wert": "54 $",
+   "delta": -3.3320247954000117
   },
   {
    "name": "Rohöl WTI",
-   "wert": "78,46 $",
-   "delta": 3.12828353268233
+   "wert": "78,54 $",
+   "delta": 3.2334360012346686
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,102 @@
   ]
  },
  "items": [
+  {
+   "id": "45ff162d905b2b02",
+   "k": "welt",
+   "titel": "Britisches Gericht verhängt 20 Jahre Haft gegen Mann, der die Royals köpfen wollte",
+   "t": "Ein britisches Gericht hat einen 22-jährigen Mann zu 20 Jahren Haft verurteilt. Er hatte laut Gericht Anschläge auf zivile und militärische Ziele geplant und in Notizen angekündigt, „die königliche Familie zu köpfen“.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/article6b22d94d2f70ce7336a307fd/islamismus-britisches-gericht-verhaengt-20-jahre-haft-gegen-mann-der-die-royals-koepfen-wollte.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-16T18:56:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "2a3d316b0f9f3a79",
+   "k": "trading",
+   "titel": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+   "t": "Die Kryptobörse Gemini plant eine unbesicherte Anleihe über 50 Millionen Dollar, mit der Margin-Kredite und allgemeine Unternehmenszwecke finanziert werden sollen. Das Unternehmen hat zudem mögliche Bitcoin-Verkäufe angekündigt; die Aktie hat in diesem Jahr laut Bericht rund 90 Prozent verloren.",
+   "e": "Verkäufe von Bitcoin-Beständen durch einen Börsenbetreiber können zusätzlichen Verkaufsdruck im Kryptomarkt erzeugen.",
+   "tk": "GEMI, BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-16T18:54:11+00:00",
+   "tag": null
+  },
+  {
+   "id": "eff32abaa5eaa22b",
+   "k": "finanzen",
+   "titel": "Cocoa Prices Rebound on Short Covering - Nasdaq",
+   "t": "Die Kakaopreise haben sich laut Nasdaq-Bericht erholt, getrieben von Short-Eindeckungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tYkVmV0lhQ0RjeHlOWlFfTlpfVnRiMUNHNk9SN3Rzdnl2VGhva2ZkbURQZWRtcE94enRwbGJUOFEwXy1nbWNtUVllSmtBTE9WMkl0blh6X0k0TVZ6alVUXzlISmZYblFsUVQ0TkYyVE5RQTRndXdkbA?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T18:52:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "306a3b9380cc5075",
+   "k": "finanzen",
+   "titel": "Bond-market warnings about an economic slowdown are growing louder by the day",
+   "t": "Am Anleihemarkt mehren sich Warnungen vor einer Konjunkturabschwächung. Die Kreditspreads steigen, und die Unruhe greift laut Bericht zunehmend über Aktien hinaus.",
+   "e": "Steigende Kreditspreads gelten oft als Signal für wachsende Risikoaversion an den Finanzmärkten.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-16T18:49:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "7fe37e92eec7e850",
+   "k": "welt",
+   "titel": "Europäische Raumfahrt: Europa muss auch im All die Wahl behalten können",
+   "t": "Die USA streichen Raumfahrtprogramme, auf die Europa aufgebaut hat. Die ESA verlagert deshalb Mittel in andere Bereiche.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/esa-beschliesst-millionenbudget-fuer-eigene-astronautenfluege-ins-all-201780606.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-16T18:43:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "a5f322c989439365",
+   "k": "usa",
+   "titel": "Socialist mayor takes credit for LA homelessness overhaul as HUD chief calls her claim 'fake news'",
+   "t": "Die Bürgermeisterin von Los Angeles, Nithya Raman, reklamiert Erfolge bei der Obdachlosenhilfe für sich. HUD-Chef Scott Turner bezeichnet diese Darstellung als „Fake News“. Geplant ist eine neue Behörde, die der Stadtverwaltung direkte Kontrolle über 900 Millionen Dollar jährlicher Ausgaben gibt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/socialist-mayor-takes-credit-la-homelessness-overhaul-hud-chief-calls-claim-fake-news",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-16T18:40:07+00:00",
+   "tag": null
+  },
   {
    "id": "19bc67652c0ef27f",
    "k": "finanzen",
@@ -1281,6 +1382,22 @@
    "link": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-16T16:31:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "f161e12580939761",
+   "k": "finanzen",
+   "titel": "US Federal Reserve Board Announces Civil Money Penalty And Issues Cease And Desist Order Against BNP Paribas, S.A. - Legal 500",
+   "t": "Die US-Notenbank Federal Reserve hat gegen BNP Paribas eine Zivilstrafe verhängt und eine Unterlassungsanordnung erlassen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcHFwVURRNWJrWERSXzJMZC01WEw0X194UVNWREd4V0VJZmJPQ0puNVVieVplQnpMcTJtN1A0N3h2blFWcy1neWtEbGtHbExEV3BGRUY5bmxRVE95aWgtTzhRTk1nX0hQcGNFMlJYUi1oblJYeHJueVlNcG1TUE1ETmJKYVItaGJ1bk54LVFwX01idGpGNGhGTWZWTWkzeHNhWmdQVGx4WXBzc1EzTDVYOGtZWEZ2eVMxY1g2eXlSd0hQQWl3YU16b0FEUkRDRXZOWU05UkNDeHVnalJKUURHQUR3cExORGpWNTM1MDNDeEo0bDhMS0wzVFVmWHBHU3ZnNUs2bjRMcHRySnFTTWRDNQ?oc=5",
+   "quelle": "Legal 500",
+   "zeit": "2026-12-16T16:31:03+00:00",
    "tag": null
   },
   {
@@ -6443,118 +6560,6 @@
    "quelle": "Presseportal",
    "zeit": "2026-12-16T09:31:10+00:00",
    "tag": null
-  },
-  {
-   "id": "479076f3771b3b74",
-   "k": "trading",
-   "titel": "Oracle-Aktie: Warum Analysten trotz Kurssprung skeptisch bleiben - sharedeals.de",
-   "t": "Die Oracle-Aktie ist nach einem Kurssprung im Fokus. Analysten bleiben laut Bericht trotz des Anstiegs skeptisch.",
-   "e": "",
-   "tk": "ORCL",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXphMHF4RUVvVG9UckliY0EzajJ1N0VLWEtkNVNqSFhSaVFHNFJPNkdMSlVob0JTaWhnQVhscndtWkdyR0NnTEdJXzZieURPTWR2S3dYek1BT21La3ZhTEpaeEVuSjZTc2E3MlFwTVplem85WWl6U0xEQ1dXRlpwamRVSVRzUGE4OEVVeW4xWFp0TVRU?oc=5",
-   "quelle": "sharedeals.de",
-   "zeit": "2026-12-16T09:27:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "98f9ae256488a7a2",
-   "k": "deutschland",
-   "titel": "„Das zieht sich durchaus ein Jahr in die Länge“",
-   "t": "AfD und BSW wollen in Sachsen-Anhalt die Rundfunkstaatsverträge kündigen. WELT-Autor Christoph Lemmer hält Reformen für überfällig. Doch bis die öffentlich-rechtlichen Anstalten tatsächlich betroffen",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b224efe2390cebdff15f7d8/sachsen-anhalt-afd-und-bsw-wollen-rundfunkvertraege-pruefen-lassen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-16T09:25:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "96bcc3c67a998c51",
-   "k": "finanzen",
-   "titel": "Die Wahrscheinlichkeit, dass die Fed die Zinssätze im Januar 2027 anhebt, liegt bei 85,8 %, und der USD-Index erreichte mit 106 Punkten den höchsten Stand seit 21 Monaten. - Vietnam.vn",
-   "t": "Die Wahrscheinlichkeit einer Fed-Zinserhöhung im Januar 2027 wird mit 85,8 Prozent angegeben. Der US-Dollar-Index erreichte 106 Punkte und damit den höchsten Stand seit 21 Monaten.",
-   "e": "Erwartete Zinserhöhungen stützen den Dollar und zeigen, dass Märkte mit einer straffen Fed rechnen.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS0hNYVpIcTRaRDVUTmNYRGZ0Ri1Fc1VNTTFTNFIteDNrUFV5eDVueTdIY3I3WlB5dG9BdWhhUVVIVzF0YktpdGxjdzk4dXdpb3BQNllrRUZDRDN5TlpEcURaMUo0QklXTzVYR2pEUWFpTW80YzJCSlNRdGhBQUxsSDVvQnZYRFl3SXBFQnlpNGxBd0dEeFVQaFNIbHJIRVd6OUt3RmhEM19FMmZQTVVCVWRNZW5vQQ?oc=5",
-   "quelle": "Vietnam.vn",
-   "zeit": "2026-12-16T09:24:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "7524a01c7dd4be10",
-   "k": "nrw",
-   "titel": "Chef mit 16? Iserlohner Schüler programmiert neben der Schule Software für Betriebe - Ikz-online",
-   "t": "Ein Schüler aus Iserlohn entwickelt neben der Schule Software für Betriebe.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNVlLS1JteFFiMS1RQUtvRGhHU2R6ekw4WVduSVZwVTUtbi1yWFlPTXNZR1U1bDV3N2g5MXVxaG1HRXg2YlZjblA4cFhqbENyWkpUVVl3ZnduN1BvQUlUMnc2bjNfX1dFQlNtNURvUTNNVXBDVjFaQlh6ei1VUEZJT1FpbkRGbDRoMktqeTlIY28zaHlrQV9VaVBPUVE5MjF3VWtxb21reFpLYll5UzBrNV9HbkNMejR5RG5xTkhyMGM2X3pNbVdXd3FGRFc4Y18xMi1FRk53c3Yzbl94U2ltbFJPTQ?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-16T09:24:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "6f96af28ea34f8a5",
-   "k": "finanzen",
-   "titel": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-   "t": "Goldman Sachs erwartet nur eine weitere Zinserhöhung der Fed im kommenden Jahr und liest dies aus Äußerungen von Fed-Präsident John Williams. Die meisten Wall-Street-Rivalen sehen das laut Bericht anders.",
-   "e": "Die Erwartungen an den Fed-Zinspfad beeinflussen Zinsen, Dollar und Gold.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-16T09:23:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "322b1543bad474ea",
-   "k": "trading",
-   "titel": "Bitcoin-Gläubige geben auf: Mark Cuban verkauft 80 Prozent - Bitcoin News",
-   "t": "Mark Cuban verkauft laut Bericht 80 Prozent seiner Bitcoin-Bestände.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQU01azhyc2pxdXl1YnJqT182N2tORUE4RGQtcEpLa0w2d2VwMjdSbGNRVVZVbUVUX2tZVlN6a2lvNjJEWGRBZXhJRzhYd0g2a0s1eFo3RmN4SkgzT0RjRVQzdExoYUYyYmRPUkFibGFlQWlsT2hoVlE0Wk9kMG9xTzFzTEhPTjJiWVoyakFqZ3F2aTNYUWJGMkNYRHV2MEhib2p5SHZFc2ZtZGc?oc=5",
-   "quelle": "Bitcoin News",
-   "zeit": "2026-12-16T09:19:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "6248124db203f331",
-   "k": "welt",
-   "titel": "Totenwache Raoni Metuktire, Wasserkastanien Indien, Steinproduktion Nepal",
-   "t": "Berichtet wird über eine Totenwache für Raoni Metuktire, den bekannten Häuptling der Kayapó in Brasilien. Weitere Details nennt der Anreißer nicht.",
-   "e": "Raoni Metuktire gilt als internationale Symbolfigur für den Schutz des Amazonas-Regenwalds.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10630.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-16T09:18:38+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6622,7 +6627,7 @@
    {
     "name": "CNBC Finance",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "MarketWatch",
@@ -6734,8 +6739,9 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
@@ -6748,9 +6754,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
