@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-16T13:01:48.986845+00:00",
+ "aktualisiert": "2026-12-16T13:16:17.505570+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "124,39 €",
-   "delta": 0.04825719300385334
+   "wert": "124,50 €",
+   "delta": 0.13673141352987805
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,38 €",
-   "delta": 1.1754840838080316
+   "wert": "43,39 €",
+   "delta": 1.2034717695850183
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,28 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "218,45 €",
-   "delta": -0.501026206544164
+   "wert": "218,75 €",
+   "delta": -0.36438307476097664
   },
   {
    "name": "Bitcoin",
-   "wert": "44.099 $",
-   "delta": -3.7723118521822805
+   "wert": "43.883 $",
+   "delta": -4.161471199374076
   },
   {
    "name": "Ethereum",
-   "wert": "1.376 $",
-   "delta": -1.7832130401685318
+   "wert": "1.371 $",
+   "delta": -2.1962473264607265
   },
   {
    "name": "Gold",
-   "wert": "3.681 $",
-   "delta": -1.530191705998285
+   "wert": "3.670 $",
+   "delta": -1.8298091508875403
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.025",
-   "delta": -1.3156246485913625
+   "wert": "25.042",
+   "delta": -1.247008116480508
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "24,31",
-   "delta": -1.2190191097572578
+   "wert": "24,22",
+   "delta": -1.584724098655732
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.099 $",
-   "delta": -3.7723118521822805
+   "wert": "43.883 $",
+   "delta": -4.161471199374076
   },
   {
    "name": "Ethereum",
-   "wert": "1.376 $",
-   "delta": -1.7832130401685318
+   "wert": "1.371 $",
+   "delta": -2.1962473264607265
   },
   {
    "name": "Solana",
    "wert": "55 $",
-   "delta": -1.8823390648183387
+   "delta": -2.1747023505833445
   },
   {
    "name": "Rohöl WTI",
-   "wert": "77,51 $",
-   "delta": 1.8795979686236253
+   "wert": "77,75 $",
+   "delta": 2.1950553742805523
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,150 @@
  },
  "items": [
   {
+   "id": "c02c65fc47479bf8",
+   "k": "finanzen",
+   "titel": "„Es ist nicht mehr der blaue Himmel ohne Wolken, was KI angeht“",
+   "t": "Schwache Konjunktursignale und Zweifel am KI-Ausbau belasten die Börsen. Ein Marktanalyst erläutert, welche Entwicklungen dem Aktienmarkt neuen Auftrieb geben könnten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/video6b22898610ac5a83e014b067/tech-werte-es-ist-nicht-mehr-der-blaue-himmel-ohne-wolken-was-ki-angeht.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-16T13:15:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "e2fd61261656e7f6",
+   "k": "deutschland",
+   "titel": "„Strafvollzugstourismus“: Zwei Gefangene nach Hessen verlegt - Express",
+   "t": "Zwei Gefangene wurden nach Hessen verlegt, was unter dem Stichwort Strafvollzugstourismus diskutiert wird.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDVGeWtHc0tJbzlzdURfdlNXbXRPNXM2ZGlPNDh0MUtRN2Yyd2psTjFGWmt5MnoxVnJVZUE1YkhlYU5hdVBDc3hKWGlIclNxemlLeVdlYklHQVBmakFFci1wMWY3bVNrZHhkWVlRZEV0cjc4aEg2alY1RFA4Qy16OXZCR09sQW4tSTJjRHdyZFAxSU0?oc=5",
+   "quelle": "Express",
+   "zeit": "2026-12-16T13:12:55+00:00",
+   "tag": null
+  },
+  {
+   "id": "f01c24abffdecdb3",
+   "k": "welt",
+   "titel": "„Das ist eine weitere Ausrede Putins, sich den Verhandlungen zu entziehen“",
+   "t": "Wolfgang Ischinger kritisiert Trumps Äußerungen zum Ukraine-Krieg als kriegsverlängernd und fordert eine Waffenruhe als Voraussetzung für Verhandlungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/videos/video6b2282aa0a225cf940a845d4/g-20-gipfel-in-miami-das-ist-eine-weitere-ausrede-putins-sich-den-verhandlungen-zu-entziehen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-16T13:11:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "dfc3098f75332f27",
+   "k": "usa",
+   "titel": "news.de. . Donald Trumps Heimatschutzministerium hat den US-Bundesstaat Minnesota von der FEMA-Katastrophenhilfe abgeschnitten. Gouverneur Tim Walz erhebt schwere Vorwürfe. Mediennachweis: picture alliance/dpa (redaktionell bearbeitet) - Facebook",
+   "t": "Das US-Heimatschutzministerium hat Minnesota von der FEMA-Katastrophenhilfe abgeschnitten. Gouverneur Tim Walz erhebt schwere Vorwürfe.",
+   "e": "Die FEMA-Hilfe ist für Katastrophenschutz in den Bundesstaaten zentral, der Streit berührt damit Bund-Länder-Beziehungen in den USA.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMmZCWE1FeG1Qb3hDRF9LNkRUMmhCbnNjQUdzYU5uOXhXZGEyQnBLRXFLMk9UeDQza1RpNEtqNngwd3hkZlBoSlhvOHRXWTU3dzVtdGhqS3BUbk81RDhVbXZabFJGVnVTQk1PWklnc1NPZldTTXkwQ05VdHdkb0I3RHgtRjVLbU1qTHNVQjFDamRBbHRxMUx3LWduRHEzbS1qc2ZMYmZZUUxnNHhlZkppQnBlZVpaNUJlTXd5eGpIUHhKc3J3b0F4c2psSE5pM1BHREVLNzViWQ?oc=5",
+   "quelle": "Facebook",
+   "zeit": "2026-12-16T13:06:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "811b7a607c424683",
+   "k": "nrw",
+   "titel": "Iserlohn: 61-jähriger Mann auf Supermarkt-Parkplatz angegriffen - Ikz-online",
+   "t": "In Iserlohn wurde ein 61-jähriger Mann auf einem Supermarkt-Parkplatz angegriffen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOHJiRzZkelMxcVc5eVFYTzB4ZGdFc2xMeUozdzlpUnpUbE1PN0tzMGR2VUFRdVFKSGNhVjlNdm8yWk95TXBkUU9OMzd0S19PQm9obDR1aHl0aFZmMFM5azFRY0d0YVMxT3VwbGFGUWotTWhxZTB3WEtEVl8wOTd0bEZabmdxNXZyWm1ScUhzM2dPcjNwbmhCcHVkVmR5b3VwcUlVZFZ3S2Zfb09BdDkxXzJ2VTBOZnB5c0hneHZ5WU5tQ21tMFlZ?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-16T13:05:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "35e98de25e1ab8a5",
+   "k": "trading",
+   "titel": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "t": "Ein KI-Papier beschreibt einen kryptografischen Fortschritt, der laut Bericht keinen unmittelbaren Angriff auf Bitcoin-Private-Keys darstellt, aber Sicherheitsannahmen infrage stellen könnte.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-16T13:05:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "92a67d109f9b7814",
+   "k": "trading",
+   "titel": "Why Is Heico (HEI) Stock Down in Premarket Trading Today? Q4 Results Reaction - GuruFocus",
+   "t": "Die Heico-Aktie notiert vorbörslich schwächer nach den Quartalszahlen für das vierte Quartal.",
+   "e": "",
+   "tk": "HEI",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUnNmcW5ZSkgwMEw0NnpRM0hhQllTN1VNNUw2dVZsM2tIN1J3NU4yMDM1MlBsamVmNUVXQ0tla2hpVzNRVmhnbll0bUZLRzR5S1hKdkc2YnB0dzFBSjZoWGh4bkwyTmNKbjJLcEF1aThZekVFTTlYOWliS1RxaU1xX3Q4QW5DaHRQOENZdnA2ejRaSkY1UmdJLWlzUGM2b2UtQkVWRG1LbktYYzZVaEhTdi16OA?oc=5",
+   "quelle": "GuruFocus",
+   "zeit": "2026-12-16T13:04:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "6442ecdbd886ad7f",
+   "k": "trading",
+   "titel": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+   "t": "Ein Analyst von DataTrek fordert, dass Microsoft, Apple und Alphabet ihre Dividendenpolitik an das KI-Zeitalter anpassen.",
+   "e": "",
+   "tk": "MSFT,AAPL,GOOGL",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-16T13:04:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "78c4a068f52d81d9",
+   "k": "trading",
+   "titel": "Apple is capping Siri AI just as it gives users more reasons to try it",
+   "t": "Apple knüpft den Zugang zu seinen leistungsstärksten KI-Funktionen an bezahlte iCloud+-Abos. Damit wird KI über bestehende Dienste monetarisiert.",
+   "e": "",
+   "tk": "AAPL",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-16T13:00:01+00:00",
+   "tag": null
+  },
+  {
    "id": "f15937dbc2ed09fe",
    "k": "trading",
    "titel": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
@@ -145,6 +294,70 @@
    "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
    "quelle": "The Block",
    "zeit": "2026-12-16T13:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "d666f31fcfe21c0b",
+   "k": "trading",
+   "titel": "WLFI-Token halbiert und USD1 wackelt: Droht dem Trump-Projekt das Lizenz-Aus? - BTC-ECHO",
+   "t": "Der WLFI-Token hat sich laut Bericht halbiert, und der Stablecoin USD1 gerät unter Druck. Diskutiert wird, ob das Trump-nahe Projekt seine Lizenz verlieren könnte.",
+   "e": "Ein Lizenzverlust wäre ein belegter Risikofaktor, ob er droht, ist im Bericht aber nicht entschieden.",
+   "tk": "WLFI,USD1",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSG96TWVWei1uaWpWM1ppbHdDRkhkekxTeGNsaU1QblJnNEJrQnFZMUQteXlUVjZwLU5HdXZEU2s1QUV4SzQ0ZmR3UVg1R05BUE1tZW04U2V6X2NpazRFSXZobFhTejVQS1hXUEdyYVRGMDhURzFVU3FzUnRVUW5zaUt1dUhQbEpXTnllejU2QVNBZWNoY2diWnNkMFBwdEJsdTdKNmlPZGJrWkFMSG1mMGdvcw?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-16T13:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "10d3d7a075de5b14",
+   "k": "usa",
+   "titel": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
+   "t": "Der Senat befragt Handelsminister Howard Lutnick zu Nvidia, ihm wird ein möglicher Rücktritt nachgesagt.",
+   "e": "Ein Abgang eines Kabinettsmitglieds mit Zuständigkeit für Halbleiter-Exporte könnte Erwartungen an die US-Handelspolitik verschieben.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-16T13:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "afffb88f6df5c21b",
+   "k": "finanzen",
+   "titel": "Kanadischer Dollar verharrt angesichts hawkischer Fed-Aussichten nahe 21-Monats-Tiefs - TradingView",
+   "t": "Der kanadische Dollar verharrt nahe seinen Tiefständen seit 21 Monaten, belastet durch hawkische Aussichten der US-Notenbank Fed.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kNEdfWjd5aEpHZ3J4Tk5GTEUxdkIxcVh4QVBCWUNfRjBXQl9HTGZsRG0xOUh1dWxDOGtPQ2RPOFk2T1BMZnFqemFLa0NIcW5KZmlWX1pRel9BREJrdW10X21vLU5KbldJ?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-16T12:56:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "9b3b974613303321",
+   "k": "deutschland",
+   "titel": "SPD-Vorsitz: Ein Mann gegen viele Widerstände",
+   "t": "Manuela Schwesig tritt mit Hubertus Heil für die SPD-Spitze an. Die Kandidatur von Heil als Ko-Vorsitzender gilt damit als gesetzt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/hubertus-heil-die-klare-nummer-zwei-hinter-manuela-schwesig-201780936.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-16T12:54:04+00:00",
    "tag": null
   },
   {
@@ -6342,214 +6555,6 @@
    "quelle": "Cointelegraph",
    "zeit": "2026-12-16T01:55:33+00:00",
    "tag": null
-  },
-  {
-   "id": "535bbd6f05db493d",
-   "k": "finanzen",
-   "titel": "Gold gibt wegen Wetten auf Fed-Zinserhöhungen nach - MarketScreener Deutschland",
-   "t": "Gold gibt wegen Wetten auf Fed-Zinserhöhungen nach - MarketScreener Deutschland",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 1,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa2RLTEhyWlZKeTAwMjBCX0FGaVRCVFVVRUZHR215NHpad2t3OHpZN2FlYUd3VjV6T2VUdmJEcVB0Y2lVRGNab0JmRDB3dFEwajRvZjQtYVd1N2Izc3hDbVNDYUZISzlvWC1uUzlTc3NDeDgwWjZjVzlJR0NoTEdUdEtDZzBmQ0ctRDg2R2g3bDBLc0I0enRFQlpBdTFtRjRBR2paTUVyREpSbDB2TF9uX2R6Yld5MU9D?oc=5",
-   "quelle": "MarketScreener Deutschland",
-   "zeit": "2026-12-16T01:53:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "56a3aee5e67c8a84",
-   "k": "usa",
-   "titel": "Top California Dem gives strongest hint yet he’ll run for prez: ‘Next New Deal’",
-   "t": "Ein hochrangiger kalifornischer Demokrat deutet an, dass er eine Präsidentschaftskandidatur erwägt. Zwei Veranstaltungen im kommenden Monat sollen Spekulationen über einen Wahlkampfstart nähren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/15/us-news/ro-khanna-could-challenge-gavin-newsom-for-2028-democratic/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-16T01:52:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "6cd4ce9c850e0305",
-   "k": "trading",
-   "titel": "Japans Nikkei gibt nach, da eine restriktive Fed-Prognose die Stimmung belastet - MarketScreener Deutschland",
-   "t": "Der japanische Leitindex Nikkei gibt nach, belastet durch eine restriktive Prognose der Fed zu den US-Zinsen.",
-   "e": "",
-   "tk": "N225",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdHZnd3VwazE0RDFzOU1MY1ktcWdkdGFOQjRyRnBEV214ZGFXaGxBVGlvQmdpMnlYZ1J0eXUtTWxaanlnN0NjYUUzdXc4MDVEYURvMXJha3BBY2xyeEdaZm9LMnducTd4cUtINDlmN01kNk4xRWxVMGpSOEp5QnhjejQ3ZW9Hem1XSHZOVHE2dFpURnBmcnh0dGFFcnEweGh0aDk3amxjNWM1ckJGN0FtZHplMFBPWUJCSVV1azN5OURvRm5fVGYtYndmWHVwR2FsX25XeVNRRTAzWkdn?oc=5",
-   "quelle": "MarketScreener Deutschland",
-   "zeit": "2026-12-16T01:52:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "1a67f696109e6a2a",
-   "k": "usa",
-   "titel": "LaGuardia Air-Traffic Controllers Fired After Leaving Work Early Before Collision",
-   "t": "Zwei Fluglotsen am New Yorker Flughafen LaGuardia wurden entlassen, nachdem sie ihren Dienst vor einer Kollision vorzeitig verlassen hatten. Verkehrsminister Sean Duffy hat eine Prüfung der Zeiterfassung bei den Fluglotsen angeordnet.",
-   "e": "Der Vorfall betrifft die Sicherheit des US-Flugverkehrs und wirft Fragen zur Personalplanung der Flugsicherung auf.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/us-news/laguardia-air-traffic-controllers-fired-after-leaving-work-early-before-collision-838c2083?mod=rss_usnews",
-   "quelle": "WSJ USA",
-   "zeit": "2026-12-16T01:51:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "f400b9eafb490ea6",
-   "k": "trading",
-   "titel": "Dave Inc. Appoints Joseph A. DePaulo, Jr. to Board of Directors - Nasdaq",
-   "t": "Dave Inc. hat Joseph A. DePaulo, Jr. in den Verwaltungsrat berufen.",
-   "e": "",
-   "tk": "DAVE",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUzIzUWZ2R3ZhYmxxMlJDSjRVNjhSLVBXY3I5QmZEcFZtZmZTVmQtWnJtcVZOVFhSMDBYYnlhSmpjS1hWUHFMMVByTmpjUWdLbDZQU0VzajFkRVZ0OTd2azRvd0hkdTc2TDF0R1psV2xOMzB1dEY5N2dIbTFKMWpnOU5wN2s4WjNjU0pv?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T01:48:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "1b24f163f098f6f7",
-   "k": "trading",
-   "titel": "Banco Santander (Brasil) S.A. Issues Notice to Shareholders on December 15, 2026 Regarding Proposed Voluntary Exchange Tender Offer - Nasdaq",
-   "t": "Banco Santander (Brasil) hat am 15. Dezember 2026 eine Mitteilung an die Aktionäre zu einem geplanten freiwilligen Aktientauschangebot veröffentlicht.",
-   "e": "",
-   "tk": "SANB11",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0FVNnpsVlg2Um9PRWJYdF93WjJFellwRnE2ZUZmSlNjVGV0UTVHdTl4dWNtSEU4a25UZ0dQNFA1a3FLTnRzVkx4VjBvRm41MEFiR1RkVXdMaFlzUDJNUnhuZ2lzVjhFSTVoQWRxLWpRTjJyT0hDaDdiU3BrMmVJaUdjaElkVk4xV0JNOWoxMURFbkZLVnZnSXNPd3RpdjFrOXRnNmpnX005UWlRd21TVkk2bG9xZF92eWttRQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T01:48:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e659f5fee0cfe82f",
-   "k": "trading",
-   "titel": "Expion Energy, Inc. Enters Into Asset Purchase Agreement to Sell Battery Business - Nasdaq",
-   "t": "Expion Energy hat eine Vereinbarung zum Verkauf seines Batteriegeschäfts über einen Asset Purchase Agreement unterzeichnet.",
-   "e": "",
-   "tk": "XPON",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSVoyekU2Y1drckVSZmZyVjVwbkg5UmtEZkNISTBKbERzbkp4cFRPcVd5LXQ4Q284SHdVTmtoUzU4ZkQwNGtZMVBxRTlmTTFjSVRkbDJ0WXdSX0FLQmx4LUp0WHBnYUtqSjBsVjlzU1poYzFrLUJzREppSDBOMUdraUdYRjBGUFpocm8wMUU5R1k0dVBxckdaUzdyRkM0bDFhb1dlWmNn?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T01:39:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "2789fe8d464ca537",
-   "k": "trading",
-   "titel": "First Community Bankshares, Inc. Reports End of Regulation BTR Blackout Period - Nasdaq",
-   "t": "First Community Bankshares hat das Ende der Regulation-BTR-Sperrfrist gemeldet.",
-   "e": "",
-   "tk": "FCBC",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ0paWjA3T1pGUWVzTUdrVkgwQnM4OE83VDdjNVpSanlZakxHMTdpbFRaNGhNQS1SRDl0N2NKOVY3cXlyYjU4eWNZSTEzZ2p1OFdjYkk3SDFHMUZZTGhMMURpOEFHb19GOEROSDZMX3Q1UEVOVHBmN0RjX2M0SmZDQjAwWHFSZTZSUmlfN1JtSHNNcWNaazVrRzZoazhqTVRWUGRPNkNrNTA?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T01:39:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "421b35c712a914b1",
-   "k": "trading",
-   "titel": "Nutanix, Inc. Designates Prairie Padilla as Principal Accounting Officer on December 9, 2026 - Nasdaq",
-   "t": "Nutanix hat Prairie Padilla am 9. Dezember 2026 zur Principal Accounting Officer ernannt.",
-   "e": "",
-   "tk": "NTNX",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0JiV1ZuN0ZPTVpoYWx0MVBVSlBWMjBKRHc2SUpGNlpNSkp2S19WNDU0QXBZVl9CX0VXaHZiR0FmaENEX2RhLUt0RWhVT2o4V01CLUdJeS1TQ0tSc0Qwbmw0Wms3RnNYaUNTQUdva0cwbXJxVFdCbXdaUmpCa3dPN3paeENnVHJwbE9CVG5meVp1LTBQMnV1QnFxaG96b2xBSUowa1lkbm00MHY4aXhOZ05mMktSZw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T01:39:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "2a303779eff23c2a",
-   "k": "finanzen",
-   "titel": "Federal Reserve branch warns AI attacks could freeze economy - cbs8.com",
-   "t": "Eine Regionalfiliale der US-Notenbank Fed warnt, dass KI-Angriffe die Wirtschaft lahmlegen könnten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaFh0NlRyN1F6UG9mTnNZVU5lVEFxZ1VHcG1ydG5sV2lhRlhoNDV3UEdFVE5qQ1pJUlZlUVJGbGhmTHZ0aUp1aUh6OVV4V1pEZ2ZCWk5iY29UUWI5cDdWelY4MFpLclNNZVo4ZUdSdFpjY2tSampOdzJnSEozY2dwSVlyOXJ1T3FkaGExZ2F0aVlSTDMyUGl1cDNUelR2M0V6ei1FdGlpT1dsZ2cwTWd6NUVURkxTbGJsY0cyNmVpLUdTNFkySWg0U3NlUUY0eWNGei1sQTBvT3BSVHRHSzlkeFVzWjFzX2hwdlo3TUZIc0ctUQ?oc=5",
-   "quelle": "cbs8.com",
-   "zeit": "2026-12-16T01:36:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "256a7773cd042a0a",
-   "k": "finanzen",
-   "titel": "China’s holdings of US Treasuries hit 18-year low amid debt concerns - South China Morning Post",
-   "t": "Chinas Bestand an US-Staatsanleihen ist auf den niedrigsten Stand seit 18 Jahren gefallen, vor dem Hintergrund von Schuldensorgen.",
-   "e": "Als großer Gläubiger reduziert China seine US-Staatsanleihen, was für den Markt für US-Staatsanleihen und die Zinsen relevant ist.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN2NScm9KVWt2bkZWa1IyNER0eEcwUWU4TmZybDFaR2NpZktQYkM5VzVlUUxqZXBVY3hvOWNuaWk5bTBRTnUzdnJacnd2RnAwOFdCbWNvWlZwanh5S0p3SVhIdVFWd1NJaHF0NTFiYmxZTHV6QS1hSGZWdFNXMDdRNTQ4bkhWRTZlbzJJZmhzMDd0dHk0akR6UHliUXlYUE5RVVZBbUltQjlXZXdGaDlRTVUyYjJ5b292MmJjUnNpdk5CZzZidEx2SFFrVURkbHpkZEtYddIB1AFBVV95cUxOMHJvcnFsSlJZb2NLX2t0cFQ5amsxejNDUVE3eW84NWZFdVQ0YW5pZWZIdjB3NGJvZTB3LUwzT044U0QyaTBpWnA4LU9GTFR6RkpKbVZ1d1lxQ2pLZUtfZjkyMDBJY3Q4SzBwS3EwZUdnUUtzOGZzQmY5bDIySFJmLTRKcWI2RXpkd3M4VzBCaTk0QTZCaFJ6cDNTQ051eE1XYWdNVWxGeVIxeF9PbHJ4TUhEQ2o3bks2REQwQ3pWaERpREVJaWVKQzZsb19GZjFVS3ltTw?oc=5",
-   "quelle": "South China Morning Post",
-   "zeit": "2026-12-16T01:30:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "305577d452421fe7",
-   "k": "trading",
-   "titel": "UnitedHealth Group Incorporated Announces 2026 Projections and 2027 Outlook - Nasdaq",
-   "t": "UnitedHealth Group hat Prognosen für 2026 und einen Ausblick auf 2027 veröffentlicht. Die Meldung nennt in der Überschrift keine konkreten Kennzahlen.",
-   "e": "",
-   "tk": "UNH",
-   "p": false,
-   "s": 7,
-   "x": "UNH: Die Meldung nennt den Auslöser, also den Prognose- und Ausblick-Update für 2027, nennt aber keine konkreten Zahlen oder Kursreaktionen. Ob der Markt die Vorgaben als besser oder schlechter bewertet, lässt sich daraus nicht ableiten, der Grund für eine Kursbewegung ist also unklar. Kurzfristig sind die genauen Prognosewerte, der Vergleich mit den Erwartungen der Analysten und die Reaktion des Kurses am Handelstag entscheidend. Die Unsicherheit ist hoch, da Details fehlen.",
-   "r": "neutral",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdzFyXzdXeXJLU2FfUXZwTkkwMjUwUUxEbEFFWnhfTS1Ba3VENFRINlREQWFTUWFjLU11eWNlRmVSbXVkdmk4UHBxb0ZTTHJodVNkcmQyTkdWdUM2UVBrQmZPY2ZSdzNxRjEyTXpOU2FpakQteEdOT1Z6bTZUTUxxSVVMS0xicXMwaUpORW5zTEhoS28zbTJLRGI4RTNXS1Bfd1JJdFFFZlZfOVk?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T01:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "40975924b85de33a",
-   "k": "welt",
-   "titel": "PODCAST «NZZ AKZENT» - Israel nach Netanyahu: Was sein Nachfolger jetzt leisten muss",
-   "t": "In Israel hat eine neue Regierung die Arbeit aufgenommen, ohne Benjamin Netanyahu. Gadi Eisenkot ist neuer Ministerpräsident.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/podcast/israel-nach-netanyahu-was-sein-nachfolger-jetzt-leisten-muss-ld.10093330",
-   "quelle": "NZZ",
-   "zeit": "2026-12-16T01:30:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6587,7 +6592,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 31
+    "n": 32
    },
    {
     "name": "FAZ Finanzen",
@@ -6674,7 +6679,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "CNBC Investing",
@@ -6705,7 +6710,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 9
+    "n": 11
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6729,25 +6734,21 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 25
+    "n": 29
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
