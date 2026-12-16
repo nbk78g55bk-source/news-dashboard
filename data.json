@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-16T14:16:13.639640+00:00",
+ "aktualisiert": "2026-12-16T14:31:36.532451+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "124,40 €",
-   "delta": 0.05630030396077679
+   "wert": "124,41 €",
+   "delta": 0.06434341491767803
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,37 €",
-   "delta": 1.152161012327202
+   "wert": "43,40 €",
+   "delta": 1.2197979196215902
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "43.673 $",
-   "delta": -3.6820023632280057
+   "wert": "43.361 $",
+   "delta": -4.1184616129975415
   },
   {
    "name": "Ethereum",
-   "wert": "1.366 $",
-   "delta": -1.7117868315583085
+   "wert": "1.339 $",
+   "delta": -3.68934522266091
   },
   {
    "name": "Gold",
-   "wert": "3.664 $",
-   "delta": -1.9822930290900986
+   "wert": "3.662 $",
+   "delta": -2.0438216115227115
   },
   {
    "name": "EZB Zins",
@@ -55,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "6.893",
-   "delta": -1.3045892108872637
+   "wert": "6.922",
+   "delta": 0.40821357086222587
   },
   {
    "name": "Nasdaq-100",
-   "wert": "25.728",
-   "delta": -0.8598760539721084
+   "wert": "26.055",
+   "delta": 1.2699254883973943
   },
   {
    "name": "DAX",
-   "wert": "24.971",
-   "delta": -0.6794252530144318
+   "wert": "24.978",
+   "delta": -0.6510262972801217
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "24,27",
-   "delta": -4.448817462603016
+   "wert": "24,42",
+   "delta": -3.85826627263145
   },
   {
    "name": "US 10J Rendite",
-   "wert": "4,88 %",
+   "wert": "4,87 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "43.673 $",
-   "delta": -3.6820023632280057
+   "wert": "43.361 $",
+   "delta": -4.1184616129975415
   },
   {
    "name": "Ethereum",
-   "wert": "1.366 $",
-   "delta": -1.7117868315583085
+   "wert": "1.339 $",
+   "delta": -3.68934522266091
   },
   {
    "name": "Solana",
-   "wert": "55 $",
-   "delta": -1.8934224708054896
+   "wert": "54 $",
+   "delta": -2.8359329416080796
   },
   {
    "name": "Rohöl WTI",
-   "wert": "77,98 $",
-   "delta": 2.497368721368476
+   "wert": "77,94 $",
+   "delta": 2.4447924870923066
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,134 @@
  },
  "items": [
   {
+   "id": "4778e4247017d407",
+   "k": "trading",
+   "titel": "Apple announces $8.5 billion deal with Micron for memory",
+   "t": "Apple und Micron haben laut CNBC einen Deal über 8,5 Milliarden Dollar für Speicherchips geschlossen. Micron fertigt speziellen Speicher für die Mobilfunkmodems von Apple in seiner Anlage in Virginia.",
+   "e": "Ein Liefervertrag dieser Größenordnung stärkt die Lieferkette von Apple für eigene Modems und ist für Micron ein deutlicher Auftrag.",
+   "tk": "AAPL,MU",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-16T14:30:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "aa932413b93ce3f2",
+   "k": "welt",
+   "titel": "Asia Techonomics: Was Kohlpreise über das Dilemma der chinesischen Wirtschaft verraten",
+   "t": "Ein Handelsblatt-Beitrag erläutert, wie die Preisentwicklung bei Kohl in China Hinweise auf die Lage der chinesischen Wirtschaft gibt und inzwischen auch die Tech-Industrie beschäftigt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/meinung/kolumnen/asia-techonomics-was-kohlpreise-ueber-chinas-wirtschaftsdilemma-verraten/100278216.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T14:29:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "83633336b7f0179e",
+   "k": "deutschland",
+   "titel": "Die Argumente des Verfassungsschutzes für eine Hochstufung der AfD – lesen Sie hier selbst",
+   "t": "Das Bundesamt für Verfassungsschutz begründet in einem fast 700 Seiten langen Dokument, warum die AfD als „gesichert rechtsextremistisch“ eingestuft werden soll. Das Schriftstück liegt laut Welt im Original vor.",
+   "e": "Die Hochstufung betrifft die größte Oppositionspartei im Bundestag und hat damit Auswirkungen auf die politische Debatte in Deutschland.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/plus6b22696d0a225cf940a841bc/gesichert-rechtsextremistisch-die-argumente-des-verfassungsschutzes-fuer-eine-hochstufung-der-afd-lesen-sie-hier-selbst.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-16T14:24:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "3f8fd2facf5b4003",
+   "k": "deutschland",
+   "titel": "Weniger Grundwasser, mehr Rohrbrüche",
+   "t": "Hamburg Wasser meldet sinkende Grundwasserstände und zahlreiche Rohrbrüche nach wenig Regen. Der Versorger sieht bei den Wasserreserven keine Gefahr, rechnet aber mit weiteren Herausforderungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/regionales/hamburg/article6b22986610ac5a83e014b2f5/wasserreport-weniger-grundwasser-mehr-rohrbrueche.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-16T14:23:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "55d420ee278f2173",
+   "k": "trading",
+   "titel": "Nvidia-Chef: Huang soll weitere Affären zugegeben haben",
+   "t": "Laut Berichten hat Nvidia-Chef Jensen Huang in einer Aussage vor dem US-Kongress weitere Affären eingeräumt. Donald Trump stellt sich weiter hinter ihn.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-soll-im-us-kongress-weitere-affaeren-mit-auslaenderinnen-eingestanden-haben-201780448.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-16T14:19:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "016a527eb33ac7aa",
+   "k": "usa",
+   "titel": "Minneapolis: Grenzschützer im Fall Alex Pretti wegen Mordes angeklagt",
+   "t": "Nach dem Tod von Alex Pretti bei Protesten gegen ICE in Minneapolis ist erstmals Anklage gegen einen Grenzschützer wegen Mordes erhoben worden. Ob es zu einer Verurteilung kommt, ist offen.",
+   "e": "Der Fall betrifft das Vorgehen von Bundesbehörden bei Protesten und dürfte die US-Debatte über ICE weiter anheizen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/mordanklage-gegen-grenzschuetzer-jesus-ochoa-im-fall-alex-pretti-201781007.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-16T14:18:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "1394ecfaa725a711",
+   "k": "deutschland",
+   "titel": "Verteidigung: Schlussspurt bei Rüstungsbeschaffung: Grünes Licht für Projekte im Wert von 23 Milliarden Euro",
+   "t": "Der Haushaltsausschuss des Bundestags hat in seiner letzten Sitzung des Jahres Rüstungsprojekte im Wert von 23 Milliarden Euro freigegeben. Bei einem Weltraumprojekt wollen die Haushälter noch genauer hinsehen.",
+   "e": "Das Volumen zeigt, wie stark die Bundesregierung ihre Verteidigungsausgaben zum Jahresende bündelt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/verteidigung-haushaelter-billigen-ruestungsprojekte-fuer-23-milliarden-euro/100278210.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T14:18:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "fa23498400acec08",
+   "k": "nrw",
+   "titel": "NRW muss Konnexität umsetzen - Behörden Spiegel",
+   "t": "Laut Behörden Spiegel steht das Land NRW vor der Aufgabe, das Konnexitätsprinzip umzusetzen, also die Kostenerstattung bei übertragenen Aufgaben an die Kommunen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LUE9fc1lwZUdkYmVlRHhMd0xqdVRkOVdmMk5qSDdwVVhMREF6cXRLMHBNY2xKYVlaamlZSk5jcmdtTmZJa0Y2LUJJUExvTjlQQzRNeDN3UzN5R0pueHhEZjhscW9OWURwNHZZWU01Snotemx5MzY3M2dHd0JGR1k?oc=5",
+   "quelle": "Behörden Spiegel",
+   "zeit": "2026-12-16T14:12:00+00:00",
+   "tag": null
+  },
+  {
    "id": "7b6aaec010ca2cdd",
    "k": "welt",
    "titel": "„Das sind alles Vorwände, die Putin hier erfindet“",
@@ -150,6 +278,22 @@
    "link": "https://www.welt.de/videos/video6b2297b513d9c2a4b2c3dfa2/krieg-in-der-ukraine-das-sind-alles-vorwaende-die-putin-hier-erfindet.html",
    "quelle": "Welt",
    "zeit": "2026-12-16T14:08:48+00:00",
+   "tag": null
+  },
+  {
+   "id": "9631896906eae073",
+   "k": "trading",
+   "titel": "Harmony Biosciences to Acquire Neurelis - Nasdaq",
+   "t": "Harmony Biosciences übernimmt laut Nasdaq das Unternehmen Neurelis.",
+   "e": "Der Zukauf erweitert das Portfolio von Harmony im Bereich Neurologie.",
+   "tk": "HRMY",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wMWpUWVZ0d1VuTEVYTmRHUTlPSTZsQUgwVkU4MFlyU1Z5RzBOeTZ5STJpMjNTb29JV0tOa29NUl9ZZWdsLWdzbVNTTEQzaDBvd0I0Zm0wVlZSS1lZSldrQmhLY2FzV1pRbzdLV2t3MWxHV3F4all3?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T14:08:00+00:00",
    "tag": null
   },
   {
@@ -310,6 +454,22 @@
    "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-16T13:57:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "2f9a566cc916dae9",
+   "k": "trading",
+   "titel": "Cathie Wood trennt sich weiter von NASDAQ-Wert NVIDIA-Aktie: Diese Aktien kassieren jetzt die ARK-Millionen - Finanzen.net",
+   "t": "Die Fondsgesellschaft ARK Invest von Cathie Wood hat sich weiter von Nvidia-Aktien getrennt. Das Geld fließt laut Finanzen.net in andere Aktien.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOYjFIa0tTalB0ci01T29CalBLeVpQMV94ekRSejRUYXhnVUw1andnSXFyTmFsdE9YMGpncEhENlVFNFNvTzRHcm9NRkFKSzM0WXpoT0NRV254anFuLUV4cy1taVZTUTBTM2dGT1AteVRyMmxzbURQVmlRS0FRMmtDelpqZEgySlJ0NzJ2ZTRmR2tfNTVEU2Mzc3ZyeHRlZW1MUE80T01faXBjeVBaS1o2d3RUWmFiLXV3NXVWakJEaHZ3bGIwOUxHbjFZOVRKTHJ5eXk0OHNkZ2FoTVludXh4Y3lNMzF0OTVOOHZYUzJXTU9JY09ZRE9yWFkxMDFmNlNSbkNSZllhNDMwTF91U3RvOVZIWWtRV3NCbklSZw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-16T13:54:00+00:00",
    "tag": null
   },
   {
@@ -6397,166 +6557,6 @@
    "quelle": "The Block",
    "zeit": "2026-12-16T04:23:00+00:00",
    "tag": null
-  },
-  {
-   "id": "cb1859f0b0e4679f",
-   "k": "trading",
-   "titel": "Oracle-Aktie: +10 % am Tag, –24 Mrd. Dollar Cashflow – zahlt sich der KI-Rausch aus? - AktienCheck.de",
-   "t": "Die Oracle-Aktie steigt am Tag um rund 10 Prozent, zugleich wird ein negativer Cashflow von 24 Mrd. Dollar genannt.",
-   "e": "",
-   "tk": "ORCL",
-   "p": true,
-   "s": 8,
-   "x": "Der Kurssprung um rund 10 Prozent ist belegt, der genaue Auslöser geht aus der Überschrift nicht eindeutig hervor; vermutlich hängen Zahlen oder Ausblick mit dem KI-Geschäft zusammen. Der negative Cashflow von 24 Mrd. Dollar zeigt, wie stark der Ausbau von KI-Infrastruktur Kapital bindet. Ob der Anstieg Bestand hat, ist offen: Ob sich das KI-Geschäft in den Zahlen auszahlt, lässt sich aus der Meldung nicht ableiten. Nach Kurssprüngen dieser Größe sind schnelle Gegenbewegungen üblich. Bei Hebelprodukten drohen dadurch rasche Verluste.",
-   "r": "neutral",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMzlhWUFWb2cwdVJ3RFRvaUhOal9HNDVSRFV5eXZIemJ0N3RJcnRtUmZTaV9sdkFwOGNQNlM2d1ZEN25KSHZkekpEc3FvTjdsZlhmc1VnTHJkT2RZWFZYR05iSmF3Q3p3a2lSRVZjc05mTGR1UkNiYlM1aUhsTVZwcFR2emNOeW9kcXlOQk9PYnJ1NFpXZ1JkdW81eDNrSEx0cE9XSkN3ZTc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-16T04:20:18+00:00",
-   "tag": null
-  },
-  {
-   "id": "71ad40d0e2f91ee2",
-   "k": "trading",
-   "titel": "Micron-Aktie vor Donnerstag: 61,5 Mrd. Dollar Umsatz – Rekord oder Wendepunkt? - AktienCheck.de",
-   "t": "Vor den Zahlen am Donnerstag wird ein Umsatz von 61,5 Mrd. Dollar bei Micron thematisiert, verbunden mit der Frage, ob es sich um Rekord oder Wendepunkt handelt.",
-   "e": "",
-   "tk": "MU",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTJPc3IycDA4dnlsLWZoTkt3Z3N4U0ZpbHk2Tmh6VURrTDhJMHQ1RWU0U1VrM2otWFh2VWs4WjFwYWFJOFo0bUlXSUFlWFc2NUIyaHJNdVdQOFpxbTJ2S0cxUWpuNWlvaWdTY0tpSkxVOGRSSnJUM1JrWWhhWDRTenpyRWxOX1ltYmlRTXVPT1JmQzItbFFJYTJBSFJEdGlVLW5feWNn?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-16T04:20:18+00:00",
-   "tag": null
-  },
-  {
-   "id": "3edd4ca3fbbd6459",
-   "k": "trading",
-   "titel": "Bank7 Corp. Completed Acquisition of Century Financial Services Corporation - Nasdaq",
-   "t": "Bank7 Corp. hat die Übernahme der Century Financial Services Corporation abgeschlossen.",
-   "e": "",
-   "tk": "BSVN",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR1g4VVFmQlM2NkVLdXlicW8tSE8wRmg3RG4yVTdXazlfTzZzOGlfNWxGTjR5WlcyYy12aHdsYjJObFFzOFFtNFVmS1p3cTB2Tl9rQ3M0Mk1wTk1QU2w0eFhEbG9oQU4tamJmelVsZ3lzallkeDh6X0xLZm8zT2J3NmZjSllBVHR2RXpzUWJiMHhwdmp6dmVQaWs0a0pkTXZ1U0Z3cjZ3?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T04:18:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "21ac75b6ec849e85",
-   "k": "finanzen",
-   "titel": "Gold gibt leicht nach, da Wetten auf eine Zinserhöhung der Fed und geopolitische Risiken die Nachfrage nach dem USD wiederbeleben - TradingView",
-   "t": "Gold gibt leicht nach, weil Wetten auf eine Zinserhöhung der Fed und geopolitische Risiken die Nachfrage nach dem US-Dollar beleben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vZWxxakpSaDhheXNVU1JFMFFkMk84N0FYVldEa1Q5eFVlYm1VaV9sdEd2S2RrUUpTX1ZjUC1kUHJCNEdZbEtiVEkxMlhKQ1hnNWtSd0lSVTQ3Z0pOUXFfV1k4aWpVc3VCVkE?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-16T04:17:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "6febdfd79f28f5fb",
-   "k": "trading",
-   "titel": "Imperial Oil Limited Provided 2027 Corporate Guidance Outlook - Nasdaq",
-   "t": "Imperial Oil hat einen Unternehmensausblick für 2027 veröffentlicht.",
-   "e": "",
-   "tk": "IMO",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHByY3BKYlhaSUh5VFF3ZlV5T2FXT29LNU01UVp4QWpTOWlQd3N3RUZLM09UNDNEY3ZCdzZQdl9leWtyWFFlelphNTk4b25KS0dUZVZnYzJuLTdUTTdqVzZ4U0lnYndJZTlmck9wWUc5ekZleWpfeHhBWnJDSVU4cmpOQ0FCdzRaNXRYTnAxbDlHQ2ppSEJ1Zw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T04:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "caecbf657cd503a8",
-   "k": "trading",
-   "titel": "Pampa Energía S.A. Enters into Share Purchase Agreements to Acquire Interests in CTGB, TSM, and TMB - Nasdaq",
-   "t": "Pampa Energía hat Kaufverträge zum Erwerb von Anteilen an CTGB, TSM und TMB abgeschlossen.",
-   "e": "",
-   "tk": "PAM",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONzZQcjAwNXBBSUpFbVNuMXA5b1R0cXpyd3Z1NWg3bXdDbVg1T05jWW5KTmFJVnBZSUdUWUZ2U3k1Q0Nrai1vMDBVc19BLXllU2R0Wnlxemc1MlluUjNybndJeExxSG9nZnRsTzNIcE5SMHdRQ3dFOU5JN2xtaGtabVdab3Jia01UbFZzR2lWMjdYVjZ2aThjRmJ6Ukxnc21qSEVXcW56MzRxRWF3ZWNCOEgtR0ZqN3c?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T04:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e666e7f330a0b62a",
-   "k": "trading",
-   "titel": "Del Monte Corporation Announces Plan to Cease Operations at 11 Banana Farms in Costa Rica - Nasdaq",
-   "t": "Del Monte Corporation will den Betrieb von 11 Bananenplantagen in Costa Rica einstellen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeEI4ZUdJdW91aEZkV2xxRTY2NmhkU2gxbnhpWUZTRzEzSDNYVEU1dUU1a0ljSXd4UDF2OGxpU1ZvNkZKVHRnVzRMQWhjNkRfS3VXbzRqNF9pajBjdmZXYnF3YTZkTTdlbVJwRmlicG9WS1lkN3dpUC1jeXo5Q0FET1V6NlZLZUthcnZZMGtXSlNUYnZjeE5sY3NPTFhUV1pUcVl0elhRQmVPcDZiWVYwVmlB?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T04:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d4413604d2d2db27",
-   "k": "deutschland",
-   "titel": "Sachsen-Anhalt: Worum es beim AfD-Antrag zu Medien geht",
-   "t": "Die AfD-Fraktion in Sachsen-Anhalt beantragt, dass Ministerpräsident Siegmund sieben medienrechtliche Staatsverträge kündigen soll.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-16T04:05:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "6d6a4d2bafe22dc1",
-   "k": "finanzen",
-   "titel": "EZB präsentiert neue Euro-Banknoten mit Vogelmotiven - Schweiz heute",
-   "t": "Die EZB hat neue Euro-Banknoten mit Vogelmotiven präsentiert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS3EzOS1CaE9FU1Y5MTBJcUZISWhFMVZwN1BPX1VTVjlKeGR4SjJYMVdYNVM2elJTWVZjcFFDWEJFTHFFeXlhTzA5dVpRTTB4OEJsN3RGY3BYWDFNSkNnaGtXVnNJTVQzd3JMajNXUHNNNnQxRkhUZVdsZGpob09aV25icEhJWmJYODZMQ1Z1YnUtZVJoMzl0RXVwX1JpVnZyQ05EUzBiWUcxdw?oc=5",
-   "quelle": "Schweiz heute",
-   "zeit": "2026-12-16T04:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "024b0a4d8476fa04",
-   "k": "welt",
-   "titel": "«Sie hat so sehr geheult, dass man hatte meinen mögen, sie würde zu Wasser werden»: Vor 325 Jahren wurden Zürichs letzte Hexen verbrannt",
-   "t": "Die NZZ erinnert an die Verbrennung der letzten Zürcher Hexen vor 325 Jahren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/zuerich/vor-325-jahren-in-zuerich-werden-zum-letzten-mal-hexen-verbrannt-ld.10078722",
-   "quelle": "NZZ",
-   "zeit": "2026-12-16T04:00:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6579,7 +6579,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "Welt",
@@ -6681,7 +6681,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 5
+    "n": 4
    },
    {
     "name": "CNBC Investing",
