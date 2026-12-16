@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T02:46:02.114203+00:00",
+ "aktualisiert": "2026-12-16T03:02:02.414095+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -29,17 +29,17 @@
   {
    "name": "Bitcoin",
    "wert": "44.802 $",
-   "delta": -1.3417029609208322
+   "delta": -0.8777960950101986
   },
   {
    "name": "Ethereum",
-   "wert": "1.396 $",
-   "delta": 0.7394022581657863
+   "wert": "1.397 $",
+   "delta": 1.3466578651051038
   },
   {
    "name": "Gold",
-   "wert": "3.702 $",
-   "delta": 0.3414977778148254
+   "wert": "3.704 $",
+   "delta": 0.403835156910759
   },
   {
    "name": "EZB Zins",
@@ -81,22 +81,22 @@
   {
    "name": "Bitcoin",
    "wert": "44.802 $",
-   "delta": -1.3417029609208322
+   "delta": -0.8777960950101986
   },
   {
    "name": "Ethereum",
-   "wert": "1.396 $",
-   "delta": 0.7394022581657863
+   "wert": "1.397 $",
+   "delta": 1.3466578651051038
   },
   {
    "name": "Solana",
    "wert": "56 $",
-   "delta": 0.21980915881055363
+   "delta": 0.6138644289570793
   },
   {
    "name": "Rohöl WTI",
-   "wert": "76,41 $",
-   "delta": -1.4318842764884043
+   "wert": "76,57 $",
+   "delta": -1.2254859187373124
   },
   {
    "name": "EUR/USD",
@@ -6565,7 +6565,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6625,7 +6625,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "WSJ USA",
@@ -6692,53 +6692,63 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 15
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 28
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 27
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [],
