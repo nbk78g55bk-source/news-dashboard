@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T18:16:12.753213+00:00",
+ "aktualisiert": "2026-12-16T18:31:45.736133+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "42.613 $",
-   "delta": -6.468598797409839
+   "wert": "42.695 $",
+   "delta": -6.060803467914153
   },
   {
    "name": "Ethereum",
-   "wert": "1.316 $",
-   "delta": -6.810092200678502
+   "wert": "1.321 $",
+   "delta": -5.9960276064117854
   },
   {
    "name": "Gold",
-   "wert": "3.637 $",
-   "delta": -2.7126105510076326
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,50 %",
-   "delta": null
+   "wert": "3.638 $",
+   "delta": -2.691209304944109
   },
   {
    "name": "Fed Funds",
@@ -55,13 +50,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "6.937",
-   "delta": 0.6279870965786083
+   "wert": "6.939",
+   "delta": 0.6612069892446559
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.015",
-   "delta": 1.1154118938293545
+   "wert": "26.034",
+   "delta": 1.1869901590998877
   },
   {
    "name": "DAX",
@@ -70,8 +65,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "24,06",
-   "delta": -5.275589128563185
+   "wert": "24,10",
+   "delta": -5.118108811237432
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "42.613 $",
-   "delta": -6.468598797409839
+   "wert": "42.695 $",
+   "delta": -6.060803467914153
   },
   {
    "name": "Ethereum",
-   "wert": "1.316 $",
-   "delta": -6.810092200678502
+   "wert": "1.321 $",
+   "delta": -5.9960276064117854
   },
   {
    "name": "Solana",
    "wert": "53 $",
-   "delta": -5.650799600745513
+   "delta": -4.944319843046734
   },
   {
    "name": "Rohöl WTI",
-   "wert": "78,52 $",
-   "delta": 3.207147884096573
+   "wert": "78,38 $",
+   "delta": 3.0231310641300357
   },
   {
    "name": "EUR/USD",
@@ -137,6 +132,150 @@
  },
  "items": [
   {
+   "id": "5a3cba2a1d5e9d7f",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: NRW-Landtag ändert Alterspräsidenten-Regel – AfD außen vor - n-tv.de",
+   "t": "Der NRW-Landtag ändert die Regel für den Alterspräsidenten. Die AfD ist dabei außen vor.",
+   "e": "Die Regel bestimmt, wer die erste Sitzung des neuen Landtags leitet, und ist damit ein Eingriff in die parlamentarischen Abläufe.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbXhqT2pZaXVubHhMbkRQSFlNTVVBNjNkZ09zYnEwdXc4VEZjU09qeWM2MEo1RjBaMUhFOElNSk5NbG1LSnA4Mm1URFRqM2Fzc0RYMW9vNTlYVl9DRGo4SktMenZKbGNhTkxHd3VGNXl2U3M0RTJfOE4wZGNCQWdELXpIRHFKem1YRWl3MFdfVlBtTFE3TElOVzc0c3VITUgtM2htMGd0YmdYeHgwd200cTRKZElWM214MWxhLTFCZ1EzQ211?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-16T18:19:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "c2a49da9fa7c0c3f",
+   "k": "usa",
+   "titel": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+   "t": "Das Notfall-Kommunikationssystem des US-Justizministeriums soll Opfer einer wachsenden Welle KI-gestützter Cyberangriffe geworden sein. Die Angriffe nutzen eine Microsoft-Schwachstelle und haben bereits Server in Behörden und Unternehmen kompromittiert.",
+   "e": "Der Fall zeigt, wie KI-gestützte Angriffe auf staatliche und private IT-Systeme zunehmen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-16T18:19:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "caea21f89edec5e9",
+   "k": "trading",
+   "titel": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
+   "t": "CNBC zufolge gilt die Santa-Claus-Rally als fraglich. Ein Analyst zeigt, wie ein Januar-Put-Spread auf den QQQ einen weiteren Ausverkauf bei Tech-Werten abfedern könnte.",
+   "e": "",
+   "tk": "QQQ",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-16T18:19:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "656b45986405ebd7",
+   "k": "trading",
+   "titel": "Is bitcoin’s slump an AI-driven existential threat or just normal market noise?",
+   "t": "Bitcoin notiert laut MarketWatch 31 Prozent unter einer Fair-Value-Schätzung. Manche Marktbeobachter sehen darin eine Kaufchance, andere eine Gefahr durch KI-getriebene Entwicklungen.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-16T18:19:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "d5286094e3e30151",
+   "k": "trading",
+   "titel": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+   "t": "Der niederländische Senat hat eine Steuerreform beschlossen. Direkt gehaltene Kryptowährungen sollen ab 2029 auf unrealisierte Gewinne besteuert werden, eine Umstellung auf realisierte Gewinne hängt von weiterer Gesetzgebung ab.",
+   "e": "Die Regelung betrifft Krypto-Anleger in den Niederlanden und zeigt, wie Staaten die Besteuerung von Kryptowerten neu ordnen.",
+   "tk": "BTC,ETH",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-16T18:17:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "bc3b866fbb228311",
+   "k": "welt",
+   "titel": "UN-Mission auf Golanhöhen: Tote bei versehentlichem Beschuss von UN-Mission in Syrien",
+   "t": "Bei einem Beschuss der UN-Mission auf den Golanhöhen in Syrien sind Menschen ums Leben gekommen. Die Mission soll versehentlich Ziel israelischen Feuers geworden sein.",
+   "e": "Die Mission überwacht die Zone zwischen Israel und Syrien mit Hunderten Soldaten verschiedener Länder, ein Vorfall dieser Art berührt die Lage in der Region direkt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/un-mission-auf-golanhoehen-tote-bei-versehentlichem-beschuss-von-un-mission-in-syrien/100278378.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T18:14:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "f5f7b1fffcd94bc9",
+   "k": "finanzen",
+   "titel": "Crude Prices Jump on Fresh Attacks on Persian Gulf Shipping - Nasdaq",
+   "t": "Die Ölpreise sind nach neuen Angriffen auf Schiffe im Persischen Golf gestiegen.",
+   "e": "Steigende Rohölpreise wirken auf Energiekosten, Inflation und damit auf Zinserwartungen der Notenbanken.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTB4Y0NQNFotQkV3b1IwRUd2elA3LUZ3UnJwNjVFaTBBMjNTQzNubHlzLUJUVHJCZzE1TE9RUU5QUlNtMktsVUF0TlRPOEJqZUo3TV9PU0pEWFNDbHdvV0xLU1pKVW1pNWc0RlAwamdJSU5YVEIwRDFYR2ljRnVKLWFNekhZQk5YM0UyTVJn?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T18:14:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6e9f3f04e3107b59",
+   "k": "deutschland",
+   "titel": "„Klingbeil ist eindeutig geschwächt“, sagt Repinski",
+   "t": "Politikanalyst Gordon Repinski sieht Finanzminister Klingbeil in der SPD geschwächt. Manuela Schwesig gilt als klare Nummer eins, die Folgen für die Rentenreform werden thematisiert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/videos/video6b22c6db2f70ce7336a3067a/spd-personal-klingbeil-ist-eindeutig-geschwaecht-sagt-repinski.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-16T18:13:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "d8fda89e109bcb57",
+   "k": "usa",
+   "titel": "Democrats Prepare to Target Trump’s Personal Lawyer, Boris Epshteyn",
+   "t": "Demokratische Ausschüsse im Repräsentantenhaus und Senat haben Textnachrichten erhalten, die die Rolle von Trumps persönlichem Anwalt Boris Epshteyn bei Deals mit Kanzleien zeigen sollen. Die Demokraten wollen ihn nun ins Visier nehmen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/politics/policy/democrats-prepare-to-target-trumps-personal-lawyer-boris-epshteyn-371df489?mod=rss_usnews",
+   "quelle": "WSJ USA",
+   "zeit": "2026-12-16T18:13:00+00:00",
+   "tag": null
+  },
+  {
    "id": "4a515f96ba1d5854",
    "k": "trading",
    "titel": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
@@ -150,6 +289,22 @@
    "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
    "quelle": "The Block",
    "zeit": "2026-12-16T18:12:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "dff7d256f376ac46",
+   "k": "deutschland",
+   "titel": "Trans-Operationen auf Kassenkosten – und die Union schweigt zu ihren Wahlversprechen",
+   "t": "Sachverständige fordern Kassenleistungen für Trans-Behandlungen, auch bei Minderjährigen. Die Union hatte Operationen vor der Volljährigkeit grundsätzlich abgelehnt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/plus6b22965f03a87499c1e4392a/forderung-nach-gesetz-trans-operationen-auf-kassenkosten-und-die-union-schweigt-zu-ihren-wahlversprechen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-16T18:10:52+00:00",
    "tag": null
   },
   {
@@ -1158,6 +1313,22 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdzlvY05KblVHdFBNNkZrdkV6STlaaDhKYk1YWmI1QmEwcEt0VzF4UG9VOHVkdnhlN2RRVEhPWnZXa2JfZ0hHUDV2eVlSeUxnNEJkQUNWQTlsQVFPMEtpMmFjNnNoaVM4VUQxVkI3Q0pUa2RrZkNFZ085SGE5S3JScWVGZkE5TU5DYUJRdEZiZ0luaHBGQ05XMDZ1QjhCMXhsN1VaLWp3TDg?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-16T16:23:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "bfd3102c8618cfa9",
+   "k": "nrw",
+   "titel": "Der Paritätische im Märkischen Kreis aus Lüdenscheid - myheimat.de",
+   "t": "Der Paritätische Wohlfahrtsverband im Märkischen Kreis ist in einer Meldung aus Lüdenscheid erwähnt. Weitere Details enthält der Ausschnitt nicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNi1idkpYTFRnZk1EZ1M1UzJXeUsyeld3czBIZkV2SmJzUlBUcmVkXzRJdUljRFh5V3JUWDJwb0lMNERsY3FVUllZRXFuYW1HMXlybS1YdWk4bFY4NVdCYXBOR1NrUEZkMEZLWmJjOWRqZElvRUhZNWpXTXVkbFZuUWdKMjc3Y1VkZzZzUndXZ1N4dlk?oc=5",
+   "quelle": "myheimat.de",
+   "zeit": "2026-12-16T16:19:52+00:00",
    "tag": null
   },
   {
@@ -2723,6 +2894,22 @@
    "tag": null
   },
   {
+   "id": "6708540995958759",
+   "k": "finanzen",
+   "titel": "Fed minutes: Higher interest rates needed in December as inflation worries mount - Times Argus",
+   "t": "Laut Protokoll der Fed-Sitzung hielten Teile der Notenbank höhere Zinsen im Dezember für nötig, weil die Inflationssorgen wachsen.",
+   "e": "Zinserwartungen sind ein zentraler Faktor für Aktien- und Kryptokurse.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQ2JURDkwYmV3YjVWVlVYNzg0OVR0M19temFneXJZZ09DMXhHend3RkQtR3NKZU5nM1ZSTzItR1dJeXBHR3NCS2RoX3kyQUJMeF9xanNfbkZMcEVkc18xSVFuWjNSdThIWjQ0bm9PSDZrU1RTRS1QS19ReFo3REFucE5jdVZxNFRNeG5NR3ZCN2JqMHREeEFxeTlFNlZ5azQ2MjFIR1JIY25NNmR6X0tqWXhpakJUVS1WS2N6X1piUWJ5QUhUTUxyYUtSMTZKTlZfMkNQR0ViMnlLRVctak1nM0M1R0lBaXVGdjk1UGN2OHJzcE1xYmNJZUNzQ2kxYTQ?oc=5",
+   "quelle": "Times Argus",
+   "zeit": "2026-12-16T14:17:39+00:00",
+   "tag": null
+  },
+  {
    "id": "c8613d922a94f18a",
    "k": "nrw",
    "titel": "Pflegekammer NRW: Mitglieder tragen Kammer ab 2027 - www.altenheim.net",
@@ -2818,7 +3005,8 @@
    "zeit": "2026-12-16T14:03:33+00:00",
    "tag": null,
    "auch": [
-    "The State"
+    "The State",
+    "TradingView"
    ]
   },
   {
@@ -6367,199 +6555,6 @@
    "quelle": "n-tv.de",
    "zeit": "2026-12-16T09:04:05+00:00",
    "tag": null
-  },
-  {
-   "id": "273cd119742b417f",
-   "k": "nrw",
-   "titel": "News, Nordrhein-Westfalen, Regional: Gender-Pay-Gap in NRW sinkt auf 15 Prozent - tixio - Nachrichten",
-   "t": "Der Gender-Pay-Gap in Nordrhein-Westfalen sinkt auf 15 Prozent.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWjFodGpPdkFjSnJrcFA2ek1OMlZsN1FwYWhtOU9LeXpySUJkZEt6YV9mNXpGVG02UVlUZkN5azk1VWIya1h0dmw0M1B6TGVYVkNsVXpnR2tsNkNyYzZScEpWRVhZdnphb1VBUEpNTVNrUmxJNWJWRmRSdDZXbVhjVTVn?oc=5",
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-12-16T09:02:10+00:00",
-   "tag": null
-  },
-  {
-   "id": "7aed9786a65a2da5",
-   "k": "finanzen",
-   "titel": "Versicherung: Naturkatastrophen verursachen 90 Milliarden Dollar Schaden",
-   "t": "Naturkatastrophen verursachen 2026 laut Versicherern Schäden von rund 90 Milliarden Dollar. Eine ungewöhnlich ruhige Hurrikansaison hat die Bilanz gedämpft, Europa war von Extremwetter betroffen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-naturkatastrophen-verursachen-90-milliarden-dollar-schaden/100277952.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T09:02:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "5c353f660d8deec0",
-   "k": "nrw",
-   "titel": "NORD/LB finanziert Portfolio aus drei Bürgerwindparks in Nordrhein-Westfalen - Presseportal",
-   "t": "Die NORD/LB finanziert ein Portfolio aus drei Bürgerwindparks in Nordrhein-Westfalen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDYzZDcER4OWJac3NkMnJGbWtaMTduSC1DeE0tS3A4Q3NUTTNxXzVZbmJQUUJVSXpYWHMwd0lVVXd1SmdJYnU3cWNQWlVpZWN2RjQ3bXlQbw?oc=5",
-   "quelle": "Presseportal",
-   "zeit": "2026-12-16T09:01:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "0abd090ef62bee29",
-   "k": "usa",
-   "titel": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
-   "t": "Trump nannte auf dem G20-Gipfel in Miami neue Handelsabkommen im Umfang von 625 Milliarden Dollar. Er verknüpfte den US-Marktzugang mit Zöllen, KI und der Ukraine.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/trumps-g20-victory-lap-mixes-ambitious-promises-blunt-warnings-allies-adversaries",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-16T09:00:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "9309fe8583a0272b",
-   "k": "trading",
-   "titel": "15 Jahre alter Bitcoin bewegt sich zehnmal schneller als der bisherige Monatsrekord - Yahoo! Finanzen Deutschland",
-   "t": "Ein rund 15 Jahre alter Bitcoin bewegt sich laut Bericht zehnmal schneller als der bisherige Monatsrekord.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM3dYTmhwR2Nac2Q2VFpJYUdyaEIxYUdTU1hERGdkblBNZXV6TThRNU5TR1F4QVFIV0xxUDM0eTktaUdxYk5yTDdCbk9xUmlIdXplVDRWZkZaNDg3dVRHSmNGNVVscDZhMUQ1dkpZUkV6WC1oaWN6VkdzTUhCMkVxaDE2azhQcWV5RlFUcTRB?oc=5",
-   "quelle": "Yahoo! Finanzen Deutschland",
-   "zeit": "2026-12-16T09:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "79f980ce4ad908b8",
-   "k": "deutschland",
-   "titel": "„Hubertus Heil könnte einfach das kleinste Übel sein“",
-   "t": "Manuela Schwesig will die SPD neu aufstellen. Bei der Suche nach einem Co-Vorsitzenden zeigt sich laut WELT ein grundsätzliches Problem der Partei.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b2247330a225cf940a83c01/spd-vor-neuaufstellung-manuela-schwesig-sucht-co-vorsitzenden-hubertus-heil-im-gespraech.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-16T08:54:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "5140c72bc9597abd",
-   "k": "deutschland",
-   "titel": "„So jemand in einer solchen Position ist hochgradig gefährlich“",
-   "t": "Heidi Benneckenstein, die als junge Frau aus der Neonazi-Szene ausstieg, schildert ihre Kenntnis des inneren Kreises um die Brüder Nothdurft.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/plus6b1edc0ab230a3d16b419ac7/ex-neonazis-in-afd-regierung-so-jemand-in-einer-solchen-position-ist-hochgradig-gefaehrlich.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-16T08:50:42+00:00",
-   "tag": null
-  },
-  {
-   "id": "04f803d19d59df83",
-   "k": "finanzen",
-   "titel": "Federal Reserve And FTC Propose Credit Score Disclosure Rules - Legal 500",
-   "t": "Fed und FTC schlagen neue Offenlegungsregeln für Kreditscores vor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQi1QQmJVZ0NHaVhNNWROaENZb1hYSUV4LUdjNThWdHpsb1ItUFotWDhrb1MtVG9IX1BaN1ItT1hzZms4TUloSWx3dFl1Y0lURlM4NnY1djViLTNEeEpqUWo0NDdnalFaRUZ6cGx3cG9uTXhqb1hEUDJSdTdVdUF2MmVCRmlBN2VLLWl4TlBHYThaZ081Z21YY3JUYmZaNzJxRVp4OUw1MEdwUTVLZXQybUl1Uzl3VU1EQzJYcXZ5MmFvTVhKT21IWVNKVVBndw?oc=5",
-   "quelle": "Legal 500",
-   "zeit": "2026-12-16T08:50:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "0eeb27ea4c7d7c0b",
-   "k": "nrw",
-   "titel": "Iserlohn: Ein Verletzter nach einem Unfall an der Seilerseestraße - Ikz-online",
-   "t": "Bei einem Unfall an der Seilerseestraße in Iserlohn wurde eine Person verletzt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVp3eUdELWtNeGItQXZWam1uV2o5X2piV3p0TjA1STNJRm5hZkVzMHdJTHVVVGY5bFFrTW96WGNxRUNqcW5ocC1fRDhDTTB4VmVOUUNIdHY5a2xlemZ4akhuR3VBaUtyeXhZWUR5aHNrUm5mSzFIOUtENGVYN3VZVFlVNjdydkxkMXp2Y00zUVBEbGFnWTVFVUpLTWNqcHVaVTNwMzJZdGZpREVqaElXZnZmdVBpeFVTc1duLTJwUVAyZW5GNFNNUW9n?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-16T08:49:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "cd77dac88f1d2b96",
-   "k": "trading",
-   "titel": "Siemens Healthineers Aktie News: Siemens Healthineers am Vormittag tiefer - Finanzen.net",
-   "t": "Siemens Healthineers notiert am Vormittag leichter.",
-   "e": "",
-   "tk": "SHL",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNzBxTnQ2NU1kbjlLSEhJcTR5emNKcFBvSEFUSDhpeF9OTGxjUzlWYmxFOE43WDhSWVdHVDhOZzYybTVTXzBpa3F0SjNpaFBVdlpCRW9scTBUcWo5LWhIYWNCOWFpanpuWU9nWmpfYVg1WDVSQzROSURYMmhzMlMzcF9PY0dQUTBSTFNhS3RTWkFYVzdUTGozcGdYejBObE1pS0pN?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-16T08:48:45+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "6ac392cda3366c7e",
-   "k": "trading",
-   "titel": "Live-Kurse: Kryptowährungen am Mittwochvormittag im Detail - Finanzen.net",
-   "t": "Übersicht zu den Kursen einzelner Kryptowährungen am Mittwochvormittag.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR2piQ3R3TWRxQ2RldkFrUFlZMkctdkJtWFM4SU9xWFhRbTlmXzlEbUF3N3l1SEVjZ0Q1WUFITjZKaWdQdVFKbmkxZmhQaVBnX3duMkZFY0FjWkxVcmg5NGpvQkVtMTJwdzd6NmxfQzFmempiNVpaUUpzNVdZX3FWYXpyOUJ6TDZsYWZzWS13YTNNQnZZMldsb0FoQ3c2MkU4azB1VXctYUh5bnJaZlNiRVRfT2FEaXl1eVh2M0FwYWFETURn?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-16T08:48:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "f8e132b63c1f1bb1",
-   "k": "welt",
-   "titel": "Raketentest: Nordkorea feuert erneut mutmaßliche Rakete ab",
-   "t": "Südkoreas Militär hat erneut ein mutmaßliches nordkoreanisches Flugobjekt registriert. Pjöngjang hat in den letzten Wochen trotz UN-Sanktionen gehäuft Raketen getestet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/raketentest-nordkorea-feuert-erneut-mutmassliche-rakete-ab/100278218.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T08:46:07+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6668,7 +6663,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "The Block",
@@ -6689,7 +6684,7 @@
    {
     "name": "CNBC Investing",
     "ok": true,
-    "n": 2
+    "n": 3
    },
    {
     "name": "MarketWatch Market Pulse",
@@ -6715,7 +6710,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6745,7 +6740,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "Google News Fed",
@@ -6753,7 +6748,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
