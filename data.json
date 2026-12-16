@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T18:31:45.736133+00:00",
+ "aktualisiert": "2026-12-16T18:46:25.793730+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "42.695 $",
-   "delta": -6.060803467914153
+   "wert": "42.884 $",
+   "delta": -5.268246759021686
   },
   {
    "name": "Ethereum",
-   "wert": "1.321 $",
-   "delta": -5.9960276064117854
+   "wert": "1.324 $",
+   "delta": -5.516347401294378
   },
   {
    "name": "Gold",
-   "wert": "3.638 $",
-   "delta": -2.691209304944109
+   "wert": "3.639 $",
+   "delta": -2.661782591606776
   },
   {
    "name": "Fed Funds",
@@ -50,13 +50,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "6.939",
-   "delta": 0.6612069892446559
+   "wert": "6.959",
+   "delta": 0.9465499100922647
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.034",
-   "delta": 1.1869901590998877
+   "wert": "26.152",
+   "delta": 1.644288833006824
   },
   {
    "name": "DAX",
@@ -65,8 +65,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "24,10",
-   "delta": -5.118108811237432
+   "wert": "24,03",
+   "delta": -5.393699366557492
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "42.695 $",
-   "delta": -6.060803467914153
+   "wert": "42.884 $",
+   "delta": -5.268246759021686
   },
   {
    "name": "Ethereum",
-   "wert": "1.321 $",
-   "delta": -5.9960276064117854
+   "wert": "1.324 $",
+   "delta": -5.516347401294378
   },
   {
    "name": "Solana",
    "wert": "53 $",
-   "delta": -4.944319843046734
+   "delta": -4.250448208038119
   },
   {
    "name": "Rohöl WTI",
-   "wert": "78,38 $",
-   "delta": 3.0231310641300357
+   "wert": "78,46 $",
+   "delta": 3.12828353268233
   },
   {
    "name": "EUR/USD",
@@ -131,6 +131,102 @@
   ]
  },
  "items": [
+  {
+   "id": "19bc67652c0ef27f",
+   "k": "finanzen",
+   "titel": "Arabica Coffee Falls as Supply Concerns Ease - Nasdaq",
+   "t": "Arabica-Kaffeepreise geben nach, da sich Sorgen um die Versorgung entspannen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NZkV4RFhuMVpmbmJVUkRFakd2SVlNM05OTlJNVHpSQ3kwdHRhZnVJM2hmTzlGc1hodGlwNnlTWXp1ejlJNWZVaGtJN0o2V09ZVms2dXdLTEZIOWpqTEdYeWVnMVB5eFlHemt4MEhKd3dTR1hITkd4dm5hQmowZw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T18:40:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "023962e5bffa3da8",
+   "k": "deutschland",
+   "titel": "Bamf nimmt Sozialleistungsempfänger aus Syrien ins Visier",
+   "t": "Das Bamf hat begonnen, den Schutzstatus bestimmter Syrer zu überprüfen, zunächst bei jungen, alleinreisenden Männern im Grundsicherungsbezug. Später sollen Frauen und Familien folgen.",
+   "e": "Die Überprüfung betrifft Syrer mit Schutzstatus und ist ein Schritt in der Debatte um Sozialleistungen für Geflüchtete.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b22c1ca10ac5a83e014b8dd/migration-bamf-nimmt-sozialleistungsempfaenger-aus-syrien-ins-visier.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-16T18:39:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "e305aca39f104318",
+   "k": "welt",
+   "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
+   "t": "Putin fordert seit Langem Neuwahlen in der Ukraine, Selenskyj hat solche Wahlen ebenfalls angeboten, jedoch an Bedingungen geknüpft.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-16T18:37:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "3c05e303670d2887",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Gedenkstätte und Tanztheater: Förderung weg - aber neue Chance? - tagesschau.de",
+   "t": "Eine Gedenkstätte und ein Tanztheater in Nordrhein-Westfalen verlieren ihre Förderung; es wird geprüft, ob sich eine neue Chance ergibt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWUVxNGgtQjlZV3VreEstZEZLeUVUR2JHQVpXTEk3a1hjNkl5bnVGV1ZseE8ySFdYSWhIVjBrTGcxOHlKZDhDR3R3cG03bDBTX2dMMkIxWnp3VE9NMzRqZ3JFZWwyc0ZjZHBRMnJRSHYyU1FtNE5zT2s1NUh4d25TNjFKQ1Z3ajk1R2NvdVpoRy1RMU9JUzFoRzFRVnB4TDR6X2RTQVFsb0s5QkM5bVJ5NjBhbWlLanROV3I0TUp0RzNjN3hJSTlvQjFlbWE3eEVzamo5TFJXZFg?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-16T18:33:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "5955826445c228b2",
+   "k": "usa",
+   "titel": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "t": "US-Staatsanwältin Jeanine Pirro wirft JPMorgan Chase und Capital One vor, Trump und andere Kunden aus politischen und religiösen Gründen debanked zu haben, sieht aber keine Gesetzesverstöße.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-16T18:28:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "345b9dcf80040e30",
+   "k": "trading",
+   "titel": "Strategys Bitcoin-„Untergrenze“ sinkt nach STRC-Rückkäufen auf 16.152 US-Dollar - CoinDesk",
+   "t": "Die Bitcoin-„Untergrenze“ von Strategy sinkt auf 16.152 US-Dollar, nachdem das Unternehmen STRC-Papiere zurückgekauft hat.",
+   "e": "Die Kennzahl verschiebt sich durch die Rückkäufe, was die Finanzierungslage des Bitcoin-Halters berührt.",
+   "tk": "MSTR,BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcjA1amV5TkdxUkdJMDJ4TS1HelNSY3hXVERLX0RoV2FSX1hWX3U2UFkzMHByY3lTdTJrNi1qYVpoOGtfQ21sdmJtVGVwdU8zWWxBbGZ2ZzU4c0lTY1pUajNXRVlkREppdm9RMVV4Y01vY3NEQmRodWdNU3Ayc29BbkU2SHdyQ0tGWjRYWThiNlV3YWFTQ1puc3JET3poOGlIbm1VQVFKUGZiWTA3VXI1dUJqdU9jNVBVcXc?oc=5",
+   "quelle": "CoinDesk",
+   "zeit": "2026-12-16T18:23:13+00:00",
+   "tag": null
+  },
   {
    "id": "5a3cba2a1d5e9d7f",
    "k": "nrw",
@@ -3474,6 +3570,22 @@
    "tag": null
   },
   {
+   "id": "8019133512e3ac44",
+   "k": "finanzen",
+   "titel": "US Federal Reserve Board Approves Final Rule Regarding Single-Counterparty Credit Limits For Bank Holding Companies And Foreign Banking Organizations - Legal 500",
+   "t": "Die US-Notenbank hat eine endgültige Regel zu Obergrenzen für Kreditrisiken gegenüber einzelnen Gegenparteien für Bankholding-Gesellschaften und ausländische Banken verabschiedet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOQnBONHVYNzhwLTU3M19oZlhESGlxbEZEZV91WjRjbWNGYnFEMG5HNmtOcVlWdkNOWjB3b1daYlpkWXFuOFllMmhaX1VsNE01QkdORlBydzFWdUc3Y3VJNkpRVEd2cW1tRW83RVd0clNOV1N2UWhsb2N0MUVGUWNjYUo0UzNFNUZYMlQtM1Bia205SlVBZmx1TEdZczZmMG5kM3h4SWFVX0RsWjlBdThtTkhiSFZUYWdyY0lOak5ZdGgwRVJES2FfV1R2cDVfWWtlVllVWU52aVB3a0VSWk1tZm53dWxxLWJ0bk1DalREWFFrVFphZGRPQ1pvWE5rcmJ4eHNPeTZRVmJiMkdaWUVqTFBOZGpaV3BGVUpWSU9CVUZfWTNqd3RGdDJTUExZd2pwYXlzRTVQcVQzS0pRazZVdXNjQQ?oc=5",
+   "quelle": "Legal 500",
+   "zeit": "2026-12-16T13:24:54+00:00",
+   "tag": null
+  },
+  {
    "id": "b761fc914f141fef",
    "k": "nrw",
    "titel": "Nordrhein-Westfalen: Tischler bekommen mehr Geld - n-tv.de",
@@ -4979,6 +5091,22 @@
    "tag": null
   },
   {
+   "id": "20b6df4acd19f508",
+   "k": "finanzen",
+   "titel": "Why Australia’s Central Bank Just Sold Half Of Its Gold Reserves - Bloomberg.com",
+   "t": "Die australische Notenbank hat laut Bloomberg etwa die Hälfte ihrer Goldreserven verkauft.",
+   "e": "Ein solcher Verkauf durch eine Zentralbank ist ungewöhnlich, da Gold traditionell als Reserve gilt; die Gründe nennt die Überschrift nicht.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeG1WVURVZjYxakZ4SGdhQV9MS082RTl1d3FsT3NIX0pMY3FtdndRRnJGTUJBUWNUY2ctRnJWTl80SHFjdWtSMW5OMTluczVZUlpLa1g3SUozWkRkV0RlRFJNTTZxS2RFN0dOaGhkMkZxM3B4NmhydG9RTG84bDJ1S2FRRHVXV2xxRkJrblNYWmcySFgyQ0dUZ2ZhbHdpVlNiOERaWjZ0QU42dXI4VlNLZ3UwaU95MU9f?oc=5",
+   "quelle": "Bloomberg.com",
+   "zeit": "2026-12-16T11:34:02+00:00",
+   "tag": null
+  },
+  {
    "id": "990c6d546fcd1c5a",
    "k": "welt",
    "titel": "Bericht über Russlands Ukraine-Plan – Putin will Donbass bis Juni 2027 komplett erobern",
@@ -6427,134 +6555,6 @@
    "quelle": "Tagesschau",
    "zeit": "2026-12-16T09:18:38+00:00",
    "tag": null
-  },
-  {
-   "id": "50569ef6ffe395e8",
-   "k": "welt",
-   "titel": "„Russland will die Ukraine in diesem Winter in den Blackout bomben“",
-   "t": "Russland hat Kiew erneut mit ballistischen Raketen angegriffen. Laut Welt-Bericht gibt es Berichte über sieben Tote.",
-   "e": "Der Bericht spricht von dem Ziel, die Ukraine im Winter in einen Blackout zu bomben.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/video6b2233c9f68742fe093f13d9/angriff-auf-kiew-russland-will-die-ukraine-in-diesem-winter-in-den-blackout-bomben.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-16T09:18:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "5d8fd678b1380c9e",
-   "k": "deutschland",
-   "titel": "Zahl der Pensionäre im öffentlichen Dienst steigt – Ruhegehalt liegt im Schnitt bei 3576 Euro",
-   "t": "Im öffentlichen Dienst gibt es mehr als 1,4 Millionen Pensionäre. Das durchschnittliche Ruhegehalt stieg binnen eines Jahres um 4,7 Prozent auf 3576 Euro. 43 Prozent der Neupensionäre gingen auf eigenen Antrag vorzeitig.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/article6b2252c4f68742fe093f1680/oeffentlicher-dienst-zahl-der-pensionaere-steigt-ruhegehalt-im-schnitt-bei-3576-euro.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-16T09:11:34+00:00",
-   "tag": null
-  },
-  {
-   "id": "0930279806f0d124",
-   "k": "finanzen",
-   "titel": "Konjunktur: Deutsche Wirtschaft sinkt auf Viermonatstief",
-   "t": "Die deutsche Wirtschaft verliert zum Jahresende mehr Schwung als von Experten erwartet und erreicht ein Viermonatstief. Der Einkaufsmanagerindex liegt dennoch über einer wichtigen Wachstumsschwelle.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/konjunktur-deutsche-wirtschaft-sinkt-auf-viermonatstief/100278221.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T09:07:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "881c0e3a9c577dbb",
-   "k": "usa",
-   "titel": "Trump, Trump und noch mal Trump - WEB.DE",
-   "t": "Trump, Trump und noch mal Trump WEB.DE",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTldxQm1XczNldE9hcnFsYXVlbjNXR1dqQzBUX0hUczFOWEN6bUJHTy1BVnlvd0dwcm51Y3I2ZTNDeGpMdXJtQmxFZUxVdllPWkpMb1RWTlphM3NoY0Jra25vWnZiU0FqanQ4YTdqRm5ROWM1WkJtdm9hemZ0dzZuQmhBQ2dGeHZZd2FoYkk1dVhyN2FVMjJyaA?oc=5",
-   "quelle": "WEB.DE",
-   "zeit": "2026-12-16T09:07:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "3a480c459fe328e5",
-   "k": "nrw",
-   "titel": "Polizei-News Iserlohn, 16.12.26: Kleinkraftrad gestohlen - Diebstahl aus Pkw - Kabeldiebe - Einbruch in Eisdiele - News.de",
-   "t": "Die Polizei Iserlohn meldet mehrere Vorfälle: Ein Kleinkraftrad wurde gestohlen, außerdem gab es Diebstahl aus einem Pkw, Kabeldiebstahl und einen Einbruch in eine Eisdiele.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa1dNbkFfeFZ0RHl4UmxvRDJwU3dOeHpCYm9UVTREV09GZncwMzZQeVZvaDVXZktLYUUwbTc2Xzk5czRscTNra1U0SHhzdkVXR3pMUGczRHBVRXNWWm5vX3FDRFExR0NOSWxBT3ZkSGhJQVJYWXRoUWhOdGFMSGVEQmZUZUd5YjBqNHE4cTdTVG1nTE5wSU9COWlLNjlyTE9oRGRJallxa04?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-16T09:07:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "9672efc415cad799",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Drogenspürhund erschnüffelt 90 Kilogramm Drogen in Garage - n-tv.de",
-   "t": "Ein Drogenspürhund hat in einer Garage in Nordrhein-Westfalen 90 Kilogramm Drogen gefunden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUERQeWlwc1JMakxTSzdSTHhkRjBqZXRhVFhTaGFnS3VfR3hTdWZLeXZZbmNNTk15SHM1YUlEazNjUk51b2JXS1Rlc3BTTUMxMFVMdjM3dXFyNlN3eENoMDNJUkRLdGhMVkpNSnJmUERQU0xpNFlZTV83bkhUNVB5ZTI0OXlqei00cVNXbFpqOGxRUmVfczlmTlNmWjZWWm9ycUFpWXY5eFEwOGk1bEZSWFVtaC0wUVdMa2hyUzBYOUNnU3p1?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-16T09:07:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "62c40f61c9e20c53",
-   "k": "nrw",
-   "titel": "NRW-Gartenbau: Formuliert zentrale Forderungen zur Landtagswahl 2027 - Gabot.de",
-   "t": "Der NRW-Gartenbau hat zentrale Forderungen zur Landtagswahl 2027 formuliert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeUhsOFotN01Dcnlkck9zNFhiTlBmeDhDbXpzaDlKNFB1Q2RIWV9QMGtUVGgybHIxQ3BVQzd2QkpDRDMycjBXajVRWGpJOEVoOXI2YS1DekRVZHg5RTM4MWRNVFFHX0FjZjdubElKUkYxLWowWU1tczhIOW9vNUluN1hsUzJTRlRBMDgtaHN2MlJxR2hFcC1vLTdvVVJSYlhTMWJaSFplekFESVdz?oc=5",
-   "quelle": "Gabot.de",
-   "zeit": "2026-12-16T09:04:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "5ed495a0cc075b1b",
-   "k": "finanzen",
-   "titel": "Leitzins könnte weiter steigen: Britische Inflation im November mit 3,6 Prozent weiter hoch - n-tv.de",
-   "t": "Die britische Inflation lag im November bei 3,6 Prozent und bleibt damit hoch. Ein weiterer Anstieg des Leitzinses wird diskutiert.",
-   "e": "Die hohe britische Inflation erhöht den Druck auf die Bank of England, die Zinsen weiter anzuheben.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1EwWGxwQmcwX05OYXNyXzZvTHpCcW5NSF81Vk81WkVTVnk3UG1oa0p5VFgtQk9aejZnWkE1enhBS3dWcDVxRW9MT3MzS0RVMkJKZVFxUUY4djk0UHc1M0I4THFOamI0UFp2c1E4OGtCVGVjc3NIVnlDOHNDN2k5YjF6b3E5MnQyUW84MmtEUjZNTlFoNVp6d0pCMElJa3hndklPNw?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-16T09:04:05+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6710,7 +6710,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 11
+    "n": 13
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6740,7 +6740,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "Google News Fed",
