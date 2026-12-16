@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T18:01:37.189870+00:00",
+ "aktualisiert": "2026-12-16T18:16:12.753213+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "42.703 $",
-   "delta": -5.281876193284041
+   "wert": "42.613 $",
+   "delta": -6.468598797409839
   },
   {
    "name": "Ethereum",
-   "wert": "1.315 $",
-   "delta": -5.5707909278753505
+   "wert": "1.316 $",
+   "delta": -6.810092200678502
   },
   {
    "name": "Gold",
-   "wert": "3.645 $",
-   "delta": -2.4905726230986414
+   "wert": "3.637 $",
+   "delta": -2.7126105510076326
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "6.939",
-   "delta": 0.6548241277716915
+   "wert": "6.937",
+   "delta": 0.6279870965786083
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.022",
-   "delta": 1.1424752876759259
+   "wert": "26.015",
+   "delta": 1.1154118938293545
   },
   {
    "name": "DAX",
@@ -70,33 +70,33 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "23,92",
-   "delta": -5.826770239203293
+   "wert": "24,06",
+   "delta": -5.275589128563185
   },
   {
    "name": "US 10J Rendite",
-   "wert": "4,91 %",
+   "wert": "4,89 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "42.703 $",
-   "delta": -5.281876193284041
+   "wert": "42.613 $",
+   "delta": -6.468598797409839
   },
   {
    "name": "Ethereum",
-   "wert": "1.315 $",
-   "delta": -5.5707909278753505
+   "wert": "1.316 $",
+   "delta": -6.810092200678502
   },
   {
    "name": "Solana",
    "wert": "53 $",
-   "delta": -4.217490580189888
+   "delta": -5.650799600745513
   },
   {
    "name": "Rohöl WTI",
-   "wert": "78,63 $",
-   "delta": 3.3517325283560107
+   "wert": "78,52 $",
+   "delta": 3.207147884096573
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,118 @@
   ]
  },
  "items": [
+  {
+   "id": "4a515f96ba1d5854",
+   "k": "trading",
+   "titel": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+   "t": "Laut CryptoQuant sank die für Quantenrisiken anfällige Bitcoin-Menge um 919.000 BTC, vor allem weil Binance und Upbit über 700.000 BTC in Adressen mit verborgenen öffentlichen Schlüsseln verschoben haben.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+   "quelle": "The Block",
+   "zeit": "2026-12-16T18:12:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "18a1ba84b31778c3",
+   "k": "trading",
+   "titel": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
+   "t": "Google stimmt einem Vergleich mit der US-Handelsaufsicht FTC über eine Milliarde Dollar zu und schränkt KI-Funktionen für Kinder ein. Schulen und Eltern können eine Suchversion ohne KI-Übersichten nutzen.",
+   "e": "Regulierungsauflagen für KI-Angebote bei Minderjährigen können das Geschäftsmodell des Konzerns künftig betreffen, der Betrag ist dabei eher moderat im Verhältnis zur Größe von Alphabet.",
+   "tk": "GOOGL",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_usnews",
+   "quelle": "WSJ USA",
+   "zeit": "2026-12-16T18:09:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "8da5cb4648532912",
+   "k": "deutschland",
+   "titel": "Der digitale Führerschein ist da – nutzen kann man ihn aber nur mit einem analogen Ausweis",
+   "t": "Der digitale Führerschein ist offiziell verfügbar, kann zum Start aber nur mit einem analogen Ausweis genutzt werden. Eine wichtige Funktion fehlt noch, und die Polizei warnt vor Mehrarbeit.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/article6b22930e13d9c2a4b2c3deda/i-kfz-app-der-digitale-fuehrerschein-ist-da-nutzen-kann-man-ihn-aber-nur-mit-einem-analogen-ausweis.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-16T18:07:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "5f88227f8ed450f1",
+   "k": "deutschland",
+   "titel": "„Schluss mit Zwangsabgaben“ – Auch AfD Brandenburg will Rundfunkstaatsverträge kündigen",
+   "t": "Die AfD in Brandenburg will die Rundfunkstaatsverträge kündigen, nachdem AfD und BSW in Sachsen-Anhalt dafür gestimmt haben. Das BSW in Brandenburg hat sich noch nicht festgelegt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/article6b22cc5510ac5a83e014b9de/oerr-schluss-mit-zwangsabgaben-auch-afd-brandenburg-will-rundfunkstaatsvertraege-kuendigen-mit-dem-bsw.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-16T18:06:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "da769e0af99db032",
+   "k": "finanzen",
+   "titel": "Staatsfonds-Managerin: Wann platzt die KI-Blase, Frau Mikus?",
+   "t": "Anja Mikus, Chefin des deutschen Staatsfonds Kenfo, erklärt im Interview, wie sie mit Blick auf eine mögliche KI-Blase und Krisen anlegt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-wann-platzt-die-ki-blase-frau-mikus/100274515.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T18:06:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "0d2b8b3e7d3c0f7d",
+   "k": "deutschland",
+   "titel": "„Rote Linie überschritten“ – Auffälliger Wolf soll erschossen werden",
+   "t": "Ein auffälliger Wolf auf der Hornisgrinde im Schwarzwald soll nach einer Debatte erschossen werden. Er zeigt ein Verhalten, das europaweit bisher nicht bekannt war.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wissenschaft/article6b22b96813d9c2a4b2c3e4d8/schwarzwald-rote-linie-ueberschritten-auffaelliger-wolf-soll-erschossen-werden.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-16T18:04:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "23d7288afac0f01e",
+   "k": "trading",
+   "titel": "Solana-Kursanalyse: Darum müssen Investoren auf den US-Dollarindex schauen - BTC-ECHO",
+   "t": "Eine Analyse erklärt, warum Anleger beim Solana-Kurs auf den US-Dollarindex achten sollten.",
+   "e": "",
+   "tk": "SOL",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMVdpVUJfZW05Nlc2OWZlR0FicDB1RmpFX3NsNVhYR3RDVVh3dU5hWGFwZzNiMW1YVGVTN3REYnlPaS13ak1WUlY5cE5qSjB1VTNmTnZZVjhTY3pYYTlsZ05TdnBSZW9yalFuV3pXSVExLXItVkJkNEwwZ1ljZUJWSjl6MG5PbGM?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-16T18:00:00+00:00",
+   "tag": null
+  },
   {
    "id": "1ba06d655a074847",
    "k": "welt",
@@ -1481,6 +1593,22 @@
    "tag": null
   },
   {
+   "id": "e31e68eb27b7540e",
+   "k": "trading",
+   "titel": "Organigram Global Inc. and Aurora Shareholders are Reminded to Vote FOR the Arrangement by December 21; Egan-Jones is Third Proxy Advisory Firm to Recommend in Favour of Organigram and Aurora Transaction - Nasdaq",
+   "t": "Die Aktionäre von Organigram und Aurora werden an die Abstimmung über die Fusionsvereinbarung bis zum 21. Dezember erinnert. Ein dritter Proxy-Berater empfiehlt Zustimmung.",
+   "e": "",
+   "tk": "OGI, ACB",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNajh2TnJhZFVMUlZTVHVaa3A0U09NSXBvUlhoOTF0cUphaTM4eXNPejJqTkdiMExSekZBbHhQYm10OXk3YThORldBNDNIb0w5WXY0a0dFckM4bnI2SnljNXJzelNrN2lnYWJvaDNoSVAwWWlGbXd2cXZ0dm5udkduU09pd3otY2hIOVFJWjFRVURleEIwWVpfZklhQXJ2MnBvOEhaYlVRMXBZeUpISDA5SVQyNUJQNjNGX1ZZ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T15:48:00+00:00",
+   "tag": null
+  },
+  {
    "id": "a440890f5dd0ea0f",
    "k": "deutschland",
    "titel": "Untersuchungsausschuss zu Kostenexplosion ist startklar",
@@ -1561,6 +1689,22 @@
    "tag": null
   },
   {
+   "id": "1eec7a497dd528c7",
+   "k": "trading",
+   "titel": "Mehr als dreimal der Quartalsumsatz: Was der Auftrag aus Connecticut für die D-Wave Quantum-Aktie bedeutet - Finanzen.net",
+   "t": "D-Wave Quantum erhält einen Auftrag aus Connecticut, dessen Volumen laut Bericht mehr als das Dreifache des letzten Quartalsumsatzes entspricht.",
+   "e": "Ein Auftrag in dieser Größenordnung ist für ein kleines Unternehmen mit geringem Umsatz ein deutlicher Posten, sein Einfluss auf die Profitabilität ist aber noch offen.",
+   "tk": "QBTS",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNTU1DQmdYY1l2V3VoSzhReTdHZWh0Rk03WTZHS3NTRnRtUkNSVkZveWhGdEx2d2RlVWxZZnEyS0FXUVBpaUM3UUtyZlFkSktrbkRLSVpQT3JPX2ZwdDhib09MaGJ1Q0VJQlUwZFg3eGJ3T1piT1p3STZGTzhDMmVqeE5xaGdlM29yckp2eTl2dEFxTkZJMFMwVE5keTdfVDdIWUh5X05yUkRqN29KRHJ3R0FiMGFDMjRFbjFud0JGU1M2UGp2WEhadlEzWTdWQ05fN0xPWVY2RDhZdkFSYkFTM0pGWkdRUDRWU0RKRzlHTTZjUEhlWXFtU3R0X1hYejZzUWc2eWFBNW94d1p3?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-16T15:31:00+00:00",
+   "tag": null
+  },
+  {
    "id": "efb0f797196cff5b",
    "k": "finanzen",
    "titel": "Fed-Kehrtwende - Zinssenkungen 2027? - AktienCheck.de",
@@ -1590,6 +1734,22 @@
    "link": "https://www.nzz.ch/shorts/thailand-nimmt-abschied-von-seiner-ehemaligen-koenigin-sirikit-ld.10094518",
    "quelle": "NZZ",
    "zeit": "2026-12-16T15:28:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "5f5a0e0d3f7a826c",
+   "k": "trading",
+   "titel": "SciSparc Strengthens Its Intellectual Property Portfolio with Grant of Patent in Japan - Nasdaq",
+   "t": "SciSparc erhält ein Patent in Japan und stärkt damit sein geistiges Eigentum.",
+   "e": "",
+   "tk": "SPCB",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSDJiaFJWc213bzdZRlQ1MW01WS00Zm5uS1NraW9GSW5FVU9tY3IwM1BYcnR4d2ptWlVMUUNkVjNnRWx6NkVhaXhVT1pYRTZxSjdnWjBJdWZ4dlM3NDRuRzdhdzBoMDYwdmtVZnBOaWVBTHZhbWhLMDloWlJ2TVgyTl9oMXJOdVp4R1VVdzZ3S1hqSUxvbjU4d2tGcHdqMjdmNFFTWjlNbHVydUk?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T15:28:00+00:00",
    "tag": null
   },
   {
@@ -3235,6 +3395,22 @@
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcnExR0hueHl4bGhLZi02WDBXYllQUDNLa3J4RnhXQkhpNlRBTEFNS0NlQ3NETGRzc1AtSmVnSkU4WFdGY1NuRDJZcGZ2eFFRSFM2anBpalprZms5TXdBQVlqNFNVS1FibXdtUFBHQ2dLdzlFa0dqN1FhM2FFX1hHU3lyT09kY1lQbWR5RVQzR1d1NENLUUlPTHFpeXI5V2xhN1hURmlRU1dKN1JnRTEtS19jSFpxOW1Ic09xcjVnSUNIY0Rpb1hUdjBySUJIS2lIdWNEU0dGa2U?oc=5",
    "quelle": "tagesschau.de",
    "zeit": "2026-12-16T13:18:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6b89b7274762fdbd",
+   "k": "finanzen",
+   "titel": "Stock futures rise as the S&P 500 tries to hold on to its 2026 gain - Quartz",
+   "t": "Die Futures auf US-Aktien steigen, während der S&P 500 versucht, seinen Jahresgewinn 2026 zu halten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLTGpiZ2lBYnFQVXRiSDNOTTllUG81aUpjNm9hY05DZndhNDEwT0s5RHpWRGFIY1BMU0Q1eXhVLWRaZ1VYWWRjc2htLTFwamE5UjFqVUZKNXdBUVlBcEFPcnd2U2MxY0Nm?oc=5",
+   "quelle": "Quartz",
+   "zeit": "2026-12-16T13:17:48+00:00",
    "tag": null
   },
   {
@@ -6384,182 +6560,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-16T08:46:07+00:00",
    "tag": null
-  },
-  {
-   "id": "3c4aa1272fec4fbc",
-   "k": "finanzen",
-   "titel": "Georgiens Zentralbank hebt Leitzins auf 8,5 % an - Investing.com",
-   "t": "Die Zentralbank Georgiens hat den Leitzins auf 8,5 Prozent angehoben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVjhWQzRKblFJRWZ2OWpHcEZWeDZxeEdxbUdwNDdRbERvSWNfLXlVQndCUnBHTlVxWVVvUG5femJSZjllNDYtOUdXZ0hFcHNjS2daXzd3RkRLVmxtX1hzRndrUTZ0c1FKSGVaaXFIYlY2SzE2dWJRZHJCTnotN1N6LUpUZ2lfUm5NYkYycFhSazR6SnFLU3FpR3IyemJoQko4bUNnUHhCX2Nac2M2SHc?oc=5",
-   "quelle": "Investing.com",
-   "zeit": "2026-12-16T08:44:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ffaf7e2b7032d2a6",
-   "k": "deutschland",
-   "titel": "Vier Schülerinnen mutmaßlich sexuell missbraucht – fünf Jugendliche in Untersuchungshaft",
-   "t": "In Schweinfurt sitzen nach Razzien fünf junge Männer in Untersuchungshaft, denen schwere Sexualdelikte an vier Schülerinnen im Alter von 13 bis 16 Jahren vorgeworfen werden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/video6b2248f42390cebdff15f761/schweinfurt-vier-schuelerinnen-mutmasslich-sexuell-missbraucht-fuenf-jugendliche-in-untersuchungshaft.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-16T08:43:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "98f63db51beba924",
-   "k": "trading",
-   "titel": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "t": "Bitcoin notiert nahe 44.000 US-Dollar, nachdem der Crypto Fear & Greed Index seinen Rekordtiefstand erreicht hat. Analysten diskutieren einen möglichen Kursboden.",
-   "e": "Ein Rekordtief des Stimmungsindex zeigt extreme Angst am Markt, ist für sich allein aber kein belegtes Zeichen für einen Boden.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-16T08:43:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "a57a3b8371435d98",
-   "k": "usa",
-   "titel": "Donald Trump: Trump als \"Zombie\" verspottet – jetzt soll JD Vance übernehmen - News.de",
-   "t": "Trump wird als Zombie verspottet, JD Vance soll laut Berichten übernehmen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOalpKR1d0aDlXTVdiOG5SRVZhNWZSUWdnUll5eVRNS1hVR0w0U3pTVkdjU2Uya1A1dC1PdE1LQmVBeldNWVBrRi1XTmVSVXhTT2h5MDRiU2hOenNnQmF6aU9TYkZaUG5ac2MzcHFrZXR4VzhwRzk0WGpQVHljZEYzeHp6QmlMVkFJRXFOMkY0LXVrdFZFSkg0eTNFMHl3OVQ0aHNKUi1KMGxyMHF3SVpycEJ5bXlzeFRFajJZZnZvT3ptaWstUmtpNVlmODFJUWs3SVVaZkQ5a0FuangtX1Nmbk9VWnJZaFFRcS1sUEo4bVV0OV9JVW1IRQ?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-16T08:42:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "a72c5b91fb027110",
-   "k": "nrw",
-   "titel": "Ministerin Ina Scharrenbach: eREGIONALE 2033 – Emscher-Lippe-Region wird Experimentierraum für regionale Zukunftspolitik - Land.NRW",
-   "t": "Die Emscher-Lippe-Region wird im Rahmen der eREGIONALE 2033 Experimentierraum für regionale Zukunftspolitik.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONi1DVWxsbWZYTklXT0dfbXl4N1RVNmFYOUR2eVdMdVZ0YTVLLTNnd3hGMC1BdDE0LU5GcnBlaXE5ZlNYdzh5QnBCcXp4T2ZIY3p4ZkFRa1FwclBnbWNIbzZKeDFNQVZ3S2wxU0kwMENQMnVPVWpZcng1WnE1QTNURnU1N2VRMmhxWDQ5UmZDLWtyYzc4NFZvTjN6bzdlZUZfaEM5NVV2Z2tBSVU?oc=5",
-   "quelle": "Land.NRW",
-   "zeit": "2026-12-16T08:39:54+00:00",
-   "tag": null
-  },
-  {
-   "id": "f6145b5c34830a2a",
-   "k": "finanzen",
-   "titel": "AKTIEN IM NAHEN OSTEN - Golfbörsen fallen wegen falkenhafter Fed-Signale und Huthi-Kämpfen - MarketScreener Deutschland",
-   "t": "Golfbörsen fallen wegen falkenhafter Fed-Signale und Kämpfen der Huthi.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMUU1RG4tWnBvU3JKcE9rSmxOM0ROeTR3TVQyaW1Jd1E0MDktREplek50VEZVNHhjWmh1X3JhSlhWcFczbW8zTmNyR25TUVFuT21TMTJxdGxTZ2VUamJXWTg4QXl6aGltVGduX2ZPTlV2eVpQZ3VGaGRsX2hQTGZMM01meVVrUGNobEh1V0lSUy1VQThYYy1vV0pKcTM3ZzlDNEdhbTRKQjRycTJmZEt1VEtwX1NGa0U1bDMydmlENVBtSkpId0NralFEeTNaY1BlX3U2eDlQckFzZ3VwM1VKYmYzSWR4azZwRXZXOQ?oc=5",
-   "quelle": "MarketScreener Deutschland",
-   "zeit": "2026-12-16T08:38:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "50613ab0a936b0da",
-   "k": "finanzen",
-   "titel": "Fed erhöht, Märkte fallen: BNP Paribas AM sieht die Ursache nicht bei der Notenbank - e-fundresearch.com",
-   "t": "Nach einer Zinserhöhung der Fed sind die Märkte gefallen; BNP Paribas AM sieht die Ursache jedoch nicht bei der Notenbank.",
-   "e": "Die Einschätzung, dass nicht die Fed-Entscheidung selbst den Ausverkauf auslöste, ist für die Erwartung weiterer Zinsschritte relevant.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQmwtRnNIWnNZbktfcGxERTFnMGN1Z2tJQWpZclU1WDMwS09LdVNOZ2VnclFBYm9uRGFVYTFVTWl5UExBQkl0VnBFbWk0cXhuSWZpdlFuVVN4bXdLS0JMaTI3WFdaYUVWR2pkRUZrTjcxb2trc2p2R19IQWhQUi1nOV9lWVpjRFFqLVoxUWZUemQ1Y0ZQV0Z6SU9FSDVibDNSZTFjRzdURWVnSV9sNW1OSmhQc2o5akhqV1laN19UX2g5OC1obW93cGZIN0R3NW9ObmRRU2RPclFyLUIyWlRNZEhObmlpVHNPV0s3SU5NOG5VOVFmVGw0YWpyS2I?oc=5",
-   "quelle": "e-fundresearch.com",
-   "zeit": "2026-12-16T08:36:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a27aa25e0e2c35a0",
-   "k": "trading",
-   "titel": "Dax aktuell: Dax startet mit leichten Verlusten",
-   "t": "Der Dax startet mit leichten Verlusten, Zinssorgen belasten. Anleger warten auf die EZB und die Zinsentscheidungen in London und Tokio.",
-   "e": "",
-   "tk": "DAX",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T08:35:53+00:00",
-   "tag": null
-  },
-  {
-   "id": "14e5565760140bf1",
-   "k": "deutschland",
-   "titel": "Russen in 2,2 Sekunden entdeckt – Kiews Kriegssoftware, die jetzt auch die Bundeswehr haben will",
-   "t": "Die Bundeswehr soll Zugang zum ukrainischen Gefechtsführungssystem Delta erhalten, das Ziele in 2,2 Sekunden erkennt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/plus6b16ab7985c5a949b450c036/ukraine-krieg-so-funktioniert-delta-kiews-kriegssoftware-die-jetzt-auch-die-bundeswehr-bekommen-soll.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-16T08:35:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "aaf964c0b617ced3",
-   "k": "nrw",
-   "titel": "POL-MK: Brand in Müllcontainer - Presseportal",
-   "t": "Die Polizei im Märkischen Kreis meldet einen Brand in einem Müllcontainer.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51cExIV2dxTzZ0dDgxLWVtemRsUURFNVh1RVJkVXJhQzNwUXhaRHF5aXV4X1Bza2YyNkVSWVRHY3lST3Z2T2ZjWEhMdTFTVk1qdEhDODlub3NCQUhLU3J2eXByTzk?oc=5",
-   "quelle": "Presseportal",
-   "zeit": "2026-12-16T08:35:03+00:00",
-   "tag": null
-  },
-  {
-   "id": "04296a100dea69d9",
-   "k": "trading",
-   "titel": "Jabil Aktie: Quartalszahlen für heute erwartet - Goldesel.de",
-   "t": "Für Jabil werden heute Quartalszahlen erwartet.",
-   "e": "",
-   "tk": "JBL",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzVKdk10N0lQREYxNVFwejZkM0JOcnNyMFlJSDI4V1FvSjlRdzEzVXR4ZGFSUXBCcURJbkJJWVJuWEVIZXBRaEoxSjFCZUdwQWcxYWRDNTBJMHBUQnNtUEFILVROMTFVU3NncWkwT25qMVh1cHdzV3gxOExleTRqTFhySQ?oc=5",
-   "quelle": "Goldesel.de",
-   "zeit": "2026-12-16T08:32:33+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6572,7 +6572,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "Tagesschau Ausland",
@@ -6592,7 +6592,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "FAZ",
@@ -6642,7 +6642,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 23
+    "n": 24
    },
    {
     "name": "Fox News Politik",
@@ -6715,7 +6715,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6745,7 +6745,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "Google News Fed",
