@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-16T15:31:55.616828+00:00",
+ "aktualisiert": "2026-12-16T15:46:35.649765+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "124,27 €",
-   "delta": -0.04826013847906152
+   "wert": "124,11 €",
+   "delta": -0.17694991378962577
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,29 €",
-   "delta": 0.9679087476287096
+   "wert": "43,28 €",
+   "delta": 0.9469179832959584
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,28 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "217,05 €",
-   "delta": -1.1386941548656826
+   "wert": "217,00 €",
+   "delta": -1.1614680101628916
   },
   {
    "name": "Bitcoin",
-   "wert": "43.057 $",
-   "delta": -3.9598955244356637
+   "wert": "42.798 $",
+   "delta": -4.8783981980902515
   },
   {
    "name": "Ethereum",
-   "wert": "1.321 $",
-   "delta": -4.257128508998069
+   "wert": "1.315 $",
+   "delta": -4.878300728682018
   },
   {
    "name": "Gold",
-   "wert": "3.650 $",
-   "delta": -2.346114212169892
+   "wert": "3.648 $",
+   "delta": -2.423693729150145
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "6.916",
-   "delta": 0.33074884298593954
+   "wert": "6.908",
+   "delta": 0.21179551553549558
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.008",
-   "delta": 1.0867082942950912
+   "wert": "25.955",
+   "delta": 0.880543767538744
   },
   {
    "name": "DAX",
-   "wert": "24.861",
-   "delta": -1.1171828255798766
+   "wert": "24.838",
+   "delta": -1.208186762162633
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "24,68",
-   "delta": -2.8346442100141034
+   "wert": "24,78",
+   "delta": -2.440943416699737
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "43.057 $",
-   "delta": -3.9598955244356637
+   "wert": "42.798 $",
+   "delta": -4.8783981980902515
   },
   {
    "name": "Ethereum",
-   "wert": "1.321 $",
-   "delta": -4.257128508998069
+   "wert": "1.315 $",
+   "delta": -4.878300728682018
   },
   {
    "name": "Solana",
    "wert": "54 $",
-   "delta": -1.947764953659468
+   "delta": -2.6252938050398824
   },
   {
    "name": "Rohöl WTI",
-   "wert": "77,92 $",
-   "delta": 2.418504369954233
+   "wert": "77,78 $",
+   "delta": 2.2344875499876737
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "a440890f5dd0ea0f",
+   "k": "deutschland",
+   "titel": "Untersuchungsausschuss zu Kostenexplosion ist startklar",
+   "t": "Die Hamburgische Bürgerschaft richtet einen Untersuchungsausschuss zu massiven Mehrkosten bei zwei Verbrennungsanlagen ein.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/regionales/hamburg/article6b22aec113d9c2a4b2c3e36c/teure-umweltprojekte-untersuchungsausschuss-zu-kostenexplosion-ist-startklar.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-16T15:44:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "d8816c87e4f73af7",
+   "k": "nrw",
+   "titel": "Forschungszentrum Jülich feiert 70-jähriges Jubiläum",
+   "t": "Das Forschungszentrum Jülich begeht sein 70-jähriges Jubiläum.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1702418.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-16T15:38:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "8247372780741c85",
+   "k": "welt",
+   "titel": "Die erheblichen Schwächen des neuen Standard-Bluttests auf Prostatakrebs",
+   "t": "Forscher zeigen Schwächen des neuen Standard-Bluttests auf Prostatakrebs: Männer mit ähnlichen Blutwerten können ein sehr unterschiedliches Krebsrisiko haben. Genetische Faktoren sollen die Einschätzung verbessern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wissenschaft/article6b2249ee2390cebdff15f780/krebs-der-gleiche-psa-blutwert-aber-das-risiko-fuer-prostatakrebs-ist-dreimal-so-hoch.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-16T15:33:09+00:00",
+   "tag": null
+  },
   {
    "id": "efb0f797196cff5b",
    "k": "finanzen",
@@ -421,6 +474,55 @@
    "zeit": "2026-12-16T15:09:15+00:00",
    "tag": null,
    "auch": []
+  },
+  {
+   "id": "e04526db64d7c9f8",
+   "k": "trading",
+   "titel": "Henkel vz Aktie News: Henkel vz tendiert am Nachmittag tiefer - Finanzen.net",
+   "t": "Die Henkel-Vorzugsaktie tendiert am Nachmittag schwächer. Konkrete Auslöser nennt die Meldung nicht.",
+   "e": "",
+   "tk": "HEN3",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUEtuVmNSc1ZVcFJQa2JWWnh6MnlHZERLQl9vS1J5VzNLQXd1NjE3SkJMQUphcXJoLXZXZVFPZFNWTTg5N2N6MHpKMkFZMWRnVUF5Q0o2NDFNWlZmTVZBN1pNQnlzeDZpVDN1RDlTRzZNNHU1T3M0MlpydWhvMDVKdHYwTFo4Y0d2RWFiWEtrdnZtZmRO?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-16T15:09:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "c3022c29d82a86a1",
+   "k": "trading",
+   "titel": "Münchener Rückversicherungs-Gesellschaft Aktie News: Münchener Rückversicherungs-Gesellschaft verbilligt sich am Nachmittag - Finanzen.net",
+   "t": "Die Aktie der Münchener Rück verbilligt sich am Nachmittag. Konkrete Auslöser nennt die Meldung nicht.",
+   "e": "",
+   "tk": "MUV2",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcDBtVFE1eXJoTC1YLWhxeG05QlhsZkgtREJoaXFicVFOVkpoSnM2bm5mLU5fcGRGSmZ5M25xXzhtY29WSDVjZmN6MTJ2aGxFOFlnWVNWTXVvRXhUQWJmeEtEaHJnb21GYmlEZUZaTjVmMDd6YlRnWnlmbUl6YTlhU3pvWkRwTlI2Ti1nbjZ3bDlWaDk4?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-16T15:09:15+00:00",
+   "tag": null,
+   "auch": []
+  },
+  {
+   "id": "8b890b545486ebf9",
+   "k": "trading",
+   "titel": "Alphabet A (ex Google) Aktie News: Alphabet A (ex Google) am Mittwochnachmittag schwächer - Finanzen.net",
+   "t": "Die Alphabet-A-Aktie (ex Google) notiert am Mittwochnachmittag schwächer. Konkrete Auslöser nennt die Meldung nicht.",
+   "e": "",
+   "tk": "GOOGL",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQnRkRm1rNG8yTjNJR2pzcTIyTVhHbW5Ga3c3LVgtYjZoNVRpa2VOdEQwVkxmdnA3OHRvZEU4WUIxWllrbGhvUXNBVkRXSFpud2JET09DdTJsUVpwVTY5VUZfd0JJZGpJNlFJOFQyQld6bXVIN19RSm9XdDJjNXF0LURIS0F4UVNoeHNzMDhzVG1IRE9LQkE?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-16T15:09:15+00:00",
+   "tag": null
   },
   {
    "id": "fab4f5858f0d696a",
@@ -4048,6 +4150,22 @@
    "tag": null
   },
   {
+   "id": "7ca37ff58191d190",
+   "k": "trading",
+   "titel": "37 Milliarden in DeFi-Krediten: Parallelen zur Finanzkrise von 2008? - BTC-ECHO",
+   "t": "Im DeFi-Bereich sind Kredite im Umfang von rund 37 Milliarden Dollar ausstehend. Der Beitrag zieht Parallelen zur Finanzkrise von 2008.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdlozdDBRY19HV0YwR3NHUzcxM2ttOXpDWm54aDQySVBKZmFNNURsRWZzUjMxSnNqYmwxZTUyRDVvek9WUXVuR0RjOC1LZGM2cjV3Q2ZSb1RnUDVWUUZuVTJRTUN6U0JlbDFCNDZLNkM5OGx0M2ZyZEZNR1lYUVZERTJpeWUzVHdpMFB4Q2ZDa1VBVzN4WkNyVm9fdXhDLWx1RzFWaE5n?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-16T10:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "372e7dc98f48db34",
    "k": "finanzen",
    "titel": "Ukraine-Krieg: Rücktritt für Kriegsende? Selenskyj „schon seit gestern dazu bereit“",
@@ -6434,118 +6552,6 @@
    "quelle": "Informat.ro",
    "zeit": "2026-12-16T06:08:51+00:00",
    "tag": null
-  },
-  {
-   "id": "40b734ae4b85bb5e",
-   "k": "trading",
-   "titel": "Trinity Biotech plc Announces Transition from Nasdaq to OTC Market - Nasdaq",
-   "t": "Trinity Biotech wechselt von der Nasdaq an den OTC-Markt.",
-   "e": "",
-   "tk": "TRIB",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeTZ4dDdGMWttcW5FeW5rWGpqNFNkQk5CS3NVWHJSSXgwTGZmbi1fSWUwWDV0ZDJwT3lnOVpxOVBBMlhHRS1rZWVQR2JockF3OXpQaDR1ZGZhR2ZmT1BoSG00Xy0tOWljUW9mZjZmX1pTTjY5VDM4R0lKYXF6V29NLTZwQndjU183ZDZnNzZmT2o5ZjVf?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T06:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "da1d904b8760b1cc",
-   "k": "trading",
-   "titel": "NYSE-Aktie Carpenter Technology: TD Cowen nennt Spezialmetallwert „Best Idea“ 2027 - Finanzen.net",
-   "t": "TD Cowen nennt den Spezialmetallwerte-Titel Carpenter Technology als \"Best Idea\" für 2027.",
-   "e": "",
-   "tk": "CRS",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTjFnYkh0cU54Znh4Ylgzb2dQRTc2WDgwX2pST1NTTVZheE9aMUdRVENqMlJwUm5YeWlqVWxZd2p6RFZvb2ZyLTFGQkZHZDd1UFNFaU9faV9iTkxaSUVEbnpDazlVWDdUQmw5RTJLQjJkSlFoa3Q0QkpvVmtTbmtOSHhJdzFBb3BueVcxX0JKaVFKRVhCNW9yY3RlWFcyNWpjeUM0ZzFPcUVVWDR6NTZIVzN6Z1VqZjF2Q0xPbUtJU3lJUnVyMlNiMjAyU3JlY0lKSGFXZ1JCcmgzSjlJOFF0QQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-16T06:05:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "0e1ec62f61d4c702",
-   "k": "welt",
-   "titel": "Kommentar zum G20-Gipfel: Wenig Substanz, aber trotzdem nützlich",
-   "t": "Der Kommentar bewertet den G20-Gipfel in Miami als inhaltlich wenig substanziell, sieht die deutsche Delegation aber mit dem Ergebnis zufrieden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/kommentar/g-20-miami-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-16T06:01:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "23070f9064dd213d",
-   "k": "welt",
-   "titel": "G20-Gipfel in den USA: Xi nutzt Trumps G20-Bühne für seine KI-Agenda",
-   "t": "Beim gemeinsamen Abendessen am Rande des G20-Gipfels treten Xi und Trump öffentlich freundlich auf, Xi nutzt die Bühne laut Bericht aber für seine KI-Agenda; die Differenzen bleiben bestehen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/g20-gipfel-in-den-usa-xi-nutzt-trumps-buehne-fuer-seine-ki-agenda/100277449.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T06:00:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "01da293a7647b03d",
-   "k": "finanzen",
-   "titel": "E-mini S&P 500 futures volume climbed as core PPI rose 0.4%. - CME Group",
-   "t": "Das Handelsvolumen bei E-mini-S&P-500-Futures ist gestiegen, nachdem der Core PPI um 0,4 Prozent zugelegt hat.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXNOUjJwTVhFUmZZZ1NtMlFvZzBna2puUG5KY2I5ZHl5UVp1N2IxVmFCTFR2bHNCNEpDNTR0dHM4SktvZ215SFVSS013RFAwelZRQ3dSTVZsZ0d2S2wxaWVGQV8yeUk3Q1I3VVZZd0h3QnMzcjRQNl9rYnJzSTRfWTZWcU1TSEM4NDdjblI1Zmh2Y0dDalFTN3dxLXpCLVpDTTl0eUxuMHhGTzhpRmlV?oc=5",
-   "quelle": "CME Group",
-   "zeit": "2026-12-16T06:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3f41056fc6b30473",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Gärtnerei in Waltrop brennt - tagesschau.de",
-   "t": "In Waltrop brennt eine Gärtnerei. Angaben zur Ursache und zum Schaden liegen in der Meldung nicht vor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU3Y0c2NQc3ZKT1U3MnhpZVlNMEhYV1ZkVEhtLW9EVWoxUFNVSTgwc1E0ZFhBNlZrdFRuNnFLX1ZONGFfaUFWRU41MVVQUGNiVjN2cWVXQ0RTZGlmVVBwMElNNWpBeGtYU0tndUdweU5TeEFKWGNZU2VsNzlveE56VndnM29TYVF5TjA4Zm5yQ09NMmtlTzMwcUFWQmt6YlR0NURuZFNEcUJnMUhBYXFla3hrampTcy00UWlUZHBrVXppSkl5?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-16T05:59:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "2efbdd5f55669660",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Lagerhalle in Stukenbrock abgebrannt: Feuer im Gewerbepark Senne - tagesschau.de",
-   "t": "Im Gewerbepark Senne in Stukenbrock ist eine Lagerhalle abgebrannt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSEF0eElMNngyMlRPTXA0ZzhsYVl4a08wZW5qOWZ0b2N0dy1BLWx6ajJHQzBwbldYdFJNaEdReEd1eFl2UXlSQWplYzVKdDlMR05FbzFHRi1XUHhNUk9XRmo3dXU5X0dPbGh6ajlvUXozVVhySzZCWXR0NTVXR1RMMEpMaGRGT1I5VGNUZmhGbHJ4dXcwTjZWY1F3ekZmd1NreERjbGVBUEZ5TC1UMW1qZW5CZ01oSUMwZjRZMlZ1aEd3d2Z2V1djRGlrNmk5Zldmbl9r?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-16T05:58:31+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6716,7 +6722,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 33
+    "n": 34
    },
    {
     "name": "Google News NRW",
@@ -6739,9 +6745,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
