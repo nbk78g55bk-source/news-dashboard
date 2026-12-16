@@ -1,40 +1,40 @@
 {
- "aktualisiert": "2026-12-16T22:46:00.662307+00:00",
+ "aktualisiert": "2026-12-16T23:01:19.529926+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
    "wert": "124,05 €",
-   "delta": -0.22923013500953937
+   "delta": -1.765988120318407
   },
   {
    "name": "iShares MSCI EM",
    "wert": "43,13 €",
-   "delta": 0.5877426824913101
+   "delta": -1.4149578819837472
   },
   {
    "name": "Deka S&P 500",
    "wert": "134,38 €",
-   "delta": -0.0706392999383576
+   "delta": -1.686299217380094
   },
   {
    "name": "Deka Nasdaq-100",
    "wert": "171,70 €",
-   "delta": 0.023299741953475284
+   "delta": -1.4351303054184306
   },
   {
    "name": "Deka DAX",
    "wert": "216,85 €",
-   "delta": -1.2297895760544852
+   "delta": -2.0993227990970698
   },
   {
    "name": "Bitcoin",
-   "wert": "44.049 $",
-   "delta": -1.9008883496789728
+   "wert": "43.936 $",
+   "delta": -2.430097176898041
   },
   {
    "name": "Ethereum",
-   "wert": "1.357 $",
-   "delta": -2.975526583108104
+   "wert": "1.355 $",
+   "delta": -3.2618826408477055
   },
   {
    "name": "Gold",
@@ -66,7 +66,7 @@
   {
    "name": "DAX",
    "wert": "24.823",
-   "delta": -1.266416553752292
+   "delta": -2.1095652468602455
   },
   {
    "name": "VIX (Angstbarometer)",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.049 $",
-   "delta": -1.9008883496789728
+   "wert": "43.936 $",
+   "delta": -2.430097176898041
   },
   {
    "name": "Ethereum",
-   "wert": "1.357 $",
-   "delta": -2.975526583108104
+   "wert": "1.355 $",
+   "delta": -3.2618826408477055
   },
   {
    "name": "Solana",
    "wert": "54 $",
-   "delta": -2.116377928024569
+   "delta": -2.2492300744518423
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "2f9554d45c8f8844",
+   "k": "usa",
+   "titel": "Wall Street is scrambling to influence lawmakers as Nvidia saga unwinds on Capitol Hill: sources",
+   "t": "Laut Berichten versuchen Wall-Street-Akteure, Gesetzgeber zu beeinflussen, während die Nvidia-Affäre im Kongress aufgearbeitet wird. Die Anhörungen mit Handelsminister Lutnick gelten als Anlass dafür.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/16/business/wall-street-is-scrambling-to-influence-lawmakers-as-nvidia-saga-unwinds-on-capitol-hill-sources/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-16T22:57:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "d3f5264716be1484",
+   "k": "usa",
+   "titel": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
+   "t": "US-Regierungsvertreter signalisieren das Ende der Debanking-Ermittlungen gegen JPMorgan und weitere große Banken. Ein Bericht von US-Staatsanwältin Jeanine Pirro nennt Fälle, in denen Banken Kunden aus politischen oder religiösen Gründen gekündigt haben sollen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_usnews",
+   "quelle": "WSJ USA",
+   "zeit": "2026-12-16T22:49:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "61451c4259f04c96",
+   "k": "welt",
+   "titel": "LIVE-TICKER - Krieg in der Ukraine: Selenski bezichtigt Trump der Parteinahme für Russland +++ Mehrere Tote nach russischem Angriff in Charkiw",
+   "t": "Im Live-Ticker zum Krieg in der Ukraine wirft Selenski Trump Parteinahme für Russland vor. Bei einem russischen Angriff auf Charkiw gibt es mehrere Tote.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/international/krieg-in-der-ukraine-selenski-bezichtigt-trump-der-parteinahme-fuer-russland-mehrere-tote-nach-russischem-angriff-in-charkiw-ld.10021245",
+   "quelle": "NZZ",
+   "zeit": "2026-12-16T22:46:43+00:00",
+   "tag": null
+  },
   {
    "id": "67b3a56f04081fc9",
    "k": "finanzen",
@@ -503,7 +551,9 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-16T21:50:24+00:00",
    "tag": null,
-   "auch": []
+   "auch": [
+    "FAZ"
+   ]
   },
   {
    "id": "e939dcfd8307bd49",
@@ -1209,6 +1259,22 @@
    "link": "https://www.welt.de/politik/deutschland/article6b22e60a03a87499c1e44230/sachsen-anhalt-habeck-kritisiert-reaktion-von-bundeskanzler-merz-nach-wahl-von-siegmund.html",
    "quelle": "Welt",
    "zeit": "2026-12-16T20:08:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "775024b06f6e873d",
+   "k": "trading",
+   "titel": "Peloton Interactive Aktie News: Peloton Interactive am Mittwochabend im Aufwind - Finanzen.net",
+   "t": "Die Peloton-Aktie zeigte am Mittwochabend laut Finanzen.net eine Aufwärtsbewegung. Ein konkreter Auslöser wird in der Meldung nicht genannt.",
+   "e": "",
+   "tk": "PTON",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcjRCeV91eFptdlk2ZHdUR3AzaXZtbjRhbXJjcXczZTJ5eTBxa2VMSl9TMXB4WVhtRVpET3M1bmhxX21lYnRTYlFzelVxZElweFZhZ3dZQWNQYVB4VjZDbTFZNWk5U1IyMXo1OWlLZHNMYTdGV3duaGNDWFg0UFNMSzJIRVZ3M0stb2pXNnIzLUNhQQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-16T20:03:21+00:00",
    "tag": null
   },
   {
@@ -6497,70 +6563,6 @@
    "quelle": "CNBC",
    "zeit": "2026-12-16T12:35:53+00:00",
    "tag": null
-  },
-  {
-   "id": "3f34f5718a293b09",
-   "k": "finanzen",
-   "titel": "US Board Of Governors Of The Federal Reserve System Acts On Numerous Requests For Relief Under The Enhanced Prudential Standards Applicable To Foreign Banking Organizations - Legal 500",
-   "t": "Der US-Gouverneursrat der Federal Reserve hat zahlreichen Anträgen auf Erleichterungen bei den erhöhten Aufsichtsstandards für ausländische Bankorganisationen stattgegeben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQUnBvLVZORndSRjJDc2RrQ1FrT0c5bndOcUJwNFQ2bXZJT29jMGpWdS1TX2tWUFZKS0dUN3Z5NXVORnpPekhwRXVDaklLRERIbi0wMWZ3aDl4bzYzQkVYbUJpMDVWNUNoUXRvY0lqREpRMjZiNnpFMXF1bFdjbmJDMzh6Z0ZPUTdwRFpIZ1lLWHVVY19oSkhaYUV0dVNIQXAxT05jNHFXZDRMSWNCZk9ZRG9hM1BoWlBlb09FOExFZndBd05abkotaGk1NzBkUS1YN1p5ZEZyMVdHTzJfQkJ0NkhtTEhQMFE4T0Z3dm5xR2FOdWNFMHBOVDFoTThzRUJNVUVyRnNNby1LYVZuQnB4TkdTYVotUUp4QWdnQXJXeFM0N29aSkpFbkJDV3k0ZHo0UnMyOVhzMXdsbnQwRkUzOTh2ZG9jRHhSVVZIUVVLLUc2REFGbm11N2k0U044WkI4Q3c?oc=5",
-   "quelle": "Legal 500",
-   "zeit": "2026-12-16T12:34:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "437c2c3e51f90429",
-   "k": "finanzen",
-   "titel": "S&P 500, Nasdaq futures gain as AI trade picks up ahead of economic data - Reuters",
-   "t": "Die Futures auf S&P 500 und Nasdaq legen zu, da der KI-Handel vor wichtigen Konjunkturdaten Auftrieb erhält.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
-   "quelle": "Reuters",
-   "zeit": "2026-12-16T12:32:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "0b869bb7dff29de4",
-   "k": "welt",
-   "titel": "Ein ahnungsloser Bundesrat, eine vorpreschende Staatssekretärin und bestens vernetzte Unternehmer: Was im Schweizer Zollstreit wirklich geschah",
-   "t": "Die Geschäftsprüfungskommission des Schweizer Ständerats bewertet das Vorgehen im Schweizer Zollstreit als durchwachsen. Die Einbindung von Privatunternehmern sei erst nachträglich erfolgt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/ein-ahnungsloser-bundesrat-eine-vorpreschende-staatssekretaerin-und-bestens-vernetzte-unternehmer-was-im-schweizer-zollstreit-wirklich-geschah-ld.10093319",
-   "quelle": "NZZ",
-   "zeit": "2026-12-16T12:30:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "3530e5c94459b6af",
-   "k": "finanzen",
-   "titel": "S&P 500 Futures Rise in Premarket Trading; Stantec, Mettler-Toledo Lag - Barron's",
-   "t": "S&P-500-Futures legen im vorbörslichen Handel zu, während Stantec und Mettler-Toledo nachgeben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUQ1TkMyYlB1cjJYMHdnRGdsVEJEeFRfUEVJYXl2bS1pbk10MnVyTVVNSjU2Q1BmVnNrMTBPWE5SemlsdTRRNzgybm9oRnJYMEdTRFV3Q09YM2pwRlJacXJyc1VaS0o3NTlVekxKaEVvU25yUXdzbVg5REZFT2MwYnM0NjZJMFpscllfbmtFTDI5aXR3V2RTbG8ydkFWU0hPTHZJOFRYOEJhcHdpSUhr?oc=5",
-   "quelle": "Barron's",
-   "zeit": "2026-12-16T12:30:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6593,7 +6595,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "FAZ",
@@ -6643,7 +6645,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 23
+    "n": 24
    },
    {
     "name": "Fox News Politik",
@@ -6716,7 +6718,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6731,7 +6733,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 33
+    "n": 32
    },
    {
     "name": "Google News NRW",
@@ -6746,7 +6748,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 28
+    "n": 27
    },
    {
     "name": "Google News Fed",
