@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-17T14:31:18.278333+00:00",
+ "aktualisiert": "2026-12-17T14:46:21.654074+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "126,25 €",
-   "delta": 1.781613014371386
+   "wert": "126,41 €",
+   "delta": 1.9065676697690215
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,18 €",
-   "delta": 2.4438918758656003
+   "wert": "44,22 €",
+   "delta": 2.5320016918830346
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.211 $",
-   "delta": 4.074227782982855
+   "wert": "45.268 $",
+   "delta": 4.119275427327106
   },
   {
    "name": "Ethereum",
-   "wert": "1.439 $",
-   "delta": 7.2904020758380845
+   "wert": "1.442 $",
+   "delta": 7.446353682798189
   },
   {
    "name": "Gold",
-   "wert": "3.692 $",
-   "delta": 1.4510264500210424
+   "wert": "3.688 $",
+   "delta": 1.343848260846947
   },
   {
    "name": "EZB Zins",
@@ -55,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.068",
-   "delta": 1.341967984688841
+   "wert": "7.096",
+   "delta": 1.7477562704982796
   },
   {
    "name": "Nasdaq-100",
-   "wert": "26.771",
-   "delta": 1.9756776019590916
+   "wert": "26.931",
+   "delta": 2.583097499273146
   },
   {
    "name": "DAX",
-   "wert": "25.048",
-   "delta": 0.9058031490456253
+   "wert": "25.026",
+   "delta": 0.8169352766990823
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,03",
-   "delta": -7.320153236241767
+   "wert": "21,80",
+   "delta": -8.287759443943287
   },
   {
    "name": "US 10J Rendite",
-   "wert": "4,95 %",
+   "wert": "4,96 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "45.211 $",
-   "delta": 4.074227782982855
+   "wert": "45.268 $",
+   "delta": 4.119275427327106
   },
   {
    "name": "Ethereum",
-   "wert": "1.439 $",
-   "delta": 7.2904020758380845
+   "wert": "1.442 $",
+   "delta": 7.446353682798189
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": 3.9618554581878995
+   "delta": 4.166209660785686
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,49 $",
-   "delta": 2.7444520840109954
+   "wert": "80,48 $",
+   "delta": 2.7316872123394953
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "df7a4325143b705b",
+   "k": "welt",
+   "titel": "Premier Burnham will britisches Parlament reformieren",
+   "t": "Der britische Premier Andy Burnham will das Oberhaus, das überwiegend aus ernannten Lebenszeit-Mitgliedern besteht, durch einen gewählten Senat ersetzen. Das ist Teil seines Zehnjahresplans.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-17T14:42:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "635ca0e13d6fc257",
+   "k": "trading",
+   "titel": "US-Börsen: US-Börsen öffnen im Plus – Nvidia-Aktie legt deutlich zu",
+   "t": "Die wichtigsten US-Indizes legen zum Handelsstart am Freitag zu, die Nvidia-Aktie steigt deutlich. Parallel läuft die erste öffentliche Anhörung von Handelsminister Lutnick zum Nvidia-Fall.",
+   "e": "Der Nvidia-Fall betrifft Exportfragen bei Chips nach China und ist daher ein politisches Risiko für den Konzern.",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-oeffnen-im-plus-nvidia-aktie-legt-deutlich-zu/100278631.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T14:40:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "632090bd1b3f0bd0",
+   "k": "deutschland",
+   "titel": "„Unsere DNA ist es nicht, Bürgerinnen und Bürger zu belasten“",
+   "t": "SPD-Politiker Mahmut Özdemir fordert ein stärkeres Profil der SPD und eine klare Abgrenzung in der Koalition. Die designierte Parteispitze müsse besonders die Interessen von Beschäftigten vertreten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/videos/video6b23e9b6551c32674851f6ad/personal-debatte-in-der-spd-unsere-dna-ist-es-nicht-buergerinnen-und-buerger-zu-belasten.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-17T14:33:25+00:00",
+   "tag": null
+  },
   {
    "id": "3377a7ea1bc65d7b",
    "k": "finanzen",
@@ -5540,6 +5588,22 @@
    "tag": null
   },
   {
+   "id": "5374f0baa7301aad",
+   "k": "finanzen",
+   "titel": "Stoxx Europe 600: Investoren haben zu früh den Glauben an Europa verloren",
+   "t": "Wegen der Energiekrise haben Investoren laut Bericht mindestens 20 Milliarden Dollar aus europaeischen Aktienfonds abgezogen. Die Unternehmensgewinne liegen jedoch ueber den Erwartungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/premium/weltwirtschaft/finanzwelt/europaeische-aktien-warum-investoren-zu-frueh-aufgaben-accg-201752881.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-17T05:50:00+00:00",
+   "tag": null
+  },
+  {
    "id": "16bd94b2ddaed71e",
    "k": "welt",
    "titel": "Rüstung: Inder fahren bald deutsche U-Boote",
@@ -5567,22 +5631,6 @@
    "x": "",
    "r": "",
    "link": "https://www.faz.net/premium/weltwirtschaft/weltwissen/nuetzt-oder-schadet-javier-milei-argentinien-accg-201780503.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-17T05:50:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5374f0baa7301aad",
-   "k": "finanzen",
-   "titel": "Stoxx Europe 600: Investoren haben zu früh den Glauben an Europa verloren",
-   "t": "Wegen der Energiekrise haben Investoren laut Bericht mindestens 20 Milliarden Dollar aus europaeischen Aktienfonds abgezogen. Die Unternehmensgewinne liegen jedoch ueber den Erwartungen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/premium/weltwirtschaft/finanzwelt/europaeische-aktien-warum-investoren-zu-frueh-aufgaben-accg-201752881.html",
    "quelle": "FAZ",
    "zeit": "2026-12-17T05:50:00+00:00",
    "tag": null
@@ -6499,54 +6547,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-17T03:00:00+00:00",
    "tag": null
-  },
-  {
-   "id": "443bb4e78b39db9a",
-   "k": "trading",
-   "titel": "CytoSorbents Corporation Confirms Regained Compliance with Nasdaq Continued Listing Requirement - Nasdaq",
-   "t": "CytoSorbents bestätigt, dass die Nasdaq-Mindestanforderungen für die Notierung wieder erfüllt werden.",
-   "e": "",
-   "tk": "CTSO",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTnBWY0t6VjV4Z2RJTHRIUnYtVFJONnhleU43azY5cmQyZkt2NkU5V3dIZXhybkFMNWVDTUtDZ2otN0c2ZHYyVFBpc1pJV3VDQWI2T2dOYjd4d0RfLTVFV01iYWZhejFyRW9haDNsZnI2UmZ3ck1GWEQ5eUEtV1ktU1A1OTBBMUpSbVZDenNUckYxbmtMWEFBZnJTN0dSYkZIY2JOeXZucWFPRld4N09aY3ZWR2pNOXU2cnI0V2x4bw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-17T02:59:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a682d79d56807e29",
-   "k": "trading",
-   "titel": "SLR Investment Corp. Issued $135 million of 2030 Series K Unsecured Notes - Nasdaq",
-   "t": "SLR Investment Corp. hat Unsecured Notes im Volumen von 135 Millionen US-Dollar mit Laufzeit 2030 (Series K) begeben.",
-   "e": "",
-   "tk": "SLRC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSjBUMUJOY2EtcDM5bkpZY3FlT2VMQnF3MEtLNWRjUE5XRTZGSlI2QzUycUdsXy1SSHJCWUlKUWhqT05xN1NVLUh4eElEb1Z4V1lUZjNVVHRCWWtLcHBlRURQTjcyZHFJQlZma05zaHN6V2FkdHhqQlE5LVBrbzF4TDdvWXlHSlUwSTJzN25hRk1YVUg2ZllIQjlLdFAxRVM4UWc?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-17T02:59:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "579b8cb180aed3f9",
-   "k": "finanzen",
-   "titel": "Federal Reserve Board Publishes Final Rule For Systematically Important Designated Financial Market Utilities And Policy On Payment System Risk - Legal 500",
-   "t": "Der Federal Reserve Board hat eine finale Regel für systemrelevante Finanzmarkt-Infrastrukturen und die Grundsätze zum Zahlungssystemrisiko veröffentlicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQQUVJX2tNemc2eWdYVGpfbDdMY1VxdFVrNzRIdW1vYVpWZnF4c051OTh5WlBnc2pPSDZ1V0ZZN1dTcUU4aDk5Sk42UkViRklvX2RiMFlzSXFpcmkxenJzZ2VjYVFZaVpmM1ZCVmdvR3d0VHB2MTRHdjdCOEJQdTdGRFY4ejZwLW5HdVNoS19aeW95dUlwenZpX2d4Ty01MUQtVmRhZ3pGR3RJU2twUktMbEw2bUpCTUV6M1h4U1RTV1lXZmhoVlZMQkcxLW1FVHhGSGkxcnpQYUx3OThlZTRvRXRoaXoyeUVYdlgxc0VaQ2xWaGNwRWEySVROT1laa1VNNkdMTE43cHlSVWtnaW1rOHZOYkdObmszVFVpRDhBTk9lYV9jckRrMEk3V2prbUUwektHc0UwcV9TUURtc2xkSGpB?oc=5",
-   "quelle": "Legal 500",
-   "zeit": "2026-12-17T02:56:53+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6564,7 +6564,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 23
+    "n": 24
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6589,7 +6589,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 8
+    "n": 7
    },
    {
     "name": "NZZ",
@@ -6702,7 +6702,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 28
+    "n": 27
    },
    {
     "name": "Google News Nasdaq Futures",
