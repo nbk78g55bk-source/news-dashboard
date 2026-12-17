@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T17:16:44.636336+00:00",
+ "aktualisiert": "2026-12-17T17:31:27.241552+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.082 $",
-   "delta": 7.337594000489343
+   "wert": "46.187 $",
+   "delta": 7.692947294760391
   },
   {
    "name": "Ethereum",
    "wert": "1.496 $",
-   "delta": 13.81071558120574
+   "delta": 13.832873903476031
   },
   {
    "name": "Gold",
-   "wert": "3.707 $",
-   "delta": 1.8742428893238738
+   "wert": "3.710 $",
+   "delta": 1.9484431741367159
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.160",
-   "delta": 2.6655834144792223
+   "wert": "7.167",
+   "delta": 2.7729810915362085
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.225",
-   "delta": 3.703581211798923
+   "wert": "27.256",
+   "delta": 3.820571173835541
   },
   {
    "name": "DAX",
@@ -65,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,81",
-   "delta": -12.452673120571555
+   "wert": "20,88",
+   "delta": -12.158184274749361
   },
   {
    "name": "US 10J Rendite",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.082 $",
-   "delta": 7.337594000489343
+   "wert": "46.187 $",
+   "delta": 7.692947294760391
   },
   {
    "name": "Ethereum",
    "wert": "1.496 $",
-   "delta": 13.81071558120574
+   "delta": 13.832873903476031
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": 8.556336462429417
+   "delta": 8.525418771231887
   },
   {
    "name": "Rohöl WTI",
@@ -132,6 +137,70 @@
  },
  "items": [
   {
+   "id": "ae3a858af7158eab",
+   "k": "welt",
+   "titel": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials",
+   "t": "Der Internationale Strafgerichtshof hat Haftbefehle gegen zwei venezolanische Militärgeheimdienstoffiziere veröffentlicht. Sie sollen geheime Gefängnisse unter Nicolás Maduro betrieben haben und halten laut Bericht weiter hohe Posten in der Regierung von Delcy Rodríguez.",
+   "e": "Die Veröffentlichung macht Vorwürfe gegen amtierende Regierungsfunktionäre in Venezuela öffentlich, was die internationale Druckkulisse erhöhen kann.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/world/americas/international-criminal-court-unseals-arrest-warrants-for-two-venezuelan-officials-23436d04?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-17T17:26:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "85bf1ee594fa3c5d",
+   "k": "deutschland",
+   "titel": "Wie an zentralen Schaltstellen ein AfD-Machtzuwachs verhindert wird",
+   "t": "Mehrere Ministerkonferenzen der Bundesländer ändern ihre Regeln, nachdem die AfD in Sachsen-Anhalt Einfluss gewonnen hat. Ziel ist laut Bericht, einen weiteren Machtzuwachs der Partei an zentralen Schaltstellen zu verhindern.",
+   "e": "Die Änderungen betreffen Gremien auf Länderebene und zeigen, wie der Umgang mit der AfD in der Politik organisiert wird.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/plus6b2154160a225cf940a82f20/siegmund-wahl-und-die-folgen-wie-an-zentralen-schaltstellen-ein-afd-machtzuwachs-verhindert-wird.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-17T17:24:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "a298e790fda79bf6",
+   "k": "trading",
+   "titel": "Hut 8 Aktie und Riot Aktie: KI-Rechenzentren treiben Bitcoin-Miner um 7 bis 9 Prozent nach oben – Wer trägt die Rally, wenn der Bitcoin Kurs wackelt? - AktienCheck.de",
+   "t": "Aktien von Bitcoin-Minern wie Hut 8 und Riot sind laut AktienCheck um 7 bis 9 Prozent gestiegen. Als Auslöser wird das Geschäft mit KI-Rechenzentren genannt, der Artikel fragt zugleich, ob die Rally bei schwankendem Bitcoin-Kurs Bestand hat.",
+   "e": "Miner mit Rechenzentrum-Geschäft koppeln ihren Kurs teils an KI-Themen statt nur an den Bitcoin-Preis.",
+   "tk": "HUT, RIOT",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTmYzWElmUmZIZkhDWlRrcDlpQmlrMFVZeTlMd2hucHhxRzBXTHcwZFZmTFlmZElNZXdGTUc3cVdyR2xUUmhmVWVublByTE90Sy0wU3QydVhWbzlROGY3Nlk2dEE5SlRvUlNDbWhEQUttTGg0SnFMN1BGYmlUaFRlRHBLbjRTRnV5NFBfWkZOMEMzV3Y3clVjQ2phMFVRb2ZUVU9J?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-17T17:19:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "9086e2e0e3d01c96",
+   "k": "trading",
+   "titel": "Bitcoin Kurs: 503 Millionen Dollar Liquidationen, drei Viertel davon Short-Wetten, Hoch bei 46.162 Dollar – Wer kauft, wenn die Fonds weiter verkaufen? - AktienCheck.de",
+   "t": "Laut AktienCheck wurden im Bitcoin-Markt 503 Millionen Dollar an Positionen liquidiert, etwa drei Viertel davon Short-Wetten. Der Kurs erreichte ein Hoch bei 46.162 Dollar. Die Überschrift verweist zugleich auf Fondsverkäufe.",
+   "e": "Liquidationen dieser Größe verstärken kurzfristige Ausschläge, weil erzwungene Glattstellungen den Kurs zusätzlich bewegen.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjNOc2FNY2Jhd1pkVEV1eU9QalNqaTViZVlRZXF4Q0otZ2x4OHQ5YW5VQVVnVnhVODVTZjBmNi1jX0tfMzhvWmZSREp1TkIxOUNGalcxZG9WYUJUN0JNeVlQbDczRERsUElyRFhtd0hzYkdQUnlMNmUxRHpOTU5PY00wM0NjR0NzZ29hcTlYRG1LU2tjNlVxUnZ3?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-17T17:15:36+00:00",
+   "tag": null
+  },
+  {
    "id": "24e2662b400b1538",
    "k": "trading",
    "titel": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
@@ -161,6 +230,22 @@
    "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "quelle": "Cointelegraph",
    "zeit": "2026-12-17T17:12:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "ac66bf533b7add02",
+   "k": "welt",
+   "titel": "+++ Ukraine-Krieg +++: Kreml fragt russische Bevölkerung nach Einstellung zu Atomwaffen",
+   "t": "Der Kreml befragt die russische Bevölkerung nach ihrer Haltung zu Atomwaffen. Rumänien verhinderte nach Angaben von Handelsblatt mutmaßlich russische Sabotageakte. Die Nato-Staaten nähern sich dem 70-Milliarden-Ziel für die Ukraine, Moskau plant 2027 laut Bericht mehr als 560 Militärübungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-kreml-fragt-russische-bevoelkerung-nach-einstellung-zu-atomwaffen/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T17:11:00+00:00",
    "tag": null
   },
   {
@@ -372,6 +457,22 @@
    "tag": null
   },
   {
+   "id": "7fa76225ba8421da",
+   "k": "trading",
+   "titel": "Steel Dynamics Provides Fourth Quarter 2026 Earnings Guidance - Nasdaq",
+   "t": "Steel Dynamics hat einen Ausblick für das vierte Quartal 2026 veröffentlicht. Details zu den Prognosezahlen stehen in der Meldung.",
+   "e": "",
+   "tk": "STLD",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ0tjSXctNFJIODV0NlZLRnlucnZjbDYwX25LZVF6S0lLQjJOTHJpdnk0ZFN4ZTJGVTctUXJ0bUF4VFo0ZVJYM1NzNUE4ZTkwZlByVGZqb04zNmlWbU1laS1xYmNvWmZIbWcteFdoM1JMcnRXV2lfeXdEd0lNNTlBNU9mbWNtd3U3WXg2OFVtN04wcVJhekFZVg?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-17T16:48:00+00:00",
+   "tag": null
+  },
+  {
    "id": "5a920970822df0b6",
    "k": "trading",
    "titel": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
@@ -465,6 +566,22 @@
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN3JzaGwzNlkzQmxZdDVmWTVRQjBfemd0OUZHbFEyMWhMSFJmSndaMG9CM0xSSmpOdEpwM3pUUndjcXBCYlpjelVLZy12eDctN2kwaTRmNTUtcXBWV184YUdfU2xqWGtVc1lZcm1xdW5yVHpYUWpVVUt1QUs0aVRTRXhHTk5NQmktcV9YVVRKOU5iWTc1UHkyNDRQZVJwN2hJQWluQjhTSF9md0JSTHV6WklpSFpVai1tWTNwYjQ0cjR5M3FPVEFxQzRINkhYaU0tYnZtRVlRSQ?oc=5",
    "quelle": "tagesschau.de",
    "zeit": "2026-12-17T16:35:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "80571c73c56b48a7",
+   "k": "trading",
+   "titel": "Ethereum-Kurs steigt um 11 % und erobert Platz 2 von USDT zurück - CoinMarketCap",
+   "t": "Der Ethereum-Kurs ist laut CoinMarketCap um 11 Prozent gestiegen und hat Platz 2 der Kryptowährungen von USDT zurückerobert. Ein konkreter Auslöser wird in der Meldung nicht genannt.",
+   "e": "Der Kurssprung ist ohne belegten Auslöser; ob er Bestand hat, lässt sich aus der Meldung nicht ableiten.",
+   "tk": "ETH",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHpaSHRtb2VxMmNHNFRkQXpibEM0MU9pcUhQZUEtdWcwdmYwb3Ryalh0Z1VYdmQyVHNCSnkxOWFVX0R2T0FQcTV0bVIxbHRubEFlSjVyVnphOHBnZUpUZmRsRTdmRW1IX1pVRk9HZi1VWUFnUUh1bk8weU02Sld2M29yUjVjazZMQWxhUE9HWHRSQQ?oc=5",
+   "quelle": "CoinMarketCap",
+   "zeit": "2026-12-17T16:34:39+00:00",
    "tag": null
   },
   {
@@ -833,6 +950,22 @@
    "link": "https://www.faz.net/aktuell/politik/ausland/andy-burnhams-zehnjahresplan-fuer-grossbritannien-vieles-vage-weniges-konkret-201784956.html",
    "quelle": "FAZ",
    "zeit": "2026-12-17T16:00:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "fb6c83d9f85d83e4",
+   "k": "deutschland",
+   "titel": "Was wurde eigentlich aus dem versprochenen Stellenabbau in den Bundesministerien?",
+   "t": "Die Bundesregierung will die Bundesverwaltung bis 2029 um acht Prozent verkleinern. Neue Zahlen zeigen laut Welt, wie weit der angekündigte Stellenabbau in den Bundesministerien bisher vorangekommen ist.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/plus6b1fe4c90a225cf940a8106a/ankuendigung-der-regierung-merz-was-wurde-eigentlich-aus-dem-versprochenen-stellenabbau-in-den-bundesministerien.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-17T16:00:00+00:00",
    "tag": null
   },
   {
@@ -2245,6 +2378,22 @@
    "link": "https://www.wsj.com/business/energy-oil/clean-cooking-eclipses-climate-change-for-world-leaders-36f578d6?mod=rss_worldnews",
    "quelle": "WSJ Welt",
    "zeit": "2026-12-17T14:22:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "f9bb92db17af68a5",
+   "k": "trading",
+   "titel": "Innovative Solutions & Support (NASDAQ:IA) Q4 Beats Estimates but Shares Slip on Margin Pressure - ChartMill",
+   "t": "Innovative Solutions & Support hat das vierte Quartal über den Erwartungen abgeschlossen, die Aktie gab laut ChartMill dennoch nach. Als Belastung wird der Margendruck genannt.",
+   "e": "",
+   "tk": "IA",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN3dDNFJ6aVdQWnUzZGFnMTZmTmdnRjVOaHNvalFDQ1JDQXdfVEVPSWhLRlp6Nm90TkQtaUktbGFtdEs1aDJybGo2QW9NVDlqWWhqNnZLa3QzOTZkSGtJMU1FZWlHRWVxVkp3ZnI2aGc3a0FGd3JqWUxONFJhTThyUGtQQVZzWlhJZUIwdGozbkVyR09DOUNYRWJjbDFaa2RlUEZTYm9VNC1OZW5hNXlvV1JSS0ZiREJ4eE5yUjE5R0pfOUd2WVlwaW9CMloyWDlIcl9WSDdSeTg?oc=5",
+   "quelle": "ChartMill",
+   "zeit": "2026-12-17T14:21:13+00:00",
    "tag": null
   },
   {
@@ -6399,154 +6548,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-17T08:48:20+00:00",
    "tag": null
-  },
-  {
-   "id": "37aefc3b5cffd0d0",
-   "k": "finanzen",
-   "titel": "Dax aktuell: Dax schließt nach schwachen Konjunkturdaten im Minus - Handelsblatt",
-   "t": "Der Dax schließt nach schwachen Konjunkturdaten im Minus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRmp1ZEhFSXRrY1d0bHV1LTh2QXBMdHZtRFNrb2YwT2gxZ19PenRmSnRaSndESV9aR0tPbnRqMmNrNmZUN2J5RnJNSFZsOUlvM1RMalhpemtIay1qSmo3MUhNdE9oM3FNMUo2YXlOQlI1ZmZkb2RTNEZkdHdQUnRJSjNVUG81Qm1FY1NkYnB2YlgyMUZJRnpGZFB2bmZvRlBORDVtamNTTGg4TmtXNlBKT1AyUkxCV3NSLUM4Q2lWQ2N6ZVJCLXNhVEIwRnVOdGFnR1hOTENTSQ?oc=5",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T08:44:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "2767526cdb7333fb",
-   "k": "finanzen",
-   "titel": "Handelsstreit: China deutet verlängerte Pause im Handelsstreit mit USA an",
-   "t": "China deutet laut Handelsblatt eine verlängerte Pause im Handelsstreit mit den USA an, nachdem die Aussetzung bisher nur bis zum 10. Januar gilt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-china-deutet-verlaengerte-pause-im-handelsstreit-mit-usa-an/100278541.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T08:44:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "49fa5528676877c8",
-   "k": "deutschland",
-   "titel": "Prozess zu Pkw-Maut: Ex-Verkehrsminister Scheuer wegen Falschaussage auf Bewährung verurteilt",
-   "t": "Das Landgericht Berlin hat Ex-Verkehrsminister Andreas Scheuer wegen Falschaussage vor dem Untersuchungsausschuss zur Pkw-Maut zu einer Bewährungsstrafe verurteilt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/prozess-um-pkw-maut-bewaehrungsstrafe-fuer-ex-verkehrsminister-andreas-scheuer-wegen-falschaussage-accg-201783701.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-17T08:43:59+00:00",
-   "tag": null,
-   "auch": [
-    "Handelsblatt"
-   ]
-  },
-  {
-   "id": "99b60c3de651ca48",
-   "k": "trading",
-   "titel": "Nikkei, Topix, CSI 300: Nikkei schließt getrieben von US-Chipwerten im Plus",
-   "t": "Der Nikkei schließt im Plus, getrieben von US-Chipwerten; die chinesischen Festlandbörsen bewegen sich kaum.",
-   "e": "",
-   "tk": "N225",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-nikkei-schliesst-getrieben-von-us-chipwerten-im-plus/100278480.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T08:42:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "168cf42b6b9e5769",
-   "k": "deutschland",
-   "titel": "Wirecard-Prozess: Brauns Verteidigerin fordert Freispruch",
-   "t": "Die Verteidigerin des früheren Wirecard-Vorstandschefs Markus Braun fordert im laufenden Prozess Freispruch und die Aufhebung des Haftbefehls.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/wirecard-prozess-brauns-verteidigerin-fordert-freispruch/100278536.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T08:38:16+00:00",
-   "tag": null
-  },
-  {
-   "id": "6d4f581a64726155",
-   "k": "deutschland",
-   "titel": "Discounter: Schwarz-Gruppe investiert dreistelligen Millionenbetrag in heimische Produktion",
-   "t": "Die Schwarz-Gruppe investiert 250 Millionen Euro in ihr Speiseeis-Werk in Deutschland und schafft 300 neue Jobs.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/discounter-so-will-die-schwarz-gruppe-die-heimische-produktion-erweitern/100278233.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T08:38:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "9833d7e1f90b2780",
-   "k": "trading",
-   "titel": "Deutsche Telekom Aktie News: Deutsche Telekom am Vormittag gefragt - Finanzen.net",
-   "t": "Die Deutsche Telekom-Aktie ist am Vormittag gefragt, Details zu Auslösern nennt die Meldung nicht.",
-   "e": "",
-   "tk": "DTE",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTBJR2VuS09hVG9HY09UcFhkRUxQVktMV2tQVjlTbzI2WFZaZ3VQbjdWc1IxaWhvYnFsaWp4U1RxTTZxdDZCNTlEcHBjdUZsWVZqNlQ5OUFLX1ZKVEpSeHNwMUtuWTF1NHNhYmZPOU41MUVxS2N1UF9GdGI3aHFIak5GTWZqZHNNQUcyVFZKeWhBeTJEenZTZmZydWNpdw?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-17T08:36:01+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "b062d26f23215940",
-   "k": "finanzen",
-   "titel": "Neue Euro-Banknoten: Ornithologie statt Ökonomie - Merkur.de",
-   "t": "Die Gestaltung der neuen Euro-Banknoten mit Vogelmotiven wird diskutiert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2VxQXNPQms0ZG5LSUVHTWFKSlRTMVRWRVhvS1NTZXBhOXM3Z2VneXBaSlN2RGdmNlRpenZPb1R3cVJTdXVqZEF2aXpDMGdKNk50eGp1UndwSTkwSUx3Sk4yNjF3N3hjOTdveHo1VURLR0NoRXkzcy1aSWRtSWpqaUp1MmtqVExWZ1NYSW5Hc19zcUc0Q1ozZzZNcU5Ec28?oc=5",
-   "quelle": "Merkur.de",
-   "zeit": "2026-12-17T08:35:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "9df4e403a5604388",
-   "k": "welt",
-   "titel": "Ostsee-Gipfel zur russischen Schattenflotte – „Die Bedrohungslage hat zugenommen“",
-   "t": "Die Anrainerstaaten der Ostsee beraten in Estland über den Umgang mit der russischen Schattenflotte. Estland erwartet von Deutschland deutlich mehr Engagement.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/video6b239b3f551c32674851e923/treffen-der-anrainerstaaten-ostsee-gipfel-zur-russischen-schattenflotte-die-bedrohungslage-hat-zugenommen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-17T08:32:35+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6584,7 +6585,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 37
+    "n": 38
    },
    {
     "name": "FAZ Finanzen",
@@ -6624,7 +6625,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "WSJ USA",
@@ -6655,7 +6656,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 18
+    "n": 17
    },
    {
     "name": "The Block",
@@ -6702,7 +6703,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6717,7 +6718,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 31
+    "n": 32
    },
    {
     "name": "Google News NRW",
@@ -6732,7 +6733,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "Google News Fed",
@@ -6740,9 +6741,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
