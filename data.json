@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-17T11:16:33.405475+00:00",
+ "aktualisiert": "2026-12-17T11:31:24.233296+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "126,35 €",
-   "delta": 1.858198125744126
+   "wert": "126,24 €",
+   "delta": 1.7695206283651732
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,26 €",
-   "delta": 2.62474886663826
+   "wert": "44,21 €",
+   "delta": 2.518089615669772
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.748 $",
-   "delta": 4.515900204831044
+   "wert": "45.701 $",
+   "delta": 3.9183413770134345
   },
   {
    "name": "Ethereum",
-   "wert": "1.436 $",
-   "delta": 4.816459696097432
+   "wert": "1.432 $",
+   "delta": 4.008090470599096
   },
   {
    "name": "Gold",
-   "wert": "3.698 $",
-   "delta": 1.6131678131305671
+   "wert": "3.693 $",
+   "delta": 1.4949969891693948
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.116",
-   "delta": 1.178086897545283
+   "wert": "25.067",
+   "delta": 0.9800074196087749
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,95",
-   "delta": -7.656711917181436
+   "wert": "22,08",
+   "delta": -7.10980406065449
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.748 $",
-   "delta": 4.515900204831044
+   "wert": "45.701 $",
+   "delta": 3.9183413770134345
   },
   {
    "name": "Ethereum",
-   "wert": "1.436 $",
-   "delta": 4.816459696097432
+   "wert": "1.432 $",
+   "delta": 4.008090470599096
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": 2.9862225713448645
+   "delta": 2.74666919544885
   },
   {
    "name": "Rohöl WTI",
-   "wert": "79,41 $",
-   "delta": 1.3658459434875425
+   "wert": "79,75 $",
+   "delta": 1.7998515803190118
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,198 @@
   ]
  },
  "items": [
+  {
+   "id": "bbaa33ccd2aed447",
+   "k": "trading",
+   "titel": "300.000 Euro Abfindung. Nehmen oder ablehnen? Das große Dilemma des Mercedes-Managers",
+   "t": "Ein Mercedes-Manager schildert, warum er eine Abfindung von zweieinhalb Jahresgehältern bisher nicht annimmt.",
+   "e": "",
+   "tk": "MBG",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/plus6b2022fcf2ae1d5916e09922/300-000-euro-abfindung-ich-weiss-nicht-ob-der-stern-moechte-dass-ich-noch-da-arbeite.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-17T11:27:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "82be3059282471a5",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Zwei Männer bewerben sich für OVG-Präsidentenjob - n-tv.de",
+   "t": "Zwei Bewerber stehen für den Posten des Präsidenten des Oberverwaltungsgerichts in Nordrhein-Westfalen zur Wahl.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUd3eFVSN1J4YWhjbU5FSGJwVUplM1VHdlI3d2MzMzl3bzVOeFVPSDNPODRyMDRPb3M1SkJ6UHFTeWNDanlmNEprR2xfMi12YmhKdDhnMFFQeFBPU2FKakhNUVIyeVRmRDFTalNTOFVGQW1ydHB2NzB3ZUlEdHNtbVhseVBwTDkza2xpamVpNXZiM29qRHltYVBlaWRmc05kSHNrQ3RnbnZQYTg4dGg2SFlKT1RTcEpSb0E?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-17T11:26:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "0f0af65b4f3d0f26",
+   "k": "finanzen",
+   "titel": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
+   "t": "Ein Gründer eines Hedgefonds mit 21 Milliarden Dollar warnt, Anleihe-Investoren würden für Defizitrisiken und Inflation zu wenig bezahlt. Den Markt für KI-Schulden nennt er wackelig.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-17T11:26:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6ca1b7580a3d22bd",
+   "k": "trading",
+   "titel": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
+   "t": "Amazon-Chef Andy Jassy sagt, AWS und das Handelsgeschäft könnten in zehn bis 20 Jahren jeweils einen Jahresumsatz von einer Billion Dollar erreichen. Dafür seien vorher hohe Investitionen von rund 220 Milliarden Dollar nötig.",
+   "e": "",
+   "tk": "AMZN",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-17T11:26:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "fc6c3aab3aad86ae",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Laumann schlägt Polizei-Verbindungen für Notaufnahmen vor - n-tv.de",
+   "t": "NRW-Gesundheitsminister Laumann schlägt vor, Polizeiverbindungen für Notaufnahmen einzurichten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdlRnUzZGVkN2TUFaQWpteEhJenhyTVBfTHF5aGFoVzVNNmJTOUh2ak5uZ2JpVC1Md1VqT1RNTERhemxGdExfRURFTFhPYkRLUzVrRFd0ZGxsbkRfQkt3OFRfM09UdVZ2WnhsQWZRRVh1UGhFVm13QUkxRWl5NUpLTGlCWUdXbFRraXVzZnJDUTNmVC1XRm1fZUpsM3VWWkFUUW13NVprNnRFelZIWWZYb0ptXzJUQWY1WW9DYWdFeVZINm1z?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-17T11:25:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "45f67e3346338f5c",
+   "k": "deutschland",
+   "titel": "Prominente fordern Vorbereitung von AfD-Verbotsantrag",
+   "t": "Der Bundesrat befasst sich mit einer Initiative zur Prüfung eines AfD-Verbotsantrags. Unterzeichner eines offenen Briefs fordern einen sofortigen Antrag.",
+   "e": "Die Bundesratsinitiative betrifft die Frage, ob die Voraussetzungen für ein Verbotsverfahren geprüft werden.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbot-antrag-102.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-17T11:23:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "234051cf1ab9f0e6",
+   "k": "welt",
+   "titel": "„Großbritannien braucht Neustart“ – Burnham stellt Zehnjahresplan vor",
+   "t": "Andy Burnham stellt einen Zehnjahresplan für Großbritannien vor. Vorgesehen sind mehr Staat, neue Wohnungen und eine Annäherung an die EU.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b23be492864999b0c26a22d/grossbritannien-braucht-neustart-burnham-stellt-zehnjahresplan-vor.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-17T11:22:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "55bda0c403a9858f",
+   "k": "trading",
+   "titel": "Ether Kurs: Staking bringt 2,39 Prozent, die EZB bald 2,75 – ETFs seit elf Wochen im Abfluss – Wer kauft Ether gegen den Leitzins? - AktienCheck.de",
+   "t": "Staking bringt laut Bericht rund 2,39 Prozent, während die EZB ihren Leitzins auf 2,75 Prozent anheben könnte. Die Ether-ETFs verzeichnen seit elf Wochen Abflüsse.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUXVCWUhWNGh3QnRjeHJmc3dhZVI0bFJXWTNUSnZwdFBIaHVIUnlzU25QRmlIdjBzUm81cUF2dlNWX0pIUnljSDRxemFXeU55bGZIY1I1Wm1IMlQzcWtUcGJMZzJYX0EwZGpzUnQzSTMxQ2ZSU25SUHAwNUVNVUx2WXlnRFpJQ0JvWU02R2pkMHhqV0YzYlhLSEFuaU1LbWhXc2kxNw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-17T11:21:11+00:00",
+   "tag": null
+  },
+  {
+   "id": "e078d71f4ed250c0",
+   "k": "trading",
+   "titel": "HubSpot, Inc. Form 8-K/A Discloses CEO Compensation Arrangements - Nasdaq",
+   "t": "HubSpot hat in einer Form 8-K/A Vergütungsregelungen für den CEO offengelegt.",
+   "e": "",
+   "tk": "HUBS",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2NGdF9YN0hyQk1La3VtYml0bTdweUpRV1NUS0gtVEp4VEJjUlVFTWloRVJ5cWlyeE9SdEJYRzBBeVFtVkZEX1B2ZlJRQ2l6aXlyOFp6MEZiNnBfYWxkdU0tUkVGN0pPaDVILVBCZ1dMdzdJMnYycmU0SzE3b3RTTHZVNnNwdjJiYVFFRGU5Unc1ZDlWT2FR?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-17T11:19:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "0856fd0d0cb4eb19",
+   "k": "deutschland",
+   "titel": "Pkw-Maut-Debakel: Scheuer verurteilt: „Vermeintlich kleine Lüge“",
+   "t": "Der frühere Verkehrsminister Scheuer wurde vom Berliner Gericht wegen einer falschen Aussage zur Pkw-Maut zu einer Bewährungsstrafe verurteilt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/pkw-maut-debakel-scheuer-verurteilt-vermeintlich-kleine-luege/100278469.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T11:13:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "a98d4994293d15b4",
+   "k": "welt",
+   "titel": "Philippinen: Vizepräsidentin Duterte des Amts enthoben",
+   "t": "Der philippinische Senat hat Vizepräsidentin Duterte des Amts enthoben. Ihre Kandidatur für die Präsidentenwahl 2028 ist damit ausgeschlossen.",
+   "e": "Die Familie Duterte behält trotz des Urteils politischen Einfluss.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/vizepraesidentin-der-philippinen-sara-duterte-des-amts-enthoben-accg-201784004.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-17T11:13:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "ae612f25c5c3b748",
+   "k": "deutschland",
+   "titel": "Umsatzziel verfehlt: Messe Frankfurt kämpft um Märkte",
+   "t": "Die Messe Frankfurt hat trotz drittbesten Umsatzes ihr Umsatzziel verfehlt. Die neue Unternehmensspitze nennt vor allem die Lage im Mittelstand als Grund.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/rhein-main/wirtschaft/umsatzziel-verfehlt-messe-frankfurt-kaempft-um-maerkte-accg-201781104.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-17T11:13:18+00:00",
+   "tag": null
+  },
   {
    "id": "c41bd6f73249fd0a",
    "k": "finanzen",
@@ -177,6 +374,22 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjZNUC12WldYVjFSblllV3Nsanlxb0lVYWkyWnZXRzhzZG9VeDVKVWVJVFRuVjF6M0dLa3RxcWFIUXNiWk9nT3FnSkNTNHVQQ3ZqSy1WMi1tcGFTT3lsTUdYajYwa0J0Z29ESHlTN3RmclBhYXpaTW95d01vQTlycE5INzB5MUxsNlVjemRMVnlOYl9NS3VMUTk3NjJGV0xhT252YXkzNUNEZm5mWWpRU2FR?oc=5",
    "quelle": "stock3",
    "zeit": "2026-12-17T11:10:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "a205a9539b9747e5",
+   "k": "trading",
+   "titel": "Münchener Rückversicherungs-Gesellschaft Aktie News: Münchener Rückversicherungs-Gesellschaft büßt am Donnerstagmittag ein - Finanzen.net",
+   "t": "Die Aktie der Münchener Rück gibt am Donnerstagmittag nach.",
+   "e": "",
+   "tk": "MUV2",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWk8yb1ZXMFlxWjRfT3hCTFhJdk1tRENNQVhzSGl5b3o2X3hnUllQMTFNaFo1Sk5TeDlWY2puZExHVUpibnF5anNPNV9HZnZpTThHN3FoemJ0eWVuTVRoSjBMZ0s1dFRCZktJM2NLbXE3bFVSbmpNNFFPRWN4Vy1KbHhLRWkyTzFqNm1PbWhjc1VITl9l?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-17T11:05:23+00:00",
    "tag": null
   },
   {
@@ -1939,7 +2152,8 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFU5OGtmVUdLMkZ5YmswdmRtb0h6SlJVbVlqaGdPaWlJeF94QmozUnJHWjFUcThoTm1VY283a3lRbXpQQ2IxcmkyZmhFSzE4VzVrQnBxcWJ5eFA3VTZIOUo1RkIxbnRXZl94dW1KSzgwTkgwejJQYWhpSEtabjlSSXdSSVkydGhYazRqSkxGSy1yeHRO?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-17T08:26:40+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "f02d3388f75b95e2",
@@ -2021,7 +2235,8 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRi0wZkItbUI3U21Xb0tHbGRDSEgxVmhuVlBVMmhaTGZqc0dRcDNkalBjS09IUmdRRW9MRmVnQkxmVGtLbXFvWGgxT2tBdmtjUWVyR1JFTUNXaEM5Mnc4QWpldGNhSzdYLUltTUVrcnNUX0ZEQ0VDMUphTGFhRDlUZ1BXbFBjWW5jSkFqckFFb1Mzd3ByS1E1NlFiX3c?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-17T08:26:40+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "5a75a96a8d11af6d",
@@ -4217,6 +4432,22 @@
    "tag": null
   },
   {
+   "id": "1b590c298cc610f0",
+   "k": "finanzen",
+   "titel": "Europäische Zentralbank - Spanier Hernández de Cos wird neuer EZB-Präsident - SRF",
+   "t": "Der Spanier Hernández de Cos wird laut SRF neuer EZB-Präsident.",
+   "e": "Die Personalie betrifft die Spitze der wichtigsten Notenbank des Euroraums; Christine Lagarde amtiert regulär bis Ende Oktober 2027.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR0JNdE1sV2VSVkRXa3NKMWVHdDBXR1ZsY3YzTkJsY29TcllUdWY1cGR4YWdiVkVNVDQxRGtpSTRmc19fbTFYYXFHV01ISzdyZVNQOE9MckNUTDlDZFQtdXo5UmdFMUhWbS1MS2FXMXVMWlZIU1ZiVDIxdGhyWVNWYlpialp4bTZfMUstR0FrckkzSTVuNVZXeko1Mm1WUTY4YlpFcEl5MTNsSGJDYklj?oc=5",
+   "quelle": "SRF",
+   "zeit": "2026-12-17T02:17:22+00:00",
+   "tag": null
+  },
+  {
    "id": "3c8bd2bf1716c2c3",
    "k": "welt",
    "titel": "Nach Machtwechsel: Israels Parlament kippt Netanjahus umstrittenes Mediengesetz",
@@ -6320,232 +6551,6 @@
    "quelle": "CNBC",
    "zeit": "2026-12-16T21:06:02+00:00",
    "tag": null
-  },
-  {
-   "id": "726f7f589c65a5b8",
-   "k": "trading",
-   "titel": "Micron Technology Aktie News: Hausse bei Micron Technology am Mittwochabend - Finanzen.net",
-   "t": "Die Micron-Aktie legt am Mittwochabend zu. Die Meldung nennt keinen konkreten Auslöser.",
-   "e": "",
-   "tk": "MU",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeE5jVGl6ZGhTaDJxc3ZIVFZJZjdpSzBZQTZZX1ZnekxQMFF0QW85dXoyUW5GdnRFbWlkMnA3WVl2dDdmSEN0dUVBQjhKelMxUHBTeDl6RGlYWExaQTFsLTk2M21NaWlNWm5kdDhGY09FVVlHcUJaSjN4OVNFbVRTS040dEpsNEpLQ0ZzZmRiUy1XY25ZZ190VC1Hb211R1E?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-16T21:02:41+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "78aa45332080f38b",
-   "k": "deutschland",
-   "titel": "Personalaufstellung der SPD: Schwesig tritt mit Heil für SPD-Spitze an",
-   "t": "Manuela Schwesig hat sich nach Tagen des Schweigens öffentlich erklärt und tritt mit Hubertus Heil an der SPD-Spitze an. Zuvor waren wechselnde Namen gehandelt worden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/personalaufstellung-der-spd-schwesig-tritt-mit-heil-fuer-spd-spitze-an/100278168.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T20:54:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "abfd9ad555cc2fa1",
-   "k": "deutschland",
-   "titel": "Antrag für Kündigung des Medienstaatsvertrags",
-   "t": "Der Landtag in Sachsen-Anhalt hat den Weg für einen ersten Antrag zur Kündigung der Medienstaatsverträge freigemacht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1702648.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-16T20:53:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "36891419f2dc3ff3",
-   "k": "trading",
-   "titel": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-   "t": "Bernstein-Analyst sieht Apple als mögliche Gewinner und Seagate als eher widerstandsfähig, falls es zu einem extremen KI-Abschwung kommt. Es handelt sich um eine Analystenmeinung für ein Szenario, nicht um ein eingetretenes Ereignis.",
-   "e": "",
-   "tk": "AAPL, STX",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-16T20:52:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e030c708a9f73789",
-   "k": "trading",
-   "titel": "SCHOTT Pharma Aktie News: SCHOTT Pharma am Vormittag auf grünem Terrain - Finanzen.net",
-   "t": "Die SCHOTT-Pharma-Aktie liegt am Vormittag im Plus.",
-   "e": "",
-   "tk": "SHP",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1ZGQUoyVXN6TmJoTWszQlg2M044WmZvZGI0M19zemVqV3g3V0czbUxfMGVqdU56T1lFNUVPd0lWMDBsZlZzRHZEUVNCYjFtczZWRnlFbmJ1Y1JadHFTOHR4aFZNY1phTEIxNVBEYkNyS1dSckJidy1lQjVKaUU5elhhNHphNEJVWXctcklRLUNsOEgwVmVPUWFR?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-16T20:48:24+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "8f101ffa0c95034d",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Kein Amoklauf: Polizeieinsatz an LVR-Klinik in Düren - tagesschau.de",
-   "t": "Ein Polizeieinsatz an der LVR-Klinik in Düren hat sich nicht als Amoklauf bestätigt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUjdDZ2RoRlhzc29jYmFEQjRzZGtneWFVd2dFZllBYk9BaTA3SDVNNnRPUmxEa3pSUVBHSGtucXA4RjVidlhYM0Y5aUtjeWthaGdZVmZTTTZVMEVFYWx5M0FGLVJBLWM0WXFHZ1dHV2FZczZCSXkyWmlYSWpUTDNTa1FZclZVdnJ5VW4weF95TXo3elFxNlVBMHFWcmdtbHNGdFgwMFhFZDl4LWRkQnZyTDZQSGJLUDlYYW5OblJkQkQ4bEps?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-16T20:46:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "5d14f09f55fc9525",
-   "k": "usa",
-   "titel": "Howard Lutnick will testify Thursday. He's already started answering questions",
-   "t": "Handelsminister Howard Lutnick wird am Donnerstag vor dem Bankenausschuss des Senats aussagen. Vorab hat er sich bereits in sozialen Medien zu Inhalten seiner Aussage geäußert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-16T20:42:53+00:00",
-   "tag": null
-  },
-  {
-   "id": "cc2ac1a71350ed76",
-   "k": "deutschland",
-   "titel": "„Antifaschistischer Bürgermeister“ – Linken-Kandidat Ahmed Abed scheitert bei Bürgermeisterwahl",
-   "t": "In Neukölln hat die Linke die Bezirksverordnetenwahl klar gewonnen, Bürgermeisterkandidat Ahmed Abed ist jedoch bei der Bürgermeisterwahl gescheitert. Sein Streit über die Haltung zu Israel hat den Wahlabend überschattet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/plus6b21521404944194581be3ef/berlin-neukoelln-antifaschistischer-buergermeister-linken-kandidat-ahmed-abed-scheitert-bei-buergermeisterwahl.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-16T20:42:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "37eb9bb38da4464e",
-   "k": "trading",
-   "titel": "Premarket earnings trading risks for ACN, KMX, GIS, FDS and CTAS - Investing.com UK",
-   "t": "Ein Vorbörsen-Überblick nennt mögliche Handelsrisiken vor den Quartalszahlen von ACN, KMX, GIS, FDS und CTAS.",
-   "e": "",
-   "tk": "ACN,KMX,GIS",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaTZGb3ViZmlsdFlmYnV3UWlqOVNSWFFCVkhkZ1hZOGV3ZGxjbnpyUHUxdllqU3ltM2MwaTJTMGs5eHBuN1ZTLURaZzZUVEtXclFfZ0ROWUhWTVlFZDFkUk9ISWxpWWgyeFZSekhkUnU5MURoSzF1VndVSEp1bV81dko3dmgyOEw2R3NaUXdEcFhiTUswVzJTNHlQU204OEVBUDFOSGJmc2pDZWdJVE43N1dadmFMZHFpbUtqdnI4Yw?oc=5",
-   "quelle": "Investing.com UK",
-   "zeit": "2026-12-16T20:42:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d05b6947307860ff",
-   "k": "usa",
-   "titel": "Trump-pardoned Dem Rep. Henry Cuellar faces censure, $600K-plus fine over foreign payments to wife",
-   "t": "Der demokratische Abgeordnete Henry Cuellar droht laut Bericht eine Rüge des Repräsentantenhauses und eine Geldstrafe von über 600.000 Dollar wegen ausländischer Zahlungen an seine Ehefrau. Trump hatte ihn zuvor begnadigt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/16/us-news/trump-pardoned-dem-rep-henry-cuellar-faces-censure-600k-plus-fine-over-foreign-payments-to-wife/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-16T20:38:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "70249fbb304e72e7",
-   "k": "trading",
-   "titel": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "t": "Ein Forscher der Tsinghua-Universität behauptet laut Bericht, mit einem KI-Modell von OpenAI einen neuen Angriffsweg auf die Signatur-Mathematik von Bitcoin gefunden zu haben, ohne Quantencomputer. Die Methode ist laut Meldung langsamer als bestehende Angriffe.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-   "quelle": "Decrypt",
-   "zeit": "2026-12-16T20:36:03+00:00",
-   "tag": null
-  },
-  {
-   "id": "f9d3742c728c7520",
-   "k": "finanzen",
-   "titel": "Hohe Inflation: EZB vor dritter Zinserhöhung 2026 - Salzburger Nachrichten",
-   "t": "Die EZB steht laut Bericht wegen hoher Inflation vor einer dritten Zinserhöhung im Jahr 2026.",
-   "e": "Eine weitere Zinserhöhung würde die Zinswende der EZB fortsetzen und betrifft Anleihen, Kredite und Bewertungen am Aktienmarkt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaGhlTGcxcWQwSl9IUXh4WlRSMFhaeW95Y2xVZmo2MHB4MWU1ZnRVLUl3VDEyZE1MM2N1SnpSQml1SFJLZVVvOXJFaFYteWNpY1d1cmR2NE1yX1FRVE8xOFkweGZOcEFFSURsMENCT2hJNktjdngxbkJZRVhXT3BfQ0hadTNoVks1bFhjMUM0YTRlRWp5aUxydU1n?oc=5",
-   "quelle": "Salzburger Nachrichten",
-   "zeit": "2026-12-16T20:34:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "77407ffd613b8b9b",
-   "k": "usa",
-   "titel": "AOC recounts her own subway fears after opposing National Guard solution after fatal chef beating",
-   "t": "Alexandria Ocasio-Cortez hat eigene Erfahrungen mit nächtlichen U-Bahn-Fahrten geschildert, nachdem sie sich gegen einen Einsatz der Nationalgarde nach einer tödlichen Attacke auf einen Koch in New York ausgesprochen hatte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/aoc-recounts-subway-fears-opposing-national-guard-solution-fatal-chef-beating",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-16T20:26:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "c8ebf116497651d9",
-   "k": "welt",
-   "titel": "Trump touts $625B in G20 commitments; former WH advisor doubts all will materialize - KATU",
-   "t": "Trump nennt Zusagen über 625 Milliarden Dollar aus dem G20-Gipfel; ein früherer Berater des Weißen Hauses bezweifelt, dass alle umgesetzt werden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNMjhwR2laaTlYT2w5SXRfXzhnV3h6OEh1LTA3U1FkVXgxRHFucnpOZmRGczloNXkxMUxjODJ0V0dWMWx5NFFZdkhNQ3hwS2VCcExSb1lPTXBDUFpPMVpWREplc3ZXRXRzLUp0N2ZqNmNlb1ZYSENVdktPWjFJdUhGTFhJYlg5QnIxVVhWZVRxRXpYekdhaGlYVnd1VFlJSzFlR3Rza3l2Wlp1OE1WWDNfYlpEVlNhNUZ3c20wanlpbFlKcEJ2bzJkYU5rb215MUdiUkFWVkpLZXp0Sl9QYjJTRUxJZWZCRk45em5MVjdvWUstXzBnVDEtNURlMkRGMl83dDJ1UGViamlua011eFpjanpRVHRFaHZETF9ka2UwYkRDbk51X0ZfZDJjV1JtbmNIazFHMXloX0FrTlVoV1p6ZGFXU3FpandQX19hTVdDdUNwTG41aGN1MGVBNW16ajF5bi0zTnJyc2FIWjdwb1o3Q0VHLXhpS2VrY0hBTzlTUkZwMjdmZVE?oc=5",
-   "quelle": "KATU",
-   "zeit": "2026-12-16T20:22:38+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6553,12 +6558,12 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 36
+    "n": 37
    },
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "Tagesschau Ausland",
@@ -6583,7 +6588,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 32
+    "n": 33
    },
    {
     "name": "FAZ Finanzen",
@@ -6701,7 +6706,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6716,7 +6721,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 33
+    "n": 34
    },
    {
     "name": "Google News NRW",
@@ -6739,9 +6744,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
