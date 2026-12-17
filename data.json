@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T18:16:11.226504+00:00",
+ "aktualisiert": "2026-12-17T18:31:19.502487+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.399 $",
-   "delta": 8.947281561470232
+   "wert": "46.187 $",
+   "delta": 8.243441812033742
   },
   {
    "name": "Ethereum",
-   "wert": "1.489 $",
-   "delta": 13.273251227559484
+   "wert": "1.485 $",
+   "delta": 12.416979890624663
   },
   {
    "name": "Gold",
-   "wert": "3.731 $",
-   "delta": 2.5310528178523084
+   "wert": "3.735 $",
+   "delta": 2.632734689632854
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.181",
-   "delta": 2.962970306623669
+   "wert": "7.184",
+   "delta": 3.013156137024131
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.304",
-   "delta": 4.006517906058993
+   "wert": "27.324",
+   "delta": 4.081169333011547
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,61",
-   "delta": -13.294069822920696
+   "wert": "20,56",
+   "delta": -13.504418998507983
   },
   {
    "name": "US 10J Rendite",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.399 $",
-   "delta": 8.947281561470232
+   "wert": "46.187 $",
+   "delta": 8.243441812033742
   },
   {
    "name": "Ethereum",
-   "wert": "1.489 $",
-   "delta": 13.273251227559484
+   "wert": "1.485 $",
+   "delta": 12.416979890624663
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": 9.930627940043642
+   "delta": 9.231989350404804
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "99d7e02f467fe288",
+   "k": "usa",
+   "titel": "Senate calling Scott Bessent, US Trade Rep Jamieson Greer to testify after Lutnick points finger over China chip access",
+   "t": "Der Senat lädt Finanzminister Scott Bessent und US-Handelsbeauftragten Jamieson Greer zur Aussage vor. Hintergrund sind Vorwürfe von Howard Lutnick zu Entscheidungen über den Zugang Chinas zu KI-Chips.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/17/us-news/senate-calling-scott-bessent-us-trade-rep-jamieson-greer-to-testify-after-lutnick-testimony/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-17T18:28:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "07ea93944c613624",
+   "k": "deutschland",
+   "titel": "„Das kann man feststellen und sollte es wahr sein, wäre das ein Skandal“",
+   "t": "FDP-Chef Wolfgang Kubicki kritisiert die öffentliche Bewertung politischer Parteien durch den Verfassungsschutz. Er bezieht sich dabei auf eine Aussage von Dietmar Bartsch (Die Linke), dessen Einstufungen er für nicht objektiv hält.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/videos/video6b24215e6ecd7f0d58d72ffb/debatte-um-bartsch-aussage-das-kann-man-feststellen-und-sollte-es-wahr-sein-waere-das-ein-skandal.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-17T18:18:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "5b0b1332cba3bbf8",
+   "k": "usa",
+   "titel": "Trump advocates for an Epstein Victims Bill of Rights after controversial veto",
+   "t": "Nach seinem umstrittenen Veto gegen den Epstein Files Transparency Act II fordert Präsident Trump den Kongress auf, eine Epstein Victims Bill of Rights zu verabschieden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/trump-advocates-epstein-victims-bill-rights-controversial-veto",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-17T18:17:38+00:00",
+   "tag": null
+  },
   {
    "id": "5b76537d472ce41b",
    "k": "finanzen",
@@ -1190,7 +1238,8 @@
    "link": "https://www.tagesschau.de/video/video-1703076.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-17T16:14:58+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "b34222136a581f61",
@@ -6500,54 +6549,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-17T09:25:33+00:00",
    "tag": null
-  },
-  {
-   "id": "435b05787aeab696",
-   "k": "deutschland",
-   "titel": "„Es droht eine Schwemme bei den Verwaltungsgerichten“",
-   "t": "Das Bamf will künftig auch den Schutzstatus syrischer Frauen und Familien überprüfen. SPD-Politiker Fiedler mahnt zur Vorsicht und warnt vor einer Flut an Verfahren bei den Verwaltungsgerichten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b23a7eb2864999b0c269df5/bamf-will-schutzstatus-von-syrischen-frauen-und-familien-pruefen-es-droht-eine-schwaemme-bei-den-verwaltungsgerichten.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-17T09:25:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "1041f99f0d7ca91a",
-   "k": "finanzen",
-   "titel": "EZB erhöht Leitzins auf 2,75 %, dritte Anhebung wegen schwachem Euro - BeInCrypto",
-   "t": "Die EZB hebt den Leitzins auf 2,75 Prozent an, die dritte Anhebung in dieser Reihe, begründet mit dem schwachen Euro.",
-   "e": "Eine weitere Zinsanhebung wirkt sich auf Finanzierungskosten, Anleihen und den Euro-Kurs aus.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52UDBsbFktLW00QThhOVZJeGFSTXB0U2RwaU83c2doeE9BZlNubUtOTUhQcDVWYThYYUlzWWFyU1lFV29peGx3ZXZ2TjlERDZhQ2Yzek52S3RKOGFuNVJxNnR3?oc=5",
-   "quelle": "BeInCrypto",
-   "zeit": "2026-12-17T09:25:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "9a5cd3a4f4881772",
-   "k": "deutschland",
-   "titel": "Bundestag: Verschärfte Regeln für Indexmietverträge und Kurzzeitmiete",
-   "t": "Der Bundestag hat ein Paket für mehr Mieterschutz beschlossen, mit Einschränkungen bei Möbelzuschlägen, Kurzzeitmieten und Indexmieten sowie bei Ausnahmen von der Mietpreisbremse.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundestag-verschaerfte-regeln-fuer-indexmietvertraege-und-kurzzeitmiete/100278572.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T09:24:40+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6610,7 +6611,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "CNBC Finance",
@@ -6656,7 +6657,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 18
+    "n": 17
    },
    {
     "name": "The Block",
@@ -6692,23 +6693,27 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 27
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
@@ -6717,28 +6722,33 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 32
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 18
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
