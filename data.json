@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T07:01:48.922031+00:00",
+ "aktualisiert": "2026-12-17T07:16:05.231188+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.084 $",
-   "delta": 1.6590205211640758
+   "wert": "45.102 $",
+   "delta": 2.5408678169051546
   },
   {
    "name": "Ethereum",
    "wert": "1.405 $",
-   "delta": 1.0129150187516585
+   "delta": 1.4000060178421394
   },
   {
    "name": "Gold",
    "wert": "3.702 $",
-   "delta": 1.7285904783949757
+   "delta": 1.725842319698212
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.084 $",
-   "delta": 1.6590205211640758
+   "wert": "45.102 $",
+   "delta": 2.5408678169051546
   },
   {
    "name": "Ethereum",
    "wert": "1.405 $",
-   "delta": 1.0129150187516585
+   "delta": 1.4000060178421394
   },
   {
    "name": "Solana",
    "wert": "56 $",
-   "delta": 1.093457988546537
+   "delta": 1.729585107523222
   },
   {
    "name": "Rohöl WTI",
-   "wert": "79,78 $",
-   "delta": 1.8381461953335565
+   "wert": "79,79 $",
+   "delta": 1.8509110670050566
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,118 @@
   ]
  },
  "items": [
+  {
+   "id": "ce73f47ddf0405c7",
+   "k": "deutschland",
+   "titel": "„Klingbeil hat alle Hebel in Bewegung gesetzt, um Heil zu verhindern – und ist gescheitert“",
+   "t": "Die Welt berichtet, dass Parteichef Klingbeil versucht habe, Hubertus Heil zu verhindern, dies aber nicht gelungen sei. Heil wolle nun Klingbeil und Fraktionschef Miersch schwächen, so ein Welt-Politikredakteur.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/mediathek/talk/meine-welt-meine-meinung/video6b23877d13d9c2a4b2c3eed1/spd-spitze-klingbeil-hat-alle-hebel-in-bewegung-gesetzt-um-heil-zu-verhindern-und-ist-gescheitert.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-17T07:12:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "4a8d4db2baa901d2",
+   "k": "welt",
+   "titel": "Schweden rauchfrei: Warum die Jugend im Nichtraucherland nikotinabhängig ist",
+   "t": "Schweden gilt statistisch als rauchfrei, doch junge Menschen konsumieren zunehmend Nikotin. Ärzte schlagen deshalb Alarm.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/schweden-gilt-als-rauchfrei-doch-jugendliche-werden-nikotinabhaengig-accg-201780985.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-17T07:10:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "b4582af4ad2af37f",
+   "k": "usa",
+   "titel": "Rüstung: US-Luftwaffe reaktiviert Atomraketen-Programm Sentinel - Kosten verdoppelt",
+   "t": "Die US-Luftwaffe hält am Sentinel-Atomraketenprogramm fest, dessen Kosten sich verdoppelt haben. Es soll veraltete Interkontinentalraketen ersetzen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/atomrakete-sentinel-us-luftwaffe-baut-trotz-doppelter-kosten-weiter/100278499.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T07:07:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "6a0ebcb49d56a85b",
+   "k": "finanzen",
+   "titel": "Geldpolitik - Anhaltende Inflation: EZB womöglich vor dritter Leitzins-Erhöhung des Jahres - Deutschlandfunk",
+   "t": "Wegen anhaltender Inflation könnte die EZB ihren Leitzins zum dritten Mal in diesem Jahr erhöhen.",
+   "e": "Eine dritte Zinserhöhung in einem Jahr würde den Zinskurs der EZB deutlich straffen und ist daher für Anleihen, Kredite und Aktienbewertungen relevant.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmhCOVhZZE85WW04dFo3WlJWd2lOekJIMWYyZEpKektZaU5JdUkyQ2pKXzdSbmxWQ0wzZHJFV0pDZVZMcHVyTEJGM2Y2WG5XTTdQMUZYT0FoYVozWkxBMTJSRFZ1RzlWN08ySzJ0NWdHOGcxUGd5RmRCUmhkQVk2Tl9WNzkzSVhEZ3BES190T0JSeV9qNF9haFVBejNQV0RicTRxNkk5RFhtWGVMay1SYVQwQVVKcW5z?oc=5",
+   "quelle": "Deutschlandfunk",
+   "zeit": "2026-12-17T07:06:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "b82eb3a6f5a0392d",
+   "k": "nrw",
+   "titel": "Geburtenschätzung NRW: Zahl der Neugeborenen sinkt 2026 zum fünften Mal in Folge - IT.NRW",
+   "t": "Laut IT.NRW sinkt die Zahl der Neugeborenen in NRW 2026 zum fünften Mal in Folge.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONWpBVnZfWVVLNlR0amlRSlRzQnNLVGtCaU1GdTNVcXB6MHBxYVhhRjN5c3l4Q0ZfZHhqNXM4OHBRdFV4VS1BSHRXU1NXaVdaOHZleEhCOVZha3JNbl9ZNlgyc3UzQ1dPdHdjdGR1eDNtVnpkMEp4SmFSXzRVcUJ0OW9zdDB2dnpJRFlVSDl6NV9CQkhLYms1QTN5MDMzSjB5Zmw5OFloQQ?oc=5",
+   "quelle": "IT.NRW",
+   "zeit": "2026-12-17T07:04:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "89ffe4e0734954ac",
+   "k": "deutschland",
+   "titel": "Kein Steuergeld für Gaseinkäufe – Industrie scheitert an kompromissloser Katherina Reiche",
+   "t": "Der Bund schreibt zur Sicherung der Gasversorgung weitere Lieferoptionen aus, ohne Steuergeld für Gaseinkäufe einzusetzen. Die Industrie hatte auf einen staatlichen Eingriff gehofft.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/plus6b22734a0a225cf940a84381/energieversorgung-kein-steuergeld-fuer-gaseinkaeufe-industrie-scheitert-an-kompromissloser-katherina-reiche.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-17T07:01:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "a1656ac3e18d2920",
+   "k": "nrw",
+   "titel": "Sparfächer in Iserlohner Kneipen: Für die Sparkasse ist der Kult zu aufwendig - Ikz-online",
+   "t": "Die Iserlohner Sparkasse stellt das Sparfächer-Angebot in Kneipen ein, da es ihr zu aufwendig ist.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUnN2dThIWVhuWGM4Qnhyd1dVZVM2NmFMTGR5ZC1KMzVIUzVvSnZ6cEdpUm9NdlFWeXVSdmllLTRveW1ZTE1oZWpQbTFzaGZlRlh6WENrb3JieW9ObW5pRDB1bHhjTHByZE5pR1dVM0dNbkFSaDRyUWdzV2loTU1WNkdsTC1UeVBLS25HeERTU09kd3lMZzhqbHRvdUZUaEdPWnlnQmVYOXljc2FDaUd3bzF1Mld0dEE1S1pPNngzSERGUHJ1N0Z0LVJacFdoc3AzWWtQY3N0VWEyZlE?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-17T07:00:00+00:00",
+   "tag": null
+  },
   {
    "id": "b6a41dea972b2e27",
    "k": "deutschland",
@@ -1025,6 +1142,22 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVJFSU8zWkFCT3FnZXhTdmgxNlNvR3k1QWNpUHFhVHZsNE1SY1hlWHNKUTZFd2pjbHQ5OXZwYmRCbVB2dlZQbllLZWotVDFzNERKWmVpMzZoUGpPbXNiMmZpWWNUWmxEWG02RVRqaXdRTkVIU0lTd2Z0NmVBa1Z2YWVLUVlnbm9uTm1rR205amllZ1pJUW5UenNVOGNHc18zQWc?oc=5",
    "quelle": "Vietnam.vn",
    "zeit": "2026-12-17T03:50:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "514b3ffa6fd48d9e",
+   "k": "trading",
+   "titel": "Dow, S&P 500, Nasdaq Futures Edge Higher Overnight After Tech-Led Rebound — BB, LEN, JBL, SCHW, SNDK, LEN In Focus - Yahoo Finance",
+   "t": "US-Index-Futures legen über Nacht nach einer technologiegetriebenen Erholung leicht zu. Im Fokus stehen unter anderem BB, LEN, JBL, SCHW und SNDK.",
+   "e": "",
+   "tk": "BB, LEN, JBL",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNnhwMTh2Wkk4dHZHdUZWb2ktWllEQVBpRld5Tkg2S1VUV0xZa3RWQVRLTFRyMVlVQmFKZHpJWUJ1dURBWEExTGd0aE8yMjhVQ1VCM0ZtaHpqOTlaQmphTlBMSEZKS1VXNHIzS0FBYXJ4WHBEME9PTGlER0Y1TTZ2Rkc0V3F3S3lzR2tocm9peVJMSTA?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T03:44:00+00:00",
    "tag": null
   },
   {
@@ -6417,137 +6550,6 @@
    "quelle": "NZZ",
    "zeit": "2026-12-16T16:00:00+00:00",
    "tag": null
-  },
-  {
-   "id": "c929a35bfda34c78",
-   "k": "deutschland",
-   "titel": "Linke vor Machtübernahme in Berlin-Mitte – auch nach dem Zerwürfnis mit den Grünen",
-   "t": "In Berlin-Mitte dürfte der Linke-Politiker Christoph Keller Bezirksbürgermeister werden. Zwei weitere Parteien wollen ihn wählen, die Grünen nicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/plus6b22957f13d9c2a4b2c3df25/wahl-des-bezirksbuergermeisters-linke-vor-machtuebernahme-in-berlin-mitte-auch-nach-dem-zerwuerfnis-mit-den-gruenen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-16T15:59:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "aec50453c5bbb11f",
-   "k": "trading",
-   "titel": "Bitcoin-Kurs sendet Bodensignal, doch im Juni lag es falsch - CoinMarketCap",
-   "t": "Ein Analyst sieht ein Bodensignal beim Bitcoin-Kurs, doch im Juni lag dieselbe Einschätzung falsch.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcGM0Sk9XSGRRNUdDUlBIRnFwSnd4cjQ4akkwZzQ3bE5KYzZFbExBSjlCeU9Jd0tiUUVVbzFpOXJHdGZoeWtfbmF5QkVkakhXX294YTAtYV82bUsyYmc1UFJvRGpZS3pDZ0tXb2dUQTg5Q2dzX1d5Smh6UDF1RjlOaUFWcXp0RHNuUS1xQUVCWlE0R1U?oc=5",
-   "quelle": "CoinMarketCap",
-   "zeit": "2026-12-16T15:59:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "7be3278cf649f6b2",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Leeres Palais Schaumburg wird Museum - tagesschau.de",
-   "t": "Das leerstehende Palais Schaumburg in Bonn soll als Museum genutzt werden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGFPSUhYZi05eXlDMzNRalpRX1dJTmRzSzdFSEtTdExiSWF1Zm5VWHBYSFNITDc1c29wMnZobGdaT2lzR3JRcVBNc2xfOHFEdWZRSVlVaGhiM21SMnV3VGdCYl9xdFNYa3NxbHpScVlTYjhZNUxwOGtiRW82TVNZaXVpZWxRYUh1YUlKUTREUlE0ako5ZkpPQkx1UEZRZmNNSzMtLUtsZVZCR25IcTVNY2w2UWVfMy11VGJMajhqV1lZcGQ0NFRpbjlvX3pwMGdnOGZyN3NNTTZlaG5J?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-16T15:59:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c0bac93237782c95",
-   "k": "welt",
-   "titel": "Zahlen zeigen verlangsamten russischen Vormarsch",
-   "t": "Laut neuen Zahlen hat sich der russische Vormarsch in der Ukraine deutlich verlangsamt. Putin will laut Bericht auch die verbliebenen Gebiete des Donbass erobern.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/video6b2299592f70ce7336a30139/ukraine-krieg-zahlen-zeigen-verlangsamten-russischen-vormarsch.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-16T15:58:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "f1df731051eb6656",
-   "k": "welt",
-   "titel": "Als Helden des Widerstandes gefeiert: Die Bundesanwaltschaft leitet ein Verfahren gegen mutmassliche Hamas-Unterstützer ein",
-   "t": "Die Schweizer Bundesanwaltschaft hat ein Verfahren gegen mutmaßliche Hamas-Unterstützer eingeleitet, die in sozialen Medien weiter Propaganda verbreitet haben sollen. Die Hamas ist in der Schweiz seit Mai 2025 verboten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/schweiz/als-helden-des-widerstandes-gefeiert-bundesanwaltschaft-leitet-verfahren-gegen-mutmassliche-hamas-unterstuetzer-ein-ld.10094293",
-   "quelle": "NZZ",
-   "zeit": "2026-12-16T15:57:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "cfacfe6a0ba2dc01",
-   "k": "deutschland",
-   "titel": "I-Kfz-App: Den Führerschein gibt es jetzt auch digital",
-   "t": "Der Führerschein kann jetzt zusätzlich zum Fahrzeugschein in einer App auf dem Smartphone gespeichert werden. Ab Januar kommen weitere Funktionen hinzu.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/digitaler-fuehrerschein-so-funktioniert-die-neue-i-kfz-app-in-deutschland-201781712.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-16T15:56:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "0f3a5ef49f88f39b",
-   "k": "finanzen",
-   "titel": "Dollar erreicht dank falkenhafter Fed-Prognosen und neuer US-Daten ein Hoch - MarketScreener Schweiz",
-   "t": "Der Dollar erreicht ein Hoch, gestützt auf falkenhafte Fed-Prognosen und neue US-Daten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONGpfZzlaY3lLaERBRTloSG45dVhfcWUxNk9ic1ZtOWFlejhxb1dIQlpraWptY2s3MVl0XzJvaTN5NEZiYXRDZU5iZno1UV82WGllQjJrcG9LcE52b2tUOWZMUzRRbWRCeVVfcUNJdlBFeWhMV3N5TVVIN2lGY3lPVTFYUHh0dmVVZF9aMlo4OUV0VjNNaXBuclA3S1c1dzdQck1qaU0wb3RMcVRvbGRmOTdmSzA5bnkxdGkyWFpaMndjTkJHYmlzME9sMEVKdjl1SlczMmY1NVM?oc=5",
-   "quelle": "MarketScreener Schweiz",
-   "zeit": "2026-12-16T15:56:55+00:00",
-   "tag": null,
-   "auch": [
-    "TradingView"
-   ]
-  },
-  {
-   "id": "d144ff02ed8cda09",
-   "k": "finanzen",
-   "titel": "EZB vor dritter Zinserhöhung 2026: Lagarde-Nachfolge rückt in den Fokus - aktien.news",
-   "t": "Laut Bericht steht bei der EZB eine dritte Zinserhöhung im Jahr 2026 im Raum, zugleich rückt die Nachfolge von Christine Lagarde in den Fokus.",
-   "e": "Zinserhöhungen wirken direkt auf Anleiherenditen, Bewertungen am Aktienmarkt und Sparzinsen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWmNnQzEyZFphaTFpMnRhRTMwQk1nSktENWt4WVF2UVpKd2NCQmY1T3dZMFVlRGcyYzhKa0YyX09FNUZrOEI1U1Z3Y25fVFJkWXNkV3dxZjFKcE9sWmhSU3JBQmFkTTg0dVZFWUYtYjFNdGQ1N3BlbXJLN2lEeGE1RkZjMEVqVjRqQnhVNGZDQWxxRjZ2QUlvNlR3?oc=5",
-   "quelle": "aktien.news",
-   "zeit": "2026-12-16T15:56:08+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6580,17 +6582,17 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 25
+    "n": 26
    },
    {
     "name": "FAZ",
     "ok": true,
-    "n": 33
+    "n": 35
    },
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 10
+    "n": 11
    },
    {
     "name": "NZZ",
@@ -6703,7 +6705,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 22
+    "n": 20
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6733,7 +6735,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "Google News Fed",
@@ -6741,9 +6743,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
