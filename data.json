@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T20:31:19.387179+00:00",
+ "aktualisiert": "2026-12-17T20:46:23.522686+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.062 $",
-   "delta": 5.170651058615281
+   "wert": "46.085 $",
+   "delta": 5.332232789348541
   },
   {
    "name": "Ethereum",
-   "wert": "1.490 $",
-   "delta": 10.13067543902645
+   "wert": "1.489 $",
+   "delta": 10.33003359136483
   },
   {
    "name": "Gold",
-   "wert": "3.728 $",
-   "delta": 2.4431117395556035
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
+   "wert": "3.731 $",
+   "delta": 2.536549135245836
   },
   {
    "name": "Fed Funds",
@@ -55,13 +50,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.190",
-   "delta": 3.0910158681882516
+   "wert": "7.180",
+   "delta": 2.9555141261070172
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.346",
-   "delta": 4.163168581302568
+   "wert": "27.320",
+   "delta": 4.064020607420149
   },
   {
    "name": "DAX",
@@ -70,8 +65,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,19",
-   "delta": -15.061002897853893
+   "wert": "20,23",
+   "delta": -14.89272355738407
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.062 $",
-   "delta": 5.170651058615281
+   "wert": "46.085 $",
+   "delta": 5.332232789348541
   },
   {
    "name": "Ethereum",
-   "wert": "1.490 $",
-   "delta": 10.13067543902645
+   "wert": "1.489 $",
+   "delta": 10.33003359136483
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": 7.502288575927521
+   "delta": 7.43372656965576
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,66 $",
-   "delta": 2.961454902426719
+   "wert": "80,58 $",
+   "delta": 2.859335929054607
   },
   {
    "name": "EUR/USD",
@@ -136,6 +131,54 @@
   ]
  },
  "items": [
+  {
+   "id": "c99479ceef269323",
+   "k": "trading",
+   "titel": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
+   "t": "Vor dem Verfall großer Optionskontrakte am Freitag wird ein Rekordvolumen von rund 9 Billionen Dollar gehandelt. Optionshändler könnten die Aktienkurse zum Jahresende stützen.",
+   "e": "",
+   "tk": "SPX",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-17T20:43:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "71c53aecee76300a",
+   "k": "usa",
+   "titel": "Federal judge facing antisemitic threats wants to carry a gun to synagogue — now he’s suing his county",
+   "t": "Bundesrichter Matthew Solomson und zwei weitere orthodoxe Juden klagen gegen Montgomery County. Sie wollen eine Waffe in die Synagoge mitnehmen dürfen, nachdem sie antisemitische Drohungen erhalten haben. Die Waffenverbotszone am Sabbat erzeuge ein Dilemma.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/federal-judge-facing-antisemitic-threats-wants-carry-gun-synagogue-suing-county",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-17T20:34:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "5029871ab54affce",
+   "k": "finanzen",
+   "titel": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Reuters",
+   "t": "Trump äußert sich enttäuscht über die bisherige Amtsführung des Fed-Kandidaten Warsh. Er sagt, Zinssenkungen könnten helfen, Schulden abzubauen.",
+   "e": "Die Kritik des US-Präsidenten an der Fed erhöht den politischen Druck auf die Unabhängigkeit der Notenbank bei künftigen Zinsentscheidungen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5",
+   "quelle": "Reuters",
+   "zeit": "2026-12-17T20:28:56+00:00",
+   "tag": null
+  },
   {
    "id": "5c56fdaa0bcb72b5",
    "k": "welt",
@@ -3697,6 +3740,22 @@
    "tag": null
   },
   {
+   "id": "93dc9e9a4afab2f5",
+   "k": "finanzen",
+   "titel": "Geldpolitik: EZB kämpft gegen Inflationsschub: weitere Zinserhöhung 2027? - Tagesspiegel",
+   "t": "Die EZB steht im Kampf gegen einen Inflationsschub. Diskutiert wird, ob es 2027 eine weitere Zinserhöhung geben könnte.",
+   "e": "Eine weitere Zinserhöhung würde die Finanzierungskosten für Kredite und Staatsanleihen im Euroraum erneut steigen lassen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRUZKdndRSHRlRVBuQlFnZzRWNExRaWxZTTk3bDJjZnhUWnlYdElXTnpTN2J4cEh3Zk96WVVmME92M1FfOF90UTgzY0oxQ3d3amphRHFfQUdiaGFsN3hOT0xpZjZULTVDQ0dScGlJYXZQdGxiVVI1NHpmZ2V1Q2xBWkpBMmNGUk56RC1yOGdTcG9sU1VkbzlhTUtMZWk0Z0dPZG42bkM2bEdlTFU4LThfNThmbWZvTG9kRV9LVEpZQnAzQ1VPVGc?oc=5",
+   "quelle": "Tagesspiegel",
+   "zeit": "2026-12-17T14:32:15+00:00",
+   "tag": null
+  },
+  {
    "id": "8d9879f9c7033d8f",
    "k": "trading",
    "titel": "Climb Bio, Inc. Enters Into Amended and Restated License Agreement - Nasdaq",
@@ -6491,70 +6550,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-17T10:44:19+00:00",
    "tag": null
-  },
-  {
-   "id": "9b8e53d938bb072b",
-   "k": "deutschland",
-   "titel": "„Die CDU ist eine rassistische Partei“ – Kida Khodr Ramadan will Berliner Bürgermeister werden",
-   "t": "Kida Khodr Ramadan strebt das Amt des Regierenden Bürgermeisters von Berlin an, am liebsten für die Grünen. In einem Interview attackiert der vorbestrafte Schauspieler die CDU scharf.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/article6b23adc12864999b0c269ec9/kida-khodr-ramadan-die-cdu-ist-eine-rassistische-partei-schauspieler-will-berliner-buergermeister-werden.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-17T10:43:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "d99fa93e706f16d6",
-   "k": "deutschland",
-   "titel": "Jetzt trägt ein Berliner Linksextremist erstmals Fußfessel",
-   "t": "Das Amtsgericht Tiergarten hat erstmals eine elektronische Fußfessel für einen Berliner Linksextremisten angeordnet. Die Ermittler wollen damit terroristische Straftaten verhindern.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b23b50c13d9c2a4b2c3f426/sabotage-verdacht-jetzt-traegt-ein-berliner-linksextremist-erstmals-fussfessel.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-17T10:42:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "27cb061db02953ba",
-   "k": "deutschland",
-   "titel": "Medienstaatsverträge: Was nach dem Kündigungsbeschluss in Sachsen-Anhalt offenbleibt",
-   "t": "Nach dem Kündigungsbeschluss in Sachsen-Anhalt bleibt offen, wie es mit den Medienstaatsverträgen weitergeht. Betroffen sind unter anderem MDR, ARD, ZDF und der Rundfunkbeitrag.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/update-debatte-landtag-kommission,kuendigung-rundfunkvertraege-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-17T10:41:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "712ad62b68f0a349",
-   "k": "nrw",
-   "titel": "Pflegekammer NRW erhöht Mitgliedsbeitrag 2027 auf 44 Euro - BibliomedPflege",
-   "t": "Die Pflegekammer NRW erhöht den Mitgliedsbeitrag ab 2027 auf 44 Euro.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHgyQTM1Q2R3NThyMThjUnJvZ1Vwa3dHS0pjejZ0RGY2SDRhRU5WaUVqbzBXZWRjTVdLTUxLeGctZzhGS0J1YWg2OWxvTGpzaWY1Z2ZsTGd3eXNxcG5lNmxROTBVdl9QM0k2dTdEQWRPQzhudDRFUE5tckE3UFBIS0ozTUk5ZWhrS1Bn?oc=5",
-   "quelle": "BibliomedPflege",
-   "zeit": "2026-12-17T10:40:51+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6567,7 +6562,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "Tagesschau Ausland",
@@ -6597,7 +6592,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 8
+    "n": 9
    },
    {
     "name": "NZZ",
@@ -6622,7 +6617,7 @@
    {
     "name": "CNBC Finance",
     "ok": true,
-    "n": 8
+    "n": 7
    },
    {
     "name": "MarketWatch",
@@ -6710,7 +6705,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 27
+    "n": 29
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6725,7 +6720,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 32
+    "n": 31
    },
    {
     "name": "Google News NRW",
@@ -6748,7 +6743,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: 502 Server Error: Bad Gateway for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR"
+  ],
   "briefing": null
  }
 }
