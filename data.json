@@ -1,45 +1,50 @@
 {
- "aktualisiert": "2026-12-17T12:16:35.391358+00:00",
+ "aktualisiert": "2026-12-17T12:31:21.699140+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "126,33 €",
-   "delta": 1.8461057397379133
+   "wert": "126,40 €",
+   "delta": 1.8985060790982056
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,21 €",
-   "delta": 2.508814898194256
+   "wert": "44,27 €",
+   "delta": 2.647935660327061
   },
   {
    "name": "Deka S&P 500",
-   "wert": "136,96 €",
-   "delta": 1.9124199860225843
+   "wert": "137,12 €",
+   "delta": 2.0352015514834454
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "177,04 €",
-   "delta": 3.110077546109391
+   "wert": "177,26 €",
+   "delta": 3.2382080084915943
   },
   {
    "name": "Deka DAX",
-   "wert": "218,75 €",
-   "delta": 0.8761788531273407
+   "wert": "219,20 €",
+   "delta": 1.0836955639109247
   },
   {
    "name": "Bitcoin",
-   "wert": "45.696 $",
-   "delta": 3.801371092218276
+   "wert": "45.762 $",
+   "delta": 3.6306482825237607
   },
   {
    "name": "Ethereum",
-   "wert": "1.435 $",
-   "delta": 4.577903861973532
+   "wert": "1.441 $",
+   "delta": 4.9607773059371185
   },
   {
    "name": "Gold",
-   "wert": "3.698 $",
-   "delta": 1.6214122892209026
+   "wert": "3.703 $",
+   "delta": 1.7725610175433282
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.068",
-   "delta": 0.984317873979168
+   "wert": "25.109",
+   "delta": 1.1500085172073238
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,99",
-   "delta": -7.488432576711612
+   "wert": "21,95",
+   "delta": -7.656711917181436
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.696 $",
-   "delta": 3.801371092218276
+   "wert": "45.762 $",
+   "delta": 3.6306482825237607
   },
   {
    "name": "Ethereum",
-   "wert": "1.435 $",
-   "delta": 4.577903861973532
+   "wert": "1.441 $",
+   "delta": 4.9607773059371185
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": 3.176531574726629
+   "delta": 2.9889328955167564
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,00 $",
-   "delta": 2.118973372106847
+   "wert": "79,97 $",
+   "delta": 2.0806787570923024
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,118 @@
   ]
  },
  "items": [
+  {
+   "id": "1e88562e055aece2",
+   "k": "finanzen",
+   "titel": "Geschäftsklimaindex steigt leicht – „Fast eine Stagnation, aber immerhin kein Rückgang“",
+   "t": "Der ifo-Geschäftsklimaindex stieg im Dezember um 0,1 auf 90,7 Punkte und erreichte damit den höchsten Stand seit dem Frühjahr 2023. ifo-Präsident Fuest spricht von einer Stagnation mit leichter Verbesserung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/video6b23cfd713d9c2a4b2c3f810/ifo-konjunkturbarometer-geschaeftsklimaindex-steigt-leicht-fast-eine-stagnation-aber-immerhin-kein-rueckgang.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-17T12:26:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "82a5d3f82d58777f",
+   "k": "welt",
+   "titel": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
+   "t": "Der britische Politiker Burnham plant, das über 700 Jahre alte House of Lords abzuschaffen. Die Gesetzesinitiative wäre eine der grössten Reformen der britischen Demokratie seit Jahrhunderten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-17T12:26:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "84f136abdc98dc4b",
+   "k": "finanzen",
+   "titel": "EZB mit neuer Führung: Hält sie stand, wenn Frankreich strauchelt? - FAZ",
+   "t": "Die EZB hat eine neue Führung, nachdem der Wechsel an der Spitze vorzeitig erfolgte. Die neuen Verantwortlichen betonen, dass Eurostaaten ihre Staatsfinanzen selbst in Ordnung bringen müssen.",
+   "e": "Die Frage, ob die EZB bei einer französischen Schuldenkrise standhält, gilt als zentraler Test für die neue Führung.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNzhKQjFtNUdBOUNoRHpYMXg1WXZiM1RKTlNxc0pRVS1nX2RfMzdwbG12YXlIbENQTnVZS0NJdEdWdTRKV2ZiMllJVGpfTkFhNmNEYXpmNk92bVdoNVN2TU42ekMxMG9QdWlDNnBPZnpxeDRCUkxDaXFONUk5SUlEVm1kUGlza3lxcll4TWlCV1Z3MDhuWmRpaFh0TEdPeENaSUJpQ19hX3U1TXllYnVNbXFwX28zNF91VWtOdXNpcHJGYTI5ZjMxTUM5MDJYUkVU?oc=5",
+   "quelle": "FAZ",
+   "zeit": "2026-12-17T12:23:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "e50b20f942b11392",
+   "k": "trading",
+   "titel": "Ethereum Kurs bei 1.339,37 Euro – 8,78 % gestiegen - tixio - Nachrichten",
+   "t": "Ethereum notiert laut Bericht bei 1.339,37 Euro und ist damit um 8,78 Prozent gestiegen. Konkrete Auslöser nennt die Meldung nicht.",
+   "e": "Ein Anstieg dieser Größe bei Ether gehört zu den deutlichen Tagesbewegungen im Kryptomarkt.",
+   "tk": "ETH",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlR0VHg4bFBfcTJFdmIyREs3MmY0R1BQZlExYTBFTmkxUWtKeGtpaGYzeEFyZFF4NVJYNDNyRjU3SXVfb09aNjZiRkVFRjM1VWFWZ1NBSUtsenM4M0Z1NGw1RmZNQmZieWJNNXhvY19XV21OSTA3T000Q0ViSVU0LVJKQnE?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2026-12-17T12:22:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "1dacbc2ca39caa08",
+   "k": "deutschland",
+   "titel": "Gas-Pipeline: DUH beantragt Aufhebung von Genehmigungen für Nord Stream 2",
+   "t": "Die Deutsche Umwelthilfe fordert, die Genehmigungen für die Gas-Pipeline Nord Stream 2 aufzuheben. Die Nord-Stream-Leitungen sind stark beschädigt und ungenutzt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/gas-pipeline-duh-beantragt-aufhebung-von-genehmigungen-fuer-nord-stream-2/100278653.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T12:21:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "327a20da5349b3dc",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Videos zeigen Missstände - weitere Ermittlungen - n-tv.de",
+   "t": "In Nordrhein-Westfalen zeigen Videos Missstände, weitere Ermittlungen laufen. Details zu Ort und Art der Missstände enthält die Kurzmeldung nicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaFlkeTVjSjlqYi1kSHo0SnFadlU4bURrNDBidjdDNDJHWl9mdVRRdGxBVTViVE9vOUxoWVozT2hFNUQxcEhCVnh6amx5Tzd1a1FFdFJHRkwzN1FfZHhlMlBORXZJQjMtVTF0NHptUjZnUG43b2xNT18zVklYV2NRelFkangzNDJONXNrVERoRjR0dDdBSXQyVU5CcG9sRHc4b2t2cHhRcDdXOTRTVTJnZmF0MA?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-17T12:19:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "449b8922959599e1",
+   "k": "usa",
+   "titel": "Read Trump’s full message vetoing bill to release more Epstein files",
+   "t": "US-Präsident Trump hat das Gesetz zur weiteren Freigabe von Epstein-Akten kurz vor Inkrafttreten per Veto gestoppt. Das Repräsentantenhaus will am Donnerstag über eine Überstimmung des Vetos abstimmen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/17/us-news/read-trumps-full-message-vetoing-bill-to-release-more-epstein-files/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-17T12:15:43+00:00",
+   "tag": null
+  },
   {
    "id": "339103b8e61d167e",
    "k": "trading",
@@ -228,6 +345,22 @@
    "tag": null
   },
   {
+   "id": "7db10340ac9e3e21",
+   "k": "trading",
+   "titel": "BioRestorative Therapies, Inc. Announces Non-Reliance on Previously Issued Financial Statements - Nasdaq",
+   "t": "BioRestorative Therapies gibt bekannt, dass frühere Finanzberichte nicht mehr verlässlich sind. Die Meldung nennt keine Zahlen zu den betroffenen Abschlüssen.",
+   "e": "",
+   "tk": "BRTX",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNmJvQV9CWTVPUG1UOE0wRy15SjRKVk1MS3YwanpkZHZLX2dOdEtDVUhaYU1oUFd1clF6cWJwWUx3SWFIX0JhU1BqbzltTXEtWUdaMURmM3h5Sm1JUGFiclVLUkZJQWtqN2RFbTlXNEp1LUtNeWxuZ2U4UnEwSjYtZlBjdzNMNjU1S0NRdGppd0JDN1NhaDNYcTltN1V1LXpLUHQ5ZkpITEE3OTUwS3dRQVE1d3IyX193UENkSUsxSQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-17T11:59:00+00:00",
+   "tag": null
+  },
+  {
    "id": "8b86f33b08e34173",
    "k": "trading",
    "titel": "Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
@@ -273,6 +406,22 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZzFSZFppWjNrM2tVblBocEpjeWktSVBKN1J6VmJLc1NQWmJleUo2WjVpbG9fZng5QlA1ZjJJcXdtXzJuWWt4Z3dCZU5RQjFTa2xrUVM2Z21MMVViZm0xTlhOWGF1UlJRa1JBLU9nY21mTHVaRWJ6NXZPb2w4VXlIWUwtREF5Z2RMcS1nOGdJb0VxWmpVRzFyTkpYb3RqNFU3YXVfQVZHU0d5VF9FaWMtcVhNMzZfSld4NmVxcGVpZklFT2c?oc=5",
    "quelle": "News.de",
    "zeit": "2026-12-17T11:54:26+00:00",
+   "tag": null
+  },
+  {
+   "id": "d7e24707884a8ebb",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Geduldsprobe für Fahrgäste: Jede dritte KVB-Bahn in Köln ist kaputt - tagesschau.de",
+   "t": "Laut Bericht ist in Köln jede dritte Bahn der KVB defekt, was Fahrgäste stark belastet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNDdDNnBQMWx6Q25hVGlXZElza2VKUUQ3SzVIQjNkMkJtNkM0Qi02c04zd3ZiRUVhVklYLU40cXNHWnMtOU5ha0QtUWtmdlVyR3lmb09NU2JpMlNvdHRjODFLZ3JUMHZVU2ZQMmVFWU56d0lvbktHX3lJNktKNm5fWUphSzZhNzdseGhlcURvQzNlRlp4NlBiU24waWJyZ080UTJWOXZOam1XMzV1VXhqcUtZUjMtalNmU3JxN1kxVm9JNFVmWmc2TERlY0NkeEJDYjQyeEgzQlhvejg?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-17T11:51:00+00:00",
    "tag": null
   },
   {
@@ -6394,154 +6543,6 @@
    "quelle": "Atlanta Federal Reserve Bank",
    "zeit": "2026-12-16T21:59:13+00:00",
    "tag": null
-  },
-  {
-   "id": "d90e4e6c383c6b65",
-   "k": "trading",
-   "titel": "McCormick & Company, Incorporated Form 8-K/A - Nasdaq",
-   "t": "McCormick & Company hat ein Form 8-K/A bei der SEC eingereicht. Details zum Inhalt stehen in der Meldung nicht.",
-   "e": "",
-   "tk": "MKC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ndHRuczBaX1J2c3JBRXB4dVg0dFZaQWh2aF85SVZtYURoZDFvZFBWT2xpM29ZMDZOYUhiOExzaS13TXRpSzJiOVo0d2lzUnk0bVNvaXBYUVVQWGZVUW02SDhjajRrUV9wSHh2V29ENEc2bWNqTjN6Q3pUdw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T21:58:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "7302bb16ab387eca",
-   "k": "trading",
-   "titel": "Earnings call transcript: SideChannel posts Q4 2026 margin gains, flags going concern - Investing.com Canada",
-   "t": "SideChannel meldet im vierten Quartal Verbesserungen bei der Marge. Das Unternehmen weist zugleich auf Zweifel an seiner Fortführung (Going Concern) hin.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTVFRUVU1X3FFcFR6UWpzTzg4bUxGenp5Nm95b0pJTzUyVHRFSkZfb1NvZUo3Q1RGRm95b1M2Qm4wX2s2S2F4eTBLNzV3aXhMbDBtSG9sV2I5Y2RraU9kT0VxMC16UWRXbHVBTmQ1MTB4Q09Yb0dJREd1WHpSUGdxVjN6YUY0Q3htWmREOVJLcDZDVmltLVR0blVjQktGamxXQlJmaFhKR2pudU9CTFdMUzZZT05mZjFpRmVlc0RiN0pzVXZLUnRXQ3RSRjJLUkpnb1RUSmNxM1BFdnpT?oc=5",
-   "quelle": "Investing.com Canada",
-   "zeit": "2026-12-16T21:57:03+00:00",
-   "tag": null
-  },
-  {
-   "id": "4e513f05bed74681",
-   "k": "welt",
-   "titel": "Canada Says Shooting on U.S. Consulate Bears ‘Hallmarks of Iranian Tradecraft’",
-   "t": "Kanada spricht nach einer Schießerei am US-Konsulat von Merkmalen iranischer Geheimdienstarbeit. Der kanadische Geheimdienstchef sagte, man habe mutmaßliche tödliche Operationen mit Verbindung zum iranischen Geheimdienst gestört.",
-   "e": "Der Vorfall betrifft das Verhältnis zwischen Kanada, den USA und Iran und könnte diplomatische Folgen haben.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-16T21:57:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "0cdd0fb5d5de1435",
-   "k": "finanzen",
-   "titel": "Bessent criticized the Federal Reserve for lacking a forward-looking perspective, implying that excessive interest rate hikes have weighed on U.S. stocks. - 富途牛牛",
-   "t": "Finanzminister Bessent wirft der Federal Reserve vor, es fehle ihr an einer vorausschauenden Sicht. Zu starke Zinserhöhungen hätten die US-Aktienmärkte belastet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORS1adVlaN083UENhOVNyQXY1clFKTEZtNFZpMVJ2dzRFaGQ0N1BjYzROOGdaMURZTTYwZWZFZk50VzFCNzdBVzg1UXVMVlpXUVJva2t5U3dvSFRnZ2k0SkxGTjk3QW00ZVZXeDBXMGxLbzRNSGU1TTJNc04wVjFLMGlqQkp2c2FBWE5WR1kxLUxkaldzOXh0bTFTVXVqOHJETXhyNExjbTZUbUFwMDdnVw?oc=5",
-   "quelle": "富途牛牛",
-   "zeit": "2026-12-16T21:54:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "86815d8946778696",
-   "k": "trading",
-   "titel": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-   "t": "Vor den Quartalszahlen von Micron richten Anleger den Blick laut MarketWatch auf Hinweise, ob das Wachstum über das aktuelle Quartal hinaus anhält.",
-   "e": "",
-   "tk": "MU",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-16T21:54:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "14dca87e6932d756",
-   "k": "finanzen",
-   "titel": "Colder US Weather Forecasts Boost Nat-Gas Prices - Nasdaq",
-   "t": "Kältere Wetterprognosen für die USA lassen die Erdgaspreise steigen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSE5ZdU5YbkpLUU5feV9LeGQwZk9NamhyeGVDREVoSVN5UmF0bkk2YlNfUHhFUUNxd3RGWm1WZDNVYkxVaFFkaUsxZE1xYWZEQnZCeVdOcEZ4NkJZcmFIZ1o1TmFJdDVGbWoxcEtxcWZnUVFFLWl5MDdmWjd5dzdqT0FWLUVFOW45eVE?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T21:54:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3b16409c1b1a262a",
-   "k": "finanzen",
-   "titel": "West African Weather Concerns Spur Short Covering in Cocoa - Nasdaq",
-   "t": "Wetterbedenken in Westafrika lösen Short-Covering am Kakaomarkt aus und stützen die Preise.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORGt6VHNRMk1BODZGaGJHTzY3VWllT1RYbXpSeWsxWE1fWWN6MnVmMU04WTZrQU9XLVBQN2FhejNTa2x3MWFTNUphS0JjUWZGeGNoTF85WDgyLVlCc0JkUm1kZ0hiZWhjczNoT1RIY2RzSF8xT2xQU3h1V3c2RzdhNFRrYWxfNURmeTQtcERsemg?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T21:54:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "97f597ec816666a4",
-   "k": "finanzen",
-   "titel": "Führungswechsel bei der EZB: Spanier Hernández de Cos zum künftigen EZB-Chef ernannt",
-   "t": "Der Spanier Hernández de Cos wurde zum künftigen Präsidenten der EZB ernannt.",
-   "e": "Mit der Personalie wird die Nachfolge an der Spitze der Europäischen Zentralbank geregelt, was für die Zinspolitik im Euroraum relevant ist.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/fuehrungswechsel-bei-der-ezb-spanier-hernandez-de-cos-zum-kuenftigen-ezb-chef-ernannt/100278441.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T21:50:24+00:00",
-   "tag": null,
-   "auch": [
-    "FAZ",
-    "BGLand24"
-   ]
-  },
-  {
-   "id": "e939dcfd8307bd49",
-   "k": "usa",
-   "titel": "Learjet Pilots Changed Course to Avoid Weather Before Crash",
-   "t": "Ermittler haben Teile der Kommunikation zwischen Crew und Fluglotsen eines Learjet-Absturzes veröffentlicht. Die Piloten hatten den Kurs geändert, um Wetter auszuweichen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/us-news/learjet-pilots-changed-course-to-avoid-weather-before-crash-bbd6b699?mod=rss_usnews",
-   "quelle": "WSJ USA",
-   "zeit": "2026-12-16T21:50:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6559,7 +6560,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6574,7 +6575,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "FAZ",
@@ -6584,7 +6585,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "NZZ",
@@ -6609,7 +6610,7 @@
    {
     "name": "CNBC Finance",
     "ok": true,
-    "n": 6
+    "n": 7
    },
    {
     "name": "MarketWatch",
@@ -6619,7 +6620,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 27
+    "n": 28
    },
    {
     "name": "WSJ USA",
@@ -6666,7 +6667,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 6
+    "n": 7
    },
    {
     "name": "CNBC Investing",
@@ -6697,7 +6698,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 24
+    "n": 26
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6735,9 +6736,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
