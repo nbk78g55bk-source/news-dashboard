@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-17T11:01:37.625893+00:00",
+ "aktualisiert": "2026-12-17T11:16:33.405475+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "126,25 €",
-   "delta": 1.781613014371386
+   "wert": "126,35 €",
+   "delta": 1.858198125744126
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,23 €",
-   "delta": 2.548232447465204
+   "wert": "44,26 €",
+   "delta": 2.62474886663826
   },
   {
    "name": "Deka S&P 500",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.383 $",
-   "delta": 3.941774035246877
+   "wert": "45.748 $",
+   "delta": 4.515900204831044
   },
   {
    "name": "Ethereum",
-   "wert": "1.422 $",
-   "delta": 4.158193982432107
+   "wert": "1.436 $",
+   "delta": 4.816459696097432
   },
   {
    "name": "Gold",
-   "wert": "3.696 $",
-   "delta": 1.5691972739822369
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,50 %",
-   "delta": null
+   "wert": "3.698 $",
+   "delta": 1.6131678131305671
   },
   {
    "name": "Fed Funds",
@@ -65,13 +60,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.120",
-   "delta": 1.194241030279164
+   "wert": "25.116",
+   "delta": 1.178086897545283
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,93",
-   "delta": -7.740851587416342
+   "wert": "21,95",
+   "delta": -7.656711917181436
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.383 $",
-   "delta": 3.941774035246877
+   "wert": "45.748 $",
+   "delta": 4.515900204831044
   },
   {
    "name": "Ethereum",
-   "wert": "1.422 $",
-   "delta": 4.158193982432107
+   "wert": "1.436 $",
+   "delta": 4.816459696097432
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": 2.783128985876724
+   "delta": 2.9862225713448645
   },
   {
    "name": "Rohöl WTI",
-   "wert": "79,30 $",
-   "delta": 1.2254323551009083
+   "wert": "79,41 $",
+   "delta": 1.3658459434875425
   },
   {
    "name": "EUR/USD",
@@ -136,6 +131,118 @@
   ]
  },
  "items": [
+  {
+   "id": "c41bd6f73249fd0a",
+   "k": "finanzen",
+   "titel": "Deutschland plant Rekord-Schuldenaufnahme von rund 600 Milliarden Euro",
+   "t": "Der Bund will 2027 Bundeswertpapiere im Volumen von 596 Milliarden Euro ausgeben, rund 13 Prozent mehr als im Vorjahr. Hintergrund sind höhere Ausgaben für Verteidigung und Infrastruktur.",
+   "e": "Ein größeres Emissionsvolumen kann Renditen am Bundesanleihemarkt beeinflussen.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/article6b23b7692f70ce7336a313e3/deutschland-plant-rekord-schuldenaufnahme-von-rund-600-milliarden-euro.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-17T11:12:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "446a994f1370f910",
+   "k": "deutschland",
+   "titel": "Potsdam: Kinderarzt wegen sexuellen Missbrauchs in 130 Fällen verurteilt",
+   "t": "In Potsdam wurde ein Kinderarzt wegen sexuellen Missbrauchs in 130 Fällen zu zwölf Jahren Haft verurteilt. Er hat die Taten gestanden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/potsdam-kinderarzt-wegen-sexuellen-missbrauchs-verurteilt-accg-201784620.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-17T11:10:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "adf8f457a008ef45",
+   "k": "trading",
+   "titel": "(3⁺) DELL TECHNOLOGIES - KI-Server-und Hardware-Aktie hängt nur scheinbar in der Luft - stock3",
+   "t": "Laut stock3 wirkt die Lage der KI-Server- und Hardware-Aktie von Dell trotz Kursschwäche weniger bedrohlich, als sie aussieht.",
+   "e": "",
+   "tk": "DELL",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjZNUC12WldYVjFSblllV3Nsanlxb0lVYWkyWnZXRzhzZG9VeDVKVWVJVFRuVjF6M0dLa3RxcWFIUXNiWk9nT3FnSkNTNHVQQ3ZqSy1WMi1tcGFTT3lsTUdYajYwa0J0Z29ESHlTN3RmclBhYXpaTW95d01vQTlycE5INzB5MUxsNlVjemRMVnlOYl9NS3VMUTk3NjJGV0xhT252YXkzNUNEZm5mWWpRU2FR?oc=5",
+   "quelle": "stock3",
+   "zeit": "2026-12-17T11:10:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "4267610fd280b904",
+   "k": "welt",
+   "titel": "Rekordstrafe: EU verlangt Umbau von TikTok: 1,9 Milliarden Euro Strafe",
+   "t": "Die EU-Kommission hat gegen TikTok eine Rekordstrafe von 1,9 Milliarden Euro verhängt und einen Umbau der App verlangt. Die Plattform gilt laut EU als süchtig machend, besonders für Kinder.",
+   "e": "Es ist die bisher höchste Strafe unter dem neuen EU-Digitalgesetz (DSA).",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/technik/it-internet/rekordstrafe-eu-verlangt-umbau-von-tiktok-19-milliarden-euro-strafe/100278634.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T11:01:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "8db538587100da88",
+   "k": "usa",
+   "titel": "Lutnick faces Senate grilling over Nvidia chip exports: 'A full basket of excuses'",
+   "t": "Handelsminister Howard Lutnick muss sich vor dem Senat zu Nvidia-Chipexporten äußern. Es geht um Chips, die bei Megaspeed gelandet sind, einer Firma mit Verbindungen zur KP Chinas.",
+   "e": "Der Fall betrifft die Exportkontrollen für KI-Chips nach China.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/lutnick-faces-senate-grilling-over-nvidia-chip-exports-a-full-basket-excuses",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-17T11:00:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "d98c24c54f1e5f5f",
+   "k": "usa",
+   "titel": "New York City Council votes on delivery bill Amazon has fought for months",
+   "t": "Der New Yorker Stadtrat stimmt über ein Liefergesetz ab, gegen das Amazon seit Monaten kämpft. Amazon hat mit einem Aufschlag von 5 Dollar und einem Umzug aus der Stadt gedroht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-17T11:00:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "72785bf81450d187",
+   "k": "trading",
+   "titel": "Ethereum-Prognose: Doppelboden macht Hoffnung auf Trendwende - IG",
+   "t": "IG beschreibt im Chart einen Doppelboden bei Ethereum, der Hoffnung auf eine Trendwende macht.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRk1IV0RhRlU5V3JSdEZ4eC1yNUFIV20yRjJBUHZvY2Y4NVdWeDJiMUY1ZlRZM2NILUExODhUT25xNUR3Q2R4bVF3UzltQXY2QmhwX1RRbEkyT3BZbWY3QzI1T18tdTU1bUJkYWI1NkNudlhWcjI4b2s5ZUpYWHZQR2hDY05EYlJOakFzSmVJYm56V2lWVnRFRGZXRy1xckhk?oc=5",
+   "quelle": "IG",
+   "zeit": "2026-12-17T10:58:30+00:00",
+   "tag": null
+  },
   {
    "id": "7b18a2242075b768",
    "k": "deutschland",
@@ -6439,118 +6546,6 @@
    "quelle": "KATU",
    "zeit": "2026-12-16T20:22:38+00:00",
    "tag": null
-  },
-  {
-   "id": "2494fcb2cb610c95",
-   "k": "trading",
-   "titel": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-   "t": "Die Drift Foundation setzt Wiederherstellungsmaßnahmen nach der Schließung von Velocity fort. Millionen an gestohlenen Krypto-Werten sind noch eingefroren oder gesperrt, Auszahlungen aus dem Recovery-Pool haben sich seit Montag mehr als vervierfacht.",
-   "e": "",
-   "tk": "DRIFT",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-16T20:20:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "2c219a7075e74e16",
-   "k": "finanzen",
-   "titel": "Oil and gas activity growth eases as costs rise, delivery times lengthen - Federal Reserve Bank of Dallas",
-   "t": "Laut Dallas Fed schwächt sich das Wachstum bei Öl- und Gasaktivitäten ab, während die Kosten steigen und die Lieferzeiten länger werden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zVndMVEczZEFrLXhGVWJiYTlqdGRwMFZRMFZsNmVQN3hUaGpTaWl5TVM1NU84TWQxai1CMjgzbEY2SEhHTGlYZFh2RDNJdjllUjVQdUdHTGlienhMYUdRTzZpWm9NRTA?oc=5",
-   "quelle": "Federal Reserve Bank of Dallas",
-   "zeit": "2026-12-16T20:18:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "86fb2c7f61defe66",
-   "k": "trading",
-   "titel": "Hi-Great Group Holding Company Appoints Michelangelo Russo as Chief Executive Officer - Nasdaq",
-   "t": "Die Hi-Great Group Holding Company hat Michelangelo Russo zum Chief Executive Officer ernannt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc1BwaUI2OGx2akpGRlJkNzhiWlZMQzVNdmM0aGtUTzNOVW5PcW1IUkloRzdBR3dzR2xTZ3N3Umt6RWxLa0JuMGpOakxiRkQweWNBRERqUEFObVFmU1hOMFk4cDRyUldMYmhnR0NUTHBTQzRjbEdNd1Q0ZXJGRElwaDNYd1RxU2FMTDF4bmhPTk1ncWY2SzJZbWRkZFJaUXlITGstcTB0M3NrUTgzR0dtb2lZTEg?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T20:18:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "becb92d9ae0f360f",
-   "k": "deutschland",
-   "titel": "Strack-Zimmermann darf in sozialen Medien nicht als „wirklich widerwärtige Kriegshexe“ bezeichnet werden",
-   "t": "Das Oberlandesgericht Hamm stuft eine Äußerung auf X über die FDP-Politikerin Strack-Zimmermann als strafbare Beleidigung ein.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/kriminalitaet/article6b22ebe013d9c2a4b2c3e8f1/oberlandesgericht-hamm-strack-zimmermann-darf-in-sozialen-medien-nicht-als-wirklich-widerwaertige-kriegshexe-bezeichnet-werden.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-16T20:15:54+00:00",
-   "tag": null
-  },
-  {
-   "id": "9118497d15e81ba3",
-   "k": "usa",
-   "titel": "Feds tear into California city after bringing in sweeping bans against ICE: ‘Unenforceable’",
-   "t": "Die Stadt Santa Ana hat mit 6:0 Stimmen beschlossen, ICE den Zugang zu städtischem Eigentum einzuschränken. Bundesbehörden kritisieren die Regelung scharf als nicht durchsetzbar.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/16/us-news/santa-ana-bans-ice-agents-from-city-owned-properties/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-16T20:13:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "bd733434463c26b4",
-   "k": "deutschland",
-   "titel": "Verfassungsschutz: Verschweigt die AfD, was sie tun will, wenn sie an der Macht ist?",
-   "t": "Der Verfassungsschutz warnt davor, die AfD zu unterschätzen, und sieht sie mit mehr Zielen, als sie öffentlich fordert. Ein neuer Schriftsatz soll dies belegen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/inland/verfassungsschutz-neue-belege-gegen-die-afd-201780952.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-16T20:12:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "4283a4f3e8ec9967",
-   "k": "trading",
-   "titel": "Worthington-Aktie springt 16 %: Zahlen weit über den Erwartungen - AktienCheck.de",
-   "t": "Die Worthington-Aktie steigt um 16 Prozent, nachdem das Unternehmen Zahlen vorgelegt hat, die deutlich über den Erwartungen lagen.",
-   "e": "",
-   "tk": "WOR",
-   "p": false,
-   "s": 7,
-   "x": "Auslöser ist laut Überschrift die Quartalszahlen, die deutlich über den Erwartungen lagen; Details zu Umsatz, Gewinn und Ausblick enthält die Meldung nicht. Kurzfristig spricht die starke Zahlenbasis für eine Stabilisierung auf höherem Niveau, doch nach einem Sprung von 16 Prozent sind Gewinnmitnahmen häufig, sodass eine Gegenbewegung ebenso plausibel bleibt. Als nächstes zählen Aussagen des Managements zum Ausblick und das Handelsvolumen an den Folgetagen. Die Einschätzung ist unsicher, da der Ausblick nicht bekannt ist.",
-   "r": "neutral",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbi1fOE0tb1VyUzJUbXpGekxwT2k3TXl6amFpTzBxS2t3NmpITTFyVU44YTh1Q1ptbm0wRVFXb3NmNG1OcWxpblVLT2ItYWV3MThnNjFmRi1Hb3FuM29SeGNWQkx4NWV3eVBPVWM2Snlvc2tORkNxazVsVGVScENUZzQ1WW41bWRtWkdNb0lrbHBybURXbnBENmw1OVQ5V3psZ21PMkRB?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-16T20:11:35+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6563,7 +6558,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "Tagesschau Ausland",
@@ -6583,12 +6578,12 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 26
+    "n": 28
    },
    {
     "name": "FAZ",
     "ok": true,
-    "n": 34
+    "n": 32
    },
    {
     "name": "FAZ Finanzen",
@@ -6659,7 +6654,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 21
+    "n": 20
    },
    {
     "name": "The Block",
@@ -6744,7 +6739,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
