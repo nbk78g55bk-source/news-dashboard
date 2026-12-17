@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-17T11:46:24.124456+00:00",
+ "aktualisiert": "2026-12-17T12:01:36.398211+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "126,27 €",
-   "delta": 1.7896746050422019
+   "wert": "126,17 €",
+   "delta": 1.709058698334065
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,19 €",
-   "delta": 2.4693973489232857
+   "wert": "44,16 €",
+   "delta": 2.3882435710124827
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.668 $",
-   "delta": 4.064121384391172
+   "wert": "45.712 $",
+   "delta": 4.156939062234763
   },
   {
    "name": "Ethereum",
-   "wert": "1.430 $",
-   "delta": 4.065077415172924
+   "wert": "1.433 $",
+   "delta": 4.416713497251468
   },
   {
    "name": "Gold",
-   "wert": "3.694 $",
-   "delta": 1.530723052227434
+   "wert": "3.700 $",
+   "delta": 1.6873680979434091
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.056",
-   "delta": 0.9367014528034678
+   "wert": "25.033",
+   "delta": 0.846343049506415
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "22,14",
-   "delta": -6.8573850499497375
+   "wert": "22,17",
+   "delta": -6.7311755445973676
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.668 $",
-   "delta": 4.064121384391172
+   "wert": "45.712 $",
+   "delta": 4.156939062234763
   },
   {
    "name": "Ethereum",
-   "wert": "1.430 $",
-   "delta": 4.065077415172924
+   "wert": "1.433 $",
+   "delta": 4.416713497251468
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": 2.6615659826588747
+   "delta": 3.1371074919889934
   },
   {
    "name": "Rohöl WTI",
-   "wert": "79,84 $",
-   "delta": 1.9147354253626236
+   "wert": "80,02 $",
+   "delta": 2.1445031154498695
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,70 @@
   ]
  },
  "items": [
+  {
+   "id": "8b86f33b08e34173",
+   "k": "trading",
+   "titel": "Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
+   "t": "Die Moderna-Aktie springt um rund 40 Prozent. Auslöser ist ein Update zur Phase-2-Studie des individualisierten Krebsimpfstoffs mit Merck bei Blasenkrebs, das vielversprechende Signale zeigt.",
+   "e": "",
+   "tk": "MRNA, MRK",
+   "p": true,
+   "s": 8,
+   "x": "Der Kurssprung um rund 40 Prozent geht auf ein Studienupdate zurück, das die Beteiligten als ermutigend beschreiben. Die Studie läuft planmäßig weiter, bis genügend Daten für eine endgültige Wirksamkeitsbewertung vorliegen, der Grund für den Sprung ist also belegt, die Wirkung aber noch nicht bewiesen. Nach so starken Bewegungen sind Gewinnmitnahmen und Schwankungen in beide Richtungen typisch; Kursmarken nennt die Meldung nicht. Wichtig sind die nächsten Studiendaten. Bei hohen Kursschwankungen sind schnelle Ausschläge möglich.",
+   "r": "neutral",
+   "link": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-17T11:58:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "4f0079b79708b315",
+   "k": "usa",
+   "titel": "House sets Thursday morning vote to override Trump veto of second Epstein files bill",
+   "t": "Das US-Repräsentantenhaus will am Donnerstag über eine Überstimmung von Präsident Trumps Veto abstimmen. Das Gesetz würde das Justizministerium zur Veröffentlichung weiterer Akten im Fall Epstein verpflichten.",
+   "e": "Eine erfolgreiche Überstimmung wäre ein seltener Erfolg gegen ein Präsidentenveto und hätte innenpolitisches Gewicht.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/17/us-news/house-sets-thursday-morning-vote-to-override-trump-veto-of-second-epstein-files-bill/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-17T11:55:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "349514826046089c",
+   "k": "nrw",
+   "titel": "Märkischer Kreis News von heute: Was war heute im Märkischer Kreis los? - News.de",
+   "t": "Lokale Übersicht zu Nachrichten aus dem Märkischen Kreis; die Meldung enthält keine konkreten Details.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZzFSZFppWjNrM2tVblBocEpjeWktSVBKN1J6VmJLc1NQWmJleUo2WjVpbG9fZng5QlA1ZjJJcXdtXzJuWWt4Z3dCZU5RQjFTa2xrUVM2Z21MMVViZm0xTlhOWGF1UlJRa1JBLU9nY21mTHVaRWJ6NXZPb2w4VXlIWUwtREF5Z2RMcS1nOGdJb0VxWmpVRzFyTkpYb3RqNFU3YXVfQVZHU0d5VF9FaWMtcVhNMzZfSld4NmVxcGVpZklFT2c?oc=5",
+   "quelle": "News.de",
+   "zeit": "2026-12-17T11:54:26+00:00",
+   "tag": null
+  },
+  {
+   "id": "25c46c63522c3cd4",
+   "k": "welt",
+   "titel": "Skandal um «Steuerbremse» für Reiche in der Waadt: Parlamentskommission will keine Verantwortlichen benennen – aber zielt auf Pascal Broulis",
+   "t": "Eine Parlamentskommission im Kanton Waadt will keine Verantwortlichen benennen, zielt aber auf Finanzdirektor Pascal Broulis. Der Streit um eine Steuerpraxis für Reiche gilt als Auslöser der Regierungskrise um Valérie Dittli.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/schweiz/skandal-um-steuerbremse-fuer-reiche-in-der-waadt-parlamentskommission-will-keine-verantwortlichen-benennen-aber-zielt-auf-pascal-broulis-ld.10092988",
+   "quelle": "NZZ",
+   "zeit": "2026-12-17T11:49:33+00:00",
+   "tag": null
+  },
   {
    "id": "c37c31fe7ec96880",
    "k": "trading",
@@ -193,6 +262,70 @@
    "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "quelle": "Cointelegraph",
    "zeit": "2026-12-17T11:39:11+00:00",
+   "tag": null
+  },
+  {
+   "id": "51cebbf394fa7266",
+   "k": "deutschland",
+   "titel": "SPD-Vorsitz: SPD-Spitzenduo vor dem Start - Schwesig isst mit Merz",
+   "t": "Das designierte SPD-Spitzenduo Schwesig und Heil steht vor dem Start, nachdem der parteiinterne Machtkampf vorerst beendet ist. Die Folgen für die Koalition und den Kanzler sind offen.",
+   "e": "Der Führungswechsel betrifft die Stabilität der schwarz-roten Koalition.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/spd-vorsitz-spd-spitzenduo-vor-dem-start-schwesig-isst-mit-merz/100278478.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T11:39:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "2d2cc468a1775648",
+   "k": "trading",
+   "titel": "Asana, Inc. Announces Increase to Stock Repurchase Program - Nasdaq",
+   "t": "Asana hat eine Erhöhung seines Aktienrückkaufprogramms angekündigt.",
+   "e": "",
+   "tk": "ASAN",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZzhpa1Q5ampTVmROVGxnR2JOakg4ZTU5YUNxTGZtNHU4eUQ3WG0zQzdnbXBSTnBaMFp3Ylhmd29OQTJ1VjZsUXZtaHBpX2hjeEJRNEswT2syano5bHV5X1l3cjc5RkJvQTUyZDE4Y2trTVI5a0lGWmNsRGdaTXJvSGp3MG1GSWwtaFFCOEt3?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-17T11:39:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "64cfdb3ece1b3043",
+   "k": "trading",
+   "titel": "Gran Tierra Energy Inc. Announces Leadership Appointments and Right-Sized G&A to Deliver Its Canada and Azerbaijan Growth Portfolio - Nasdaq",
+   "t": "Gran Tierra Energy hat neue Führungspositionen besetzt und die Verwaltungskosten neu ausgerichtet, um das Wachstumsportfolio in Kanada und Aserbaidschan umzusetzen.",
+   "e": "",
+   "tk": "GTE",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYnZJZDRMYzhSNFM3YmVKWlA2ODlYLXVzNDNXZWcya05NZ2RBbmQtclYwbC1wNzNCSUVvYURNUHBsbDExNWpRVk0xZldsRmdqQlM3cEpma2JCUWRtVHJjVENzX0NqYnhHUVQyalAxeTlYZkxyaHVyWUgwWEpRemxqOWExOTItVmF0REFmYldLS3I3TTA1czYtWVFCdHY0SFNXcE1xVmczOFd3SHJWT0Y1YkRNREs3dmp5S3Rv?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-17T11:39:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "2789a939bde9dc08",
+   "k": "welt",
+   "titel": "Auswärtiges Amt: Lage in Syrien stabilisiert sich",
+   "t": "Der Lagebericht des Auswärtigen Amtes sieht eine verbesserte Sicherheitslage in Syrien. Ein vertrauliches Papier, das dem NDR vorliegt, zeigt laut Bericht zugleich, wie fragil die Lage ist.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/investigativ/ndr/syrien-lagebericht-auswaertiges-amt-102.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-17T11:38:47+00:00",
    "tag": null
   },
   {
@@ -305,6 +438,22 @@
    "link": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
    "quelle": "MarketWatch",
    "zeit": "2026-12-17T11:26:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "27017c0668529794",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Fußball-Derby und NHL: Polizei Düsseldorf will Fan-Krawalle verhindern - tagesschau.de",
+   "t": "Die Polizei Düsseldorf bereitet sich auf ein Fußball-Derby und ein NHL-Spiel vor, um Fan-Krawalle zu verhindern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUDZJWng1aHc5NWxhWGM1dlZ5TEU5T0h5NmYtWXNqeDA3am4zaHk2VVE0YmNRb0g1dEhNTDRsTUtpeUttWlpseEpNeldZcE1Jazl0aXg3MEtyY1VMNEo4UlBmMHd1MW11UjhGQlFaWFlxSm8wLWxJNWlyeFNqTHpjeGJkcUp4QW9ncW1iRXA3TkpWblI1OHJweGxNeTFmbUNpYlZOTE5JOUU4dFZVWmhfUlFpcWVoWURuWnF4X29RcHdvWkU1OG9BSzhTRlJ3MXVkc2FfXzF1b3ZlUjkxRWc?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-17T11:25:30+00:00",
    "tag": null
   },
   {
@@ -709,6 +858,22 @@
    "tag": null
   },
   {
+   "id": "27cb061db02953ba",
+   "k": "deutschland",
+   "titel": "Medienstaatsverträge: Was nach dem Kündigungsbeschluss in Sachsen-Anhalt offenbleibt",
+   "t": "Nach dem Kündigungsbeschluss in Sachsen-Anhalt bleibt offen, wie es mit den Medienstaatsverträgen weitergeht. Betroffen sind unter anderem MDR, ARD, ZDF und der Rundfunkbeitrag.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/update-debatte-landtag-kommission,kuendigung-rundfunkvertraege-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-17T10:41:56+00:00",
+   "tag": null
+  },
+  {
    "id": "712ad62b68f0a349",
    "k": "nrw",
    "titel": "Pflegekammer NRW erhöht Mitgliedsbeitrag 2027 auf 44 Euro - BibliomedPflege",
@@ -1042,6 +1207,22 @@
    "link": "https://www.handelsblatt.com/politik/international/philippinen-senat-spricht-vizepraesidentin-duterte-schuldig/100278601.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-17T10:02:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "4d41df0e5c8a7e2a",
+   "k": "finanzen",
+   "titel": "Stock Market Today: Dow, S&P 500, Nasdaq-100 Futures Sink After Fed Raises Rates and Signals More Hikes Ahead - InsuranceNewsNet",
+   "t": "Laut Schlagzeile sanken die US-Futures für Dow, S&P 500 und Nasdaq-100, nachdem die Fed die Zinsen angehoben und weitere Erhöhungen signalisiert hat.",
+   "e": "Eine Zinserhöhung wäre ein Kurswechsel gegenüber dem zuletzt erwarteten Zinssenkungstrend; das Datum der Meldung ist unklar und sollte geprüft werden.",
+   "tk": "",
+   "p": false,
+   "s": 8,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMFk0Q0VubG85UEZnRm45WHRRY05UVEM2aDQ1aktQbkl4TVFiZWJyekdaZUQyWVVBa3gzcEhSc212X1ZJeE5kUXVGMmJ0WU1UcTQ3ZUVCSmZrV1pyXzVwb3A3bWtQU0FIMW8wVkc4VnRsMFJHenBUbE9ISkJQb0VrRzUtU192M1kxQ0ZPaF9wc0tCY3hTV2JyTGlXUUYzMGplMTBER25hdHpKT1A3NlhCNEJYXzIzWU1ZamlzY2tTR3pmVmVBNV9DS3d4b19BLUNmTFMzRkhncXd5WVk?oc=5",
+   "quelle": "InsuranceNewsNet",
+   "zeit": "2026-12-17T10:01:48+00:00",
    "tag": null
   },
   {
@@ -6366,186 +6547,6 @@
    "quelle": "Tagesschau",
    "zeit": "2026-12-16T21:36:57+00:00",
    "tag": null
-  },
-  {
-   "id": "032f747937af36e3",
-   "k": "trading",
-   "titel": "MillerKnoll stock sinks 17% on weak guidance and earnings miss - Investing.com",
-   "t": "Die MillerKnoll-Aktie fällt um 17 Prozent, nachdem das Quartal die Erwartungen verfehlt und die Prognose schwach ausgefallen ist.",
-   "e": "",
-   "tk": "MLKN",
-   "p": true,
-   "s": 8,
-   "x": "Der Kurs fällt wegen des verfehlten Quartals und des schwachen Ausblicks, die Meldung nennt aber keine genauen Zahlen. Kurzfristig spricht der starke Abverkauf für weiteren Verkaufsdruck, eine Gegenbewegung nach einem so starken Einbruch ist aber ebenfalls möglich. Entscheidend sind die Kursmarken vor dem Einbruch und die Anpassung der Analystenschätzungen, die die Meldung nicht nennt. Die Datenlage ist knapp, die Einschätzung daher unsicher.",
-   "r": "baerisch",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOUNjQ0N1WFhFUk5fYm9EdVFqSktMRmNrUVNabnVxOEVIUWlLTzR0aW9sNElLTThxaGVkcmVzak84OXVGSmh6MENJVVUzVzBDTno5Yk8xTk0zb1dyM3ZzdEc2bzRFSG1YNGEwM0xVUngyQWktSU4xRE16UFpEYlkwS0Q5TXM3bndvWG51bm1pUXQtV0VGeGN3U2hPazhtbFZFZk96Qk1naFpIeml3cFE?oc=5",
-   "quelle": "Investing.com",
-   "zeit": "2026-12-16T21:32:47+00:00",
-   "tag": null,
-   "auch": [
-    "BigGo Finance"
-   ]
-  },
-  {
-   "id": "712e781c83da1370",
-   "k": "trading",
-   "titel": "Incentiv Kurs | Incentiv-Britische Pfund | CENT/GBP | aktueller Wechselkurs - Finanzen.net",
-   "t": "Kursseite für Incentiv (CENT) gegen das Britische Pfund mit aktuellem Wechselkurs. Es handelt sich um eine reine Datenseite ohne Nachricht.",
-   "e": "",
-   "tk": "CENT",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CVE9JR2RLdGVVaEc0U3ZCTF9EelBDb0owNmxMY2VBeWdORTNJdmdhdURYTjBzaUxQdXpZdml3WXlSSGE2UDhpZWx5djJfRlZhYmlXcU9hdm5sSjdHVmtpWmlhbk5nbEJMWVVRcjNn?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-16T21:31:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "212564e789fbc6b7",
-   "k": "usa",
-   "titel": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "t": "Dr. Oz, eine zentrale Figur im Kampf der Trump-Regierung gegen Betrug und Verschwendung im Gesundheitswesen, soll eine Ethik-Frist versäumt und Krankenhausanleihen am Tag einer Bundesfinanzierungsankündigung verkauft haben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-16T21:29:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "6f9d84d7fc37ffb8",
-   "k": "nrw",
-   "titel": "Märkischer Kreis - Presse-Service",
-   "t": "Märkischer Kreis Presse-Service",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uT1ZoZTVxUlptQVYxeHZNclBvZnlONzhkWnExN21scEY4alMyWDY5R3EzLWV0LS1oSzdJcEhlX2s5Zk1GSkFzRVh6RmFJTlNEdUU4ZzYzSTFWcS1RYlpwa1FIS2M0UTNrVlZWakJzYm1jZw?oc=5",
-   "quelle": "Presse-Service",
-   "zeit": "2026-12-16T21:27:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "93a77f73ad7d146b",
-   "k": "welt",
-   "titel": "Trump und Xi beraten über US-Chipexporte nach China - KarloBag.eu",
-   "t": "Trump und Xi beraten über US-Chipexporte nach China. Konkrete Ergebnisse werden in der Meldung nicht genannt.",
-   "e": "Chipexporte berühren Halbleiterwerte und den Handelskonflikt zwischen den USA und China.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTnZQVGROQXZ0YVUzaldjNjRCRnlaRl9vY0s3YVJkdHlOd2k5QzN2MUpTaDlLcDctclB0N0g3XzBCVzB4V2s4cEdBT3c1a2pnVzVjWGhiVU9tdnhJcnFUV0t1MHNMeFdJZkZBSUcxQVd5NHJHQkR3SGVLMVJva2tZV0RyZ29QdjI1NGtZc3FiTzBIWW9hRmczcGcxbDR6SHFxMERXRTRuZ2I3eU1ZSmo3c0lNNzJ0dk1f?oc=5",
-   "quelle": "KarloBag.eu",
-   "zeit": "2026-12-16T21:22:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "b17ff8401ea689af",
-   "k": "deutschland",
-   "titel": "„Wir stehen selbstverständlich zu Frauenhäusern“, verspricht Siegmund – und beklagt „Hysterie“",
-   "t": "Sachsen-Anhalts Ministerpräsident Ulrich Siegmund sagt zu, die Frauenhäuser zu finanzieren, nachdem Einrichtungen vor Schließungen gewarnt hatten. Die Kritik an seinen zuvor angekündigten Einsparungen nennt er Panikmache.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/article6b22fe0013d9c2a4b2c3e9b5/sachsen-anhalt-wir-stehen-selbstverstaendlich-zu-frauenhaeusern-verspricht-siegmund-und-beklagt-hysterie.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-16T21:21:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "9437e00a35ef2d1e",
-   "k": "trading",
-   "titel": "Coinbase Aktie: 57 Aktien-Perpetuals ohne Verfallsdatum gestartet, Kurs fällt um 4,7 Prozent – Stärkt das Coinbase im Derivategeschäft? - AktienCheck.de",
-   "t": "Coinbase hat 57 Aktien-Perpetuals ohne Verfallsdatum gestartet. Die Coinbase-Aktie verliert laut Bericht 4,7 Prozent.",
-   "e": "",
-   "tk": "COIN",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTjh6T2FKZ3RVdEVFdF9Rc2c3cUJrTk9zdkJfekl1YmlLclVldmxiTnBBdnU4WHBtQ1pmLWozNERuazdfT2xCZm9uUDFLREhBWERhTlk5RW4yZXJfTU84ZUdtYmdRWVF0NUlDdUdyXzUzUUZPcS1NeUQwb3ZUVTRGZ1VralR1QTVhc2hfdTRLYmdxWHdXRFVFek16V21MMWgwcV9xbi13ZjJVNWFNc0tv?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-16T21:19:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "ba341017857401ed",
-   "k": "finanzen",
-   "titel": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-   "t": "Rohstoffmärkte sind uneins über den Handel rund um die Uhr. Branchenvertreter warnen vor Risiken bei Ölterminkontrakten, während Rohöl-Kontrakte auf Hyperliquid im Monat 4,15 Milliarden Dollar Volumen erreichten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-16T21:19:53+00:00",
-   "tag": null
-  },
-  {
-   "id": "20e38ce1a6ddfe83",
-   "k": "trading",
-   "titel": "Foghorn Therapeutics Inc. Received Notice of Termination of Collaboration Agreement from Eli Lilly and Company - Nasdaq",
-   "t": "Foghorn Therapeutics hat eine Kündigungsmitteilung von Eli Lilly zur Kooperationsvereinbarung erhalten.",
-   "e": "",
-   "tk": "FHTX",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQllnVWQ1RjVUcWFFcy1WeTJRckJFaERYZEVxWW5vMW1rZmRIZVVIZGhWcmtFb3UwZ19rYWxON1ZBNVB2YUJVVXkxQXl1ZkRZZHIzTVZ1OEtIWWctTlNCbFhMOTJHN3JseElaQ0dDeklDNGRqY0JHbFVpSG9WMG00dktTajNRVWIyMjduQ1g3SVJnampkTTRIQ2Jxb2RkdWNnTmFBRVhORjJqVlJTQmw1S0ZOeHJZNmZZaE92T0xkYw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T21:19:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ab7d4253de9b2c86",
-   "k": "trading",
-   "titel": "Stitch Fix, Inc. Reports Voting Results from its 2026 Annual Meeting of Stockholders - Nasdaq",
-   "t": "Stitch Fix hat die Abstimmungsergebnisse seiner Hauptversammlung 2026 veröffentlicht.",
-   "e": "",
-   "tk": "SFIX",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM1JTVmJsZFc5aXNEVXhfY29ROVI1bGZ6c1FvNGVJekkyMGIyVndLRmRtMFNtdkZCTHl3SHVEZGRZbkpwMUhGQm5JRWxhOWxJaXVxUVR0a3ByM21JbWxhTWtSUlhYZ0QtYnNzbTloYmdsYnlZcWZqNmFydFp6SUhfN2NUaERvYzFrbU1sQktrTDczQlgybFNNcHZUWlc0RkpsT0xKcUFQWlVVUQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T21:19:00+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "b6c41b57e441d480",
-   "k": "trading",
-   "titel": "Trump Media Aktie: Bitcoin-Wallet um 39 Prozent geschrumpft, drei Einzahlungen bei Binance – Verkauft Trump Media Bitcoin? - AktienCheck.de",
-   "t": "Die Bitcoin-Wallet von Trump Media ist laut Bericht um 39 Prozent geschrumpft, zudem gab es drei Einzahlungen bei Binance. Ob Bitcoin verkauft wurde, ist nicht belegt.",
-   "e": "",
-   "tk": "DJT, BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQi16S2JObjhjSnlab3Y2dHk0QmdsSGZzTHdLRkFZTmktTE9GQnFwTkt2WGxfeFlnYmxGV1RoSk1kZ2p4SVdjc3FWOElFcGZrWTlXTGNUbjZGZExDLV9DdXJ4cDQzcWpPeDdHbnoyS2drNnJ5bDNPeW1mMHNmLUVxYnJXaXdaUl9vbDZuamkzUjVUUWRMM3dLcGhXVmxINDg0TG1xUHdqY0tXd0FYOUIzRQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-16T21:18:53+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6553,7 +6554,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 37
+    "n": 36
    },
    {
     "name": "Tagesschau Inland",
@@ -6583,7 +6584,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 33
+    "n": 32
    },
    {
     "name": "FAZ Finanzen",
@@ -6654,7 +6655,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "The Block",
@@ -6690,18 +6691,21 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 25
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6710,13 +6714,14 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 33
+    "n": 34
    },
    {
     "name": "Google News NRW",
@@ -6735,13 +6740,12 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
