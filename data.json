@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-17T16:16:36.084898+00:00",
+ "aktualisiert": "2026-12-17T16:31:19.176400+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "127,36 €",
-   "delta": 2.668387988161025
+   "wert": "127,50 €",
+   "delta": 2.7852810528878225
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,61 €",
-   "delta": 3.4362866457463337
+   "wert": "44,62 €",
+   "delta": 3.447880042590734
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.496 $",
-   "delta": 6.402901839691837
+   "wert": "45.554 $",
+   "delta": 6.824934815206713
   },
   {
    "name": "Ethereum",
    "wert": "1.467 $",
-   "delta": 11.595476099635588
+   "delta": 12.090358456825474
   },
   {
    "name": "Gold",
-   "wert": "3.690 $",
-   "delta": 1.4098040695694758
+   "wert": "3.697 $",
+   "delta": 1.60217517834349
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.146",
-   "delta": 2.460968614532222
+   "wert": "7.158",
+   "delta": 2.631457049806918
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.153",
-   "delta": 3.430462426008307
+   "wert": "27.207",
+   "delta": 3.6360871494368174
   },
   {
    "name": "DAX",
-   "wert": "25.152",
-   "delta": 1.3218627073389166
+   "wert": "25.157",
+   "delta": 1.3453889255847784
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "21,16",
-   "delta": -10.980228891460552
+   "wert": "20,97",
+   "delta": -11.77955575869224
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.496 $",
-   "delta": 6.402901839691837
+   "wert": "45.554 $",
+   "delta": 6.824934815206713
   },
   {
    "name": "Ethereum",
    "wert": "1.467 $",
-   "delta": 11.595476099635588
+   "delta": 12.090358456825474
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": 6.793828215641527
+   "delta": 7.271756147502728
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,75 $",
-   "delta": 3.0763387474703308
+   "wert": "80,86 $",
+   "delta": 3.216752335856987
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,118 @@
  },
  "items": [
   {
+   "id": "e5b7c994bd199568",
+   "k": "trading",
+   "titel": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+   "t": "S&P Global hat Ethereum in seinem Blockchain-Risikobericht die beste Bewertung gegeben, vor Solana, Arbitrum und Base. Base landet auf dem letzten Platz.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+   "quelle": "The Block",
+   "zeit": "2026-12-17T16:28:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "993fc23b441857f0",
+   "k": "trading",
+   "titel": "Bitcoin & Co. heute: Alle Kursbewegungen auf einen Blick - Finanzen.net",
+   "t": "Finanzen.net gibt einen Überblick über die aktuellen Kursbewegungen von Bitcoin und anderen Kryptowährungen.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa2NnZDMxN2FIOHgwWjVfNzI3TU94alZUOTlZXzNGSkFYZFVORjJ0QkpEZ3RfZEcwbkJveVVGUlUyeHM4dzNudm1wMU4wWTZLQkVrVU91ZG9abXMxQ2tXZzRTTS1nN1oxTWxKNHRoYnhtbFJ1SnhGNjVuZHF0RHBYenktTTRuUkliVElLY2tZZjR1ZUxVb243TWlPcEpmd19UcktFQWVWcw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-17T16:23:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "8d2a5a90b2615fb5",
+   "k": "deutschland",
+   "titel": "Deep Read: Wie ein Drohnenbauer im Visier Moskaus um Millionen wirbt",
+   "t": "Der Drohnenbauer Donaustahl wirbt nach mutmaßlichen Anschlagsplänen seines Gründers Stefan Thumann erneut um Geld von Kleinanlegern. Der Bericht fragt nach der Sicherheit dieser Geldanlage.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-wie-ein-drohnenbauer-im-visier-moskaus-um-millionen-wirbt/100278209.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T16:21:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "be92d2df18cfef49",
+   "k": "trading",
+   "titel": "Earnings call transcript: FuelCell Energy misses Q4 2026 EPS, stock slips - Investing.com",
+   "t": "FuelCell Energy hat das vierte Quartal laut Investing.com mit einem EPS-Wert unter den Erwartungen abgeschlossen, die Aktie gibt nach.",
+   "e": "",
+   "tk": "FCEL",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTU9kaDhQYlZtYS1oMkZSOE5aNV9sX2ljWVVoeGx3N3dPam9QNU9UWkk1b1ZrZGZ2cVRURjc3eFBVbEk2MDJNVnNvUDJtTnVISlZmVXdMVnNtZkM3akFOQzhvWnBGRE9MMGp1SFR3M1llR0JPTzF4QXd2d3FpMzFkV0hEZXBvZkQwdXBaSVN3YnpRX0o2c0RvRzdva0Z1SmJOT1lrQ1dxdzJjZ2pEZklEWDJPRlJ4THo0WlAweWUtUXJoZ0dqM0E?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-17T16:20:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "606f6372822a70d3",
+   "k": "finanzen",
+   "titel": "Federal Reserve Ends Enforcement Action Against Peoples-Marion Bancorp and Peoples Bank - Mirage News",
+   "t": "Die US-Notenbank Fed hat ihre Enforcement-Maßnahme gegen Peoples-Marion Bancorp und Peoples Bank beendet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE14N2pJc1pTWDBpX2p0T21TYTdqNzk1cWNpN1pKWnhJc0RwS0M0cm5vM29YMS1jcEJjYjg4YkczLW00aGVQMEhXY0c3bGxRM2VyakotUW4waXJ3V1NweFZ5XzRqMFp6VkdhVlhCQlVFcVl3czRoQzk2dDJPU0VrWXAxdWNvUFlOLW1R?oc=5",
+   "quelle": "Mirage News",
+   "zeit": "2026-12-17T16:20:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "079167ef8d300438",
+   "k": "deutschland",
+   "titel": "Bundeswehr: Heer kooperiert enger mit der Ukraine – Kampfhandlungen aber ausgeschlossen",
+   "t": "Das Heer vertieft die Zusammenarbeit mit der ukrainischen Armee, unter anderem durch Patenschaftsverbände. Kampfhandlungen sind ausgeschlossen, Ausbildungsmissionen in der Ukraine sind möglich.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundeswehr-heer-kooperiert-enger-mit-der-ukraine-keine-kampfhandlungen/100278707.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T16:19:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "8681c5ea3d722140",
+   "k": "deutschland",
+   "titel": "Schwesig und Heil treten bei Wahl für SPD-Parteispitze an",
+   "t": "Manuela Schwesig und Hubertus Heil treten bei der Wahl zur SPD-Parteispitze an.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1703076.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-17T16:14:58+00:00",
+   "tag": null
+  },
+  {
    "id": "b34222136a581f61",
    "k": "nrw",
    "titel": "Vermisster Zehnjähriger gefunden – Ermittlungen wegen möglichen Missbrauchs",
@@ -148,6 +265,22 @@
    "tag": null
   },
   {
+   "id": "050e89ac566ced4f",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Geflügelpest in Stemwede: Sperrzone eingerichtet - n-tv.de",
+   "t": "In Stemwede im Kreis Minden-Lübbecke wurde die Geflügelpest nachgewiesen. Die Behörden haben eine Sperrzone eingerichtet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMGFTdm5lYlBNN0FHdGhaVFdUdXhRSmlYS0VSdFpvV1I1ZG5aX2ZZY3lJUTd2czVRdUJpaDZsTUtmb3Jibno5Q0JOOWpDamtqNG5OcDJQVllDa1ZTeVc3bEJ2cUYtajRaRzhDY1Q0NUVBUHJnUVVyWl85Z3pTcVY5aHRRTlVrOUdkUTlMZU0wYWZYWEdTbjZxZ014SEZnRmRad19oeWV3ZW9kbFladV9jSWhad0JTUQ?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-17T16:11:47+00:00",
+   "tag": null
+  },
+  {
    "id": "f21be80d1aebcb7f",
    "k": "usa",
    "titel": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
@@ -161,6 +294,22 @@
    "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
    "quelle": "CNBC",
    "zeit": "2026-12-17T16:08:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "60516c400a4d0e63",
+   "k": "trading",
+   "titel": "Micron-Aktie vor Quartalszahlen: Folgt auf Apple-Deal und KI-Offensive der nächste Kurssprung? - boerse.de",
+   "t": "Vor den Quartalszahlen von Micron wird über einen möglichen Kursanstieg nach dem Apple-Deal und der KI-Offensive des Chipherstellers spekuliert.",
+   "e": "",
+   "tk": "MU",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWTF4VFhhZ0V2VUVNUW9YZ0kxb3pUN2RYSlk5YlVNTVNnZ0N6T2Jlb3l4N1M5cF9HODk3UENnWi02b0NjcGtIbkIxOWFhU0s3SEZ3NXBzN25wbW1vVzB3VXYzNk80LVdBdE9rQUhiZHhKMXQ0dnhSZl84czhfeWFRT01IWkdNbFlRdUh0cE9KMEstRXV6akstZ2VwXzJUMDRnQlNmc2cwY093NFJaY2d0TzV1dzd4OWtCWHlheEszaGZuN3JadUpuSmlhVHBuM3BjZEHSAdcBQVVfeXFMTTZkSWFSRGttZUdIQW41Y2kwanJlbEt0eVExRE52NXhYQ0pYMDdHc3dTR0dneE1LMTRWaHk4c0N3ai1kdEphcEJnOXNnc2J1VXhxbk9VVkxxQjcwaW14X205eTdMekFQQlQtQ0dwNGdpSTM4a2lpX21oLUROTTdRcThJNVB1dlZUQjVYRWFTZ0N5Nms4Ty1Dam5PZk1tQklkbFdWNk5pLUxGakluTnBpUFQ1UFh1Z0dQb3AwbDFUNjF5ekF2MU9fdzNnVEYtQUhad0YyY3pTYk0?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-17T16:07:00+00:00",
    "tag": null
   },
   {
@@ -193,6 +342,22 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSUJmNnZRWnNoRm9GV1YxYTViMGR4NVBBVmVPVHJxakptM0Zzel9SaURlMTZZVElMYUttN2VvT1EtVWZlMkp5ODNzeHFuMnFNMGc2cEo5Z3JtaXBvdk9MS0ZzQnl6NHFweUlVX3BKRTJVSDF5eFJySGZPQjh4d0VBbndTcmtwdUVLQWt4TTZSa19mdVZXODlWZkp5cGtVV2d2aDVr?oc=5",
    "quelle": "LYNX Online Broker",
    "zeit": "2026-12-17T16:03:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "645546077d6346ce",
+   "k": "trading",
+   "titel": "Warum steigt Bitcoin? Short Squeeze hebt BTC um 8 % vom Tief - CoinMarketCap",
+   "t": "Bitcoin hat sich um rund 8 Prozent vom Tief erholt, nachdem ein Short Squeeze Leerverkäufer zum Eindecken gezwungen hat. Zugleich wurden in 24 Stunden Krypto-Derivate im Wert von mehr als 500 Millionen Dollar liquidiert.",
+   "e": "Der Anstieg ist eher technisch durch Zwangseindeckungen getrieben als Ausdruck eines neuen fundamentalen Impulses.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVV9FS3A1ODZ2RGE1cWVkVWFfSEpZUkdScV9FcHg5UTdTVXUwQVJ3WGlSelVRb280M2Y0VU5JU3E0X080MVBNenJIYzFSWVA3amp3bWdxSnZaa0VfUG1qOUtJcVJxVzZQNTdzZThlOHZPVW51aHhINzVualdON09JMWN5Sk00MWxYelE?oc=5",
+   "quelle": "CoinMarketCap",
+   "zeit": "2026-12-17T16:02:21+00:00",
    "tag": null
   },
   {
@@ -1009,6 +1174,22 @@
    "link": "https://www.wsj.com/world/middle-east/israel-debates-its-position-in-syria-after-errant-strike-kills-u-n-troops-a85934ff?mod=rss_worldnews",
    "quelle": "WSJ Welt",
    "zeit": "2026-12-17T15:12:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "4551476c7b5d8e04",
+   "k": "welt",
+   "titel": "Nach Treffen mit Xi Jinping: China legt Donald Trump heikle Aussagen zu Taiwan in den Mund - HNA",
+   "t": "Nach dem Treffen mit Xi Jinping legt China Donald Trump laut HNA Aussagen zu Taiwan in den Mund, die dieser so nicht gemacht hat.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdzlWTmIyLWN0MzlmNXJHSnM4NVFKVGh2MlFFaF9OVHQzSnUyTHRockdvZkktR2hHZk9BVVc3dXlDd214MjBoeVlvR08wN01ud3hXb0F1d2QzQ0JUOVFFazJfZXpDVkpPdGk0MGUzWjdvLVF0TVFBRHFCVzlBaks1OTIyLXBnOF9YZUpvQUxWNVhsek1SZm1ScTcyLTFkOEZXcFE?oc=5",
+   "quelle": "HNA",
+   "zeit": "2026-12-17T15:10:36+00:00",
    "tag": null
   },
   {
@@ -1829,6 +2010,22 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTktfbDg3M2tELUI3d0dUUF93S0pRcGY5amxFaUhJMjdScU5scEpRcVhRblRqNXVrWkpoYlBFRUJsSXgtU2NjZUphRm5yRTNqUG94aC1KQm96eXB0WHlMVFRNMTlGSHhaMlFoNGNxWk9JY3hVN3FDNzBYUDdISHNvSUVCWV9RWWxlR181V3JEQ2l2Y1k3ellNWjBXS0FQaE9qUGFKOGJ4MkNfUnZBSEkyZURLVQ?oc=5",
    "quelle": "Bloomberg.com",
    "zeit": "2026-12-17T14:06:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "d704ae340c4d958e",
+   "k": "nrw",
+   "titel": "Neues NRW-Portal erleichtert die Suche nach Verwaltungsleistungen - Stadt Schwerte",
+   "t": "Die Stadt Schwerte informiert über ein neues NRW-Portal, das die Suche nach Verwaltungsleistungen erleichtert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORWNaN0JHUFZ6NGlSNjFUQm9BRTdFVHdUcVlsZnpmY3lLbHdMY3JoNlVEN2R2MnVyYXN4TzRTQXlGS3J6ZW5femViZHRrMmwzekdlZHB3eHQ3WElBeUgxSjBkYzZGYVpkQmdiUmluZ3A0SGJUN0NnY1NGV2tmazVzMmh4S1BqS0tPU1Q5TUZtbTExcFFnUmJiRm5GNVgzZFhURVNvUXpTNWtCVVpzY3RwVjBWV1FYa21PNldUbXNVLWlxeC04NVRfUW5SRUxUdFpQNWFQaGRUZ0ZjNGhWQW1kdl93Uk8zVTBlVTBWTFRweTdHbjNkRFZtWWpiUENKUHM?oc=5",
+   "quelle": "Stadt Schwerte",
+   "zeit": "2026-12-17T14:05:49+00:00",
    "tag": null
   },
   {
@@ -6085,7 +6282,8 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObE1kZnZFUnpncnM2TkVkU21kc1NMd21tS0MzdWVyQ1l0c0tOTWxMam1ySWpWRFlPTmV5aTNOUHBabTJESDRUbkU4UGpBbXQyeXQtODNFeXRQSGo5a0lpOEZ2dG9LZ3RPWWNnUVNqRmdYeVZ4WS1EOG5JWHY0UnlsWGdUMmpOdzNOWUpCeUVTRnVMRFdVeXBHaVNUZzM0WkMtWXJB?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-17T08:26:40+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "2f478fa189de55f9",
@@ -6358,198 +6556,6 @@
    "quelle": "Newsflash24",
    "zeit": "2026-12-17T08:08:00+00:00",
    "tag": null
-  },
-  {
-   "id": "28d937ba02b4ce49",
-   "k": "trading",
-   "titel": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-   "t": "ExxonMobil investiert 14,5 Milliarden Dollar in Papua-Neuguinea. Ziel ist, die LNG-Produktion nahezu zu verdoppeln und den asiatischen Markt zu beliefern.",
-   "e": "",
-   "tk": "XOM",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-17T08:01:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "5977e3851961f788",
-   "k": "finanzen",
-   "titel": "DAX vor EZB-Entscheid wieder über 25.000 – KI-Trade schiebt Infineon an - Der Aktionär",
-   "t": "Der DAX steigt vor dem EZB-Zinsentscheid wieder ueber 25.000 Punkte, getrieben vom KI-Trade bei Infineon.",
-   "e": "Der Zinsentscheid der EZB ist der zentrale Termin des Tages fuer die Boersenlage.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdWhySGVOdDVLLUk4WFBKMjdaeUkzNXVFWkV3NnJzZmNSVmgwRHFaLU9BdXJqempXd1MxMkNzZmhlUF9qUll4a29LUGpTNW1zR004U0oyaVlwS1RMM1ZPWmo4RDJBaEtxd1dNZlZVUkNFS1lxNzE4eW9QaGNJOTEzT1IwbWROYUt4SjJMSHRnaEtVVGdaRW53WEtqUm9reDdsd0VJeE5YV0Y4UXNuLVhIN25ZcFNhekt5X3RZeTdpSFZRVEc1dDNneXN6RWhhQmNPV2hjRmJCcw?oc=5",
-   "quelle": "Der Aktionär",
-   "zeit": "2026-12-17T08:00:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "3e8dbca43a4e4ef6",
-   "k": "finanzen",
-   "titel": "BoE dürfte den Leitzins auf 4,25% erhöhen, während die Märkte Hinweise zur Geldpolitik beobachten - TradingView",
-   "t": "Die Bank of England duerfte den Leitzins auf 4,25 Prozent anheben. Die Maerkte achten auf Hinweise zur kuenftigen Geldpolitik.",
-   "e": "Eine britische Zinserhoehung in einem Umfeld steigender Zinsen ist auch fuer Waehrungs- und Anleihemaerkte relevant.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HWjZvSVZmTnY0Mzh0TmxsNFpZd0I1NC1Sd3ZqLWZSVkRKMkU3SmhWSHR1N2hqT2FpZksyR2JqdXhCUmktdXpGa01CdndXb3VyeENmaFlZMlBLbzBlQXR4bjdBYzJ0ZElB?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-17T08:00:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "82fd09dfec1a369d",
-   "k": "deutschland",
-   "titel": "50 Kraftwerke reichen nicht – Deutschland droht ein Stromproblem von historischem Ausmaß",
-   "t": "Die Bundesnetzagentur warnt, dass Deutschland trotz neuer Kraftwerke seine Standards fuer eine sichere Stromversorgung verfehlen koennte.",
-   "e": "Die Luecke zwischen geplanten Kraftwerken und Versorgungssicherheit betrifft auch den Industriestandort NRW.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b229cb303a87499c1e43a88/netzagentur-prognose-50-kraftwerke-reichen-nicht-deutschland-droht-ein-stromproblem-von-historischem-ausmass.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-17T08:00:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "f2132fbc0fdbf889",
-   "k": "deutschland",
-   "titel": "Debatte um künftigen SPD-Co-Vorsitzenden: NRW-Politiker Ott fordert Kandidat Heil auf, Skeptiker in der Partei zu überzeugen - Deutschlandfunk",
-   "t": "NRW-Politiker Ott fordert Hubertus Heil auf, Skeptiker in der SPD zu ueberzeugen. Heil soll neben Manuela Schwesig SPD-Co-Vorsitzender werden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVHI4aEhxMmlId0ZHUTdEakFHZTlUY0s3aEpFYkdYV18zVy1UNXowT0xpa0NDdWpLNzA4QTRLMW1Ia0V1aDFTLVh6YWdYRnQ2UzZWTzNmNFc5blpVRXRlMU00VFB4WmZQS1RGT0o0b1lMTVRYZlk0cFVhY19CdjUyX01Cckx2UWtycDdwNXRQTVczUnI0bXh4c2FuT3hlU1BZNVJER2p5UXZKb1o1QVd2dHNBZDJBZjVudXEwWFplVGY5cEw2U2R2SHRjcVRSMXR3RlJBOS1QRQ?oc=5",
-   "quelle": "Deutschlandfunk",
-   "zeit": "2026-12-17T08:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "bd1ab7fd627a06e3",
-   "k": "trading",
-   "titel": "Diese Bitcoin-Kapitulation hat ein Inflationsproblem, das 2018 fehlte, sagt Cowen - Yahoo! Finanzen Deutschland",
-   "t": "Analyst Cowen sieht bei der aktuellen Bitcoin-Kapitulation ein Inflationsproblem, das es 2018 nicht gab.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2FoT1NLaTAxSy02OE5uU1F0R2ZoTk1BRktkbnNRVmZCZFAtM21LMVkycnN1Y1RkXzlxVFBQcHAtSDVaMzU0elROWG1nRWI2Umd5d2h4b3BtRjBtTUJpb0ZqWmRGa09JZFc2bjJiUWl6VU1sWjM4b3Z3ZkJZOTZPYW5xc2NKWHJGS2VhNm9GRnN6YTlYcDV0NjhYM18za0dfTEdIQWY1WQ?oc=5",
-   "quelle": "Yahoo! Finanzen Deutschland",
-   "zeit": "2026-12-17T08:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ab3d04cb34d15036",
-   "k": "nrw",
-   "titel": "Musikschule Iserlohn: Volles Programm auch im kommenden Jahr - Ikz-online",
-   "t": "Die Musikschule Iserlohn kuendigt ihr umfangreiches Programm auch fuer das kommende Jahr an.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQzJtYWhnWUV0WXU1NnIwNXBPS29mUVNwNGczYi1kc1hlaUUzd3JKRlctVWx0d00xSVpoaVM3RGItOFVGWklFZFlubm8wYlFpenVnN29QNFIzcHhsZC16V2kyMk50WDg5QkdqR3lRODdSSGpGWHMtbjJzalRGeWZfWWRQWGJqN3VYczRvQTV4VW01ZUZZcDJfWVpLSlNMbHI3UzQzamVwZExSMzE4NnFQeHVnQlB0RnN1eUdNRkE5aUZBUQ?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-17T08:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "8e6c3a162caefbbd",
-   "k": "trading",
-   "titel": "Tabakbranche: Imperial Brands weist drittes Übernahmeangebot zurück",
-   "t": "Imperial Brands lehnt den dritten Uebernahmevorstoss von Altria und Japan Tobacco ab. 38 Pfund je Aktie seien zu wenig, der Verwaltungsrat zeigt sich aber gespraechsbereit.",
-   "e": "Die bisherigen Angebote sind gescheitert, ob ein hoeherer Preis folgt, ist offen.",
-   "tk": "IMB",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/tabakbranche-imperial-brands-weist-drittes-uebernahmeangebot-zurueck/100278518.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T07:55:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "62883a37b4b865cf",
-   "k": "deutschland",
-   "titel": "Haushaltssperre: Frauenhäuser in Sachsen-Anhalt vor dem Aus?",
-   "t": "In Sachsen-Anhalt droht Frauenhäusern wegen einer von der AfD-Minderheitsregierung verhängten Haushaltssperre das Aus. Erste Einrichtungen haben vorsorglich Kündigungen ausgesprochen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/inland/regional/sachsenanhalt/haushaltssperre-frauenhauser-kuerzungen,finanzierung-keundigungen-beratungsstellen-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-17T07:53:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "da8ddf789139b6d7",
-   "k": "finanzen",
-   "titel": "Renes Market Minutes - Ein Hoffnungsschimmer am EZB-Day! - stock3",
-   "t": "Marktüberblick zum EZB-Tag mit einem vorsichtig positiven Ausblick auf die Börsenstimmung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUlrcmt2U3FvZ3pqLUphbWNiWkdCMFRMcmtmbE5YbXNYOGFtaUFBSTM1dGo3czM3a2VnS1NENE9zLXBBcFlGSnJpU01ZaGJQU25Fc1MyUEVwajlQN1ZhQWZnbG1ZaWpKdERzT3dsT3ROMHljdG1TSVJGX21JbTNYWjgyOEJLd3pXTG02OExiSQ?oc=5",
-   "quelle": "stock3",
-   "zeit": "2026-12-17T07:51:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "9399f845967e5629",
-   "k": "deutschland",
-   "titel": "Unfälle: Neun teils Schwerverletzte bei Unfall mit Kleinbus - STERN.de",
-   "t": "Bei einem Unfall mit einem Kleinbus wurden neun Menschen teils schwer verletzt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWC1CWXJBc3hUb2FaR3Mxd1ZNYmNrdlRmLTZURDk4N0FLSlF4VkotSkR1UEc2S2JsalFLeDJ6cUtjbTlaMzVsd2d2eUI0V3d3dXVGS3g0ZTV4WmlzZW5Bbk15T0QtUldSNWdzUFI4MU1yR2tQLVRoUTI0NHBJbUs4TGxXRlhZbUxvMzVwU1lXWWVJQnd2Z19jb1VNSC1OdTY2cEZLbUFvb2NFS1kycVM3NmhZSkRhTG9oX0ZtWWlMb3ZUTjJHRlJiR1plVnQyY1RRdS00?oc=5",
-   "quelle": "STERN.de",
-   "zeit": "2026-12-17T07:47:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "7e32adc5968d4936",
-   "k": "deutschland",
-   "titel": "„Wenn wir an der Stelle weich sind, werden es nicht weniger Schiffe, sondern es werden mehr“",
-   "t": "Verteidigungspolitikerin Strack-Zimmermann (FDP) fordert von Verkehrsminister Dobrindt Maßnahmen gegen die russische Schattenflotte in der Ostsee.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/video6b238dc313d9c2a4b2c3ef57/russische-schattenflotte-wenn-wir-an-der-stelle-weich-sind-werden-es-nicht-weniger-schiffe-sondern-es-werden-mehr.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-17T07:45:49+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6562,7 +6568,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 26
+    "n": 25
    },
    {
     "name": "Tagesschau Ausland",
@@ -6587,7 +6593,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 36
+    "n": 37
    },
    {
     "name": "FAZ Finanzen",
@@ -6658,7 +6664,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "The Block",
@@ -6720,7 +6726,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 32
+    "n": 31
    },
    {
     "name": "Google News NRW",
@@ -6735,7 +6741,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 17
+    "n": 19
    },
    {
     "name": "Google News Fed",
@@ -6743,9 +6749,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
