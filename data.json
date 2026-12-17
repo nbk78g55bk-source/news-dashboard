@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T05:01:55.890186+00:00",
+ "aktualisiert": "2026-12-17T05:16:06.634473+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.977 $",
-   "delta": -0.020177544980875758
+   "wert": "44.975 $",
+   "delta": 0.01006990473695498
   },
   {
    "name": "Ethereum",
    "wert": "1.395 $",
-   "delta": -0.9084941215422776
+   "delta": -0.8735955148034475
   },
   {
    "name": "Gold",
-   "wert": "3.699 $",
-   "delta": -1.0566891368429698
+   "wert": "3.697 $",
+   "delta": 1.60217517834349
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,50 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.977 $",
-   "delta": -0.020177544980875758
+   "wert": "44.975 $",
+   "delta": 0.01006990473695498
   },
   {
    "name": "Ethereum",
    "wert": "1.395 $",
-   "delta": -0.9084941215422776
+   "delta": -0.8735955148034475
   },
   {
    "name": "Solana",
    "wert": "55 $",
-   "delta": -0.847096400528791
+   "delta": -0.771890204292314
   },
   {
    "name": "Rohöl WTI",
-   "wert": "79,89 $",
-   "delta": 5.0078839080549775
+   "wert": "79,90 $",
+   "delta": 1.991324655391713
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,86 @@
   ]
  },
  "items": [
+  {
+   "id": "18148638c03e3380",
+   "k": "trading",
+   "titel": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+   "t": "Der US-Bundesstaat Nebraska verklagt Crypto.com (Betreiber OG.com) und Underdog wegen Sportwetten-Angeboten über Prediction Markets. Die Klagen zielen auf einstweilige Verfuegungen gegen das Angebot.",
+   "e": "",
+   "tk": "CRO",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+   "quelle": "The Block",
+   "zeit": "2026-12-17T05:09:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "adbdfa133edee695",
+   "k": "deutschland",
+   "titel": "Missbrauch von Kassenleistungen: Teure Geschenke",
+   "t": "Recherchen von NDR, WDR und SZ zeigen, dass dubiose Firmen Hilfsmittel wie Bettauflagen an Pflegebeduerftige schicken und die Krankenkassen dafuer zahlen. Das Modell eroeffnet Betrugsmoeglichkeiten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/investigativ/ndr-wdr/pflegeboxen-krankenkassen-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-17T05:00:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "331535a363f7eba3",
+   "k": "deutschland",
+   "titel": "Hells Angels und Neonazis: Verfassungsschutz warnt vor Bedrohungspotenzial",
+   "t": "Der Verfassungsschutz warnt vor dem Bedrohungspotenzial, das aus Verbindungen zwischen Hells Angels und Neonazis entsteht. Recherchen zeigen Verbindungen bis in die Politik, besonders in Sachsen-Anhalt.",
+   "e": "Die Verflechtung von organisierter Kriminalitaet und Rechtsextremismus wird von den Sicherheitsbehoerden als wachsende Gefahr eingestuft.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/investigativ/monitor/organisierte-kriminalitaet-hells-angels-neonazis-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-17T05:00:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "d7b45acef557b328",
+   "k": "welt",
+   "titel": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+   "t": "Vier Menschen aus Peru reichen eine Klimaklage gegen RWE ein. Sie fordern Schutz vor einer moeglichen Flutkatastrophe durch einen Gletschersee und eine Kostenbeteiligung des Konzerns.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-17T05:00:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "63a5ee3bfdef36d1",
+   "k": "usa",
+   "titel": "Epstein-Skandal: Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
+   "t": "US-Praesident Trump hat ein Veto gegen ein neues Gesetz zur Aufarbeitung des Epstein-Missbrauchsskandals eingelegt.",
+   "e": "Trump hatte vor gut einem Jahr ein Gesetz zur Freigabe der Epstein-Akten unterzeichnet; das neue Veto ist ein weiterer Konflikt um Transparenz.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/epstein-skandal-trump-legt-veto-gegen-gesetz-zur-epstein-aufarbeitung-ein/100278490.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T04:56:26+00:00",
+   "tag": null
+  },
   {
    "id": "824bc1867de12493",
    "k": "usa",
@@ -753,6 +838,22 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSjBUMUJOY2EtcDM5bkpZY3FlT2VMQnF3MEtLNWRjUE5XRTZGSlI2QzUycUdsXy1SSHJCWUlKUWhqT05xN1NVLUh4eElEb1Z4V1lUZjNVVHRCWWtLcHBlRURQTjcyZHFJQlZma05zaHN6V2FkdHhqQlE5LVBrbzF4TDdvWXlHSlUwSTJzN25hRk1YVUg2ZllIQjlLdFAxRVM4UWc?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-17T02:59:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "3ae79ca758e30f55",
+   "k": "finanzen",
+   "titel": "US Federal Reserve Bank Of New York Introduces Three New Reference Rates - Legal 500",
+   "t": "Die Federal Reserve Bank of New York fuehrt drei neue Referenzzinssaetze ein.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaEpYdlJTbXJkN1RBSjdxVER2WktJSDlXOHhUVkh0WkN4eER5c3pRTmphcXpfX1l5emc3a1I5cHpoczdkVl9jT0plS2E3eUZ3bGd5eUthX2xKb092YW96VlBMdEFObndOSFJUQndoMzZJQlQ2ME1aTEhuVWRPOWYzNlRJakJDc3ZxUG5xUGlod0I3Q1pTejlQcHpGRmh1N2o5RU43NE41TEY0czBuOW9BUGhOT01uT2UzZEs5X0dybWlDbmhCb2lLZ094cndCN2RHTTM0YnJkazBlUmYzQ0pwSloyZw?oc=5",
+   "quelle": "Legal 500",
+   "zeit": "2026-12-17T02:53:24+00:00",
    "tag": null
   },
   {
@@ -4188,7 +4289,10 @@
    "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "quelle": "Cointelegraph",
    "zeit": "2026-12-16T18:17:25+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "Blocktrainer"
+   ]
   },
   {
    "id": "bc3b866fbb228311",
@@ -6452,105 +6556,6 @@
    "zeit": "2026-12-16T15:09:16+00:00",
    "tag": null,
    "auch": []
-  },
-  {
-   "id": "a93a2a5ede0be9ee",
-   "k": "trading",
-   "titel": "Deutsche Telekom Aktie News: Deutsche Telekom am Nachmittag mit KursVerlusten - Finanzen.net",
-   "t": "Die Deutsche-Telekom-Aktie gab am Nachmittag nach. Ein konkreter Auslöser wird in der Meldung nicht genannt.",
-   "e": "",
-   "tk": "DTE",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYkQyMjJXY2JSZmNGZG13T0lydXljakNzbkNiLTVQdlNHVnE2bHN6V2ZaSWd0SlhseVpjU2JHM3hKSzF3bVloVVBvRVZ0VFFmTHF3YUF0NDVEbnE5b0JCVXd3ZDN3eXR6YkZVbkVSUEZpWVREaVF0M09YNUZGcWg2S1Z1VlNkOS1FQmxPdUM5OWNFMzJMRldlcVI4aDM2Zw?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-16T15:09:15+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "e04526db64d7c9f8",
-   "k": "trading",
-   "titel": "Henkel vz Aktie News: Henkel vz tendiert am Nachmittag tiefer - Finanzen.net",
-   "t": "Die Henkel-Vorzugsaktie tendiert am Nachmittag schwächer. Konkrete Auslöser nennt die Meldung nicht.",
-   "e": "",
-   "tk": "HEN3",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUEtuVmNSc1ZVcFJQa2JWWnh6MnlHZERLQl9vS1J5VzNLQXd1NjE3SkJMQUphcXJoLXZXZVFPZFNWTTg5N2N6MHpKMkFZMWRnVUF5Q0o2NDFNWlZmTVZBN1pNQnlzeDZpVDN1RDlTRzZNNHU1T3M0MlpydWhvMDVKdHYwTFo4Y0d2RWFiWEtrdnZtZmRO?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-16T15:09:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "c3022c29d82a86a1",
-   "k": "trading",
-   "titel": "Münchener Rückversicherungs-Gesellschaft Aktie News: Münchener Rückversicherungs-Gesellschaft verbilligt sich am Nachmittag - Finanzen.net",
-   "t": "Die Aktie der Münchener Rück verbilligt sich am Nachmittag. Konkrete Auslöser nennt die Meldung nicht.",
-   "e": "",
-   "tk": "MUV2",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcDBtVFE1eXJoTC1YLWhxeG05QlhsZkgtREJoaXFicVFOVkpoSnM2bm5mLU5fcGRGSmZ5M25xXzhtY29WSDVjZmN6MTJ2aGxFOFlnWVNWTXVvRXhUQWJmeEtEaHJnb21GYmlEZUZaTjVmMDd6YlRnWnlmbUl6YTlhU3pvWkRwTlI2Ti1nbjZ3bDlWaDk4?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-16T15:09:15+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "8b890b545486ebf9",
-   "k": "trading",
-   "titel": "Alphabet A (ex Google) Aktie News: Alphabet A (ex Google) am Mittwochnachmittag schwächer - Finanzen.net",
-   "t": "Die Alphabet-A-Aktie (ex Google) notiert am Mittwochnachmittag schwächer. Konkrete Auslöser nennt die Meldung nicht.",
-   "e": "",
-   "tk": "GOOGL",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQnRkRm1rNG8yTjNJR2pzcTIyTVhHbW5Ga3c3LVgtYjZoNVRpa2VOdEQwVkxmdnA3OHRvZEU4WUIxWllrbGhvUXNBVkRXSFpud2JET09DdTJsUVpwVTY5VUZfd0JJZGpJNlFJOFQyQld6bXVIN19RSm9XdDJjNXF0LURIS0F4UVNoeHNzMDhzVG1IRE9LQkE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-16T15:09:15+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "fab4f5858f0d696a",
-   "k": "finanzen",
-   "titel": "Wall Street: Starker Bounce im Nasdaq | Heute dürfte die Rallye halten.",
-   "t": "Der Nasdaq hat sich mit einem starken Bounce erholt. Ein Börsenexperte erwartet, dass die Rallye am folgenden Tag anhält.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/audio/wall-street/wall-street-starker-bounce-im-nasdaq-heute-duerfte-die-rallye-halten/100278377.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T15:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "07a9601a996c8320",
-   "k": "finanzen",
-   "titel": "Börsenfeiertage 2026: An diesen Tagen sind die Börsen 2026 geschlossen",
-   "t": "Übersicht, an welchen Tagen 2026 die Börsen weltweit geschlossen bleiben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/boersenfeiertage-2027-an-diesen-tagen-sind-die-boersen-2027-geschlossen/27015118.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T15:07:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6706,13 +6711,12 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 17
+    "n": 20
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6731,14 +6735,13 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 25
+    "n": 26
    },
    {
     "name": "Google News Fed",
@@ -6746,9 +6749,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
