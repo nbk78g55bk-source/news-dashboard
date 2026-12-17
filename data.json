@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T19:46:34.105701+00:00",
+ "aktualisiert": "2026-12-17T20:01:14.118963+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.933 $",
-   "delta": 5.35352538987706
+   "wert": "45.854 $",
+   "delta": 4.810859434364938
   },
   {
    "name": "Ethereum",
    "wert": "1.488 $",
-   "delta": 10.59168118982453
+   "delta": 10.134169904046587
   },
   {
    "name": "Gold",
-   "wert": "3.729 $",
-   "delta": 2.4815859613104063
+   "wert": "3.731 $",
+   "delta": 2.525556500458759
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.183",
-   "delta": 3.00268880668344
+   "wert": "7.191",
+   "delta": 3.10678855774269
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.317",
-   "delta": 4.054101619983452
+   "wert": "27.349",
+   "delta": 4.176119640167686
   },
   {
    "name": "DAX",
@@ -65,33 +70,33 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,44",
-   "delta": -14.009257019917465
+   "wert": "20,27",
+   "delta": -14.724444216914245
   },
   {
    "name": "US 10J Rendite",
-   "wert": "4,98 %",
+   "wert": "4,97 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "45.933 $",
-   "delta": 5.35352538987706
+   "wert": "45.854 $",
+   "delta": 4.810859434364938
   },
   {
    "name": "Ethereum",
    "wert": "1.488 $",
-   "delta": 10.59168118982453
+   "delta": 10.134169904046587
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": 7.637852005415574
+   "delta": 7.270359962522781
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,66 $",
-   "delta": 2.961454902426719
+   "wert": "80,63 $",
+   "delta": 2.9231602874121743
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,38 @@
  },
  "items": [
   {
+   "id": "a633415b49743561",
+   "k": "deutschland",
+   "titel": "tagesschau 20:00 Uhr",
+   "t": "Ex-Verkehrsminister Andreas Scheuer wurde wegen Falschaussage zur gescheiterten Pkw-Maut verurteilt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703286.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-17T19:54:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "386079b07f31628f",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Schlimmer Verdacht: Mann soll in Kerpen Pferde sexuell misshandelt haben - tagesschau.de",
+   "t": "In Kerpen soll ein Mann Pferde sexuell misshandelt haben. Die Ermittlungen laufen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPXzREUDlIa1Q0YWxvTzZPZkdkaUszcTJPS1g4MU1wVloybjhwekNtTHo1VDVlYkU5Q291NDNXbHlCVXNfd2E5aUwwU2FYS1d6amdmSGdRUW1EbWhRazBueHRGY0Rrb3c0elg2elkwZUlOWFNlZDV2ZDEzaUhEd3MtX1pnVG1NV3RTXzJRTkg3aEdUMTBGRk0wb1RCM1JqanJHdFdjSTNkTVNHQnBxNDBGMDlOQzdLTDZSbkZnYWdzUi1fZTVFdThqRFNjTGxzRWJLZ1FXdDdFbFpRaTg1QXc?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-17T19:46:34+00:00",
+   "tag": null
+  },
+  {
    "id": "6225fc32fa0c684f",
    "k": "trading",
    "titel": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
@@ -145,6 +182,22 @@
    "link": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
    "quelle": "MarketWatch",
    "zeit": "2026-12-17T19:42:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "a55be17a69d4e00b",
+   "k": "trading",
+   "titel": "Federal Reserve tightening keeps Solana facing risk from declining ETF demand - Traders Union",
+   "t": "Laut Meldung droht Solana wegen rückläufiger ETF-Nachfrage Risiko durch die straffere Geldpolitik der Fed.",
+   "e": "",
+   "tk": "SOL",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjhTdEM0UUV6S0NvaUNlV0dYTXV0Zmc2QjBIbkhGOUJKSFFDbDliNlpwTTZvb0VCUHBsWDlnM3JzdGNaUFF2UGQ4SVNjZC1EM202aDZPcDh2eTd5bWdZYXBudW9KM2V2YVNPU01EMFcwblJHQ2lPNGRlVEdLbEdYRmZZX1pQeUU1M3FfX3U0S3h1MGYtc1VPRnhRVmxIUQ?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-17T19:39:48+00:00",
    "tag": null
   },
   {
@@ -4800,6 +4853,22 @@
    "tag": null
   },
   {
+   "id": "a6ae98aabac201b9",
+   "k": "finanzen",
+   "titel": "Fed officials united on inflation fight, but keeping rate view cards close - Tacoma News Tribune",
+   "t": "Fed-Vertreter sind sich im Kampf gegen die Inflation einig, halten ihre Zinssicht aber zurück.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWVUwU1Q1WFMxanBmMzNsSVk0eTZFVi1nSHZaZXNMR0gzYWhOTXBfdzZsY0s4X3NqU18xNjVjeU0xWGQzUWFuRGl2MTJ2a0FUWHF4aVg2UnpqT2UtZEstc0ZxaWJVSzQtME02c0FVa3RCSTlhc0FONTNNWnplOFJGaFpCY0RCUQ?oc=5",
+   "quelle": "Tacoma News Tribune",
+   "zeit": "2026-12-17T12:43:00+00:00",
+   "tag": null
+  },
+  {
    "id": "aa582e8cd9f0e86c",
    "k": "finanzen",
    "titel": "KI: Dieser 23-Jährige fordert mit seinem Agenten die Tech-Konzerne heraus",
@@ -6486,70 +6555,6 @@
    "quelle": "Tagesschau Wirtschaft",
    "zeit": "2026-12-17T10:21:37+00:00",
    "tag": null
-  },
-  {
-   "id": "21e6727059dcc240",
-   "k": "trading",
-   "titel": "Autobauer: Verkaufsverbot von Mercedes in den USA wird unwahrscheinlicher",
-   "t": "Mercedes droht in den USA ein Verkaufsverbot wegen chinesischer Großaktionäre. Ein neuer Gesetzestext könnte die Lage laut Bericht entschärfen, zwei Risiken bleiben.",
-   "e": "",
-   "tk": "MBG",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-verkaufsverbot-von-mercedes-in-den-usa-wird-unwahrscheinlicher/100278532.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T10:20:54+00:00",
-   "tag": null
-  },
-  {
-   "id": "6dfaa07717ce2181",
-   "k": "deutschland",
-   "titel": "„Nicht jede Provokation erfordert jetzt Beschuss oder Verteidigung“",
-   "t": "Innenminister Dobrindt nimmt an einem zweitägigen Treffen der Ostsee-Anrainerstaaten in Estland teil. Schwerpunkt ist die russische Schattenflotte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/video6b239e9a13d9c2a4b2c3f0ca/russlands-schattenflotte-nicht-jede-provokation-erfordert-jetzt-beschuss-oder-verteidigung.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-17T10:16:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "bcec3d5bfbf6fce6",
-   "k": "trading",
-   "titel": "Flugindustrie: Lufthansa wechselt Finanzchef bei Kernmarke aus",
-   "t": "Die Lufthansa tauscht den Finanzchef ihrer Kernmarke aus. Auf Jörg Beißel folgt im Januar IR-Chef Marc-Dominic Nettesheim.",
-   "e": "",
-   "tk": "LHA",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/flugindustrie-lufthansa-wechselt-finanzchef-bei-kernmarke-aus/100278599.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T10:14:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "3cc5e259117deb0d",
-   "k": "finanzen",
-   "titel": "Republican Lawmaker Calls On Federal Reserve To Freeze Talks On International Regulatory Standards - Legal 500",
-   "t": "Ein republikanischer Abgeordneter fordert die Fed auf, die Gespräche über internationale Regulierungsstandards auszusetzen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOREVPYjk1OE90Q05WdWVOZ2hycEJWTnFoeXVUeXl1eXJONS1scUtfUWFoSXY5dTBCazZxS0JWNXdwb3I5V0Vkd0Z4SG44S0NKUC1uRUxlbWY4VVFobDJiM1hfSTVqa25oQk9pRF90LVpFOTRUb3VDS0hRX0dQTmwwZm1WWXBCN3gtaW1KcW13NVRUNnN5Vk53WmtuVC1TRllRMm40Q19pU3VELW9tcVJFdDhYMExMNzNDME96eS1TSzBJNVVLQlFSaEdScTFSX1N5T1VJX2FpaFVFdmhuZmpwb3Bfd0Q5dXhycndsU256SDQ4YzI0dUV2SmliTXR1ckk?oc=5",
-   "quelle": "Legal 500",
-   "zeit": "2026-12-17T10:11:29+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6557,7 +6562,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 36
+    "n": 37
    },
    {
     "name": "Tagesschau Inland",
@@ -6587,7 +6592,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 38
+    "n": 37
    },
    {
     "name": "FAZ Finanzen",
@@ -6734,8 +6739,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 19
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
@@ -6743,9 +6749,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
