@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-18T09:46:14.590083+00:00",
+ "aktualisiert": "2026-12-18T10:01:23.354609+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "128,06 €",
-   "delta": 0.27798297940979655
+   "wert": "128,02 €",
+   "delta": 0.2466607920041053
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,14 €",
-   "delta": -1.2063852015123833
+   "wert": "44,20 €",
+   "delta": -1.0832848659003136
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "220,20 €",
-   "delta": 0.1364284273954297
+   "wert": "221,00 €",
+   "delta": 0.5002301655512742
   },
   {
    "name": "Bitcoin",
-   "wert": "44.548 $",
-   "delta": -0.9167561675229079
+   "wert": "44.388 $",
+   "delta": -1.1747792876439627
   },
   {
    "name": "Ethereum",
-   "wert": "1.430 $",
-   "delta": 1.5292386373325333
+   "wert": "1.426 $",
+   "delta": 1.3960418997090398
   },
   {
    "name": "Gold",
-   "wert": "3.669 $",
-   "delta": -1.7565494548511085
+   "wert": "3.667 $",
+   "delta": -1.8208133636296253
   },
   {
    "name": "EZB Zins",
@@ -65,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.328",
-   "delta": 0.604874482354778
+   "wert": "25.305",
+   "delta": 0.5150252590000681
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,80",
-   "delta": 2.0608481674618595
+   "wert": "20,81",
+   "delta": 2.1099158829269715
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.548 $",
-   "delta": -0.9167561675229079
+   "wert": "44.388 $",
+   "delta": -1.1747792876439627
   },
   {
    "name": "Ethereum",
-   "wert": "1.430 $",
-   "delta": 1.5292386373325333
+   "wert": "1.426 $",
+   "delta": 1.3960418997090398
   },
   {
    "name": "Solana",
    "wert": "55 $",
-   "delta": -2.150678764683924
+   "delta": -2.3499370391750896
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,04 $",
-   "delta": -1.8034622717511328
+   "wert": "80,08 $",
+   "delta": -1.7543885397530268
   },
   {
    "name": "EUR/USD",
@@ -133,6 +133,86 @@
  },
  "items": [
   {
+   "id": "686ff019cb487e36",
+   "k": "trading",
+   "titel": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "t": "Bitcoin-Entwickler haben den überarbeiteten Vorschlag „Waystone“ vorgestellt. Er soll Nutzern mehr Kontrolle geben, wie sie ihre Coins gegen künftige Quantenangriffe schützen.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-18T09:54:19+00:00",
+   "tag": null
+  },
+  {
+   "id": "c82aff3591e19e1a",
+   "k": "deutschland",
+   "titel": "Kraftstoff: Einigung mit Ländern in letzter Sekunde: Spritpreisdeckel kommt doch im Januar",
+   "t": "Bund und Länder haben sich beim Spritpreisdeckel geeinigt. Höchstpreise für Benzin und Diesel sollen wie geplant im Januar starten.",
+   "e": "Der Preisdeckel greift direkt in die Kraftstoffkosten ein und war zwischen Bund und Ländern umstritten.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/kraftstoff-spritpreisdeckel-kann-doch-im-januar-starten/100278910.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-18T09:53:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "0d6006dcdc5cacb0",
+   "k": "trading",
+   "titel": "Warum sich der Ethereum-Kurs trotz extremer Angst am Kryptomarkt erholt - Invezz",
+   "t": "Der Ethereum-Kurs erholt sich, obwohl die Stimmung am Kryptomarkt laut Bericht extrem ängstlich ist.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUdhSnNWTzAzNExxS0dRNExrUVRwSklmZ3JlQ1N0SHB0YV9aLWN3MkkzcTloWVA2TzRUbEFJTXE0ZExsNnc5MGl1WDJkcUhpOFVFdHZVMjVJaS1IT2dVelJEN0xuakdNcUpMQWpxaWFYQkRfdE9LN0hXTWFELTY5OG42bmM5LXZwYjZucTMxcmFtdlFlQzRFVmpHWWlIV01qWHd5a19YVTBUa3VZRDdV?oc=5",
+   "quelle": "Invezz",
+   "zeit": "2026-12-18T09:53:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "9eb0c00914737ec9",
+   "k": "finanzen",
+   "titel": "EZB: Euroraum-Leistungsbilanzüberschuss sinkt im Oktober - FinanzNachrichten.de",
+   "t": "Der Leistungsbilanzüberschuss des Euroraums ist im Oktober gesunken, laut EZB.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZzB0YjlaNGh4X3BLUl9yUG12NVlsYUdmZW8tOXpYUXBSMWpqY1pCV2sxb1JXa3l0d2xqSGh5X3RXWlFVTzZFS2pIbXZTM0NKeGFsUjh5WVhCYXBkQ1ctY29xUUFzQlVnM0MtN1p4Q1dYdlNmSWE2aWVFNHFPTVZkMHhIZGtDVUFkT29FM1EzUUJYWk5pUmF6U1hFRXhUbmJQR0hyaUIwNTgydFpVejBaS2U4dXhXcmZiejNLU2pvVmtweEd2?oc=5",
+   "quelle": "FinanzNachrichten.de",
+   "zeit": "2026-12-18T09:51:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "44c1f2f0cc105782",
+   "k": "nrw",
+   "titel": "Kartellamt gibt grünes Licht: Toom darf 21 Hellweg-Filialen übernehmen",
+   "t": "Das Bundeskartellamt hat den Kauf von 21 Hellweg-Filialen durch Toom genehmigt. Einige der im November geschlossenen Märkte sollen weiterbetrieben werden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/kartellamt-gibt-gruenes-licht-toom-darf-21-hellweg-filialen-uebernehmen/100278925.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-18T09:49:41+00:00",
+   "tag": null
+  },
+  {
    "id": "546ec6560128c4a7",
    "k": "deutschland",
    "titel": "„Deutschland ist in einer Verbotsspirale – jeder muss irgendwie noch mitmachen“",
@@ -146,6 +226,38 @@
    "link": "https://www.welt.de/politik/deutschland/video6b24fb19c07b4235d0165663/bund-laender-antrag-zur-afd-deutschland-ist-in-einer-verbotsspirale-jeder-muss-irgendwie-noch-mitmachen.html",
    "quelle": "Welt",
    "zeit": "2026-12-18T09:41:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "94cf6bf34143b18f",
+   "k": "finanzen",
+   "titel": "Chefs von Mercedes und Lufthansa: „Vom deutschen Markt allein können wir nicht mehr leben“",
+   "t": "Die Chefs von Mercedes und Lufthansa, Ola Källenius und Carsten Spohr, sprechen über die Stimmung in Deutschland, Klimapolitik und die Mobilität der Zukunft. Sie sagen, der deutsche Markt allein reiche nicht mehr.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ola-kaellenius-und-carsten-spohr-vom-deutschen-markt-allein-koennen-wir-nicht-mehr-leben-accg-201779756.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-18T09:40:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "89cdf66a54cf8da1",
+   "k": "deutschland",
+   "titel": "Internetkriminalität: Bundestag beschließt dreimonatige Speicherpflicht für IP-Adressen",
+   "t": "Der Bundestag hat eine Speicherpflicht für IP-Adressen beschlossen. Internetanbieter müssen die vergebenen IP-Adressen künftig drei Monate speichern.",
+   "e": "Die Regel soll Ermittlungen bei Internetkriminalität erleichtern und berührt zugleich den Datenschutz.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/internetkriminalitaet-bundestag-beschliesst-dreimonatige-speicherpflicht-fuer-ip-adressen/100278909.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-18T09:39:42+00:00",
    "tag": null
   },
   {
@@ -818,6 +930,22 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaFU2U1YtM0xJMUI1VkF2SVFHcVJ1bmhsel9HMkhoWFBldkxoaFlLdVNJRWhEdU16bkR5NGI3cDdEU0t1RnI4dHNWenNKQUlTQ3RJYkgzMmJyVUNnVXZtaEJMMXczT200ME5jXzk0Yk44Z2lndF9ueGRsVkQtYWxPSUlDNGN1QkFiRzFGaTRRT1AtZnlxUDNMMXhqbDBVSXAzb3c?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-18T08:18:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "056c58c9e6753956",
+   "k": "finanzen",
+   "titel": "EZB hebt Leitzinsen und Projektionen an - LBBW",
+   "t": "Die EZB hat die Leitzinsen angehoben und ihre gesamtwirtschaftlichen Projektionen nach oben korrigiert.",
+   "e": "Eine Zinserhöhung verteuert Kredite und wirkt sich auf Anleihen, Aktien und Kryptomärkte aus.",
+   "tk": "",
+   "p": false,
+   "s": 8,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZnVLUzc0SnNFdFRBR3RrVUFNUmtMTjl1S1NZVldPUHEzd01mUEZ2WVlrQXpBT1VpbFQtUk9hRDRfMk5aenJySlBpY1VLdnY4NG9zRHpFSHdKaVYzXzZ5ZHNpRDlBVHAzekhJM1p4R0thakNYeDhyLUI3WkpDQnotMzVYeU45cW1Ua3JmNEJOQVQ3TGY5dUwyZmdhODFfc20wODFIOUxQY194QWZuSElzT2tfWTk?oc=5",
+   "quelle": "LBBW",
+   "zeit": "2026-12-18T08:15:01+00:00",
    "tag": null
   },
   {
@@ -6422,137 +6550,6 @@
    "quelle": "Fox News Politik",
    "zeit": "2026-12-17T17:07:32+00:00",
    "tag": null
-  },
-  {
-   "id": "b13f29f03ffed192",
-   "k": "trading",
-   "titel": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-   "t": "Die Muttergesellschaft der Krypto-Börse Kraken bietet Token an, die Anteile an privaten Unternehmen vor einem Börsengang abbilden. Die ersten drei Angebote sind angekündigt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
-   "quelle": "Decrypt",
-   "zeit": "2026-12-17T17:06:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "5a0961e6f6b8f987",
-   "k": "welt",
-   "titel": "Explosion: EU will nach Explosion in Serbien 60 Millionen Euro geben",
-   "t": "Nach einer Explosion in Serbien gibt die EU 60 Millionen Euro. Laut Bericht gibt es 14 Tote und mehr als 1700 Verletzte, ein Ortsteil ist weitgehend zerstört. EU-Kommissionspräsidentin Ursula von der Leyen hat den Ort besucht.",
-   "e": "Die Opferzahl ist hoch, die Hilfszusage der EU ist ein politisches Signal an Serbien.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/explosion-eu-will-nach-explosion-in-serbien-60-millionen-euro-geben/100278753.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T17:05:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "6d5eef1435535a1b",
-   "k": "usa",
-   "titel": "Scott Bessent ‘wrong’ to blame me for China’s AI chip smuggling, Howard Lutnick says in defiant Senate testimony",
-   "t": "Handelsminister Howard Lutnick weist im Senat die Schuld von Finanzminister Scott Bessent zurück, es geht um die Umleitung von Nvidia-KI-Chips nach China.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/17/us-news/howard-lutnick-scott-bessent-wrong-to-blame-me-for-chinas-ai-chip-smuggling/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-17T17:01:38+00:00",
-   "tag": null,
-   "auch": [
-    "Handelsblatt"
-   ]
-  },
-  {
-   "id": "9b485ef16fc292c3",
-   "k": "finanzen",
-   "titel": "Inflation in Europa: EZB hebt Leitzins auf 2,75 Prozent an - Spiegel",
-   "t": "Die EZB erhöht den Leitzins auf 2,75 Prozent, um die Inflation im Euroraum zu bekämpfen.",
-   "e": "Der höhere Leitzins wirkt sich auf Kredite, Sparzinsen und die Renditen deutscher Staatsanleihen aus.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR21VSlB0QjVBRzUyYmc0VzRVMHZfWF9KTXVuLUxaaHdHb3NRcGszdnlidGoyTEhwQzlYam1DSzNRZGNGT2xmYUlBUHRLa1MxN2QzT3JGSnZpSlRjNXBRODk0Qks4RGgxV1dPbHlGUmhDdm1uYjNxRVEtXzFsajNncUd2LWZqd2lnWEpLY3FjVGI2NVV6V2dYSlZKbUV2UTJIWjNLRHNwdkZzV1dtcU8tV0Q3UHNvUzMwV2QxRlFxZ1ZfSHF3QkVtRG1n?oc=5",
-   "quelle": "Spiegel",
-   "zeit": "2026-12-17T17:01:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "fd2f95031cd1acea",
-   "k": "deutschland",
-   "titel": "Regierung will per Haftbefehl Gesuchten die Grundsicherung streichen",
-   "t": "Die Bundesregierung plant, Gesuchten mit Haftbefehl die Grundsicherung zu streichen. Laut Entwurf sind bis Mitte 2028 gut sechs Millionen Empfänger von ausbleibenden höheren Regelsätzen betroffen.",
-   "e": "Der Entwurf verschärft den Leistungsausschluss für Menschen mit Haftbefehl und betrifft zugleich die Anpassung der Regelsätze für Millionen Bezieher.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b2408ea625f011961bf1113/neuer-gesetzentwurf-regierung-will-per-haftbefehl-gesuchten-die-grundsicherung-streichen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-17T17:00:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "29bde826c37b6a4e",
-   "k": "trading",
-   "titel": "Nike is set to report earnings after the bell. Here's what to expect",
-   "t": "Nike legt die Quartalszahlen für das zweite Geschäftsquartal nach US-Handelsschluss vor. Anleger erwarten, dass der Konzern seine Umstrukturierung belegt.",
-   "e": "",
-   "tk": "NKE",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-17T17:00:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "517aaad79e5fc442",
-   "k": "trading",
-   "titel": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-   "t": "Bitcoin ist laut Bericht im Jahresverlauf um 32 Prozent gefallen, während tokenisierte Assets um 65 Prozent zulegten. Die SEC hat dazu einen Zweijahresplan für tokenisierte Wertpapiere skizziert.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-   "quelle": "The Block",
-   "zeit": "2026-12-17T17:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "34c25a19619800d1",
-   "k": "finanzen",
-   "titel": "Dax aktuell: Dax schließt über 25.000 Punkte – Tech-Aktien im Plus",
-   "t": "Der Dax schließt am Donnerstag über der Marke von 25.000 Punkten, getragen von Tech-Aktien. Die erwartete Zinserhöhung der EZB hat den Anstieg nicht gestoppt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-ueber-25.000-punkte-ezb-hebt-leitzins/100278491.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T16:59:23+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6560,17 +6557,17 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 36
+    "n": 37
    },
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 29
+    "n": 30
    },
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6590,7 +6587,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 34
+    "n": 32
    },
    {
     "name": "FAZ Finanzen",
@@ -6708,7 +6705,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 30
+    "n": 29
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6723,12 +6720,13 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6742,8 +6740,9 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
