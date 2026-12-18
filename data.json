@@ -1,45 +1,45 @@
 {
- "aktualisiert": "2026-12-18T09:16:28.466315+00:00",
+ "aktualisiert": "2026-12-18T09:31:24.613959+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "127,90 €",
-   "delta": 3.1077446797204145
+   "wert": "127,83 €",
+   "delta": 3.055344340360122
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,15 €",
-   "delta": 2.3627380979547974
+   "wert": "44,16 €",
+   "delta": 2.4021556472257677
   },
   {
    "name": "Deka S&P 500",
    "wert": "139,00 €",
-   "delta": 3.430446613538818
+   "delta": 0.03598018866888264
   },
   {
    "name": "Deka Nasdaq-100",
    "wert": "179,94 €",
-   "delta": 4.799070004783812
+   "delta": -0.0222223183067638
   },
   {
    "name": "Deka DAX",
    "wert": "220,20 €",
-   "delta": 1.5448438100966522
+   "delta": 0.1364284273954297
   },
   {
    "name": "Bitcoin",
-   "wert": "44.582 $",
-   "delta": -0.5624587207092625
+   "wert": "44.584 $",
+   "delta": -0.7737195669659526
   },
   {
    "name": "Ethereum",
-   "wert": "1.429 $",
-   "delta": 1.996582337337934
+   "wert": "1.431 $",
+   "delta": 1.389578474425504
   },
   {
    "name": "Gold",
-   "wert": "3.671 $",
-   "delta": -1.7110291861330063
+   "wert": "3.667 $",
+   "delta": -1.8074250493007704
   },
   {
    "name": "EZB Zins",
@@ -65,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.267",
-   "delta": 0.36472045741999803
+   "wert": "25.261",
+   "delta": 0.33906059964494695
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "20,94",
-   "delta": 2.7477961839736054
+   "wert": "20,92",
+   "delta": 2.649660753043359
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.582 $",
-   "delta": -0.5624587207092625
+   "wert": "44.584 $",
+   "delta": -0.7737195669659526
   },
   {
    "name": "Ethereum",
-   "wert": "1.429 $",
-   "delta": 1.996582337337934
+   "wert": "1.431 $",
+   "delta": 1.389578474425504
   },
   {
    "name": "Solana",
    "wert": "55 $",
-   "delta": -1.7021454127959468
+   "delta": -2.075166020035235
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,03 $",
-   "delta": -1.8157307047506732
+   "wert": "79,90 $",
+   "delta": -1.9752203337445762
   },
   {
    "name": "EUR/USD",
@@ -132,6 +132,22 @@
   ]
  },
  "items": [
+  {
+   "id": "15d101b3e90693eb",
+   "k": "welt",
+   "titel": "EU-Parlament fordert Importverbot für Waren aus israelischen Siedlungen – Ärger in der FDP",
+   "t": "Das EU-Parlament fordert ein Importverbot für Waren aus israelischen Siedlungen. Ein FDP-Ortsverband zeigt sich irritiert und verlangt Klärung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b24e81dc07b4235d0165415/westjordanland-eu-parlament-fordert-importverbot-fuer-waren-aus-israelischen-siedlungen-aerger-in-der-fdp.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-18T09:25:34+00:00",
+   "tag": null
+  },
   {
    "id": "b31f1287e1c82772",
    "k": "welt",
@@ -6537,22 +6553,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-17T16:38:00+00:00",
    "tag": null
-  },
-  {
-   "id": "26b65ec0facef025",
-   "k": "finanzen",
-   "titel": "Märkte Insight: Sendet die US-Zinskurve ein Alarmsignal?",
-   "t": "Kurz- und langfristige US-Staatsanleihen werfen aktuell nahezu die gleiche Rendite ab. Ein Kommentator sieht darin kein zwingendes Warnsignal.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-sendet-die-us-zinskurve-ein-alarmsignal/100277498.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T16:37:20+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6570,7 +6570,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6590,7 +6590,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 33
+    "n": 34
    },
    {
     "name": "FAZ Finanzen",
@@ -6708,7 +6708,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 32
+    "n": 30
    },
    {
     "name": "Google News Nasdaq Futures",
