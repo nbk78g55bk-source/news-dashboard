@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T05:01:16.618948+00:00",
+ "aktualisiert": "2026-12-18T05:17:14.455641+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.583 $",
-   "delta": -0.870390657728273
+   "wert": "44.554 $",
+   "delta": -1.1853402209471948
   },
   {
    "name": "Ethereum",
-   "wert": "1.425 $",
-   "delta": 2.118346801340763
+   "wert": "1.424 $",
+   "delta": 1.8636440767848355
   },
   {
    "name": "Gold",
-   "wert": "3.688 $",
-   "delta": 1.3658335304211233
+   "wert": "3.690 $",
+   "delta": -1.207628567368002
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.583 $",
-   "delta": -0.870390657728273
+   "wert": "44.554 $",
+   "delta": -1.1853402209471948
   },
   {
    "name": "Ethereum",
-   "wert": "1.425 $",
-   "delta": 2.118346801340763
+   "wert": "1.424 $",
+   "delta": 1.8636440767848355
   },
   {
    "name": "Solana",
    "wert": "55 $",
-   "delta": -0.09627492261837949
+   "delta": -0.2585412621109335
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,52 $",
-   "delta": 2.782746699025518
+   "wert": "80,60 $",
+   "delta": -1.1164300237773928
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "3591cd24394544b6",
+   "k": "finanzen",
+   "titel": "Börsenskandale: Was können die Anleger daraus lernen?",
+   "t": "Ein Beitrag der Tagesschau behandelt Börsenskandale mit falschen Zahlen und falschen Versprechen bei börsennotierten Unternehmen. Er zeigt, wie geschädigte Anleger ihren Verlust möglichst gering halten können.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-18T05:08:12+00:00",
+   "tag": null
+  },
   {
    "id": "225e465146824a81",
    "k": "finanzen",
@@ -6538,22 +6554,6 @@
    "quelle": "Tagesschau",
    "zeit": "2026-12-17T14:17:13+00:00",
    "tag": null
-  },
-  {
-   "id": "343e728cbb064d0b",
-   "k": "deutschland",
-   "titel": "„Herr Bartsch überschätzt seinen Einfluss“, sagt Ex-Verfassungsschutzchef Maaßen",
-   "t": "Dietmar Bartsch schildert ein Gespraech mit dem damaligen Verfassungsschutzchef, das Kritik ausloest. Hans-Georg Maaßen weist gegenueber WELT jede Einflussnahme zurueck.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/plus6b23d5622864999b0c26a699/linkspartei-und-verfassungsschutz-herr-bartsch-ueberschaetzt-seinen-einfluss-sagt-ex-verfassungsschutzchef-maassen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-17T14:16:03+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6576,7 +6576,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "Welt",
@@ -6700,54 +6700,61 @@
     "name": "Google News Aktien Kurssprung",
     "ok": false,
     "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 28
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
     "ok": false,
     "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
    },
    {
     "name": "Google News Iserlohn",
     "ok": false,
     "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 32
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 20
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [],
