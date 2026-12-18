@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T23:45:54.708748+00:00",
+ "aktualisiert": "2026-12-18T00:01:22.176079+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.697 $",
-   "delta": 1.7496789083798974
+   "wert": "44.736 $",
+   "delta": 1.677219345747276
   },
   {
    "name": "Ethereum",
-   "wert": "1.434 $",
-   "delta": 5.886633398227495
+   "wert": "1.435 $",
+   "delta": 5.606752421309224
   },
   {
    "name": "Gold",
-   "wert": "3.708 $",
-   "delta": 1.9127171110786767
+   "wert": "3.713 $",
+   "delta": 2.0501250459172615
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.697 $",
-   "delta": 1.7496789083798974
+   "wert": "44.736 $",
+   "delta": 1.677219345747276
   },
   {
    "name": "Ethereum",
-   "wert": "1.434 $",
-   "delta": 5.886633398227495
+   "wert": "1.435 $",
+   "delta": 5.606752421309224
   },
   {
    "name": "Solana",
    "wert": "56 $",
-   "delta": 3.35677992044952
+   "delta": 3.3380547280106954
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,41 $",
-   "delta": 2.6423331106388837
+   "wert": "80,39 $",
+   "delta": 2.6168033672958613
   },
   {
    "name": "EUR/USD",
@@ -6679,7 +6679,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "CNBC Investing",
@@ -6704,28 +6704,31 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 28
+    "n": 26
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 30
+    "n": 31
    },
    {
     "name": "Google News NRW",
@@ -6739,13 +6742,15 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 20
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
