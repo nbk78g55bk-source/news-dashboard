@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T21:16:13.109874+00:00",
+ "aktualisiert": "2026-12-18T21:31:17.813263+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.498 $",
-   "delta": -1.0655334142499437
+   "wert": "45.507 $",
+   "delta": -0.9875778712043771
   },
   {
    "name": "Ethereum",
-   "wert": "1.493 $",
-   "delta": 0.23396957571492136
+   "wert": "1.495 $",
+   "delta": 0.36308742740663613
   },
   {
    "name": "Gold",
-   "wert": "3.671 $",
-   "delta": -1.6922855460726027
+   "wert": "3.668 $",
+   "delta": -1.7699377691799745
   },
   {
    "name": "EZB Zins",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,15",
-   "delta": -15.848867977309112
+   "wert": "17,39",
+   "delta": -14.67124280614608
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.498 $",
-   "delta": -1.0655334142499437
+   "wert": "45.507 $",
+   "delta": -0.9875778712043771
   },
   {
    "name": "Ethereum",
-   "wert": "1.493 $",
-   "delta": 0.23396957571492136
+   "wert": "1.495 $",
+   "delta": 0.36308742740663613
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -1.4657156335187727
+   "delta": -1.2651559899491418
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,98 $",
-   "delta": -0.650229569795191
+   "wert": "80,96 $",
+   "delta": -0.6747664357942718
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "33e5222c51000bff",
+   "k": "trading",
+   "titel": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+   "t": "Binance erweitert seine Partnerschaft mit Circle und bietet vier neue USDC-abgerechnete Perpetuals auf traditionelle Basiswerte an, darunter Chipwerte, Gold und Silber.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+   "quelle": "The Block",
+   "zeit": "2026-12-18T21:16:29+00:00",
+   "tag": null
+  },
   {
    "id": "1e475403ede579a3",
    "k": "trading",
@@ -4578,7 +4594,8 @@
    "tag": null,
    "auch": [
     "Tacoma News Tribune",
-    "Sacramento Bee"
+    "Sacramento Bee",
+    "Fort Worth Star-Telegram"
    ]
   },
   {
@@ -6543,22 +6560,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-18T11:17:49+00:00",
    "tag": null
-  },
-  {
-   "id": "20ae2c8cb6bc5f5f",
-   "k": "trading",
-   "titel": "Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
-   "t": "Japans Regierungsparteien schlagen vor, die Steuermeldepflichten fuer treuhandbasierte Yen-Stablecoins zu lockern, damit sie frei zwischen externen Wallets uebertragen werden koennen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
-   "quelle": "The Block",
-   "zeit": "2026-12-18T11:17:06+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6718,8 +6719,9 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
@@ -6728,8 +6730,9 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 24
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -6744,7 +6747,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 30
+    "n": 31
    },
    {
     "name": "Google News Fed",
