@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T13:46:28.770433+00:00",
+ "aktualisiert": "2026-12-19T14:01:31.714891+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.191 $",
-   "delta": 7.400392023582976
+   "wert": "47.268 $",
+   "delta": 7.231048935202475
   },
   {
    "name": "Ethereum",
-   "wert": "1.558 $",
-   "delta": 9.369328089784618
+   "wert": "1.562 $",
+   "delta": 9.528243424441921
   },
   {
    "name": "Gold",
    "wert": "3.678 $",
    "delta": -1.5182374597974668
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.191 $",
-   "delta": 7.400392023582976
+   "wert": "47.268 $",
+   "delta": 7.231048935202475
   },
   {
    "name": "Ethereum",
-   "wert": "1.558 $",
-   "delta": 9.369328089784618
+   "wert": "1.562 $",
+   "delta": 9.528243424441921
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 9.694852126176826
+   "delta": 9.954986909599999
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,38 @@
   ]
  },
  "items": [
+  {
+   "id": "53fe845d8cc1412c",
+   "k": "deutschland",
+   "titel": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
+   "t": "Die Berliner Polizei hat einen 23-jährigen islamistischen Gefährder vorsorglich festgenommen, weil er laut Meldung gegen polizeiliche Auflagen verstoßen haben soll. Die Festnahme erfolgte in der Nacht zum zehnten Dezember.",
+   "e": "Der Fall fällt in die Zeit der Sicherheitsdebatte rund um den zehnten Jahrestag des Anschlags auf den Berliner Weihnachtsmarkt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-19T13:46:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "fabc889f56c8fcd2",
+   "k": "welt",
+   "titel": "Großbritannien: Fehlverhalten vorgeworfen – Kanzler der Universität Cambridge zieht sich zurück",
+   "t": "Chris Smith, Kanzler der Universität Cambridge, zieht sich zurück und ruht einige Aufgaben. Er hat einen angeblich einvernehmlichen Kuss mit einem Studenten vor fast neun Jahren eingeräumt und das Vorgehen seiner Universität kritisiert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/gesellschaft/menschen/kanzler-der-universitaet-cambridge-chris-smith-laesst-aufgabe-ruhen-accg-201791616.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-19T13:42:03+00:00",
+   "tag": null
+  },
   {
    "id": "fb09a53da4ab951d",
    "k": "finanzen",
@@ -6514,38 +6551,6 @@
    "quelle": "come-on.de",
    "zeit": "2026-12-18T16:00:00+00:00",
    "tag": null
-  },
-  {
-   "id": "02efa42551e87cf8",
-   "k": "finanzen",
-   "titel": "Christine Lagarde zur Inflation: Was die EZB-Chefin den Menschen sagt - Capital.de",
-   "t": "Christine Lagarde zur Inflation: Was die EZB-Chefin den Menschen sagt Capital.de",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZUhiUFJMRFRMbURGTkM1NkFsWWhjRm4ydlI4STJ1eHczNllIZ094UUt3cXgtNnUtc1N2eUhhSG1yUFB5THlwM2w0T2NudmlQSUl3ekwtYm5CdGNBc2tNOUFtWkh2VVV6dFhvbDNjUXU5RHVreEo4U1JtdjZ2REFQd09NS1RxQmc0WVNGVHIyMEZicEI1OFRDbkJMcFI2YzUyNW9jcVpCN2E0YzZ2RVlF?oc=5",
-   "quelle": "Capital.de",
-   "zeit": "2026-12-18T16:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5a8bb370526e889d",
-   "k": "trading",
-   "titel": "Neuer JPMorgan-Bericht: Short-Interesse bei BlackRocks Bitcoin-ETF erreicht Rekordniveau - Blocktrainer",
-   "t": "Laut einem neuen JPMorgan-Bericht hat das Short-Interesse am Bitcoin-ETF von BlackRock ein Rekordniveau erreicht.",
-   "e": "",
-   "tk": "IBIT, BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOanhXN3FsSUFnVUMxNDFGWlpsY0pyRjhPR3VxbFlPdnZaTWVPa0N2OW1aeTlMVWpPUXFKVlEzS2d1aXR5RXIxeTZvQUVVeXg0cWszQ3ZJYk9pVjFQOXliTlJMa2duVGRhZ0hsWUo4RGpuMmxlS0kzNUt3ZHZmZTdYUDVPVHh2UW5iR05kbFdINGx1ZFY4dlNUOE1KclNlbTRLbzZVMnBrX1c2ZkktUzNVM2dvUjdpWW5YZlpV?oc=5",
-   "quelle": "Blocktrainer",
-   "zeit": "2026-12-18T16:00:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6613,7 +6618,7 @@
    {
     "name": "CNBC Finance",
     "ok": true,
-    "n": 7
+    "n": 6
    },
    {
     "name": "MarketWatch",
@@ -6649,7 +6654,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 24
+    "n": 23
    },
    {
     "name": "Decrypt",
@@ -6695,8 +6700,9 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
@@ -6716,7 +6722,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 14
+    "n": 13
    },
    {
     "name": "Google News NRW",
@@ -6730,18 +6736,18 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 15
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
