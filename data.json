@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T12:32:00.959812+00:00",
+ "aktualisiert": "2026-12-19T12:46:05.383944+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.108 $",
-   "delta": 5.858707673811484
+   "wert": "47.099 $",
+   "delta": 6.001080634014977
   },
   {
    "name": "Ethereum",
-   "wert": "1.561 $",
-   "delta": 8.5427606482403
+   "wert": "1.558 $",
+   "delta": 8.45816972919062
   },
   {
    "name": "Gold",
    "wert": "3.678 $",
    "delta": -1.5182374597974668
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.108 $",
-   "delta": 5.858707673811484
+   "wert": "47.099 $",
+   "delta": 6.001080634014977
   },
   {
    "name": "Ethereum",
-   "wert": "1.561 $",
-   "delta": 8.5427606482403
+   "wert": "1.558 $",
+   "delta": 8.45816972919062
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 9.097192631318427
+   "delta": 8.704635063384805
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "7f8e1de1ec961540",
+   "k": "welt",
+   "titel": "„Indizien dafür, dass es wieder zu einer Militäroperation kommen könnte“",
+   "t": "Die USA erhöhen den Druck auf Kuba. Ein WELT-Korrespondent verweist auf Hinweise, die auf eine mögliche Militäroperation hindeuten könnten, und auf die schwierige Lage der kubanischen Regierung.",
+   "e": "Eine mögliche US-Militäroperation gegen Kuba wäre ein außenpolitisch bedeutender Schritt in der Region.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/video6b2676208046f03a1d38d6b2/konflikt-zwischen-kuba-und-usa-indizien-dafuer-dass-es-wieder-zu-einer-militaeroperation-kommen-koennte.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-19T12:38:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "1414f49a2e68369f",
+   "k": "trading",
+   "titel": "400.000 US-Dollar mit Krypto-Wette auf Polymarket: US-Soldat wegen Betrugs verurteilt - BTC-ECHO",
+   "t": "Ein US-Soldat wurde wegen Betrugs verurteilt, nachdem er Informationen für Wetten auf der Krypto-basierten Prognoseplattform Polymarket genutzt hatte. Nach Angaben des Berichts ging es um rund 400.000 US-Dollar.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUVhGcmE4TWZqVTJwS2x4c1lMWUpMNFZkb2V2RERNa0UzU0Jxdmkwa3hHOWdnRzBYRUQweG5sZ3pleUZPQjJZRVJ1WXNlcHpWS0E1T3dBSDBXdjJwQy1Kck5ZdXlUOUl3YllOSXJSNzlCSTlfaUdyQWtFWW56ZXppUDJkVFJXeFBqa1dFakdLNjJheG1jS2ozWU9kU3JQZlRlWElUWm84OUpiMUlUZkNGR1h1UWhHNFlmZlRHZklR?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-19T12:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "c2fd54055b1c5840",
+   "k": "welt",
+   "titel": "VIDEO - Swiss-Re-CEO: «Der Kampf ums Wasser, wird in Zukunft sicher härter ausgeführt»",
+   "t": "Swiss-Re-CEO Andreas Berger spricht in einem NZZ-Interview über Extremwetter und die künftige Konkurrenz um Wasser. Er hält KI-Untergangsszenarien für übertrieben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/shorts/swiss-re-ceo-der-kampf-ums-wasser-wird-in-zukunft-sicher-haerter-ausgefuehrt-ld.10096763",
+   "quelle": "NZZ",
+   "zeit": "2026-12-19T12:30:00+00:00",
+   "tag": null
+  },
   {
    "id": "f58f325133460765",
    "k": "finanzen",
@@ -980,6 +1033,22 @@
    "tag": null
   },
   {
+   "id": "24c655fa303e37eb",
+   "k": "trading",
+   "titel": "Bitcoin steigt nach zwei Wochen der Angst wieder auf 47.000 Dollar - Bitcoin News",
+   "t": "Bitcoin hat nach etwa zwei Wochen mit Angststimmung wieder die Marke von 47.000 US-Dollar erreicht.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaTFsQlEwVVNHVkpZWXNDYkl2LXIxUWFUeFNVdXUyd2dqamd4dkFFblQ3RUtmajZTMTBXQTMwMl82TzBTcUVNT3duWTZaTHNyWE05VVJwd0ZaSmVxWlR4NE9jakg1dzlmUEJNZ1dIX2NTamVKZGg2aDNxUDlLaHlIMmpKOHJULUZlSWhkQVd0SE1MdjVZV2YwV0RzY2pKWEUtMzZJVzFIa0VEMms?oc=5",
+   "quelle": "Bitcoin News",
+   "zeit": "2026-12-19T09:52:19+00:00",
+   "tag": null
+  },
+  {
    "id": "e5823875f04a6ed8",
    "k": "welt",
    "titel": "Künstliche Intelligenz: Anthropic schränkt den Einsatz von Claude in der Forschung zum KI-Training ein",
@@ -1441,6 +1510,22 @@
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZkFERU5lQmppTEp5QWVtbWFRRURuNzM4QjFYd3pLS3p1Y3lnNTM0R3NEMm05MFcxa1NmbUd2UnVkSnFPVU1zYl9mYVFuRVR5aEFpSEFWczdCZFF4dk51R2RZOXMtN0I5VDRlOGhyRkprR3RnaEdadjEtenhjZkdhMnpES3FORTRzY3VEQTZkOVJLdzNkT3hNT2hUR2RMY3FxNk1QdWpLNWpZSU9OSkpOZDk0VEEwbHpDSUtVaDhMOEYtUkdTNHNuaHhLQWVZMF9rTEtiUg?oc=5",
    "quelle": "BILD",
    "zeit": "2026-12-19T07:45:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "515dcceecc78c767",
+   "k": "trading",
+   "titel": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz am Mittag mit Kursplus - Finanzen.net",
+   "t": "Die Vorzugsaktie von Volkswagen notiert am Mittag mit Kursplus. Eine konkrete Ursache nennt die Meldung nicht.",
+   "e": "",
+   "tk": "VOW3",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbjJ0djR6M1A3UXpjek5BRFZPR1M2SGEySFBTdUUwUGtCaU9zMkM1OGkyVmxrWnhkZm5GV0JXdUMzcXpkQ3pJSEJ0d2Zsc1d0bXlTNDVnY2pVU2hNWEdKcTdNVDEyY3BzejlHQzd0S3ZPZHpCUXI3WHlFOXRucWJHc3RWOEphWmhoRWUzQl9PZkZZMXE2WFprYzFB?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-19T07:44:20+00:00",
    "tag": null
   },
   {
@@ -6466,86 +6551,6 @@
    "quelle": "News.de",
    "zeit": "2026-12-18T15:46:02+00:00",
    "tag": null
-  },
-  {
-   "id": "f2795e4fa1c71c74",
-   "k": "deutschland",
-   "titel": "AfD und BSW wollen raus - Landtag in Sachsen-Anhalt fordert Kündigung der Medienstaatsverträge",
-   "t": "Der Landtag in Sachsen-Anhalt fordert auf Antrag von AfD und BSW die Kündigung der Medienstaatsverträge.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesthemen/video-1703672.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-18T15:43:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "59b6e1f372c145cb",
-   "k": "trading",
-   "titel": "Bitcoin: Schwache Nachfrage erhöht das Risiko weiterer Verluste - Onvista",
-   "t": "Eine schwache Nachfrage erhöht laut Bericht das Risiko weiterer Bitcoin-Verluste.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMzNiUzlWb2xfRUVwNTRsQ2tPUEpHRk91bXhrM2s0bjgtNkU5RGMxVm5KaHdCMXJEUkliSk5nNjlEMTZzQ3FNcF9lQ2F0LWRzcWk1d0M3S3FYMXhJaFFQX0hoTmo2QXVfekdhYWZ2WGh4N1JoV2RzTjJfQUhWemlJT2VOS3pzS1gxaEwzZy02MFlNVzdyMjVtVWNaYTZwbUswSFdmRHgxZVVzYTRYUW1rY21GaFQtYUZMZDhmTEtHTkM?oc=5",
-   "quelle": "Onvista",
-   "zeit": "2026-12-18T15:43:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "a8a1abd416f12f5f",
-   "k": "trading",
-   "titel": "Top 5 Stocks Reacting to Thursday's Earnings: Micron (NASDAQ:MU), Nike (NYSE:NKE), BlackBerry (NYSE:BB), Progress Software (NASDAQ:PRGS), Accenture (NYSE:ACN), Which Reaction Is Biggest? - kalkine.com",
-   "t": "Nach den Quartalszahlen vom Donnerstag reagierten unter anderem Micron, Nike, BlackBerry, Progress Software und Accenture mit Kursbewegungen; die Reihenfolge der stärksten Reaktionen wird aufgelistet.",
-   "e": "",
-   "tk": "MU,NKE,ACN",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNV195SzRUUWxYOVpqSWpBSmFSaGFjdzh3czBTNzlmVG52dWxoODNVWlRLRUVzMDdqZUJWZ3NUWXpaUC1jZVozMjVuNjNyMFVydFhBT2w3bGhRTnJGS0xqTGh4Mm84STE1Q1Y5dG1JckpoOHRidko2TExTWHROcHFZNnhFcl8xdU1lMWVCaTAxTzZpdFBGT19Fd0xWRlAtdG9iN2JQWklSMDRrclRYOUFjXzVxOTh4NEpPZ3ktRnFDWUFzSzhRTTZTNU01a255aUZOMkpqX1pFdTNsVXJnYS1aaHFQeVo0X08tRnV0eURUazcwejNBZ3RRRGhhNkYzNFNHbk9EU2pyanlfMzZERHJtQ1lDLVlDX0d3NTN5UEt5YVYwYUU?oc=5",
-   "quelle": "kalkine.com",
-   "zeit": "2026-12-18T15:43:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "1cf5e244a6576b96",
-   "k": "finanzen",
-   "titel": "Industrie: Stahl-Arbeitgeber überraschen in erster Verhandlung mit Angebot",
-   "t": "Die Arbeitgeber der nordwestdeutschen Stahlindustrie bieten in der ersten Tarifverhandlung ein zweistufiges Entgeltplus von 3,3 Prozent. Das Angebot ist an Bedingungen geknüpft, etwa bei der Arbeitszeit.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/industrie-stahl-arbeitgeber-ueberraschen-in-erster-verhandlung-mit-angebot/100278603.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-18T15:40:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "7e3f13e5012c6372",
-   "k": "trading",
-   "titel": "Krypto-Hacks: 9,6 Milliarden Dollar gestohlen, so viel wie nie – Wie sicher sind Bitcoin und Börsen noch? - AktienCheck.de",
-   "t": "Krypto-Hacks: 9,6 Milliarden Dollar gestohlen, so viel wie nie – Wie sicher sind Bitcoin und Börsen noch? AktienCheck.de",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnQwVFlvRmZBbW5jSzJKNnpZejlqVlo5TjFDOU5wNURjSU5OT0FtQnh1bHlxVjhPd042aTRaWVRJYy16YzRyWk45X0pOcnNGR3dMMkd6TnBpSDRQeDZaN1JudGJZX3dheTlUWkdTeUlFZ19ka3FWRV9tTGUyVDU5R2IxYjZVSXA3LVZfa1BPakZTRVEzM0VNdlZqMVY1aTRoTnJMU0xCNmVpUQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-18T15:34:12+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6558,7 +6563,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 29
+    "n": 27
    },
    {
     "name": "Tagesschau Ausland",
@@ -6578,7 +6583,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "FAZ",
@@ -6588,7 +6593,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 10
+    "n": 11
    },
    {
     "name": "NZZ",
@@ -6608,7 +6613,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 9
+    "n": 8
    },
    {
     "name": "CNBC Finance",
@@ -6690,9 +6695,8 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6706,9 +6710,8 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6718,7 +6721,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Google News NRW",
@@ -6732,9 +6735,8 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 20
    },
    {
     "name": "Google News Fed",
@@ -6742,9 +6744,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
