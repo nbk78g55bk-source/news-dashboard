@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T23:31:28.076671+00:00",
+ "aktualisiert": "2026-12-19T23:46:02.985302+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.077 $",
-   "delta": 3.118809443925036
+   "wert": "47.096 $",
+   "delta": 2.8579626132736724
   },
   {
    "name": "Ethereum",
-   "wert": "1.561 $",
-   "delta": 2.998058187737138
+   "wert": "1.564 $",
+   "delta": 3.061248035904664
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.077 $",
-   "delta": 3.118809443925036
+   "wert": "47.096 $",
+   "delta": 2.8579626132736724
   },
   {
    "name": "Ethereum",
-   "wert": "1.561 $",
-   "delta": 2.998058187737138
+   "wert": "1.564 $",
+   "delta": 3.061248035904664
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 4.438257099975821
+   "delta": 4.454480803227154
   },
   {
    "name": "Rohöl WTI",
@@ -5687,6 +5687,22 @@
    "tag": null
   },
   {
+   "id": "f8748c9a06c57ef3",
+   "k": "finanzen",
+   "titel": "Brazilian Real Strength Pushes Coffee Prices Higher - Nasdaq",
+   "t": "Die Stärke des brasilianischen Real treibt die Kaffeepreise nach oben. Ein stärkerer Real verteuert brasilianischen Kaffee in US-Dollar gerechnet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUl9wSktHRUEyR2JJYzZoejRKaXpiNkJrNXNBMmstVUZ2OWhoZThCNWRrS3pfU1RPYmlURTNHSEYwZXV5ZGNhVWItVkdwaE9ncnR2YVBvVHRPU1RJZGxTWnZ3WlRMZkJmdXpEcGpLNkdOV2JNdjFITnVMMjJLTUtPY29aMncwTGFpTEdz?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-19T00:39:00+00:00",
+   "tag": null
+  },
+  {
    "id": "5849509c9078fd5d",
    "k": "deutschland",
    "titel": "„Bürokratie- und Formular-Wahnsinn“ – Hausärzte kritisieren Regeln zur Teilkrankschreibung",
@@ -6536,22 +6552,6 @@
    "quelle": "Tagesschau",
    "zeit": "2026-12-18T21:34:17+00:00",
    "tag": null
-  },
-  {
-   "id": "7d60245ab180605e",
-   "k": "trading",
-   "titel": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme",
-   "t": "Laut Staatsanwaltschaft haben zwei Citigroup-Mitarbeiter die Bank in ein Kreditgeschaeft von rund 1 Milliarde Dollar mit einem tschechischen Stahlwerk gedraengt, das vom russischen Staatsinstitut kontrolliert wird.",
-   "e": "Der Fall betrifft Sanktionsrisiken und Compliance bei einer grossen US-Bank, die Einzelpersonen statt der Konzernleitung betrifft.",
-   "tk": "C",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-18T21:32:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6712,7 +6712,7 @@
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 40
+    "n": 39
    },
    {
     "name": "Google News Iserlohn",
@@ -6731,8 +6731,9 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 38
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
