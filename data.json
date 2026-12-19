@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T19:46:06.270665+00:00",
+ "aktualisiert": "2026-12-19T20:01:17.347282+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.006 $",
-   "delta": 2.971943372465343
+   "wert": "46.893 $",
+   "delta": 2.5540130784192
   },
   {
    "name": "Ethereum",
-   "wert": "1.548 $",
-   "delta": 3.2455275399630126
+   "wert": "1.543 $",
+   "delta": 2.98706544428551
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.006 $",
-   "delta": 2.971943372465343
+   "wert": "46.893 $",
+   "delta": 2.5540130784192
   },
   {
    "name": "Ethereum",
-   "wert": "1.548 $",
-   "delta": 3.2455275399630126
+   "wert": "1.543 $",
+   "delta": 2.98706544428551
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 3.4715541207707896
+   "delta": 3.8291578223932183
   },
   {
    "name": "Rohöl WTI",
@@ -182,6 +182,22 @@
    "link": "https://www.welt.de/vermischtes/kriminalitaet/article6b26d8dbb95cbfb855acc75c/baden-wuerttemberg-mann-verabreicht-kindern-verdaechtige-fluessigkeit-opfer-uebergibt-sich-mehrfach.html",
    "quelle": "Welt",
    "zeit": "2026-12-19T19:30:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "4bc90bce6327cede",
+   "k": "deutschland",
+   "titel": "tagesschau 20:00 Uhr",
+   "t": "Zum zehnten Jahrestag des Anschlags auf den Berliner Weihnachtsmarkt am Breitscheidplatz wird gedacht. Zugleich wurde ein Mann aus der islamistischen Szene wegen Verstoßes gegen Auflagen festgenommen.",
+   "e": "Der Anschlag von 2016 gilt als eines der schwersten islamistischen Attentate in Deutschland und prägt die Debatte über Sicherheit bis heute.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704252.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-19T19:28:04+00:00",
    "tag": null
   },
   {
@@ -6540,22 +6556,6 @@
    "quelle": "Morningstar",
    "zeit": "2026-12-18T19:19:24+00:00",
    "tag": null
-  },
-  {
-   "id": "f5b45fc7d23a1418",
-   "k": "deutschland",
-   "titel": "Die Linke schlägt Seda Basay-Yildiz als Bundespräsidentin vor",
-   "t": "Die Linke schlägt Seda Basay-Yildiz als Kandidatin für das Amt der Bundespräsidentin vor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703858.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-18T19:16:47+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6563,7 +6563,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 37
+    "n": 38
    },
    {
     "name": "Tagesschau Inland",
@@ -6633,7 +6633,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 21
+    "n": 20
    },
    {
     "name": "WSJ USA",
@@ -6711,7 +6711,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6730,9 +6730,8 @@
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
@@ -6741,8 +6740,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 16
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
