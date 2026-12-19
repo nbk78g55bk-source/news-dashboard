@@ -1,10 +1,5 @@
 {
  "seen": {
-  "5e3687603ea113f4": 1797038128.293863,
-  "8139cac553485edb": 1797038128.293863,
-  "2f3e41c553f26e6b": 1797038128.293863,
-  "fc29107b80a64b05": 1797038128.293863,
-  "38430ee31eca13ac": 1797038128.293863,
   "26a00ac4fc98626c": 1797039048.261878,
   "8720d2b9eb79c85a": 1797039048.261878,
   "8e5c00fabf893613": 1797039048.261878,
@@ -11076,7 +11071,14 @@
   "4bb6ac23e74d2d18": 1797641142.5180938,
   "fc8595f11322dab9": 1797642050.8942878,
   "9ca8ffbe263c9c77": 1797642050.8942878,
-  "c347856912ecc756": 1797642050.8942878
+  "c347856912ecc756": 1797642050.8942878,
+  "b83f385379012c0a": 1797642936.4917262,
+  "ac823dfb5930f2eb": 1797642936.4917262,
+  "fd3dbc40a8ecb029": 1797642936.4917262,
+  "cac42c95602d8760": 1797642936.4917262,
+  "837429dd48e36f9a": 1797642936.4917262,
+  "d16e3d3a2d063a9d": 1797642936.4917262,
+  "51a52bd8ffb0e0a1": 1797642936.4917262
  },
  "push": {
   "datum": "2026-12-19",
@@ -11099,34 +11101,6 @@
    "quelle": "Fox Business",
    "zeit": "2026-12-12T01:18:40+00:00",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XX01VbTBaZHVtQXhoVUM1LXpiOWp6RXZYTmFtaDlWYWlYbVVFc1N2YS1PTG40NjVlNHJ3S095a3E4dTFEMmlONHFQUFc3RlF5dDk5VG12VnpDNkE?oc=5"
-  },
-  "8e5c00fabf893613": {
-   "id": "8e5c00fabf893613",
-   "k": "trading",
-   "titel": "SEALSQ Corp Reports Receipt of Additional WISeSat.Space Holdings Corp. Ordinary Shares Pursuant to PIPE Subscription Agreement - Nasdaq",
-   "t": "SEALSQ hat den Erhalt weiterer WISeSat.Space-Aktien aus einer PIPE-Zeichnungsvereinbarung gemeldet.",
-   "e": "",
-   "tk": "LAES",
-   "x": "",
-   "r": "",
-   "s": 3,
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-12T01:08:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOanMxR1RGVzVDZ09pTGozSHdlS1pYWnlaYTc5LTlDdDRqX29fN1dYVkticnE5Z2t5Yk9FVWkzVGFIaUk2aXU1T3Y1dnpXZ19RVDg0NFRuM1ZxRWFGQkRNcG5WM2FSeENxRWRkd3NFNVdYM0E3TENLejJQTW85Q19NU3JSQ1hJSERicWJ3dkJSUnN6VlliU3pSRHY2b0JRWVoxTlVZVGhhYmlFeHBiNzd5b2lNb0QtX2FwMk1SeFJTZw?oc=5"
-  },
-  "483d15dd1d2e2f7a": {
-   "id": "483d15dd1d2e2f7a",
-   "k": "trading",
-   "titel": "Federal Reserve Rate Hike Squeezes Applied Digital (NASDAQ: APLD) As Company Races To Lock In $1.49 Billion In Debt Financing - Foreign Policy Journal",
-   "t": "Die Zinserhöhung der Federal Reserve belastet laut Bericht die Aktie von Applied Digital, während das Unternehmen Fremdkapital von 1,49 Milliarden US-Dollar sichern will.",
-   "e": "",
-   "tk": "APLD",
-   "x": "",
-   "r": "",
-   "s": 5,
-   "quelle": "Foreign Policy Journal",
-   "zeit": "2026-12-12T01:02:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcHNUUUtsX0ZjeHRFNDJQNElSUUZJR1dfOWNFdGZhODdBYnJBZkNnOXlpdjJEd08zZlNaclJKMkVwSnhoei1DaG5YX0p1R3ppZXV2NUlVUWo4dUFmbTVNM1Qtd0pRZEFBZXNuMDFEcVJ4YjdWVWdLXzdXeXFCZkJrZ2NOSU9vSWpudm5fVEpVSEtTekhNMUt6eXRkd050RE1YTkRFQ000M1J1a192OXZ3cXpzN1FDQTNQQ3ZRWlRvQjBBMlBPSWxzZVNHVThfeTBWRVluRE51MHZ4WmpnZTJ3b2NiU3F2YUktR29KdjZFMjFFdjY0djhVMGpEUlJfSUk?oc=5"
   },
   "ac63ad1660243e26": {
    "id": "ac63ad1660243e26",
@@ -11253,20 +11227,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-12T01:38:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUkRPVEF6WHB6TEt1Nl90TWJyNW1kaE5vRDZwYzdpUk9HbHQ2aGl4a0stcUFLMS1tRDFZS1BiZ1hxQlB0a2xlNkVFcUN5cDhqZjl3MTVlcHhmWS14NGJ3bV81b29ZYTN3TE05UlVWWi13RVlsbTd2bTV2MWlYUS11dzYzdWlfUDZpaFNPWGpSVTl6dFVhczNvcWJ6eC0zQUFuVUNGc3daNnpnbnN0N1RVYU0wajFzWWZDaGlUZQ?oc=5"
-  },
-  "2bf33a1cb5e91c89": {
-   "id": "2bf33a1cb5e91c89",
-   "k": "welt",
-   "titel": "+++ Iran-Krieg +++: Tanker in Straße von Hormus von Geschoss getroffen",
-   "t": "Ein Tanker in der Straße von Hormus ist nach Medienberichten von einem Geschoss getroffen worden. Zudem kündigt der israelische Botschafter in den USA seinen Rücktritt an.",
-   "e": "Die Straße von Hormus ist eine zentrale Route für Öltransporte; Zwischenfälle dort wirken regelmäßig auf den Ölpreis.",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 7,
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-12T01:16:00+00:00",
-   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-tanker-in-strasse-von-hormus-von-geschoss-getroffen/100136895.html"
   },
   "dc8342d6918394a5": {
    "id": "dc8342d6918394a5",
@@ -83549,6 +83509,48 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-18T20:02:21+00:00",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1FEc3Y5MGpFM1IyVUxtOUxvYlBqb0l6TWVOUEZCc2Fsdks4MjFCR3NvZXV4bGU1Y3lVbC1pWmRCQkZ4MnhXaGZoUnpMMks0M3VpOFNyQTRIc3otUTUwdi1oalpmNThCUGxETkpGTml0bmktdXJQeGVjUEE2eVAzU3hPQlFQRUNteHZQdmZ3?oc=5"
+  },
+  "837429dd48e36f9a": {
+   "id": "837429dd48e36f9a",
+   "k": "usa",
+   "titel": "U.S. Sending Marines to Guantánamo as Trump Hangs Military Threat Over Havana",
+   "t": "Die USA entsenden Marineinfanteristen nach Guantánamo, und Trump stellt eine militaerische Option gegen Havanna in den Raum. Die Uebung ist Teil einer breiteren Strategie, die kubanische Fuehrung im Unklaren zu lassen.",
+   "e": "Die militaerische Drohkulisse gegen Kuba verschaerft die Spannungen in der Karibik und koennte politische Folgen in der Region haben.",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 6,
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-19T01:00:00+00:00",
+   "link": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd?mod=rss_worldnews"
+  },
+  "cac42c95602d8760": {
+   "id": "cac42c95602d8760",
+   "k": "finanzen",
+   "titel": "Trump suggests he wants to try again to fire Fed’s Cook, citing interest rates - Politico",
+   "t": "Trump deutet an, erneut versuchen zu wollen, Fed-Gouverneurin Lisa Cook zu entlassen, und begruendet dies mit den Zinsen.",
+   "e": "Ein zweiter Versuch waere eine Zuspitzung im Streit um die Unabhaengigkeit der Notenbank, der die Zinspolitik betreffen koennte.",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 6,
+   "quelle": "Politico",
+   "zeit": "2026-12-19T00:15:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORC1yZEx1M05kX0ZkcGtFWHQ2c2dsVWx0RXRBS1BNbk1RYVlnLXRIUzY0dDMwT3A2eFVNelphMmZ2NE9wX3VUMDg1b2M1ZW1SNU9iaktEeUxNT243TXZQZEdiSDctenRRVkZGbV9lTFVDazNaTVpRTURMQ0o0ZV9ndGFITjRjeFZFZ0txUQ?oc=5"
+  },
+  "51a52bd8ffb0e0a1": {
+   "id": "51a52bd8ffb0e0a1",
+   "k": "finanzen",
+   "titel": "FEDERAL RESERVE BOARD INVITES COMMENT ON PROPOSAL TO UPDATE MORE THAN 20 FIXED-DOLLAR THRESHOLDS ACROSS ITS BANKING REGULATIONS TO REFLECT CHANGES IN THE ECONOMY - InsuranceNewsNet",
+   "t": "Der Federal Reserve Board bittet um Stellungnahmen zu einem Vorschlag, mehr als 20 fixe Dollar-Schwellenwerte in den Bankenregeln an die wirtschaftliche Entwicklung anzupassen.",
+   "e": "",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 4,
+   "quelle": "InsuranceNewsNet",
+   "zeit": "2026-12-18T16:33:12+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdUNoblNlRUI0ZE5sRXgxX0Vvb1ZHNnc3dWN4VVhjQVFMTUIwVW91MUxnRklURG1Jc2FZTGM3RlQ0V2dBOWJzMnotOFNXZEVNNGNIRG1PdzJwZDlpLXN5UEVja2tPcFF3cm5SeTZnTTZOX3Bqanc2XzluMHVZZ3p3bjNaMjJSVE9jSWFaVHFLOFRlU0QwWnJqQWRaVXg2OG5qOHktNkVRLU83amFaWmp0SnlLc2xFVFZZbUgzRmk1SkZGanViNEpPcnF5Skhfcnd2c3FJRUswVUtrMmJnTUl2RGxBemFSM0pSZnhkblUyTTBSQ3QzNlRHR1hwQnBEaGJ5LUwwell6VVE4M0FKZGNfNVJvZzUtRzNybm1Lc19lbjI5VWNaWkE?oc=5"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T01:01:38.510543+00:00",
+ "aktualisiert": "2026-12-19T01:16:01.770826+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.219 $",
-   "delta": 2.2083103396692714
+   "wert": "46.283 $",
+   "delta": 2.3780045241015624
   },
   {
    "name": "Ethereum",
-   "wert": "1.542 $",
-   "delta": 6.287317044489145
+   "wert": "1.545 $",
+   "delta": 6.667006598627763
   },
   {
    "name": "Gold",
    "wert": "3.675 $",
    "delta": -1.5932120200390698
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.219 $",
-   "delta": 2.2083103396692714
+   "wert": "46.283 $",
+   "delta": 2.3780045241015624
   },
   {
    "name": "Ethereum",
-   "wert": "1.542 $",
-   "delta": 6.287317044489145
+   "wert": "1.545 $",
+   "delta": 6.667006598627763
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 4.617057863540873
+   "delta": 4.688455890183054
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "837429dd48e36f9a",
+   "k": "usa",
+   "titel": "U.S. Sending Marines to Guantánamo as Trump Hangs Military Threat Over Havana",
+   "t": "Die USA entsenden Marineinfanteristen nach Guantánamo, und Trump stellt eine militaerische Option gegen Havanna in den Raum. Die Uebung ist Teil einer breiteren Strategie, die kubanische Fuehrung im Unklaren zu lassen.",
+   "e": "Die militaerische Drohkulisse gegen Kuba verschaerft die Spannungen in der Karibik und koennte politische Folgen in der Region haben.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-19T01:00:00+00:00",
+   "tag": null
+  },
   {
    "id": "081632c6404f2eb4",
    "k": "finanzen",
@@ -225,6 +246,22 @@
    "link": "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks",
    "quelle": "Fox News Politik",
    "zeit": "2026-12-19T00:15:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "cac42c95602d8760",
+   "k": "finanzen",
+   "titel": "Trump suggests he wants to try again to fire Fed’s Cook, citing interest rates - Politico",
+   "t": "Trump deutet an, erneut versuchen zu wollen, Fed-Gouverneurin Lisa Cook zu entlassen, und begruendet dies mit den Zinsen.",
+   "e": "Ein zweiter Versuch waere eine Zuspitzung im Streit um die Unabhaengigkeit der Notenbank, der die Zinspolitik betreffen koennte.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORC1yZEx1M05kX0ZkcGtFWHQ2c2dsVWx0RXRBS1BNbk1RYVlnLXRIUzY0dDMwT3A2eFVNelphMmZ2NE9wX3VUMDg1b2M1ZW1SNU9iaktEeUxNT243TXZQZEdiSDctenRRVkZGbV9lTFVDazNaTVpRTURMQ0o0ZV9ndGFITjRjeFZFZ0txUQ?oc=5",
+   "quelle": "Politico",
+   "zeit": "2026-12-19T00:15:00+00:00",
    "tag": null
   },
   {
@@ -2819,6 +2856,22 @@
    "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-18T16:33:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "51a52bd8ffb0e0a1",
+   "k": "finanzen",
+   "titel": "FEDERAL RESERVE BOARD INVITES COMMENT ON PROPOSAL TO UPDATE MORE THAN 20 FIXED-DOLLAR THRESHOLDS ACROSS ITS BANKING REGULATIONS TO REFLECT CHANGES IN THE ECONOMY - InsuranceNewsNet",
+   "t": "Der Federal Reserve Board bittet um Stellungnahmen zu einem Vorschlag, mehr als 20 fixe Dollar-Schwellenwerte in den Bankenregeln an die wirtschaftliche Entwicklung anzupassen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdUNoblNlRUI0ZE5sRXgxX0Vvb1ZHNnc3dWN4VVhjQVFMTUIwVW91MUxnRklURG1Jc2FZTGM3RlQ0V2dBOWJzMnotOFNXZEVNNGNIRG1PdzJwZDlpLXN5UEVja2tPcFF3cm5SeTZnTTZOX3Bqanc2XzluMHVZZ3p3bjNaMjJSVE9jSWFaVHFLOFRlU0QwWnJqQWRaVXg2OG5qOHktNkVRLU83amFaWmp0SnlLc2xFVFZZbUgzRmk1SkZGanViNEpPcnF5Skhfcnd2c3FJRUswVUtrMmJnTUl2RGxBemFSM0pSZnhkblUyTTBSQ3QzNlRHR1hwQnBEaGJ5LUwwell6VVE4M0FKZGNfNVJvZzUtRzNybm1Lc19lbjI5VWNaWkE?oc=5",
+   "quelle": "InsuranceNewsNet",
+   "zeit": "2026-12-18T16:33:12+00:00",
    "tag": null
   },
   {
@@ -6502,55 +6555,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-18T12:31:00+00:00",
    "tag": null
-  },
-  {
-   "id": "aed77ef40d92ba34",
-   "k": "trading",
-   "titel": "Ethereum Kurs bei 1.344,17 Euro – 3,71 % gefallen - tixio - Nachrichten",
-   "t": "Ethereum notiert bei 1.344,17 Euro und hat 3,71 Prozent verloren.",
-   "e": "",
-   "tk": "ETH",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZmxGcENDTWpJYWkwSndVV05kTjRqWThVbmo3TGNrM3FfemxDNzlGOEFjSTU0YV9zM1p0elJ6MGZzeVJBb0lqWFBjZlgwYi16VWhWTlNBdlcxalRyeWpSSVpxYVdRc0lfeXFuZk44MzVMQ05GWmp2TTR1aUZGb0xaQnFxMA?oc=5",
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-12-18T12:30:52+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "47d27809c7b3933d",
-   "k": "usa",
-   "titel": "„Sehr, sehr seltsam“: Trump sorgt mit zwei wirren Auftritten für Gerüchte um Gesundheit - Frankfurter Rundschau",
-   "t": "Trump hat mit zwei wirr wirkenden Auftritten Gerüchte über seinen Gesundheitszustand ausgelöst.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbGN6bVpFV1lTd3RtWjJOa1NwVzBrWEpfSGFJRmo5U3p6WFVtM3I2X09Qd2Z3TWlBMUFhZE8ySGozMVNZakhKVzFsQ2R0V2tRV21KM3FTTmI0cE9XX3BieWNxbEtFVHliOEN6N2FkeGRwQzZORXBoNl94cVJ1YmNIQXVhdV9iRnkybGp6YUJBZ0FtVENLMW1hc3RTbXUyQXEtR011MXln?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "zeit": "2026-12-18T12:30:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "c1e6b72bbefe2e17",
-   "k": "finanzen",
-   "titel": "Scott Bessent’s ‘stealth QE’ is going into overdrive - Financial Times",
-   "t": "Die Financial Times berichtet, dass Scott Bessents ‘stealth QE’ an Tempo gewinnt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nTm11b0hOVnUtUmRZS1FKbll3REpoR21lWFdtZDlfWVNmZ2pDVUdiY3k1dU9SOTNrS2VRT0Izak9IbG5EOEZDYXdEVUFXdmloM2p6d3NGTmdhY05JcUVZU0FDV0VabHBCNTRmM0RJanU?oc=5",
-   "quelle": "Financial Times",
-   "zeit": "2026-12-18T12:30:10+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6628,7 +6632,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "WSJ USA",
@@ -6735,9 +6739,8 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 30
    },
    {
     "name": "Google News Fed",
@@ -6745,9 +6748,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
