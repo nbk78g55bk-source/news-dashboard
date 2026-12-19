@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T08:46:04.335841+00:00",
+ "aktualisiert": "2026-12-19T09:01:27.970857+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.109 $",
-   "delta": 5.686449939164885
+   "wert": "46.988 $",
+   "delta": 5.168666837661697
   },
   {
    "name": "Ethereum",
-   "wert": "1.577 $",
-   "delta": 10.398708071181563
+   "wert": "1.567 $",
+   "delta": 9.360765624197558
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.109 $",
-   "delta": 5.686449939164885
+   "wert": "46.988 $",
+   "delta": 5.168666837661697
   },
   {
    "name": "Ethereum",
-   "wert": "1.577 $",
-   "delta": 10.398708071181563
+   "wert": "1.567 $",
+   "delta": 9.360765624197558
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 9.349644795502336
+   "delta": 8.914997430609567
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "41f45fe472620a48",
+   "k": "trading",
+   "titel": "Bitcoin, Ether & Co. am Samstagvormittag: Aktueller Kurs-Check - Finanzen.net",
+   "t": "Kurzer Überblick über die aktuellen Kurse von Bitcoin, Ether und weiteren Kryptowährungen am Samstagvormittag.",
+   "e": "",
+   "tk": "BTC,ETH",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR0VrUDZqbDdVeVJQUEQ0dlRPbFN2SHZfcFl5UGI2V2pYUnRYcXJIcll4Y1lQUWpNckF3cW1yQmJFS1ZjVF9QaHI1X0kwVklrRTBwVjA2cXR4UDMyQV8zenNtWFRlVWFfcF80SDJVMlhhXzBIcmttNjhBWUo4YUE3NGNaNVpvY05BMG5mcEhtYzRCMGNnLTFsTnppZVZHOTlrRkZn?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-19T08:48:20+00:00",
+   "tag": null
+  },
   {
    "id": "302cc8c5633a836d",
    "k": "nrw",
@@ -6533,22 +6549,6 @@
    "quelle": "ChartMill",
    "zeit": "2026-12-18T14:27:12+00:00",
    "tag": null
-  },
-  {
-   "id": "f32f30cf09b0335c",
-   "k": "usa",
-   "titel": "PHOTOS: California Dem accused of barging into jail restroom to film ICE",
-   "t": "Eine demokratische Kommunalpolitikerin aus der Bay Area soll in einer Gefängnis-Toilette ICE-Beamte gefilmt haben; die Behörde prüft nach eigenen Angaben Anklage gegen Noelia Corzo.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/photos-california-dem-accused-barging-jail-restroom-film-ice",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-18T14:27:09+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6586,7 +6586,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "FAZ Finanzen",
@@ -6673,7 +6673,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 3
+    "n": 2
    },
    {
     "name": "CNBC Investing",
@@ -6718,8 +6718,9 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 18
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -6733,8 +6734,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 24
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
