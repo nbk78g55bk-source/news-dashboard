@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T21:01:26.512777+00:00",
+ "aktualisiert": "2026-12-19T21:15:54.778911+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.974 $",
-   "delta": 2.9112787320216618
+   "wert": "47.193 $",
+   "delta": 3.6911286570966513
   },
   {
    "name": "Ethereum",
-   "wert": "1.548 $",
-   "delta": 3.428823165539497
+   "wert": "1.557 $",
+   "delta": 4.197624348533697
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.974 $",
-   "delta": 2.9112787320216618
+   "wert": "47.193 $",
+   "delta": 3.6911286570966513
   },
   {
    "name": "Ethereum",
-   "wert": "1.548 $",
-   "delta": 3.428823165539497
+   "wert": "1.557 $",
+   "delta": 4.197624348533697
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 4.503392335224687
+   "delta": 5.509754176065011
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "d6d01b73c32ac502",
+   "k": "nrw",
+   "titel": "Lichterfahrt 2026 in Iserlohn: Das sind die schönsten Bilder des Abends - Ikz-online",
+   "t": "Ikz-online zeigt Fotos von der Lichterfahrt 2026 in Iserlohn.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdlFJUE82VnR5VlVfUmtkN1l6Vzg5ZVhKakF3blczVHhGNmFHTnJCYkVaRDNZcUtweFZVNFF4WEYzdldMQU5lQ2tPSjZHT3hQWXFUeUM4bVhuZUlxdThmN0RZcU5ybHo0NmNGQk1UbDFXNjRyMmNYdWxxMS1rUXpCdnZXRjZYR2Jhenlfc1VvNWNnVWtZUE5HWU5TRl93bEZMMVBjVkFzN3AxMVZKQlEyemhuR0E4RzhyUlo0aE0wbE1lTU9Db0RLQjhVX3hQenE4OFE?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-19T20:56:08+00:00",
+   "tag": null
+  },
   {
    "id": "6eb76a420c6a646d",
    "k": "welt",
@@ -6540,22 +6556,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-18T19:56:18+00:00",
    "tag": null
-  },
-  {
-   "id": "404131973a36c0cb",
-   "k": "trading",
-   "titel": "T-Mobile US Aktie News: T-Mobile US tendiert am Freitagabend fester - Finanzen.net",
-   "t": "T-Mobile US notiert am Freitagabend mit festerer Tendenz.",
-   "e": "",
-   "tk": "TMUS",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmF1QldFb0ZOSXpKMGdzQTEzRHAtbURIUEEtakJRRzFHVHpMdFhNcE15YnJLY1JfWTlyMUlxSnFsYlNiV3pHUkhVVGNOcVB1UnNpU04wYldGQWlOTXkxODl5TWFSbElTOFlNMXptbFlWRmd6cGtwUmZmU3U2ay1JMzByYjNKOGw4VVNnLWRiLXpKQUN0TGdR?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-18T19:55:53+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6618,7 +6618,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 5
+    "n": 4
    },
    {
     "name": "CNBC Finance",
@@ -6700,9 +6700,8 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6741,15 +6740,13 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 16
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
   "markt": [],
