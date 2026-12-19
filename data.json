@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T11:46:07.931871+00:00",
+ "aktualisiert": "2026-12-19T12:02:21.281927+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.190 $",
-   "delta": 6.195279247215512
+   "wert": "47.199 $",
+   "delta": 6.114049598729106
   },
   {
    "name": "Ethereum",
-   "wert": "1.566 $",
-   "delta": 8.764310543223933
+   "wert": "1.562 $",
+   "delta": 8.6370617801371
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.190 $",
-   "delta": 6.195279247215512
+   "wert": "47.199 $",
+   "delta": 6.114049598729106
   },
   {
    "name": "Ethereum",
-   "wert": "1.566 $",
-   "delta": 8.764310543223933
+   "wert": "1.562 $",
+   "delta": 8.6370617801371
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 8.966175143958061
+   "delta": 9.369426725966008
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "45df956fb5c371b8",
+   "k": "deutschland",
+   "titel": "Benner und Fahimi: Gewerkschafterinnen: Metalltarifvertrag kann Jobs retten",
+   "t": "Die Gewerkschafterinnen Benner und Fahimi bewerten den neuen Manteltarifvertrag der Metall- und Elektroindustrie. Er enthält Lohnzuwächse und Instrumente für betriebliche Ausnahmen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/benner-und-fahimi-gewerkschafterinnen-metalltarifvertrag-kann-jobs-retten/100279115.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T11:38:22+00:00",
+   "tag": null
+  },
   {
    "id": "2d67390315962156",
    "k": "deutschland",
@@ -6536,22 +6552,6 @@
    "quelle": "kalkine.com",
    "zeit": "2026-12-18T15:16:00+00:00",
    "tag": null
-  },
-  {
-   "id": "55fd256c27690ceb",
-   "k": "trading",
-   "titel": "How Howard Lutnick's Senate Testimony Keeps Nvidia (NASDAQ:NVDA) in the Headlines Ahead of the Open - kalkine.com",
-   "t": "Nvidia steht nach der Senatsanhörung von Handelsminister Howard Lutnick vor Handelsbeginn im Fokus der Anleger.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVdFQW0ta3J5MVhKU1FfczFwZ2x4VXJyQnpHZ0VRTWJ0c2N0MFczOGRpSzMyVy1rOFptbERWOHFFS3N5TUszS0U5U3hNMTJabGRBTk5XNzRYMHF2enFXM1R1alA5V1FJLTVSQ2RxQThVUDc3bW9BSlRKdzNnM3BabFhhVDYwckxRRnFiaE80OUVCWENaYk50WkhaeFNzRDJEV0MtakptV3FSZFZDa3FwUnJ1MEtWV3hhUGNwUXNNYXBpTzk2VHpmcllvbw?oc=5",
-   "quelle": "kalkine.com",
-   "zeit": "2026-12-18T15:16:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6634,7 +6634,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "Fox News Politik",
@@ -6696,53 +6696,63 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 27
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 16
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 24
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [],
