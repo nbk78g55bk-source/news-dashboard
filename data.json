@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T01:31:51.150884+00:00",
+ "aktualisiert": "2026-12-19T01:45:58.805758+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.707 $",
-   "delta": 3.0173531896454504
+   "wert": "47.109 $",
+   "delta": 3.9473020697090044
   },
   {
    "name": "Ethereum",
-   "wert": "1.556 $",
-   "delta": 7.225779064034627
+   "wert": "1.566 $",
+   "delta": 7.8603708970192185
   },
   {
    "name": "Gold",
    "wert": "3.675 $",
    "delta": -1.5932120200390698
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.707 $",
-   "delta": 3.0173531896454504
+   "wert": "47.109 $",
+   "delta": 3.9473020697090044
   },
   {
    "name": "Ethereum",
-   "wert": "1.556 $",
-   "delta": 7.225779064034627
+   "wert": "1.566 $",
+   "delta": 7.8603708970192185
   },
   {
    "name": "Solana",
-   "wert": "59 $",
-   "delta": 5.3768202367165685
+   "wert": "60 $",
+   "delta": 5.815049472373026
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "17cbec93edf476e7",
+   "k": "finanzen",
+   "titel": "New-York-Fed-Chef Williams: Nachfrage treibt Inflation Zinsen müssen höher - AktienCheck.de",
+   "t": "New-York-Fed-Chef John Williams äußert, dass die Nachfrage die Inflation treibt, und sagt, die Zinsen müssten deshalb höher sein.",
+   "e": "Die Aussage eines stimmberechtigten FOMC-Mitglieds zeigt, dass die Fed-Seite bei der Inflationsbekämpfung weiterhin restriktiv argumentiert.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUjFpUmhYRHFjeVR6UXJEeFZoVWJjOEQ4czczSkRCS3dwTHV2M0stQzkxYVJKSkFFWjdiR3I2VUVqS1JyQjdpLW10d2l4QVJPTXpNTkQ2YnFVV2h0MmkyQUF3YnM1Yl9RbjBTV2t1ejk1SHFZWGdqZjZDb3pHUG9qMHBxOWg4RVhLN2p3d1BJdlVyTzI1WThyYUp3TXFPQ1FLVmlB?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-19T01:34:55+00:00",
+   "tag": null
+  },
   {
    "id": "893e43dd2a798f48",
    "k": "trading",
@@ -6535,22 +6556,6 @@
    "quelle": "Blocktrainer",
    "zeit": "2026-12-18T12:44:00+00:00",
    "tag": null
-  },
-  {
-   "id": "4e7348514a0cd6dc",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Übers Internet angeheuert: Prozess wegen versuchten Mordes - n-tv.de",
-   "t": "In Nordrhein-Westfalen beginnt ein Prozess wegen versuchten Mordes; der Auftrag soll über das Internet vergeben worden sein.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObVA4UjVqa0FEM1A3U2o5eDc4YkxUdjc1a2gxd1RlRnUzWHBxQ3RXQTR1ZVA4eDZ6c2xJUnl6TF85Mm9NY2tnNHhMSUdETno4WVR3clhWTi1rRlhoSm5EZkFpaUp5WHVWb3o3LVpXckRFM3poTW9HalNkS0t1dURlTjEyZE1GNmFTN0FMNlk1MnpjTDU3WkU4U0RNQVgxQ3FtenRvNmk4ZnFLX3JLSjlRSWFld0h5NlZ6TzM5TFRaSGJZQjg?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-18T12:42:56+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6715,9 +6720,8 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6745,9 +6749,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
