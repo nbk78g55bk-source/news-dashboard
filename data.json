@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T03:45:49.457474+00:00",
+ "aktualisiert": "2026-12-19T04:01:36.460150+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.867 $",
-   "delta": 5.11588975569999
+   "wert": "46.916 $",
+   "delta": 4.99238636168674
   },
   {
    "name": "Ethereum",
-   "wert": "1.560 $",
-   "delta": 9.561134291175431
+   "wert": "1.558 $",
+   "delta": 9.197323119111632
   },
   {
    "name": "Gold",
    "wert": "3.675 $",
    "delta": -1.5932120200390698
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -80,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.867 $",
-   "delta": 5.11588975569999
+   "wert": "46.916 $",
+   "delta": 4.99238636168674
   },
   {
    "name": "Ethereum",
-   "wert": "1.560 $",
-   "delta": 9.561134291175431
+   "wert": "1.558 $",
+   "delta": 9.197323119111632
   },
   {
    "name": "Solana",
-   "wert": "59 $",
-   "delta": 7.1492494709194165
+   "wert": "60 $",
+   "delta": 7.932761499608752
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +131,22 @@
   ]
  },
  "items": [
+  {
+   "id": "044f14716c4faa49",
+   "k": "trading",
+   "titel": "Nvidia-Skandal: Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben",
+   "t": "Im Streit um Exportbeschränkungen für Megaspeed haben sich zwei US-Minister gegenseitig die Schuld gegeben. Trump sagt, der Kabinettsstreit um Nvidia-Chips sei geschlichtet. Ein Brief zeigt, wen Nvidia vor der Rückkehr von Huang konsultierte.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/nvidia-skandal-trump-will-kabinettsstreit-um-nvidia-chips-geschlichtet-haben/100279112.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T03:52:45+00:00",
+   "tag": null
+  },
   {
    "id": "8041d4895aef4032",
    "k": "welt",
@@ -6541,22 +6552,6 @@
    "quelle": "NZZ",
    "zeit": "2026-12-18T12:56:19+00:00",
    "tag": null
-  },
-  {
-   "id": "b5248c7b5e9f1128",
-   "k": "trading",
-   "titel": "Why Bitcoin's $40K Zone Is 'a Level to Watch Rather Than a Line to Defend'",
-   "t": "Glassnode zufolge bilden sich unterhalb der jüngsten Bitcoin-Tiefs große Kaufaufträge, und weniger Halter verkaufen aktuell mit Verlust als vor zwei Wochen.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-   "quelle": "Decrypt",
-   "zeit": "2026-12-18T12:55:58+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6589,7 +6584,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "FAZ",
@@ -6681,7 +6676,7 @@
    {
     "name": "CNBC Markets",
     "ok": true,
-    "n": 4
+    "n": 3
    },
    {
     "name": "CNBC Investing",
@@ -6716,18 +6711,21 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 24
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -6742,15 +6740,18 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 28
+    "n": 25
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
