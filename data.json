@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T00:31:36.930702+00:00",
+ "aktualisiert": "2026-12-19T00:46:09.778280+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.751 $",
-   "delta": 1.0261980292036572
+   "wert": "46.206 $",
+   "delta": 2.3345190966039633
   },
   {
    "name": "Ethereum",
-   "wert": "1.520 $",
-   "delta": 4.741862677456383
+   "wert": "1.544 $",
+   "delta": 6.674015461227204
   },
   {
    "name": "Gold",
    "wert": "3.675 $",
    "delta": -1.5932120200390698
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.751 $",
-   "delta": 1.0261980292036572
+   "wert": "46.206 $",
+   "delta": 2.3345190966039633
   },
   {
    "name": "Ethereum",
-   "wert": "1.520 $",
-   "delta": 4.741862677456383
+   "wert": "1.544 $",
+   "delta": 6.674015461227204
   },
   {
    "name": "Solana",
-   "wert": "58 $",
-   "delta": 2.793769420548703
+   "wert": "59 $",
+   "delta": 4.950499518135503
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "081632c6404f2eb4",
+   "k": "finanzen",
+   "titel": "Corn Get Spillover Support to Close Friday with Slight Strength - Nasdaq",
+   "t": "Maisfutures schlossen am Freitag leicht im Plus, gestützt durch Übertragungseffekte aus anderen Märkten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUngzUWI3bE9iY2ZQaG1MZ3BFQUEzanEzQ0dMTl82N3lfZXkwdEE2M1dqMVJmYlp6UTdzOHJTYUU0R2Nzc01iaHYzNVROSFpHYUVScEpJVnNoa2pSeEtwX0lQZGhSZXpXZ3pYbmxtRUdVOW1Ka3VPVl9zN0lGSFdhOEMtZUstQk9DSm9oOGhWcC0?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-19T00:39:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "92cfd3f8250148e9",
+   "k": "finanzen",
+   "titel": "Soybean Rally into the Weekend with South American Weather Forecasts - Nasdaq",
+   "t": "Sojabohnen legten zum Wochenende zu, unter Einfluss von Wetterprognosen für Südamerika.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaGJTUV8wRzFGZ192UkF3Ri1mLWVPTENQSk5VcTQzWVViRWFqQnRwQ2NrdlRVd1VDSDFXejJTbTdpeGc0UjhXUmMtdVc5NVJSM3VDc0MzU3BVUXlvV2JZa1YzM1hlaldvbjhHTDhwdlJSQlRVODlIS24wanlubklBdGtVQ0Q2dFlNeUtJcWRRdw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-19T00:39:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "5849509c9078fd5d",
+   "k": "deutschland",
+   "titel": "„Bürokratie- und Formular-Wahnsinn“ – Hausärzte kritisieren Regeln zur Teilkrankschreibung",
+   "t": "Hausärzte kritisieren die geplanten Regeln zur Teilkrankschreibung ab 2028, nach denen Beschäftigte bei längerer Krankheit zu 25, 50 oder 75 Prozent krankgeschrieben werden können. Die Ärzte halten die Pläne für realitätsfern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b25cfe08046f03a1d38cf6a/arbeitsunfaehigkeit-buerokratie-und-formular-wahnsinn-hausaerzte-kritisieren-regeln-zur-teilkrankschreibung.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-19T00:36:41+00:00",
+   "tag": null
+  },
   {
    "id": "b15efe13dfcb3e51",
    "k": "deutschland",
@@ -209,6 +262,22 @@
    "link": "https://www.welt.de/wirtschaft/article6b21577f04944194581be4e0/trumps-migrationspolitik-zahl-der-studenten-visa-fuer-die-usa-massiv-eingebrochen.html",
    "quelle": "Welt",
    "zeit": "2026-12-19T00:01:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "4bb6ac23e74d2d18",
+   "k": "trading",
+   "titel": "SentinelOne, Inc. Reports Director Resignation and Board Committee Appointments - Nasdaq",
+   "t": "SentinelOne meldet den Rücktritt eines Verwaltungsratsmitglieds sowie neue Besetzungen in Ausschüssen des Boards.",
+   "e": "",
+   "tk": "S",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZG5aTGt4M181dm9WTHoxS3NNRUFvQmFXSWFab0Y4TldCREFTdDYwbGJ0ajlJcTJ6Qm5DWGtfVExHZFQ4cmlTUGV5c0FUQWVwcG14aC1NUTc0QXI0ZjZpUVAzR0hLQjFHRjNNajduRmVxMExzN3NhVlRQM2NCQ0dXbl9XZ29NaVVqM21JOFVPenppNjZDQmlkeWoyNHduNndZa1oyWWZLbndVZzJqRXc?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-18T23:48:00+00:00",
    "tag": null
   },
   {
@@ -417,6 +486,22 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUXVLZGU4WFdGeHlFblExRnZkZmhEb1UxN1dzem5mOWE4cFVXQlJQSldleDFzRjBOYTNLSzJUcG85N3ZZU05ZeGM2d0RDa3NDcW9DRk9ENExRUkxzVlVtZjZ1Y2xoVHZWZG9CVUpqNGwwZElPUDJJWW1HSkJ2RG4xRnJ5bU8tdGV0M01SNWF3SWVpOEcwSnVJdXFjcXdhel9OWGdZamVR?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-18T22:59:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e56b8c1bf971b97f",
+   "k": "finanzen",
+   "titel": "Tenth District Services Activity Increased Further in December - Kansas City Fed",
+   "t": "Die Dienstleistungsaktivität im Zehnten Distrikt der Federal Reserve Kansas City hat im Dezember weiter zugelegt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdUtHaVNud1VPa1Y4eTRoeTQyQmdtMXJhRmZKZlRTOWRSR01zekZtaXYxaE4ycDRpaEJ6MUtYVDgxNmxqdUsycDJPY3VZMTRycFhSQ0xLSDZwYkhSZW5vWVpPcTN4dUJKaDNPeDRoVWxMMlF0V0xYUHczblFLS0NxUzdjbU5TOVlGUkFBdmZ2MlpqdXJjMlRPNkxZQWlrVXRWb2l6U1V5RmtfUnFtbS0ySVVvcW9oRXAybVFEVG5ycw?oc=5",
+   "quelle": "Kansas City Fed",
+   "zeit": "2026-12-18T22:58:55+00:00",
    "tag": null
   },
   {
@@ -6471,86 +6556,6 @@
    "quelle": "Barron's",
    "zeit": "2026-12-18T12:30:00+00:00",
    "tag": null
-  },
-  {
-   "id": "fca8348577705a80",
-   "k": "trading",
-   "titel": "Target Hospitality Corp. Announces Executive Leadership Changes - Nasdaq",
-   "t": "Target Hospitality Corp. hat Veränderungen in der Geschäftsführung bekanntgegeben.",
-   "e": "",
-   "tk": "TH",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1N0YlZUajhudmZ6OVVoQmlCMlhRR0lCd3lYNkxfVE13NG15T25FLVBNZVNFcE9oYzJBNmhaMlJMS3JBS2NxYmxoSnFUMm1jREItM2FNLXdpNHRUdkI1S3hwY0tFX0NmVWtDNTNvU3hRZ1pjcHI5d3hRck9lWmZkVlROa2x4Qjl0UElEczVhc01SYWZJWDlpRHdB?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-18T12:28:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "2561ef953cdc9608",
-   "k": "deutschland",
-   "titel": "CDU und SPD: In Hessen arbeitet Schwarz-Rot reibungslos zusammen – noch",
-   "t": "In Hessen arbeiten CDU und SPD bisher reibungslos zusammen, in der CDU wächst jedoch die Irritation über den Machtkampf in der SPD.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/cdu-und-spd-in-hessen-afd-streit-und-spd-machtkampf-setzen-koalition-unter-druck-accg-201785380.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-18T12:27:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "b2b567d352c1be11",
-   "k": "deutschland",
-   "titel": "„Dann haben wir ein richtiges Problem“ – Schwesig verlangt neue Lösung für Spritpreise ab Januar",
-   "t": "Mit dem Auslaufen des Tankrabatts endet auch die 12-Uhr-Regel. Der Spritpreisdeckel greift erst am 6. Januar. Manuela Schwesig fordert von der Bundesregierung eine Lösung für die erwarteten steigenden Benzinpreise.",
-   "e": "Zwischen dem Ende des Rabatts und dem Start des Deckels entsteht eine Lücke, in der die Preise nach Angaben der Kritik steigen könnten.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b25178a6c464769a4e83e9a/tanken-dann-haben-wir-ein-richtiges-problem-schwesig-verlangt-neue-loesung-fuer-spritpreise-ab-januar.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-18T12:26:54+00:00",
-   "tag": null
-  },
-  {
-   "id": "8cac8da854e5c66f",
-   "k": "welt",
-   "titel": "EU-Erweiterung: EU verhandelt mit Ukraine jetzt auch über Landwirtschaft",
-   "t": "Die Ukraine hat auf dem Weg in die EU eine weitere Hürde genommen. Nun beginnen schwierige Gespräche vor allem über die Landwirtschaft. Moldau gilt als einfacherer Fall.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/eu-erweiterung-eu-verhandelt-mit-ukraine-jetzt-auch-ueber-landwirtschaft/100278988.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-18T12:24:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "328edd2ab14203a0",
-   "k": "welt",
-   "titel": "Neuer Wolkenkratzer: Eine Büro-Pyramide für drei Milliarden Pfund",
-   "t": "J.P. Morgan baut in London ein neues Hauptquartier mit einem Investitionsvolumen von drei Milliarden Pfund. Es wird das größte Bürogebäude der Stadt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/riesiger-wolkenkratzer-in-london-jp-morgan-baut-glaspyramide-fuer-3-milliarden-pfund-accg-201776910.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-18T12:22:32+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6568,7 +6573,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6725,8 +6730,9 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6735,20 +6741,16 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 28
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
