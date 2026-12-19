@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T04:01:36.460150+00:00",
+ "aktualisiert": "2026-12-19T04:16:07.140406+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.916 $",
-   "delta": 4.99238636168674
+   "wert": "46.978 $",
+   "delta": 4.9736597073442805
   },
   {
    "name": "Ethereum",
-   "wert": "1.558 $",
-   "delta": 9.197323119111632
+   "wert": "1.557 $",
+   "delta": 8.963173581293981
   },
   {
    "name": "Gold",
    "wert": "3.675 $",
    "delta": -1.5932120200390698
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.916 $",
-   "delta": 4.99238636168674
+   "wert": "46.978 $",
+   "delta": 4.9736597073442805
   },
   {
    "name": "Ethereum",
-   "wert": "1.558 $",
-   "delta": 9.197323119111632
+   "wert": "1.557 $",
+   "delta": 8.963173581293981
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 7.932761499608752
+   "delta": 7.405917760966534
   },
   {
    "name": "Rohöl WTI",
@@ -132,6 +137,118 @@
  },
  "items": [
   {
+   "id": "bcc9936b1d2e0b6a",
+   "k": "usa",
+   "titel": "US-Parlament: US-Demokraten stellen Gesetzespläne für ihre neuen Mehrheiten vor",
+   "t": "Die US-Demokraten stellen nach ihrem Wahlsieg bei den Zwischenwahlen Gesetzespläne für ihre neuen Mehrheiten vor.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/us-parlament-us-demokraten-stellen-gesetzesplaene-fuer-ihre-neuen-mehrheiten-vor/100279090.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T04:05:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "e2a81dd1da321f24",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: NRW schiebt 143 Asylbewerber per Charterflug ab - n-tv.de",
+   "t": "Nordrhein-Westfalen hat 143 Asylbewerber per Charterflug abgeschoben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaHR6cVpaY2o3d2V1Q1hqMjdJaFlFYTBSZk9naFBBdm9WZWlUREt3Z3VBNjl6Wk5UUkE0bjBoZ3oxclNIYVlyWjRVUE43cW5YSWRraWMyVTRPZWJOQlhFZGVxZ2x5VEppMFBTVTJrNHROcm9iN1RsSnJWUlZHUFpDNW1tY3RIUVo2a3FSWmJlcjVfQVYtbzVCUEVIVS1aSVVmZ3QzaTlBdkMtRFplU250Zkhla3I?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-19T04:01:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "aaa80cf4b7d86002",
+   "k": "deutschland",
+   "titel": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+   "t": "Zehn Jahre nach dem islamistischen Anschlag auf den Berliner Weihnachtsmarkt blicken Hinterbliebene und Ersthelfer zurück; 13 Menschen starben damals.",
+   "e": "Der Jahrestag rückt erneut die Frage nach dem Umgang mit islamistischer Gefahr in Deutschland in den Mittelpunkt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-19T04:00:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "793dbfa63b70fbb2",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Energiewende im Münsterland: Warum Strom in Borken so günstig wird - tagesschau.de",
+   "t": "Ein Bericht erklärt, warum Strom in Borken im Münsterland durch die Energiewende vergleichsweise günstig wird.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVHlITE1LSkNyRmhWemxmNHlLdTE0eUdMejlfdDRVanJldG5QNE54aDVMc1JjdFFQT0kyWk1MYWUxaFUzWFhRRmIzdEhpbzNrdjNPN2txM2VFNlZ3SzhvMEdwU2tOdmNwMTJtbUxTcG9rUlpwN0ZWNkpaT2gxcUZ6R2xCR25oMk1ueXU4VFZCTGMyUEVEZkZrdEVOYVZYdzBBRWk5V2p0Z2RiVVFlaUhWQnYxVjM3VE5sNXQ0SFJLaVVXREZ4VW43eG5Ha19MWmNSeHBsaDRZVTA?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-19T04:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "d4b28cf7b5ff0cfb",
+   "k": "deutschland",
+   "titel": "„Es ist nicht allein Aufgabe der CDU, die AfD kleinzuhalten“",
+   "t": "Schleswig-Holsteins Regierungschef Günther (CDU) setzt im Kampf um seine Wiederwahl auf harte Abgrenzung zur erstarkenden AfD.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/plus6b23e5c013d9c2a4b2c3fc12/daniel-guenther-es-ist-nicht-allein-aufgabe-der-cdu-die-afd-kleinzuhalten.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-19T03:59:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "ac241fe74820935a",
+   "k": "deutschland",
+   "titel": "Neue „Rote Gruppen“ im Linksextremismus – was den Verfassungsschutz alarmiert",
+   "t": "Der Verfassungsschutz beobachtet das lokale Anwachsen neuer kommunistischer Kadergruppen, die junge Menschen anziehen und zunehmend gewaltorientiert sind.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/plus6b2521f74a81c74d090096cc/neue-rote-gruppen-im-linksextremismus-was-den-verfassungsschutz-alarmiert.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-19T03:59:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "4f94bb68af7a2c70",
+   "k": "welt",
+   "titel": "„Unverantwortliche Eskalation“ – Rumänien wirft Russland Drohnenattacke auf Handelsschiffe vor",
+   "t": "Drei Handelsschiffe wurden vor Rumäniens Küste im Schwarzen Meer von Drohnen getroffen; Bukarest macht Russland verantwortlich, ein Kapitän wird vermisst.",
+   "e": "Angriffe auf zivile Schiffe nahe der NATO-Ostflanke erhöhen die Spannungen im Schwarzen Meer deutlich.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b25fe8d8046f03a1d38d064/schwarzes-meer-unverantwortliche-eskalation-rumaenien-wirft-russland-drohnenattacke-auf-handelsschiffe-vor.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-19T03:56:34+00:00",
+   "tag": null
+  },
+  {
    "id": "044f14716c4faa49",
    "k": "trading",
    "titel": "Nvidia-Skandal: Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben",
@@ -145,6 +262,70 @@
    "link": "https://www.handelsblatt.com/politik/international/nvidia-skandal-trump-will-kabinettsstreit-um-nvidia-chips-geschlichtet-haben/100279112.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-19T03:52:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "f60785698abd85ba",
+   "k": "trading",
+   "titel": "CSP Inc. Reports Fiscal 2026 Fourth Quarter and Full-Year Results - Nasdaq",
+   "t": "CSP Inc. hat die Ergebnisse des vierten Quartals und des Gesamtjahres 2026 veröffentlicht.",
+   "e": "",
+   "tk": "CSPI",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXIzS2YzTjZJYUlzM1QzUjVoMFhId0w0MzFKdktFNU00QWg1LVRiWXdvQ0QtSkpmMXRuX3dUc0ZqSWNIakNlcHg2NlJvNi1SaU1sZE13RmlFczFYbDhZUWtZYmk1NTRMTERybFFnQWlXTGxKSU1CWVExVnVkYW5ocjEyby1NdXZPY09CelBoRm0ydmhrVEZzMk9Ud0I?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-19T03:48:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "d7de61766af04544",
+   "k": "trading",
+   "titel": "WinVest Acquisition Corp. Effects Third Drawdown Under Promissory Note to Extend Termination Date - Nasdaq",
+   "t": "WinVest Acquisition Corp. hat die dritte Ziehung unter einem Schuldschein gezogen, um den Kündigungstermin zu verlängern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUU1qQjludFozUmVTeTZOc3NSdlJBa2F1YmRGblJsM045T1RoUzJJNjljSEh1VHA2X1FzZWFidkVUZnQ4Zm9UcG43dzZoVWxrTVJwY2tEWVk5aUhoUlh6RklMaF9idHMzb0xWRUtoem81emN0TkRNcGx1Sk9ieDZiNmpwMVVtQmV1Qm9ud1g3RDZkWjFDamJaM3N4dUZOQXk0c3M3b3JkamFWTk9MWngwQWRPUTBxVDN1UXFTOQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-19T03:48:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "b091ae2b78c73f8f",
+   "k": "trading",
+   "titel": "Daré Bioscience, Inc. Receives Nasdaq Hearings Panel Grant for Continued Listing - Nasdaq",
+   "t": "Daré Bioscience hat vom Nasdaq-Anhörungsausschuss die Genehmigung zur weiteren Notierung erhalten.",
+   "e": "",
+   "tk": "DARE",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWWVwTVhvTzR4YWIwa3pWTUd6Yks4OHkxQzloMnRyMXNKZ056LUtwS3I0ZTdld2c4djVaVkVWQkZhTW1FTkFhWW53Mmxma2xhNXBzNGhSSWgweFZ4eDltYWk3TlFTZHNyVnhxZXpTRW9XRklWR19xSmN4SEpDZmZFcFJDRXRVcHVIWm1BazBZWHZaNjN4NzMyY3pvVjh5S1Y3N09YUG1fUW04dw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-19T03:38:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "c61de4ecca6877df",
+   "k": "trading",
+   "titel": "Moody’s Affirms Ecopetrol’s Global and Standalone Credit Ratings at Ba2 and b1, respectively - Nasdaq",
+   "t": "Moody’s hat die globalen und eigenständigen Kreditratings des kolumbianischen Ölkonzerns Ecopetrol bei Ba2 bzw. b1 bestätigt.",
+   "e": "",
+   "tk": "EC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeU41VDVXSFkyNDd5RXJRdGdqYkl0Z3FnQzBXM1BKZTdFN3otZ2pqQVNfbVVDb1NTZm5pLTJjQVNKLUl2VlI0QzlMVTBCemRFQmtUcFZ2a1hzY0NqX2xqZFdMZ21QZDY3VlJaT2FVeWE0UzhRdUNFQ0RnRGJNYWxhdjRwdWtJUU5Dd1FLVnVHVksxM1dEaUtCMFhQcHFwRmZPMVlrVG5oVl9YV3VCZ1lBT1pWQ0RNdElZbFE?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-19T03:28:00+00:00",
    "tag": null
   },
   {
@@ -801,6 +982,22 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUSnFNT2JPVUtVLUVlcGhINlZqZ0xfQjE5d1dmX0thZEQyTDZvM2xBUEdCQ1ZNYWZHaTRDZTdCdnFrYTYwRXJ6RW0xY3hRYmxjZjdCbW5HMldVMjMxd1JaTGhoeFBNV2FOaVE?oc=5",
    "quelle": "TradingView",
    "zeit": "2026-12-18T22:19:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "ebe3ac5e714f9629",
+   "k": "trading",
+   "titel": "FibroBiologics, Inc. Enters Into Securities Purchase Agreements for Private Placement Offering - Nasdaq",
+   "t": "FibroBiologics hat Wertpapierkaufverträge für eine Privatplatzierung abgeschlossen.",
+   "e": "",
+   "tk": "FBLG",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEpwSVZXTXVNQ3FQQVJpa2RRTlBOaXZjaGRYZUlTQkQ1QWc2VWxKLXlaYW9tcGMzVVlHeUp3R0dxbWN2cnpKM2x0dFFOVS0tRG5uNGR2Wi1iUklfd0dJaFFHRkh3UjZxeFBkX2x3VUJZQU91Mnc1YzZ1TGxRQVN6NVFlZVVwOGRnUmJoNFc1QVNKb2wzQmdRcGh6T2I5QzVhUU1kc2tfMWdPWFVrdEV3dktKTmJjZw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-18T22:19:00+00:00",
    "tag": null
   },
   {
@@ -6360,198 +6557,6 @@
    "quelle": "Informat.ro",
    "zeit": "2026-12-18T13:09:21+00:00",
    "tag": null
-  },
-  {
-   "id": "a8c4e5c168093ec3",
-   "k": "finanzen",
-   "titel": "Bank of Japan hebt Leitzins auf 31-Jahres-Hoch – geldpolitische Straffung gewinnt weltweit an Fahrt - Cryptonews.net",
-   "t": "Die Bank of Japan hat ihren Leitzins angehoben und erreicht damit den höchsten Stand seit 31 Jahren.",
-   "e": "Die geldpolitische Straffung in Japan gewinnt laut Meldung international an Fahrt, was für Zinsen und Währungen weltweit relevant ist.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XUHFUUnJtM1NIZVdvM3kwSkpMLTZzVmVPUzNnX2Z6enNSTHJPVWJ0SnZUSGdwSU5XcHdWLW50aTh4SWdHVkhwOXpZb1N5ZmVaOVZEdW1KLTNUanBENHFn?oc=5",
-   "quelle": "Cryptonews.net",
-   "zeit": "2026-12-18T13:08:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "33cd105683d01f4b",
-   "k": "trading",
-   "titel": "Jazz Pharmaceuticals plc Announces Board Leadership Transition - Nasdaq",
-   "t": "Jazz Pharmaceuticals kündigt einen Wechsel in der Führung des Verwaltungsrats an.",
-   "e": "",
-   "tk": "JAZZ",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN3Z2WUxFYmQ5Y1ZfRGVRYU1JM2UzM2hpckNlLUNEMjZicUdDbnhXanpHQ2VVUk9CS1k5aFJNS0hEYUd0cDA2S0NZVGF4OGZMajNwU0lpUTVybEhLRXpPZXBmbk1rYVdkVm95TTJIZFZUV2RsYlB1UkE1aHVlNWQyaWhNY0NaUXJyQ19lUm45NWVqbUdybHJUakhB?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-18T13:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e10579e823d58927",
-   "k": "deutschland",
-   "titel": "Wirbel um Hausverbot: So ernst meint Herrenknecht sein Hausverbot für Özdemir",
-   "t": "Unternehmer Herrenknecht hat ein einjähriges Hausverbot für Ministerpräsident Özdemir angekündigt und meint dies nach eigenen Angaben ernst.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/wirbel-um-hausverbot-so-ernst-meint-herrenknecht-sein-hausverbot-fuer-oezdemir/100278865.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-18T13:07:16+00:00",
-   "tag": null
-  },
-  {
-   "id": "c88003440b5b0057",
-   "k": "deutschland",
-   "titel": "Länderkammer hat entschieden: Bundesrat für Prüfung eines AfD-Verbotsantrags",
-   "t": "Der Bundesrat hat sich für die Prüfung eines AfD-Verbotsantrags ausgesprochen; mehrere Redner betonten, die Prüfung erfolge ergebnisoffen.",
-   "e": "Der Bundesratsbeschluss ist ein formaler Schritt im Umgang mit dem AfD-Verbotsthema, ob ein Verfahren Erfolgsaussichten hat, ist offen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/laenderkammer-hat-entschieden-bundesrat-fuer-pruefung-eines-afd-verbotsantrags/100278815.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-18T13:05:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "dfe8e0ede655c32c",
-   "k": "usa",
-   "titel": "„Leichtfertig“: Demokraten warnen eindringlich vor den Folgen von Trumps China-Kurs für die USA - HNA",
-   "t": "Demokraten warnen eindringlich vor den Folgen des China-Kurses von Präsident Trump für die USA.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQblJOdDA5RHlfT0U0LXpXT3NqazR4b2hNNEZhOThJaDBlQVVqVUtiSWpFWG1YZ2NKSkxLWEtRMVZXbmszNjM2NnU0SWFkVTVtUVA0REhFem14Sm4wYzdhNEppWGV0bHNMZHRuYV9mNkk0cVV2aWE0VUgtWFZZb25WRXQ1WnJOT181eGpfX0hBN2owVGVUWnVySUVDVXF4cXVlak1RbHdOaC1OYTd5YXc?oc=5",
-   "quelle": "HNA",
-   "zeit": "2026-12-18T13:05:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "9bcd483ca5d80f7e",
-   "k": "welt",
-   "titel": "US-Russlandpolitik: Trump ist nicht der erste Präsident, der Osteuropa im Stich lässt",
-   "t": "Analyse zur US-Russlandpolitik: Die Verhandlungen zwischen Washington und Moskau über die Köpfe Osteuropas werden historisch eingeordnet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/feuilleton/debatten/wenn-washington-osteuropa-opfert-eine-unruehmliche-tradition-accg-201633743.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-18T13:03:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "f6dcc6b3c1973977",
-   "k": "finanzen",
-   "titel": "Aktien uneinheitlich – KI-Sorgen halten an; EZB und BoJ geben Euro und Yen kurzzeitig Auftrieb - TradingView",
-   "t": "Die Aktienmärkte zeigen sich uneinheitlich, KI-Sorgen belasten weiterhin. EZB und Bank of Japan geben Euro und Yen kurzzeitig Auftrieb.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54eUlyTi1FMnFGQkhYZDRLWWNaMUNGVE40VGJZLU8xdTNBZ29lekZSZ0RvZ1NxUXpIZ2doSWpiYnFlRjBHdmNaNWJfYTFjaTBnSkFDbVA0eUt5dWtNVmp4bFFnaWpPWThoQjdSZ08tX2pIZk9Qc1lJ?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-18T13:03:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "b40e01e4bf38633a",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Endlich eine Zukunft für die Problem-Immobilien? - tagesschau.de",
-   "t": "In Nordrhein-Westfalen wird über neue Konzepte für sogenannte Problem-Immobilien diskutiert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTnNodTJHUTQ2OTdjYW16WGVxMmpDYXJkWk1PLTA4TFVETjN4eXE5aHF2Ty1mSXZEbDB3U2VHcjBfbVhTRHhjLXM2QV9IY216VHMzRU9ELVhod2dKOVJtNGJEeWZfX2Jja0djOHd3UDVzamNHcU1lVnpzTjlkV2ZkbzhDSUhPYlN5NHcyWFVCMEZMbDhINFRhTVhReVNqRjI0b1ZQbDlsZ1ZnLWViRVg5V2ZMVWd5TE9TdE1mY1J4RUMydWZnc3huMHNRemZkX2YzUVNRSnE2bllReTM5?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-18T13:02:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "d46d8a4e9041521d",
-   "k": "welt",
-   "titel": "Trotz Finanzloch: Jetzt erhalten die ersten Pensionierten die 13. AHV-Rente. Was, wenn sie freiwillig darauf verzichten würden?",
-   "t": "In der Schweiz erhalten die ersten Pensionierten die 13. AHV-Rente, während die Debatte über Finanzierung und einen möglichen freiwilligen Verzicht reicherer Rentner läuft.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/schweiz/13-ahv-rente-sollten-wohlhabende-rentner-freiwillig-verzichten-ld.10082281",
-   "quelle": "NZZ",
-   "zeit": "2026-12-18T13:02:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "540aef0fb31c97ed",
-   "k": "usa",
-   "titel": "San Francisco power players turn on golden boy mayor as scathing report card on his housing record revealed",
-   "t": "In San Francisco wenden sich einflussreiche Wohnungsbau-Akteure gegen Bürgermeister Daniel Lurie und kritisieren seine Bilanz bei der Wohnungspolitik.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/18/us-news/san-francisco-mayor-under-fire-over-housing-crisis/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-18T13:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5eb5c75588226c9d",
-   "k": "trading",
-   "titel": "GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
-   "t": "General Motors baut die Rüstungssparte aus und soll Teile für die Tomahawk-Marschflugkörper fertigen.",
-   "e": "",
-   "tk": "GM",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/business/autos/gm-to-make-tomahawk-missile-parts-in-latest-defense-expansion-0266a69a?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-18T12:57:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "62e1910c03064985",
-   "k": "trading",
-   "titel": "Ernst Tanner versucht den Befreiungsschlag: Bei Lindt & Sprüngli sitzt künftig die halbe Emmi-Führung am Tisch",
-   "t": "Lindt & Sprüngli schlägt auf Druck von Aktionären den Emmi-Präsidenten Urs Riedener als unabhängigen Verwaltungsrat vor.",
-   "e": "",
-   "tk": "LISN",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/ernst-tanner-versucht-den-befreiungsschlag-bei-lindt-spruengli-sitzt-kuenftig-die-halbe-emmi-fuehrung-am-tisch-ld.10096660",
-   "quelle": "NZZ",
-   "zeit": "2026-12-18T12:56:19+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6564,7 +6569,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 35
+    "n": 36
    },
    {
     "name": "Tagesschau Ausland",
@@ -6711,21 +6716,18 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 24
    },
    {
     "name": "Google News NRW",
@@ -6744,14 +6746,11 @@
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
