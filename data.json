@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T03:01:45.437012+00:00",
+ "aktualisiert": "2026-12-19T03:15:57.481937+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.730 $",
-   "delta": 5.039666164366454
+   "wert": "46.718 $",
+   "delta": 5.115663802200049
   },
   {
    "name": "Ethereum",
-   "wert": "1.554 $",
-   "delta": 9.370525028422785
+   "wert": "1.555 $",
+   "delta": 9.652083685739473
   },
   {
    "name": "Gold",
    "wert": "3.675 $",
    "delta": -1.5932120200390698
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.730 $",
-   "delta": 5.039666164366454
+   "wert": "46.718 $",
+   "delta": 5.115663802200049
   },
   {
    "name": "Ethereum",
-   "wert": "1.554 $",
-   "delta": 9.370525028422785
+   "wert": "1.555 $",
+   "delta": 9.652083685739473
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 7.144691750471919
+   "delta": 7.280349658161383
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "8041d4895aef4032",
+   "k": "welt",
+   "titel": "This 77-Year-Old Granny Fled Russia’s Kill Zone on a Prayer and a Robot Ambulance",
+   "t": "Eine 77-jährige Ukrainerin wird aus einer von Drohnen beherrschten Zone im Niemandsland evakuiert, unterstützt von einem robotischen Krankenwagen. Der Bericht beschreibt, dass Roboter Menschen sowohl retten als auch töten können.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/world/europe/this-77-year-old-granny-fled-russias-kill-zone-on-a-prayer-and-a-robot-ambulance-88e3ba9f?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-19T03:00:00+00:00",
+   "tag": null
+  },
   {
    "id": "6a6ade05e803aebf",
    "k": "deutschland",
@@ -241,6 +262,22 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZjBWcUdETTFPcXNOUTJWTUF0ZzczdjJhMUN1YWs1YXIxQnZ2V2gxZUxiWlhTVm5OdkJRTVNoLWE4YlRyUUItM0JiSWx2M3IzNk5LRDRTLVJLYksyVXAwSTlJNmY5ZjVQblQzNEJ4X19DaExWUXZIVXBtbTNBQktCSkQwZ1Z1aDFwRF9RNFFtVmZoUQ?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-19T01:39:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6d857277c9867142",
+   "k": "nrw",
+   "titel": "Neuss - vermisste Jugendliche - Polizei NRW",
+   "t": "Die Polizei NRW sucht in Neuss nach vermissten Jugendlichen. Weitere Details enthält die Meldung nicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00bWtnX0RMUWVoY2NpOUVveDlESTA1Ty10ZEcyM3A3RWo2MThVLWp6TWtVc0dmcUgyWHljZ0FGQXY1M1Exbk9qWm9MYw?oc=5",
+   "quelle": "Polizei NRW",
+   "zeit": "2026-12-19T01:38:46+00:00",
    "tag": null
   },
   {
@@ -6520,38 +6557,6 @@
    "quelle": "CNBC",
    "zeit": "2026-12-18T12:55:10+00:00",
    "tag": null
-  },
-  {
-   "id": "8be29d3afab59af3",
-   "k": "usa",
-   "titel": "US-Politik aktuell: Verzweifelte Rettungsaktion für Trump – Natalie Harp scheitert im Epstein-Streit - News.de",
-   "t": "Im Epstein-Streit ist eine Initiative zur Unterstützung von Präsident Trump gescheitert, berichtet News.de.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbTdKZWR2ZUkzZXVGaWIzUVFtWE44VE9VQU41M2pUMDd6QlFkZ2xsZlRSZW5UX2hwaTJUZ1FzbVQtbkx3ZkxtQ1pGRlVxanZ5bGVoVjZSa0V5SC1ibjRmTkR0Z2FodzFZR0wyTWtlekFROWV1Yzcyc3pyOW5aSi13UTNYZjR5cDFOMzI0ZmdlX2VteDc2YTdKWVhTTmZ1THFjMlRkby1mdV9rXzZnLVFKSUVicTFnRXdLd3VzbGZCUzA0anFaS3RHZDNfdVJvaDNRSzEzRVRtb1Q4eWdCODBJ?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-18T12:53:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "05eafd1e3fb09bcb",
-   "k": "deutschland",
-   "titel": "AfD und BSW: Brandenburg lehnt Kündigung von Medienstaatsverträgen ab",
-   "t": "In Brandenburg lehnen SPD und CDU im Landtag geschlossen den Antrag von AfD und BSW ab, die Rundfunkstaatsverträge zu kündigen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/brandenburg-lehnt-kuendigung-der-rundfunkstaatsvertraege-ab-accg-201789065.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-18T12:53:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6564,7 +6569,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 34
+    "n": 35
    },
    {
     "name": "Tagesschau Ausland",
@@ -6737,7 +6742,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 27
+    "n": 29
    },
    {
     "name": "Google News Fed",
@@ -6745,9 +6750,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
