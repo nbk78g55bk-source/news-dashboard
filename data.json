@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T15:31:22.642099+00:00",
+ "aktualisiert": "2026-12-19T15:46:39.610154+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.345 $",
-   "delta": 4.989752653341463
+   "wert": "47.377 $",
+   "delta": 5.557390308153963
   },
   {
    "name": "Ethereum",
    "wert": "1.564 $",
-   "delta": 6.094708448711553
+   "delta": 6.216775591266316
   },
   {
    "name": "Gold",
    "wert": "3.678 $",
    "delta": -1.5182374597974668
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -80,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.345 $",
-   "delta": 4.989752653341463
+   "wert": "47.377 $",
+   "delta": 5.557390308153963
   },
   {
    "name": "Ethereum",
    "wert": "1.564 $",
-   "delta": 6.094708448711553
+   "delta": 6.216775591266316
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 8.026153744652877
+   "delta": 8.196180564049554
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +131,22 @@
   ]
  },
  "items": [
+  {
+   "id": "68523f94a618d48e",
+   "k": "welt",
+   "titel": "Ballons mit Schmuggelzigaretten prallen gegen Ryanair-Maschine – Flugverkehr gestört",
+   "t": "In Litauen aus Belarus kommende Ballons mit Schmuggelware sind in Kaunas mit einer geparkten Ryanair-Maschine zusammengestoßen. Dabei wurde der Flugverkehr gestört.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/kriminalitaet/article6b269ede7609bcda37716eb4/litauen-ballons-mit-schmuggelzigaretten-prallen-gegen-ryanair-maschine-flugverkehr-gestoert.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-19T15:32:27+00:00",
+   "tag": null
+  },
   {
    "id": "1068df9f0f875d7b",
    "k": "welt",
@@ -6537,22 +6548,6 @@
    "quelle": "tagesschau.de",
    "zeit": "2026-12-18T16:45:53+00:00",
    "tag": null
-  },
-  {
-   "id": "79680aecd676a19c",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Sexualtäter flüchtet in Kölner Innenstadt - tagesschau.de",
-   "t": "Ein Sexualtäter ist in der Kölner Innenstadt geflüchtet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaGx5V0xzZGlTOHZVSFBDbXk1TTBNaXFzMG5qYTFTNnctTjBHNGFEUXY0QjBSNllzSU84TzlQUEhNT0FlWV82eGJsTjBOYmFSY2VMeXdCZ2hBVU5WWWtkaEJvbGthM0xuMW9aaDJTek9rV29RR01yd18yaWFMalVibDR2bHRIRkRYUjBvRDV2YTdnd0ZmTVBiRmZaWEtTZUt5Rk03ZlBLclgxbWtNT0stT25XcmFUaGFiSzR1TDgtakpRUzVTRzVyM25qMVRoYzNFbE1zeDQ5OA?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-18T16:43:35+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6660,8 +6655,9 @@
    },
    {
     "name": "Decrypt",
-    "ok": true,
-    "n": 18
+    "ok": false,
+    "n": 0,
+    "fehler": "HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=20)"
    },
    {
     "name": "The Block",
@@ -6707,19 +6703,20 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 17
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6728,18 +6725,20 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Google News Fed",
@@ -6747,7 +6746,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
