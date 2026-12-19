@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T17:46:00.919562+00:00",
+ "aktualisiert": "2026-12-19T18:01:55.087595+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.829 $",
-   "delta": 2.5529495576794115
+   "wert": "46.815 $",
+   "delta": 2.5879689636417127
   },
   {
    "name": "Ethereum",
-   "wert": "1.545 $",
-   "delta": 3.1584957527301407
+   "wert": "1.544 $",
+   "delta": 3.229540018174173
   },
   {
    "name": "Gold",
    "wert": "3.678 $",
    "delta": -1.5182374597974668
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -80,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.829 $",
-   "delta": 2.5529495576794115
+   "wert": "46.815 $",
+   "delta": 2.5879689636417127
   },
   {
    "name": "Ethereum",
-   "wert": "1.545 $",
-   "delta": 3.1584957527301407
+   "wert": "1.544 $",
+   "delta": 3.229540018174173
   },
   {
    "name": "Solana",
-   "wert": "59 $",
-   "delta": 3.5440120315798946
+   "wert": "60 $",
+   "delta": 3.787327546419251
   },
   {
    "name": "Rohöl WTI",
@@ -106,36 +101,52 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 12,
-  "stand": "2026-12-19T11:01:58.837852+00:00",
+  "slot": 19,
+  "stand": "2026-12-19T18:01:55.087575+00:00",
   "punkte": [
    {
     "k": "finanzen",
-    "t": "Die EZB hebt ihren Einlagenzins auf 2,75 Prozent an, die dritte Anhebung in dieser Phase. Der Euro hat die Kursgewinne nach der Zinserhöhung allerdings nur einen Tag gehalten. Laut Marktdaten notieren der Deka DAX bei 222,40 € und der iShares MSCI World bei 130,16 €."
+    "t": "Die US-Notenbank Fed hat ihren Leitzins angehoben und signalisiert weitere Zinserhöhungen; die Marktdaten nennen Fed Funds 4,14 %. Die EZB hat ihren Einlagenzins auf 2,75 Prozent angehoben, die dritte Anhebung in dieser Phase."
    },
    {
-    "k": "usa",
-    "t": "Die US-Notenbank Fed hat die Leitzinsen im Jahr 2026 zum zweiten Mal erhöht, entgegen dem erklärten Wunsch von Präsident Trump. Die Fed Funds liegen laut Marktdaten bei 4,14 %. Trump hat zudem gesagt, er wolle den Fed-Gouverneur Lisa Cook entlassen; eine tatsächliche Entlassung ist bisher nicht erfolgt."
+    "k": "finanzen",
+    "t": "Marktdaten: Deka DAX 222,40 €, iShares MSCI World 130,16 €, Deka S&P 500 142,00 €, Gold 3.678 $ und Bitcoin 46.815 $. Im Bitcoin-Markt wurden Liquidationen über 684 Mio. $ registriert, und die Spot-ETFs verzeichnen Abflüsse am sechsten Tag in Folge."
    },
    {
-    "k": "deutschland",
-    "t": "Der Bundesrat hat mit zwölf Ländern für die Prüfung eines AfD-Verbotsverfahrens gestimmt. Laut Bericht blockiert Innenminister Dobrindt allerdings die Bund-Länder-Kommission dafür."
-   },
-   {
-    "k": "welt",
-    "t": "Rumänien macht Russland dafür verantwortlich, dass Drohnen drei Handelsschiffe vor der Küste im Schwarzen Meer getroffen haben. Ein Kapitän wird vermisst."
-   },
-   {
-    "k": "deutschland",
-    "t": "Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin Ilse Aigner offiziell als Bundespräsidentin vorgeschlagen. Die Wahl ist für den 30. Januar vorgesehen."
+    "k": "finanzen",
+    "t": "US-Präsident Trump hat laut Berichten erklärt, er wolle die Fed-Gouverneurin Lisa Cook entlassen. Eine tatsächliche Entlassung ist bislang nicht erfolgt, parallel wird ein Bericht von Hassett vorbereitet."
    },
    {
     "k": "nrw",
-    "t": "Ein 53-jähriger Sexualstraftäter ist bei einem Freigang aus einer forensischen Klinik in Köln entkommen. Die Polizei warnt die Bevölkerung, ihn anzusprechen."
+    "t": "In Nordrhein-Westfalen wurde ein 21-Jähriger bei einer Messerattacke verletzt, die Meldung spricht von einem Verdacht auf ein Tötungsdelikt. Ein 31-Jähriger soll in NRW seine Mutter getötet und Passanten verletzt haben."
+   },
+   {
+    "k": "deutschland",
+    "t": "Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin Ilse Aigner offiziell für das Amt der Bundespräsidentin vorgeschlagen. Die Wahl ist für den 30. Januar vorgesehen."
+   },
+   {
+    "k": "welt",
+    "t": "Rumänien wirft Russland vor, drei Handelsschiffe vor seiner Küste im Schwarzen Meer mit Drohnen getroffen zu haben, ein Kapitän wird vermisst."
    }
   ]
  },
  "items": [
+  {
+   "id": "666e5238a6d33814",
+   "k": "welt",
+   "titel": "Korruption in Ungarn: Geldberge in Orbáns Sumpf",
+   "t": "Die neue ungarische Regierung arbeitet das System aus Scheinfirmen und Geldwäsche unter Orbán auf. Dabei wurden vergrabene Geldberge im Wald gefunden.",
+   "e": "Die Aufarbeitung zeigt, wie tief die mutmaßliche Korruption unter Orbán reichte.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/bargeld-in-pappkartons-ungarn-arbeitet-korruption-auf-201777616.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-19T17:37:52+00:00",
+   "tag": null
+  },
   {
    "id": "a944e9f883aec9a8",
    "k": "usa",
@@ -166,6 +177,38 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnBBX202S1FjQ0VnNGtDV3Q3N2pyem1ha0hxRGRRVDJOMjNsWG9HbW91MFd3SkJON21EM2V1X05NV1g4MHRyTVJ0TF9FX29qeTZJNGU0bGstSTF1MEM3bzU0YzlueURkbTNiVGxRTDZyODZQMTZRRWJ4NDJYOFA2VVlxTQ?oc=5",
    "quelle": "tixio - Nachrichten",
    "zeit": "2026-12-19T17:28:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "3fca7bd1e5343235",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Gelsenkirchen: 67-Jährige Diebin soll Polizisten geschlagen haben - tagesschau.de",
+   "t": "In Gelsenkirchen soll eine 67-jährige Diebin Polizisten geschlagen haben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUnNhS3Y5ZFV5LTVGV2RfZjBPNzNVbTNkT2NBU0kzWVp0VlEzV2VERVEtTkpVVG4wQ25abEF2cUEyalh3cWlFSFVVRlhYc2NjRDRNSGlwbjE5c3ZBWmV0Ym5wWDI2VXVLT1BfQmRJcWJXZFlsT1RQZWJpUVdmOFNuczRUcXZNX0xfQ1IxY011UENzaFo1bG5XNWhKQXRDc3VPWTFCS2xwcUd4YXhFX3R4V3JZbXE5bGVkLWh6bURMX0xlcldUeG9xWmFhZ2dwaFdxYUJfakJn?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-19T17:15:33+00:00",
+   "tag": null
+  },
+  {
+   "id": "f6a131007d490b32",
+   "k": "trading",
+   "titel": "Bitcoin-Kurs steigt über 47.000 $: Hoffnung auf Weihnachtsrally bis 50.000 $ - CoinMarketCap",
+   "t": "Bitcoin steigt über 47.000 US-Dollar. Laut Meldung wird auf eine Weihnachtsrally bis 50.000 Dollar gehofft.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSDNPV1JFajczdDVpLUdaSndMTldKVzZiMTdJMHo3SkhqZVk3UjV3S0tjMTMwOW0xTXp0ZGZEM1o3cEgtdWd6eWxyRzFfZ05fQ2w4UkVkREVueDlJaGxMUms1MGNwRG5DYk9hZkNlRVVMampfM0cwNU1ydTB2VHVMZ2gyc3MtZEU?oc=5",
+   "quelle": "CoinMarketCap",
+   "zeit": "2026-12-19T17:15:00+00:00",
    "tag": null
   },
   {
@@ -6505,54 +6548,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-18T18:11:00+00:00",
    "tag": null
-  },
-  {
-   "id": "8730673310f1cfe0",
-   "k": "trading",
-   "titel": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
-   "t": "Witkoff und Justin Sun streiten öffentlich über den Stablecoin USD1 von World Liberty. Sun sagt, USD1 sei nicht sicher zu halten, Witkoff nennt ihn einen 'serial liar'. Das Angebot von USD1 ist laut Bericht in zwei Monaten um rund 51 Prozent gesunken.",
-   "e": "",
-   "tk": "USD1",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
-   "quelle": "The Block",
-   "zeit": "2026-12-18T18:06:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "0fa6fe79d3ca54ab",
-   "k": "finanzen",
-   "titel": "Fed rate hikes can make debt more expensive. Here's how to save - USA Today",
-   "t": "Fed rate hikes can make debt more expensive. Here's how to save USA Today",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUGkzQWFsbHhyWHJmYmdiNGVTeVpwai1HWUp2NVRTSU85clhhMERxcW1tUEFaSnhhc3k2ekJ6MVFlT0VXQWhhVWlnTWtmYW8xajVwYkluU3hVS1B4Mnljc1oxSVdSSUdqQ3dHNWVCUm1hNVpWN1d1NXM1eHlxLTdBUUIzTmc4NHZGdEI1NElPb3lDMEZRdnBnUGRLNVdfVXYwTFpvbQ?oc=5",
-   "quelle": "USA Today",
-   "zeit": "2026-12-18T18:06:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "22cabe806c2b2923",
-   "k": "deutschland",
-   "titel": "Der 30-Cent-Schock – was Deutschlands Autofahrern ab Januar droht",
-   "t": "Nach dem Ende des Tankrabatts und der 12-Uhr-Regel werden die Spritpreise in Deutschland ab Januar laut Bericht deutlich steigen. Der Artikel beschreibt die neue Preislage für Autofahrer.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b254e418046f03a1d38c828/hohe-spritpreise-der-30-cent-schock-was-deutschlands-autofahrern-ab-januar-droht.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-18T18:05:01+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6575,7 +6570,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 11
+    "n": 10
    },
    {
     "name": "Welt",
@@ -6717,8 +6712,9 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6737,8 +6733,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 16
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
@@ -6746,7 +6743,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
