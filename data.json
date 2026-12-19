@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T10:46:03.131428+00:00",
+ "aktualisiert": "2026-12-19T11:01:58.837870+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.993 $",
-   "delta": 5.7885065582772475
+   "wert": "47.119 $",
+   "delta": 5.676477533159203
   },
   {
    "name": "Ethereum",
-   "wert": "1.564 $",
-   "delta": 9.239837956271746
+   "wert": "1.568 $",
+   "delta": 8.845128252685102
   },
   {
    "name": "Gold",
    "wert": "3.678 $",
    "delta": -1.5182374597974668
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -80,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.993 $",
-   "delta": 5.7885065582772475
+   "wert": "47.119 $",
+   "delta": 5.676477533159203
   },
   {
    "name": "Ethereum",
-   "wert": "1.564 $",
-   "delta": 9.239837956271746
+   "wert": "1.568 $",
+   "delta": 8.845128252685102
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 8.770581856253399
+   "delta": 8.256621899654238
   },
   {
    "name": "Rohöl WTI",
@@ -106,36 +101,100 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 7,
-  "stand": "2026-12-19T06:01:40.472713+00:00",
+  "slot": 12,
+  "stand": "2026-12-19T11:01:58.837852+00:00",
   "punkte": [
    {
     "k": "finanzen",
-    "t": "Die EZB hat ihre Leitzinsen angehoben und erwartet für 2027 eine Inflation von 3,1 Prozent. Der Euro hielt seine Kursgewinne nach der Zinserhöhung laut Meldung nur einen Tag."
+    "t": "Die EZB hebt ihren Einlagenzins auf 2,75 Prozent an, die dritte Anhebung in dieser Phase. Der Euro hat die Kursgewinne nach der Zinserhöhung allerdings nur einen Tag gehalten. Laut Marktdaten notieren der Deka DAX bei 222,40 € und der iShares MSCI World bei 130,16 €."
    },
    {
-    "k": "finanzen",
-    "t": "Zuletzt notierten Deka DAX 222,40 €, Deka S&P 500 142,00 € und Deka Nasdaq-100 183,98 €, iShares MSCI World 130,16 €. Bitcoin lag bei 47.058 $, Gold bei 3.678 $. Die Nvidia-Aktie stieg laut Bericht um rund 12 Prozent, und im Bitcoin-Markt wurden Liquidationen über 684 Millionen Dollar registriert."
-   },
-   {
-    "k": "finanzen",
-    "t": "Die US-Notenbank Fed hat die Leitzinsen 2026 zum zweiten Mal erhöht, entgegen dem erklärten Wunsch von Präsident Trump. Die Fed Funds liegen bei 4,14 %. Trump hat laut Bericht gesagt, er wolle Fed-Gouverneurin Lisa Cook entlassen, das ist bislang nicht erfolgt."
+    "k": "usa",
+    "t": "Die US-Notenbank Fed hat die Leitzinsen im Jahr 2026 zum zweiten Mal erhöht, entgegen dem erklärten Wunsch von Präsident Trump. Die Fed Funds liegen laut Marktdaten bei 4,14 %. Trump hat zudem gesagt, er wolle den Fed-Gouverneur Lisa Cook entlassen; eine tatsächliche Entlassung ist bisher nicht erfolgt."
    },
    {
     "k": "deutschland",
-    "t": "Der Bundesrat hat mit zwölf Ländern für die Prüfung eines AfD-Verbotsverfahrens gestimmt, nur Bayern und Sachsen-Anhalt waren dagegen. Laut Bericht blockiert Innenminister Dobrindt die dafür vorgesehene Bund-Länder-Kommission."
-   },
-   {
-    "k": "deutschland",
-    "t": "Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin Ilse Aigner offiziell als Bundespräsidentin vorgeschlagen. Die Wahl ist für den 30. Januar vorgesehen, Aigner soll Frank-Walter Steinmeier nachfolgen."
+    "t": "Der Bundesrat hat mit zwölf Ländern für die Prüfung eines AfD-Verbotsverfahrens gestimmt. Laut Bericht blockiert Innenminister Dobrindt allerdings die Bund-Länder-Kommission dafür."
    },
    {
     "k": "welt",
-    "t": "Rumänien wirft Russland vor, Handelsschiffe vor seiner Küste im Schwarzen Meer mit Drohnen getroffen zu haben. Drei Schiffe wurden getroffen, ein Kapitän wird vermisst."
+    "t": "Rumänien macht Russland dafür verantwortlich, dass Drohnen drei Handelsschiffe vor der Küste im Schwarzen Meer getroffen haben. Ein Kapitän wird vermisst."
+   },
+   {
+    "k": "deutschland",
+    "t": "Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin Ilse Aigner offiziell als Bundespräsidentin vorgeschlagen. Die Wahl ist für den 30. Januar vorgesehen."
+   },
+   {
+    "k": "nrw",
+    "t": "Ein 53-jähriger Sexualstraftäter ist bei einem Freigang aus einer forensischen Klinik in Köln entkommen. Die Polizei warnt die Bevölkerung, ihn anzusprechen."
    }
   ]
  },
  "items": [
+  {
+   "id": "d9b6f7d253980b06",
+   "k": "finanzen",
+   "titel": "Schließungswelle bei Mode-Riese: Karte zeigt jetzt 101 betroffene Filialen – Aus für weitere Standorte bestätigt - Merkur.de",
+   "t": "Ein Modehändler schließt laut Bericht 101 Filialen, der Aus für weitere Standorte ist bestätigt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOXzJkd3lueTJJWHZnWXFRRnZ0d0c5clhtRGdVYzdQcHU0ME5QMi16X3BxdUt1cHdhaVFnMS1lQU9SR0hnbl9FZDA3Q1c4QzZsd09FUkhiSGtUZmZ6dWEwVmpWMVo3UVR4MmdGVVhEc3RmWVJNdFY0TkxqMHFBNnZVYjM3bDk5bkwtLTZwbGRFU19sczRlWGpoUGpSUHZpcDB5U2JXeENvcGtkbUNVS0hJVDVBYlM?oc=5",
+   "quelle": "Merkur.de",
+   "zeit": "2026-12-19T10:54:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "0d5580fed98ffc33",
+   "k": "deutschland",
+   "titel": "Steuern: Diese neuen Steuerregeln sollten Sie jetzt kennen",
+   "t": "Der Bundesrat hat Steuergesetzen zugestimmt, die ab Januar gelten sollen. Sie enthalten einzelne Verschärfungen und auch Steuervorteile.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-diese-neuen-steuerregeln-sollten-sie-jetzt-kennen/100267240.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T10:52:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "9287b04992b87ad1",
+   "k": "finanzen",
+   "titel": "Aufzughersteller: Diehl offenbar an Europa-Geschäft von TK Elevator interessiert",
+   "t": "Der Technologiekonzern Diehl soll laut Medienberichten Interesse am Europageschäft von TK Elevator haben. Kone muss diese Sparte aus kartellrechtlichen Gründen abgeben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/aufzughersteller-diehl-offenbar-an-europa-geschaeft-von-tk-elevator-interessiert/100279140.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T10:50:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "0f16f910abfc8fa8",
+   "k": "finanzen",
+   "titel": "Zinsen steigen vor Weihnachten: Für wen es jetzt teurer wird - weekend.at",
+   "t": "Laut Bericht steigen die Zinsen vor Weihnachten, für bestimmte Kundengruppen wird Geld damit teurer.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hWnZVQ3djTWhnSWlfYjAwa29kR1pQVjZBZEZsZFdmaVVVeUg3a2lObmZIbjMzc1ZOUEpzbEFZajgzdXZCWUlLR0dKVE1xWUp6NjhyNzQ2d3lIQVlHZWdyVUhyb0NaeWFZMTFTQ21iV09DVHc?oc=5",
+   "quelle": "weekend.at",
+   "zeit": "2026-12-19T10:45:27+00:00",
+   "tag": null
+  },
   {
    "id": "c87507056269f364",
    "k": "deutschland",
@@ -166,6 +225,38 @@
    "link": "https://www.faz.net/aktuell/finanzen/wero-waechst-mehr-als-12-millionen-nutzer-in-deutschland-als-paypal-alternative-accg-201791408.html",
    "quelle": "FAZ",
    "zeit": "2026-12-19T10:38:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "86f30a40d27a1519",
+   "k": "finanzen",
+   "titel": "US Federal Reserve Suspends Transactions with Central Bank of Libya - Libya Herald",
+   "t": "Die US-Notenbank Fed hat Transaktionen mit der Zentralbank von Libyen ausgesetzt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcHVybF9EQTdpeVh4QVl2ZXVGWUlWbDgyT1FQVExYSGJlN2NYaFlKVldYd2Y3b3p5SzRUeEtxc2MyUVFZRmYyWWp3NFFUbHk5MzUxWXktbGs5azQwNFAtd1E1dXRpa0Y3cjZmalh5eURldVFsUzFQN0JYTC1BVmxXR2xjYm94VXBnUTJHRVJCM1BrMlNNc2E1VnpDMDItYXRsaFRoNDlrNjFsTjh4OGtZQUxiZmRwblI5eDJrMUNLWUpqZUVoN1luV3VwMnpSSzZyb3BLVHdramJocEpmbnc?oc=5",
+   "quelle": "Libya Herald",
+   "zeit": "2026-12-19T10:38:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "371e6a9b49e6a8f6",
+   "k": "nrw",
+   "titel": "Aktuelle Wetter-Prognose: Regen, Sturm und mildes Finale – NRW wird nass - RP Online",
+   "t": "Der Wetterbericht erwartet für NRW Regen und Sturm sowie ein mildes Finale.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM2xvdWtNUHZUaUQzVzJTM0pIbE1xWHpzR25yeVVCcUliTExzTDdZcnZET2JZNGJvbkVZYW12d0RqWEgxSFhSZXpNMW1CRW42RUdkRFkwUWN0WFJldUQ3UEJOZURaNE5pbWk2RU9TTWh0OThBdDBLSzVpWkszclB1NkVENXV2b0p6XzhDVHZsUkFEWTFw?oc=5",
+   "quelle": "RP Online",
+   "zeit": "2026-12-19T10:36:00+00:00",
    "tag": null
   },
   {
@@ -422,6 +513,22 @@
    "link": "https://www.handelsblatt.com/technik/ki/ki-anthropic-schraenkt-ki-forschung-mit-sprachmodell-claude-ein/100279133.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-19T09:48:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "257d6b9d91b2bcba",
+   "k": "trading",
+   "titel": "Gala-Games-Exploit der Ethereum-Bridge: Kann sich der GALA-Kurs von den jüngsten Verlusten erholen? - Traders Union",
+   "t": "Auf der Ethereum-Bridge von Gala Games gab es einen Exploit. Die Meldung berichtet über anschließende Kursverluste des GALA-Tokens.",
+   "e": "Ein Exploit auf einer Brücke zwischen Blockchains kann Vertrauen in betroffene Token dämpfen; das Ausmaß des Schadens nennt die Meldung nicht.",
+   "tk": "GALA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTTFnSTk2eXBmT3ItVmIzdVg5c1JiNWxfSkd3OWRBZEw4ODhBX1htNmdqZDVJa2JwOXZnSVF1bzJ4cElZWDFwQk9kOGMzQU8xcHJBajV3XzA1U043dmJrWUM5dEt5MFI4TWs5eU1fWFpNOVc1eVVqQUpweUxaYkJ4MjdLMjFObGtEVUVMM2syclI2RjMxUVgzZVdVeVlzdFd1WUUzek5aYw?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-19T09:37:41+00:00",
    "tag": null
   },
   {
@@ -6438,121 +6545,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-18T15:09:03+00:00",
    "tag": null
-  },
-  {
-   "id": "56739034b1d26784",
-   "k": "trading",
-   "titel": "Gilead Sciences Aktie News: Gilead Sciences am Freitagnachmittag mit roter Tendenz - Finanzen.net",
-   "t": "Die Gilead-Aktie notierte am Freitagnachmittag im Minus. Eine konkrete Ursache nennt die Meldung nicht.",
-   "e": "",
-   "tk": "GILD",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQjUxSkFoby1Vam1DNjJWdzdqSFA2OXVKN0N3SGdUYndfakdrVW9pbmNOMUItNmFOcTExQWFWaHpfcUJKNnEyLWVNNE92cmxCSkYyTjlEOGd0VW0taGVNRUFoM1JkSFRidjlLMk5TaUlxckdCU3ZaNTFtQ0Jxalo2ekczZWhOM3BuX3R6b0VLOVpyLVUwenhoZ0NJTFE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-18T15:09:02+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "18437f666dd39aeb",
-   "k": "trading",
-   "titel": "Deutsche Börse Aktie News: Deutsche Börse am Nachmittag freundlich - Finanzen.net",
-   "t": "Die Aktie der Deutschen Börse lag am Nachmittag im freundlichen Bereich. Konkrete Auslöser nennt die Meldung nicht.",
-   "e": "",
-   "tk": "DB1",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMTFJamlKVzhmM3BsREx5RWRWNjVwRFg5Y0Uyb2RaNzdnQXBKTnBsRDVQZDBuTVNQeWt5OUIxREhCMjVMTjVoVnRMZjJpUHMzTnNzLW96YnZqVmQ5Mk1Sak9USGQ4QTBsWDNQZ3FvdnNTWjNJejFDMzRSYldRSFpVTjlLRlBPaFpkTjM4Q0dlNFo2YzYxQkh3SVQzXzc?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-18T15:09:02+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "2559796413e255d0",
-   "k": "trading",
-   "titel": "Alphabet A (ex Google) Aktie News: Alphabet A (ex Google) gibt am Freitagnachmittag ab - Finanzen.net",
-   "t": "Die Alphabet-A-Aktie gab am Freitagnachmittag nach. Konkrete Auslöser nennt die Meldung nicht.",
-   "e": "",
-   "tk": "GOOGL",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTFwX0dwdlFfelIxeG5kTWJrV2NRbFJIa3hXamNsYzlfemk1NU5hQkF0M1dHbVF5WlJMMzYyVEt6bjdDeVR4TFcxZzNCS19pSWkyS1ZWUFVWXzh4ck5rbkhjWmdmZ1J4NTdJdnJUeURaei01dXFzZFZEQnZyMGhJYXExVDZrZkdkXzZrdVVnSERsSU5LZXc?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-18T15:09:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "edacb9482a483607",
-   "k": "trading",
-   "titel": "Meta Platforms (ex Facebook) Aktie News: Meta Platforms (ex Facebook) steigt am Freitagnachmittag - Finanzen.net",
-   "t": "Die Meta-Platforms-Aktie steigt am Freitagnachmittag.",
-   "e": "",
-   "tk": "META",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdmhYVjBSbVRlLXNzVlBRY2hIOWg5UldLb2ZWM1J3bTU0SUhxZEE4VWp4ZlNsck5fNzlwZlZLbjBybUhZNlZrMHpkTFRPQ3NHVnFtX1RTcERpTmdXRkhRejJWX1FqYWRjRUtzbkFjMHJqT3NQUHE0VUFOZ0pPa1ZOc1lJbDMzemNPN0Z6QWJ2UUswQ0FmRDJITVl3MA?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-18T15:09:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "c9e919baaf3016cc",
-   "k": "trading",
-   "titel": "American Express Aktie News: American Express am Freitagnachmittag stärker - Finanzen.net",
-   "t": "American Express notiert am Freitagnachmittag im Plus.",
-   "e": "",
-   "tk": "AXP",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa01ZMjZtajFqSlBoNFNjbXhHbmxZYlVGNnpXUktiOTFBa2xLbkh5MF80eWxDbVRjWWt6S1dtVHM2cHM3S0RmWmIxT3Nnbm9DaFRPcVY1VmZhS3FkbW9sLWdIU19GZ3Q4Q0Q1OVJjZ3Ytd0tkMjZYTXpscC1SM0ZpVGxNQVVnR3RYRmZTWTFDM3hPbHMyQklJaWNRb0ZMUQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-18T15:09:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "8da7f8835fa891c2",
-   "k": "trading",
-   "titel": "Heidelberg Materials Aktie News: Heidelberg Materials am Freitagnachmittag im Minus - Finanzen.net",
-   "t": "Die Aktie von Heidelberg Materials notiert am Freitagnachmittag im Minus. Die Meldung nennt keinen konkreten Auslöser.",
-   "e": "",
-   "tk": "HEI",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN2VfOUhza2FzTDhFbGYxaEJaNU0wbU9SS0lNZWJ2ZkFxeUJUU05jYnFlZmpLTWVhVnVGWmt0NW10OWd5MWlfeXhZSFN5NjFubW1QOFJVNTREa0RVTXQzd1NTN2NtTEdQZzVDaktiTnJTZS1YNEk2YTE2SWs4clB6YVVzbVhtNEFTVFFqcWdfbzdWTHBVb1FVNFdqVUllbUcwZHFr?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-18T15:09:02+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "9066e9b254c03d04",
-   "k": "trading",
-   "titel": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz legt am Freitagnachmittag zu - Finanzen.net",
-   "t": "Die Vorzugsaktie von Volkswagen legt am Freitagnachmittag zu.",
-   "e": "",
-   "tk": "VOW3",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ01QQzBuQS1OSHlBMmlnNHFwZVQ3M18wVFA2N3BlOXJXUEZ5Vkh6Z2NXSVZnVl83UHNLTFEwaGNvMFA0YjM4d29jQURtbVQ4bEg5ZE5CV1BMZlRNQm8tQ3NVOUliRjJpY1FTQnVuOHpJRTk1ZWJLT3BjSkk1cnlUZGdpNU5rOV96bm12OGMzVkxhQm01Vk5VUGp3?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-18T15:09:02+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6656,7 +6648,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "Decrypt",
@@ -6707,8 +6699,9 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 28
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6723,7 +6716,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Google News NRW",
@@ -6738,7 +6731,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 23
+    "n": 21
    },
    {
     "name": "Google News Fed",
@@ -6746,7 +6739,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
