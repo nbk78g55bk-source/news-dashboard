@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T14:16:01.399275+00:00",
+ "aktualisiert": "2026-12-19T14:31:26.420504+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.275 $",
-   "delta": 7.434510141070836
+   "wert": "47.233 $",
+   "delta": 6.702847779570281
   },
   {
    "name": "Ethereum",
-   "wert": "1.563 $",
-   "delta": 9.601921063524987
+   "wert": "1.562 $",
+   "delta": 8.34904082380919
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.275 $",
-   "delta": 7.434510141070836
+   "wert": "47.233 $",
+   "delta": 6.702847779570281
   },
   {
    "name": "Ethereum",
-   "wert": "1.563 $",
-   "delta": 9.601921063524987
+   "wert": "1.562 $",
+   "delta": 8.34904082380919
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 10.091334511801806
+   "delta": 9.34903833396912
   },
   {
    "name": "Rohöl WTI",
@@ -743,6 +743,22 @@
    "link": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/auto-faehrt-durch-gleisbett-der-stuttgarter-stadtbahn-100.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-19T11:36:11+00:00",
+   "tag": null
+  },
+  {
+   "id": "83762c028d2aa48a",
+   "k": "welt",
+   "titel": "Südkoreanisch-US-amerikanischer Gipfel erörtert Sicherheit, Schiffbau und Handel… Nordkorea-Dialog bleibt ungewiss - 재경일보",
+   "t": "Bei einem Gipfel zwischen Südkorea und den USA ging es um Sicherheit, Schiffbau und Handel. Ein Dialog mit Nordkorea bleibt laut Bericht ungewiss.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OeUFVMTNvaG1PTTRzaFdZMHhCYWVhNmVmbVQzSXRXM3pfeFNiUGk3MHVNR3VhNlZZVVFHdmNoMGtHc3NsTU12OEFreGJ0dHc1a0hfMkNVdHlVZkhCdEIwYQ?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-19T11:35:22+00:00",
    "tag": null
   },
   {
@@ -6537,22 +6553,6 @@
    "quelle": "Rolling Stone",
    "zeit": "2026-12-18T16:05:19+00:00",
    "tag": null
-  },
-  {
-   "id": "62acb56f47ffb805",
-   "k": "finanzen",
-   "titel": "Parteivorsitz: SPD-Spitzenduo: Wollen Erfolg der Koalition",
-   "t": "Wird das Regieren für Friedrich Merz und die Koalition mit der neuen SPD-Spitze noch schwieriger? Hubertus Heil und Manuela Schwesig wollen Zweifel zerstreuen -",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/parteivorsitz-spd-spitzenduo-wollen-erfolg-der-koalition/100279032.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-18T16:04:25+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6570,7 +6570,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 15
+    "n": 14
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6590,7 +6590,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 31
+    "n": 30
    },
    {
     "name": "FAZ Finanzen",
@@ -6620,7 +6620,7 @@
    {
     "name": "CNBC Finance",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "MarketWatch",
@@ -6660,8 +6660,9 @@
    },
    {
     "name": "Decrypt",
-    "ok": true,
-    "n": 18
+    "ok": false,
+    "n": 0,
+    "fehler": "HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=20)"
    },
    {
     "name": "The Block",
@@ -6697,8 +6698,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6708,7 +6710,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 27
+    "n": 24
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6738,12 +6740,13 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 14
+    "n": 13
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
