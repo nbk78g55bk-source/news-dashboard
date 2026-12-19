@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T07:01:14.202913+00:00",
+ "aktualisiert": "2026-12-19T07:16:54.319110+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.026 $",
-   "delta": 4.992352256543031
+   "wert": "47.078 $",
+   "delta": 5.09415021273988
   },
   {
    "name": "Ethereum",
-   "wert": "1.565 $",
-   "delta": 9.563068452976998
+   "wert": "1.566 $",
+   "delta": 9.538452586315591
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.026 $",
-   "delta": 4.992352256543031
+   "wert": "47.078 $",
+   "delta": 5.09415021273988
   },
   {
    "name": "Ethereum",
-   "wert": "1.565 $",
-   "delta": 9.563068452976998
+   "wert": "1.566 $",
+   "delta": 9.538452586315591
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 7.939184723962059
+   "delta": 8.166175699611609
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,38 @@
   ]
  },
  "items": [
+  {
+   "id": "64844a1aff18c88d",
+   "k": "welt",
+   "titel": "Diese unterschätzte Gesundheitsgefahr geht von Kaminfeuern aus",
+   "t": "Eine neue Langzeitstudie untersucht gesundheitliche Folgen des Heizens mit Holz, besonders im Alter. Die Forscher sehen einen möglichen Zusammenhang.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/gesundheit/article6b24e7b56c464769a4e836c7/lungenkrebs-diese-unterschaetzte-gesundheitsgefahr-geht-von-kaminfeuern-aus.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-19T07:06:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "4473401f12d5e794",
+   "k": "finanzen",
+   "titel": "Neue Bezahlmöglichkeit: Was PayPal vom digitalen Euro unterscheidet",
+   "t": "Der digitale Euro soll von 2029 an neue Wege zum Bezahlen eröffnen. Der Beitrag erklärt, wie er sich von Diensten wie PayPal unterscheidet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/finanzen/digitaler-euro-vs-paypal-was-sie-ueber-die-unterschiede-wissen-sollten-accg-201788143.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-19T07:01:53+00:00",
+   "tag": null
+  },
   {
    "id": "4f18c9777d0ea344",
    "k": "usa",
@@ -6514,38 +6546,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-18T13:56:56+00:00",
    "tag": null
-  },
-  {
-   "id": "7fd35111e92217ac",
-   "k": "trading",
-   "titel": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-   "t": "World Liberty Financial muss laut Vergleich 36.500 Dollar an Anwaltskosten von Justin Sun zahlen. Sun hatte rund 264.000 Dollar Sanktionen gefordert, weil WLF seine Eigentumsverflechtungen mit den VAE nicht offengelegt habe.",
-   "e": "",
-   "tk": "TRX",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-18T13:51:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "cf5b0b773f5ccc5a",
-   "k": "welt",
-   "titel": "Schweres Erdbeben vor Japans Küste",
-   "t": "Vor der Küste Hokkaidos hat sich ein Erdbeben mit einer geschätzten Stärke von 7,2 ereignet. Die Folgen sind noch unklar.",
-   "e": "Ein Beben dieser Stärke vor Japans Küste kann Tsunami-Warnungen und Schäden auslösen; das Ausmaß steht noch nicht fest.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/panorama/schweres-erdbeben-vor-japans-kueste-ld.10096804",
-   "quelle": "NZZ",
-   "zeit": "2026-12-18T13:50:26+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6690,54 +6690,63 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 34
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 23
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
     "ok": false,
     "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [],
