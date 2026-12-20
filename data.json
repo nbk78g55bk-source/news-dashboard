@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T05:46:06.451823+00:00",
+ "aktualisiert": "2026-12-20T06:01:24.929903+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.370 $",
-   "delta": -1.3874440814084072
+   "wert": "46.437 $",
+   "delta": -1.2782699304266851
   },
   {
    "name": "Ethereum",
-   "wert": "1.543 $",
-   "delta": -1.3948862651860685
+   "wert": "1.546 $",
+   "delta": -1.3169196152061164
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.370 $",
-   "delta": -1.3874440814084072
+   "wert": "46.437 $",
+   "delta": -1.2782699304266851
   },
   {
    "name": "Ethereum",
-   "wert": "1.543 $",
-   "delta": -1.3948862651860685
+   "wert": "1.546 $",
+   "delta": -1.3169196152061164
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -1.462907708298404
+   "delta": -1.4119069108577293
   },
   {
    "name": "Rohöl WTI",
@@ -106,32 +106,32 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 19,
-  "stand": "2026-12-19T18:01:55.087575+00:00",
+  "slot": 7,
+  "stand": "2026-12-20T06:01:24.929884+00:00",
   "punkte": [
    {
     "k": "finanzen",
-    "t": "Die US-Notenbank Fed hat ihren Leitzins angehoben und signalisiert weitere Zinserhöhungen; die Marktdaten nennen Fed Funds 4,14 %. Die EZB hat ihren Einlagenzins auf 2,75 Prozent angehoben, die dritte Anhebung in dieser Phase."
+    "t": "Die EZB hat den Einlagenzins auf 2,75 Prozent angehoben, die dritte Anhebung in dieser Phase. Der Euro gab danach laut Meldungen gegen alle Währungen nach."
+   },
+   {
+    "k": "usa",
+    "t": "Die US-Notenbank Fed hat den Leitzins um 25 Basispunkte angehoben, die Entscheidung fiel einstimmig, und sie signalisiert weitere Erhöhungen. Der Fed Funds Satz liegt laut Marktdaten bei 4,14 %."
    },
    {
     "k": "finanzen",
-    "t": "Marktdaten: Deka DAX 222,40 €, iShares MSCI World 130,16 €, Deka S&P 500 142,00 €, Gold 3.678 $ und Bitcoin 46.815 $. Im Bitcoin-Markt wurden Liquidationen über 684 Mio. $ registriert, und die Spot-ETFs verzeichnen Abflüsse am sechsten Tag in Folge."
-   },
-   {
-    "k": "finanzen",
-    "t": "US-Präsident Trump hat laut Berichten erklärt, er wolle die Fed-Gouverneurin Lisa Cook entlassen. Eine tatsächliche Entlassung ist bislang nicht erfolgt, parallel wird ein Bericht von Hassett vorbereitet."
-   },
-   {
-    "k": "nrw",
-    "t": "In Nordrhein-Westfalen wurde ein 21-Jähriger bei einer Messerattacke verletzt, die Meldung spricht von einem Verdacht auf ein Tötungsdelikt. Ein 31-Jähriger soll in NRW seine Mutter getötet und Passanten verletzt haben."
+    "t": "Zu den Märkten: Deka DAX 222,40 €, Deka S&P 500 142,00 €, Deka Nasdaq-100 183,98 € und iShares MSCI World 130,16 €. Bitcoin notiert bei 46.437 $, nachdem er sich laut Meldung um 15 Prozent erholt hat, Gold bei 3.678 $."
    },
    {
     "k": "deutschland",
-    "t": "Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin Ilse Aigner offiziell für das Amt der Bundespräsidentin vorgeschlagen. Die Wahl ist für den 30. Januar vorgesehen."
+    "t": "Berlin gedenkt zehn Jahre nach dem Anschlag am Breitscheidplatz der Opfer. Zugleich wurde ein Mann aus der islamistischen Szene wegen Verstoßes gegen Auflagen festgenommen."
+   },
+   {
+    "k": "deutschland",
+    "t": "Die CDU in Sachsen-Anhalt will ihren Umgang mit der AfD durch eine Kommission prüfen lassen. Das Land wird seit Dezember von einer AfD-geführten Landesregierung regiert."
    },
    {
     "k": "welt",
-    "t": "Rumänien wirft Russland vor, drei Handelsschiffe vor seiner Küste im Schwarzen Meer mit Drohnen getroffen zu haben, ein Kapitän wird vermisst."
+    "t": "Nach dem Machtwechsel in Israel ruft Netanjahu zu Protesten bis zum Sturz der Regierung unter Gadi Eisenkot auf. Laut Berichten demonstrieren Tausende in Tel Aviv."
    }
   ]
  },
@@ -6696,8 +6696,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6706,13 +6707,15 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 0
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
@@ -6726,23 +6729,26 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 34
+    "n": 32
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 16
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 37
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
