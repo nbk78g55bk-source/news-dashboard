@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T08:01:48.675998+00:00",
+ "aktualisiert": "2026-12-20T08:16:08.537651+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.539 $",
-   "delta": -1.4369884653610352
+   "wert": "46.584 $",
+   "delta": -1.4900406180054002
   },
   {
    "name": "Ethereum",
-   "wert": "1.550 $",
-   "delta": -1.5508901254878258
+   "wert": "1.551 $",
+   "delta": -1.9525453881474784
   },
   {
    "name": "Gold",
    "wert": "3.678 $",
    "delta": -1.5182374597974668
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.539 $",
-   "delta": -1.4369884653610352
+   "wert": "46.584 $",
+   "delta": -1.4900406180054002
   },
   {
    "name": "Ethereum",
-   "wert": "1.550 $",
-   "delta": -1.5508901254878258
+   "wert": "1.551 $",
+   "delta": -1.9525453881474784
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -0.7747660958171345
+   "delta": -0.8523428010403711
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,102 @@
   ]
  },
  "items": [
+  {
+   "id": "4c518adb7838e9c7",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Mildes Wetter in NRW: Zum Wochenstart viele Wolken und Regen - n-tv.de",
+   "t": "In NRW ist es zum Wochenstart mild, es bleibt jedoch wolkig mit Regen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU1FVZ25MYUg1ZjN0b1REeDM2ZlVnUURFVGtRQlNtOHNSNS0tc21kOWhiZ2xYUVVQSFNqcVJZZE9IbU12dFRfRjlBb291WmNGVXl3TXZXdDlqS0pLXzAzUnVtNGVnNV9pbDYyOUd0ZEZSajJSQjRPR0lHbkRlWlIwWmN6M3NlZ0RMVTBpbW1oeXRWWUFfTTZ1b0N5UlFab0x1LTJWMGtOVXJDeGpuMVQwMFd5RENxZ2F4Z29CMmpra1ZaX0pi?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-20T08:12:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "b053fdd332f50c76",
+   "k": "deutschland",
+   "titel": "„Ich werde mit dieser Partei nicht koalieren“ – Rhein erteilt AfD klare Absage",
+   "t": "Hessens CDU-Ministerpräsident Rhein schließt eine Zusammenarbeit mit der AfD aus. Er verweist auf unvereinbare Menschenbilder und will enttäuschte Wähler zurück in die politische Mitte holen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b278b238046f03a1d38e29e/hessens-ministerpraesident-ich-werde-mit-dieser-partei-nicht-koalieren-rhein-erteilt-afd-klare-absage.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-20T08:11:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "6f3613292bd314fc",
+   "k": "deutschland",
+   "titel": "„Tierschützer wollten meine Hunde vergiften“",
+   "t": "Die Jägerin Lucy Frauns berichtet von Morddrohungen, einem Disstrack und Gewaltfantasien gegen ihre Hunde durch radikale Tierrechtsaktivisten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/plus6b102f72406e8c051a3bd52f/jaegerin-vs-aktivisten-tierschuetzer-wollten-meine-hunde-vergiften.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-20T08:08:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "2fd1d075fd1a4d6b",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Zwei Menschen bei Brand in Köln leicht verletzt - n-tv.de",
+   "t": "Bei einem Brand in Köln wurden zwei Menschen leicht verletzt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVRkbm9NclB6VE5ZNy1BM2NxdUpZX2NTQ1FveWJBbFljem1CQTNFTDEzRUh1NmNDbW1OT1lZcnZqcFdtWGxFMVRjcmxkVmNpby1qbDBIOUk5aWRMSWtCdVM5cG90YzkwdEI3c3Vmcy1WeXY3SUxaWjQ0REc0UG1qcXhKZWpYelRHWmdoZk1HMlpoSm91ZDJMRm90OVd6MFBFWWo4N2NJcG1sQVU1enhsOUlXbzFVQQ?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-20T08:03:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "3a7214e6d6f08fa7",
+   "k": "deutschland",
+   "titel": "Hausärzte warnen vor „Formular-Wahnsinn“ durch Teilkrankschreibung",
+   "t": "Hausärzte kritisieren die geplante Teilkrankschreibung als bürokratischen Aufwand und befürchten weniger Zeit für die Versorgung anderer Patienten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/article6b2788d58046f03a1d38e263/neuregelung-hausaerzte-warnen-vor-formular-wahnsinn-durch-teilkrankschreibung.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-20T08:00:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "99ca5b8ef90528ce",
+   "k": "trading",
+   "titel": "Die wichtigsten Aktien-News der Woche: Amazon, Bayer, Alphabet, Nvidia, Micron, Oracle, Rheinmetall - Börse Online",
+   "t": "Wochenrückblick mit den Aktien-News zu Amazon, Bayer, Alphabet, Nvidia, Micron, Oracle und Rheinmetall.",
+   "e": "",
+   "tk": "AMZN, NVDA, MU",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONzBaSkJFZExZUjRJZ1FSNDVPLUhSZkJKN2ZudTBmOVJJQWdOMVRGbVVta0tYZ2pIVUxfZG0zTnhkejE0RF93di1ZSzhJdl83SGJmU3llWFY2b1Jld3JsYjZsTDN4dDRiS3dTNTF2U24xWDVIVVB4NlpjZTBTQW5HOHVfQnRJdzhyRlhaV3hFY25vclVZY1lrMi04YzA3aG1xNHNEV0dkUjhNQlYyRzEyMjJYRkdxcFYyTXFlSks0Vl9JZHZBUVNCVEc0YUlqSEdTQWFxSFdZQ2xqOVBFZkRoMEJyT3pfcElLcmxz?oc=5",
+   "quelle": "Börse Online",
+   "zeit": "2026-12-20T08:00:00+00:00",
+   "tag": null
+  },
   {
    "id": "a774179dd09e034e",
    "k": "deutschland",
@@ -337,6 +438,22 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSmlHeWg5T2lvZk5LMFpoWnpweWN2Z1V0ZVZPWVNCM2xMUnBNeVFGZWl0NWxTakc0QlA2YUt2cTNrM0lTd091bk1rU2x0blpoN3A2N0hWSlJ2ZU9PSVNUSzB0Njgtb2ZKdk9ta1I2N0FSeVV3bDdCT25GMXgwc0RxZUtlQUhtLVdLSml1bnhtbnY?oc=5",
    "quelle": "tixio - Nachrichten",
    "zeit": "2026-12-20T07:00:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "10dc4dfd08989494",
+   "k": "trading",
+   "titel": "Adesso Aktie: Kurs klopft ans 52-Wochen-Hoch! - Börse Global",
+   "t": "Die Adesso-Aktie nähert sich ihrem 52-Wochen-Hoch.",
+   "e": "",
+   "tk": "ADN1",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLTBMWXBuUHdSZ3dKRWlNUm9nb19LV1pzb0RKNnpMQkpfOXFPLVRia09mRlNUOWMyeEVLRFVlZW1CeFhFX0pvQ2oxY1gzbjJMMUlyMXo0VnJvWXhDSlR2elp2Z04xaGhRV0ZKcjZBY1hROFktSWh3VnhYb0haS2hxZG0zZmNLdw?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-20T06:53:19+00:00",
    "tag": null
   },
   {
@@ -6436,118 +6553,6 @@
    "quelle": "Livemint",
    "zeit": "2026-12-19T06:56:40+00:00",
    "tag": null
-  },
-  {
-   "id": "4f18c9777d0ea344",
-   "k": "usa",
-   "titel": "Mord an US-Versicherungschef – Mangione muss 35 Jahre ins Gefängnis",
-   "t": "Luigi Mangione ist wegen der tödlichen Schüsse auf einen US-Versicherungschef zu einer Gefängnisstrafe von 425 Monaten verurteilt worden. Das Urteil fiel vor einem Gericht in New York.",
-   "e": "Die Strafe entspricht rund 35 Jahren Haft und schliesst einen der meistbeachteten Strafprozesse in den USA ab.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/video6b2620fd27544939c2f0f227/new-york-mord-an-us-versicherungschef-mangione-muss-35-jahre-ins-gefaengnis.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-19T06:40:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "e3936ba0098f6905",
-   "k": "deutschland",
-   "titel": "Was die NSDAP-Mitgliederkartei über die Vergangenheit unserer Vorfahren verrät",
-   "t": "Die 2026 digitalisierte NSDAP-Mitgliederkartei sorgt in deutschen Familien für großes Interesse an der Herkunft von Vorfahren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/geschichte/article6b2528df4a81c74d0900980f/digitalisierte-dokumente-was-die-nsdap-mitgliederkartei-ueber-die-vergangenheit-unserer-vorfahren-verraet.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-19T06:36:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "3a1e009ea801f9b7",
-   "k": "welt",
-   "titel": "Selenskyj sieht Feuerpause als Chance für einen Waffenstillstand",
-   "t": "Der ukrainische Präsident Selenskyj sieht in den über Weihnachten und den Jahreswechsel vereinbarten Feuerpausen eine Chance auf einen dauerhaften Waffenstillstand.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/video6b261f5827544939c2f0f200/ukraine-krieg-selenskyj-sieht-feuerpause-als-chance-fuer-einen-waffenstillstand.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-19T06:36:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "dd2e45a8e9c60881",
-   "k": "deutschland",
-   "titel": "SPD-Führung stellt sich neu auf – Kandidaten für den Parteivorsitz nominiert",
-   "t": "Die SPD hat Manuela Schwesig und Hubertus Heil als Kandidaten für den Parteivorsitz nominiert. Die Wahl soll Mitte Januar auf dem Bundesparteitag in Bremen stattfinden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/video6b261e8627544939c2f0f1e7/schwesig-und-heil-spd-fuehrung-stellt-sich-neu-auf-kandidaten-fuer-den-parteivorsitz-nominiert.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-19T06:32:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "460d1c5ea41c99a6",
-   "k": "trading",
-   "titel": "Bitcoin: Sechs Abflusstage trotz Kursplus - Börse Express",
-   "t": "Bitcoin hat trotz eines Kursplus an sechs Tagen in Folge Abflüsse verzeichnet.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzMtMVE3dHJlanU1ZEx3TF9NaGFha3JtZVRwamhpT2FvUmtsbFJ3SGlZdW9OTmg0TGd3UjJZaVVvdTFQX3FtUmFFdTJNYk5xV003VjU0REdTMzVPanN2X3Z0ZmZ4WjFhaGdoSUVZSkpuZ29vTGtnNHk5UmFZM3dUUDVVeVh2QkQtWFVBSGQzaFdyTnBfbVRF?oc=5",
-   "quelle": "Börse Express",
-   "zeit": "2026-12-19T06:31:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "95a3486916a5080c",
-   "k": "finanzen",
-   "titel": "Firms’ rate of investment rose and fell less markedly due to changing U.S. monetary policies enacted by the Federal Reserve - Equitable Growth",
-   "t": "Eine Studie von Equitable Growth zeigt, dass sich die Investitionsrate von Unternehmen durch die wechselnde Geldpolitik der US-Notenbank Fed weniger stark verändert hat.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWEEtc3dsOHZWZmU3VHBGUnkwQTdzdXplQ01yOFRkOHc4RWVoaHhzcm05MGZqTUFJN0ZrNnF3dzU1UDkta01PTnNfeE5XS1BKNGdzLU1KMWZQaFR0WXlaQjhOYWxsZ3lYWTJjcE5LWWtHT0lQcy12cTV5X055NWQ0TC05RE81TFhDR0Z2Nnp6aU84ei1oUGRxTkQ2RUtjakZXVE5SM0xTQnZVUUNYRVQzNlNDZ3kyNDlPZFRXR2RyVWw2VEVmdl96VzA2eDZmU2ZWdzBQdnZDZ0xaeTNhUTRMU2JaeVl4ZldjYkRnR0Fqc0lZcVM2Yk1pVHF5djlmSE9TVVRSc05yODc?oc=5",
-   "quelle": "Equitable Growth",
-   "zeit": "2026-12-19T06:30:48+00:00",
-   "tag": null
-  },
-  {
-   "id": "1648c75343eb6f36",
-   "k": "deutschland",
-   "titel": "Teilkrankschreibung soll kommen – was bedeutet das für Arbeitnehmer in NRW? - SauerlandKurier",
-   "t": "Eine Teilkrankschreibung ist im Gespräch. Der Bericht erklärt, was sie für Arbeitnehmer in NRW bedeuten würde.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTDBINkJWTXNWZ2pMaHY2a09FMjRoU0VSSTFtcXFlcDJDY0hkWndQZWdMemkyX1FhTGozOTZrQWg2WmpfUDIzMFF1LWthUHBacjMzWVNTelFxQkduQ3FxSllVc3JNTjVoWFJHbFJOb3pUNnFWczRCbDg2cHlPcmE5YVQtRmE0WmRvSVU0WGJPNC05Z09JaFozMGJLeWdKelpUSGVjLVJvTDl2alNkZUhMZlRXVnJlQmYwYjhUNnZaYlZnUEdNR3JIeDZuTzhjTEZTLWhGa2VNSVI?oc=5",
-   "quelle": "SauerlandKurier",
-   "zeit": "2026-12-19T06:30:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6560,7 +6565,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "Tagesschau Ausland",
@@ -6570,7 +6575,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "Welt",
@@ -6580,7 +6585,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "FAZ",
@@ -6707,9 +6712,8 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6719,24 +6723,22 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 12
+    "n": 15
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 36
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 19
+    "n": 16
    },
    {
     "name": "Google News Fed",
@@ -6744,9 +6746,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
