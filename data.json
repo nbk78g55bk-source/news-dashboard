@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T23:01:39.895397+00:00",
+ "aktualisiert": "2026-12-20T23:16:13.735807+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.929 $",
-   "delta": -2.5374301108461847
+   "wert": "46.232 $",
+   "delta": -1.77701972032568
   },
   {
    "name": "Ethereum",
-   "wert": "1.524 $",
-   "delta": -2.40620287370533
+   "wert": "1.535 $",
+   "delta": -1.600261612458541
   },
   {
    "name": "Gold",
    "wert": "3.678 $",
-   "delta": -1.5182374597974668
+   "delta": 2.6552177345706696e-06
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.929 $",
-   "delta": -2.5374301108461847
+   "wert": "46.232 $",
+   "delta": -1.77701972032568
   },
   {
    "name": "Ethereum",
-   "wert": "1.524 $",
-   "delta": -2.40620287370533
+   "wert": "1.535 $",
+   "delta": -1.600261612458541
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -2.5311053569583724
+   "delta": -1.631186335575408
   },
   {
    "name": "Rohöl WTI",
    "wert": "80,69 $",
-   "delta": -1.006014126781607
+   "delta": -0.6892307692307753
   },
   {
    "name": "EUR/USD",
@@ -127,6 +132,86 @@
   ]
  },
  "items": [
+  {
+   "id": "6c413dd420c33eea",
+   "k": "usa",
+   "titel": "Trump wünscht Parteikollegen auf den \"TRUMP FRIEDHOF\" - T-Online",
+   "t": "Trump hat Parteikollegen laut T-Online auf einen \"TRUMP FRIEDHOF\" gewünscht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0gyQmVKRW5WWmpkQk1mam1wMjhjZ2pTMVhWQ3FYVnJlNWtITm54Qzk1cGczLW9pSklNLVVSaDZXbllrME5ETGQ1UmFoQTNDblFlbUdwRURlQkJlR0M1aHNSMW04Sk1GUGdDZ3FFVzQ0LTJla1haYmVUSkpsVWNpX3RyU3JCdzVQY3lkQjdQNG5FeFJ5UWxHc2ZkVWtNbEhrS1NHM1R2UnFlX212Q3oxczlCYzhJQQ?oc=5",
+   "quelle": "T-Online",
+   "zeit": "2026-12-20T23:07:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "c8af31e85feeb6dd",
+   "k": "welt",
+   "titel": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
+   "t": "Die Tagesschau berichtet über einen ersten Verdacht zum Auslöser der Explosion in der serbischen Sprengstofffabrik.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/tagesthemen/video-1704642.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-20T23:05:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "b285366d8f005f83",
+   "k": "deutschland",
+   "titel": "Gemeindetag des Zentralrats der Juden: Sorge vor Antisemitismus und AfD-Wahlsieg",
+   "t": "Auf dem Gemeindetag des Zentralrats der Juden wird Sorge vor Antisemitismus und einem AfD-Wahlsieg geäußert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/tagesthemen/video-1704626.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-20T23:04:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "dcc925f6e7596368",
+   "k": "welt",
+   "titel": "Nach Explosion in serbischer Sprengstofffabrik: Polen verschärft Sicherheitsregeln für Rüstungsbetriebe",
+   "t": "Polen verschärft nach der Explosion in einer serbischen Sprengstofffabrik die Sicherheitsregeln für Rüstungsbetriebe.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/tagesthemen/video-1704622.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-20T23:04:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "e0b3b313cd82746b",
+   "k": "welt",
+   "titel": "Andreas Herz, ARD Wien, zu Reaktionen in Serbien auf US-Bericht zur Sprengstoffexplosion",
+   "t": "ARD-Korrespondent Andreas Herz ordnet die Reaktionen in Serbien auf einen US-Bericht zur Sprengstoffexplosion ein.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/tagesthemen/video-1704620.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-20T23:04:35+00:00",
+   "tag": null
+  },
   {
    "id": "dcb6384fb0bdb78a",
    "k": "usa",
@@ -2097,6 +2182,22 @@
    "tag": null
   },
   {
+   "id": "aa8f0dd275dc1833",
+   "k": "trading",
+   "titel": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo - WSJ",
+   "t": "Nach dem plötzlichen Tod eines Krypto-Milliardärs sind dessen Vermögen und Unternehmen ungeklärt.",
+   "e": "Eine ungeklärte Nachfolge bei einem Krypto-Unternehmen kann Unsicherheit für damit verbundene Token erzeugen; ein konkreter Coin-Bezug ist in der Meldung nicht genannt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFh3UG9vMThnVUNBNldRd283MFVwR0NacFBrTVUyX0RVazJPYjVOaTRZQ1REa0wxLTNBeUJyTVNRc2RINWN6LXFUdXphUFJrWnhXVjVVNmVMZlI1eFN0VjRfbndzVXZ0SDUtSEUwbVZYM0dGWDBMbzd0SF9wMWpkVkYyUTQybUs4Q0o1MTc1bGRmcDRyNTV0ay1BRXFKS0pQbi1Ra1JOVkdOUkNUNXhxeS1EUQ?oc=5",
+   "quelle": "WSJ",
+   "zeit": "2026-12-20T14:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "8a97815d5c389a4b",
    "k": "usa",
    "titel": "Nithya Raman makes bombshell decision on fate of LAPD chief ahead of 2028 Olympics",
@@ -2190,6 +2291,22 @@
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZEp6UTkxa1dmQWNJUFl2cG9fUm9iMlp2bF9jcGFQTUdCUHpPaE9ZbHE5dVJkSFJwY19pN3JjN000VWNIaXFDVVhhUlZhMXUxdV9jTG9KclVPbEhTVlVHa0FoVEZiYnJFRjR6MzZfQUo4ZGp1VjVUSWJTV0ZGOGlxUkpNc2p3eUFqWDBKcjF4bXVTRy1yMHNyVWxTZmhYd09mWlA0RGhMd0RIWVBMaW9lUnB0WXZYamN1RzZiMzVvbnplRUpBTVdjVEgyaXJ0VXJtUU9VY3ZONXFkNXpuVHpLbFNfMWgzNGpJcWVTVzVrSDdlUkFWT2xMWWJncw?oc=5",
    "quelle": "The Globe and Mail",
    "zeit": "2026-12-20T13:49:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "2427d323052d758a",
+   "k": "trading",
+   "titel": "Bitcoin Prognose: Das Rekordquartal hängt an 47.220 Dollar - CryptoTicker.io",
+   "t": "Eine Kursmarke von 47.220 Dollar wird im Zusammenhang mit einem möglichen Rekordquartal bei Bitcoin genannt.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqeDZGQVNkaExEQ0RYbU41UFRHek9kdXc0bkVfN1ZZRTBXc09oRDdTdUV1WkQzRzFHV0Vlb2c3SktBMFdWR2EwbHRXQVpvelBaaTB1OGNhOEd4aXdabE5xMnNMUlFJZGMzWUNJM0ROaThXN21HU1lIaw?oc=5",
+   "quelle": "CryptoTicker.io",
+   "zeit": "2026-12-20T13:48:20+00:00",
    "tag": null
   },
   {
@@ -3198,6 +3315,38 @@
    "r": "",
    "link": "https://www.wsj.com/us-news/the-push-for-americans-to-buy-homes-on-israels-most-contested-land-5dfbb6bc?mod=rss_worldnews",
    "quelle": "WSJ Welt",
+   "zeit": "2026-12-20T10:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "1a02e2aac4be2f91",
+   "k": "trading",
+   "titel": "Nike’s Comeback Remains a Shot in the Dark - WSJ",
+   "t": "Ein WSJ-Beitrag beschreibt die Erholung bei Nike als ungewiss.",
+   "e": "",
+   "tk": "NKE",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHB3V3NWcVliZmZ5QzZWMWdRdlRoTFVKLXNqRTFSUHNKWVJIZllIQ2pNMXF0eWFKcGVneHdUemtTdWNrTGEwbWNEOURtVHZNTUcwcnl6a3dBa0IxQ2wtRUg4YzRKQkJYa29FRFlZd0RyWW9odUVVN29tbUN1dHZuYkdMTXFiUWZuTVBsdmZGVQ?oc=5",
+   "quelle": "WSJ",
+   "zeit": "2026-12-20T10:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "004715d1bc828981",
+   "k": "welt",
+   "titel": "Exclusive | He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon. - WSJ",
+   "t": "Ein KI-Werkzeug zur Netzwerkreparatur wurde laut WSJ-Recherche von Hackern als Waffe missbraucht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLVhfSHM4dEJ3TEJFOE9OUGM1WUF3WkJfWG1qVG1DRjJ3cHNHSXNoTHhSMWUtU0Z3R3R2WFZyZlZIRWcxblhsYW5ZbnpwZ3BWRDRtc25MYzltWWk2cU9hOXU0dlpKNmpSTlBKVXVZLXpEN0pKV01PaC1keF9uTnFGSHlMQjNjQ3hBZ0lsYy13ZHE5MkZGb3ZxRy1ZOGktQXVuOUQ0TFVKSTg1UQ?oc=5",
+   "quelle": "WSJ",
    "zeit": "2026-12-20T10:30:00+00:00",
    "tag": null
   },
@@ -5494,6 +5643,22 @@
    "tag": null
   },
   {
+   "id": "78ff4d72031e9fe9",
+   "k": "finanzen",
+   "titel": "U.S. November Retail Sales Flat Month-on-Month; Gasoline Price Drop Weighs, but Underlying Trend Remains Solid - BigGo Finance",
+   "t": "Die US-Einzelhandelsumsätze blieben im November gegenüber dem Vormonat unverändert. Sinkende Benzinpreise dämpften, der Grundtrend gilt laut Bericht als solide.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02ZG41eXJYcWhhLWk2bHF5WElBaXhaWEVYaDNwcGx3UF9KZklrVVRjRVRaOXFSUF8zOXZCNWluaG43Q3FHYXdvU0E0eEZuOTZVODNKVFQybFU4bzNTMGxoLW5RaVl3RUxKU3c2NjJ4RVk2ejJzZlE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-20T04:05:19+00:00",
+   "tag": null
+  },
+  {
    "id": "5fd8bbc6e254239a",
    "k": "trading",
    "titel": "S&P 500 Forecast: Is Market Weakness Taking Over Again? - www.stonex.com",
@@ -6380,166 +6545,6 @@
    "quelle": "Forex.com",
    "zeit": "2026-12-19T21:44:50+00:00",
    "tag": null
-  },
-  {
-   "id": "2f41d8d2b0bad2f9",
-   "k": "usa",
-   "titel": "Tulsi Gabbard says Biden-era air marshals tracked her every move — even bathroom trips",
-   "t": "Die frühere Geheimdienstdirektorin Tulsi Gabbard berichtet, Bundes-Luftmarshals hätten sie auf Flügen unter dem inzwischen eingestellten TSA-Programm „Quiet Skies“ überwacht, auch bei Toilettengängen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/19/us-news/tulsi-gabbard-details-how-biden-era-tsa-quiet-skies-program-monitored-her-every-move/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-19T21:38:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "2250b5363e138ed6",
-   "k": "deutschland",
-   "titel": "„In unserem Land nichts zu suchen“ – Dobrindt geht Anti-Israel-Demonstranten scharf an",
-   "t": "Bundesinnenminister Dobrindt sagt beim Zentralrat der Juden, Demonstranten gegen Israels Existenzrecht hätten in Deutschland nichts zu suchen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/article6b26f6638046f03a1d38de20/in-unserem-land-nichts-zu-suchen-dobrindt-geht-anti-israel-demonstranten-scharf-an.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-19T21:29:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "06b1089e7b4af262",
-   "k": "finanzen",
-   "titel": "Federal Reserve Board Publishes Report On Independent Foreclosure Review And The Payment Agreement For Mortgage Loan Servicers - Legal 500",
-   "t": "Die US-Notenbank Federal Reserve hat einen Bericht zur unabhängigen Zwangsvollstreckungsprüfung und zur Zahlungsvereinbarung für Hypothekenverwalter veröffentlicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRXZ1dnlucTVIS1pCUWMyT2xiOENJMG9jYjZSaV9KN09GY25jcGxBa1JBdVhIZVc5TERKd25vcDF6ZXh1cGpsRjF3Vy0tai1QZzlJUXZZYTE0X0FSQUNkd2t1QkpLRlQwcHczTllDMFp4b0VGaFVyeXFRTjlRSlh1cWFOWmh6S1pjUlJmNFc1b1pLUHFDVWw1a3ZjcWJxTnQ3dzZsQVRtLXpXcDBiTWdoVjRBcF9NU3hfZHRQWks4R2JlVlVHUjJ3Zm1saWc4bFdMNU91VkVadXZ0R2tZdERCTXZoYzl1Z2p0OVMteDdHS0tneHhvNmw2bXdaYXc1VWNCaldRLVdIM1NFalI0US1MTnhwWnZoVzVKUUl3aEpMU0dGQkM2?oc=5",
-   "quelle": "Legal 500",
-   "zeit": "2026-12-19T21:28:48+00:00",
-   "tag": null
-  },
-  {
-   "id": "8e64836addac6024",
-   "k": "finanzen",
-   "titel": "EZB tastet sich an nächsten Zinsschritt heran - Börsen-Zeitung",
-   "t": "Die EZB nähert sich laut Börsen-Zeitung einem nächsten Zinsschritt vorsichtig an.",
-   "e": "Der Zinskurs der EZB ist für Zinsen, Bankaktien und Anleihen im Euroraum zentral, auch für Basiszins-Erwartungen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTFZ2S2pFX25URGVUSzdoSkJmRldMYmxSRmxOdFREZjFmczJQbXdEd0RaSDBvcjdqNjhlRjlNa3R6M0pFWTYxT0VsOUN4dWc2LXRSMEVjLUJEWnZyN0FNaTdUNE9Rd3VfeUF2TVY1djBrNWFvdWNlOUlUc0F4c0JwYUJfWC1RTi10eUtMYURGMTlzS2NvTDRTVFd6NmY?oc=5",
-   "quelle": "Börsen-Zeitung",
-   "zeit": "2026-12-19T21:27:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "72679c719679e3be",
-   "k": "finanzen",
-   "titel": "Bundesbank setzt auf Aufschwung bis 2029 hinein - Börsen-Zeitung",
-   "t": "Die Bundesbank erwartet einen anhaltenden Aufschwung bis 2029.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVVsY0lHbHVoYkRoVEMyN0R3eE5MblYwTEhuZ19jSEZxQnpqQlUySEVOSHhQN1p5bDdWQy1UX0MyaEp6SDVhRnlzV0hpWVloVmxTaS1HN2lSNzNkQU0yYnhIaEhzZzItZ1d2Vy1NdXVIXzYta0pUdkpPVHhfWHVZSmdMNUhocURDVGZqQUZ6c1RoZERGUG5TN0VHaXlydw?oc=5",
-   "quelle": "Börsen-Zeitung",
-   "zeit": "2026-12-19T21:22:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "aeaca6e1e589631d",
-   "k": "trading",
-   "titel": "Bitcoin options expiry: Two Christmas hedge deadlines for traders - why CME options expire 16 hours before - The Economic Times",
-   "t": "Am Jahresende laufen Bitcoin-Optionen an der CME aus, wobei die CME-Optionen 16 Stunden vor den übrigen Terminen verfallen.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPd1JxVlZ4VTlBUWJESW9XZzBuNnhxRW9SVkhaTGt1b2xBOVZ6bnU3UkZmbk4teUxURjdTWGM3Z296VzhtSWZhdE1ZVmRqVFpUYlVZelFmczlJVHNJVFIybWZxYmNfanZNcTU5Y2lZRlZFRm1iM1hRbkhXTWE5dmwzQzgwckp6MG9NelV2bkcxMWRRUWdZMnNrWlcwMVEyelJfc2lySW82dUhtMG9Ja0puNEZTdFZkdnN6TkdZdVFfaElOUU9yYVlpYUVoQXVsUGFVY1BPTmlxX05XYzRMSXZkdDRyc3ZHQml5OXBGSEtYZHV2Ny1pT2Vfem84aGthaUJONXJoeWQxTWZmazVM0gGSAkFVX3lxTE4zSEJwaDUxU3dfLXh6WnhiTUVxZ1ZoY0NKVDJnNzVVNFg4NW9IbDhIWlZSc3hIbjRtNy1ScDBEMnZhdm1BYklTMlozcmRxczFtVl9FVXE4WTUzS1dNZTdJblYwbE1xM1kxSkpPWDJZZW4wQkVrMmZkbnZlM2Z5QXZCY1NpNWdSMkNEQzBaZGJlOWVyd3ltRkdSYndfOHlld0FnQ3Q5X3BucDU0enQxSE1WMGJ0UDlBWkY1RklfT3VpQ1JKMTkwbWZnX1lnQXE3X0NkSXpsM1Y0TV83SFAwS012UmpQa3EyYTdId2x0Zl9URjZHaE80eWdhQ1RLZVdfM2ZocEJoMmpfaTBGSVNneDBfcEE?oc=5",
-   "quelle": "The Economic Times",
-   "zeit": "2026-12-19T21:01:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "bbca9506d6349346",
-   "k": "trading",
-   "titel": "Fresenius Medical Care (FMC) St Aktie News: Fresenius Medical Care (FMC) St am Vormittag in Grün - Finanzen.net",
-   "t": "Die Fresenius-Medical-Care-Aktie notiert laut Finanzen.net am Vormittag im Plus. Eine konkrete Ursache nennt die Meldung nicht.",
-   "e": "",
-   "tk": "FME",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWGFPWnBTbjJDM2NYcnpGSFVvbE1nZkJidFdCckM1ajJrX3cyUzBfVU8xM1ZvMEJtRHpTLUk4X0hYTjRHR2JIWHBEQlExWFJDelpEZlFhQ1VNc0VTQ1hQMFljY1A1d3oyYzc2YnhVSDZaT0xpbUVoTk9uTHhRbDNWejZ4Tmw4eVdTbUhDbmlxR1hFTnNtVkx0SG5Tb1E5VmhHRGkxbWF3?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-19T21:00:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "528e20915c15570c",
-   "k": "nrw",
-   "titel": "„Klingendes Museum“: In NRW einzigartige Ausstellung lädt zum Mitmachen ein - SauerlandKurier",
-   "t": "In NRW laedt eine Ausstellung namens „Klingendes Museum“ zum Mitmachen ein.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZTdDZjM3RXZKM2dkWEhtc0JwVHZacnBTQ3Q1OFMxU0FhOThPUG5Ed3JRODVSeFNmZC1jRWp3T3JwQWplNW5ibGRfZkVhTVRMdTA2c0E0U3VOVlFFVFNXT0JaNlE4RlpiUmJRRjg5MWFTWi1pOEUydUthMkU1TkhVTFpZUC1FbTcxNjJqSGYtSnh4TGh3b09LRHlNakFmRzhva0xZYTRsY2ZqMkhRQ1JuVVFPT2ZFMjRVRFlPOW9aSlhMejdpMkF6QS1wT3RCdS04bDhQZnZpTXk?oc=5",
-   "quelle": "SauerlandKurier",
-   "zeit": "2026-12-19T21:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d6d01b73c32ac502",
-   "k": "nrw",
-   "titel": "Lichterfahrt 2026 in Iserlohn: Das sind die schönsten Bilder des Abends - Ikz-online",
-   "t": "Ikz-online zeigt Fotos von der Lichterfahrt 2026 in Iserlohn.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdlFJUE82VnR5VlVfUmtkN1l6Vzg5ZVhKakF3blczVHhGNmFHTnJCYkVaRDNZcUtweFZVNFF4WEYzdldMQU5lQ2tPSjZHT3hQWXFUeUM4bVhuZUlxdThmN0RZcU5ybHo0NmNGQk1UbDFXNjRyMmNYdWxxMS1rUXpCdnZXRjZYR2Jhenlfc1VvNWNnVWtZUE5HWU5TRl93bEZMMVBjVkFzN3AxMVZKQlEyemhuR0E4RzhyUlo0aE0wbE1lTU9Db0RLQjhVX3hQenE4OFE?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-19T20:56:08+00:00",
-   "tag": null
-  },
-  {
-   "id": "6eb76a420c6a646d",
-   "k": "welt",
-   "titel": "Neue Studie des Bundes enthüllt: Schweizer Autofahrer zahlten zuletzt bis zu 270 Millionen Franken zu viel fürs Tanken",
-   "t": "Eine Studie des Bundes zeigt, dass Schweizer Autofahrer zuletzt bis zu 270 Millionen Franken zu viel fürs Tanken gezahlt haben. Die Importeure sollen rund 3 Rappen pro Liter zu viel aufgeschlagen haben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/neue-studie-des-bundes-enthuellt-schweizer-autofahrer-zahlten-zuletzt-bis-zu-270-millionen-franken-zu-viel-fuers-tanken-ld.10095818",
-   "quelle": "NZZ",
-   "zeit": "2026-12-19T20:52:18+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6552,7 +6557,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 8
+    "n": 7
    },
    {
     "name": "Tagesschau Ausland",
@@ -6597,7 +6602,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "CNBC Politik",
@@ -6694,15 +6699,13 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 1
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6711,9 +6714,8 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 9
    },
    {
     "name": "Google News NRW",
@@ -6727,9 +6729,8 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 17
    },
    {
     "name": "Google News Fed",
@@ -6737,9 +6738,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
