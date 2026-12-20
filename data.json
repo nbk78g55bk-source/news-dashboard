@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T10:16:11.923063+00:00",
+ "aktualisiert": "2026-12-20T10:31:25.575424+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.368 $",
-   "delta": -1.2820121924115289
+   "wert": "46.335 $",
+   "delta": -1.2150604911698428
   },
   {
    "name": "Ethereum",
-   "wert": "1.548 $",
-   "delta": -1.143465422945632
+   "wert": "1.549 $",
+   "delta": -0.8933633461729658
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.368 $",
-   "delta": -1.2820121924115289
+   "wert": "46.335 $",
+   "delta": -1.2150604911698428
   },
   {
    "name": "Ethereum",
-   "wert": "1.548 $",
-   "delta": -1.143465422945632
+   "wert": "1.549 $",
+   "delta": -0.8933633461729658
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -0.6543423253797185
+   "delta": -0.4747684123241883
   },
   {
    "name": "Rohöl WTI",
@@ -137,6 +137,86 @@
  },
  "items": [
   {
+   "id": "7c922080e564e961",
+   "k": "deutschland",
+   "titel": "Wichtiger Verkehrsknoten: Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
+   "t": "Die Deutsche Bahn kauft den Leipziger Hauptbahnhof über ein spezielles Rückkaufrecht zurück und wird wieder Eigentümerin des größten Kopfbahnhofs Europas.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-accg-201792981.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-20T10:19:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "a3c4902dae92288b",
+   "k": "deutschland",
+   "titel": "Sechs Verletzte bei Schwelbrand in ICE-Bordbistro - WELT",
+   "t": "In einem ICE-Bordbistro ist ein Schwelbrand ausgebrochen, sechs Menschen wurden verletzt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDR5eVVlaFd5a3FMUTM4cURhNWhXNWxfSzlzWThxX2Ewc3NCMTBYd3BoekR4bFQyM0VHcHZFSVV5MkdTWnFnTURPSUxPeWlrT3hMbkt4eUo1N09meWNfTDY5NHNvbjIybzVvOWNqN0hjSkxPRUhiYXI0ZTFFY3dHZmNXbTNMLVkzbENpYmFDYUhpWjZLREZLRnp4QWlYQ2tXVzZxbFk2ck9lYmE5VXdvWk5ib3dLQUE4bjhwOUxB?oc=5",
+   "quelle": "WELT",
+   "zeit": "2026-12-20T10:17:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "4045dd8a728c3fa8",
+   "k": "nrw",
+   "titel": "Frank Heidenreich führt CDU-Fraktion bei Schiene NRW - LokalKlick",
+   "t": "Frank Heidenreich übernimmt den Vorsitz der CDU-Fraktion bei Schiene NRW.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWkpndmRKUmdCVmFlOVBuZHVTUVRJTTYyeWVISDU3TFhVbjZKbU9FSVN4bjBQbER4UmdnLVVmRXlqaUxrREZvSUxZRTZtbmZCQWh5aHFXdGJiV2RtelRVZjVsVmJjWXhLeDVmYk1mbWlnRlFnT0ZDanhySUs4eVV6Tl95aHJHWUJyTXg0bUdORFpUa1lmcXVaS2xRMG04OXM?oc=5",
+   "quelle": "LokalKlick",
+   "zeit": "2026-12-20T10:16:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "870b47b7e41a54e7",
+   "k": "finanzen",
+   "titel": "Der EURO wird 25 Jahre alt: So geht es damit weiter - oe24",
+   "t": "Der Euro feiert seinen 25. Geburtstag, der Beitrag beleuchtet den weiteren Ausblick für die Gemeinschaftswährung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZld5Q2ZyWWxsNktzQ01aYVlEOFBJRlcwVVFiNmpRYjlfNjFpbVYxQzV4S2hBTjU3a0hyalcwbEkyYkZPeGoyUm1UWGxHUGVWTWNiOGdPNDhBRzlfQnNoSy12QmtPQm43dzQtVFlONElnQ2plaTJ1UG8yVm0wY05FYVRTREp1cC1ZYWfSAY8BQVVfeXFMT3NoRHh4UVdGOUNlbVRDdUdKM0hxTjY1Yl9XTWJhSkFieUxsV2lHdUlBUXlXWTJHTUc3cEw2Z0lXQ2ZyVXJ1LTBDVFZQYnhxWTlBZGhmWGRJaUlEdlBvTm8yLWVxNklMNHBhakdRNDNGUzItbVVhMFp1cU9DaGxWdFhKcUtlajdSSkJna3hPeEU?oc=5",
+   "quelle": "oe24",
+   "zeit": "2026-12-20T10:15:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "a0d4b396c31e7efb",
+   "k": "welt",
+   "titel": "Israel vor neuer Zerreißprobe: Eisenkot warnt nach Gewaltprotesten vor weiterer Eskalation",
+   "t": "Bei Protesten der rechten Opposition in Tel Aviv kommt es erneut zu schweren Ausschreitungen. Oppositionsführer Eisenkot warnt vor weiterer Eskalation, Netanjahu wird vorgeworfen, die Proteste anzuheizen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/israel-vor-neuer-zerreissprobe-eisenkot-warnt-nach-gewaltprotesten-vor-weiterer-eskalation/100279198.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-20T10:14:30+00:00",
+   "tag": null
+  },
+  {
    "id": "db49d45372909f6c",
    "k": "trading",
    "titel": "Moderna Aktie: RBC bleibt bei Kursziel 145 Dollar - Finanztrends",
@@ -166,6 +246,22 @@
    "link": "https://www.welt.de/politik/deutschland/article6b27a3970cf392f75acba0d3/pruefung-wuest-fordert-kompromiss-bei-afd-verbotsverfahren.html",
    "quelle": "Welt",
    "zeit": "2026-12-20T10:12:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "73b04f058a856380",
+   "k": "trading",
+   "titel": "BeOne Medicines Highlights Chemo-Free Lymphoma Trial Win, Eyes 2027 FDA Filing - Nasdaq",
+   "t": "BeOne Medicines meldet einen Studienerfolg mit einer chemotherapiefreien Behandlung bei Lymphomen und plant einen FDA-Antrag für 2027.",
+   "e": "",
+   "tk": "ONC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcVdsRnU3WndDeC1RZldpNnhyQWI4UUFSUy1mcFpsSzFLYmw5d0FrVlpoY3RFVWxSc2VsOHZ4SDU5bkd1dndqX3BCdnFXNXFXNnN4eHhxTVBGZ3NrUngzbkhhSmIyV0wtV19GV3lpVDVtNEFhaW4zNnlMMjVrblU4NFlSWG1DM2h5eW0ydVhiQ201b19KUjhET2JWWC0xcnRWd3ZmS1kySTYwZ3VWbFE?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-20T10:12:00+00:00",
    "tag": null
   },
   {
@@ -230,6 +326,22 @@
    "link": "https://www.foxnews.com/politics/trump-gop-critic-eyes-2028-run-call-return-reagan-conservatism",
    "quelle": "Fox News Politik",
    "zeit": "2026-12-20T10:00:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "4edb547475d1e0e6",
+   "k": "nrw",
+   "titel": "Bäckereien in NRW bleiben am zweiten Weihnachtstag zu - Netz Trends",
+   "t": "Bäckereien in NRW bleiben am zweiten Weihnachtstag geschlossen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3JkZXBIMW5PdWNqOV9HNDJscXNtZldmdXJraTY1NVhOU0JjOXdYVVVVdFVmbHJFRURIM3lQTlBycG9VSVlHYkV2clQ3YmVBNWtoUHB6SHVORzEtRXZqM21xTEJvalliend6UHJTa0JUM0VteTFHZmdMSE9xSGRYdGJ3?oc=5",
+   "quelle": "Netz Trends",
+   "zeit": "2026-12-20T09:59:00+00:00",
    "tag": null
   },
   {
@@ -358,6 +470,22 @@
    "link": "https://www.welt.de/regionales/hamburg/article6b2787f4b95cbfb855accd33/nordseekueste-deiche-oeffnen-wir-wollen-niemanden-umsiedeln.html",
    "quelle": "Welt",
    "zeit": "2026-12-20T09:30:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "0225229293475e42",
+   "k": "usa",
+   "titel": "Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos",
+   "t": "Eine Liste zeigt Personen, darunter James Comey, die von der Trump-Regierung ins Visier genommen wurden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5",
+   "quelle": "ABC News - Breaking News, Latest News and Videos",
+   "zeit": "2026-12-20T09:24:06+00:00",
    "tag": null
   },
   {
@@ -646,6 +774,22 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcXhJc3ZLb3d2R2Q0YUE5ZzMwYzRVQnpSSjBmWVU0NFNFYjA1MG9EWEphRUZrTmIwMU1KRGVaWDFTaTFCc0ZZbzJrTXE0aS04YWZySkczdjh0VDdyaGhSdXV5VHZMdU5mbW1ENVJwY0l4RkkwNXAwelJtRFc5M3JhU1dwTXBld1o0OUdBaGJkVUdpNUdzZzliRElrZUJRQmVmUHpqNHlxM1NSTUZCS0JSclFlcUNkOTlfc3lhclFsbG9fam01N1NWNQ?oc=5",
    "quelle": "T-Online",
    "zeit": "2026-12-20T08:38:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "5b8b525f52e2d89d",
+   "k": "finanzen",
+   "titel": "AllianzGI Die Woche Voraus | „Stern“ über den Kapitalmärkten - e-fundresearch.com",
+   "t": "Ausblick auf die Kapitalmärkte für die kommende Woche mit einer Einschätzung von AllianzGI.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOejJTMl9ielQwQlV4S3laRnB0Nlg0WGFDV1Y1dkxyOTlEQ1pSTU52UnNYcTdVVWxHLXpQbWF5SWR6aUY5eXhiZzVtb25jR2tpVUp4aUNVaEphVC1aakc0VmREZTUxQkc1a1FWOElwdURCejQ4RGdOOG00eWhlU1dkNG1jYi1mM1h1UWJaTUFDYm9BUmhaRTJybUFTNC1nZFdMZ0pKb3I1OWpQZzlOdzlNTFpEVy0xOWFyNTVtZUpPdER6S0J4V0YxanM4b214andrUlA4Xw?oc=5",
+   "quelle": "e-fundresearch.com",
+   "zeit": "2026-12-20T08:37:34+00:00",
    "tag": null
   },
   {
@@ -1417,6 +1561,22 @@
    "tag": null
   },
   {
+   "id": "93405b659bc0fd27",
+   "k": "finanzen",
+   "titel": "Sparzinsen: Sparer erhalten höchste Festgeld-Zinsen seit 14 Jahren - STERN.de",
+   "t": "Sparer erhalten die höchsten Festgeldzinsen seit 14 Jahren.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZnZLYllDZjFEeTlGa1JtZUhhWVB1ZVRpM3N1ZmF2WW9vNk1BVkQtTGRPTk5EazEyVHA2REtDUTg1ZmpOdHd0XzlDSEFENDRwMktiaHdOMEQ3NVVSRFQwZU5lZC11ZUxOZDRxTWVNTVpDWVRMSFlsaHZBbXAtZzNnWUpYTWQ0UkxtTjZsU2M1cDFQTUtFaHNuZkdnWGs2YlFFZFlsZlgxT2YxU0hmSl9QOW1GaHVZQ2p1R1E?oc=5",
+   "quelle": "STERN.de",
+   "zeit": "2026-12-20T06:09:14+00:00",
+   "tag": null
+  },
+  {
    "id": "4343d449e64fe6b2",
    "k": "nrw",
    "titel": "Nordrhein-Westfalen: Krisenjahr 2026: Wie geht es der Jugend seelisch? - n-tv.de",
@@ -1702,7 +1862,10 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXhNb0xwaTZXNzVObWZTTmo0aDFnR3ZwaW0xZm5vY2piVHhHd3NOYmxnNHItMjMxMGFJZUJjamM3ZTRDMGxzOGZrcEUxejhNLVpMRHlBSklsSVZYb09HMFB6VFlDRjJ5dnJVVkdUN3VEdFNkR0tGMUd2YkNmWFhiMHFJcEZMaGlxTkZUdWQ1bkxWNzRDZk9UOVRZa2ZCbVo1Y3BGb2x3?oc=5",
    "quelle": "JournalArta",
    "zeit": "2026-12-20T05:13:48+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "Simply Wall St"
+   ]
   },
   {
    "id": "e1847b9706d9a7b2",
@@ -2412,6 +2575,22 @@
    "tag": null
   },
   {
+   "id": "2d05a77af98f5516",
+   "k": "usa",
+   "titel": "Melania Trump verlangt Entschuldigung wegen Epstein-Akten - Kleine Zeitung",
+   "t": "Melania Trump fordert eine Entschuldigung im Zusammenhang mit der Veröffentlichung von Epstein-Akten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLWk0TDhVc0dKYnRWZ1BaVldPLVVPNUpyVTQwamxoRXVSajZMc1JRSmhBUm1GbmRHQ1JXdF9rYkJzcGlkZE9MSVd5cmctRHhjeVZKUEJUNl9CWXpSSEFLNENpMmFQRXVpS09HNzNmVk1mTUJURTdzN0g2UmJCd2JMeGFFMjR1Q3FjelN1bEpTcmM4aFBjcE8wX2IwelYzeVJ5?oc=5",
+   "quelle": "Kleine Zeitung",
+   "zeit": "2026-12-19T22:51:57+00:00",
+   "tag": null
+  },
+  {
    "id": "446dc61aafa51ee7",
    "k": "usa",
    "titel": "\"Haltlose Lügen\" Melania Trump geht Republikaner an - T-Online",
@@ -2521,6 +2700,22 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQanV1UXY3Sy1senZock5UZWozanEySURXRmVIY2tfU3hZMkpYQnZLU2lxWENtSndSSUNVNGpFNC1FdnIzR191MGF5TTI2elNjNDhidnJMdlhiQXA0RXRQNVFMZkkyYVpDWHNBeFgyVUxSTHdhWHBGdTZFT0pVaFl5UFFSNE5WU2g2V2c?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-19T22:11:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "4568fadd589f395d",
+   "k": "welt",
+   "titel": "Ehemaliger ECAP-Richter: LVV-Patrioten in der CEC können die serbische Liste nicht ausschließen - KOHA.net",
+   "t": "Ein ehemaliger ECAP-Richter erklärt, dass die LVV-Patrioten in der CEC die serbische Liste nicht ausschließen können.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oWlUxNWM1WDFOX0w1SmJsZ1pkdm1fdFJWLXZkOEtZQVdsYW9RdVpVeEdTSms4QTJPVHNMbmMtZkE3LVRlaEtZNk1iTnJ5SHJFQ3IzWnh5c254Zw?oc=5",
+   "quelle": "KOHA.net",
+   "zeit": "2026-12-19T22:07:42+00:00",
    "tag": null
   },
   {
@@ -4899,6 +5094,22 @@
    "tag": null
   },
   {
+   "id": "9a3931a2574e3c00",
+   "k": "finanzen",
+   "titel": "Stock Market Today: Retail Sales Flat, Control Group +0.7% - FinanceFeeds",
+   "t": "Die US-Einzelhandelsumsätze stagnierten, die Kontrollgruppe stieg um 0,7 Prozent.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONTR0azVzZ2lZX1kwaTlYaEdHVkJlNVlFbHBhTzVFSEVXSnZodndmcU9GVnBIWW1sMWtpNTNLZzB4Y3FOT2V2M2tjTFpPVkw3QlJsTHJ5bDluUVhndW9tWk1wcFRzc3p2aWVPY3ZTRl9ydGlTbkZwb0dRMFdHMEFFWXFJQTN2Qnc5MHFwZVJsRE44ZXNVZzFtSHRac283LWhRRGpWWA?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-19T13:19:51+00:00",
+   "tag": null
+  },
+  {
    "id": "0e5f9eea1fb6e421",
    "k": "trading",
    "titel": "Carl Zeiss Meditec Aktie News: Carl Zeiss Meditec am Mittag freundlich - Finanzen.net",
@@ -6346,214 +6557,6 @@
    "quelle": "Tagesschau",
    "zeit": "2026-12-19T09:53:39+00:00",
    "tag": null
-  },
-  {
-   "id": "24c655fa303e37eb",
-   "k": "trading",
-   "titel": "Bitcoin steigt nach zwei Wochen der Angst wieder auf 47.000 Dollar - Bitcoin News",
-   "t": "Bitcoin hat nach etwa zwei Wochen mit Angststimmung wieder die Marke von 47.000 US-Dollar erreicht.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaTFsQlEwVVNHVkpZWXNDYkl2LXIxUWFUeFNVdXUyd2dqamd4dkFFblQ3RUtmajZTMTBXQTMwMl82TzBTcUVNT3duWTZaTHNyWE05VVJwd0ZaSmVxWlR4NE9jakg1dzlmUEJNZ1dIX2NTamVKZGg2aDNxUDlLaHlIMmpKOHJULUZlSWhkQVd0SE1MdjVZV2YwV0RzY2pKWEUtMzZJVzFIa0VEMms?oc=5",
-   "quelle": "Bitcoin News",
-   "zeit": "2026-12-19T09:52:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "e5823875f04a6ed8",
-   "k": "welt",
-   "titel": "Künstliche Intelligenz: Anthropic schränkt den Einsatz von Claude in der Forschung zum KI-Training ein",
-   "t": "Anthropic sperrt sein nächstes KI-Modell für Fragen zur ersten Trainingsphase. Das Unternehmen will nach eigenen Angaben verhindern, dass sich KI schneller entwickelt, als sie kontrolliert werden kann.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-anthropic-schraenkt-ki-forschung-mit-sprachmodell-claude-ein/100279133.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-19T09:48:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "ecb3ae98260c0072",
-   "k": "trading",
-   "titel": "Airbus SE-Aktie: Airbus SE-Chart signalisiert GD 38 nach oben gekreuzt - Finanzen.net",
-   "t": "Der Chart der Airbus-Aktie zeigt eine Kreuzung des 38-Tage-Durchschnitts nach oben.",
-   "e": "",
-   "tk": "AIR",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHZhQkNFU2wyXzF5eFlnRFdZN3M3cXhJVUc2SWpIdF8zcDJaaVBNaGVTUkZWa2gwd3VrNEZIeTJPYkxhbl9ZRlNmQmdZVGRxalU1X3BOSWZRN1JBc0pTdjExcFJsaHVTV3d3Yk44M3pDYTFtUUdrSWtaemMyNWcyUUFNandvdnpTWk5iTFFfRnE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-19T09:45:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "257d6b9d91b2bcba",
-   "k": "trading",
-   "titel": "Gala-Games-Exploit der Ethereum-Bridge: Kann sich der GALA-Kurs von den jüngsten Verlusten erholen? - Traders Union",
-   "t": "Auf der Ethereum-Bridge von Gala Games gab es einen Exploit. Die Meldung berichtet über anschließende Kursverluste des GALA-Tokens.",
-   "e": "Ein Exploit auf einer Brücke zwischen Blockchains kann Vertrauen in betroffene Token dämpfen; das Ausmaß des Schadens nennt die Meldung nicht.",
-   "tk": "GALA",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTTFnSTk2eXBmT3ItVmIzdVg5c1JiNWxfSkd3OWRBZEw4ODhBX1htNmdqZDVJa2JwOXZnSVF1bzJ4cElZWDFwQk9kOGMzQU8xcHJBajV3XzA1U043dmJrWUM5dEt5MFI4TWs5eU1fWFpNOVc1eVVqQUpweUxaYkJ4MjdLMjFObGtEVUVMM2syclI2RjMxUVgzZVdVeVlzdFd1WUUzek5aYw?oc=5",
-   "quelle": "Traders Union",
-   "zeit": "2026-12-19T09:37:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "722dd4238c4fb818",
-   "k": "welt",
-   "titel": "„Viele Menschen stehen vor dem Existenzaus“",
-   "t": "Monate nach den Sturzfluten in Nepal leben viele Betroffene noch in Notunterkünften. Die Welthungerhilfe berichtet von zerstörten Lebensgrundlagen und anhaltender Abhängigkeit von Hilfe.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/video6b264d00ddac4028c494d564/nepal-viele-menschen-stehen-vor-dem-existenzaus.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-19T09:36:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "da686a605c2e81f3",
-   "k": "nrw",
-   "titel": "Umfrage vor Landtagswahl NRW: Grafik zeigt ersten Trend – Grüne, AfD und SPD fast gleichauf - Frankfurter Rundschau",
-   "t": "Eine erste Umfrage zur Landtagswahl in NRW sieht Grüne, AfD und SPD fast gleichauf.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdFpDMmxOZkEwR3p4cmpsRjB4RHRrb3FkUnpyaFBDampPTGwwS0NvR0lLVkpFR2lQQ0ZMZ2NWYzUwclBiMEh2VmFpckdSMm02akdDcHY1dTI1TmFYbTlFcTEzOFA1MFhaY3ZzOVp6SzFIT2JkS01TNkd4SGR6SEpvR0E4b1VKVlB5V2dKaXcxbHZtM3RUbmRFZmgtN05mdTFHenRBblUxVHhjdUtaWDVR?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "zeit": "2026-12-19T09:35:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "c93cb75dc05e9b47",
-   "k": "trading",
-   "titel": "Bitcoin aktuell: Extreme Fear bei 44.000 $ – die Krypto News - XTB.com",
-   "t": "Bitcoin notiert laut Meldung bei rund 44.000 $, die Marktstimmung wird als extreme Angst beschrieben.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObkVMTkhOQ0gtN1N4Ry15NVhSRFA2a3JNbUNpNVNPQ2tfeHhMNnA1bXhnMERQNmVMTHo5em5MU2t6WFlWM24wdllyWDNVUjhIUTdTMy1JZkhCbkRtdDl5WWFqTUl6X3Z5WWVYenFIVlU3aXpOcWNkM2hWdHlJaC1NUGdHeEhfOFJSS0FtazVFbzItcTdPc0E?oc=5",
-   "quelle": "XTB.com",
-   "zeit": "2026-12-19T09:34:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "622f1a5432d3f76d",
-   "k": "welt",
-   "titel": "Libanon-Mission: Südpfälzer zur See",
-   "t": "Die Deutsche Marine zieht sich nach zwei Jahrzehnten aus der Überwachungsmission Unifil vor der Küste des Libanon zurück. Kommandeur Christian Scherrer erhält neue Aufgaben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/inland/christian-scherrer-letzter-unifil-kommandeur-kehrt-heim-accg-201787493.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-19T09:32:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "47e57bee81dd43bf",
-   "k": "deutschland",
-   "titel": "„Viel kraft aufwenden“: Polizei in Berlin stockt wegen Schusswaffenkriminalität Fahnder auf",
-   "t": "In Berlin steigt die Schusswaffenkriminalität, zunehmend werden gefälschte Waffen verkauft. Eine Sonderermittlungsgruppe mit 130 Polizisten arbeitet an dem Problem und meldet erste kleine Erfolge.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/schusswaffenkriminalitaet-in-berlin-polizei-stockt-fahnder-auf-accg-201791274.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-19T09:28:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "913ce8b61cf0211d",
-   "k": "deutschland",
-   "titel": "Altersvorsorgedepot: Frauen hätten gern weiter Garantien in der Altersvorsorge",
-   "t": "Politiker und Wissenschaftler bewerten die Altersvorsorgereform als großen Wurf, in der Bevölkerung ist das Bild gemischt. Gewünscht werden weiterhin Garantien in der Altersvorsorge, insbesondere von Frauen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/finanzen/frauen-haetten-gern-weiter-garantien-in-der-altersvorsorge-accg-201789307.html",
-   "quelle": "FAZ Finanzen",
-   "zeit": "2026-12-19T09:26:08+00:00",
-   "tag": null
-  },
-  {
-   "id": "6a1695ca406951ed",
-   "k": "finanzen",
-   "titel": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-   "t": "Gold legt leicht zu, nachdem schwache US-Arbeitsmarktdaten die Sorgen vor weiteren Zinserhöhungen der Fed gedämpft haben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xZ3dzRmdhb25LY1kwUG50VmluUXdUWjRnMDhrRUIyUTF5eU1oOUFTdm9jWGROQ1NFUkNQeEdNM3VBWTYweS0tVXl0NDNwc09pVy05T19BS0hXZlR5R29MZl9YbWtScEpXa0tLd0lYaVd4WVU?oc=5",
-   "quelle": "LiveChennai",
-   "zeit": "2026-12-19T09:20:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "249a04df72a402c6",
-   "k": "usa",
-   "titel": "Tim Walz takes shot at Trump in farewell speech as Minnesota governor",
-   "t": "Der scheidende Gouverneur von Minnesota, Tim Walz, kritisiert in seiner Abschiedsrede Donald Trump. Er sagt, Minnesota sei das Gegenteil von dem, was Trump glaube.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/19/us-news/tim-walz-takes-shot-at-trump-in-farewell-speech-as-minnesota-governor/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-19T09:19:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "3970116765d4854a",
-   "k": "nrw",
-   "titel": "Mann lockt Jungen in Wohnung – U-Haft für verurteilten Sexualstraftäter",
-   "t": "In Remscheid sitzt ein Verdächtiger nach einem mutmaßlichen Sexualverbrechen an einem zehnjährigen Jungen in Untersuchungshaft. Der Mann ist ein verurteilter Sexualstraftäter, die Ermittler werten ein sichergestelltes Handy aus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/videos/video6b2649f48046f03a1d38d3b2/remscheid-mann-lockt-jungen-in-wohnung-u-haft-fuer-verurteilten-sexualstraftaeter.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-19T09:18:27+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6566,7 +6569,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 19
+    "n": 18
    },
    {
     "name": "Tagesschau Ausland",
@@ -6576,7 +6579,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 8
+    "n": 7
    },
    {
     "name": "Welt",
@@ -6591,7 +6594,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 30
+    "n": 31
    },
    {
     "name": "FAZ Finanzen",
@@ -6636,7 +6639,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 18
+    "n": 16
    },
    {
     "name": "Fox News Politik",
@@ -6703,13 +6706,14 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 2
+    "n": 3
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6723,8 +6727,9 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 11
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -6734,12 +6739,12 @@
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 39
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Google News Fed",
