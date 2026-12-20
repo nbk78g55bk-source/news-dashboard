@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T20:01:34.553873+00:00",
+ "aktualisiert": "2026-12-20T20:15:58.200638+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.865 $",
-   "delta": -0.0847818752593009
+   "wert": "46.861 $",
+   "delta": -0.08907414894061001
   },
   {
    "name": "Ethereum",
-   "wert": "1.555 $",
-   "delta": 0.7172168774122045
+   "wert": "1.554 $",
+   "delta": 0.6979839273645126
   },
   {
    "name": "Gold",
    "wert": "3.678 $",
    "delta": -1.5182374597974668
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.865 $",
-   "delta": -0.0847818752593009
+   "wert": "46.861 $",
+   "delta": -0.08907414894061001
   },
   {
    "name": "Ethereum",
-   "wert": "1.555 $",
-   "delta": 0.7172168774122045
+   "wert": "1.554 $",
+   "delta": 0.6979839273645126
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 0.8204902809177286
+   "delta": 1.3080503631274647
   },
   {
    "name": "Rohöl WTI",
@@ -127,6 +132,38 @@
   ]
  },
  "items": [
+  {
+   "id": "210dc0f9ed0299ac",
+   "k": "usa",
+   "titel": "Annual defense bill fails for first time in over six decades",
+   "t": "Der Senat hat das jährliche Verteidigungsgesetz (NDAA) nicht vorangebracht: 56 zu 42 Stimmen, es fehlten die 60 Stimmen zur Überwindung der Blockade. Erstmals seit über sechs Jahrzehnten scheitert das Gesetz damit an dieser Hürde.",
+   "e": "Das Gesetz gilt als eines der wichtigsten Vorhaben des Kongresses, der Zeitplan für die Verteidigungspolitik kann sich dadurch verzögern.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+   "quelle": "CNBC Politik",
+   "zeit": "2026-12-20T20:07:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "9894d41afcd15138",
+   "k": "welt",
+   "titel": "Erderwärmung: Was kostet denn nun die Klimakatastrophe?",
+   "t": "Mehrere Studien beziffern die Schäden der Erderwärmung auf Billionen Dollar. Nachrechnungen zeigen laut Bericht gravierende Fehler in den Berechnungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/klimaschaeden-in-billionenhoehe-gravierende-fehler-in-prominenten-studien-201774072.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-20T20:02:27+00:00",
+   "tag": null
+  },
   {
    "id": "86b914f99e11d49b",
    "k": "trading",
@@ -237,6 +274,22 @@
    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704596.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-20T19:14:56+00:00",
+   "tag": null
+  },
+  {
+   "id": "d7cdd0afebebbb69",
+   "k": "trading",
+   "titel": "Ascentage Pharma Group International Reports 62.5% Response in Early Lymphoma Study - Nasdaq",
+   "t": "Ascentage Pharma meldet in einer frühen Studie zu Lymphomen eine Ansprechrate von 62,5 Prozent. Es handelt sich um eine Unternehmensmitteilung zu Studiendaten.",
+   "e": "",
+   "tk": "AAPG",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWxyWmR1WkZ0MkxEZVdzR3lfVlNEYnU1ZHh4YXhjUEVZeUNUbzJlMXk5RkptamQ5VmxqOUNyTEhWazlMWmh3VnZjWXpNYUJXRkFQd1FmeTg5eUh2ZU1vdEt3TmctTlMyUEg1X0U0X1BMWmpaMDZTRXJ6YW1Tck52cE9ES1hqUlhfb2JIN3NiLVpqaEJ6SGlLbWYtckVfUG9aOFpZamJGSzRqQXVzSllB?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-20T19:12:00+00:00",
    "tag": null
   },
   {
@@ -6495,54 +6548,6 @@
    "quelle": "The Block",
    "zeit": "2026-12-19T18:32:21+00:00",
    "tag": null
-  },
-  {
-   "id": "fb4ec6ef69c4cdcb",
-   "k": "usa",
-   "titel": "Three People Rescued After U.S. Strike on Suspected Drug Boat",
-   "t": "Drei Menschen wurden nach einem US-Angriff auf ein mutmaßliches Drogenboot gerettet. Sie werden nach Kolumbien gebracht und könnten erstmals Augenzeugenberichte zu Trumps tödlicher Bootsangriffs-Kampagne liefern.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-19T18:32:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a0e2b2dc37e1abae",
-   "k": "nrw",
-   "titel": "Nach Zeugenhinweisen: Polizei fasst geflüchteten Sexualtäter - WDR",
-   "t": "Die Polizei hat nach Zeugenhinweisen einen geflüchteten Sexualtäter gefasst.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdWs5ZWtwNnpRbmdGUXBiaDJuLXk0QVFKbHByeVFXOTlVdnpGWlpkclpkQ2R0bkVHMTZ4enBhSjVSX0s0d0VfRm4xcmstQXBiU1o1Um84TGEwUGgxYmxiR09hdWRtZDNsZThoNjdGV2NEQUNidjYydklocTFhMTE4ekpQQjA?oc=5",
-   "quelle": "WDR",
-   "zeit": "2026-12-19T18:29:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "cfae64a360950425",
-   "k": "nrw",
-   "titel": "Schwelbrand bricht in ICE-Bordbistro aus – sechs Verletzte",
-   "t": "In einem ICE-Bordbistro ist ein Kabelbrand mit Rauchentwicklung ausgebrochen. Sechs Menschen erlitten Rauchgasvergiftungen, Fahrgäste mussten umsteigen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/article6b26ca50b95cbfb855acc677/deutsche-bahn-schwelbrand-bricht-in-ice-bordbistro-aus-sechs-verletzte.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-19T18:25:36+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6550,7 +6555,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 37
+    "n": 38
    },
    {
     "name": "Tagesschau Inland",
@@ -6580,7 +6585,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 34
+    "n": 33
    },
    {
     "name": "FAZ Finanzen",
@@ -6605,7 +6610,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "CNBC Finance",
@@ -6625,7 +6630,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "Fox News Politik",
@@ -6712,9 +6717,8 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 10
    },
    {
     "name": "Google News NRW",
@@ -6737,9 +6741,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/da"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
