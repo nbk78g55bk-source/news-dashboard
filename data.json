@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T07:01:44.069304+00:00",
+ "aktualisiert": "2026-12-20T07:16:14.733595+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.499 $",
-   "delta": -1.1287631979053159
+   "wert": "46.425 $",
+   "delta": -1.3901233992627098
   },
   {
    "name": "Ethereum",
-   "wert": "1.547 $",
-   "delta": -1.1664620219886446
+   "wert": "1.543 $",
+   "delta": -1.4708905176344689
   },
   {
    "name": "Gold",
    "wert": "3.678 $",
    "delta": -1.5182374597974668
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.499 $",
-   "delta": -1.1287631979053159
+   "wert": "46.425 $",
+   "delta": -1.3901233992627098
   },
   {
    "name": "Ethereum",
-   "wert": "1.547 $",
-   "delta": -1.1664620219886446
+   "wert": "1.543 $",
+   "delta": -1.4708905176344689
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -1.0201402005272113
+   "delta": -1.3049982417316732
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "9a879a145240ef76",
+   "k": "nrw",
+   "titel": "News, Nordrhein-Westfalen, Regional: Polizist in Gelsenkirchen mit Fahrrad beworfen - tixio - Nachrichten",
+   "t": "In Gelsenkirchen wurde ein Polizist mit einem Fahrrad beworfen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRmZuRjZWU2JpSmF0U2tJc1hGb3ZXNVgzbDZFV3lQZ0FFbjctd2tWanpaVlRNOVh3Z25JZ2tOWEpFamJkVnlxMUVEVng5b1lNajFicWoxR3JpWlBPUzJPbHNmc0pNUFdMc2dwTmk2M01JZW5ubHBUTkxiWVpZVTFTLTlGbGctbVE?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2026-12-20T07:10:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "19881f34e1586eff",
+   "k": "welt",
+   "titel": "Liveblog Ukrainekrieg: Russland meldet neuen ukrainischen Angriff auf Krim-Brücke",
+   "t": "Russland meldet einen neuen ukrainischen Angriff auf die Krim-Brücke. Im Schwarzen Meer wurden nach Angaben aus dem Liveblog drei Handelsschiffe von Drohnen getroffen. Rumänien macht Russland für die Angriffe verantwortlich.",
+   "e": "Die Angriffe auf Handelsschiffe im Schwarzen Meer betreffen die Schifffahrtsrouten der Region, und Rumäniens Vorwurf an Russland verschärft die Spannungen am NATO-Rand.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russland-meldet-neuen-ukrainischen-angriff-auf-krim-bruecke-faz-110683325.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-20T07:08:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "21191a60a3695831",
+   "k": "nrw",
+   "titel": "News, Nordrhein-Westfalen, Regional: Fußgängerin in Gelsenkirchen schwer verletzt - tixio - Nachrichten",
+   "t": "In Gelsenkirchen wurde eine Fußgängerin schwer verletzt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0xpTnVRMDlwRU5aYlJsNkRXTXZNWF9xY3g4Yk80d0xod2w5Z2ZtUXRVWGstUmpmd3RsNHVic3pRc0lGVDdaYUpnNEt1Z2NENUc2eklhNm1vT3N2amd5Yy1JV0FXMmllTDFwams0SWI3bFRPYzNPZ0EwdXZuejNNQ3YxZkdlRXc?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2026-12-20T07:05:05+00:00",
+   "tag": null
+  },
   {
    "id": "3205b35107c9eb31",
    "k": "nrw",
@@ -593,6 +646,22 @@
    "link": "https://www.welt.de/wirtschaft/article6b2761ef8046f03a1d38e080/cybercab-produktion-tesla-will-tausende-neue-mitarbeiter-fuer-ausbau-in-gruenheide-einstellen.html",
    "quelle": "Welt",
    "zeit": "2026-12-20T05:31:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "33533bd01e6cca0f",
+   "k": "trading",
+   "titel": "Accenture Aktie: Zwei Hochstufungen nach Quartalszahlen - AktienCheck.de",
+   "t": "Nach den Quartalszahlen von Accenture haben zwei Analysten die Einstufung der Aktie angehoben.",
+   "e": "",
+   "tk": "ACN",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQam1IckpwZWJ0WmpJZk9WQXVMUjVaaEFwYlk5bmE2NFhGMHRvYTV2WExiUUdxXzN2WGRqZ0dkSEtaM1RuNGMzdU12MkdVTmpUNzlQRzZ6Tm9wTl96V3R1ZkhfeXRSQU5VNG8wVGxHSklOWjNONXNGTEhhVUJWNklUaVZ0MmRrQWZCbHFsSkln?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-20T05:28:06+00:00",
    "tag": null
   },
   {
@@ -1508,6 +1577,22 @@
    "link": "https://www.welt.de/politik/article6b26f6638046f03a1d38de20/in-unserem-land-nichts-zu-suchen-dobrindt-geht-anti-israel-demonstranten-scharf-an.html",
    "quelle": "Welt",
    "zeit": "2026-12-19T21:29:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "06b1089e7b4af262",
+   "k": "finanzen",
+   "titel": "Federal Reserve Board Publishes Report On Independent Foreclosure Review And The Payment Agreement For Mortgage Loan Servicers - Legal 500",
+   "t": "Die US-Notenbank Federal Reserve hat einen Bericht zur unabhängigen Zwangsvollstreckungsprüfung und zur Zahlungsvereinbarung für Hypothekenverwalter veröffentlicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRXZ1dnlucTVIS1pCUWMyT2xiOENJMG9jYjZSaV9KN09GY25jcGxBa1JBdVhIZVc5TERKd25vcDF6ZXh1cGpsRjF3Vy0tai1QZzlJUXZZYTE0X0FSQUNkd2t1QkpLRlQwcHczTllDMFp4b0VGaFVyeXFRTjlRSlh1cWFOWmh6S1pjUlJmNFc1b1pLUHFDVWw1a3ZjcWJxTnQ3dzZsQVRtLXpXcDBiTWdoVjRBcF9NU3hfZHRQWks4R2JlVlVHUjJ3Zm1saWc4bFdMNU91VkVadXZ0R2tZdERCTXZoYzl1Z2p0OVMteDdHS0tneHhvNmw2bXdaYXc1VWNCaldRLVdIM1NFalI0US1MTnhwWnZoVzVKUUl3aEpMU0dGQkM2?oc=5",
+   "quelle": "Legal 500",
+   "zeit": "2026-12-19T21:28:48+00:00",
    "tag": null
   },
   {
@@ -4897,6 +4982,22 @@
    "tag": null
   },
   {
+   "id": "a589ec46137936ff",
+   "k": "usa",
+   "titel": "Vereinigte Staaten leiten Schritte zur Abschiebung von über 4.400 somalischen Flüchtlingen ein - 재경일보",
+   "t": "Die USA haben Schritte zur Abschiebung von über 4.400 somalischen Flüchtlingen eingeleitet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MdkdGcDVZckpncGh5Tm5uUXd4QWZZUzA1end3YXIxamd2a3ZhOURLS0NWc19KMzVIb2NpWFlWWTZKN2t2TTAxSlFQaHVQWnpwTm1fc1A3cXcyTE1rNnJEQQ?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-19T10:01:05+00:00",
+   "tag": null
+  },
+  {
    "id": "1f15f68e1ff53f28",
    "k": "welt",
    "titel": "Guterres-Nachfolge: Verwaltungsexpertin aus Guyana könnte vorläufig UN führen",
@@ -6451,102 +6552,6 @@
    "quelle": "Goldesel.de",
    "zeit": "2026-12-19T05:01:02+00:00",
    "tag": null
-  },
-  {
-   "id": "de959f2beea724b1",
-   "k": "trading",
-   "titel": "SOAR AI, Inc. Dismisses Independent Auditor and Re-Engages Elliott Davis - Nasdaq",
-   "t": "SOAR AI hat den bisherigen unabhängigen Wirtschaftsprüfer entlassen und die Prüfgesellschaft Elliott Davis erneut beauftragt.",
-   "e": "",
-   "tk": "SOAR",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2hZcHRDc0lSM21JQzdfVzRFajg3cDdncWIzLUthRjFFRkxXRVZ3REJWQ3FEQ0tERk9sRU1tbHFDNmFwRHdCUVBIQVhNemp1N2lBTkRNRjNyLTVqXzFZNlhPcHBVNkRpU1FKYkZsQjlPRlhPYkFET05MWklJek5fNHBIak50UlJia1RhMzM3cC1BaHpxX3lDTDZMcVRvZ3RLMi1Fcw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-19T04:58:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "bff175f94d479973",
-   "k": "trading",
-   "titel": "KULR Technology Group, Inc. Announces Executive Departure and Annual Meeting Voting Results - Nasdaq",
-   "t": "KULR Technology hat einen Führungswechsel auf Managementebene bekanntgegeben und Ergebnisse der Hauptversammlung veröffentlicht.",
-   "e": "",
-   "tk": "KULR",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRngtMUd3NkFmUURtekNRS2RZSnJGSUw4UTU5TU1KaUtYS3F0LUxhdlRPNnRTcmw5OG1Gc3RWNk9NQV9helJBdGtUOThPRDBmMG5ldDZpSklocDhybS1MZDlwdXV3T0JrdUpKNzRIWVNaTjQ1dWdreEVYcmRfbnFQU1E5WWlvcWRqOWVrTnhFNmQ4WEdqZHZ2cjVDcm5LTlNUTmg3SzRiaEtabkM0Vl90WXppSVB4WUFWMU1CNXBR?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-19T04:48:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "7356a9372bad3e41",
-   "k": "trading",
-   "titel": "Bragg Gaming Group Inc. Receives Nasdaq Notification on December 14, 2026 Regarding Minimum Bid Price Deficiency - Nasdaq",
-   "t": "Bragg Gaming hat von der Nasdaq eine Benachrichtigung wegen Unterschreitung des Mindestkurses erhalten.",
-   "e": "",
-   "tk": "BRAG",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUVoxNlExZTQwZzNqZ1loOHRiaDF5ZVhPSVdjLUhqTTJ4ZG8zUFNLbVJwQ0FsV2ZfZlFqeUduQ2JoREJTRXd0dWl5cngwa2IxalVYMkpJY2t2QmhUN0QwT1AzX3lIZjB0bWkzN3JVNlM2d0Z6Y3BmejFSbmlmUUN1eF93dFh2Z3QzV09oZ2RrRHRTM0VDVnI0eG93eDRuc0p3YlFUeW00bUUzYnZta1Q3RVRsY29OOUFhWnR6elF5aw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-19T04:48:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "6d6e2e9e4a0988b2",
-   "k": "trading",
-   "titel": "Scholastic Corporation Completed the Acquisition of Cottage Door Press - Nasdaq",
-   "t": "Scholastic hat die Übernahme des Verlags Cottage Door Press abgeschlossen.",
-   "e": "",
-   "tk": "SCHL",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnVWbnpmSkNQcjFtSWdSTmxPYmFPY2N2SUpSMWYyaWt4cGVYWC1IcEdqYnZBbkVUSnd3UDFwLTFJT0I2WmdRRUhmbGU1dlJLMm5KM1lYY2Z6MDBPVExDN2RaRGFDanY5cEJHdk9VdWQ0WjNjRktBNFlMT2FsemRVU1VET0pXeEQ5bHgxaEFGRkVjMExZVFdUdTB2MA?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-19T04:38:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c89d7809cfeb2214",
-   "k": "trading",
-   "titel": "US30|US30|Price:49603.100|Chg%:+610.500 - TradingKey",
-   "t": "Der US30-Index (Dow Jones) wird in einem Kursticker bei 49.603,1 Punkten geführt, mit einer angezeigten Veränderung von +610,5. Die Angabe ist als Chg% gekennzeichnet, ob es sich um Punkte oder Prozent handelt, geht aus dem Ticker nicht eindeutig hervor. Weitere Ursachen nennt die Quelle nicht.",
-   "e": "",
-   "tk": "US30",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zMFViTEVjaXNjQnBXVTNUbk5yQ2Q4bWlJTEpMeTVzSWxBemV3bm9KeTNhbmdSemlQT1NiYVY3bzBRLUs5cWhRSEhwemdWSWtSaXd0QVMyekw0UDA?oc=5",
-   "quelle": "TradingKey",
-   "zeit": "2026-12-19T04:36:27+00:00",
-   "tag": null
-  },
-  {
-   "id": "a3f860b4d22c0924",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: 800 Jahre Xanten und Rees: Start frei für das Doppeljubiläum am Rhein - tagesschau.de",
-   "t": "In Xanten und Rees beginnt das Doppeljubiläum zu 800 Jahren Stadtrechte am Niederrhein.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTUt2UXhYZDFtODhWRGhsbGJCS2cwc0NUNHRSakZHa1NKVG9CQXFyVXkyYVk2bjRCQVJGajNxQi1WX1JQai1TakcyYTZ1YXhpZ0Q5VmtDQXhXYWhhSHVPa0tUUFQyQ21RVkx3TmlWOHN6bkQ5QllaR0VPWm9OZFU3NHNrNXlESnBWSmQxMTV4aTFUQ3Q3Z3U3YUNrZmF6bTY5NXVuZl9zeEZnSnNXRTBpNHdGQkRfazEyWFZXSGowUTFCMHZSekN0aWZ3c2hsQTJTZW9IV0tpR1BTSjdL?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-19T04:35:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6579,7 +6584,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "FAZ",
@@ -6696,13 +6701,15 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 0
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6717,7 +6724,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "Google News NRW",
@@ -6727,22 +6734,20 @@
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 37
+    "n": 36
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 36
+    "n": 38
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
