@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T00:31:36.793078+00:00",
+ "aktualisiert": "2026-12-20T00:45:56.892855+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.859 $",
-   "delta": 2.4003389219083027
+   "wert": "46.982 $",
+   "delta": 1.7056931004614782
   },
   {
    "name": "Ethereum",
-   "wert": "1.559 $",
-   "delta": 2.570235815485984
+   "wert": "1.564 $",
+   "delta": 1.3655903651201196
   },
   {
    "name": "Gold",
    "wert": "3.678 $",
    "delta": -1.5182374597974668
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.859 $",
-   "delta": 2.4003389219083027
+   "wert": "46.982 $",
+   "delta": 1.7056931004614782
   },
   {
    "name": "Ethereum",
-   "wert": "1.559 $",
-   "delta": 2.570235815485984
+   "wert": "1.564 $",
+   "delta": 1.3655903651201196
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 3.0303419702818672
+   "delta": 1.7633162511593703
   },
   {
    "name": "Rohöl WTI",
@@ -177,6 +182,22 @@
    "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
    "quelle": "The Block",
    "zeit": "2026-12-19T23:08:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "dbdab5fd07a56f37",
+   "k": "finanzen",
+   "titel": "Deutsche Bank Questions Wall Street’s Favourite Recession Indicator as the Yield Curve Flirts With Inversion - The Dark Side Of The Boom",
+   "t": "Die Deutsche Bank stellt den an der Wall Street beliebten Rezessionsindikator in Frage, während sich die US-Zinskurve einer Inversion nähert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdHlaYlFkWG54OTBUV2VMS0RXaklJWGZhRmEwYUVBWk1LaE1MWnhxS1dZTFkxSUZlMTZQblMwMnBHeVNkdkxNYnktWDJTLVNfM04zNmRnYlI4SDViVllTUFVxMEg3VXNURFV2RENKVzVjVzE2SDNBOHVMREdMQktYTlRnQWFGYW8?oc=5",
+   "quelle": "The Dark Side Of The Boom",
+   "zeit": "2026-12-19T23:00:39+00:00",
    "tag": null
   },
   {
@@ -6531,22 +6552,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-18T21:56:15+00:00",
    "tag": null
-  },
-  {
-   "id": "c92e45070ec7c55c",
-   "k": "finanzen",
-   "titel": "CBO Projects Federal Funds Rate Will Reach 4.5% by Mid-2027 - TOKENPOST",
-   "t": "Das Congressional Budget Office erwartet, dass der Leitzins der US-Notenbank bis Mitte 2027 auf 4,5 Prozent steigt.",
-   "e": "Es handelt sich um eine Projektion des CBO und nicht um eine Notenbankentscheidung, relevant für die Zinserwartungen an den Märkten.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JWXowN2owbktqUEdPOFNlUk5fcXJ4NDJHdjdZQkNPVWlJbXZodUtTUUlBRFh0bDR3YzBUN2t3dzlIUzllcDBWMkZ5QUlDOW5oOXBpcUlLX1Q1Z3M?oc=5",
-   "quelle": "TOKENPOST",
-   "zeit": "2026-12-18T21:55:47+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6702,7 +6707,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 3
+    "n": 2
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6737,12 +6742,10 @@
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 36
+    "n": 37
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
