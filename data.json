@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T18:46:13.122326+00:00",
+ "aktualisiert": "2026-12-20T19:01:34.057846+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.731 $",
-   "delta": -0.3663242134607597
+   "wert": "46.844 $",
+   "delta": -0.045851699671982445
   },
   {
    "name": "Ethereum",
-   "wert": "1.545 $",
-   "delta": 0.32436435087789095
+   "wert": "1.552 $",
+   "delta": 0.447696059670349
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.731 $",
-   "delta": -0.3663242134607597
+   "wert": "46.844 $",
+   "delta": -0.045851699671982445
   },
   {
    "name": "Ethereum",
-   "wert": "1.545 $",
-   "delta": 0.32436435087789095
+   "wert": "1.552 $",
+   "delta": 0.447696059670349
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 0.46718268083954084
+   "delta": 1.1718306080097118
   },
   {
    "name": "Rohöl WTI",
@@ -5395,6 +5395,22 @@
    "auch": []
   },
   {
+   "id": "8dbcd02b68f052ae",
+   "k": "trading",
+   "titel": "Nasdaq Futures Climb 1% as Chip Stocks Rally Ahead of Retail Sales, PMI Data - BigGo Finance",
+   "t": "Nasdaq-Futures steigen laut Bericht um rund 1 Prozent, getrieben von Chipwerten vor den US-Einzelhandelsumsaetzen und Einkaufsmanagerindizes.",
+   "e": "",
+   "tk": "NQ",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sSGxCTEVKaTVYYnk4YnFIc2w1VjBPaFliOXJjbDk0ODZTbUk4VlZXUkZRdE1RM1BnaTVCUWFUN0R3ZnlYWmlDdEZITUg5QmdsX3lmUzJsTFJZQ1JDMm56WkRBbk9fc3doRThQVFlRNkoyLW5nQ1E?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-19T21:58:53+00:00",
+   "tag": null
+  },
+  {
    "id": "4d21d97ddcf57248",
    "k": "finanzen",
    "titel": "Libya Faces Letters of Credit Squeeze After Federal Reserve Move - Sada Elbalad English",
@@ -6537,22 +6553,6 @@
    "quelle": "italien.news",
    "zeit": "2026-12-19T17:13:27+00:00",
    "tag": null
-  },
-  {
-   "id": "9d387220b23d1270",
-   "k": "deutschland",
-   "titel": "Zwei Jahre nach Anschlag in Magdeburg: Gedenken am 20. Dezember",
-   "t": "Zwei Jahre nach dem Anschlag in Magdeburg wird an die Opfer erinnert. Um 16 Uhr beginnt das Gedenken und der Weihnachtsmarkt schließt, um 19:02 Uhr läuten die Glocken.",
-   "e": "Der Jahrestag des Anschlags auf den Magdeburger Weihnachtsmarkt wird bundesweit mit Gedenken begangen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/weihnachtsmarkt-erinnerung,anschlag-gedenken-136.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-19T17:13:17+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6565,7 +6565,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "Tagesschau Ausland",
@@ -6575,7 +6575,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "Welt",
@@ -6697,13 +6697,15 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
@@ -6717,13 +6719,14 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "Google News NRW",
@@ -6737,8 +6740,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 15
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
