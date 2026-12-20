@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T12:31:07.230115+00:00",
+ "aktualisiert": "2026-12-20T12:46:27.579155+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.550 $",
-   "delta": -1.1790357220470546
+   "wert": "46.477 $",
+   "delta": -1.3160140360830888
   },
   {
    "name": "Ethereum",
-   "wert": "1.554 $",
-   "delta": -0.4512137326577525
+   "wert": "1.553 $",
+   "delta": -0.34021650592460745
   },
   {
    "name": "Gold",
    "wert": "3.678 $",
    "delta": -1.5182374597974668
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -80,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.550 $",
-   "delta": -1.1790357220470546
+   "wert": "46.477 $",
+   "delta": -1.3160140360830888
   },
   {
    "name": "Ethereum",
-   "wert": "1.554 $",
-   "delta": -0.4512137326577525
+   "wert": "1.553 $",
+   "delta": -0.34021650592460745
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -0.5305060667879351
+   "delta": -0.3479493738930309
   },
   {
    "name": "Rohöl WTI",
@@ -137,6 +132,70 @@
  },
  "items": [
   {
+   "id": "80ca85a8272be646",
+   "k": "usa",
+   "titel": "„Vance dachte, er würde viel Unterstützung bekommen – aber da ist viel Frustration“",
+   "t": "US-Vizepräsident J.D. Vance wurde auf einer Konferenz mit konservativen jungen Menschen ausgebuht. Ein Journalist ordnet die Hintergründe ein.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/video6b27c7a9b95cbfb855acd495/buhrufe-waehrend-rede-vance-dachte-er-wuerde-viel-unterstuetzung-bekommen-aber-da-ist-viel-frustration.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-20T12:30:26+00:00",
+   "tag": null
+  },
+  {
+   "id": "2cdb2b3ca3ad24e3",
+   "k": "trading",
+   "titel": "New Berkshire buys push its Delta stake above 10%",
+   "t": "Berkshire Hathaway hat seit dem 30. September mehr als 5 Millionen Aktien von Delta Air Lines zugekauft. Der Anteil liegt damit über 10 Prozent.",
+   "e": "Der Ausbau einer Beteiligung durch Berkshire Hathaway wird am Markt häufig als Vertrauenssignal gewertet, ohne dass daraus eine Kursprognose folgt.",
+   "tk": "DAL",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-20T12:30:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "3b92d6bfd10f0edc",
+   "k": "usa",
+   "titel": "US-Wahl 2028: Die Wirtschaftsstrategien von Trumps Erben - WirtschaftsWoche",
+   "t": "Ein Bericht beschreibt die Wirtschaftsstrategien potenzieller Nachfolger von Donald Trump für die US-Wahl 2028.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTE9VYUxkTmlZNlp3aDVvbVZzN21ESWI1Q3FRWkRGWG5aOGUyWnp1UFdSVHI5eDVjOFI4NlpuNHpOSVg0RVZLS1NqeWhNQkFMM0JaMk1iLWRMN3liQzQzeGNCU3hQa3AtVm1JLUxiX0M2WksteFhUYjM4VWo1WXFNLWFhQ0ltaC1tUlNZazFpX25pd0dmb2tWdGNBN3VLVGNWR2dYQzExcngwQQ?oc=5",
+   "quelle": "WirtschaftsWoche",
+   "zeit": "2026-12-20T12:28:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "019a19d6a4fbdd24",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Mordkommission ermittelt nach Streit von Männern auf Straße - n-tv.de",
+   "t": "Nach einem Streit zwischen Männern auf einer Straße ermittelt die Mordkommission in Nordrhein-Westfalen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMU9NNThJZVBYTXN0aGEwdExnc2Ria1VzMEczazhZMEQ2dW9EYlBQaWZPOXpqelc2V0ZQQzJTS0l2UXNkOWxOVUw4OG8wcGZCS3Jld1dhSWVGVEU0d2t2T3dkaWFoS1RQbGNnNVltTlB1Y0NabnlKU1hLMHRZLXZCcDNfU1BJV3pVWlJ6bS1XYkxsOXBPWEJjOHVCZmtQUjZLY0ttTDBXdEpEcjBtbllBdndkVkg4NG9Nc2ZlXzRKU3J6QUF1WWVj?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-20T12:27:57+00:00",
+   "tag": null
+  },
+  {
    "id": "660a173fbba2ed3b",
    "k": "deutschland",
    "titel": "„Das hat massive Auswirkungen darauf, wie wir Streitkräfte planen und Kriege führen“",
@@ -150,6 +209,22 @@
    "link": "https://www.welt.de/politik/deutschland/article6b26c4c18046f03a1d38dba7/zukunft-des-militaers-das-hat-massive-auswirkungen-darauf-wie-wir-streitkraefte-planen-und-kriege-fuehren.html",
    "quelle": "Welt",
    "zeit": "2026-12-20T12:16:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "83d2835b3e87779e",
+   "k": "trading",
+   "titel": "S&P 500 valuation gauge tops 40 for only the third time since the 1870s - PrimeXBT",
+   "t": "Der Bewertungsindikator für den S&P 500 liegt über 40. Das ist erst das dritte Mal seit den 1870er-Jahren.",
+   "e": "",
+   "tk": "SPX",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQktOX0pIc3JUdG9FOEhaRkJUVzJoUkVpOTNBV1I2M1g4U09VcTNTR29oXzFIbzVjdURZTy0yVUp1V0E1VVVsczR1MzUxenRVVDZSUWF2bThqZUdfWE1jcXJiYWVFdXpZRmpfdzgwOEFZelpHQXluX01ockpLY3Ryb1Uyd1piZFlkM2dZY0h6ZklsdlluSktnQXlJbk44QQ?oc=5",
+   "quelle": "PrimeXBT",
+   "zeit": "2026-12-20T12:01:55+00:00",
    "tag": null
   },
   {
@@ -1238,6 +1313,22 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSVR1M3FjMFRhREtITXFXcWtpSXRMZThjRGVvSWh2elBEZTYtc1lDSFhHbWRVQW1IckgyZFNRbkstaU9rRE03UGJXWHRMaUxyNjYyQ3hzYTVwWWJQS1VtNWZLbEkwUWVsRVZBUFYwNVV0ZUlveDVVR2F4MWpybWRLR2Nid2VBLTNLYVRvTWFlS003QkJWMW5qVDdXSDFGN3M?oc=5",
    "quelle": "PrimeXBT",
    "zeit": "2026-12-20T09:02:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "7cb6dd5ba40d3a60",
+   "k": "nrw",
+   "titel": "Lichterfahrt: Wie Iserlohn fast 80 leuchtende Trecker begrüßte - Ikz-online",
+   "t": "In Iserlohn begrüßte eine Lichterfahrt fast 80 beleuchtete Trecker.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMmYxR0dxcEU5N0w2akVWcjhEaTZmLVgxUmJ6ZldXOS1xODEzZGZqc3cxWWh3V1JBYzl2Qmw0QWZEbEJvYTEwZy1nNGNXNEg3TWE3aVlOVE0tVzZ2dGo2OEFNVzVEeS1xd1JtcXFFakZGbVZTSGdZbkkwNnk0WXRUZHdDWDhoNElyTHljNjhkdFJ5MzZ2R3VYY0Z0R2VTa3BSXzQ0SDRKdURCenNoZjVnU21tUmk0TW0xbXY1T05oMHRJYno4NkRJ?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-20T09:00:53+00:00",
    "tag": null
   },
   {
@@ -2809,7 +2900,8 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/afd-verbotsverfahren-afd-verbotspruefung-spd-erwartet-unterstuetzung-von-dobrindt/100279207.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-20T04:00:10+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "16fa9b814a64b048",
@@ -4576,7 +4668,10 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSDNPV1JFajczdDVpLUdaSndMTldKVzZiMTdJMHo3SkhqZVk3UjV3S0tjMTMwOW0xTXp0ZGZEM1o3cEgtdWd6eWxyRzFfZ05fQ2w4UkVkREVueDlJaGxMUms1MGNwRG5DYk9hZkNlRVVMampfM0cwNU1ydTB2VHVMZ2gyc3MtZEU?oc=5",
    "quelle": "CoinMarketCap",
    "zeit": "2026-12-19T17:15:00+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "Bitcoin News"
+   ]
   },
   {
    "id": "0770b87341f2946a",
@@ -6453,102 +6548,6 @@
    "quelle": "WSJ Welt",
    "zeit": "2026-12-19T12:00:00+00:00",
    "tag": null
-  },
-  {
-   "id": "0ec6c640c2d7a162",
-   "k": "deutschland",
-   "titel": "Mutmaßlicher IS-Anhänger festgenommen – Polizei befürchtete Anschlag auf Weihnachtsmarkt",
-   "t": "Ein mutmaßlicher IS-Anhänger wurde festgenommen. Ermittler vermuteten einen Anschlag auf einen Weihnachtsmarkt; er soll trotz Betretungsverbots Weihnachtsmärkte in Berlin und Wolfsburg besucht und mögliche Anschlagsorte ausgekundschaftet haben.",
-   "e": "Die Festnahme zeigt, dass Gefährderüberwachung in der Vorweihnachtszeit auch bei Veranstaltungen mit hohem Publikumsandrang konkret greift.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/kriminalitaet/article6b266a9a8046f03a1d38d618/berlin-mutmasslicher-is-anhaenger-festgenommen-polizei-befuerchtete-anschlag-auf-weihnachtsmarkt.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-19T11:59:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "f0447e29138faac3",
-   "k": "trading",
-   "titel": "Cyberabwehr statt Speicherchips: CrowdStrike, Fortinet und Palo Alto steigen bis 5,8 % – Micron fällt - AktienCheck.de",
-   "t": "CrowdStrike, Fortinet und Palo Alto steigen um bis zu 5,8 Prozent, während Micron fällt.",
-   "e": "",
-   "tk": "CRWD, FTNT, MU",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUG5RREsxcS1TMXpocmw2WXZRT2RRby1tTzN0MzZ3aV9GUkFtM2U4VnhFeExSd1NMYlN1bGFNUXRZRFpoMExuRGhtVi0wSFlEaXlvM0ZxNWx3OTRzUEpSYlBKSXRBNGtXOEx2SEhaSjE0VG43TzdqQzBMR0pQc003RFdFaVA2bzBablFLTmFiNzh2cnZGSzdaTjZRZ1ZIVDFpNXREdlE3NW1BVFRoYXc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-19T11:56:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "0feef37bb90efd6a",
-   "k": "trading",
-   "titel": "Nvidia-Chips für China: US-Kongress erhöht Druck trotz Trump-Vorstoß - Dosya Haber",
-   "t": "Im US-Kongress wächst der Druck, den Export von Nvidia-Chips nach China zu begrenzen. Trump hatte zuvor einen eigenen Vorstoß unternommen.",
-   "e": "Exportregeln für KI-Chips berühren Nvidias Geschäft mit dem chinesischen Markt.",
-   "tk": "NVDA",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0wxSmhPVm1vbHV6ME5Ed2NINjFOcjhOU3NpeHZpMGU0WU9hQmJpQURVRnNXTGhOR3NCR2FCMzAtWHoxOG5Qd3lBdElXYnFHcnF1cDZqVGJVaVdWODBhdmNVUUhyYmZTS1hMN1lXSEdlUTU5T1BWbnRvdUI3TE5YNlRfYkh1QXZROTNvaFdybXlSVUN0c1hFYWhObEVxSFJlSUJpSUVINmtTaVlJU1llUDBRcw?oc=5",
-   "quelle": "Dosya Haber",
-   "zeit": "2026-12-19T11:54:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "46f47737e2a2af35",
-   "k": "finanzen",
-   "titel": "Fed’s Beth Hammack signals more rate hikes in 2027: What it could mean for job market - The Financial Express",
-   "t": "Fed-Vertreterin Beth Hammack hat weitere Zinserhöhungen im Jahr 2027 signalisiert. Die Rede geht auch auf mögliche Folgen für den Arbeitsmarkt ein.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUUxraWdYaDdLTUFNXzBxU19Nb1MzYVNtakxGSkpFcEx0SmdGQnlscFUwb21ORTJpd3o1TlBrMy1WOG5tQk81TzN2OUdFam5LZ2VVUEIxaVk1M3ktaFBDMUhVaGtMOHVySnBHZHZIZkM1QkNfMDBHTkUtM28yUlhpV244NDd5UGpzdDJDNTU2ekpMV2JZbi01ZFpLOHQ5dGhQcFpXVF81YjEyMDliUzdPbmdZbFliSWJxTWxPa05FcFVRSEY0d2pCbnBxZzI2alFoSEhJME04aHVGaGNm0gHjAUFVX3lxTE5sTE5OQ1VkeWJyWmZ3dzE3WjVUYlBvT3pCVDJxSUxIX2syall2QUpHdC0zeFMxczZEeXR3dlZUbEh4UWhtY2FpVHJYSDdlMDM3c3BsdTJqcnA2cnpyaUs1eUs4Ukw5bTh4ZXE4VEZ0N1RoOEZBWTEzODhkVkxRWHcyMXNZYzRGdXZfVVd0bkFDdHVwVEczdmxGeWtvSVlpS1NKZE05dGFjb0VXc1hPMWYtREZkN1k2SEFJV0RTTFE1UUdxNHhDSW9wbzVhbkNrS041YXVoRkNqMTd6Tm1vWlZNMTQ0?oc=5",
-   "quelle": "The Financial Express",
-   "zeit": "2026-12-19T11:52:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "45df956fb5c371b8",
-   "k": "deutschland",
-   "titel": "Benner und Fahimi: Gewerkschafterinnen: Metalltarifvertrag kann Jobs retten",
-   "t": "Die Gewerkschafterinnen Benner und Fahimi bewerten den neuen Manteltarifvertrag der Metall- und Elektroindustrie. Er enthält Lohnzuwächse und Instrumente für betriebliche Ausnahmen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/benner-und-fahimi-gewerkschafterinnen-metalltarifvertrag-kann-jobs-retten/100279115.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-19T11:38:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "2d67390315962156",
-   "k": "deutschland",
-   "titel": "Weniger Krankenkassen und „Trimm-Dich-Programm“ – Linnemann plant 2027 Reform",
-   "t": "Gesundheitsminister Linnemann plant laut Welt eine Reform für 2027. Neue Anforderungen könnten zahlreiche Krankenkassen aus dem Markt drängen; vorgesehen sind unter anderem Digitalisierung, KI und mehr Vorsorge.",
-   "e": "Die Reform könnte die Zahl der gesetzlichen Krankenkassen spürbar verringern.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b2657218046f03a1d38d4dc/gesundheitssystem-weniger-krankenkassen-und-trimm-dich-programm-linnemann-plant-2027-reform.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-19T11:37:05+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6566,7 +6565,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6591,7 +6590,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "NZZ",
@@ -6678,7 +6677,7 @@
    {
     "name": "CNBC Investing",
     "ok": true,
-    "n": 1
+    "n": 2
    },
    {
     "name": "MarketWatch Market Pulse",
@@ -6708,9 +6707,8 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6735,7 +6733,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Google News Fed",
@@ -6743,7 +6741,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
