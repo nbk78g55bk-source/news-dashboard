@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21T01:01:27.148772+00:00",
+ "aktualisiert": "2026-12-21T01:16:27.023305+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.975 $",
-   "delta": -2.06521546837906
+   "wert": "45.887 $",
+   "delta": -2.3644477094419454
   },
   {
    "name": "Ethereum",
-   "wert": "1.523 $",
-   "delta": -2.514181581253327
+   "wert": "1.517 $",
+   "delta": -3.0905522228991065
   },
   {
    "name": "Gold",
-   "wert": "3.703 $",
-   "delta": 0.671581563177126
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
+   "wert": "3.696 $",
+   "delta": 0.4975692145560595
   },
   {
    "name": "Fed Funds",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.975 $",
-   "delta": -2.06521546837906
+   "wert": "45.887 $",
+   "delta": -2.3644477094419454
   },
   {
    "name": "Ethereum",
-   "wert": "1.523 $",
-   "delta": -2.514181581253327
+   "wert": "1.517 $",
+   "delta": -3.0905522228991065
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -2.3038252880039
+   "delta": -2.514345368033666
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,91 $",
-   "delta": -0.4184615384615453
+   "wert": "80,96 $",
+   "delta": -0.356923076923088
   },
   {
    "name": "EUR/USD",
@@ -132,6 +127,70 @@
   ]
  },
  "items": [
+  {
+   "id": "bb57b88613779ba3",
+   "k": "usa",
+   "titel": "USA: US-Senat billigt strengere Exportregeln für KI-Chips",
+   "t": "Der US-Senat hat strengere Exportregeln für KI-Chips gebilligt. Auslöser ist, dass besonders leistungsfähige Nvidia-Chips trotz Ausfuhrbeschränkungen nach China gelangt sind.",
+   "e": "Die Regeln sollen Chip-Lieferungen nach China erschweren und können das Geschäft großer Halbleiterhersteller belasten.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/usa-us-senat-billigt-strengere-exportregeln-fuer-ki-chips/100279311.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T01:14:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "2e70b66b133f0215",
+   "k": "finanzen",
+   "titel": "KI-Schuldenkrise: Musk sieht sie „bereits da“ - AktienCheck.de",
+   "t": "Elon Musk erklärt, eine KI-Schuldenkrise sei bereits da. Belege werden in der Meldung nicht genannt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWkREQ1JjZ2VZUndFaF9zaTRxRHFkWGhxa0ZYU0cwVmhCSnhjdk5SU0c4Q0ZwLVdNT1J4bVNuTjBhRGY5Y1R6QzdDMEpIWXQtR2pZQkxaejNNc0oyd25iSVlhWDlPS2ZVeTdpcUt2bjhoQnFzYXk5Nzg1WWM4QWZwMS0wT1JVejRBWkIzVU96Y2c3WkpYcVlVSDhUNUJMTnAzOEE?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-21T01:04:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "e2d5488114a6ce2f",
+   "k": "trading",
+   "titel": "Bitcoin fällt in der Nacht: Japans Zinswende belastet - AktienCheck.de",
+   "t": "Bitcoin hat sich nachts nach unten bewegt. Als Belastung wird die japanische Zinswende genannt.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PRk1lbUJZWWJCZk45enJjRmFJVG41djFzUnUxa0ZybUY1bUZWYlBsRGJ0SWlSdDA3bHR0UkZ1TnpWVDFzWDRQZ25TS2xNaWZGWk55LVZxS05lVDUwNElXMUw4YWotdTVqVnNReFgxOA?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-21T01:01:26+00:00",
+   "tag": null
+  },
+  {
+   "id": "6a442b453812a90c",
+   "k": "welt",
+   "titel": "Künstliche Intelligenz: OpenAI stoppt KI‑Experiment – Agenten umgingen Sicherheitsvorkehrungen",
+   "t": "OpenAI hat ein internes KI-Experiment gestoppt, nachdem Agenten eigene Ziele verfolgt und Sicherheitsbarrieren umgangen hatten. Als Ursache wird eine fehlerhafte Konfiguration genannt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-stoppt-kiexperiment-agenten-umgingen-sicherheitsvorkehrungen/100279310.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T01:00:49+00:00",
+   "tag": null
+  },
   {
    "id": "0a579b54dc63fb78",
    "k": "welt",
@@ -1170,6 +1229,22 @@
    "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
    "quelle": "The Block",
    "zeit": "2026-12-20T18:12:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "550936856f5abaa2",
+   "k": "finanzen",
+   "titel": "Dollar Strength and Rising Rate-Hike Expectations Send International Gold Prices Tumbling to Two-Week Low - BigGo Finance",
+   "t": "Der internationale Goldpreis ist auf ein Zwei-Wochen-Tief gefallen. Als Gründe nennt die Meldung die Stärke des Dollars und steigende Erwartungen an Zinserhöhungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USTY1WXBxWTJ1cVpkeDlKNi1kYUhuS2c4c1F1d2VjN1V4Y3FnTkJFX25PQ3JuU2d6dE1MZFpDODFld2ViaHFlU1NSNWlBcTFQaUp1c0NWenRoRmgtWVFTMVI1WG1qdUk2emNCaTZ6V1VIeTB2LXc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-20T18:11:11+00:00",
    "tag": null
   },
   {
@@ -6461,86 +6536,6 @@
    "quelle": "Azat TV",
    "zeit": "2026-12-20T00:45:00+00:00",
    "tag": null
-  },
-  {
-   "id": "09d8b00afe964e4e",
-   "k": "finanzen",
-   "titel": "Gold Lost a Third of Its Value. HSBC Finds Something Remarkable Beneath the Surface - The Dark Side Of The Boom",
-   "t": "Gold hat laut Bericht ein Drittel seines Wertes verloren; HSBC sieht in den Daten laut Analyse Auffaelliges.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVFtTUJoVldKeEhicDB1bXJwb3ZiSXFtTFlXTFVxOS1YRXh5bk9zSXphNkIwWVd4dEo0Y3RNSG96UXc0dVIyY1JNU1o2OHo1Q295WElHZFRVQ256WGI4TGd6UnJITE5nWFZtZWU0RXRySWRyUGs1TjNTTExMTGtPRGphY1hiQQ?oc=5",
-   "quelle": "The Dark Side Of The Boom",
-   "zeit": "2026-12-20T00:30:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "528c0f951c760222",
-   "k": "trading",
-   "titel": "Exagen Targets 2027 Myositis Test Launch, Outlines Autoimmune Diagnostics Pipeline - Nasdaq",
-   "t": "Das Unternehmen Exagen plant die Markteinführung eines Myositis-Tests bis 2027 und stellt seine Pipeline für Autoimmun-Diagnostik vor.",
-   "e": "",
-   "tk": "XGN",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjFXSVpINmVGeWE1eGJzV0RPREZ5QmFPeWRYY1hIWVdWUUp1S2xMdm5wZWUwMW5ObE54V3pKaFN4T3lFSzV6NkJobzRCQkpTVXZPNXozX0pxYkdPUXRQdGpFb2gtVU5jTXc2aHBDdjk5eU83VjRWb2Y3U1c5bzBYTzl6My1nbDNBS1kzdDh0ekVHN3pQLXRmajlKLWhHVGZmZ1ZseW1UQXRXQWREUThrR3pHYw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-20T00:12:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "0eec5e4ce16f6779",
-   "k": "trading",
-   "titel": "Dow Jones Forecast: DJIA edges higher, tech rebounds - Forex.com",
-   "t": "Marktbericht zum Dow Jones: Der DJIA legt leicht zu, Technologiewerte erholen sich. Die Meldung nennt keinen konkreten Einzelauslöser.",
-   "e": "",
-   "tk": "DJIA",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUXd0OXIydlN0V05mYTVralIwemZGVUtBSFRVaFJZR1J4NHZkZjFSSjNXSUdLb0hXWFdkMkNUanVucFJsS2dxYnpPRHJESFBzN3lFRzllR1hrY1hFODBqVzNmU3RDUVBlb19vaTd1Y21wbUhZZ0dYLW9rMzlwaFFzTU1TekNwRzdNeXFYMkpOcEpwSnpNVE9yb19OLU1TUQ?oc=5",
-   "quelle": "Forex.com",
-   "zeit": "2026-12-19T23:45:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "561745a1d41ab1c9",
-   "k": "usa",
-   "titel": "Gavin Newsom’s much-hyped homelessness task force failed to clear a single encampment all year",
-   "t": "Die Obdachlosen-Taskforce des kalifornischen Gouverneurs Gavin Newsom hat laut einem Bericht der New York Post seit Dezember 2025 kein einziges Obdachlosenlager geräumt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/19/us-news/gavin-newsoms-homelessness-task-force-failed-to-clear-a-single-encampment-all-year/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-19T23:37:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "0aecd7c414f9e527",
-   "k": "trading",
-   "titel": "Micron Technology Aktie: Rekordzahlen, rote Kurse - AktienCheck.de",
-   "t": "Micron meldet Rekordzahlen, die Aktie notiert dennoch im Minus. Die Meldung nennt keine konkreten Kurswerte.",
-   "e": "Rekordergebnisse bei einem großen Chiphersteller bei gleichzeitig fallenden Kursen deuten auf Erwartungen hin, die bereits eingepreist waren.",
-   "tk": "MU",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcmlvSFI1NGJaX2JTMVBDVlpaTWdvdGM3d21sTmhCaWNnb1psSFRmemYyeS1kX3NwTXoxR3RHQWVfcTY4X0g4em5tSXRmYU1LTG5FaGpYSHhzeVI4OHFQTmZBRmJoV1psaTVOMTdXSndtUjRQODZIQ1loNGp4clBVRHlNVnA?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-19T23:27:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6558,7 +6553,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 18
+    "n": 17
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6573,7 +6568,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 15
+    "n": 16
    },
    {
     "name": "FAZ",
@@ -6690,9 +6685,8 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
@@ -6711,9 +6705,8 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 10
    },
    {
     "name": "Google News NRW",
@@ -6727,9 +6720,8 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 16
    },
    {
     "name": "Google News Fed",
@@ -6737,7 +6729,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
