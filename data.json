@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21T06:16:29.537196+00:00",
+ "aktualisiert": "2026-12-21T06:31:18.123119+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.681 $",
-   "delta": -1.9991856597747084
+   "wert": "45.905 $",
+   "delta": -1.5624228592088094
   },
   {
    "name": "Ethereum",
-   "wert": "1.511 $",
-   "delta": -2.5287213554329413
+   "wert": "1.520 $",
+   "delta": -2.092276600696171
   },
   {
    "name": "Gold",
-   "wert": "3.673 $",
-   "delta": -0.1277876633008712
+   "wert": "3.675 $",
+   "delta": -0.08156563319839938
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.681 $",
-   "delta": -1.9991856597747084
+   "wert": "45.905 $",
+   "delta": -1.5624228592088094
   },
   {
    "name": "Ethereum",
-   "wert": "1.511 $",
-   "delta": -2.5287213554329413
+   "wert": "1.520 $",
+   "delta": -2.092276600696171
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -0.6036377442351828
+   "delta": -0.2615120848176804
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,90 $",
-   "delta": -0.43076923076922347
+   "wert": "80,79 $",
+   "delta": -0.5661538461538385
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,86 @@
   ]
  },
  "items": [
+  {
+   "id": "4a5d94a37589b8a0",
+   "k": "deutschland",
+   "titel": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?",
+   "t": "Im Prozess um die Erschießung von Mahdi ben Nacer 2023 in einer Geflüchtetenunterkunft geht es um das Motiv. Das Landgericht sah kein rassistisches Motiv und verurteilte den Schützen wegen Totschlags.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/getoeteter-tunesier-schwarzwald-prozess-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-21T06:26:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "b59363f903fbbcfb",
+   "k": "deutschland",
+   "titel": "Studium zahlt sich immer aus? Was sich für junge Akademiker zunehmend ändert",
+   "t": "Die Zahl junger Akademiker auf Jobsuche hat sich seit 2022 laut Bericht verdoppelt, während im Handwerk Fachkräfte fehlen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/plus6ae096ca41a652332eb6d954/studium-wenn-der-einst-sichere-karriereweg-ploetzlich-ins-wanken-geraet.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-21T06:23:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "44f85d96d7a0766d",
+   "k": "welt",
+   "titel": "Mit diesen luxuriösen Panzern schützten sich die Generäle des ersten Kaisers",
+   "t": "Im Mausoleum des ersten chinesischen Kaisers Qin Shihuangdi wurde der älteste bekannte Eisenpanzer des Landes geborgen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/geschichte/article6b23a3532864999b0c269d7f/chinas-terrakotta-armee-mit-diesen-luxurioesen-panzern-schuetzten-sich-die-generaele-des-ersten-kaisers.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-21T06:22:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "ea9d45867f0027da",
+   "k": "deutschland",
+   "titel": "Streit um AfD-Verbot – Hessens Ministerpräsident Rhein schlägt sich auf Dobrindts Seite",
+   "t": "Zwölf Länder wollen eine Arbeitsgruppe zum AfD-Verbot, Bundesinnenminister Dobrindt lehnt das ab. Hessens Ministerpräsident Rhein unterstützt Dobrindts Gegenvorschlag.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b286f2cb95cbfb855acdff5/streit-um-afd-verbot-hessens-ministerpraesident-rhein-schlaegt-sich-auf-dobrindts-seite.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-21T06:19:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "99698cd285005d8d",
+   "k": "finanzen",
+   "titel": "Marktbericht: Letzte Chance für DAX-Endspurt",
+   "t": "Nach starken US-Börsen dürfte der DAX seine Erholung zu Wochenbeginn fortsetzen. Am Mittwoch stehen neue US-Inflationsdaten an.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
+   "quelle": "Tagesschau Wirtschaft",
+   "zeit": "2026-12-21T06:18:06+00:00",
+   "tag": null
+  },
   {
    "id": "7812fb5f25dd7882",
    "k": "trading",
@@ -177,6 +262,22 @@
    "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-praesident-wuenscht-17-republikaner-auf-den-trump-friedhof-faz-19444916.html",
    "quelle": "FAZ",
    "zeit": "2026-12-21T06:10:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "1c348fe8478c9aee",
+   "k": "deutschland",
+   "titel": "AfD-Verbot: Dobrindt bremst, Siegmund schafft in Sachsen-Anhalt Fakten",
+   "t": "Bundesinnenminister Dobrindt äußert Vorbehalte gegen die Prüfung eines AfD-Verbots und stößt auf Kritik. In Sachsen-Anhalt lockert die AfD laut Bericht bereits Extremismusprüfungen.",
+   "e": "Die Debatte um ein Verbotsverfahren wird zwischen Bund und Ländern unterschiedlich bewertet.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/afd-dobrindt-bremst-siegmund-schafft-in-sachsen-anhalt-fakten-01/100279152.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T06:08:00+00:00",
    "tag": null
   },
   {
@@ -705,6 +806,22 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORW9hdWctYnQ1cWM3SGs0WmRWNWpJR2QxZzBkUUJjdWRIY2VUbl9xdHNhbExrellsWVZtWldrOExwaVZzN0t6enA1Tk5VM29CeGJBNnZRZWFGSEZORFV3bDJzNDM3UF9Oci1BeHFPYzd5bk5JSTNlNC1sV0tyMWNvQjVpRjlKVlFQZEE?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-21T05:27:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "f0f02e207e5a94b3",
+   "k": "finanzen",
+   "titel": "US regulators ease bank capital rules despite Fed rate rise, fuelling credit and gold bets - VT Markets",
+   "t": "US-Regulierer lockern die Eigenkapitalregeln für Banken, obwohl die Fed die Zinsen erhöht hat. Berichten zufolge stützt dies Kreditvergabe und Goldwetten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNODBvdE92MTZjRF9DSjBCRGxnOFJVaTZqdzVBOGlyNEdLdWNFZTY5OWxGZ2I5Slpzb01SUDBmNENubVlCTFNPMV9ZREw2c0ctZzZUV05HUTVKd0g5TFVicTRhX05XT2EtTzZoTDdWRDNBREVFa1J4d3M4UEJHbEJhbDBrMFp2X2JXLXNHRlhkTWdQUGNpY01wbEtOQXNzLURkSnJsZ3p2SlE2el9QMnF0dVl3S3h1Z0Y5amR6bGtyMVljQ3phOTlHXy1mOUs4TG9f?oc=5",
+   "quelle": "VT Markets",
+   "zeit": "2026-12-21T05:25:45+00:00",
    "tag": null
   },
   {
@@ -6424,118 +6541,6 @@
    "zeit": "2026-12-20T08:48:20+00:00",
    "tag": null,
    "auch": []
-  },
-  {
-   "id": "9fffca073fde6365",
-   "k": "deutschland",
-   "titel": "Neue Mitglieder: Gregor Gysi warnt vor Unterwanderung seiner Partei",
-   "t": "Gregor Gysi warnt davor, dass radikale Kräfte neue Mitglieder seiner Partei unterwandern könnten, besonders in Berlin. Gegen Antisemitismus werde man hart vorgehen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/inland/antisemitismus-gysi-warnt-vor-unterwanderung-der-linkspartei-accg-201792703.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-20T08:45:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "3a52fd2c2ff78094",
-   "k": "usa",
-   "titel": "Können genehmigte Anträge ablehnen: Weißes Haus schickt Visa-Spezialeinheiten nach Europa - T-Online",
-   "t": "Berichten zufolge schickt das Weiße Haus Visa-Spezialeinheiten nach Europa, die auch bereits genehmigte Anträge ablehnen können.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcXhJc3ZLb3d2R2Q0YUE5ZzMwYzRVQnpSSjBmWVU0NFNFYjA1MG9EWEphRUZrTmIwMU1KRGVaWDFTaTFCc0ZZbzJrTXE0aS04YWZySkczdjh0VDdyaGhSdXV5VHZMdU5mbW1ENVJwY0l4RkkwNXAwelJtRFc5M3JhU1dwTXBld1o0OUdBaGJkVUdpNUdzZzliRElrZUJRQmVmUHpqNHlxM1NSTUZCS0JSclFlcUNkOTlfc3lhclFsbG9fam01N1NWNQ?oc=5",
-   "quelle": "T-Online",
-   "zeit": "2026-12-20T08:38:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "5b8b525f52e2d89d",
-   "k": "finanzen",
-   "titel": "AllianzGI Die Woche Voraus | „Stern“ über den Kapitalmärkten - e-fundresearch.com",
-   "t": "Ausblick auf die Kapitalmärkte für die kommende Woche mit einer Einschätzung von AllianzGI.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOejJTMl9ielQwQlV4S3laRnB0Nlg0WGFDV1Y1dkxyOTlEQ1pSTU52UnNYcTdVVWxHLXpQbWF5SWR6aUY5eXhiZzVtb25jR2tpVUp4aUNVaEphVC1aakc0VmREZTUxQkc1a1FWOElwdURCejQ4RGdOOG00eWhlU1dkNG1jYi1mM1h1UWJaTUFDYm9BUmhaRTJybUFTNC1nZFdMZ0pKb3I1OWpQZzlOdzlNTFpEVy0xOWFyNTVtZUpPdER6S0J4V0YxanM4b214andrUlA4Xw?oc=5",
-   "quelle": "e-fundresearch.com",
-   "zeit": "2026-12-20T08:37:34+00:00",
-   "tag": null
-  },
-  {
-   "id": "cabda0d2650829d3",
-   "k": "nrw",
-   "titel": "Coup‌ von Gelsenkirchen: Sicherheitssystem der Sparkasse war 30 Jahre alt - BILD",
-   "t": "Beim Coup in Gelsenkirchen war das Sicherheitssystem der Sparkasse rund 30 Jahre alt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNjY5R0lldHVBQWM0cHZJRWlERDNrcGkwWlc1OVB3MFE2bU80dlBYVVU5eW56SmZXcV9faGtNY0lwLV8tcGt1Y2Vva1hjNnhDRG9NMEdNa0ZYWVhiODFoa2REejd3Smpqd0laMzJFa05wWFpQQzVyb0VPZkNBYkl3V1RkZ1R2d2swbjJkdFRvUW9EMk5BWjJwZnd0YlJ6Z2ZxY2pPcnV2X3FOM3ZTNDMxOTNFT2ZvMms5U1BxQ1F4dVNpeFNCRkw3RGI1ZnB3WVpPTDVpNThyRXB4Y1pZMVE?oc=5",
-   "quelle": "BILD",
-   "zeit": "2026-12-20T08:36:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "3c838ea8ed23f9c2",
-   "k": "welt",
-   "titel": "Ebola im Kongo: WHO-Chef in Ebola-Region: Frieden ist die beste Medizin",
-   "t": "WHO-Chef Tedros besucht die Ebola-Region im Kongo. Bewaffnete Konflikte und Unsicherheit erschweren die Bekämpfung des Ausbruchs.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/ebola-im-kongo-who-chef-in-ebola-region-frieden-ist-die-beste-medizin/100279229.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-20T08:36:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "72f9d7c6b5988285",
-   "k": "trading",
-   "titel": "Saylors Strategy +9,6 %: Besser als Robinhood trotz 26 Mrd. Verlust - Bitcoin News",
-   "t": "Die Aktie von Strategy (MSTR) ist laut Bericht um 9,6 Prozent gestiegen und hat damit Robinhood übertroffen, obwohl das Unternehmen einen Verlust von 26 Milliarden meldet.",
-   "e": "",
-   "tk": "MSTR",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZi1WTkREZHNGakR6STlBNUVfYjI4NHFQX0FhcnhURHNKSURTS01ZUXVBeWxZMHlNTjJEN1VMVVQ4X00tSXVPSEx0MG8zVHI3RzJfMURnQThBNmFVbVBMNGZldXR2UWswcVNNREhIc2FieVNvcmJ2cDdJSmFrY0cyLVRnUFpYWm5OZ3pNcjdsczF6eEJaZHdHX1pKRDM3Zl91VGc?oc=5",
-   "quelle": "Bitcoin News",
-   "zeit": "2026-12-20T08:36:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "9eb17aebf75be4f1",
-   "k": "finanzen",
-   "titel": "Nomura Warns 2027 Is Just the \"Calm Before the Big Storm,\" With Tech, Monetary and Political Cycles Poised to Turn Together in 2028 - BigGo Finance",
-   "t": "Nomura sieht 2027 als ruhige Phase vor einem großen Umbruch, wenn Technologie-, Geldpolitik- und Politikzyklen 2028 zusammenfallen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QOTJUX1h1aW5xZllYcUgzWF8zRzQ5ZE96N29mbDFKMF9nVFYxeUVSZmtqUTQtdEdfcWl1dy1Lb1VjVVhZS3NJcWlBYjhXeDBBZWVPbmZGN2doczVka3MzNEFmOEJ4YjBjN2I3NTlxR01zOHNKRVE?oc=5",
-   "quelle": "BigGo Finance",
-   "zeit": "2026-12-20T08:35:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6548,7 +6553,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 8
+    "n": 9
    },
    {
     "name": "Tagesschau Ausland",
@@ -6558,7 +6563,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 6
+    "n": 7
    },
    {
     "name": "Welt",
@@ -6593,7 +6598,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 23
+    "n": 24
    },
    {
     "name": "CNBC Politik",
@@ -6690,8 +6695,9 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 1
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6701,7 +6707,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 37
+    "n": 34
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6715,13 +6721,15 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 17
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
@@ -6729,9 +6737,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
