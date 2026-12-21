@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21T05:01:39.683943+00:00",
+ "aktualisiert": "2026-12-21T05:15:56.949243+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.644 $",
-   "delta": -1.5332581031217656
+   "wert": "45.666 $",
+   "delta": -1.5659853187549926
   },
   {
    "name": "Ethereum",
-   "wert": "1.508 $",
-   "delta": -2.2161459468378975
+   "wert": "1.507 $",
+   "delta": -2.3937796954045334
   },
   {
    "name": "Gold",
-   "wert": "3.686 $",
-   "delta": -1.2879584533411315
+   "wert": "3.683 $",
+   "delta": 0.12779297373630705
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.644 $",
-   "delta": -1.5332581031217656
+   "wert": "45.666 $",
+   "delta": -1.5659853187549926
   },
   {
    "name": "Ethereum",
-   "wert": "1.508 $",
-   "delta": -2.2161459468378975
+   "wert": "1.507 $",
+   "delta": -2.3937796954045334
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -0.014205450559165358
+   "delta": -0.2716340643583454
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,36 $",
-   "delta": -0.1840291158130114
+   "wert": "81,23 $",
+   "delta": -0.02461538461537849
   },
   {
    "name": "EUR/USD",
@@ -127,6 +132,22 @@
   ]
  },
  "items": [
+  {
+   "id": "4946bfb8fb3f80d6",
+   "k": "welt",
+   "titel": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "t": "US-Außenminister Rubio sagt in einem Interview mit Fox News, die USA seien einer Lösung des Iran-Kriegs nicht näher. Die Angriffe in der Straße von Hormus gehen weiter.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-21T05:04:04+00:00",
+   "tag": null
+  },
   {
    "id": "241a478ada2cc5cb",
    "k": "finanzen",
@@ -6514,22 +6535,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-20T06:28:16+00:00",
    "tag": null
-  },
-  {
-   "id": "035c5db4094f23db",
-   "k": "usa",
-   "titel": "J.D. Vance auf Jugendkonferenz ausgebuht",
-   "t": "US-Vizepräsident J.D. Vance ist auf einer Konferenz mit vielen konservativen jungen Leuten ausgebuht worden. Er wies einen Protestierenden, der seine Rede offenbar unterbrechen wollte, zurecht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/video6b27733bb95cbfb855accc08/americafest-j-d-vance-auf-jugendkonferenz-ausgebuht.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-20T06:26:54+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6690,12 +6695,12 @@
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 32
+    "n": 31
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 37
+    "n": 36
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6723,9 +6728,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
