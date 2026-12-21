@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21T01:45:55.345077+00:00",
+ "aktualisiert": "2026-12-21T02:01:12.013886+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.924 $",
-   "delta": -2.148368471658367
+   "wert": "46.081 $",
+   "delta": -1.8975705300385997
   },
   {
    "name": "Ethereum",
-   "wert": "1.516 $",
-   "delta": -3.005995594868968
+   "wert": "1.519 $",
+   "delta": -2.76758630697415
   },
   {
    "name": "Gold",
-   "wert": "3.694 $",
-   "delta": 0.44590929855918837
+   "wert": "3.690 $",
+   "delta": 0.3181189800405937
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.924 $",
-   "delta": -2.148368471658367
+   "wert": "46.081 $",
+   "delta": -1.8975705300385997
   },
   {
    "name": "Ethereum",
-   "wert": "1.516 $",
-   "delta": -3.005995594868968
+   "wert": "1.519 $",
+   "delta": -2.76758630697415
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -1.9201169580326756
+   "delta": -1.601303437600667
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,11 $",
-   "delta": -0.17230769230769383
+   "wert": "81,37 $",
+   "delta": 0.14769230769231534
   },
   {
    "name": "EUR/USD",
@@ -146,6 +146,22 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGpPbHRoaGtSZmw2YVFZeTIzMEUyVjRyVGdpbnVQMkFZemxoNmlPLVJXYnhBalBrNHpXUjJxc0ZBQXVtRmRkSEFIVDFhako5V2IxVlpPY0xaYmROTWRXNVl6cTg5aWl6OUltUktib0t6Q2NqQ1JQOVMycGw2MTl4dUpBU2JJd1VFSEl4WHZLLVNQS0czTW8yQWk0MjhpZ2pRRXFWYQ?oc=5",
    "quelle": "Coinpaper",
    "zeit": "2026-12-21T01:41:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "b76e01250c42099a",
+   "k": "welt",
+   "titel": "Der israelische Premierminister möchte die Kommunikationskanäle mit den USA wiederherstellen. - Vietnam.vn",
+   "t": "Der israelische Premierminister möchte die Kommunikationskanäle mit den USA wiederherstellen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa0dNWmZWc3pINVRtNGJOYTNmWnY4ZkJFcGlpeVJBYWxaLXBKNklHbWM1V0FTd3V5a3lKc2lJV0dqQjJnT0hBVW91anB1Vm9OVkRMTXlReDVSMnNaZGotdkZtUmttUlVqSndlWnM0REZnbEkwTEZFOHhublVVV25MS0pPdDY?oc=5",
+   "quelle": "Vietnam.vn",
+   "zeit": "2026-12-21T01:36:04+00:00",
    "tag": null
   },
   {
@@ -6522,22 +6538,6 @@
    "quelle": "Börse Express",
    "zeit": "2026-12-20T02:23:08+00:00",
    "tag": null
-  },
-  {
-   "id": "dd7695124536e595",
-   "k": "deutschland",
-   "titel": "Gesundheitsversorgung: Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente",
-   "t": "Eine Umfrage zeigt großen Unmut über höhere Zuzahlungen für Medikamente. Ein Spargesetz soll die Krankenkassenbeiträge im neuen Jahr stabil halten und bringt zum 1. Januar entsprechende Änderungen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/gesundheitsversorgung-umfrage-viel-unmut-ueber-hoehere-zuzahlungen-fuer-medikamente/100279196.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-20T02:00:07+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6682,8 +6682,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6692,18 +6693,19 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 1
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 36
+    "n": 37
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 39
+    "n": 38
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6723,12 +6725,13 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 16
+    "n": 18
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
