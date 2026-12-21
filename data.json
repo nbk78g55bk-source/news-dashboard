@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-21T12:31:52.262267+00:00",
+ "aktualisiert": "2026-12-21T12:46:17.610605+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,62 €",
-   "delta": 2.2826029733758357
+   "wert": "130,68 €",
+   "delta": 2.329586254484406
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,90 €",
-   "delta": 0.48568486617353024
+   "wert": "44,89 €",
+   "delta": 0.4722557386522164
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.030 $",
-   "delta": -3.233937828629111
+   "wert": "45.118 $",
+   "delta": -2.936337547680455
   },
   {
    "name": "Ethereum",
    "wert": "1.492 $",
-   "delta": -3.9600951664256394
+   "delta": -3.9702602312723996
   },
   {
    "name": "Gold",
-   "wert": "3.656 $",
-   "delta": -0.5818511354839462
+   "wert": "3.654 $",
+   "delta": -0.6498247091640486
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.753",
-   "delta": 1.1330472827198568
+   "wert": "25.784",
+   "delta": 1.2545479493472067
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,61",
-   "delta": 1.2650984363031137
+   "wert": "17,42",
+   "delta": 0.17251645431006768
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.030 $",
-   "delta": -3.233937828629111
+   "wert": "45.118 $",
+   "delta": -2.936337547680455
   },
   {
    "name": "Ethereum",
    "wert": "1.492 $",
-   "delta": -3.9600951664256394
+   "delta": -3.9702602312723996
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": -3.585647609920126
+   "delta": -3.6702281901252083
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,21 $",
-   "delta": -0.04923076923077918
+   "wert": "81,12 $",
+   "delta": -0.15999999999999348
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,134 @@
   ]
  },
  "items": [
+  {
+   "id": "68732c660bd1b5fb",
+   "k": "welt",
+   "titel": "Liveblog Nahost: Bundesregierung: Netanjahu muss das Wahlergebnis akzeptieren",
+   "t": "Die Bundesregierung fordert Netanjahu auf, das Wahlergebnis zu akzeptieren. In Israel ist die politische Lage angespannt, und Netanjahu ruft zum Sturz der Regierung auf.",
+   "e": "Die innenpolitische Krise in Israel kann die Lage in der gesamten Nahost-Region beeinflussen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-bundesregierung-netanjahu-muss-das-wahlergebnis-akzeptieren-faz-200583539.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-21T12:38:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "00491a6e0aaa27f3",
+   "k": "trading",
+   "titel": "«Das Gesetz richtet sich gegen Nvidia»: Der US-Senat nimmt den wichtigsten Chip-Konzern der Welt an die Kandare",
+   "t": "Der US-Senat berät ein Gesetz, das den Export moderner Chips nach China aus Gründen der nationalen Sicherheit stark reglementieren soll. Die Meldung richtet sich laut Überschrift gegen Nvidia; betroffen könnten auch europäische Unternehmen sein.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 7,
+   "x": "Der Kursausloeser ist ein Gesetzentwurf im US-Senat, der Chipexporte nach China einschraenken soll. Die Meldung beschreibt einen Entwurf, keine beschlossene Regel, und nennt keine Kursreaktion. Kurzfristig spricht die Unsicherheit ueber Umfang und Zeitpunkt fuer eine Seitwaertsbewegung oder Schwaeche, dagegen steht, dass Nvidia-Kurse oft ueber Ausblick und Nachfrage laufen. Als naechstes zaehlen die Abstimmungstermine im Senat und Stellungnahmen des Konzerns; Unklarheit bleibt, wie stark die Regel am Ende ausfaellt.",
+   "r": "neutral",
+   "link": "https://www.nzz.ch/wirtschaft/das-gesetz-richtet-sich-gegen-nvidia-der-us-senat-nimmt-den-wichtigsten-chip-konzern-der-welt-an-die-kandare-ld.10098412",
+   "quelle": "NZZ",
+   "zeit": "2026-12-21T12:34:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "45917a833cc91192",
+   "k": "trading",
+   "titel": "Dow futures jump 180 points: 5 things to know before Wall Street opens - Invezz",
+   "t": "Dow-Future steigen vorbörslich um rund 180 Punkte. Die Meldung ist eine Marktübersicht vor der Eröffnung der Wall Street.",
+   "e": "",
+   "tk": "DJI",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWk5lQzlvZUZDNlJSc2RCZDhCZDBuT0dsX3Q3Wlc4TlE3NDlzY1pLamd1QXlxTnh3QlFEckVnMnN0R2xqMlI1dFZnejdhd1NSZUJsYk00QWdFTUhfWVlOTWhsSW9MLUI4cjkxUmNGeW9ydHMwWnNnSXNDQllxMDluWDQzajJrQW5vZUFheWJkUktXcy1oRUxEUS1mUDhtaTh3emRLVlhCeVlDcDQ2?oc=5",
+   "quelle": "Invezz",
+   "zeit": "2026-12-21T12:34:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "34376712d1d8a25f",
+   "k": "finanzen",
+   "titel": "US-Bankreform: US-Behörden stoppen wohl geplante Lockerung von Liquiditätsregeln für Banken - WirtschaftsWoche",
+   "t": "Die US-Behörden stoppen Berichten zufolge eine geplante Lockerung der Liquiditätsregeln für Banken. Die Bankenregulierung bleibt damit vorerst strenger.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORlhHRUVSVFprYUxOZUlRNWxjMnB5dENXaFZNOVNFbnBTUFA3akxoZ3Rnc2RPbTJxUjlrTFROMjFLOEZlOHh4Ukw2Um4zWUdXRGtCeWJWZldrRnR6S0h1VEcwUlVmVzlqelBtTVZyeWRqRUNDSGx4NF9Wc1NjSkQ4VUdPUGlGQWcxODZCeWUtdXBjbFVqbzNtTGQ5eTFaRjJHQ0dZUW14TEs2cHpHVzRUMFFudkxiT1BzS1NicFNfZ29PWFFmOFVqQWJPVDNMbksxWVg1Rm5WbTB2WVZQZUdkcQ?oc=5",
+   "quelle": "WirtschaftsWoche",
+   "zeit": "2026-12-21T12:32:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "498a1a42c054854c",
+   "k": "finanzen",
+   "titel": "Trump says he still wants to fire Fed's Lisa Cook, citing interest rates - Quartz",
+   "t": "Donald Trump hält laut Bericht daran fest, die Fed-Gouverneurin Lisa Cook entlassen zu wollen, und begründet dies mit den Zinsen. Die Fed-Unabhängigkeit steht damit erneut im Fokus.",
+   "e": "Eine Entlassung eines Fed-Gouverneurs wegen der Zinspolitik würde die Unabhängigkeit der US-Notenbank berühren, die für Zinsen und Dollar zentral ist.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tVmF3SWdsWExnZ3hrSlVtZjVBWUNwMThSSVM0eXE0eXN6X3RDRFluXzNGMERxVlBGN2R0aTdzd2JycUgwVnNOeTVqeE1wcTZPTzQ2dVhNcjFCdlNjREVjTVF0LXFsOXFJZkgxMzBR?oc=5",
+   "quelle": "Quartz",
+   "zeit": "2026-12-21T12:32:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "11ed80f5683f19b0",
+   "k": "deutschland",
+   "titel": "Düsseldorfer Tabelle: Neue Düsseldorfer Tabelle: Mehr Geld für Trennungskinder",
+   "t": "Ab 1. Januar 2027 steigt der Mindestunterhalt für Trennungskinder. Auch der Selbstbehalt der Unterhaltspflichtigen wird angehoben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/duesseldorfer-tabelle-neue-duesseldorfer-tabelle-mehr-geld-fuer-trennungskinder/100279467.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T12:31:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "8f78190ba33adede",
+   "k": "welt",
+   "titel": "Wegen Gezi-protesten: Verfassungswidrig in türkischer Haft",
+   "t": "Ein Istanbuler Gericht verweigert im Fall des Stadtplaners Tayfun Kahraman die Befolgung eines Urteils des Verfassungsgerichts. Kahraman befürchtet, in Haft zu sterben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/kahraman-bleibt-trotz-verfassungsgerichtsurteil-in-haft-accg-201795207.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-21T12:30:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "3091f0b4b0798e8b",
+   "k": "trading",
+   "titel": "S&P 500 Futures Rise in Premarket Trading; Credicorp, Moog Lead - Barron's",
+   "t": "S&P-500-Futures steigen im vorbörslichen Handel. Als Einzelwerte werden Credicorp und Moog genannt.",
+   "e": "",
+   "tk": "SPX",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa3FDbDd0Z1dNSUR4M29HWXlkaGktTnFoUExRb0xtS0c3V0Z2LUNNQkJ5M0tuSEJwUU1teDRQZjhUN1FlTG1EVWZJX1A4aTJKS0JCNkNrMHRlZHJOTWRhdkhKdUtZYU1RQWZCeDQ0cVVidy1oZndmdmlLMHEzclAyRUo0MDk5SzQtOERSRXRzTzB1Z0Nnc3h0VGFTbVpDUHYxM3UwYUFR?oc=5",
+   "quelle": "Barron's",
+   "zeit": "2026-12-21T12:30:00+00:00",
+   "tag": null
+  },
   {
    "id": "5c65f37f37715241",
    "k": "trading",
@@ -193,6 +326,38 @@
    "link": "https://www.welt.de/politik/ausland/video6b29183c213c13f739122de3/explosion-in-serbien-es-waere-geradezu-leichtfertig-von-russland-so-ein-ziel-nicht-anzugreifen.html",
    "quelle": "Welt",
    "zeit": "2026-12-21T12:23:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "5a8eded26ea92cc3",
+   "k": "trading",
+   "titel": "Stock Market Today: S&P 500, Nasdaq 100, Dow Futures Rise Ahead of Shortened Christmas Trading Week - CoinCodex",
+   "t": "S&P-500-, Nasdaq-100- und Dow-Futures steigen vor der verkürzten Weihnachtshandelswoche.",
+   "e": "",
+   "tk": "NDX",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOam9NQ05tTzQ5THQ1RVRYRGZZc0N1QnFtZlYzM29Md2Q1Z3RkNFVpV1I1ZEYwSlJIakZvblVXWnRORXRGNWViSE82RGo4VWNYWko4bWM1MVdybi1OZjJxalJTSFRLTzMxRkd6by01TzBGNVhJUG56VjJ2ME81VUxmd3FJVTF3YTVvdUk1Y2dHRzRfZkYwaXlhcUdXd1hZQ0JHRV9kMlRlaHpxcTVjSVhVQlhDUnZEdmxzcjQzMk5yeHByTmhOQm13VzFDZWM?oc=5",
+   "quelle": "CoinCodex",
+   "zeit": "2026-12-21T12:23:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "823d6a2cefd58786",
+   "k": "finanzen",
+   "titel": "21 Truflation Indexes Join Federal Reserve Economic Data (FRED®) - Business Wire",
+   "t": "21 Truflation-Indizes werden in die Wirtschaftsdatenbank FRED der Federal Reserve Bank of St. Louis aufgenommen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaW44Y2NlTHlEY2lpRVl6VTBORklVb19CWTRNckc1T0tNNS1uT2RoUkpiUENqV1BSbHQ4end5OE1YSVhVOVd0VncydmJhYmgxYUtnYVJXU3Vpa3dTUVpfX1JtQkdmMVBpTm9jOHdiWXVjSlk3eW5sNFJFaFRRUklWTThROHU5NmJ5YXZnUm8wUHY2WDhqcU9peVNuUHhwUkdQT1RjbEJkTFptSmsyWGZSTW1oTUM4MjRya1E?oc=5",
+   "quelle": "Business Wire",
+   "zeit": "2026-12-21T12:20:00+00:00",
    "tag": null
   },
   {
@@ -336,6 +501,22 @@
    "r": "",
    "link": "https://www.welt.de/wirtschaft/article6b291522f553008fdbbe0085/mecklenburg-vorpommern-flughafen-rostock-laage-meldet-insolvenz-an.html",
    "quelle": "Welt",
+   "zeit": "2026-12-21T12:09:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "92c74fed242cf2c6",
+   "k": "trading",
+   "titel": "Strawberry Fields REIT, Inc. Enters Agreement to Acquire Six Iowa Skilled Nursing Facilities for $85,000,000 - Nasdaq",
+   "t": "Strawberry Fields REIT vereinbart den Kauf von sechs Pflegeeinrichtungen in Iowa für 85 Millionen Dollar.",
+   "e": "",
+   "tk": "STRW",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3VSdkcxM01wY3RkOXdKLTVwOGN2Z1ExZDQtQ29oZ2haUkVQWURUT2NrXzl2ejNvOTFBU0ExMW5WOXJYbU8waWtCUDRsUmRQVG51NnJtTVpLc3BVWkNnNFhyN1NFZTBzZWNJSE92RHhRZkVIcnJITnZLNkozNDNBSnFsSFBBeDIzZEVrR0ZUbHNLVFVJS2dyaldxazA5MXhhNEt5Z3h0LW0zTVZzNUtweG9PNVhySUE2N0pF?oc=5",
+   "quelle": "Nasdaq",
    "zeit": "2026-12-21T12:09:00+00:00",
    "tag": null
   },
@@ -641,6 +822,22 @@
    "link": "https://www.foxnews.com/politics/rep-thomas-massie-2028-gop-nominee-needs-oppose-iran-war-proxy-wars-win",
    "quelle": "Fox News Politik",
    "zeit": "2026-12-21T11:39:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "788180c5b2d67e44",
+   "k": "trading",
+   "titel": "Salzgitter Aktie News: Salzgitter springt am Montagmittag an - finanzen.ch",
+   "t": "Die Salzgitter-Aktie legt am Montagmittag deutlich zu. Die Meldung nennt keinen konkreten Grund für die Bewegung.",
+   "e": "",
+   "tk": "SZG",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX2lneFNFS2I5a190bHBENnVISnRtNVl1eERJdHNhRjlCb3BlaFN3RDVMSEhzTm5Cc280SE04UFgwR3g5VGc4Y1hXd3liSXh1c3QyS2NISXlxZ0hCY1MyUlcxN1YxYkd2a1BJX0t0MjR2Slpic1AwdUw4T2RsZTMxdnNRYk9MSER4NFJoVTREN0RtRWtlN3AzNjdn?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-21T11:37:07+00:00",
    "tag": null
   },
   {
@@ -4461,6 +4658,22 @@
    "tag": null
   },
   {
+   "id": "2c3249363578c264",
+   "k": "deutschland",
+   "titel": "Bis zu 1419 Euro Unterschied – diese Karte zeigt, wie teuer die Pflege in Ihrem Kreis ist",
+   "t": "Die Pflegekosten in Pflegeheimen unterscheiden sich je nach Wohnort deutlich. Laut neuen Daten liegt der Median bei 3361 Euro monatlich.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/plus6b239ad62864999b0c269c80/pflege-bis-zu-1419-euro-unterschied-diese-karte-zeigt-wie-teuer-es-in-ihrem-kreis-ist.html",
+   "quelle": "Welt Wirtschaft",
+   "zeit": "2026-12-21T07:05:56+00:00",
+   "tag": null
+  },
+  {
    "id": "e191807fbdd49b92",
    "k": "deutschland",
    "titel": "Bahn: Bilger will Ticketschranken an deutschen Bahnhöfen testen",
@@ -6334,214 +6547,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-21T02:59:28+00:00",
    "tag": null
-  },
-  {
-   "id": "221de86ea7d4fcd0",
-   "k": "finanzen",
-   "titel": "Energie: „Wir sehen eine Erleichterung“: Öl und Gas fast ein Drittel günstiger – drei Faktoren stecken dahinter",
-   "t": "Die Energiepreise haben seit Oktober deutlich nachgegeben, Öl und Gas sind laut Bericht fast ein Drittel günstiger. Drei Faktoren hinter der Trendwende könnten auch deutsche Unternehmen entlasten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/energie/energie-oel-und-gas-fast-ein-drittel-guenstiger-drei-faktoren-stecken-dahinter/100278393.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T02:59:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "11f1c201e7bef453",
-   "k": "finanzen",
-   "titel": "US Dollar Index gibt unter 106,50 nach, während Händler auf die Veröffentlichung der US-PCE-Inflationsdaten warten - DE.COM",
-   "t": "Der US-Dollar-Index gab unter 106,50 nach, während Händler auf die US-PCE-Inflationsdaten warten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMVAwUUpiMjJYQWRCTzdoWngzQlF2WG43LXZqQk9XWmI1T2w2NllpM18tZUN4R2gyWXFfcTJMWlQxUlVzbUlHSnNKVmFpU21WZ0xXU25lUmltak1xeEQtYVRsUllJd1h4WWFhZzRjMTIwQmNRY0E0QnpmWnNGdlpkd19pOEdZanN3VkZWZGJfa3NRRm5VcFcxZHlIdzBsbkRZM0FaYVlGS2JlWllqT092RTNyZUxwLVJOcUNEMFl4Z1Exdk5aYUhJdlh5M2RkMFZKSmlFZm1pdW50aHA1dHJ6WENORWdLLTFPbklZRlMxMlk?oc=5",
-   "quelle": "DE.COM",
-   "zeit": "2026-12-21T02:59:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "8a5f0c544e36436f",
-   "k": "usa",
-   "titel": "What the Protect College Sports Act really changes in chaotic NCAA landscape",
-   "t": "Ein neues US-Bundesgesetz zur Regulierung des College-Sports, der Protect College Sports Act, soll das unübersichtliche NCAA-Umfeld ordnen. Laut Bericht ist es ein Erfolg für die NCAA und die Power-Four-Conferences.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/20/sports/protect-college-sports-act-explained-nil-transfers-international-players/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-21T02:53:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "40f4f7f90bb260f7",
-   "k": "finanzen",
-   "titel": "Silberpreis-Prognose: XAG/USD hält trotz hawkischer Fed-Aussichten Gewinne um 43,00 US-Dollar - DE.COM",
-   "t": "Silber behauptet sich laut Prognoseartikel um 43 US-Dollar, trotz hawkischer Signale der Fed.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQk1qamJQamRMb1I2dHRYbERkaHFvWnhxeXpoRlZqa0o4STRsc3hMYlNrUzhhNDVHMU0zendBRDI1WllpYUh5MzktMFRKYjI1b3VWTjhEZzE4OFVMWl80eTc5VldyT0s1NThzeF9lZW5pRnl1cFJzVjdOVzU3VVhjUTBvdnRYRVlCc1BaSWtRTlJadXZ0WUl6Zkl5NHNrbmZZN2ZhaUhjMWRLb09kbEltakNnQ0Nzd09oZG1fTVdHcGk4T2d3dy1mUl9TS3cyblFzUXc?oc=5",
-   "quelle": "DE.COM",
-   "zeit": "2026-12-21T02:36:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "bef0fe990703f978",
-   "k": "finanzen",
-   "titel": "Zinswende in den USA? So oft könnte die Fed 2027 noch an der Zinsschraube drehen - finanzen.ch",
-   "t": "Analyse zu der Frage, wie oft die US-Notenbank 2027 noch an der Zinsschraube drehen könnte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNFlhTk1SZzdkQjRNM1Rlc2pmN0Y1QlNOOV9MNDBkTDhibUJMREVUV3owbGhfMU9zb3hzS084QWpGc2trcFg5ei1rTy1sSGNFV3NNRnc0QV92QmNBYUFXMEFXaFA4SlFnRFJKOGxJVzV5ZUc5VnV4Y25VMG9YX3p6M25Za3ptY2J6di0yUndla2JYR1prNHdUa1hMTG9xcXlMY0t0N1oxSkowVk0zbWh6bWJhcDZ5Y1BxYlhkdEpyS1ZNX1M1SVl5eDlwcTFaMms?oc=5",
-   "quelle": "finanzen.ch",
-   "zeit": "2026-12-21T02:26:08+00:00",
-   "tag": null
-  },
-  {
-   "id": "d0e521cdb3a0120c",
-   "k": "trading",
-   "titel": "Strategy Inc Aktie: Direktor verkauft Anteile - AktienCheck.de",
-   "t": "Ein Direktor der Strategy Inc hat Anteile verkauft. Umfang und Zeitpunkt der Transaktion sind in der Kurzmeldung nicht angegeben.",
-   "e": "",
-   "tk": "MSTR",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTnN2bGJIdzhXNmVRZld0S3NMT3NCYkVNaDJNV0RLcjZ3SVMtRXFoSk16UzI4ZHlJODdGdTRYNU42YzJham1QOHZPTGdzM1NBdFJfTG8xbGwtWjFzZGx3XzhEaTBoUFY1QlF5djF6MFhfUVlKUUJwU1E0azAtWlUtbQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-21T02:18:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "5d71419c19010558",
-   "k": "finanzen",
-   "titel": "Fed raises rates, predicts additional increases despite pressure to lower rates by Trump - WLUK",
-   "t": "Die US-Notenbank Fed hat die Leitzinsen angehoben und stellt weitere Erhöhungen in Aussicht. Das geschieht trotz des öffentlichen Drucks von Präsident Trump, die Zinsen zu senken.",
-   "e": "Die Entscheidung gegen den politischen Druck aus dem Weißen Haus unterstreicht die Unabhängigkeit der Fed und verschiebt die Zinserwartungen für 2026 deutlich nach oben.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQZXM2YkVJYkVMMXo2MVZjREFubjhwaDJtTENUNU1WNkxoUlRYUGlSbGR5dmRPR25EczJoX3pxUVc5X2ZNZG91bzRMQzdrb194M1hTLXgzV1RreGNzX1FCMFlwdHp5eVhuM0hKTFdaTUZObV8tS0xzVEVOOGFBMXhlaHQwZFhKVmlycnJwQWRWLXJtTGJnb2RrdHhQR2xwVW9IbXJpOTJrUFg4Q1pJN1lQUnNTd2pGUVZBNWlKQS1GSHRJQ2dNWlUyUm1ZYlFOXzVFamF0VWNQVWREcVk2M1Nhc3ZmQVlpNjRfdGt3NWNCb2FJMUwxVUpreVRDMHUwd2F4bGVBTHpxT2VIZjBfMWNsN0xkbndkNWxMM0I2MXc1QVF0WUw1ZU54aDJYbzJMV0JjdEhjemQwWjlFZHpoa1BHNXJWcHI1Zw?oc=5",
-   "quelle": "WLUK",
-   "zeit": "2026-12-21T02:17:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "e07e8e5cca2b3108",
-   "k": "finanzen",
-   "titel": "Angesichts der restriktiven Zinspolitik der US-Notenbank droht der Wall Street ein weiteres schwieriges Jahr. - Vietnam.vn",
-   "t": "Angesichts der restriktiven Zinspolitik der US-Notenbank wird für die Wall Street ein weiteres schwieriges Jahr erwartet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcU9FSGQxTE1rXzdUVVltaGllSnNsMlR0Q2FEYjFBVzB1MFE4MnQ0Rjg5bUNSZ1lHU3JHNjZnQllJbm50MEdDby03T3c5dmxNS2J1Y0JzNjF0c185THJObHdtWGQ4cEM0T1pKZEdjRFhxcjF3VlZ1VVJVZ3k5UDVxZmtyTkkwS1c0QjFSSVBvX0gteHNuQkotSFUxQTdtZw?oc=5",
-   "quelle": "Vietnam.vn",
-   "zeit": "2026-12-21T02:14:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "9d8ccd71f108cae1",
-   "k": "trading",
-   "titel": "Vestas Aktie: Blattausfälle erst mit Quartalszahlen melden - AktienCheck.de",
-   "t": "Der Windkraftanlagenbauer Vestas will Blattausfälle erst mit den Quartalszahlen melden.",
-   "e": "",
-   "tk": "VWS",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzA4TWg5YkZFQWE2NG1nN0xhVldDUlg2WHUzdEs0eWxnUkdjbGRFSWJ3T2psWkpXRWNLQ3pzeW1uZVJ3dFhydkQ5amtnU3FOZWFta1hpTzdGQWZobko5YzZmcF9wc3RIbGF4RVJyWWJJSllqZHp3ekpxVk5DYkctM05HTkFqUDAyQ3otNUhVOE5fcFU?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-21T02:04:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "80bfa62f07a1b0d8",
-   "k": "trading",
-   "titel": "Nvidia customer Megaspeed could face further action in Singapore",
-   "t": "Der Nvidia-Kunde Megaspeed könnte in Singapur weitere Schritte gegen sich erwarten müssen. Die USA hatten zuvor dessen indonesische Tochter auf eine schwarze Liste gesetzt, wegen des Risikos der Chip-Umleitung.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-21T02:02:34+00:00",
-   "tag": null
-  },
-  {
-   "id": "905343cc9ccb0e9d",
-   "k": "welt",
-   "titel": "Vereinte Nationen: Ringen um Guterres-Nachfolge – UN sucht Übergangslösung",
-   "t": "Die Vereinten Nationen ringen um die Nachfolge von Generalsekretär Guterres, der zum Jahresende ausscheidet. Die Großmächte sind sich uneinig, diskutiert wird eine Übergangslösung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/vereinte-nationen-ringen-um-guterres-nachfolge-un-sucht-uebergangsloesung/100279315.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T02:00:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "0d3a8095422830d4",
-   "k": "finanzen",
-   "titel": "Trump Wants The Fed To Cut Rates By 3 Percentage Points – And Says It Could Save America $20T - TradingView",
-   "t": "US-Präsident Trump fordert von der Fed eine Zinssenkung um drei Prozentpunkte und behauptet, dies könnte den USA 20 Billionen Dollar an Nutzen bringen.",
-   "e": "Die Forderung steht im Gegensatz zur zuletzt hawkischen Haltung der Fed; eine direkte geldpolitische Folge hat sie nicht.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbGJvS1Q3Z005SDN3VUFrY3lPaEZWMmVTb1J2R05YbVJ0dDJfdnVRdEVWeGVQVDlEWElMTFpna3YwNUZlRU5UMVhCbHlzcXZMRktjc0xWV1d4d3g1Mjg4Vlo5QnN1TGt1eWxDRDdDeUR4anM1YzBGbDFzMzJSYS1zV2JFTTBIMFFyRnBJNTF3d2dsclN2NGhGR3o4V3JGejJwYzVISVlwa1VSU0llS0cwRzZmaGtXQXk4dzdieTY3QlhRQlF0T01LcTVvbGFJQ3FoZTV0VjlVZUliRmFmRHhFNFBXdjNBUQ?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-21T02:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "03d82318840f6c06",
-   "k": "finanzen",
-   "titel": "Goldman Sachs Vice Chairman Backs Fed Tightening, Says AI Needs Years to Ease Inflation - 파이낸셜뉴스",
-   "t": "Der Goldman-Sachs-Vizechef unterstützt laut Bericht die straffere Geldpolitik der Fed. Er sagt, KI brauche Jahre, um die Inflation zu senken.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GUlFBSGdaM3ZKdXJfX3NkUi1JVjlMdlIwOTZ0UVlLWjRuRWE0dW1CdnBOMDk1QzhfR2Z2NFdGeFdrY290N2hoMmo4SW1QZDUxd3B4QVRSYzk?oc=5",
-   "quelle": "파이낸셜뉴스",
-   "zeit": "2026-12-21T01:53:04+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6549,7 +6554,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 35
+    "n": 36
    },
    {
     "name": "Tagesschau Inland",
@@ -6579,12 +6584,12 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 31
+    "n": 29
    },
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 6
+    "n": 7
    },
    {
     "name": "NZZ",
@@ -6686,9 +6691,8 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6702,9 +6706,8 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6729,18 +6732,15 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 26
+    "n": 25
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
