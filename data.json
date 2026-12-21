@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-21T15:31:52.410619+00:00",
+ "aktualisiert": "2026-12-21T15:46:20.056782+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,45 €",
-   "delta": 2.149483676901509
+   "wert": "130,53 €",
+   "delta": 2.2121280517129582
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,64 €",
-   "delta": -0.09176761724309923
+   "wert": "44,67 €",
+   "delta": -0.024621979636507696
   },
   {
    "name": "Deka S&P 500",
@@ -18,8 +18,8 @@
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "183,24 €",
-   "delta": 1.8113147848920264
+   "wert": "183,88 €",
+   "delta": 2.166909859451782
   },
   {
    "name": "Deka DAX",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.021 $",
-   "delta": -2.8399302918750986
+   "wert": "45.094 $",
+   "delta": -2.662567269289978
   },
   {
    "name": "Ethereum",
-   "wert": "1.476 $",
-   "delta": -3.5426452728787803
+   "wert": "1.477 $",
+   "delta": -3.4859234581922394
   },
   {
    "name": "Gold",
-   "wert": "3.637 $",
-   "delta": -1.117482896083133
+   "wert": "3.638 $",
+   "delta": -1.090293466611092
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.337",
-   "delta": 0.4931967393569492
+   "wert": "7.349",
+   "delta": 0.650565326683572
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.756",
-   "delta": -0.25426519731701624
+   "wert": "27.794",
+   "delta": -0.11673930381620456
   },
   {
    "name": "DAX",
-   "wert": "25.740",
-   "delta": 1.0818395033785455
+   "wert": "25.744",
+   "delta": 1.097076173918743
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,36",
-   "delta": -0.1725094347403755
+   "wert": "17,43",
+   "delta": 0.23002076915179526
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.021 $",
-   "delta": -2.8399302918750986
+   "wert": "45.094 $",
+   "delta": -2.662567269289978
   },
   {
    "name": "Ethereum",
-   "wert": "1.476 $",
-   "delta": -3.5426452728787803
+   "wert": "1.477 $",
+   "delta": -3.4859234581922394
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": -3.9482965586001497
+   "delta": -3.6059041464369814
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,82 $",
-   "delta": 0.7015384615384423
+   "wert": "81,64 $",
+   "delta": 0.47999999999999154
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,150 @@
   ]
  },
  "items": [
+  {
+   "id": "677683b0e137f794",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Mann stirbt bei Mechernich - Polizei nimmt Verdächtigen fest - n-tv.de",
+   "t": "Bei Mechernich ist ein Mann gestorben. Die Polizei hat einen Verdächtigen festgenommen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa3BrX1pxYTBWSGhlbHYzZ0JUWTlJYU5RQm5TYUx4bjJNalplVHZwNF9iTWpEdTlsTkt0aHlhWHdlOWhWaGZHSV9ua05ERUE4UXZZdFQ2ejFvSGh2WVpxVzlhTWZfbWhBZ2JBMUw1aDNNYm5tWGlGbUVMYzI2ekkyNGZObjNXcDZDYUxxeWZBRzQ5VllnaW45UUtSc1hWVmNJc3UzNmxuSmdHNVBtTW9MNzI3Nl8tMmExSXpDRVlSTFRRcG4w?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-21T15:40:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "611c355515800ddc",
+   "k": "usa",
+   "titel": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
+   "t": "Präsident Trump rühmt sich, dass die republikanischen Abgeordneten, die für ein Impeachment gestimmt haben, sowie der Abgeordnete Thomas Massie nun im Trump-Friedhof seien.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/trump-brags-pro-impeachment-republicans-thomas-massie-trump-graveyard",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-21T15:38:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "6e96b949b95cd435",
+   "k": "nrw",
+   "titel": "Lüdenscheid: Dauerbaustelle auf der Talstraße in Neuenhof ab 01.05.2027 - News.de",
+   "t": "In Lüdenscheid wird die Talstraße in Neuenhof ab dem 1. Mai 2027 zur Dauerbaustelle.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOZWxOZWRhV0MxaUZYenUzeVUxQUtiZVNqanlzRWxXOWlLb05udXpwOXlUVHpIWWhOekZsemRvUjVhWjM2UC1aSnJHTFItMWZ0MHd1VDRjVkZrckhKQXZzZ0NpRm44YWpFS3RLMnNXUkotdmQ0OGNMWGhIV05zMEFfbjUtWThYWDhZR2RyR21LQ1JXNXVLRFVBcVAxN3FWNUl2Z01MaG95bWZPSW1mLXNLT3Vpb3VzY2x1Yk9EY054dHdnbEM3Z28wckJjUnZyVjBQU0hSd19GRnBob0hwREt1UGVEVV9ocS1vV2FvN2xUY05wMnhLWVB0NFNpUHdENFZZYU9CaFlnejRmNTFJTFItUlRVaW9mUXJGd0VVLVMtT2tIaHZjbmpnVGpCX3ZveVZjZVV3eHpYbVVoRGFPT0lMX0F4Y1lxdEItNDNpbjA4cWk5N0NYQmNoN3pWTQ?oc=5",
+   "quelle": "News.de",
+   "zeit": "2026-12-21T15:37:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "0008cbabb0fa4d7c",
+   "k": "nrw",
+   "titel": "Herscheid: Dauerbaustelle auf der L561 in Hardt ab Mai 2027 - News.de",
+   "t": "In Herscheid wird die L561 in Hardt ab Mai 2027 zur Dauerbaustelle.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPWW0zLW9CNXVad2JTemE5emNxM2JMTVdURzV0ekZzNGpPQ29ZanJsZFZBZ1Z2aFFlUmhUSHBnZGZzeUgwUVo0Z216SmJyNHVwdDVnTmNiZ1otay1Sa180NU5WSUZ4ZDE0UnEyUkxjWTZTVTF0czNUcFAxZXdwU2hmTFRWZ09sSWlhbk03bVo1aDkwNHBEQTlueWI4bEJPUUs0Z2pKRmQyb2p3cnE5cGMtX0hadnZUcmFuSnl2RktwbXBFY05kaXpmaXIxYnQ2Z2lId3diUHVBNHNqVlBxckpUNFJJaXE4UlFhLTRmZ3FZNDI3UllfcWhraUJ3dGhTRHhuLURYZWhoWHZ2ZnRxNUw3SlVneUJESU5TOHB5T2N4d1BfNVRIYVRsU0pudGZfdkgyYzdFLWdScE5RZU9FaG8xMEd5bVBrYWotamVud253?oc=5",
+   "quelle": "News.de",
+   "zeit": "2026-12-21T15:37:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "b492e1710c362caf",
+   "k": "nrw",
+   "titel": "Kierspe: Dauerbaustelle auf der Kölner Straße in Kierspe-Bahnhof ab September 2027 - News.de",
+   "t": "In Kierspe-Bahnhof wird die Kölner Straße ab September 2027 zur Dauerbaustelle.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOUnNNWWFOZ2kzc2FleUoxVldTM3VaQ1RiSmFTWFVqRm1McGZJWUtoRUNvVHkzY3JZai0zbXdiUG5PUm9Pc3Exd0NkVV8xeEpHaFBtZXZKSF95LUFLcXJGOVMteUZkcjZMTDNZbXE2clZYRmZaNnc3b2stVlBZeXJVajBIUzZiSXZMdElpMnZpbFU1LTNNU1kxMXVvQzlfR2dlOUNHSVAtQTZsLVNVT0lNOURnMUVuMTd0MmxGQ0tJSGM2U280cUo0UGh0a0FmZVMyejBlZUxoOWljV3JEZDJtb1RDejdFazhNNV9UQ2o2aVdLYTZQcFlBLU95M2VyOTRUMzUtbHNsS0NEMkFFVUowcWdqRDdURUJkMi1xSWpiSG9zUXZwQ3lZNkxZbzJiMk9HTUZram10NjRYeXR1c05yYTFrUzBQZ2ZSLW0wLVNDYUxVR1N2c2xNcElrQTdvOXhDN0kwbw?oc=5",
+   "quelle": "News.de",
+   "zeit": "2026-12-21T15:37:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "ba37d26127f61f8d",
+   "k": "trading",
+   "titel": "Coinbase Aktie: Kakao Pay prüft Won-Stablecoin, Plus 1,6% - AktienCheck.de",
+   "t": "Die südkoreanische Kakao Pay prüft die Einführung eines an den Won gekoppelten Stablecoins. Die Coinbase-Aktie legte dabei um 1,6 Prozent zu.",
+   "e": "",
+   "tk": "COIN",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSWJuelZrcVpoTUdoNnJMeElrVHR3RzlGYmZWT1BHRVJyRWxOZXE3YUZPRUtNNVA2c21UUUZ1LVdNM01GdjBocG85QkVQZnJMdUNpM0VPZnEtNVZYXzItOVNNcGxfdFAxRl8xRndidFFSTjBYWlBKaGdiUzNHRFRla084dVBRSGhT?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-21T15:33:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "c41d19710ae40f3c",
+   "k": "trading",
+   "titel": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+   "t": "Die Anthropic-Aktie verzeichnet ihren schwächsten Handelstag seit dem Börsengang. Die Aufnahme in den Nasdaq-100 brachte keinen Kursauftrieb, und der Börsenwert liegt wieder unter 2 Billionen Dollar, nachdem diese Marke am Vortag erstmals erreicht worden war.",
+   "e": "",
+   "tk": "NDX",
+   "p": false,
+   "s": 7,
+   "x": "Die Aktie fiel nach dem Scheitern der erhofften Kursstütze durch die Nasdaq-100-Aufnahme, die keinen Auftrieb brachte. Zuvor war der Börsenwert erstmals über 2 Billionen Dollar gestiegen, nun liegt er wieder darunter. Der genaue Tagesverlust ist in der Meldung nicht beziffert. Kurzfristig spricht die Schwäche nach dem schnellen Rücksetzer für eine Konsolidierung unter der 2-Billionen-Marke, dagegen spricht, dass neue Index-Themen Nachfrage bringen können. Erstnotierungen schwanken stark, die Unsicherheit ist hoch.",
+   "r": "baerisch",
+   "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-21T15:33:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "a6a46915e8215e39",
+   "k": "finanzen",
+   "titel": "Anlegen 2027 – Deutsche Aktien: Das erwarten Strategen für den Dax im kommenden Jahr",
+   "t": "Die meisten Strategen von Banken und Fondshäusern erwarten für 2027 einen Anstieg des Dax, einzelne Institute sehen dagegen einen Rückgang um 13 Prozent.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/dax-das-erwarten-strategen-im-kommenden-jahr-fuer-den-leitindex/100274059.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T15:29:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "57241d180c7c9271",
+   "k": "trading",
+   "titel": "Voya Financial, Inc. Reports Cybersecurity Incident Involving Unauthorized Access to Online Portals - Nasdaq",
+   "t": "Voya Financial meldet einen Cybersicherheitsvorfall mit unbefugtem Zugriff auf Online-Portale des Unternehmens.",
+   "e": "",
+   "tk": "VOYA",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWTNZY0xkZjdNWURwWnhJdVJkdGd5OFUtaWwteE00QklpU0F3M3R6cGRwNnJlOEUzVzFDZ1RYbXZBSjlCakQ3cmpPdGpnVUhjX29vZksxTGd4eWlaZnhRa2lmUlRlSjFDU2gtejNFTFJmOVdhWU5pN2NrZVZwcl9zd0p1SFJTcnROa3JGUVdja3g2WWdRWXpOMFU2S2tlOTBBUG5DNTB5d2FvSHFYZUpGb3BYclJ6V0s1MFE?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-21T15:28:00+00:00",
+   "tag": null
+  },
   {
    "id": "add648589eeb758a",
    "k": "usa",
@@ -212,6 +361,22 @@
    "tag": null
   },
   {
+   "id": "625bc1e14baa5eeb",
+   "k": "trading",
+   "titel": "Wells Fargo Aktie News: Wells Fargo verliert am Nachmittag - Finanzen.net",
+   "t": "Die Aktie der Bank Wells Fargo verliert am Nachmittag an Wert.",
+   "e": "",
+   "tk": "WFC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkhvNVhHcDZlZHBNWVNMQkdseFBKWjNWbDI4SW1iZUZkamJrSDlPSTZPTm02dVJRNTVwYXI2R0tqNVY2Wnl5WkV2S2FwTmp4S29vQjMtZmZ0MFJqOUo4dzFVWG03T2VhVE5QcXd0dUVRNWJkUGVjMklxLTM5ZHpwc2FJWG9jaUlfdWVtLUU2cTFZd1lwVmRN?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-21T15:10:36+00:00",
+   "tag": null
+  },
+  {
    "id": "9f452c3c320b7ed1",
    "k": "trading",
    "titel": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz zeigt sich am Montagnachmittag gestärkt - Finanzen.net",
@@ -259,6 +424,22 @@
    "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
    "quelle": "CNBC",
    "zeit": "2026-12-21T15:09:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "8869713c40654c11",
+   "k": "trading",
+   "titel": "Cerence Inc. Appoints Christine Boles to Board of Directors - Nasdaq",
+   "t": "Cerence hat Christine Boles in den Verwaltungsrat berufen.",
+   "e": "",
+   "tk": "CRNC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQako4ZEtyeVYwbjlYUGRrS09URkI5VW5CaGh0bC1qeWRZczBMZUZ3bnVDMFk4WFlLWl91MkE3bS1CdEpMWk03UEhUWG9VM18zaFBBRzFTNkNNTnhaMUV1UFoyV0JuZnpQcmFJd1pEYXlhNDVER0hMQUp4TC1jYlNMX2o3dmlVQkZOTUNZLQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-21T15:08:00+00:00",
    "tag": null
   },
   {
@@ -435,7 +616,8 @@
    "link": "https://www.welt.de/politik/ausland/plus6b28f95c4c3d2fc72f796719/trumps-nachfolge-wie-die-republikaner-j-d-vance-den-weg-ins-weisse-haus-verbauen-wollen.html",
    "quelle": "Welt",
    "zeit": "2026-12-21T14:52:55+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "112404473840083f",
@@ -1511,6 +1693,22 @@
    "tag": null
   },
   {
+   "id": "0015e8e277f92007",
+   "k": "finanzen",
+   "titel": "Iran-Krieg: Rubio sieht keinen Durchbruch, Hormusverkehr bricht ein - Dosya Haber",
+   "t": "US-Außenminister Rubio sieht im Iran-Konflikt keinen Durchbruch, während der Verkehr durch die Straße von Hormus deutlich einbricht.",
+   "e": "Ein Einbruch des Schiffsverkehrs durch Hormus betrifft einen zentralen Ölhandelsweg und kann die Energiepreise und damit die Inflationserwartungen beeinflussen.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNck1BeHdDMHZXeHRYRGlGTnpwNWtpdXktNVgwRndnTV85a3ZQTmlBLUhwVldWVDRBMmY2bGExRWk4dmpWbVVhZUc2TDQ0dFN2c3FROWF5WGtFYkgzREg3S1Nud0ZEQVFIQlN4MHplZk1WWTBTN3pjdVpjcnlZRmVKdy1RV3MtbFo5ZVl0T05LY3ZrNkEyekVWa2I5Y044WWFnLXFPSjBSNTdmQnFF?oc=5",
+   "quelle": "Dosya Haber",
+   "zeit": "2026-12-21T13:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "4c025d733d8a4631",
    "k": "trading",
    "titel": "Gerichtsurteil erschüttert Ondo: Wie tief fällt der Kurs noch? - BTC-ECHO",
@@ -2180,6 +2378,22 @@
    "link": "https://www.welt.de/politik/deutschland/plus6b24f9db6c464769a4e83911/gruene-und-linke-wollen-trans-behandlungen-auf-kassenkosten-die-stimmen-der-vernunft-haben-es-da-schwer.html",
    "quelle": "Welt",
    "zeit": "2026-12-21T12:06:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "75df09053d4e3fea",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: \"Ewige Studenten\" auch im Fach Medizin - Deutsches Ärzteblatt",
+   "t": "In Nordrhein-Westfalen gibt es auch im Fach Medizin viele Studierende mit überlanger Studiendauer.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV19IaWJPdGs5eFNVVHpNaFZOeTQwZmtsUk1Pd3JKM3ViRW5CQ3pFWjFYaXljQzZXOUVZYmlHZlVDMkJTTzNRc3JpRGI0QmN0dW54REltZlJ5Mjk1Z3hlMzhUT2pvVEw0djVRdVRqNEo1VnBBaDBreU1CVmlqcGc2bFNRb3BzQ1BVVXpYVDFkZkFaTzRrS2gtaGd1enkzWVVzQTZXWkdTSmVnY1lObU1CdGZRVGxpYWM5Njkxa0hXSjhkb3dTcmc?oc=5",
+   "quelle": "Deutsches Ärzteblatt",
+   "zeit": "2026-12-21T12:06:38+00:00",
    "tag": null
   },
   {
@@ -6334,214 +6548,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-21T07:06:24+00:00",
    "tag": null
-  },
-  {
-   "id": "2c3249363578c264",
-   "k": "deutschland",
-   "titel": "Bis zu 1419 Euro Unterschied – diese Karte zeigt, wie teuer die Pflege in Ihrem Kreis ist",
-   "t": "Die Pflegekosten in Pflegeheimen unterscheiden sich je nach Wohnort deutlich. Laut neuen Daten liegt der Median bei 3361 Euro monatlich.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b239ad62864999b0c269c80/pflege-bis-zu-1419-euro-unterschied-diese-karte-zeigt-wie-teuer-es-in-ihrem-kreis-ist.html",
-   "quelle": "Welt Wirtschaft",
-   "zeit": "2026-12-21T07:05:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "e191807fbdd49b92",
-   "k": "deutschland",
-   "titel": "Bahn: Bilger will Ticketschranken an deutschen Bahnhöfen testen",
-   "t": "Verkehrsminister Bilger will Ticketschranken an großen deutschen Bahnhöfen testen. In anderen Ländern sind solche Schranken üblich.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/deutschland-bilger-plant-ticketschranken-wie-in-paris-an-grossen-bahnhoefen/100279222.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T07:04:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "015faf4ad88d82bf",
-   "k": "finanzen",
-   "titel": "Immobilien: Käufermarkt in Sicht: Das bedeutet die EZB-Zinserhöhung für die Bauzinsen",
-   "t": "Trotz steigender Leitzinsen der EZB sind die Finanzierungskonditionen für Immobilien zuletzt wieder gesunken. Käufer sollten laut Bericht auf bestimmte Punkte achten.",
-   "e": "Die Bauzinsen hängen zwar an den Leitzinsen, reagieren aber auch auf den Kapitalmarkt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-warum-sich-fuer-hauskaeufer-gerade-gute-gelegenheiten-bieten/100277615.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T07:03:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "7a543d0ba8002aa0",
-   "k": "trading",
-   "titel": "Warum Ethereums jüngste Erholung in einen erneuten heftigen Ausverkauf münden könnte - TradingView",
-   "t": "Ein Analysebeitrag sieht nach der jüngsten Erholung bei Ethereum die Gefahr eines erneuten starken Ausverkaufs. Es handelt sich um eine Einschätzung, nicht um ein belegtes Ereignis.",
-   "e": "",
-   "tk": "ETH",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HVmhyeThfOUM0RkJmSDFyNVpPRVEwWTVWTEV1QTFtTGhNMVhkZ0MyaGJEZk83RGF5Ul9ad19zQzlQM0N6S0VBZl9yN1N3anN4NnhYTlpOd3ZKNmd5NVdtMGdBMFhIQQ?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-21T07:03:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "fd7958633d52e3d2",
-   "k": "trading",
-   "titel": "Hyundai Aktie: Atlas-Roboter zündet 15-Prozent-Sprung - AktienCheck.de",
-   "t": "Die Hyundai-Aktie springt laut Meldung um 15 Prozent, nachdem der Atlas-Roboter in den Fokus rückt.",
-   "e": "",
-   "tk": "005380",
-   "p": true,
-   "s": 8,
-   "x": "Auslöser laut Meldung ist der Atlas-Roboter des Konzerns. Die Meldung nennt jedoch keine Zahlen zu Aufträgen oder Umsatzeffekten, daher ist der Anteil am Sprung unklar. Nach einem Anstieg von 15 Prozent ist eine Gegenbewegung durch Gewinnmitnahmen wahrscheinlich, eine Fortsetzung hängt von weiteren Nachrichten zur Robotik ab. Nächste Kursmarken stehen nicht in der Meldung, bei hohem Schwankungsrisiko können Kurse schnell wieder nachgeben.",
-   "r": "neutral",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56clV1SXlwZ0l5VFlZYjBYRE43dWJCZTc4dExtOHlreGxvd1kxTDdMV1lpRWF2N3hJeE84T0R6Qm96OHRBRXpHLWJUcUJXcmtQLUhmajJVeTFKdkxEMWsybkhURnluX0VWRy15SHd3RzdCWG5Qa1UwQw?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-21T07:01:45+00:00",
-   "tag": null
-  },
-  {
-   "id": "ad32818cdda8caed",
-   "k": "welt",
-   "titel": "Neue Umfrage sieht David Lisnard und Le Pen in möglicher Stichwahl gleichauf",
-   "t": "Eine neue Umfrage sieht den französischen Politiker David Lisnard nahezu gleichauf mit dem Linkspopulisten Mélenchon. In einer möglichen Stichwahl gegen Le Pen zeichnet sich laut Umfrage ein Kopf-an-Kopf-Rennen ab.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/article6b28c5ab8046f03a1d38f586/neue-umfrage-in-frankreich-buergermeister-von-cannes-und-le-pen-sieht-in-moeglicher-stichwahl-gleichauf.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-21T07:01:16+00:00",
-   "tag": null
-  },
-  {
-   "id": "fc124f94d13f1913",
-   "k": "nrw",
-   "titel": "Pflegeheimkosten steigen drastisch – in einer NRW-Metropole zahlen Sie mehr als 4000 Euro im Monat",
-   "t": "Die Eigenbeteiligung für Pflegebedürftige ist binnen zwei Jahren um fast 16 Prozent gestiegen. Eine IW-Studie zeigt große regionale Unterschiede, in einer NRW-Metropole zahlen Bewohner mehr als 4000 Euro monatlich.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/article6b28c8dfb95cbfb855ace26f/iw-studie-pflegeheimkosten-steigen-drastisch-in-einer-nrw-metropole-zahlen-sie-mehr-als-4000-euro-im-monat.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-21T07:00:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "47c4efc0561ecf2b",
-   "k": "finanzen",
-   "titel": "Jahresendrally: Die Börsen hoffen auf den Weihnachtsmann – die Fed steht im Weg | News | Aktuell - investrends.ch",
-   "t": "Die Börsen hoffen auf eine Jahresendrally, die Fed gilt dabei laut Bericht als Bremse.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaWo2QlA1UVBfZkZDbG4wcGUzU1Q4LTBIdkZhdDFnYjdKYzhoa09xSUo2amsxZW9WWnlPNy02eURIcU12Rm9DVVIzdzN6TWQta0cwZ3R6SjczSm92S19jZlZwVF9zTjE1MTRzYU5aTWllMXhmYURMZHNUbFh4S3NfbEJCVUlmWWFkMkJIcURzX2JPTlVNNFJNV1VGWEdXRThjZHpaclVMbmNrY0Z1d05Nb29oM1U?oc=5",
-   "quelle": "investrends.ch",
-   "zeit": "2026-12-21T07:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "6931924c835de80f",
-   "k": "finanzen",
-   "titel": "Japanischer Yen nimmt angesichts der Zinsdifferenz zwischen Fed und BoJ sowie des drohenden Interventionsrisikos ein Mehrmonatstief gegenüber dem USD ins Visier - TradingView",
-   "t": "Der Yen steuert gegenüber dem Dollar auf ein Mehrmonatstief zu. Belastet werden die Zinsdifferenz zwischen Fed und BoJ und das Risiko einer Intervention.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZWWUwTlhBN1h0RkwtdWNteENmOEFhZFlFM1BYZFZwQkVNVFhNVjVUU1p6NFp0VjNSX3VwZHFuaFZSa1VYeDVFc1k4SlpBS2FoVldtd0xDcm5iSzcwWmNSY1lObzlSZDRWdnc?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-21T07:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "9e8defe6f98af295",
-   "k": "trading",
-   "titel": "E-Autos: Tesla braucht Tausende neue Mitarbeiter für Werksausbau in Grünheide",
-   "t": "Tesla braucht laut Werksleiter tausende neue Mitarbeiter für den Ausbau des Werks in Grünheide. Die Werksfläche in Brandenburg wächst deutlich.",
-   "e": "",
-   "tk": "TSLA",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-warum-tesla-in-brandenburg-bald-tausende-mitarbeiter-sucht/100279227.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T07:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "bbfe957d9614415c",
-   "k": "trading",
-   "titel": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
-   "t": "Kakao Pay und Coinbase wollen bei einem Won-Stablecoin zusammenarbeiten und prüfen, wie sich dessen globaler Marktzugang ausweiten lässt.",
-   "e": "",
-   "tk": "COIN",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
-   "quelle": "The Block",
-   "zeit": "2026-12-21T06:59:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "e0630880d07d0d16",
-   "k": "deutschland",
-   "titel": "Bundeswehr-Spezialeinheit trainiert für den Ernstfall",
-   "t": "Die Bundeswehr schult Sanitäter für den möglichen Kriegsfall. Bei einer Spezialausbildung nahe Oldenburg trainieren Soldaten die Versorgung Verwundeter unter Beschuss.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/videos/video6b28b527b95cbfb855ace172/krieg-in-der-ukraine-bundeswehr-spezialeinheit-trainiert-fuer-den-ernstfall.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-21T06:58:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "f74d78483ebc5965",
-   "k": "finanzen",
-   "titel": "Year-End Funding Rate Runs 9 Basis Points Above Benchmark; Experts Say Year-End Stress Is Manageable, With the Real Variable Being the 2027 Debt Ceiling - BigGo Finance",
-   "t": "Der Jahresend-Funding-Satz liegt laut Meldung 9 Basispunkte über dem Benchmark. Experten sehen den Jahresendstress als beherrschbar und nennen die Schuldengrenze 2027 als eigentlichen Faktor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SZC1jTGFVaWdSYWczc0o3Wk9ZOGU3bnYxN0JGUGZMXzB0WU1CSnJwQU1YbkI5bnNrSlZCa3pZdG90Y0hrc2JQV3MydlAyMUp5NG0wMnA5UFA2ODhVVGc4YXhZSmE1RmI1YWI2TG9PSHE3ck03aGc?oc=5",
-   "quelle": "BigGo Finance",
-   "zeit": "2026-12-21T06:55:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6697,7 +6703,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 4
+    "n": 3
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6712,7 +6718,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 20
+    "n": 23
    },
    {
     "name": "Google News NRW",
@@ -6727,7 +6733,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 27
+    "n": 29
    },
    {
     "name": "Google News Fed",
@@ -6735,9 +6741,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
