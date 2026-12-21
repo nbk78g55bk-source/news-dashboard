@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21T20:01:29.791459+00:00",
+ "aktualisiert": "2026-12-21T20:16:05.618364+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.811 $",
-   "delta": -4.359898593638956
+   "wert": "44.766 $",
+   "delta": -4.489199154505902
   },
   {
    "name": "Ethereum",
-   "wert": "1.478 $",
-   "delta": -4.961740000694167
+   "wert": "1.476 $",
+   "delta": -5.036502212644156
   },
   {
    "name": "Gold",
-   "wert": "3.636 $",
-   "delta": -1.1446723255551738
+   "wert": "3.632 $",
+   "delta": -1.2398353287073172
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.336",
-   "delta": 0.4699133104226316
+   "wert": "7.345",
+   "delta": 0.5989308989880593
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.803",
-   "delta": -0.08696939862503639
+   "wert": "27.863",
+   "delta": 0.12888756965265813
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,09",
-   "delta": -1.725125935467342
+   "wert": "17,00",
+   "delta": -2.2426647690430013
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.811 $",
-   "delta": -4.359898593638956
+   "wert": "44.766 $",
+   "delta": -4.489199154505902
   },
   {
    "name": "Ethereum",
-   "wert": "1.478 $",
-   "delta": -4.961740000694167
+   "wert": "1.476 $",
+   "delta": -5.036502212644156
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -5.166141629364515
+   "delta": -5.554149791007958
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,58 $",
-   "delta": 0.4061538461538339
+   "wert": "81,50 $",
+   "delta": 0.3076923076922977
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,38 @@
  },
  "items": [
   {
+   "id": "a37d4b270423c706",
+   "k": "welt",
+   "titel": "Einzigartiger Fund: Archäologen entdecken wohl Grab von Ramses’ Familie",
+   "t": "Rund 30 Kilometer südlich von Kairo haben Forscher zwei Sarkophage entdeckt. Die ägyptische Regierung spricht wegen der Verbindung zur königlichen Familie von einem außergewöhnlichen Fund.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wissen/archaeologie-altertum/pharao-ramses-ii-archaeologen-entdecken-offenbar-grab-von-familienmitgliedern-201797531.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-21T20:01:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "2099b6617fe85c05",
+   "k": "trading",
+   "titel": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+   "t": "Abbott Laboratories hatte am vergangenen Freitag das Doppelte des üblichen täglichen Call-Volumens. Der Quartalsbericht ist für den 22. Januar angesetzt.",
+   "e": "",
+   "tk": "ABT",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-21T19:52:12+00:00",
+   "tag": null
+  },
+  {
    "id": "c75082bdc94b33d5",
    "k": "nrw",
    "titel": "Nordrhein-Westfalen: Wuppertal setzt Planung für Pina Bausch Zentrum fort - n-tv.de",
@@ -153,6 +185,22 @@
    "tag": null
   },
   {
+   "id": "679c1ea038ef9c30",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Datenklau: DAAD in Bonn schaltet nach Cyberangriff Plattformen ab - tagesschau.de",
+   "t": "Die DAAD in Bonn hat nach einem Cyberangriff mehrere Plattformen abgeschaltet.",
+   "e": "Ein Cyberangriff mit Datenabfluss bei einer großen Wissenschaftsorganisation zeigt, wie verwundbar auch öffentliche Einrichtungen in NRW sind.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSmFjQ0tmRzI3QjUzS3d6TnRpVTlEQlIyNWQzd1NIeXpaeHN0N1FQWFhUZlY5WEtCbXVUQzN6YUxydlI3YkNmRkllYWNvZUVLUjF3SkV3YVR3bGM3N3VJWGt5REhMU0o1UHhoMGxBMDNab1E2MktERjBqNW9hZXN5dnp4dXNrYkdsLWQ3bEM2QzhxcFRlZVI5akJSdlNyaXkwb3F2OF9fenJ6U0VOLUJVY25jRWc3S01CaWUyRzFJSUowcFZfZ3hva01VbVJTYlpuUDZYRQ?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-21T19:39:35+00:00",
+   "tag": null
+  },
+  {
    "id": "c6526479f4469e00",
    "k": "finanzen",
    "titel": "US-Staatsanleihen - Renditen steigen, während Fed-Kurs und Risikobereitschaft im Fokus stehen - MarketScreener Deutschland",
@@ -166,6 +214,54 @@
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbENVSWRTd1MzZ2ViS2c2bWdJVlpSSXhZSzRMeHNLMm50dUp0WjBjTzhJa2w3YlNfZEpUaVRLRzg1VjFwc2tHWDdxdy0tNldBQkJEejlPVGtvVVRtbVFGeko5czZqaVdQZndXYU9lbF9ycVRrM0FFZzl3a0lmUVUxb0xMUUR3Mk91MjdzNmxCTTZkcDlEUFNCeTduYTFYWkduQXBBZ1NhSVJ3NHRwckluSklfcHVuOXJxNndHalJSa0RyYmhHMkdQUW9Cc2lPcHdyZHIwQ1p6TldwMjNYSmJpS3BqLWFjWlRrMURqYmlB?oc=5",
    "quelle": "MarketScreener Deutschland",
    "zeit": "2026-12-21T19:39:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "fb8a50576a9cd200",
+   "k": "deutschland",
+   "titel": "Eigenanteil für Pflegeheimkosten um fast 500 Euro gestiegen",
+   "t": "Der Eigenanteil für Pflegeheimkosten ist um fast 500 Euro gestiegen.",
+   "e": "Der Anstieg um rund 500 Euro belastet Pflegebedürftige und ihre Familien spürbar und betrifft viele Haushalte in Deutschland.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705196.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-21T19:36:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "0fdb2800b50da3c3",
+   "k": "deutschland",
+   "titel": "Autobauer VW: IG Metall will Warnstreiks ab Neujahr",
+   "t": "Die IG Metall kündigt Warnstreiks bei Volkswagen ab Neujahr an.",
+   "e": "Mögliche Arbeitsniederlegungen bei VW treffen einen der größten Arbeitgeber Deutschlands in einer angespannten Branchenlage.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705198.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-21T19:34:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "736bbb18a11eae65",
+   "k": "deutschland",
+   "titel": "Neue Vorschläge für ein Prüfverfahren eines AfD-Verbots",
+   "t": "Es gibt neue Vorschläge für ein Prüfverfahren zu einem möglichen AfD-Verbot.",
+   "e": "Die Debatte über ein Verbotsverfahren ist politisch umstritten und berührt die Grundsatzfrage des Umgangs mit einer im Bundestag vertretenen Partei.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705200.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-21T19:32:26+00:00",
    "tag": null
   },
   {
@@ -231,6 +327,22 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNczJsa0ZYRGlpdS1JUno4dzBSdmJCTXZITXdYV3ZaSDBqZldkenZHUEt2NjBBSGtLUlJST3BaZTlybDJ0aUxZa2FxTURJZFNiLW5fSnpsV19LTnFiLXg5eW1YZFMxU050eXNrYk9wRXBLZE1VQjgtQ3BzQTUtUmV2bjlKRHVhNXNORWtYQ2VPU3dnbkNBVXVCVlZkSQ?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-21T19:25:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "1f3dfffb33abeedb",
+   "k": "trading",
+   "titel": "Under Armour Aktie News: Under Armour tendiert am Montagabend schwächer - Finanzen.net",
+   "t": "Die Under-Armour-Aktie notierte am Montagabend schwächer. Eine konkrete Ursache nennt die Meldung nicht.",
+   "e": "",
+   "tk": "UA",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORFREclBQdm1zbHdSb1FSZzhkbDRIRnNjYzdLOHpCcXNKRXJLZVU5b01RTW5CZUxiMDhwZVZrV1ZKQUJwY1M5VUNmbmZXbmowdDFGMC1KSkVyZkdTUGxvVEl4ZFg4VTkzWDdvcnMteV9VZi1QOUZNcmotcTZvQkF2WnUtdTJzZ0RPei1zQXJwNmVkS1R0UEh3Vw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-21T19:25:49+00:00",
    "tag": null
   },
   {
@@ -408,6 +520,22 @@
    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705182.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-21T19:18:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "2b13bc2fde14bd47",
+   "k": "trading",
+   "titel": "Banco Bilbao Vizcaya Argentaria, S.A. Announces LSE Delisting Process - Nasdaq",
+   "t": "Banco Bilbao Vizcaya Argentaria hat ein Verfahren zum Delisting von der London Stock Exchange angekündigt.",
+   "e": "",
+   "tk": "BBVA",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVUVxTnJ0elFDdExaTWVGTDVvVW9HTkZTVHpQeVBBVmNoVGVkNEgxTFp3cFRRRFNaQjBNQjVMZ184WVRtdVNBZmI5TEpVSG1mcVZmMkFPb3ZabkJmc00yWDN0RzZFY3RfQ0I3dUdqM1dJa1BIN1l1aTZEbDVDejFBTDJ0Z1NnWjd1U0ljVnhBMlhyRkhyZnVxeFljekpkbms?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-21T19:18:00+00:00",
    "tag": null
   },
   {
@@ -968,6 +1096,22 @@
    "link": "https://www.tagesschau.de/video/video-1705060.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-21T17:47:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "de8f619c44290e57",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Fundgrube in Velen: Seit 50 Jahren wird nichts weggeworfen - tagesschau.de",
+   "t": "In Velen gibt es eine Fundgrube, in der seit 50 Jahren nichts weggeworfen wird.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYlExYUZYakM0a0Z1NTdfOW9udnNIR1ZlZjRTTGk2N1Q0MldseHNKOHdSeFlfOWZFQ1hncTVtMER3dXEyQ1BWOWV1enVaM0s5RjJNaEdYbVFZTnlsRlIyd0NBMFNnLWxwX1k4M3ItSXB3ZTY2aWl3N08ya3Nqd3AtMDZVVjNNYVp4a3dZTE9wTU9QU3RpbVRv?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-21T17:46:40+00:00",
    "tag": null
   },
   {
@@ -2489,6 +2633,39 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-21T15:10:36+00:00",
    "tag": null
+  },
+  {
+   "id": "a58c8614b5f87cd9",
+   "k": "trading",
+   "titel": "Palo Alto Networks Aktie News: Palo Alto Networks am Montagnachmittag mit Abschlägen - Finanzen.net",
+   "t": "Die Palo-Alto-Networks-Aktie notierte am Montagnachmittag mit Abschlägen. Eine konkrete Ursache nennt die Meldung nicht.",
+   "e": "",
+   "tk": "PANW",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWdNOWxtd1Q3TlZzY1dDYlN0a2RBZi1Ha1QyVExnQVVmMHFCRWhKclY3czNickFPdzJlbXpia1NSOHhWQmhTdDRjazV3ZG5VN2xfNS1YV0d1R2lhSDRFc0szQWpkUUkxZlkzWmxST2RmaWtDZDVXWDVLdWZWR3ZMcmN4ZENVS2FvR0lDWWUxMU14amJNQUNxY1ZOcU56dVVW?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-21T15:10:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "7c91dd90d724e8d0",
+   "k": "trading",
+   "titel": "Cisco Aktie News: Cisco tendiert am Nachmittag tiefer - Finanzen.net",
+   "t": "Die Cisco-Aktie tendierte am Nachmittag tiefer. Eine konkrete Ursache nennt die Meldung nicht.",
+   "e": "",
+   "tk": "CSCO",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUHVHNnFOTU5HX0ZpYUgyQUpJbFZ0U0k1RTlTbjZNT0N3dHI3YnlUTnVZZWFKU3EzN2UzeGdUcVNzUUdHbDE3N0FOUDF4b1M2T3poTEM4NGNvVXRBVkxKME1QcERXVXZXZHFOZll0T042UGxXWVFGaW14UVZHLVc5NkRtSEo1VURQcS1RRmxtUQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-21T15:10:36+00:00",
+   "tag": null,
+   "auch": []
   },
   {
    "id": "9f452c3c320b7ed1",
@@ -4062,6 +4239,22 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORW1oU2s4VVVSTm1OdW5aRThnTW52S0hJUGh5SVRZUjE5RDlzOG5fTWZIeFB5VXVpUXdkVS16U2lfcDVyNjFGT01xV2FJRkVHVnU1LVB2bWUwR2NWSm1qVlppUmtRbGNLendLMVJmRlJfM1Fadkdsc0NDRGlob3VSQ0h0TktadXJGVDBBWF95cw?oc=5",
    "quelle": "BTC-ECHO",
    "zeit": "2026-12-21T13:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "290f5045e73cb387",
+   "k": "trading",
+   "titel": "News Corporation Files Daily Share Buy-Back Notifications for Class A and Class B Common Stock - Nasdaq",
+   "t": "News Corporation hat tägliche Meldungen zu Aktienrückkäufen der Klasse-A- und Klasse-B-Aktien veröffentlicht.",
+   "e": "",
+   "tk": "NWSA",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRkU4SUdVU0l0V0RORkthX0hpTlg3MFoxQkFYeTdXNHlqQWJFa0JEYU9TUThfak5ReTF5Q3FvdDNnUXJ0RVlQQWloeHVNaUxiRHppQUJ4ZUo3bXl6TU9tTTNLNU11OVNxSzVYTGk5QjdQWDJNdmVncWo4TmVsSE1CNjA4cFZZREw3TVpLUWlianRSVEJEZFBIR24ydEYxQ1B2MHp2WnpkZ3B2ZE5kSmJ3TEFRTlJCTUhMRGlfaVZzOA?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-21T12:58:00+00:00",
    "tag": null
   },
   {
@@ -6356,198 +6549,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-21T10:18:25+00:00",
    "tag": null
-  },
-  {
-   "id": "655f1f82c9d54a1d",
-   "k": "welt",
-   "titel": "Erster ausländischer Minister: Frankreichs Außenminister Barrot besucht Gazastreifen",
-   "t": "Der französische Außenminister Barrot hat als erster ausländischer Minister kurz den Gazastreifen betreten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/erster-auslaendischer-minister-frankreichs-aussenminister-barrot-besucht-gazastreifen/100279408.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T10:17:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "bef95c88ee0c140f",
-   "k": "welt",
-   "titel": "Sprengstofffabrik: US-Geheimdienste vermuten offenbar Russland hinter Explosionen in Serbien",
-   "t": "Bei Explosionen in einer Sprengstofffabrik nahe Belgrad wurden am 12. Dezember mehr als ein Dutzend Menschen getötet. US-Geheimdienste sehen laut New York Times Russland dahinter.",
-   "e": "Ein mutmaßlicher russischer Hintergrund hätte politische Folgen für die Beziehungen Serbiens zu Russland und dem Westen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/video/politik/sprengstofffabrik-us-geheimdienste-vermuten-offenbar-russland-hinter-explosionen-in-serbien/100279400.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T10:17:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "43699e317445f078",
-   "k": "trading",
-   "titel": "Krypto-News am Morgen, 21. Dezember 2026: Bitcoin fällt auf 43.100 Euro - Cryptonews.net",
-   "t": "Laut Cryptonews.net fällt Bitcoin auf 43.100 Euro. Die Meldung nennt keinen konkreten Auslöser.",
-   "e": "Der Kurs liegt nach Angaben der Meldung bei 43.100 Euro, eine Ursache für die Bewegung wird nicht genannt.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44YjByWXJNY3ZFRkpVWWZ3NThNWmJhbGl6UXZWVnFHUDNWb2tqV3NxU08tRl9XYURxU3YyZ04tc2Jxa2FSOGVYRVFxY1hXY1U5S29oalRMYkYtTEZJ?oc=5",
-   "quelle": "Cryptonews.net",
-   "zeit": "2026-12-21T10:15:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "df8a7e37fb3a5f31",
-   "k": "finanzen",
-   "titel": "Gold gibt wegen falkenhafter Fed-Zinsperspektive vor US-Inflationsdaten nach - MarketScreener Schweiz",
-   "t": "Gold gibt vor den US-Inflationsdaten nach, nachdem die Fed-Zinsperspektive falkenhafter eingeschätzt wird.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYTVTdGVESHNzdHJzS2xac2xvX2JHcXZYYVRSY1EtSTZhTks4VENJN05rMjk4TUk3amFGYmxhVWhWYmgyMTRYbVJGX0JpSVpvTE5ibE1tb3pOM0R2bHRXZXZvRmlGLWFFTzJSeHRIWjlZdlRRa0RsS0Z4Q2dqX1JFVFZKLWo4eHVheDNJanQtUF82YnBhWlB3QkEycVlRMU53b3RUZzZKUEI1Ml9ydDV3UTdpV29iN0VTaDFKV0JKQ0hENHMwMmF6UTdnVUlsOWdUMWdORFo4dnV6Zw?oc=5",
-   "quelle": "MarketScreener Schweiz",
-   "zeit": "2026-12-21T10:14:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "c36a3c0b399ee27e",
-   "k": "deutschland",
-   "titel": "Dots, Muse, Eigen: Das trauen die Konzerne ihren neuen KI-Agenten schon zu",
-   "t": "Meta und OpenAI bringen ihre KI-Agenten nach Deutschland, die Geschäftskunden etwa bei Verhandlungen und Programmierung helfen sollen. Das Bundeskartellamt sieht die Entwicklung kritisch.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/technik/ki/technologie-was-neue-ki-agenten-koennen-und-wo-die-risiken-lauern/100275684.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T10:11:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "eb342a9ebe88a1f6",
-   "k": "nrw",
-   "titel": "Saturn schließt deutschlandweit fast alle Filialen: Diese Märkte in NRW sind betroffen - Ruhr Nachrichten",
-   "t": "Die Elektronikkette Saturn schließt deutschlandweit fast alle Filialen. Betroffen sind auch Märkte in Nordrhein-Westfalen.",
-   "e": "Die Schließungen treffen einen großen Elektronikhändler und betreffen auch Standorte in NRW.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNa0pMNXktajRhdXZqN0V5RUhrMTk4dlVyaW9xTGFpRGlVcS11VXJmNHRiV2JkaVdhd1ROdWU2UWp1dHpIX0g2NEIydU9OMW1vdG9yMlBGU3pZRFpVem5MTGhOTkNYRG01bEo3S0duTGlEaFgxbWpTUGtyMnpFV3NzQVFUZUltRTJCT29GYk9aQlZGWWVPZ0lmOHZBYzdDaXVzVnl6bmpvcHN6MjVFQkw5ZHU2VkJWWG5pUDZhb0xqMHdQVGIyaGRiYnV3dmljM1pkUzBiUlRCZHRycVd0cVlfUklBX0dnbDdqVWk3LXRRbjJSbl9xdHNn?oc=5",
-   "quelle": "Ruhr Nachrichten",
-   "zeit": "2026-12-21T10:10:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a1d3badb9edd1a39",
-   "k": "welt",
-   "titel": "Anstieg um 70 Prozent – Das überraschende Comeback einer längst vergessenen Handelsroute",
-   "t": "Wegen Problemen an wichtigen Wasserstraßen steigt das Interesse an der Magellanstraße deutlich. Die Route verzeichnet einen Anstieg von 70 Prozent.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/plus6b24e487c696b5361dcb35f1/magellanstrasse-anstieg-um-70-prozent-das-ueberraschende-comeback-einer-laengst-vergessenen-handelsroute.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-21T10:07:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "21560dc01e203473",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Kölner Schüler dürfen Neubau nicht nutzen - tagesschau.de",
-   "t": "Kölner Schüler dürfen einen Schulneubau vorerst nicht nutzen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUmxRcFJEQUhlZDk1TjVTbVBLSDlCWVFaRG5Nb05sU0NSclNTbEMtT3FsQWVkSy1KYURwQ0VwSlc0MzRCZUdSbGdHR3A2YTFNVWtjelZQc2dGRWlQUDU1Z1RReXo4bFZSMTVXVlFudktGRGRtQWo1STM4VV82UkRMQUdWeTNxeVVrU0VfTUxzWWN6MFRfYjA3ZHdua1Q3YUdsZ2ctc2ZUTHo0Ni1QNzZzdWp4TkVORmZGZHVkX1JJZXJ0VFVrdExSUHY1RUNnU0d4Z0FZLUNZZmFGa3M?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-21T10:07:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "1bb03ba774aee204",
-   "k": "trading",
-   "titel": "Importstopp: Russland stoppt Import von Zuckerrübensaat – KWS senkt Prognose",
-   "t": "Russland stoppt den Import von Zuckerrübensaatgut. Der S-Dax-Konzern KWS senkt deshalb seine Prognose, da das Russland-Geschäft bisher sehr lukrativ war.",
-   "e": "Eine Prognosesenkung nach dem Wegfall eines wichtigen Absatzmarktes ist für Anleger ein relevanter Firmennews.",
-   "tk": "KWS",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/importstopp-russland-stoppt-import-von-zuckerruebensaat-kws-senkt-prognose/100279393.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T10:06:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "ac84f1477111eeea",
-   "k": "trading",
-   "titel": "Traditionsverein: Aktie von Borussia Dortmund stagniert vor Rückkehr in SDax",
-   "t": "Die Aktie von Borussia Dortmund stagniert kurz vor der Rückkehr in den SDax. Vor einem halben Jahr war sie aus dem Nebenwerteindex geflogen.",
-   "e": "",
-   "tk": "BVB",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/traditionsverein-aktie-von-borussia-dortmund-stagniert-vor-rueckkehr-in-sdax/100279396.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T10:06:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "6d4aa584ee9aad60",
-   "k": "welt",
-   "titel": "BILDSTRECKE - Land unter: Heftige Unwetter treffen Ecuadors Küstenprovinzen",
-   "t": "In Ecuadors Küstenprovinzen Santa Elena und Manabí richten anhaltende Unwetter schwere Schäden an. Die Regierung hatte bereits den Notstand ausgerufen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/panorama/land-unter-heftige-unwetter-treffen-ecuadors-kuestenprovinzen-ld.10098464",
-   "quelle": "NZZ",
-   "zeit": "2026-12-21T10:05:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "d61424235cd4784a",
-   "k": "deutschland",
-   "titel": "Länderranking: Hamburg bei Investitionen top – wie heißt der große Verlierer?",
-   "t": "Im Länderranking zu Investitionen liegt Hamburg mit 1428 Euro je Einwohner vorn, Bayern folgt mit 1265 Euro. Ein Bundesland kommt nur auf 583 Euro.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/deutschland-das-sind-die-unterschiede-bei-der-investitionskraft-der-bundeslaender/100275733.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T10:04:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6560,12 +6561,12 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 11
+    "n": 10
    },
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 19
+    "n": 18
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6605,7 +6606,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 26
+    "n": 28
    },
    {
     "name": "CNBC Politik",
@@ -6630,7 +6631,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 15
+    "n": 14
    },
    {
     "name": "Fox News Politik",
@@ -6692,9 +6693,8 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6703,9 +6703,8 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 5
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6714,15 +6713,13 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 27
    },
    {
     "name": "Google News NRW",
