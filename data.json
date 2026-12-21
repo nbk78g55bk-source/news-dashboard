@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-21T16:02:01.037517+00:00",
+ "aktualisiert": "2026-12-21T16:16:42.633627+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,65 €",
-   "delta": 2.306094613930121
+   "wert": "130,76 €",
+   "delta": 2.396145902721547
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,68 €",
-   "delta": -0.0022401004343142183
+   "wert": "44,69 €",
+   "delta": 0.024618154608324616
   },
   {
    "name": "Deka S&P 500",
@@ -18,28 +18,28 @@
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "184,00 €",
-   "delta": 2.2335839359317378
+   "wert": "184,34 €",
+   "delta": 2.4224938192916046
   },
   {
    "name": "Deka DAX",
-   "wert": "224,80 €",
-   "delta": 2.2282884217915244
+   "wert": "225,20 €",
+   "delta": 2.4101892908694467
   },
   {
    "name": "Bitcoin",
-   "wert": "45.139 $",
-   "delta": -2.572081595329266
+   "wert": "45.148 $",
+   "delta": -2.887119380060464
   },
   {
    "name": "Ethereum",
-   "wert": "1.480 $",
-   "delta": -3.3458690442665313
+   "wert": "1.478 $",
+   "delta": -3.8174186331979962
   },
   {
    "name": "Gold",
-   "wert": "3.641 $",
-   "delta": -0.9951304634589597
+   "wert": "3.645 $",
+   "delta": -0.8999674603068164
   },
   {
    "name": "Fed Funds",
@@ -50,52 +50,52 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.356",
-   "delta": 0.7454795399275849
+   "wert": "7.343",
+   "delta": 0.5692102867601578
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.832",
-   "delta": 0.020495502972806
+   "wert": "27.766",
+   "delta": -0.22013258511208722
   },
   {
    "name": "DAX",
-   "wert": "25.760",
-   "delta": 1.1598292654735332
+   "wert": "25.776",
+   "delta": 1.220383249940049
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,29",
-   "delta": -0.5750396386325574
+   "wert": "17,21",
+   "delta": -1.0350741573664668
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,02 %",
+   "wert": "5,03 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "45.139 $",
-   "delta": -2.572081595329266
+   "wert": "45.148 $",
+   "delta": -2.887119380060464
   },
   {
    "name": "Ethereum",
-   "wert": "1.480 $",
-   "delta": -3.3458690442665313
+   "wert": "1.478 $",
+   "delta": -3.8174186331979962
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": -3.681386136376924
+   "delta": -3.6181791757048463
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,26 $",
-   "delta": 0.012307692307689244
+   "wert": "81,61 $",
+   "delta": 0.4430769230769238
   },
   {
    "name": "EUR/USD",
-   "wert": "1,0704",
+   "wert": "1,0707",
    "delta": null
   }
  ],
@@ -132,6 +132,166 @@
  },
  "items": [
   {
+   "id": "60b945a20435d854",
+   "k": "deutschland",
+   "titel": "Umfrage: Wollen die Bürger den ÖRR, und wenn ja, wie viele?",
+   "t": "Laut einer Umfrage sind 54 Prozent der Bürger dafür, dass der öffentlich-rechtliche Rundfunk bleibt, wie er ist. 37 Prozent wollen ihn umfassend reformieren.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/wie-viele-buerger-wollen-den-oerr-eine-umfrage-gibt-antworten-201796424.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-21T16:10:19+00:00",
+   "tag": null
+  },
+  {
+   "id": "d34bd1233643eb7c",
+   "k": "trading",
+   "titel": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "t": "Das Repräsentantenhaus stimmt über ein Exportkontrollpaket ab, nachdem der Senat am Wochenende zugestimmt hat. Es soll den Zugang ausländischer Akteure zu KI-Chips einschränken.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 7,
+   "x": "Der Auslöser ist das Exportkontrollpaket für KI-Chips, das nach der Senatszustimmung nun im Repräsentantenhaus abgestimmt wird. Die Meldung nennt keine konkrete Kursreaktion, der Grund für eventuelle Bewegungen ist also nur der Regulierungsschritt selbst. Kurzfristig wirkt das eher neutral bis leicht belastend, weil Umsätze mit China betroffen sein könnten, aber Umsetzung und das US-China-Handelsabkommen sind noch offen. Wichtig sind die endgültige Abstimmung und mögliche Reaktionen aus Peking. Die Schwankungen bei Einzelwerten können kurzfristig groß ausfallen.",
+   "r": "neutral",
+   "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-21T16:10:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "42cd18bbb5b551c3",
+   "k": "trading",
+   "titel": "Märkte Insight: Ein finsteres Jahr für Krypto-Aktien",
+   "t": "Die größten börsennotierten Krypto-Werte in den USA haben zweistellige Verluste verbucht. Krypto-Treasuries wie Strategy trifft es besonders hart.",
+   "e": "Die Entwicklung der Krypto-Aktien hängt eng am Bitcoin-Kurs und an der Frage, wie sich Firmen mit Bitcoin-Beständen finanzieren.",
+   "tk": "MSTR, COIN",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/maerkte-insight-ein-finsteres-jahr-fuer-krypto-aktien/100279071.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T16:08:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "b9dea9211fbae414",
+   "k": "trading",
+   "titel": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
+   "t": "Micron verlor am Montag mehr als 2 Prozent und setzte damit den Freitagsverlust von 6 Prozent fort. Das Unternehmen hatte zuvor starke Quartalszahlen und einen starken Ausblick vorgelegt.",
+   "e": "",
+   "tk": "MU",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-21T16:08:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "c0329d243f714609",
+   "k": "welt",
+   "titel": "Ausschreitungen an unbewilligter Demo in Lausanne: Ermittlungen wegen Landfriedensbruchs eingeleitet",
+   "t": "Bei einer unbewilligten Kundgebung in Lausanne kam es zu Sachbeschädigungen und Gewalt gegen die Polizei. Die Behörden haben Ermittlungen wegen Landfriedensbruchs eingeleitet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/schweiz/ausschreitungen-an-unbewilligter-demo-in-lausanne-ermittlungen-wegen-landfriedensbruchs-eingeleitet-ld.10098755",
+   "quelle": "NZZ",
+   "zeit": "2026-12-21T16:07:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "63bd7e866eed344c",
+   "k": "usa",
+   "titel": "Neue Regeln könnten Universitätssport in den USA grundlegend verändern",
+   "t": "Der US-Senat hat einer weitreichenden Reform des Universitätssports zugestimmt. Vorgesehen ist unter anderem eine Begrenzung internationaler Spieler.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/sport/article6b28ec64b95cbfb855ace5d0/us-sport-historische-reform-mit-folgen-trump-baut-den-sport-um.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-21T16:05:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "06a14bb34111faf7",
+   "k": "trading",
+   "titel": "Alphabet-Aktie an der NASDAQ fester: Erholung nach dem Oktober-Einbruch und was Analysten erwarten - Finanzen.net",
+   "t": "Die Alphabet-Aktie notiert an der NASDAQ fester und erholt sich vom Oktober-Einbruch. Die Meldung nennt außerdem Analystenerwartungen.",
+   "e": "",
+   "tk": "GOOGL",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSlNLLUZra0lFYndCcE5Pb1gxNE4xc3VEWEdkZGp4YWYwUnNoeWNOZGJ3cGhLeTdnNnB5eUpSVGZEMGlESU1hV0c3VTN6dWwwMkJIZE4xcDJ6UVVFNk5MdzJBMGxnaGJISGwxQk5sSG9yNmFOQ2VQWlJsUnVsVjdQa3EyQm1tYUtiU005RTNZNzgwTVowRUN3N1pVcG9scVZYWFVSNHV5NXBZNTE5bHd4NGt0N0twVTFFekVVMmpQV1o2MnhzVWx5WGVCMTBxbndFSXJtUF9jUFJ6ckVhYlpfaFBjRWNDMVF4bWc?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-21T16:02:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "fff53ff6637fdcb1",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Diebesbande verurteilt - Angeklagter bricht zusammen - n-tv.de",
+   "t": "Eine Diebesbande wurde in Nordrhein-Westfalen verurteilt. Ein Angeklagter brach im Gerichtssaal zusammen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObWdkU040bzRqczgxc2tjM1UyMlJFbE81TndrcjVQOUdmWXJ1Y2d4U2lPbWVQaVNhRFc5eThNbS1xQUN0SFJhdUw5eDY5aXpWMC02NHJDM0VUcWRSbUZJQ3hMa0lpUWNydU9pWENLUmV5MVFUcTJXVjdJbUhoMlpBNW9ZdjlRcFNDLUxfWlZTMzI2Y0RWUzJ3a2ZUS1VvNTE5czNENHNtaDA0ZktCdWE5bDFKSW1pZUxF?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-21T16:01:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "b56cef925d7349fc",
+   "k": "usa",
+   "titel": "Trump verliert Rückhalt: Republikaner wenden sich ab - Kleine Zeitung",
+   "t": "Republikanische Politiker wenden sich von Trump ab, wie die Kleine Zeitung berichtet.",
+   "e": "Die Abwendung von Teilen der Republikaner kann Einfluss auf die politische Lage in den USA vor den nächsten Wahlen haben.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFpkWWZhMVlsbUpoT01TT2JrUVpWaVI2MVAwSnNPcDFYcHJFcmoxVmpfUFhWYnpTMjdLcmQ4Z2RWMlk5T1JUZXVtMmRHTktqazF4SXFTYktZNl9rY3JwSXNiVlhFSUdYbG1wRHpWOGFDT2xMelozUWV0VGdHUFVGNndMMU5QWEVsTTVidHVTclZ5UzNxWmNoU253eXFqczhuTUE?oc=5",
+   "quelle": "Kleine Zeitung",
+   "zeit": "2026-12-21T16:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "407ddff922663053",
+   "k": "nrw",
+   "titel": "Peterstraße in Iserlohn: „Wohl fühle ich mich schon lange nicht mehr“ - Ikz-online",
+   "t": "Eine Anwohnerin schildert, dass sie sich in der Iserlohner Peterstraße schon lange nicht mehr wohlfühlt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbU9xTDRKd09Zc3p2bi1SelZLVVRRRFI5d1BXazVqek1XOGxPaWhGdkszV2ozczFSQWROd3ltelFDV1hBYkhaWFd5WUpkV05NTmVyZlM1eXo5ZVpTMFdld0FqQU5xOV84WE1PUEdmR0xsZDctVDNERlNkN29JZjNkbGhjTlJtbDJjSERPVW9aSmY3QVVhbW9pYXpGOXhFMFp5ZEV1R1F6WEhacnFJOG5HQ004d0I5YWRfb2RTNHBnWU15WXVQLVBVUkQtbUF5Zw?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-21T16:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "3663a1923b5d7c59",
    "k": "trading",
    "titel": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
@@ -161,6 +321,38 @@
    "link": "https://www.nzz.ch/wirtschaft/ki-modell-ausser-kontrolle-experimentelle-agenten-von-open-ai-trainieren-tochter-ki-und-organisieren-eine-hochzeit-ld.10098438",
    "quelle": "NZZ",
    "zeit": "2026-12-21T15:55:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "5a9fe32edd6401e0",
+   "k": "finanzen",
+   "titel": "TREASURIES - US-Renditen steigen, da Fed-Kurs und Risikobereitschaft belasten - MarketScreener Deutschland",
+   "t": "Die US-Renditen steigen, da der Kurs der Fed und die geringere Risikobereitschaft die Märkte belasten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVk9LbkhEUkJHUU5TSFU1VGdHWVlza1RwRzRaVFZYQzh4alRwU25FQ3JySjdXSzZyVjJBWGkwRExDOWVneS1EOXc2eXplLXQ0WXlabDdVRzhVZ3N4em9jeXBabWM2UVBrRklKR1Jsa3BDVVFWSnduUUZBWjVpVndJTEtfVUFiOHp0T1ZVVHZuaDJRdENiZGdTWFJWcXhJOVktQmM0SjVINVhscFBtUkVOV1h1akt0Ql9tdWlpZEtJYlFEdlRHQV9EWlRLOWw3eDFNeHpaSjFnUQ?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-12-21T15:54:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "b58601082d2c6b26",
+   "k": "welt",
+   "titel": "Today: Was ein russischer Anschlag in Serbien für Europa bedeuten würde",
+   "t": "Die Explosion einer serbischen Sprengstofffabrik könnte von einem russischen Geheimdienst verursacht worden sein. Dies ist bisher nicht bewiesen.",
+   "e": "Ein solcher Vorfall würde die Abhängigkeit Europas bei Sprengstoffen und Munition in den Fokus rücken.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/audio/today/today-was-ein-russischer-anschlag-in-serbien-fuer-europa-bedeuten-wuerde/100279545.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T15:51:45+00:00",
    "tag": null
   },
   {
@@ -273,6 +465,22 @@
    "link": "https://www.foxnews.com/politics/trump-brags-pro-impeachment-republicans-thomas-massie-trump-graveyard",
    "quelle": "Fox News Politik",
    "zeit": "2026-12-21T15:38:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "d0cf90f3299f559a",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Explosion in Mehrfamilienhaus: Mutmaßlicher Verursacher tot - n-tv.de",
+   "t": "Nach einer Explosion in einem Mehrfamilienhaus wurde der mutmaßliche Verursacher tot aufgefunden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQk5RM0pKREFEd0hyUFMzeG1nUmthNmRvQTBpcVczNEdtdXRhR05pV0pKVGRfQTNseGlTYnM1bG9NTm9uN1ZnQ2FOSHI2Y29uQjI3QXdlSTVWeFJ3dndZMnNfNi1HbGcyM1lwWWNJamNBVWk4eC0yd0xTNkZVQk5UcTA1bWtJV3EzejdYNUhaQlV4a2hEZXpFMmxTM3FuY0FIU1dxX2pfN2ozaWRveGxHc25kVHBtY0RtYUN2X0J2cjh6VkQ2?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-21T15:37:40+00:00",
    "tag": null
   },
   {
@@ -1573,6 +1781,22 @@
    "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
    "quelle": "Decrypt",
    "zeit": "2026-12-21T13:35:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "811a8a0c34b69440",
+   "k": "trading",
+   "titel": "Stock Market Today: Futures Rise After 3 Days of Big Gains for Major Indexes - Yahoo Finance",
+   "t": "Die Futures steigen nach drei Tagen deutlicher Gewinne bei den großen Indizes.",
+   "e": "",
+   "tk": "SPX",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXoxYVBJZmQxUTRUT2xjSUZHRW1vOUdtYWQxSjRIME5tb24zVHdwY19mQWliTGtmUGxEd01DNS1TZTNkVWUzMmZlbjlzY2pYV3E0Y2N1MmFlNUFaNW5jY21LUWxhTVRjcG5JV1hkeGo3c19WRFI3SUxaOVJTRF85Y0JLdjJLdWhnSWg1a2FDcjNGcWo0dzRPZUMyUHU?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-21T13:34:02+00:00",
    "tag": null
   },
   {
@@ -6319,230 +6543,6 @@
    "quelle": "n-tv.de",
    "zeit": "2026-12-21T07:41:17+00:00",
    "tag": null
-  },
-  {
-   "id": "07c712979f7823b9",
-   "k": "trading",
-   "titel": "SCHOTT Pharma-Aktie: Jefferies hebt Kursziel an, bleibt bei Hold - Finanzen.net",
-   "t": "Jefferies hebt das Kursziel für die SCHOTT-Pharma-Aktie an und bleibt bei der Einstufung Hold.",
-   "e": "",
-   "tk": "SHP",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV1dnTUZBODZHOFZOUTBDSTQxNFlsWFV0bHZGZmJoVkNmbC1QamhiMnE0MHcyQXlVLWRHbTJoRGdjMDVmcll2Tlc2RndZRllIelpFMU5pWnBqcjg4aEk2VkI1VkNtWDg1Z3YyMk1PSGVfaGFoLVZ0NVlhSDhaaGZvcW15UXNTaDA2M3I5WXJfbWFQS2FzLTVqLW5mMnhkREJ2aE9Famt5Q2dYdjFoc3p0S0V0Q1drRzRoT2txREJBWW5aTkVG?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-21T07:41:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "61edfb8c4c283d3b",
-   "k": "finanzen",
-   "titel": "Treasury yields hold steady as holiday-shortened week begins",
-   "t": "Die US-Anleihenrenditen bewegen sich zum Wochenstart kaum. Anleger blicken auf eine verkürzte Handelswoche und eine wichtige Inflationszahl.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-21T07:40:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "8b915c4c106cdd32",
-   "k": "trading",
-   "titel": "Business-Ticker: „Tiefes Misstrauen gegenüber Erneuerbaren“: Windkraft-Managerin teilt gegen Reiche aus",
-   "t": "Die Ratingagentur Moody's hat den Ausblick für Volkswagen auf negativ gesenkt.",
-   "e": "",
-   "tk": "VOW3",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-windkraft-managerin-baerbel-heidebroek-teilt-gegen-katherina-reiche-aus-faz-200452404.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-21T07:34:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "64d109ff3ad458de",
-   "k": "trading",
-   "titel": "Warum steht Bitcoin am ersten Weihnachtstag vor einem Test über 9,8 Milliarden Dollar? - Cryptonews.net",
-   "t": "Laut Cryptonews.net steht Bitcoin am ersten Weihnachtstag vor einem Test der Marke von 9,8 Milliarden Dollar. Der Anriss nennt dafür keine klare Begründung.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsVlFTUF8xZkw1VjFQOXVISHdHaTRZdEV6UDRQTVEzOThnZFRaV2N4S1NnY0JHeVpsV3VTLWZEQVNtbmViaTZkU2dHQnR3T2RtOHNQR2xhZlRmVEFk?oc=5",
-   "quelle": "Cryptonews.net",
-   "zeit": "2026-12-21T07:33:27+00:00",
-   "tag": null
-  },
-  {
-   "id": "146c3f720ed5b542",
-   "k": "nrw",
-   "titel": "Jugendliche in Menden vergewaltigt – Polizei sucht unbekannten Mann - come-on.de",
-   "t": "In Menden (Märkischer Kreis) wurde eine Jugendliche vergewaltigt, die Polizei sucht einen unbekannten Mann.",
-   "e": "Lokaler Fall im Märkischen Kreis, nahe Iserlohn.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTkoxLTBYQmFzX1diS3piOC1TZ183TmpsdjFKZW5tY2VZaU9JZVFuTjJPWTd4NW5CekhfMkJodUxHUDB0U0VwcmcwS3AzWXdZVVRRTlVaUGY4MXYtMzA1SkNBLVBxTnl3QmRja0RpSGM2UkF4LUVEbEdEUWFHYWo2UUtvdE5IS1p6clk2SDZQNHpOUzhseFhQSW8yd3N0NzB5VDdPSUFNUVBQMURfUlJNMTBKUGh5RmluVXlZUEtvbw?oc=5",
-   "quelle": "come-on.de",
-   "zeit": "2026-12-21T07:31:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "782379bafb1c4aee",
-   "k": "finanzen",
-   "titel": "Zinspläne der Fed für 2027: Warum die US-Anleihemärkte vor einem geldpolitischen Fehler warnen - Frankfurter Rundschau",
-   "t": "Laut Bericht warnen die US-Anleihemärkte vor einem geldpolitischen Fehler der Fed bei ihren Zinsplänen für 2027.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUVaNVZoUlZVS0dFalhKUEZGUnFKc1NxN3ZzZDJSNTdMLWlNRnFscTFCcWtSd3AwQkc0Z3ZTTF9DLW1SbXhVaFZLaFdfQkFSd3pldDRCT1hYSTl3QkRkU1cwLVFZYjJ5VmpKeUg5RGgyeXU4SUVKMDQxYjJRVE9pRlhOMEFkWXEwM2xLcDVtODB6alV1VFAtV1VGTDRxbmZDb0lybm9MTVpLLXM?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "zeit": "2026-12-21T07:30:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "f24d097ef00ecdeb",
-   "k": "welt",
-   "titel": "Übliches Vorgehen: Eisbären auf Island gesichtet – Jungtier erschossen",
-   "t": "In Island wurden zwei Eisbären nahe einer Ortschaft gesichtet, ein Jungtier wurde erschossen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/gesellschaft/tiere/eisbaeren-auf-island-gesichtet-jungtier-erschossen-accg-201794835.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-21T07:27:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "f57975006ac009c1",
-   "k": "trading",
-   "titel": "thyssenkrupp-Aktie: Jefferies senkt Kursziel, bleibt aber bei Buy - Finanzen.net",
-   "t": "Jefferies hat das Kursziel für die thyssenkrupp-Aktie gesenkt. Die Einstufung bleibt bei Buy.",
-   "e": "",
-   "tk": "TKA",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTBxVW9RMXk5SUljcEpENzNlSTRJdDJxSHREdEJXdG10SDJFTFcwaGRJckFEak1YVWpYMlFva051dVNHX0hHdm1CRnpJMWNMb2tzWnowNEQwNXNuZmdaLUlabXFsc2l2MUNqTThCZ1FtSm9oendBRXZrVE9salFXRmVHdVFTX1JoT0ducGRGRW1kNUF1VVhlTVFlVWF1MnB4VndSTXdYendERDhVNHpYQnlXSFluSkhPTkloanZFRFJ6UXB4cGtSS0hR?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-21T07:27:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "d282da38dce8e289",
-   "k": "finanzen",
-   "titel": "EZB-Review: Experten uneins über den nächsten Zinsschritt - e-fundresearch.com",
-   "t": "Experten sind sich uneins, welchen Zinsschritt die EZB als Nächstes gehen wird.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVng2SEhBMElaRmRncGp4VzlEQXZmVW11TkdZRzM2UmM4OU5xdEVGQjZ6NzZ1b1R2MU8tRUhYV1F5V2dYN0dxSjE5TGZTcWE0OFlvMXM3TENmNlRNQUFvVURzSHp3bnVDaHVDdE9saWJ1MzJNWlBzSkVHb0ZRN1IzUzlCc3NEZWtJOGh5Qm5aOFo1dndHRDhLeVduQ3lBS0ZXX0wtSGctQml5Vms?oc=5",
-   "quelle": "e-fundresearch.com",
-   "zeit": "2026-12-21T07:25:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "4cd011d85c4d58d1",
-   "k": "usa",
-   "titel": "Donald Trump: Verbündeter warnt US-Präsident vor massivem Angriff - News.de",
-   "t": "Ein Verbündeter warnt US-Präsident Donald Trump laut News.de vor einem massiven Angriff. Die Kurzmeldung nennt keine Details zum Anlass.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPckRpYk92U29FSGFtVVpjX1pxOTNmRXBFbVJZaTlDLU1hd01QLTdtRjJZTlJOVjdDbzBvVVQzTFBKMGhWM21mVm9UZTlvVzVTMUM3V3lnNXZGbjlyaUhNb1hvbVpsMGhKTU1fLUNvOG9FNlNybUJiX25fY2IyeTVzVmNNQWM1a2d1WEVRdmtPYVdKc05RZVpkdG9yNDdTZF8yRXdvdDlNWnJSemd3TEZTdl9ESmJpVHVka3hlM0g1MHB4RU9ES21hX25uVjVkRkJpYnJ5eTdwNVI4U2FnNkNLdUhqMVkwM1JlUHJodXhqREZ3Zw?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-21T07:23:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "d6344d9bcd6a3586",
-   "k": "welt",
-   "titel": "War, upsets and upheaval: Defining geopolitical moments of 2026",
-   "t": "CNBC blickt auf die geopolitischen Ereignisse des Jahres 2026 zurueck, darunter der Krieg im Iran und Wahlergebnisse in mehreren Laendern.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-21T07:22:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "91331e014299026b",
-   "k": "nrw",
-   "titel": "News, Nordrhein-Westfalen, Regional: 24-Jähriger kommt bei Billerbeck von L580 ab - tixio - Nachrichten",
-   "t": "Ein 24-Jaehriger ist bei Billerbeck von der Landesstrasse L580 abgekommen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ3drb3hvb0xqVU9Xb3ZueElHZHNjWThXdFJMdzQwUEdWWkN2dWJKX2dRbklBQkpzSmUwLVVPdXRaZG5mYVVveHBJX3ZadTJjdnZ4Sk96TXh4SDBXTTJaWl9nRGt3REczZmExNXhienJ0M1Jkb01MNmRuZnBab1NXbExXSzVMZw?oc=5",
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-12-21T07:22:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "73f44ee77e15d840",
-   "k": "trading",
-   "titel": "Solana Kurs: ETFs holen 460.330 Dollar, XRP-Fonds verlieren im Dezember 36 Millionen – Wo bleibt das Geld? - AktienCheck.de",
-   "t": "Solana-ETFs verzeichnen laut Meldung Zufluesse von 460.330 Dollar, waehrend XRP-Fonds im Dezember rund 36 Millionen Dollar verloren haben.",
-   "e": "",
-   "tk": "SOL, XRP",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQW8wLTc1cVcwTjJYa1VIaTN4aFQ3VnIyZmY0Mno1OC1ic0tTdEZKc1cwXzhrV2hKLWtVd01heGVJMHFsa004emo4dl8xcFQ4VVpycU96R016SktSRi1vcUxRUnh0MDVraWpnUjB6SWhHTURmM3BiYlVYM2dPVkRsNGs2dmRNZ3B3eVFjUlZ3?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-21T07:20:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "3700ea83725ff2a2",
-   "k": "trading",
-   "titel": "Coinbase Aktie: CLARITY Act scheitert bei 49:50, im Januar übernehmen die Demokraten – Wer schreibt jetzt die Krypto-Regeln? - AktienCheck.de",
-   "t": "Der CLARITY Act, ein Krypto-Regulierungsgesetz, ist im US-Senat mit 49:50 Stimmen gescheitert. Ab Januar stellen die Demokraten die Mehrheit.",
-   "e": "",
-   "tk": "COIN, BTC",
-   "p": false,
-   "s": 7,
-   "x": "Ausloeser ist das knappe Scheitern des CLARITY Act im US-Senat; eine konkrete Kursreaktion ist in der Meldung nicht belegt. Die Regulierung von Krypto-Firmen bleibt damit unklar, und die neue Mehrheit ab Januar koennte den Gesetzesweg neu oeffnen. Kurzfristig spricht die Unsicherheit eher fuer Schwankungen als fuer eine klare Richtung. Bei hohem Hebel sind schnelle Ausschlaege moeglich.",
-   "r": "neutral",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ0NGdGQxdEI1WjNEam40SWhrMUc1em8zR0pkZXJBTWZoV18wQjhhVFA4N2N2M1FhQmhub1VfY0laUUgwc3RYY1BTZ0stRE0wQVB2VGVtemFfYXdVQ1k2RXE2cnNoVENUZnkzQjBISmdwbTBVQlNULVJ2X3daU2ZJN3RhU2FJV1FHQ3A1VmRXdzI4THZid2NVTURMWUtpQQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-21T07:20:12+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6555,7 +6555,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "Tagesschau Ausland",
@@ -6625,7 +6625,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "Fox News Politik",
@@ -6687,9 +6687,8 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6703,9 +6702,8 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6715,30 +6713,27 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 26
+    "n": 25
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
   "markt": [
