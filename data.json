@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21T20:46:09.790919+00:00",
+ "aktualisiert": "2026-12-21T21:01:20.829189+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.567 $",
-   "delta": -4.668384809375166
+   "wert": "44.668 $",
+   "delta": -4.094731119230361
   },
   {
    "name": "Ethereum",
-   "wert": "1.464 $",
-   "delta": -5.525485072934263
+   "wert": "1.470 $",
+   "delta": -4.851086991305372
   },
   {
    "name": "Gold",
    "wert": "3.634 $",
-   "delta": -1.1990511844992557
+   "delta": -1.180018583868836
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.343",
-   "delta": 0.566881943866715
+   "wert": "7.349",
+   "delta": 0.6539893603503932
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.813",
-   "delta": -0.050332003233455325
+   "wert": "27.898",
+   "delta": 0.2557115344162364
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,00",
-   "delta": -2.2426647690430013
+   "wert": "17,01",
+   "delta": -2.1851604542012515
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.567 $",
-   "delta": -4.668384809375166
+   "wert": "44.668 $",
+   "delta": -4.094731119230361
   },
   {
    "name": "Ethereum",
-   "wert": "1.464 $",
-   "delta": -5.525485072934263
+   "wert": "1.470 $",
+   "delta": -4.851086991305372
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -5.851792087650065
+   "delta": -5.05211994050043
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,75 $",
-   "delta": 0.6153846153846176
+   "wert": "81,69 $",
+   "delta": 0.54153846153846
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "f571149d0062dc66",
+   "k": "deutschland",
+   "titel": "Berlin: Polizei nimmt Dutzende Vermummte an ‚Rigaer 94‘ fest",
+   "t": "Die Berliner Polizei hat nach der Räumung der Rigaer Straße 94 Dutzende vermummte Personen festgenommen. Seit der Räumung vor knapp einer Woche kommt es weiterhin zu gewaltsamen Auseinandersetzungen mit linksextremen Aktivisten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/polizei-in-berlin-nimmt-dutzende-vermummte-an-rigaer-94-fest-201797568.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-21T20:55:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "b711005ce5823f34",
+   "k": "usa",
+   "titel": "Olympian Seeks $3.3 Million Over Reflecting Pool Arrest",
+   "t": "Der Olympia-Teilnehmer David Hearn verlangt laut Bericht 3,3 Millionen Dollar, nachdem er nach einer Festnahme am Reflecting Pool strafrechtlich verfolgt wurde. Die Klage behauptet, die Regierung habe schon früh Belege gehabt, dass Schäden am Beckenbelag auf fehlerhafte Sanierungsarbeiten zurückgingen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/us-news/olympian-seeks-3-3-million-over-reflecting-pool-arrest-e9626ae4?mod=rss_usnews",
+   "quelle": "WSJ USA",
+   "zeit": "2026-12-21T20:53:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "16d2aef6679a6d67",
+   "k": "trading",
+   "titel": "JPMorgan extends blockchain deposit services to Japanese lenders",
+   "t": "JPMorgan erweitert seine Blockchain-Einlagendienste über Kinexys auf japanische Banken. Bisher wurden blockchainbasierte Zahlungen in Japan vor allem Firmenkunden angeboten.",
+   "e": "",
+   "tk": "JPM",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-21T20:38:35+00:00",
+   "tag": null
+  },
   {
    "id": "c0b4f04236bce78d",
    "k": "welt",
@@ -345,6 +393,25 @@
    "tag": null
   },
   {
+   "id": "794a86cc3e9f21d1",
+   "k": "finanzen",
+   "titel": "\"Daheim genügend Bargeld haben!\" – EZB-Aufseherin warnt - Heute",
+   "t": "Eine EZB-Aufseherin rät den Bürgern, zu Hause ausreichend Bargeld vorrätig zu haben. Die Warnung zielt auf die Krisenvorsorge im Falle von Störungen bei digitalen Zahlungssystemen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORjFEUnk1WVhBZUY2anVsTENmRVZBd3lBN2FiaDgweDVoOG1JR1hzV1JMRmhXcWZPMi1MR05WSlJXU21CaUVZbzJZeXVkdmhueVdMTVJSaUpJc2J5aVZnSG1idlV4ckg3amFIR2ZIam5oOWlUeHphaE9FOE1HSFhYanhCMlJ1cERQSi05Mw?oc=5",
+   "quelle": "Heute",
+   "zeit": "2026-12-21T19:47:00+00:00",
+   "tag": null,
+   "auch": [
+    "WEB.DE"
+   ]
+  },
+  {
    "id": "679c1ea038ef9c30",
    "k": "nrw",
    "titel": "Nordrhein-Westfalen: Datenklau: DAAD in Bonn schaltet nach Cyberangriff Plattformen ab - tagesschau.de",
@@ -538,6 +605,22 @@
    "tag": null
   },
   {
+   "id": "12cf09dd48165471",
+   "k": "trading",
+   "titel": "Coinbase Aktie: SEC kippt die Order Protection Rule – was das für tokenisierte Aktien und Krypto-Aktien heißt – wer profitiert am Ende? - AktienCheck.de",
+   "t": "Die US-Börsenaufsicht SEC hebt die Order Protection Rule auf. Die Meldung erörtert, was das für tokenisierte Aktien und Krypto-Aktien bedeutet.",
+   "e": "Die Aufhebung einer Marktregel der SEC berührt die Struktur des Handels mit tokenisierten Aktien und Krypto-Plattformen direkt.",
+   "tk": "COIN",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWW85TWhfS3dBMmFvak5EM3hlMHpNSXlfblM3UWtzelZ4YnY2Smw2RXh2MDF4Y1pLc2QxRUVQYXVZUmJTUVZWX0MyMUVBR2FaWTlfUkJ5NlNXQTNqVXROcXdib2FPQkxNM1dnd0NiZktQVUhLV0dlOHk1RFhSZV80NTdnZkFCbnExOGQ0RUZvcklYVEIwSGg0RFpxZw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-21T19:23:35+00:00",
+   "tag": null
+  },
+  {
    "id": "d204307b60390bae",
    "k": "trading",
    "titel": "Zcash Kurs: ZEC hält 650 Dollar, Grayscale-ETF sieht Zuflüsse – kaufen Fonds, während Händler verkaufen? - AktienCheck.de",
@@ -565,22 +648,6 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUmlJbWd4c2M1YmEzLWNqdzNyamt2Vkh6R1o0cmlPXzZwa2RvN2ZXcGhGRjU3QXFxVG1CRnpKaE52Q0RtN1hVVTVVWktZRzZ2TE01S2stUzJhMjNOVG51eUlVRlZtU2FfVk1qc0ZSeUdEV0xvQ1R3U2hkTWFtZDJlZ1RUVmZjVTVUR0hwQUc0QzZ5Z2tv?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-21T19:23:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "12cf09dd48165471",
-   "k": "trading",
-   "titel": "Coinbase Aktie: SEC kippt die Order Protection Rule – was das für tokenisierte Aktien und Krypto-Aktien heißt – wer profitiert am Ende? - AktienCheck.de",
-   "t": "Die US-Börsenaufsicht SEC hebt die Order Protection Rule auf. Die Meldung erörtert, was das für tokenisierte Aktien und Krypto-Aktien bedeutet.",
-   "e": "Die Aufhebung einer Marktregel der SEC berührt die Struktur des Handels mit tokenisierten Aktien und Krypto-Plattformen direkt.",
-   "tk": "COIN",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWW85TWhfS3dBMmFvak5EM3hlMHpNSXlfblM3UWtzelZ4YnY2Smw2RXh2MDF4Y1pLc2QxRUVQYXVZUmJTUVZWX0MyMUVBR2FaWTlfUkJ5NlNXQTNqVXROcXdib2FPQkxNM1dnd0NiZktQVUhLV0dlOHk1RFhSZV80NTdnZkFCbnExOGQ0RUZvcklYVEIwSGg0RFpxZw?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-21T19:23:35+00:00",
    "tag": null
@@ -4981,22 +5048,6 @@
    "tag": null
   },
   {
-   "id": "e232a07cd92cb53e",
-   "k": "finanzen",
-   "titel": "EZB-Aufseherin: „Menschen sollten genug Bares zuhause haben“ - WEB.DE",
-   "t": "Eine EZB-Aufseherin rät den Menschen, genug Bargeld zu Hause zu haben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUFUcHFJWUZvRG45NWpaRURoSnVrc3o1TVU1d1llUmlpQktoRkNKT1pIdE93cGN5NjFySTNUeElra0NPSFJ0NktHTkpISFA2cW90QWM3NHRLMlhBaE12YWVFc3NWUl9ZbmhXeDBhSXJ0YjltYm1TczVDRy1NMUZkc0dRdGUwZ0h3aWk1cDZra1UzUQ?oc=5",
-   "quelle": "WEB.DE",
-   "zeit": "2026-12-21T12:15:41+00:00",
-   "tag": null
-  },
-  {
    "id": "3925cfaf859ef1dd",
    "k": "trading",
    "titel": "Infineon Aktie Prognose: Konsens-Kursziel 80 Euro bei 51 Euro Kurs – trägt der 20-Milliarden-Ausblick die Chip-Erholung? - AktienCheck.de",
@@ -6501,54 +6552,6 @@
    "quelle": "Fortune",
    "zeit": "2026-12-21T10:39:00+00:00",
    "tag": null
-  },
-  {
-   "id": "ebb5be877a628cbf",
-   "k": "trading",
-   "titel": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-   "t": "Coinbase-CEO Brian Armstrong sagt, die meisten Krypto-Token seien „Rauschen und Spekulation“ gewesen. Als funktionierend nennt er Bitcoin, Stablecoins, tokenisierte Aktien, DeFi-Kredite und KI.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
-   "quelle": "Decrypt",
-   "zeit": "2026-12-21T10:37:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "61b73be4784f7729",
-   "k": "nrw",
-   "titel": "WHU-Umzug: Wie Vallendar seine Hochschule verloren hat",
-   "t": "Die Eliteuni WHU zieht von Vallendar in Rheinland-Pfalz nach Düsseldorf. Für die 9.000-Einwohner-Gemeinde bedeutet das große Verluste.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/wochenende/bildung-warum-bringt-der-wegzug-der-whu-eine-kleinstadt-in-finanzielle-not/100267632.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T10:37:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "4de7fe57b32e93e7",
-   "k": "finanzen",
-   "titel": "+++ Geschäftszahlen +++: Abschreibung auf Valentino frisst Kering-Gewinn auf",
-   "t": "Micron übertrifft Umsatzerwartungen – aber Aktie fällt nach Warnungen +++ Insmed-Übernahme belastet kurzfristig die Geschäfte von Sanofi +++ Der Newsblog.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-abschreibung-auf-valentino-frisst-kering-gewinn-auf/24098412.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T10:36:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6631,7 +6634,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Fox News Politik",
@@ -6652,7 +6655,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "Decrypt",
@@ -6693,8 +6696,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6704,7 +6708,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6719,7 +6723,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Google News NRW",
@@ -6734,7 +6738,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Google News Fed",
