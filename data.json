@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21T19:01:50.216929+00:00",
+ "aktualisiert": "2026-12-21T19:16:08.503237+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.817 $",
-   "delta": -4.338482017834096
+   "wert": "44.789 $",
+   "delta": -4.392796231076152
   },
   {
    "name": "Ethereum",
-   "wert": "1.475 $",
-   "delta": -4.985068981106557
+   "wert": "1.478 $",
+   "delta": -4.730913617788538
   },
   {
    "name": "Gold",
-   "wert": "3.640 $",
-   "delta": -1.0440714365086312
+   "wert": "3.635 $",
+   "delta": -1.1555480973439947
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.335",
-   "delta": 0.4614217069289328
+   "wert": "7.334",
+   "delta": 0.45306706478192016
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.801",
-   "delta": -0.09150460146802875
+   "wert": "27.798",
+   "delta": -0.10429444847132041
   },
   {
    "name": "DAX",
@@ -65,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,09",
-   "delta": -1.725125935467342
+   "wert": "17,13",
+   "delta": -1.4951086761003873
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.817 $",
-   "delta": -4.338482017834096
+   "wert": "44.789 $",
+   "delta": -4.392796231076152
   },
   {
    "name": "Ethereum",
-   "wert": "1.475 $",
-   "delta": -4.985068981106557
+   "wert": "1.478 $",
+   "delta": -4.730913617788538
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -5.204285853803512
+   "delta": -4.9666487906306855
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,41 $",
-   "delta": 0.19692307692307232
+   "wert": "81,70 $",
+   "delta": 0.5538461538461492
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,86 @@
   ]
  },
  "items": [
+  {
+   "id": "08a02b8bd985b4a8",
+   "k": "usa",
+   "titel": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "t": "Medicare-Advantage-Pläne streichen Leistungen für Drogerieartikel wie Verbandsmaterial und Vitamine; die größten Kürzungen betreffen Erste-Hilfe- und Sicherheitsprodukte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-21T19:08:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "05add43e31bcf165",
+   "k": "usa",
+   "titel": "Hochul declares she's 'proud to endorse' AOC in New York Senate race",
+   "t": "Die New Yorker Gouverneurin Kathy Hochul unterstützt die Demokratin Alexandria Ocasio-Cortez im Rennen um einen Senatssitz.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/hochul-proud-endorse-aoc-new-york-senate-race",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-21T19:05:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "8bae33713cd5be31",
+   "k": "deutschland",
+   "titel": "Deep Read: Verraten statt beraten? Wie ein Cum-Ex-Mandat für die US-Kanzlei Jones Day zum Millionenrisiko wurde",
+   "t": "Drei deutsche Anwälte der US-Kanzlei Jones Day sollen ihre Mandantin, eine Mainzer Bank, im Cum-Ex-Komplex hintergangen haben. Die Angeklagten weisen den Vorwurf des Parteiverrats zurück.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/kriminalitaet-wie-ein-cum-ex-mandat-fuer-jones-day-zum-millionenrisiko-wurde/100278582.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T19:04:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "514343470768467b",
+   "k": "deutschland",
+   "titel": "„Es gibt keine gesamtheitliche Cybersicherheits-Strategie, keine Resilienz-Strategie“",
+   "t": "IT-Sicherheitsexperte Manuel Atug fordert nach der Explosion in einer serbischen Sprengstofffabrik, die kritische Infrastruktur in Deutschland besser zu schützen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b297344369371d2290f0ef5/hybride-angriffe-es-gibt-keine-gesamtheitliche-cybersicherheits-strategie-keine-resilienz-strategie.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-21T19:01:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "0937d29aa7057893",
+   "k": "trading",
+   "titel": "Top 10 Best-Performing Crypto Assets of 2026",
+   "t": "Eine Auswertung der besten Krypto-Assets 2026: Bitcoin verlor etwa die Hälfte seines Werts, der Median-Coin fiel um 65 Prozent. Einige Token mit Rückkäufen, KI- oder Privacy-Bezug legten deutlich zu.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-21T19:01:03+00:00",
+   "tag": null
+  },
   {
    "id": "33fa2bed941a5596",
    "k": "finanzen",
@@ -193,6 +278,22 @@
    "link": "https://nypost.com/2026/12/21/us-news/outspoken-rfk-jr-critic-kelly-morrison-tapped-to-replace-amy-klobuchar-in-senate/",
    "quelle": "New York Post Politik",
    "zeit": "2026-12-21T18:37:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "27a93c124549aa90",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Marienheim in Halle schließt - tagesschau.de",
+   "t": "Das Marienheim in Halle (Westfalen) wird geschlossen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS1U0UUN5ZkIzRHJZbURVekFKbGJZWXFsajlKanFXMTZBeXlGVnkyVFhjdEMwUGF2WDI3R2F5V2FxbUVIQlB6aHhzYmN6aERVSW5QTjh6Mk0xRUV1aWU0QkFWT1VycG1adHVmaFRyeTdsbkRPbEJtdS1MNVFQRFVPZWtUdWRVYk96d3hYZWh2VUx1UkQxcmFzeTFwOHlKQ1UzT01HX1QwV2lMMll0V0NuYm1LYUZNbjEtNHRXdE1RY3B6NjJ6Yl80?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-21T18:37:00+00:00",
    "tag": null
   },
   {
@@ -465,6 +566,22 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObFQ4U3VyX0o2ZUZtZVpkcUdhcUpyOUpQUlpoeGFUYTZqTERqeUJZM01lU0F0YTR4cEpjcXpReEIwNURMa2dOb2ZFNXlqRnJsUU11VmFCOGpuUWJfLTd2eG5sQnRmcThHcUhXQm8xREVROW8wZUdDMmFxeEFsdFdTdWFQTnZzQW9jeXBGaHlxM2drenRaZFRxUGVtaU5RUHBrWEx0T3ZmMjFvbTVoSjhr?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-21T17:59:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "9c717682729c4341",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: 123 Amazon-Pakete weg: Was Kunden jetzt für Rechte haben - tagesschau.de",
+   "t": "In Nordrhein-Westfalen sind 123 Amazon-Pakete verloren gegangen; die Meldung erläutert die Rechte der betroffenen Kunden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSkdlY0l2bEtoZTVhYnR0SXRicnFTMkdRWlhjellXbElfM1JLMXJFUGI2cWZUQnFwZzdWWWdITTg0NUw1aWZZWmN6V0lVWjF4b2dGT3NNS2RLQ3lVWGdVZEdCV19GcHFLNnBlazBDb25fZ2xLSk9hZ3RXbVhGbml5Q3d2ay1OVlF1U21sUDEyX0JycmF4N2gtWVp5eHFDZmVVeWlobWstcXFUeVFqUXhOdGtRa01fVkV3RFU3cGpENUtYZUhtQ0loRHJR?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-21T17:55:35+00:00",
    "tag": null
   },
   {
@@ -1028,6 +1145,22 @@
    "tag": null
   },
   {
+   "id": "72c963e880ca0989",
+   "k": "trading",
+   "titel": "Curis, Inc. Receives Nasdaq Delisting Notice and Announces Review of Strategic Alternatives - Nasdaq",
+   "t": "Curis erhält eine Nasdaq-Delisting-Mitteilung und kündigt die Prüfung strategischer Alternativen an.",
+   "e": "",
+   "tk": "CRIS",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYUZlNDhQVVE2OHZBRHpzNmdDXzBRNl9sNGF2ODIwcmYtcTNkWUZfbENsdkdTUjFzNkpkRlVwNmtCdWJ2SXVwMzQ0MzQwbEczTHg4OG1CNDJVQ1lMVWtvVjZoZGpVWW1mWWlQYW1PNk1NeHVVRkVyZVlnVzFYRGZfR0xNVFhPdmdUOXNlTnJrSG44Y3laRVJTUVJoLXZIZkdtT1d0V3BDSXd5ckVYTDFJaEhHUGRwWmVvdGc?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-21T16:38:00+00:00",
+   "tag": null
+  },
+  {
    "id": "aa5d156fdce292d9",
    "k": "trading",
    "titel": "BlackRock, Inc. Reports 13.320000 Percent Voting Stake in Rentokil Initial plc - Nasdaq",
@@ -1167,6 +1300,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZHFtQjVXZ25QS0ptTF96aVM5Y1VNcHFWVnAybFdQOFNiNzBSYi0xcVduODBISXJjTzN0YzROUnljaExwZXhYRUxBQ0lhY1UxdkZKSXFCeHF2QTdWakM2U2ZHVzB3VTdpTmhCa3MwXzNmVWlsN3NVQS1SdFZkYjFZNF9XZHh5TWFuc1g3X1JtckI?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-21T16:18:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "a2397bdf3f5c07f6",
+   "k": "trading",
+   "titel": "IRSA Inversiones y Representaciones Sociedad Anónima Reports Share Repurchase - Nasdaq",
+   "t": "IRSA Inversiones y Representaciones meldet einen Aktienrückkauf.",
+   "e": "",
+   "tk": "IRS",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclhyRnkwOGdxYnhqYkFGRjVWV25YSW10QmJ5TURqTFh1ZnlGdEljcTRJSmhKYmMwUWZtVnFVWS00QUJrTW9WVnBsMm9ZN1RKSmJqZU1sa0VodFpqZThPTWtFOUg2dEdvdWhfYlBnQ0xBN1QwRHZ5bTk4UWxCWDkzS1cyR3pFMjVXYXZrR3psa05XY3dHTXdyZjZrVWh2RU1kVDNPMWplaE9uOVFZclE?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-21T16:18:00+00:00",
    "tag": null
@@ -1951,6 +2100,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVGhzNFczTHJDMjQ5andsaUF2Zl9mOW9Od2JMM3F4WWxNYlVhNWhKd2MzSFNwN1BhMTZ0NnpUdFJDSHAydE91Mm8zTjFsRTk5aDU1LTZIMTVCeDRqMzk3bVJHc3lyVlhtTE5WZW9HMTJvRTNPdDl0QlNZUjZSaTBsUzJIRkZsSVpMV2lyQUZRbFZKUXh4ZzBXZjBmYVg?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-21T15:10:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "15c976c3f6f19680",
+   "k": "trading",
+   "titel": "NXP Semiconductors Aktie News: NXP Semiconductors am Montagnachmittag billiger - Finanzen.net",
+   "t": "Die NXP-Semiconductors-Aktie lag am Montagnachmittag im Minus.",
+   "e": "",
+   "tk": "NXPI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSy1IVFZpX0JkblFGN2dmQlVUcjFTZTFVS0dxUVFlbkdUYWhYMi1QcmxoSW5WRTdyaC1LYzNqSVRtNEJlRnllUUNnZlVzM1FaVVRMcXdlWkxTd1ZCWm1jM3Vua1ZrZVk1eWx4VXg0MlBRWHZndXBkaVl4VTZMTkZ5aWE1TGNjSkoxX08zQmFnWjZqLTI1UUg1Yzdfa1JoVXZB?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-21T15:10:36+00:00",
    "tag": null
@@ -3076,6 +3241,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0UzdEZqLUQzR0tUSk1mTTlINThqLVVjMlRnOG9tTjlDb0xpakI2VVJOSDNDUXgzRHJ6TVpIRkJaMGJjWFNfTG8zTHU3alBxM2tZTDV4U2RMZWRVNnA2NE80c1pqWW5WSW5vZU1iQUZXTlZSN2xsbjNFX0xXVjJFdUJlM1dmMzJqNWhWYXpGNnpaSDhnWG9TdmJiYzVWZXdpeThQWmR3alBScTRDVXdzVlBGQTM?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-21T13:39:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "272304c6f6c770c9",
+   "k": "trading",
+   "titel": "Pacific Biosciences of California, Inc. Appoints Ana Schrank as Chief Financial Officer - Nasdaq",
+   "t": "Pacific Biosciences of California ernennt Ana Schrank zur Finanzvorständin (CFO).",
+   "e": "",
+   "tk": "PACB",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdG5NVG41SFRGQlNvVDlnSzNYOThHN1RvMFVCMUFBUE40amQxLTBfZFo3SG5wVFVkTWtNejZzYTBWZTVTd2RhUzVUNjR2RHlON3lId2Y1NUMwbmlOZTU5V3FvZ2xMMHFRb3JrTENfYTZ3c0V5M2lLQmdUdTZoWjRudjR2d1JQLWh2UWtkQks0anBXdFVGSVNwQWFIWmxQa3E4d1pWSGgxS3BSVkdlQ1lmTg?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-21T13:39:00+00:00",
    "tag": null
@@ -6363,182 +6544,6 @@
    "quelle": "Presseportal",
    "zeit": "2026-12-21T09:49:21+00:00",
    "tag": null
-  },
-  {
-   "id": "7902a3a287d82258",
-   "k": "trading",
-   "titel": "Die schlechtesten Bitcoin-Aktien 2026: Nakamoto fällt 80 % - AktienCheck.de",
-   "t": "Eine Übersicht zeigt, dass Nakamoto 2026 rund 80 Prozent verloren hat und damit zu den schwächsten Bitcoin-Aktien gehört.",
-   "e": "",
-   "tk": "NAKA",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rZ2FLTXlyYXdPVVBOaDJrR2I3Yk4zaHBPZkZHaGFiMW4ycXA4OEYwNzRRdmo4ejBKR0hLTlVLazRfc2FUa0QzamxrOFdKRTNaZkpQeVJFNGNPLXF2TWVOTVFkOC1JdkNORzJnUjJCRHpybVZlVmR3?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-21T09:49:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "6b12d4ea43f8cbcf",
-   "k": "trading",
-   "titel": "Bitcoin: Unternehmen setzen auf Kursschwäche - Börse Global",
-   "t": "Unternehmen mit Bitcoin-Beständen setzen laut Bericht auf die aktuelle Kursschwäche des Bitcoin.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc3RGMTdkTWM2Y1B4S1U2LUJRVFV2V2NJN29FYUdjSWlTU2toaTlqVDVSN0RlMFpMcVR6RHpNSWxkRGpZenFvdGw3UVlMVEs4Ry1mS1ZSQ2kzNW5CTVVqY0tMeUlZbDhhc3NUb2tiWlNXVDlYWE5pOHoyWGVOLUdEVGZWakdLdE0?oc=5",
-   "quelle": "Börse Global",
-   "zeit": "2026-12-21T09:49:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "610853da1c8207cc",
-   "k": "finanzen",
-   "titel": "Federal Reserve Signals More 2027 Interest Rate Hikes as Trump Criticizes Hawkish Monetary Policy - Crowdfund Insider",
-   "t": "Die Federal Reserve signalisiert weitere Zinserhöhungen im Jahr 2027. Präsident Trump kritisiert die restriktive Geldpolitik.",
-   "e": "Erwartete Zinserhöhungen der Fed belasten die Risikobereitschaft an den Börsen und machen den US-Dollar attraktiver.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObVF4WG5NNXQwLTBNMWNVVkZBNC1waFRMMXZzTUVMWnA3elZCUnEzd25URFhqSk03UERjTnloUXhkZ0E3QmVJZ0lGUkNKMzdzOEpyZm85VWM1LXNIemFIUzVqMkVNU3FZcHdpcU1xcnQtM1hqdkV5MUQzN3FsM1NRaVhXTFViTDlrb0NTc0xQYm5tLVJLUm1KeDNaSUl4dzZGMGI0dWFIbE5YOWttT2M3WklpSzN1NXIwdEM4NjBtM1ZZTXpJbzEwZFM4b0xBTElQOExLLUhidV9ITXlpSUFJ?oc=5",
-   "quelle": "Crowdfund Insider",
-   "zeit": "2026-12-21T09:49:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "89af12d9f1fcc4c3",
-   "k": "deutschland",
-   "titel": "„Wir erleben eine Politik, die sich wegduckt“, sagt Ostermann",
-   "t": "Der Vorsitzende der Bundespolizeigewerkschaft, Manuel Ostermann, kritisiert nach dem vereitelten Anschlagsplan in Dortmund fehlende politische Maßnahmen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b28ef9bd2f7b28c0d09f27a/islamistische-angriffe-wir-erleben-eine-politik-die-sich-wegduckt-sagt-ostermann.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-21T09:47:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "3980ecc11ccea9d2",
-   "k": "finanzen",
-   "titel": "Häusermarkt: Die Immobilienpreis-Illusion",
-   "t": "Ein Bericht stellt fest, dass viele Indizes stabile Immobilienpreise zeigen, in der Branche aber Zweifel bestehen, ob die tatsächlichen Preise niedriger liegen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-warum-zweifeln-experten-an-der-aussagekraft-der-preisindizes/100274349.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T09:46:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "fe82d570accb75cb",
-   "k": "trading",
-   "titel": "Interview: Trade Republic verschärft Kampf ums Altersvorsorge: „Eine historische Chance für Deutschland“",
-   "t": "Der Mitgründer des Brokers Trade Republic spricht über neue Angebote für die Altersvorsorge und neue Zielgruppen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/trade-republic-das-neue-altersvorsorgedepot-ist-so-guenstig-wie-es-nur-sein-kann/100273738.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T09:46:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "cd54502692e742d2",
-   "k": "trading",
-   "titel": "Bitcoin Weakens Despite 8.65% Rebound in Nasdaq 100 Futures as ETF Outflows Weigh - bloomingbit",
-   "t": "Bitcoin verliert trotz eines Anstiegs der Nasdaq-100-Futures um 8,65 Prozent, da ETF-Abflüsse belasten.",
-   "e": "Anhaltende Abflüsse aus Bitcoin-ETFs sind ein zentraler Belastungsfaktor für den Kurs.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XZjZRbGpObG4zd1VFOXdTWi1hMTNoak84VHRkUHYtak5vZXdoUDBjR1FLS095X3M5bGwzTU55amZWc1IyLUtsWXI2ZjlMVTRJcFByeg?oc=5",
-   "quelle": "bloomingbit",
-   "zeit": "2026-12-21T09:45:54+00:00",
-   "tag": null
-  },
-  {
-   "id": "7b0442febda7f097",
-   "k": "welt",
-   "titel": "Sabotage: Polnischer Geheimdienst vereitelt mutmaßlich russischen Anschlag",
-   "t": "Der polnische Geheimdienst hat laut Innenminister einen mutmaßlich vom russischen Militärgeheimdienst GRU geplanten Brandanschlag auf ein Lagerhaus nahe Danzig vereitelt. Vier Verdächtige wurden festgenommen.",
-   "e": "Der Fall ist ein weiteres Beispiel für mutmaßliche russische Sabotage in Europa.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/sabotage-polnischer-geheimdienst-vereitelt-mutmasslich-russischen-anschlag/100279385.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T09:43:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "4b7ab207aba0a5c6",
-   "k": "welt",
-   "titel": "„Militärisch für Russland an der Front wirksam“",
-   "t": "Nach einer Explosion in einem serbischen Sprengstoffwerk steht der Verdacht russischer Sabotage im Raum. Ein Militärexperte erklärt, warum der Produktionsausfall für die Ukraine besonders wirkt.",
-   "e": "Der Verdacht ist nicht belegt, betrifft aber die Munitionsversorgung der Ukraine.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/video6b28e8278046f03a1d38f7e2/explosion-in-serbien-koennte-russland-an-der-front-im-ukraine-krieg-nutzen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-21T09:42:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "88617b0c1e78a9d2",
-   "k": "finanzen",
-   "titel": "ifo-Institut: Unternehmen planen weiteren Stellenabbau",
-   "t": "Laut ifo-Institut planen Unternehmen weiteren Stellenabbau, vor allem in der Autoindustrie, obwohl sich die Konjunkturaussichten zuletzt verbessert haben. Die Einstellungsbereitschaft sinkt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html",
-   "quelle": "Tagesschau Wirtschaft",
-   "zeit": "2026-12-21T09:42:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "9279391c3879631c",
-   "k": "finanzen",
-   "titel": "UBS: Strukturelle Faktoren stützen weiterhin die Goldnachfrage - IDNFinancials",
-   "t": "Die UBS sieht strukturelle Faktoren, die die Nachfrage nach Gold weiterhin stützen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb1JFNnlyblBZa3ZiRHRxSHVDQmw4SkdQRmE3b2pDTnBTeVJKczRjaFkzY0ctbHJZMGxqd1M2QmtMdUdCNWdnb0FaM3YzRTNlRlVJeUxHVV9UeUtNWloydjFOazlSTEVYZU1zNDFlREJNcHdkWlhTYl9MZGNRVllxOHlhWGtIeTFnUG1uUDd2eHh2b1RBbS1rcklSalF3OUVpU1pDMVJiNjRDM3l3ZVBR?oc=5",
-   "quelle": "IDNFinancials",
-   "zeit": "2026-12-21T09:40:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6616,7 +6621,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "WSJ USA",
@@ -6647,7 +6652,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 8
+    "n": 9
    },
    {
     "name": "The Block",
@@ -6694,7 +6699,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 4
+    "n": 5
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6708,15 +6713,13 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 27
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
@@ -6726,7 +6729,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "Google News Fed",
@@ -6734,9 +6737,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
