@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21T22:16:24.468718+00:00",
+ "aktualisiert": "2026-12-21T22:31:29.043661+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.945 $",
-   "delta": -3.173421697237179
+   "wert": "44.953 $",
+   "delta": -2.792349327010567
   },
   {
    "name": "Ethereum",
-   "wert": "1.477 $",
-   "delta": -4.010894105222497
+   "wert": "1.483 $",
+   "delta": -3.1614977232831
   },
   {
    "name": "Gold",
    "wert": "3.635 $",
    "delta": -1.1772996409216363
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.945 $",
-   "delta": -3.173421697237179
+   "wert": "44.953 $",
+   "delta": -2.792349327010567
   },
   {
    "name": "Ethereum",
-   "wert": "1.477 $",
-   "delta": -4.010894105222497
+   "wert": "1.483 $",
+   "delta": -3.1614977232831
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": -3.154314907614928
+   "delta": -2.5434133709773064
   },
   {
    "name": "Rohöl WTI",
@@ -132,6 +137,38 @@
  },
  "items": [
   {
+   "id": "a1c1060458004571",
+   "k": "welt",
+   "titel": "Al-Hijazi Calls for Formation of Technical and Financial Committee to Negotiate with US Federal Reserve on Lifting Restrictions - libyaupdate.com",
+   "t": "Der libysche Politiker Al-Hijazi fordert die Bildung eines technischen und finanziellen Komitees, das mit der US-Notenbank Fed über die Aufhebung von Beschränkungen verhandeln soll.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNmVQMFctcGpveDgtZUtPU3hubjZqM2N3bGpIZVloT2lMRy1BT0ZaRWVmczN1VGtmOV9fMnJpTWhDODdsOGNNWV8wY01qajVKUFVpeEdlNUZuN3ROZ1lsUGZjY2pwRjd5ejktd0gxZS1ySW1Fa3p6cVR2Qzk0UXlNQ3oyTGcyUjdKWHp0ZG5iSGdvdE1nRzM3dXA0WkpRallScTh3UkxXUWp2Qm9JZThDcGZYYXBtMTNhYVBERGtKamVIWEN5emxnN1JlM2lXaTRpS1pkSzF5Z0tpWEZJUVhvdnVXSm5XZUU?oc=5",
+   "quelle": "libyaupdate.com",
+   "zeit": "2026-12-21T22:22:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "ea5f91c57aa2539f",
+   "k": "trading",
+   "titel": "Übernahmekampf: Commerzbank-Vorstände bieten Aufhebungsvereinbarung an",
+   "t": "Vorstände der Commerzbank bieten laut Handelsblatt eine Aufhebungsvereinbarung an, im Übernahmekampf mit UniCredit deutet sich eine weitere Entspannung an.",
+   "e": "",
+   "tk": "CBK",
+   "p": false,
+   "s": 7,
+   "x": "Der Übernahmekonflikt zwischen UniCredit und Commerzbank entschärft sich laut Handelsblatt, weil Vorstände eine Aufhebungsvereinbarung anbieten. Die Meldung nennt keine Kursreaktion, der Kursauslöser ist damit nur indirekt belegt. Kurzfristig spricht das eher für Stabilisierung als für eine starke Bewegung, offen bleibt, wie UniCredit darauf reagiert. Als Nächstes zählen konkrete Vereinbarungen und offizielle Schritte der Bieterseite.",
+   "r": "neutral",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahmekampf-commerzbank-vorstaende-bieten-aufhebungsvereinbarung-an/100279578.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T22:20:42+00:00",
+   "tag": null
+  },
+  {
    "id": "075d01111aae93a9",
    "k": "usa",
    "titel": "DSA breaks with Mamdani for teaming with 'fascist' Trump to tackle subway crime, cites mass incarceration",
@@ -164,6 +201,22 @@
    "tag": null
   },
   {
+   "id": "c96a70a49756388c",
+   "k": "trading",
+   "titel": "Zai Lab Limited Enters into New Debt Facility and Guarantee Contract - Nasdaq",
+   "t": "Zai Lab hat eine neue Kreditfazilität und einen Garantievertrag abgeschlossen. Konditionen nennt die Meldung nicht.",
+   "e": "",
+   "tk": "ZLAB",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0lYVG9uSHZrZjhlWTV4cm5ZQlBVSEZlejdodHlaRjFrQ1R4eVZ1UGxWaS1aYnppcjhMSFFLTEJxeFF4TUVsMG9xZldCTkxWVkI4dWxOaXF5M25IbEx0OWdhcW1GNGQtclh2V0RzR3V5UnZoN2hraEsxcmtFcXdyam5Ib0luM1Q0dmdxUTZza3B6V1U2d0pSa0tYcw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-21T22:08:00+00:00",
+   "tag": null
+  },
+  {
    "id": "9c096c37062b91a4",
    "k": "usa",
    "titel": "Rep. Lauren Boebert resigns immediately from Congress — failing to stay through end of term",
@@ -177,6 +230,22 @@
    "link": "https://nypost.com/2026/12/21/us-news/rep-lauren-boebert-resigns-immediately-from-congress-failing-to-stay-through-end-of-term/",
    "quelle": "New York Post Politik",
    "zeit": "2026-12-21T22:05:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "e0bca40e92ac81b4",
+   "k": "trading",
+   "titel": "GoPro, Inc. Receives Nasdaq Notice Regarding Minimum Bid Price Noncompliance - Nasdaq",
+   "t": "GoPro hat von der Nasdaq eine Mitteilung wegen Nichteinhaltung des Mindestkurses erhalten.",
+   "e": "Der Mindestkurs ist Voraussetzung für die Notierung an der Nasdaq; bei dauerhafter Unterschreitung droht ein Delisting-Verfahren.",
+   "tk": "GPRO",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMjJjWEtKR0NnV0xNUVAtd2VDX0h3Y3A0NHJuTFo5elNTZE5seEcwQWhUaVZYR2VFd1BfYUhTNHNFMThhQVhhVS1ueEJjS3ZPSVA3Zzd4YlduWVRlNy1VY3BYRXRqTE1UVlpNbkU3RU1jcWVTeVhMWUNCMkxiNXZPWWs5eVgxajNiMU12RTlyQm1uU3BfVkJ5a3FqZ3NLS183X1B2SUJWUWtyUQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-21T21:59:00+00:00",
    "tag": null
   },
   {
@@ -1063,6 +1132,39 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-21T19:25:49+00:00",
    "tag": null
+  },
+  {
+   "id": "36648f1ed8a5ef3c",
+   "k": "trading",
+   "titel": "Hewlett Packard Enterprise Aktie News: Hewlett Packard Enterprise am Montagabend nahe Vortagesniveau - Finanzen.net",
+   "t": "Die Hewlett Packard Enterprise-Aktie liegt laut Finanzen.net am Montagabend nahe dem Vortagesniveau.",
+   "e": "",
+   "tk": "HPE",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVFY3S0VzNG5EYTdzMlRmSTdYbkU2UFRhX3k4cnZEU0hlRWxRdUlCdTJsRWF5RV9sdzhhdXpuV0QxdV9ObE9aMFhEX2dnZHpidUx6SnJKNEdmeVdxenlnUlY4RnE1eUFoajJWTTR4NGlFbzYtQTFfQWVkZkJZOG5FRlVlMS1VYjlVNGxsam0yMUtIZlpnRjlnRGgtQWRfZWEyamJaV0RjTGhzNm8?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-21T19:25:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "aeca8ed2e1e9af6c",
+   "k": "trading",
+   "titel": "Eli Lilly Aktie News: Eli Lilly am Montagabend billiger - Finanzen.net",
+   "t": "Die Eli Lilly-Aktie notiert laut Finanzen.net am Montagabend im Minus. Gründe nennt die Meldung nicht.",
+   "e": "",
+   "tk": "LLY",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0t3X1Fsa2xyeXhHdnZ2M2d0RWVqc1RfM1E0LXV2S1RpVC1jMVB0Z0UzUXRIaVNzSm1kTmtobHREaTBuRUEwSDBKbVRqdnRvMkQzVXdkSGhIVG1zQWprSnJpa29wd0c2Mi15YkxTc1J5dGhSLTFhVkE4cjdZYy00M0pBUDN0VExkckNqUXNFa3lsQVBm?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-21T19:25:49+00:00",
+   "tag": null,
+   "auch": []
   },
   {
    "id": "fc610a2389823cb7",
@@ -1989,6 +2091,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazVyY1ltMkxuSENZd2V6WHJ5dXp2WTV6TjdaSmRxSU1fQ0RiSkFJa0NkRzJ1UzNRckhqS21qU0FJWVd6NnVKN3hOR0pBMXhoaFJRdmI3NXMwcmNJZDdXUTNJNUdsT1BwZEYzdktWSnViTi1fdjNZYjdwUVNtdkg3NWF1N3M2YjNISUF6c1BvNVVJUnJyUkxqOEIxTko1cFdsZlV3V0JoS1RlMjljUzJqNjBDOFU2elVPNEVfR2ZB?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-21T17:38:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "4688032d7d1d12cc",
+   "k": "trading",
+   "titel": "Baytex Energy Corp. Completes Portfolio Transformation with Close of Viking Sale - Nasdaq",
+   "t": "Baytex Energy hat den Verkauf seines Viking-Geschäfts abgeschlossen und damit den Portfolio-Umbau beendet.",
+   "e": "",
+   "tk": "BTE",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUUttbVR6b19XSW5WS09WWDh1NXMzNGNWbTRQR0ZweXlxSlBIMGlnSXZ4NmxQNG1wWnRVT3BqSF9xN3NyeWlidkNEaDJHWHI2S3JHYWcwUzVyZnhtV2tSbjg5bGVfRUd4NGE0c0g4RjI3a3BKUk1qLU1ocHNnR3dUWGdzNFlBV3R4empkcGRISkNjOGRSV3VCdFJUNzJONlhRMHNnN29n?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-21T17:38:00+00:00",
    "tag": null
@@ -6436,118 +6554,6 @@
    "quelle": "MarketWatch",
    "zeit": "2026-12-21T11:12:00+00:00",
    "tag": null
-  },
-  {
-   "id": "0bd5e0c97065c4b9",
-   "k": "finanzen",
-   "titel": "Gold starts Christmas week on the back foot amid hawkish Fed outlook - tmgm.com",
-   "t": "Gold startet schwächer in die Weihnachtswoche, belastet durch einen als restriktiv gewerteten Ausblick der Fed.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMnh3M0JFTjZPTTZDcEJSbDFYNGFDeU9sdkt4Zk1teFB4Y29RZmpGUDQtS2d6a1kzZTVObEpPdUNIZUN4cWVobXpaZnF2Sm44cVFob0FTbjVkbUNYZXZrTkJFbGNrRGtmT1NUSk4zbkNidnU0Z2VackhhUTBMTXRaTnhpTUZhY05wZUVteGdCS1pPM1VCZ2RHUDkzVDNDV1RPbnBBVEJVZ3hFTGp6QTkxQk9aV0QzVzRCdlNrU21UTUdJS1oyQ2hISnZNcEJvZmc?oc=5",
-   "quelle": "tmgm.com",
-   "zeit": "2026-12-21T11:11:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "5ec5002e949581c0",
-   "k": "nrw",
-   "titel": "POL-MK: Raub in Rahmenstraße / Autos aufgebrochen - Presseportal",
-   "t": "Im Märkischen Kreis wurde in der Rahmenstraße ein Raub gemeldet, außerdem wurden Autos aufgebrochen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43alQxS0dqN1UwN2RiVndYOVN5eS1ob1hwaHFsN3ZTVE44S1N3VFVWWFlibjJiTThpYkJ3MDZzNWt5YVZvTFgtTTl2STltNVZGOVRTZkxPUFAxV3EzWml6WnNHQjE?oc=5",
-   "quelle": "Presseportal",
-   "zeit": "2026-12-21T11:09:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "ab8f90c344e81054",
-   "k": "nrw",
-   "titel": "Menden (Nordrhein-Westfalen): Polizei fahndet nach mutmaßlichem Vergewaltiger – wer kennt diesen Mann? - RTL.de",
-   "t": "Die Polizei in Menden fahndet nach einem mutmaßlichen Vergewaltiger und bittet um Hinweise zu dem Mann.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaWhjTFF5Nlc3QkNpTGxzbHMtVGJxU2hwaER6V05ocEpDSU5uRVZiUFBZdFkwdU5mX1d5dC1rNUJiN1Q2Wk1SQjR1dzZTUXJ3Rzg2ZUs5dFB2c2lxeWpTTGZkS29idUdvN2RHa0VtNlAzcWtBVVkwaklVbEFGbTVvaUJSdDFMa0ZqVkhMckNHZS05dnNPUjMzVnNjaXg0Rnd4c05ZczhjQmZEa3dVNDNGQ1hjOE55aGhEbzlnWFlvbC16d3VpOUpwOWNOOE9iQjAzZ1JF?oc=5",
-   "quelle": "RTL.de",
-   "zeit": "2026-12-21T11:09:10+00:00",
-   "tag": null
-  },
-  {
-   "id": "a4ddf4b46a1be8d7",
-   "k": "finanzen",
-   "titel": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-   "t": "Ungewiss ist, ob die Zinsprojektion der Fed (Dot-Plot) künftig weiter veröffentlicht wird, da Warsh die öffentliche Kommunikation der Notenbank überarbeitet.",
-   "e": "Die Zinsprojektion ist ein zentrales Signal für Zinserwartungen an den Märkten, daher hat eine mögliche Änderung direkte Folgen für Bewertungen und Renditen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-   "quelle": "Reuters",
-   "zeit": "2026-12-21T11:09:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "a939301c07182b1a",
-   "k": "trading",
-   "titel": "Bancroft Fund Ltd. Updates Common Share Repurchase Program Discount Threshold - Nasdaq",
-   "t": "Der Bancroft Fund hat die Schwelle für den Abschlag seines Aktienrückkaufprogramms aktualisiert.",
-   "e": "",
-   "tk": "BCV",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcmRfajVkNTNrRExKNElVMjlrRHVvTGhvU3lGWWRRZ3MwY3pkeld6bVpjM2ozN1NEME5BblRNRWVjUElvTm92a1dwaS1GOE5jMndOUklVc1dfTVlVaEFoVFdMZ3B1Q1JXdndLQWF1bDl3czltSXZjLVlya0MyVElndHdJN2R1d2g5T2dpakNQdjB1bndkWnN2bFA1QlFCWDMtZV83dTlTTFhzZWNh?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-21T11:09:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "143ecf6c48d7642c",
-   "k": "trading",
-   "titel": "Corporación América Airports S.A. Reports 1.6% YoY Decline in November 2026 Passenger Traffic - Nasdaq",
-   "t": "Corporación América Airports meldet für November 2026 einen Rückgang der Passagierzahlen um 1,6 Prozent im Jahresvergleich.",
-   "e": "",
-   "tk": "CAAP",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFhGcm4xbERRMU9ia3AwQi1DaDZlTXVrYlBObmFzS3p0WHduZndSUm9OdmtEUWRSNWdWVXZIVDVNMTE5bkNzUndERU85NV9IVmlvWXdwUUtTX1lZZ1Q2Q3NhWEpMNzllWC15VTcxZWhEblVKQ1RXVHBHcnNhdlRKUUpRYkMydFB3VU96Z2hibFR0bXRxbzNUS2djdjJHcE1vSlN4STljNW55T1BnSzJNdVZRRE4zZkx1R0E?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-21T11:09:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5cf3c131c81b0c7f",
-   "k": "trading",
-   "titel": "Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.",
-   "t": "Der Market Maker Citadel Securities ist laut Bericht erstmals seit dem Sommer wieder bullisch zum KI-Sektor. Begründet wird dies mit stärkeren Fundamentaldaten und günstigeren Bewertungen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-21T11:08:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6703,7 +6709,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6733,7 +6739,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 26
+    "n": 25
    },
    {
     "name": "Google News Fed",
@@ -6741,9 +6747,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
