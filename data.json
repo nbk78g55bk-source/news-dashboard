@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21T03:16:22.654367+00:00",
+ "aktualisiert": "2026-12-21T03:31:06.819053+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.723 $",
-   "delta": -1.2805417854954892
+   "wert": "45.709 $",
+   "delta": -1.4545764915438442
   },
   {
    "name": "Ethereum",
-   "wert": "1.506 $",
-   "delta": -2.1715391588290633
+   "wert": "1.507 $",
+   "delta": -2.3541892555355033
   },
   {
    "name": "Gold",
-   "wert": "3.666 $",
-   "delta": -0.3153947266579471
+   "wert": "3.663 $",
+   "delta": -0.4132766727573012
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.723 $",
-   "delta": -1.2805417854954892
+   "wert": "45.709 $",
+   "delta": -1.4545764915438442
   },
   {
    "name": "Ethereum",
-   "wert": "1.506 $",
-   "delta": -2.1715391588290633
+   "wert": "1.507 $",
+   "delta": -2.3541892555355033
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -0.019365714785349254
+   "delta": -0.054125707920144865
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,13 $",
-   "delta": -0.14769230769231534
+   "wert": "80,99 $",
+   "delta": -0.32000000000000917
   },
   {
    "name": "EUR/USD",
@@ -127,6 +132,38 @@
   ]
  },
  "items": [
+  {
+   "id": "778abf4eb06e17f3",
+   "k": "deutschland",
+   "titel": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
+   "t": "Die Einkommensteuerreform der schwarz-roten Koalition kommt nicht vor Weihnachten. Wie bei der Rente wird der Zeitplan verfehlt, weil kein tragfähiges Paket zustande kommt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-21T03:21:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "4e36f4c9c825b4e9",
+   "k": "deutschland",
+   "titel": "Deutschland Liveblog: CDU-Politiker fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+   "t": "Hagel verurteilt einen Anschlag auf ein Geschäft mit israelischen Produkten. Außerdem wurde die SPD-Parteizentrale mit Steinen beworfen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-cdu-politiker-fordert-gemeinsames-lagezentrum-der-sicherheitsbehoerden-faz-110093143.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-21T03:16:00+00:00",
+   "tag": null
+  },
   {
    "id": "4180db826e2491b3",
    "k": "nrw",
@@ -253,6 +290,22 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNFlhTk1SZzdkQjRNM1Rlc2pmN0Y1QlNOOV9MNDBkTDhibUJMREVUV3owbGhfMU9zb3hzS084QWpGc2trcFg5ei1rTy1sSGNFV3NNRnc0QV92QmNBYUFXMEFXaFA4SlFnRFJKOGxJVzV5ZUc5VnV4Y25VMG9YX3p6M25Za3ptY2J6di0yUndla2JYR1prNHdUa1hMTG9xcXlMY0t0N1oxSkowVk0zbWh6bWJhcDZ5Y1BxYlhkdEpyS1ZNX1M1SVl5eDlwcTFaMms?oc=5",
    "quelle": "finanzen.ch",
    "zeit": "2026-12-21T02:26:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "d0e521cdb3a0120c",
+   "k": "trading",
+   "titel": "Strategy Inc Aktie: Direktor verkauft Anteile - AktienCheck.de",
+   "t": "Ein Direktor der Strategy Inc hat Anteile verkauft. Umfang und Zeitpunkt der Transaktion sind in der Kurzmeldung nicht angegeben.",
+   "e": "",
+   "tk": "MSTR",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTnN2bGJIdzhXNmVRZld0S3NMT3NCYkVNaDJNV0RLcjZ3SVMtRXFoSk16UzI4ZHlJODdGdTRYNU42YzJham1QOHZPTGdzM1NBdFJfTG8xbGwtWjFzZGx3XzhEaTBoUFY1QlF5djF6MFhfUVlKUUJwU1E0azAtWlUtbQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-21T02:18:06+00:00",
    "tag": null
   },
   {
@@ -6484,54 +6537,6 @@
    "quelle": "NZZ",
    "zeit": "2026-12-20T04:30:00+00:00",
    "tag": null
-  },
-  {
-   "id": "26d53368990f782f",
-   "k": "welt",
-   "titel": "Russland denkt das Undenkbare und könnte schon sehr bald die Nato angreifen",
-   "t": "Ein NZZ-Beitrag argumentiert, Russland könnte die Nato bald angreifen, und führt dies auf die US-Zurückhaltung und Europas Verteidigungsschwäche zurück. Es handelt sich um eine Einschätzung, nicht um belegte Fakten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/international/russland-denkt-das-undenkbare-und-koennte-schon-sehr-bald-die-nato-angreifen-ld.10096421",
-   "quelle": "NZZ",
-   "zeit": "2026-12-20T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "b056950cdc644482",
-   "k": "finanzen",
-   "titel": "Alle gegen Gantner",
-   "t": "Dem Schweizer Private-Equity-Unternehmer Alfred Gantner droht in Washington eine Vorladung des Kongresses; an der Börse haben Leerverkäufer Positionen aufgebaut.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/alle-gegen-gantner-ld.10094209",
-   "quelle": "NZZ",
-   "zeit": "2026-12-20T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "13206d8889ce42e0",
-   "k": "welt",
-   "titel": "War’s das mit dem Ständemehr? Die EU-Freunde sehen sich durch ein internes Papier der Parlamentsdienste bestätigt",
-   "t": "Ein internes Papier der Parlamentsdienste stützt die Position, dass für die bilateralen Verträge mit der EU möglicherweise kein Ständemehr nötig ist. Das Parlament ist sich uneinig, eine Einigungskonferenz dürfte entscheiden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/schweiz/wars-das-mit-dem-staendemehr-die-eu-freunde-sehen-sich-durch-ein-internes-papier-der-parlamentsdienste-bestaetigt-ld.10096470",
-   "quelle": "NZZ",
-   "zeit": "2026-12-20T04:30:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6544,7 +6549,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 7
+    "n": 8
    },
    {
     "name": "Tagesschau Ausland",
@@ -6697,12 +6702,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 37
+    "n": 36
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 9
+    "n": 10
    },
    {
     "name": "Google News NRW",
@@ -6725,9 +6730,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
