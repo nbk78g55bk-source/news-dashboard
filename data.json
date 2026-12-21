@@ -1,35 +1,45 @@
 {
- "aktualisiert": "2026-12-21T08:16:23.644576+00:00",
+ "aktualisiert": "2026-12-21T08:31:15.064505+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,16 €",
-   "delta": 4.925633375989147
+   "wert": "130,74 €",
+   "delta": 2.3765695355929983
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,67 €",
-   "delta": 3.5684513697725073
+   "wert": "44,96 €",
+   "delta": 0.6289288930675818
   },
   {
    "name": "Deka S&P 500",
-   "wert": "142,00 €",
-   "delta": 5.666559366326207
+   "wert": "142,68 €",
+   "delta": 2.688108588936844
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "183,98 €",
-   "delta": 7.15201122307505
+   "wert": "186,06 €",
+   "delta": 3.378155582170983
   },
   {
    "name": "Deka DAX",
-   "wert": "222,40 €",
-   "delta": 2.559369951705248
+   "wert": "224,00 €",
+   "delta": 1.86448668363568
+  },
+  {
+   "name": "Bitcoin",
+   "wert": "45.490 $",
+   "delta": -2.3130481440532624
+  },
+  {
+   "name": "Ethereum",
+   "wert": "1.502 $",
+   "delta": -3.072816421426591
   },
   {
    "name": "Gold",
-   "wert": "3.665 $",
-   "delta": -0.3588978138132193
+   "wert": "3.662 $",
+   "delta": -0.44590398812374143
   },
   {
    "name": "EZB Zins",
@@ -55,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.465",
-   "delta": 1.1494116189460835
+   "wert": "25.656",
+   "delta": 0.7508346168233038
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,39",
-   "delta": -14.67124280614608
+   "wert": "17,72",
+   "delta": 1.897645899562228
   },
   {
    "name": "US 10J Rendite",
@@ -69,9 +79,24 @@
    "delta": null
   },
   {
+   "name": "Bitcoin",
+   "wert": "45.490 $",
+   "delta": -2.3130481440532624
+  },
+  {
+   "name": "Ethereum",
+   "wert": "1.502 $",
+   "delta": -3.072816421426591
+  },
+  {
+   "name": "Solana",
+   "wert": "58 $",
+   "delta": -2.3062250678089065
+  },
+  {
    "name": "Rohöl WTI",
-   "wert": "80,52 $",
-   "delta": -0.898461538461548
+   "wert": "80,57 $",
+   "delta": -0.8369230769230906
   },
   {
    "name": "EUR/USD",
@@ -112,6 +137,135 @@
  },
  "items": [
   {
+   "id": "3d3cf162a9c35415",
+   "k": "trading",
+   "titel": "K+S Aktie News: K+S wird am Montagvormittag ausgebremst - Finanzen.net",
+   "t": "Finanzen.net meldet, dass die K+S-Aktie am Montagvormittag ausgebremst wurde. Details nennt der Anrisstext nicht.",
+   "e": "",
+   "tk": "SDF",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdXlQT0NMYlFfbk5WMUhiZ3NWXzhqT2JMOEQtRnJ0RUpZUC1sNXR5clZTNUx1TDctWWJaV3RfWXRWU3RxTndUYkhIbmExNmhMWFVzSjVRYV9jdG9xQmhRUWgybENmYVFzV2JxcFl5LVN5ODhCcDZfeXNOR1AxWTZwVGl4WXpsU2diT3ZERA?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-21T08:29:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "940c93a274129739",
+   "k": "trading",
+   "titel": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+   "t": "Eine Wallet, die sechs Jahre inaktiv war, hat 100.000 ETH (rund 151,7 Mio. Dollar) an 20 neue Adressen überwiesen, laut Lookonchain.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+   "quelle": "The Block",
+   "zeit": "2026-12-21T08:26:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "1f5b025c2a5325ab",
+   "k": "trading",
+   "titel": "Siemens Energy Aktie News: Siemens Energy am Vormittag mit grünen Vorzeichen - Finanzen.net",
+   "t": "Die Siemens-Energy-Aktie liegt am Vormittag im Plus. Einen konkreten Auslöser nennt die Meldung nicht.",
+   "e": "",
+   "tk": "ENR",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc3M1dDU5N3Jobnd4enQxN2R6VlNPUjl0UmJzd1NpVkJXemF0QXgwMm8zZkt6Umc2LW9PbjVydGx4X1UwN1BCQ1JfUXdyUEpzS0F2aW83UERrQzVkaHdWWGpVVno4T1VlZ0QtWTZuOF9GTFc3NlVlU3hpVVVzajlJQjczUEJ1S2RLZHN4YzFpSFJaWDJNWlByb244Zw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-21T08:26:15+00:00",
+   "tag": null,
+   "auch": []
+  },
+  {
+   "id": "1c6007638bad064d",
+   "k": "deutschland",
+   "titel": "Reform: Wie viel Netto bleibt Ihnen 2027 vom Gehalt?",
+   "t": "Das Handelsblatt rechnet vor, wie sich das Nettogehalt 2027 durch das Reformpaket der Bundesregierung für Singles, Ehepaare und Eltern verändert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/deutschland-testen-sie-mit-diesem-rechner-was-das-reformpaket-ihnen-bringt/100260104.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T08:26:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "f856d0219dda7999",
+   "k": "finanzen",
+   "titel": "Renditen von Bundesanleihen bewegen sich nahe Zweiwochenhochs nach EZB-Sitzung - MarketScreener Deutschland",
+   "t": "Die Renditen deutscher Bundesanleihen bewegen sich nahe ihren Zweiwochenhochs nach der EZB-Sitzung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQVU4anp2RWRqSkF4Yl8xbGlWeHU3aXc0ZmRTV3RKSE01T1RlQjlMLTlvWm5MQUoyR0pYaHB0aTVmNG45b0V4N24wTDZLUGNIdURPZ1o0UEZ5Q0J6ZkVUZmtWMTdhdEhPUktsa0diRmFNWjFKOVVBU00xaW10SE9jbENUWmF3dHhqY3RNbjVvQWRLWDJ1V0hZdk1MS09GTHN2Q3A3bDQyMEp6aDhUN2JEWTVJN2JYVHFUYzdOVmpZR0dXNlJ5aXhwcElwMmw1UzlBb3h3VGt2Z0hMeFkz?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-12-21T08:24:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "cb249b4d3ad1e703",
+   "k": "deutschland",
+   "titel": "Agri Terra: Dieser Deutsche ist der umstrittene Orangenbaron von Paraguay",
+   "t": "Die Firma Agri Terra, die mit Orangenanbau in Paraguay Anleger aus Deutschland warb, ist pleite. Die Staatsanwaltschaft ermittelt, der Gründer Carsten Pfau sieht keine Schuld bei sich.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/reichtum-das-schnelle-aus-fuer-den-deutschen-orangenbaron-in-paraguay/100272772.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T08:20:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "3f6a2f3bc49855a6",
+   "k": "trading",
+   "titel": "Oracle Aktienanalyse: 638 Milliarden Auftragsbestand, 24 Milliarden Free-Cashflow-Minus – wie viel Vertrauen steckt im Kurs? - AktienCheck.de",
+   "t": "Oracle hat laut Analyse einen Auftragsbestand von 638 Milliarden Dollar, bei einem Free-Cashflow-Minus von 24 Milliarden Dollar.",
+   "e": "",
+   "tk": "ORCL",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3pFUlVsVnhpNlFtZW1aVjM0UDhTcVhSTmpvSXBlaHN2QkI2WEdkRFRkZ05RSWQ0T0hhYlBjRjJYZWw4aEdkelB6TUZMeTVwV1ZibXU5MjUzZUtuN1UyTnJRbk9FSjVjNDRjVGlETlF5U2NsenJZandydDBnbkdLc3ducW1hRWthVGc3Y3JfLVl3TWNSVzFaVHZUNmp6dkJBdmQzaWlDeUdxb1VBNXY0?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-21T08:14:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "4d4a87dcc4503694",
+   "k": "trading",
+   "titel": "DroneShield-Aktie: Was hinter dem Kurssprung steckt und was Analysten erwarten - Finanzen.net",
+   "t": "Die DroneShield-Aktie ist stark gestiegen. Was den Sprung genau ausgelöst hat und welche Erwartungen Analysten haben, wird im Anrisstext angekündigt, aber nicht ausgeführt.",
+   "e": "",
+   "tk": "DRO",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaFFUQThoeFZYeFlNbGRsbEJiUEVIejBTbVNkc1NBRXlQU1k4ZmF2aWNiWWo2WmtnNkdpUjJ4QkNOMG5saS0xY1NNMVdmWUoteFRkYUc0aUEyMTRIakhUcUlQcG85RlF6VHo0NWdRemR3WEZQeHpxV3NCbnhSVnVTQVV2SmpNQTI2UDJsc3JQbVlmajY5Vk1kSUZGMGh4b01UeUNuN2pidUQ2YVp4ZGw1QnVPVFpLeHFHaHIyWFhXMV85UGYwZlBpZDdQU3RJWkI0TGZIeE50WXhNemViNWtYSkxDc3BmZXNZWjllNktBZGhEeUczZ0xELTFOUUliQQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-21T08:13:00+00:00",
+   "tag": null
+  },
+  {
    "id": "e047f1dfc6202a3b",
    "k": "deutschland",
    "titel": "Zu hohe Rechnungen: Diese Affäre ist für PwC doppelt peinlich",
@@ -125,6 +279,22 @@
    "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/diese-rechnungsaffaere-ist-fuer-pwc-doppelt-peinlich-201775305.html",
    "quelle": "FAZ",
    "zeit": "2026-12-21T08:11:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "c1afa15c4935faef",
+   "k": "trading",
+   "titel": "Batteriefabrik: Lyten unterzeichnet Kaufvertrag für Northvolt-Tochter",
+   "t": "Der US-Hersteller Lyten hat einen Kaufvertrag für die Northvolt-Tochter in Schleswig-Holstein unterzeichnet. Die Verluste bleiben nach Angaben des Handelsblatts hoch.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/batteriefabrik-lyten-unterzeichnet-kaufvertrag-fuer-northvolt-tochter/100279362.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T08:11:39+00:00",
    "tag": null
   },
   {
@@ -173,6 +343,38 @@
    "link": "https://www.handelsblatt.com/politik/international/verteidigung-japan-ruestet-fuer-krieg-und-sucht-ausgleich-mit-china/100278800.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-21T08:06:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "f233fc476933ec23",
+   "k": "deutschland",
+   "titel": "Deep Read: „Die Bürokratie frisst uns auf“ – warum Deutschlands älteste Familienbäckerei ans Aufgeben denkt",
+   "t": "Die Bäckerei Adl aus Deutschlands ältester Familienbäckerei-Linie denkt wegen Bürokratie und sinkendem Umsatz ans Aufgeben. Inhaber Stefan Krauß führt sie in 14. Generation.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/unternehmen-darum-bangt-deutschlands-aelteste-baeckerei-ums-ueberleben/100270533.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T08:06:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "781c5ad6cf638e2e",
+   "k": "trading",
+   "titel": "S&P 500 futures edge higher after index posts 3.3% weekly gain - PrimeXBT",
+   "t": "Die S&P-500-Futures notieren nach einem Wochenplus des Index von 3,3 Prozent leicht höher.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeWxpRmhYa2ZXSVhwbUNjVEJLWHQ1RjJVa00xcmJ3VTBOakZrSzNnVzFseUducXJDVm4zZ0FvaFNRWTJja1ZWZ2RrQ3RwQmdETTYzTHhoNk1tNmw5WUJ1MndPaFFDV3NSRm1Fa1pabXA1U0VLWmJvQnQ0ejFmaXEtV2ZyMmg0Skd0aGVfUm9ma2c?oc=5",
+   "quelle": "PrimeXBT",
+   "zeit": "2026-12-21T08:01:57+00:00",
    "tag": null
   },
   {
@@ -6338,183 +6540,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-20T11:21:17+00:00",
    "tag": null
-  },
-  {
-   "id": "e8474b008e611270",
-   "k": "welt",
-   "titel": "Tote und Verletzte durch schwere Regenfälle in Ecuador",
-   "t": "Schwere Regenfälle in Ecuador haben Tote und Verletzte gefordert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1704394.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-20T11:18:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "fade9de917077d9a",
-   "k": "trading",
-   "titel": "Rocket Lab Aktie: Morgan Stanley wittert die Neutron-Chance - Finanztrends",
-   "t": "Morgan Stanley sieht laut Bericht Chancen im Zusammenhang mit der Neutron-Rakete von Rocket Lab.",
-   "e": "",
-   "tk": "RKLB",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX2JQZUdkdnVwMjRHUHZzeVRXTUI0eWJ4cEwwUWJIYzduZ0xtS3JBX01vQnpqYkx0LTBWX1ZzNmdNOG5obEoxUVdmUTBzRmR4elI4QmRUeENyMUVYeVY1Q3FjdU5KdmxqeDlpbUcySzhnRWlHeUY4dDlCc0J2djV3Ym9mNzhYa0RwLUcxcllyRHVnQQ?oc=5",
-   "quelle": "Finanztrends",
-   "zeit": "2026-12-20T11:17:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "9b74ac8cb9ccdaf2",
-   "k": "deutschland",
-   "titel": "Gesundheit: Viele Krankenkassen senken Zusatzbeitrag",
-   "t": "Vor dem Jahreswechsel senken viele Krankenkassen ihren Zusatzbeitrag. Eine Expertin warnt, dass die Anbieter damit nicht zwangsläufig günstig sind.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/gesundheit-viele-krankenkassen-senken-zusatzbeitrag/100279256.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-20T11:15:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "f5f10ba94b92ebdf",
-   "k": "trading",
-   "titel": "TAT Technologies Strikes $264 Million TurbineAero Deal to Expand in Asia-Pacific - Nasdaq",
-   "t": "TAT Technologies übernimmt TurbineAero für 264 Mio. Dollar, um sein Geschäft im Asien-Pazifik-Raum auszubauen.",
-   "e": "",
-   "tk": "TATT",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWElwellwT0U3MVBNVWd4SmhQdXBIMkpqbGEzNVNwc2M2S0M5RElTeDdDMko2cndGM1MxVlE3ZnFUTzIxbi1NWnN1NXNGUW5UcU5EMElUYm81RWFBYnhGR3ByTUt2Nkc0VnhobzhDM0d3dnlveHNEb0toQ1JuWmVIRzJYNHZENzA2Zkk2VTBwbm1yYXhWR01LX1hsMlBNTjRLZW1yeU96bG4?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-20T11:12:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "f52efaeb85dc9686",
-   "k": "finanzen",
-   "titel": "BoJ erhöht Leitzins auf 1,50 % | 19 Dez. 2026 - www.tmgm.com",
-   "t": "Die Bank of Japan hebt den Leitzins auf 1,50 Prozent an.",
-   "e": "Eine Zinserhöhung der BoJ betrifft den Yen, japanische Staatsanleihen und die globale Liquidität, wenn Anleger Yen-Carry-Trades abbauen.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vc0pSODA0bE9xZXdlWUpFQVU3SmdJQ1l2NER2M3pZU0Q4OGxnNzdxZkcza0lLX0c4TUJsNEJrNzRiNFdzWlJ1bGlWa0FaTlRIM3FSVDMxWFA3T1NTQzRxU0hzeGFoVy1MNTctcGowRlJPSWEyWHcwaVJMbFk?oc=5",
-   "quelle": "www.tmgm.com",
-   "zeit": "2026-12-20T11:07:23+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "fc602083df6d7f1a",
-   "k": "trading",
-   "titel": "Micron Technology Aktie: NAND-Preise klettern nicht mehr so steil - Börse Express",
-   "t": "Laut Börse Express steigen die NAND-Preise nicht mehr so stark an, was den Speicherchip-Markt betrifft.",
-   "e": "",
-   "tk": "MU",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWTdHQzEwMlU4X21Mdi1RM3N5MDFOWkRWYnV3U0dfcHlrdnJja0pfXzlJSmtyUGpSQnBZSmx6aFdBblUwRFE3VTJqWWc1WVRPOW81Z3lZOU5vLUpfU09TTlFMTDRFN3RUUXIyWm90OEN0MzVqbVBoSjFVYjJhellsbG92SEVYM1FUZ1owazNpTkJfY1kzM0pUSDl5X0ZuVnBiMk5ucGFvdDF4OTduZ3htckpGcUVNRm8?oc=5",
-   "quelle": "Börse Express",
-   "zeit": "2026-12-20T11:07:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "b7f5f4d0fc9310cb",
-   "k": "welt",
-   "titel": "„Es gibt keinen Plan B“ – Was, wenn die Amerikaner nicht kommen?",
-   "t": "Japan rüstet so stark auf wie seit dem Zweiten Weltkrieg nicht mehr und bereitet sich auf den Fall vor, dass die USA nicht helfen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/plus6b2242a0f68742fe093f14f0/indopazifik-es-gibt-keinen-plan-b-was-wenn-die-amerikaner-nicht-kommen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-20T11:00:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "86608386abf330cd",
-   "k": "nrw",
-   "titel": "Paderborner Supercomputer rechnet für sieben Universitäten - Westfalen-Blatt",
-   "t": "Der Supercomputer in Paderborn rechnet künftig für sieben Universitäten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQVlSWlY4cXlURkhPNEp2VmEtYlQ2SEVKMUtTQ3hXdHcxaWI3dWJJemJQZ1k5UmlReXVDSk13S2JILWk1Z2tCOGFOSGRMR3JwWWgzWUNlaENYWVVxbWZpUFhKSDZhdmUtZE0zeEFnOXlTLVlnTVhSMnZRMzljRTVscldZNUR0cVNEbEtHRTg5eVdEVURRbUI5TnU5Y3VsX2hCWFhHUGVydEp6ZXVyQW1FUktWMENhY09JQ2owdDhKb0Z5LTgzYVlKc2M4cTM1UGhqNmpMbmstMTl6a0ZD?oc=5",
-   "quelle": "Westfalen-Blatt",
-   "zeit": "2026-12-20T11:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "9e758dadd5bf0c5e",
-   "k": "finanzen",
-   "titel": "LPL Looks at 2027 Bond Market: Cooling AI Capex Could Push Medium-Term U.S. Treasury Yields Lower - BigGo Finance",
-   "t": "LPL erwartet für 2027, dass nachlassende KI-Investitionen die mittelfristigen US-Anleiherenditen senken könnten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zUm41SGVYZm04d05HMFlCb2VJbDI4N2c5UDROaGw0SFNrbGJiS3I1QWZhODZxbE5RQkY2MFRzR1hVMlRtc1hsMzhmV2FNZVZHRGJmU2JFU3hkWWVFSFRIbEpfdHVuM05ZSTVvaXFnMzJ4YldLZ3c?oc=5",
-   "quelle": "BigGo Finance",
-   "zeit": "2026-12-20T10:51:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "8a83766ee108338d",
-   "k": "trading",
-   "titel": "Bitcoin Kurs bei 46.461 $: Hält Großteil des Wochenend-Anstiegs als Fear and Greed Index auf 13 sinkt - FinanceFeeds",
-   "t": "Bitcoin notiert bei rund 46.461 Dollar und hält einen Großteil des Wochenend-Anstiegs. Der Fear-and-Greed-Index sank auf 13 und zeigt damit extreme Angst am Markt.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbUdwMHVGakdSSi1rSl9YN0EwdDdqa01iLXdJYmF3RGp0dmdPZjY0SUtyWFNLOWJmN21FTGp2LTRRNDNNai1HQjl2R3BxSUVsWkZ0SlJVenk2blZ0SjgzR2IyX09PSzBiVTRxVFE5SmQtQjVPelNuZlFDYVZWRDRGYm5QUTZsQQ?oc=5",
-   "quelle": "FinanceFeeds",
-   "zeit": "2026-12-20T10:50:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "aa2fe0e65908a46a",
-   "k": "finanzen",
-   "titel": "What To Expect In Markets This Week: DAVA, ZENA, OTLK, LNAI, CTXR Earnings, Q3 GDP, November PCE Report And More - TradingView",
-   "t": "Ausblick auf die Börsenwoche mit Quartalszahlen einzelner Small Caps, dem US-BIP des dritten Quartals und dem PCE-Bericht für November.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYk9ZV19SdzFQaUh3N2tMU1loQVdFc2x5VTBnVjRqMUV1Zm9FNTJyTmE1cjNWV1Z5bjk2anl0TGtNcktVTUZNNFhGX0RtcVVKOXQ3d2JFRE4yRE13Q1pVamstSmlsRThlN0N5MkVJNEtCZWRCM2NoejlGbFFKOHRZeFp6NjJBZ19jMk82dlNRZVVLRGpOYjRqb09vV1JlM09rYlFsbWF3alJ2TWM2TlBxSERRbjM5SlJnd2YzUm9kSDNEYUhGS3pZNm8xUlBhWUNha0lubHRLalR1ZXZxaFh0dTNtclpIZ09DMmgyV1YyVDBISXZpZjd5Z0tB?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-20T10:50:02+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6532,12 +6557,12 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 19
+    "n": 18
    },
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 7
+    "n": 8
    },
    {
     "name": "Welt",
@@ -6547,7 +6572,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 19
+    "n": 18
    },
    {
     "name": "FAZ",
@@ -6628,7 +6653,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 8
+    "n": 9
    },
    {
     "name": "Yahoo Finance",
@@ -6675,12 +6700,12 @@
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 31
+    "n": 32
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 33
+    "n": 35
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6708,13 +6733,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "Bitcoin: 'bitcoin'",
-   "Ethereum: 'ethereum'",
-   "Bitcoin: 'bitcoin'",
-   "Ethereum: 'ethereum'",
-   "Solana: 'solana'"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
