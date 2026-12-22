@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T18:31:41.009994+00:00",
+ "aktualisiert": "2026-12-22T18:46:09.532772+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.105 $",
-   "delta": 0.7447719670849917
+   "wert": "45.238 $",
+   "delta": 1.009527119528308
   },
   {
    "name": "Ethereum",
-   "wert": "1.464 $",
-   "delta": -0.9732426693944212
+   "wert": "1.471 $",
+   "delta": -0.5282888969721544
   },
   {
    "name": "Gold",
    "wert": "3.606 $",
-   "delta": -0.8086004327236385
+   "delta": -0.8141011342107984
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.305",
-   "delta": -0.6051052814814661
+   "wert": "7.313",
+   "delta": -0.48808510751388035
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.431",
-   "delta": -1.673407634627777
+   "wert": "27.483",
+   "delta": -1.4858022499017243
   },
   {
    "name": "DAX",
@@ -65,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,57",
-   "delta": 3.3529411764705808
+   "wert": "17,33",
+   "delta": 1.941176470588224
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.105 $",
-   "delta": 0.7447719670849917
+   "wert": "45.238 $",
+   "delta": 1.009527119528308
   },
   {
    "name": "Ethereum",
-   "wert": "1.464 $",
-   "delta": -0.9732426693944212
+   "wert": "1.471 $",
+   "delta": -0.5282888969721544
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -0.41643752502989184
+   "delta": 0.04700303166540147
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,33 $",
-   "delta": 2.9167653006878957
+   "wert": "84,29 $",
+   "delta": 2.8679490951616593
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,38 @@
   ]
  },
  "items": [
+  {
+   "id": "04ff98cd9e412ec8",
+   "k": "usa",
+   "titel": "Trump admin agrees to sell Red Cross HQ near White House to prez’s library foundation at $100M discount",
+   "t": "Die US-Regierung verkauft laut Bericht das Rotkreuz-Hauptquartier nahe dem Weißen Haus an die Stiftung der Trump-Präsidentenbibliothek, mit 100 Millionen Dollar Preisnachlass. Trump sagt, das Gebäude werde für zusätzliche Büroflächen genutzt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/22/us-news/trump-admin-agrees-to-sell-red-cross-hq-near-white-house-to-prezs-library-foundation-at-100m-discount/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-22T18:38:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "4b09aa8b7c43efad",
+   "k": "trading",
+   "titel": "«Die USA überschreiten eine rote Linie»: Europäer empören sich über amerikanische Chipkontrollen – mit Gegenmassnahmen will die EU aber noch zuwarten",
+   "t": "Die USA verschärfen die Exportkontrollen für Chips. Europäische Firmen sehen darin einen Eingriff in ihre Geschäfte mit Drittstaaten. Die EU verhandelt zunächst, bevor sie Gegenmaßnahmen prüft.",
+   "e": "Die Regel betrifft Halbleiter-Lieferketten direkt und kann Umsätze von Chipherstellern und ihren Kunden in Europa beeinflussen.",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/wirtschaft/die-usa-ueberschreiten-eine-rote-linie-europaeer-empoeren-sich-ueber-amerikanische-chipkontrollen-mit-gegenmassnahmen-will-die-eu-aber-noch-zuwarten-ld.10099713",
+   "quelle": "NZZ",
+   "zeit": "2026-12-22T18:31:10+00:00",
+   "tag": null
+  },
   {
    "id": "10fd7fa0382a52b7",
    "k": "usa",
@@ -372,6 +409,22 @@
    "tag": null
   },
   {
+   "id": "aafbfbde906eb1d1",
+   "k": "trading",
+   "titel": "Altcoin-Saison? Altcoins schlagen Bitcoin vor allem, weil sie weniger fallen - CoinMarketCap",
+   "t": "Altcoins haben Bitcoin zuletzt vor allem deshalb übertroffen, weil sie weniger stark gefallen sind.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1lMVGF3MTRnMThWdU1qeVFxY25MUXQ3a20yYThhNXlHYVBmOWZ5WW91U3lwZW9yTEJGVF9OUENEZ2RpY2NCY2NwalJib1FIN2VZUzZzZDNlM0EzQTRDWk5kVUNaalRyY2JhdDBMS0V4WXBYSkFmU0ZuclhDWkctUlQySUIyUGZiTGdMSENNcTdUOGs?oc=5",
+   "quelle": "CoinMarketCap",
+   "zeit": "2026-12-22T17:27:31+00:00",
+   "tag": null
+  },
+  {
    "id": "e5b9189c293676e5",
    "k": "finanzen",
    "titel": "Pain at the pump is finally easing — here’s how midterms factored into the cost flux",
@@ -580,6 +633,22 @@
    "tag": null
   },
   {
+   "id": "b31e7736ca79db1b",
+   "k": "trading",
+   "titel": "Wall St retreats as chip export curbs halt AI rally - Yahoo Finance",
+   "t": "Die Wall Street gibt nach, nachdem neue US-Exportbeschränkungen für Chips die KI-Rally gebremst haben.",
+   "e": "Chipwerte sind derzeit zentral für den KI-Boom, deshalb wirkt sich eine Exportregel direkt auf Halbleiteraktien aus.",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2hRWG1FWndSeHA1R0RFUVVOeTRmMF96YXgzSnFSZWJNTEt2ZE9KcGFsYjltcGRnSWhieXd1ajlib09xU1NhZGo4c1NBcFNSMnJ1ZXdOeWVUVFZxQWJuZEM5dFFGNXVHdEU2UWpqc1lZdmtsQ1Z1NktFY1RpVjRFT3NFNkVRMlJjeG1ibXhVTE81eFk?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-22T17:14:32+00:00",
+   "tag": null
+  },
+  {
    "id": "66f2eb0b5de1b0eb",
    "k": "welt",
    "titel": "Israels neuer Regierungschef Eisenkot trifft auf US-Präsident Trump",
@@ -673,6 +742,22 @@
    "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
    "quelle": "CNBC",
    "zeit": "2026-12-22T17:02:55+00:00",
+   "tag": null
+  },
+  {
+   "id": "0d0742adab1b8d94",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Kioskbesitzer schlägt Räuber in die Flucht - tagesschau.de",
+   "t": "Ein Kioskbesitzer in Nordrhein-Westfalen hat einen Räuber vertrieben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc3oyTXpLcnBMOVZ6Tk5WaTFrV2o0U01qeHBNY3NDc0VQY1FKdXhTQWhYVWpVYW9BeUFvMGFYb0d0NXhpUWRBdE1WTU1WV3cyRlFvd0pzandnNWUxdERkTEl6NWJVcnRkbnQ3YVZmSXZQMTZ3Z21hSFhWcEh4VXNYZ2dSUEU0SUZ4RnM0SzBWZlFQNzFNNURoNkRyQ0dVV2gzMVk2WENObFoxb3BfVzE4UnM3RGpKYjk1QlhEdWJ6Tkp3T1FmdlNZQ0hXRlRvcnFORzNFMTNrRQ?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-22T17:02:00+00:00",
    "tag": null
   },
   {
@@ -4022,7 +4107,10 @@
    "link": "https://www.welt.de/politik/deutschland/article6b2a5648fdf90f269f74be23/afd-voellig-unverstaendlich-politische-weicheier-heftige-kritik-an-merz-absage-an-afd-kommission.html",
    "quelle": "Welt",
    "zeit": "2026-12-22T11:47:10+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "FAZ"
+   ]
   },
   {
    "id": "b8eb646b3c3f93b3",
@@ -6462,86 +6550,6 @@
    "quelle": "FinanceFeeds",
    "zeit": "2026-12-22T08:40:06+00:00",
    "tag": null
-  },
-  {
-   "id": "9eaa3fc83efc4a65",
-   "k": "finanzen",
-   "titel": "Großbritannien: Britische Wirtschaft verliert etwas Schwung – Signale für weitere Abschwächung",
-   "t": "Die britische Wirtschaft wuchs im dritten Quartal um 0,6 Prozent zum Vorquartal. Jüngste Daten deuten auf eine Abschwächung zum Jahresende hin.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/konjunktur/grossbritannien-britische-wirtschaft-verliert-etwas-schwung/100279672.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T08:37:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "3939c57c9a81e956",
-   "k": "trading",
-   "titel": "Deutsche Börse Aktie News: Deutsche Börse am Dienstagvormittag mit Aufschlag - Finanzen.net",
-   "t": "Die Aktie der Deutschen Börse notiert am Dienstagvormittag im Plus.",
-   "e": "",
-   "tk": "DB1",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQjAzbG1IbmxZdW5BQURQRW5xMjFHRUF0Z1lmM2x5aWFVdUo5QS13aThiSXVtb1NyZFhLZHduRF9MS2podGJHX3E2Rkx5d0VVZjkwYmJGRHM2emdnUmhUTDdYN0hQZFNsS0M1Z1ZEeWFNOUVUZHppWTViTEJiQVhDTUtpVFljM1JKdlJ4MllQWVkzR0Z0TWJXOGMwSVE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-22T08:36:10+00:00",
-   "tag": null
-  },
-  {
-   "id": "3bda978286d04482",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Unfall in Hallenberg: Zeitungsbote vom eigenen Auto überrollt - tagesschau.de",
-   "t": "In Hallenberg wurde ein Zeitungsbote von seinem eigenen Auto überrollt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSUxKMVlUV185NTl0amNMTTR4dUZOT1NYTVNWbVl2QzFGU0h6eDJsZW4zZ21mazZycE93TW1WbUJvLUR3OGhHRTBQMjN6NjBLMnFCdjlORWxFNk5ORGxMOVJOOVplWUVmSHZMQ0FYdk1YT3dFZk5sZGFGdW1hNXhTUW14djJPTko0MEtpNzRZZmtjUkFmckNFZmlzU3RLUGoyRTRtd2dMbExyVnhTSnY0NTh2SXVJVWx2TVI3MHFPM21ubkNYSFdvdnJnbjVsdXlR?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-22T08:34:42+00:00",
-   "tag": null
-  },
-  {
-   "id": "65809a878e7d4847",
-   "k": "finanzen",
-   "titel": "Federal Reserve: Rates expected to peak at 4.50% in March 2027 - Rabobank - www.tmgm.com",
-   "t": "Rabobank erwartet, dass der Leitzins der US-Notenbank im März 2027 bei 4,50 Prozent seinen Höchststand erreicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZlJEZ1JsaHRFcVhWYVZoTTI1cWJ1RmxNU1JTX3gwRlM3TzZLeGxpWFFyX3lDVmpzb0dib0NvQjZ0UkEwNDEyOTdvRFRwdHlyQ1E2aEdlaklEY1hxU3huV29YeGpKdVJZVzdLSy1GN3FsaGJ6X25Udms0R21RZG5JSVZUM1d2Z1h3Y1JQUGV2M0xJX2dXdDdDQndLSlgxMnFBZ0s4cUVpdUZmRjFfVGZzbWE3bk0yQUJTWUdURjdlcV80cTBFc2xQbjVITi1UaklYSjlv?oc=5",
-   "quelle": "www.tmgm.com",
-   "zeit": "2026-12-22T08:32:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "5b956c49224002e8",
-   "k": "usa",
-   "titel": "Trump-Regierung schickt „ungewöhnlichen“ Brief zu Migration an EU",
-   "t": "Die Trump-Regierung hat der EU einen Fragebogen zur Migrationspolitik geschickt, in dem nach Hindernissen für Abschiebungen gefragt wird.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/article6b2a29a69418357c2b2fc449/usa-trump-regierung-schickt-ungewoehnlichen-brief-zu-migration-an-eu.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T08:30:44+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6584,7 +6592,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "NZZ",
@@ -6619,7 +6627,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "WSJ USA",
@@ -6697,7 +6705,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 15
+    "n": 16
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6711,9 +6719,8 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 28
    },
    {
     "name": "Google News NRW",
@@ -6727,20 +6734,16 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 27
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
