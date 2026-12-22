@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T05:31:43.887171+00:00",
+ "aktualisiert": "2026-12-22T05:46:11.318497+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.027 $",
-   "delta": -1.21236055758864
+   "wert": "44.892 $",
+   "delta": -1.4910690472865655
   },
   {
    "name": "Ethereum",
-   "wert": "1.467 $",
-   "delta": -2.644666896698002
+   "wert": "1.465 $",
+   "delta": -2.814405282313815
   },
   {
    "name": "Gold",
-   "wert": "3.622 $",
-   "delta": -0.39054711969921385
+   "wert": "3.617 $",
+   "delta": -0.5280646568783021
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.027 $",
-   "delta": -1.21236055758864
+   "wert": "44.892 $",
+   "delta": -1.4910690472865655
   },
   {
    "name": "Ethereum",
-   "wert": "1.467 $",
-   "delta": -2.644666896698002
+   "wert": "1.465 $",
+   "delta": -2.814405282313815
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -3.4059069705669263
+   "delta": -3.4907591942716567
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,37 $",
-   "delta": -0.6956339082535901
+   "wert": "81,32 $",
+   "delta": -0.7566541651614078
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,70 @@
   ]
  },
  "items": [
+  {
+   "id": "97fad14966c08637",
+   "k": "finanzen",
+   "titel": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: Trump sieht Zölle in Höhe von 100 Prozent auf Anthrazitkohle vor",
+   "t": "Trump sieht laut Bericht Zölle von 100 Prozent auf Anthrazitkohle vor. Der Supreme Court hatte Trumps Zölle im Februar für unrechtmäßig erklärt.",
+   "e": "Der Zollstreit geht trotz des Urteils des Supreme Court weiter und sorgt weltweit für Unsicherheit im Rohstoffhandel.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433",
+   "quelle": "NZZ",
+   "zeit": "2026-12-22T05:37:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "c4b8800da0a5ff93",
+   "k": "deutschland",
+   "titel": "Schwesig will eine gemeinsame Lösung",
+   "t": "Manuela Schwesig fordert eine ergebnisoffene Prüfung des Materials zur AfD in vertraulichen Gesprächen, während Bund und Länder über ein mögliches Verbotsverfahren streiten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b2a0b3b9418357c2b2fc22a/afd-verbotsverfahren-schwesig-will-eine-gemeinsame-loesung.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T05:33:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "4d1a6e20d8518a6f",
+   "k": "trading",
+   "titel": "XRP Kurs: Rekordabflüsse bei den XRP-ETFs, Kurs bei 0,75 Dollar – wer hält XRP noch? - AktienCheck.de",
+   "t": "Die XRP-ETFs verzeichnen Rekordabflüsse, der Kurs liegt bei 0,75 Dollar.",
+   "e": "Anhaltende ETF-Abflüsse deuten auf nachlassendes institutionelles Interesse an XRP hin, die Meldung belegt jedoch nur die Abflüsse selbst.",
+   "tk": "XRP",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdENod0VaWlVRWWUyeVA0aFByRTFQV1NSMl8zSkJCS29XOUtIMkh0dVpBYW1ULTV6R2VKOEJ3Wm56TmNqS2lwVUNkZVRJbWZNX2d5VWFUNXJCOWdzbW8yb1JwYXN1bUdxNzliYVZqN21BRjd6SVJndThIc0NCUHQ3eDFWc2RDZGZRcWFrN1ZB?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-22T05:30:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "5c552401c93a1993",
+   "k": "trading",
+   "titel": "Ether Kurs: Uralt-Wallet bewegt 100.000 ETH nach sechs Jahren, Staking-Warteschlange bei 1,5 Millionen – was bedeutet das für Ethereum? - AktienCheck.de",
+   "t": "Eine alte Wallet hat nach sechs Jahren 100.000 ETH bewegt, während die Staking-Warteschlange bei 1,5 Millionen liegt.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT216NEJWeHA5LWNvN0h6ZzRqNmNWQnd1NXJtd3Y5NTVwUFNfSzU4X01tbmZ6cEhXeDBNSHAyWGx6MmZEdXBvNjZBQWxMcDREZ0RVQVlmeDNIM3ZCcDUzNkw0aHdHaGdReVVhUEVvSE5NQnhnOGxVSS1TaXc3UUItLTljNjR3VEdJbTEyZ0lZR1FyVVlXdW1RdU1ZU2k1aE0?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-22T05:30:51+00:00",
+   "tag": null
+  },
   {
    "id": "3f2c236a0ffdebeb",
    "k": "welt",
@@ -545,6 +614,22 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSVc1R3IzdkNvNTdqa216ZkZ1UjdBaGo1WXBpN05saGZ0ZkVsaTZPeVRKNnFYOWZXNF8yY2VjWE5MN2lValBXd19jQkw4Z0k5cFJpXzJaclZRUWJFY18yOGJEMExLQkNRVkJlT1UtQnNTLURXQU1VV3JSQXpJNVF6SjU2QUpINnhVME4wMmdRWEdER0V2MEItVVNR?oc=5",
    "quelle": "DIE ZEIT",
    "zeit": "2026-12-22T04:00:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "d165a6bff8c58573",
+   "k": "trading",
+   "titel": "Der US-Kongress hat offiziell ein Gesetz zur Verschärfung der Kontrollen von Chipexporten verabschiedet. - Vietnam.vn",
+   "t": "Der US-Kongress hat ein Gesetz zur Verschärfung der Kontrollen von Chipexporten verabschiedet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "Der Ausloeser ist die vom US-Kongress verabschiedete Verschärfung der Chipexport-Kontrollen. Die Meldung nennt weder betroffene Unternehmen noch eine Kursreaktion, daher ist unklar, wie stark Chipwerte reagieren. Kurzfristig dürfte der Markt vor allem auf die Details der Umsetzung und auf Reaktionen aus China achten, ein klares Szenario lässt sich aus der Meldung nicht ableiten. Bei Chipwerten bleibt das Risiko kurzfristiger Ausschläge hoch.",
+   "r": "neutral",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdWVGNEVuZHkxOUs4cW8zS0w0Z01oX1U0VXpjVC1Ga0NrUC1ERzZwZWVzeE9vb2ZJVVk2Y210bHI3SHA3RktwQm1NWWtxbTRRZjFFaXdGMExBX1ZJVTFSOGM0OGtEbW5teGdLRkppZXhUemx6TXFFRTE4SGhXSGVvbVRUamtoNFRSb1phLU50VDM4Vl9STDZjZVVfYVU?oc=5",
+   "quelle": "Vietnam.vn",
+   "zeit": "2026-12-22T03:52:41+00:00",
    "tag": null
   },
   {
@@ -3965,7 +4050,8 @@
    "link": "https://www.welt.de/politik/article6b2960a6aa1b70b3025aacea/russland-uebermittelt-angebliche-beweise-fuer-ukraine-neonazismus-an-friedrich-merz.html",
    "quelle": "Welt",
    "zeit": "2026-12-21T17:34:28+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "0d1c5cd5f1ca71c0",
@@ -6472,87 +6558,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-21T13:49:00+00:00",
    "tag": null
-  },
-  {
-   "id": "ab966c3455099047",
-   "k": "deutschland",
-   "titel": "Luftfahrt: Insolvenzverfahren für Flughafen Rostock-Laage angeordnet",
-   "t": "Für den Flughafen Rostock-Laage wurde ein vorläufiges Insolvenzverfahren angeordnet. Die zuständige Rechtsanwältin bestätigt dies.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/luftfahrt-insolvenzverfahren-fuer-flughafen-rostock-laage-angeordnet/100279495.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T13:48:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "8439d69f62f5cee8",
-   "k": "deutschland",
-   "titel": "Deutsche Telekom: Eine KI-„Gigafactory“ auf dem alten Kasernengelände",
-   "t": "Die Telekom und das Land Bayern planen ein großes KI-Rechenzentrum auf dem Gelände einer ehemaligen Kaserne, möglicherweise mit EU-Fördermitteln.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/telekom-plant-ki-gigafactory-auf-dem-alten-kasernengelaende-accg-201795314.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-21T13:47:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "2c6b2b265ce63da3",
-   "k": "trading",
-   "titel": "Chip Stocks Surge, Micron Falls: Why - MEXC",
-   "t": "Chipwerte legen zu, während die Micron-Aktie fällt. Der Artikel nennt die Gründe für die gegenläufige Bewegung.",
-   "e": "",
-   "tk": "MU",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdVdwRDgtWFB1aC1nTU5PTEVmRUw5ODhxS1NPdWtvSTZVRm9pOVFkZ1N1RU5FQ2pqNzhKc1JpT0FJc3ptcW1PTGtJamw5QkZFV3pqd2IxUWViMDZ6bGtxZDlLREdZX2xUdnB6bl9taTIwdmQxTVJmWW1PTDBDMHZfSW9pSGtRQQ?oc=5",
-   "quelle": "MEXC",
-   "zeit": "2026-12-21T13:46:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "3e9533a7c7c977dd",
-   "k": "welt",
-   "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
-   "t": "In Polen wurden laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen. Sie sollen Brandanschläge für das russische Militär geplant haben.",
-   "e": "Hinweis auf mutmaßliche russische Sabotage in Europa im Kontext des Ukraine-Kriegs.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-21T13:45:29+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "98919e96d61ef1ee",
-   "k": "nrw",
-   "titel": "POL-DO: Nachtrag zur Pressemeldung \"Polizei Dortmund nimmt 20-Jährigen in Iserlohn in ... - Presseportal",
-   "t": "Die Polizei Dortmund hat einen Nachtrag zu ihrer Meldung über einen 20-Jährigen in Iserlohn veröffentlicht. Der Ausschnitt ist unvollständig.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMThiQm1ocEtmTEZTQ1ItV0cwdE02b00tajhHV19RTXFsMG5Ja2hjbnlLZkNQaURCQWpQN2d2UHg5QTFscmVZVGV1ZUltRFpjazRrSXd0UlBUM1A1TjJ5UTM4bw?oc=5",
-   "quelle": "Presseportal",
-   "zeit": "2026-12-21T13:45:06+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6585,7 +6590,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "FAZ",
@@ -6656,7 +6661,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Decrypt",
@@ -6746,9 +6751,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
