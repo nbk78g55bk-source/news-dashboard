@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T06:16:05.948093+00:00",
+ "aktualisiert": "2026-12-22T06:31:57.363609+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.794 $",
-   "delta": -2.0264788148679957
+   "wert": "44.911 $",
+   "delta": -2.239833038951613
   },
   {
    "name": "Ethereum",
-   "wert": "1.461 $",
-   "delta": -3.421520316783498
+   "wert": "1.463 $",
+   "delta": -3.723747397114318
   },
   {
    "name": "Gold",
-   "wert": "3.624 $",
-   "delta": -0.3300394033404097
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
+   "wert": "3.617 $",
+   "delta": -0.5253143061347165
   },
   {
    "name": "Fed Funds",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.794 $",
-   "delta": -2.0264788148679957
+   "wert": "44.911 $",
+   "delta": -2.239833038951613
   },
   {
    "name": "Ethereum",
-   "wert": "1.461 $",
-   "delta": -3.421520316783498
+   "wert": "1.463 $",
+   "delta": -3.723747397114318
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -4.226664610109025
+   "delta": -4.047029641304913
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,38 $",
-   "delta": -0.683429856872042
+   "wert": "81,34 $",
+   "delta": -0.7322460623982785
   },
   {
    "name": "EUR/USD",
@@ -137,6 +132,86 @@
  },
  "items": [
   {
+   "id": "a2f8c5c47ff830f7",
+   "k": "welt",
+   "titel": "Der Mann, der Israels Beziehungen zu den USA reparieren soll",
+   "t": "Ron Prosor, früher Israels Botschafter in Deutschland, soll als neuer Botschafter die Beziehungen Israels zu den USA reparieren.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/plus6b28ddff8046f03a1d38f72f/botschafter-ron-prosor-der-mann-der-israels-beziehungen-zu-den-usa-reparieren-soll.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T06:17:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "44fdb6956d4c77b7",
+   "k": "deutschland",
+   "titel": "AfD-Verbot: Dobrindt bremst, Siegmund schafft in Sachsen-Anhalt Fakten",
+   "t": "Innenminister Dobrindt äußert Vorbehalte gegen die Prüfung eines AfD-Verbots und stößt dafür auf heftige Kritik. In Sachsen-Anhalt lockert die AfD laut Bericht bereits Extremismusprüfungen.",
+   "e": "Der Streit in Berlin über ein AfD-Verbot läuft parallel zu Entwicklungen in den Ländern, wo die Partei Zuständigkeiten nutzt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/afd-dobrindt-bremst-siegmund-schafft-in-sachsen-anhalt-fakten-02/100279152.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T06:14:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "c5ebe96e74c94ed4",
+   "k": "deutschland",
+   "titel": "Tipps für Sparfüchse: Tankrabatt und 12 Uhr-Regel enden: So sparen Sie beim Tanken",
+   "t": "Der Tankrabatt endet Ende Dezember, ab 2027 dürfen Tankstellen ihre Preise wieder den ganzen Tag erhöhen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/mobilitaet/motor/tipps-fuer-sparfuechse-tankrabatt-und-12-uhr-regel-enden-so-sparen-sie-beim-tanken/100279649.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T06:12:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "c7f88d95c2d0fd96",
+   "k": "deutschland",
+   "titel": "Rente: Aktivrente kommt gut an: Hat sich Schwarz-Rot beim Steuerbonus für arbeitende Rentner verkalkuliert?",
+   "t": "Mehr Rentner als geplant nutzen den Steuerbonus für Weiterarbeit, die Aktivrente. Die Bundesregierung hatte deutlich weniger Teilnehmer veranschlagt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/rente-hat-sich-schwarz-rot-bei-der-aktivrente-verkalkuliert-01/100279238.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T06:12:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "2fc2c2ee02b0f25e",
+   "k": "welt",
+   "titel": "Künstliche Intelligenz: Anthropic verschärft Sicherheitsregeln für KI-Modelle",
+   "t": "Anthropic verschärft die Sicherheitsregeln für seine KI-Modelle, damit sie unter menschlicher Kontrolle bleiben. Zudem testet das Unternehmen, wie sich eine selbstständige Weiterentwicklung der KI bremsen lässt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-anthropic-verschaerft-sicherheitsregeln-fuer-ki-modelle/100279646.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T06:11:33+00:00",
+   "tag": null
+  },
+  {
    "id": "6059d23e98a6d5ad",
    "k": "deutschland",
    "titel": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
@@ -150,6 +225,22 @@
    "link": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-22T06:11:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "f3018b6bcd3dda35",
+   "k": "deutschland",
+   "titel": "HVO100 und E-Fuels: So weit sind alternative Kraftstoffe",
+   "t": "Alternative Kraftstoffe wie HVO100 und E-Fuels sollen dem Verbrennungsmotor nach 2035 eine Perspektive geben. Viele Fragen sind noch offen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/mobilitaet/ratgeber-service/hvo100-und-e-fuels-so-weit-sind-alternative-kraftstoffe/100279643.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T06:11:16+00:00",
    "tag": null
   },
   {
@@ -6462,102 +6553,6 @@
    "quelle": "NZZ",
    "zeit": "2026-12-21T14:16:58+00:00",
    "tag": null
-  },
-  {
-   "id": "3e98c2eab9f78cee",
-   "k": "deutschland",
-   "titel": "Durchsuchungsbeschluss gegen „Die Zeit“ wegen Block-Aufnahmen war rechtswidrig",
-   "t": "Das Hanseatische Oberlandesgericht hat zwei Durchsuchungsbeschlüsse im Verfahren um die Entführung der Block-Kinder aufgehoben. Die Richter sehen den Schutz journalistischer Quellen verletzt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/article6b293257aa1b70b3025aa7a9/hamburg-durchsuchungsbeschluss-gegen-die-zeit-wegen-block-aufnahmen-war-rechtswidrig.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-21T14:15:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "c38b24e0ac4a1856",
-   "k": "welt",
-   "titel": "Israel: Netanjahu: Eisenkot soll Plan zum Angriff auf den Iran gestoppt haben",
-   "t": "Der frühere israelische Ministerpräsident Netanjahu wirft seinem Nachfolger Eisenkot vor, einen gemeinsam mit den USA vorbereiteten Militärschlag gegen den Iran verworfen zu haben. Die Aussage stammt von Netanjahu selbst.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/netanjahu-eisenkot-soll-plan-zum-angriff-auf-den-iran-gestoppt-haben/100279509.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T14:14:53+00:00",
-   "tag": null
-  },
-  {
-   "id": "0c6734d7b65f4a89",
-   "k": "welt",
-   "titel": "Liechtenstein überdenkt das Verhältnis zu Flüchtlingen aus der Ukraine: Der Schutzstatus wird nicht ohne weiteres zur Aufenthaltsbewilligung",
-   "t": "Liechtenstein überprüft den Umgang mit ukrainischen Flüchtlingen: Der Schutzstatus soll nicht automatisch in eine Aufenthaltsbewilligung umgewandelt werden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/schweiz/liechtenstein-ueberdenkt-das-verhaeltnis-zu-fluechtlingen-aus-der-ukraine-der-schutzstatus-wird-nicht-ohne-weiteres-zur-aufenthaltsbewilligung-ld.10098524",
-   "quelle": "NZZ",
-   "zeit": "2026-12-21T14:13:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "7d85deeefa1bfa8e",
-   "k": "welt",
-   "titel": "Spanien: Sánchez empört Wahlsieger Feijóo mit Begnadigung",
-   "t": "Das spanische Kabinett des abgewählten Sozialisten Sánchez beschließt auf seinen letzten Metern im Amt eine Strafmilderung für den früheren Generalstaatsanwalt, der wegen Geheimnisverrats verurteilt wurde. Der Wahlsieger Feijóo reagiert empört.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ausland/spanien-sanchez-begnadigt-ex-generalstaatsanwalt-alvaro-garcia-ortiz-teilweise-201795409.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-21T14:08:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "41caea51e57429fb",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Nach versuchter Tötung: Fahndung nach zwei Tatverdächtigen - n-tv.de",
-   "t": "Nach einer versuchten Tötung in Nordrhein-Westfalen wird nach zwei Tatverdächtigen gefahndet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNclJ4UFpmT1c2dzBhWFA5NGphc0hWMFlEWjdKRmptYk1uUEI1QUhOR0g3SGpkSU1ERWtvTGVXaHNZTTEtY1JkRGdLR3JCek5Dby16TlpyUUh3bVBaRW1KMWNfUnE2aEpQVHViN29QZXJfZ3RvU21xeDdwVm1ONVd5ZDFoamFjRWJCMmVDd0c1bWdVeFdwbXZmZnFadk1DSzZtbnlqNWdhUjVKMHdOUXJCSTdhc2ZXcmNfbUJVdy15eEZ5TDdi?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-21T14:08:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "865ffd190b0e54f0",
-   "k": "trading",
-   "titel": "Commerzbank-Aktie: Was der EZB-Zinsschritt für den Zinsüberschuss der Bank bedeutet - Finanzen.net",
-   "t": "Analyse, was der jüngste EZB-Zinsschritt für den Zinsüberschuss der Commerzbank bedeutet.",
-   "e": "",
-   "tk": "CBK",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOalZnaUhfNWY0NEtzdG1udkhPVG5SU1Y3Z1JnbTNWMG5aSVVSQjdjTFpGOXlWMWpXS2o4QkRLbU9mWFp2TnFzaVBrZUppQWVzdW5EUGNZUXJFUGRzYklpTEtnTTZ0YkRZMGxMZW1hU3ROZmcxTFJSOWRxUl9SQS1RdkVHM0o1MG9FNGUtVld1SlVPUFpsZ2dRdUJCb2J1Z0J1NEZyRlZHa2JLNG92dTdkN2k4MVdkWGJ2a3JsZVJMWk52ZUlaQ3NBclduM3NZbVBrRk9VM3lJNGNaU0kySXc?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-21T14:08:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6665,8 +6660,9 @@
    },
    {
     "name": "Decrypt",
-    "ok": true,
-    "n": 9
+    "ok": false,
+    "n": 0,
+    "fehler": "HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=20)"
    },
    {
     "name": "The Block",
@@ -6707,13 +6703,14 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 7
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6722,8 +6719,9 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6737,13 +6735,14 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 24
+    "n": 23
    },
    {
     "name": "Google News Fed",
@@ -6751,7 +6750,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
