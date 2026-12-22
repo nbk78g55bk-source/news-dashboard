@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-22T16:46:31.685010+00:00",
+ "aktualisiert": "2026-12-22T17:01:40.938078+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
    "wert": "130,28 €",
-   "delta": 2.020279653852919
+   "delta": 2.0124491070015127
   },
   {
    "name": "iShares MSCI EM",
    "wert": "44,03 €",
-   "delta": -1.450347684816311
+   "delta": -1.4436331210556541
   },
   {
    "name": "Deka S&P 500",
@@ -18,28 +18,33 @@
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "181,64 €",
-   "delta": 0.9223270984926035
+   "wert": "181,52 €",
+   "delta": 0.8556530220126701
   },
   {
    "name": "Deka DAX",
-   "wert": "226,85 €",
-   "delta": 3.160530375815873
+   "wert": "226,50 €",
+   "delta": 3.0013671153726884
   },
   {
    "name": "Bitcoin",
-   "wert": "45.412 $",
-   "delta": 0.2599955360631616
+   "wert": "45.330 $",
+   "delta": 0.30423767715906364
   },
   {
    "name": "Ethereum",
-   "wert": "1.473 $",
-   "delta": -0.6784607254365937
+   "wert": "1.469 $",
+   "delta": -1.0058157871573754
   },
   {
    "name": "Gold",
-   "wert": "3.615 $",
-   "delta": -0.5830716717499462
+   "wert": "3.613 $",
+   "delta": -0.6215765821600772
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.298",
-   "delta": -0.6932786218663334
+   "wert": "7.297",
+   "delta": -0.7078381086274121
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.407",
-   "delta": -1.7592455754744774
+   "wert": "27.389",
+   "delta": -1.8247343289412798
   },
   {
    "name": "DAX",
-   "wert": "25.951",
-   "delta": 0.636946847173081
+   "wert": "25.940",
+   "delta": 0.5931650469376937
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,81",
-   "delta": 4.764705882352938
+   "wert": "17,62",
+   "delta": 3.6470588235294255
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.412 $",
-   "delta": 0.2599955360631616
+   "wert": "45.330 $",
+   "delta": 0.30423767715906364
   },
   {
    "name": "Ethereum",
-   "wert": "1.473 $",
-   "delta": -0.6784607254365937
+   "wert": "1.469 $",
+   "delta": -1.0058157871573754
   },
   {
    "name": "Solana",
-   "wert": "58 $",
-   "delta": -0.320021699693377
+   "wert": "57 $",
+   "delta": -0.37280335842220946
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,53 $",
-   "delta": 3.160846328319078
+   "wert": "84,19 $",
+   "delta": 2.745908581346068
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,38 @@
   ]
  },
  "items": [
+  {
+   "id": "30aaa43aa9b7492d",
+   "k": "welt",
+   "titel": "Ermittlungen wegen Geldwäsche – Polizei durchsucht Büro von Flávio Bolsonaro",
+   "t": "In Brasília wurde das Büro des früheren Präsidentschaftskandidaten Flávio Bolsonaro durchsucht. Hintergrund sind Ermittlungen wegen Geldern mit potenziell illegaler Herkunft; Bolsonaro war nach der Wahl in die USA gereist.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/kriminalitaet/article6b2aa5f15d22e006c25df541/brasilien-ermittlungen-wegen-geldwaesche-polizei-durchsucht-buero-von-flavio-bolsonaro.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T16:59:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "6490da3c0d3e72ed",
+   "k": "nrw",
+   "titel": "Kommunen scheitern mit Klage gegen Grenze bei Elternunterhalt",
+   "t": "Sieben Kommunen aus NRW sind mit ihrer Klage gegen die Einkommensgrenze beim Elternunterhalt vor dem Bundesverfassungsgericht gescheitert. Der Bund hatte 2020 ein Gesetz beschlossen, das Angehörige von Pflegebedürftigen entlastet; die Kosten tragen die Kommunen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
+   "quelle": "Tagesschau Inland",
+   "zeit": "2026-12-22T16:56:43+00:00",
+   "tag": null
+  },
   {
    "id": "13702514411afd78",
    "k": "trading",
@@ -192,6 +229,22 @@
    "r": "",
    "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
    "quelle": "MarketWatch",
+   "zeit": "2026-12-22T16:40:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "f51b710af7d1adba",
+   "k": "trading",
+   "titel": "“Man wird immer gläserner”: Steuerberater warnt Krypto-Anleger - BTC-ECHO",
+   "t": "Ein Steuerberater warnt Krypto-Anleger, dass Steuerbehörden durch den automatischen Datenaustausch zunehmend Transparenz über ihre Transaktionen erhalten.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdGE2NVFVZlluU1ZWRjJLWFlmc3c3d0JKc0VDLTdfcWplbmpVb2pBWS1JTjlmRjlRemFVMUN1THVZNW1LRmt1ejdGR2hWdDJtSUktXzZzVEs0Y05iVXp6Q0JKeHVGNE9FbzIzUlFvYi00d2UxR1JRclpZRndQQ2lGSEJGQlJnV2QyWDhORA?oc=5",
+   "quelle": "BTC-ECHO",
    "zeit": "2026-12-22T16:40:00+00:00",
    "tag": null
   },
@@ -564,6 +617,22 @@
    "tag": null
   },
   {
+   "id": "f3bfcfd6e57aa748",
+   "k": "nrw",
+   "titel": "Geilenkirchen (NRW): Mann (24) in Stadtpark erstochen – Festnahmen! - BILD",
+   "t": "In Geilenkirchen wurde ein 24-jähriger Mann im Stadtpark erstochen. Es gab Festnahmen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdzVSMGRJelpxZFFnbGZDck05ZHJ3M0JqZ082UGJseE1JQk9raHMxQ29STlBUZUJlOUVPWGZFZ1RjVzlpZzlELWJlZl9hcUVzOFRrZFk3WlFlTHJLTDlXQ1BQTTFCeUh1S2tLMlhERUlFNERfbTZHOHNwZURoRzJqVHdKZFI5c2lOZjJYWHJfRkpwMjQ1UGNTN3kzM3FUcEQ3clNZY0VuSWwtZDRIcUVjbUFqb21RZTh3RnVXbGgxR0RrUW5pOEhxQ3RvdTlFUQ?oc=5",
+   "quelle": "BILD",
+   "zeit": "2026-12-22T15:58:39+00:00",
+   "tag": null
+  },
+  {
    "id": "7542101092bb792c",
    "k": "trading",
    "titel": "Wall Street: Chip-Schock aus Washington! Nvidia, AMD und Micron unter Druck.",
@@ -689,6 +758,22 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDBkcDc1WVc3aWM5ejNHNGstMkZhNHc2NFVkQU5Wc1VGUkFqWG55ZzJRRUxtSzN4WEhrY1NFLUkwbEFCMDZpRXM2anR1MUxzZnZrdndIcGhLYVVsODIyQjFQZFc2dUx5dVpveXJWbUtXVndfQ25IaUZORFFRZ1NyWExMLUlSWlg1RExBc0tkcHMxQk9weFBsenlqX2IwRkpDUFBUbUpJVWpFWWxBWklMMmFVb2ZueGZJRGgxUkVBbnRtNGgzQUE?oc=5",
    "quelle": "n-tv.de",
    "zeit": "2026-12-22T15:47:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "287d959b95dae605",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Nasse Weihnachten - aber Schnee zum Jahreswechsel? - tagesschau.de",
+   "t": "Für Nordrhein-Westfalen wird zu Weihnachten nasses Wetter erwartet. Ob es zum Jahreswechsel Schnee gibt, ist offen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaDZMeWZtQmF4QlJzNDlxeU1ubXI1ZXNmdUktX3phV0ZPaDZHblkxWThoWTdZQzJDaVE4bUVjRzVJX05RVlp4ajgxYVlOVFluaVdCQVdIMWx1UFJ2UGl3cW1qN2ZnRmw1cmNyRlJrSkFtVmRWc3ZSRkV4RVNYcWxWS0J4YXB3OW1veV96Qkt0Njl1Snl1ank1OF9YbS1mZzVFWnJObWc2T0FjMnhRcHZwRzZPdG9WY0tMUGFqM3htRTVud1lsMnlzZ0kzVlM?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-22T15:46:00+00:00",
    "tag": null
   },
   {
@@ -6463,86 +6548,6 @@
    "quelle": "FXEmpire",
    "zeit": "2026-12-22T07:30:47+00:00",
    "tag": null
-  },
-  {
-   "id": "b9721e75e6f16291",
-   "k": "usa",
-   "titel": "LIVE-TICKER - Die USA nach den Midterms: Kongress verbietet Wetten auf Todesfälle und Kriege",
-   "t": "Der US-Kongress hat nach den Midterms ein Verbot von Wetten auf Todesfälle und Kriege beschlossen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/international/die-usa-nach-den-midterms-jd-vance-auf-konservativer-jugendkonferenz-ausgebuht-ld.10056111",
-   "quelle": "NZZ",
-   "zeit": "2026-12-22T07:28:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "931558db6385ee83",
-   "k": "trading",
-   "titel": "Cardano Kurs: ADA fällt auf 0,123 Dollar, 63 Prozent im Minus – hält das Jahrestief? - AktienCheck.de",
-   "t": "Der Cardano-Kurs fiel auf 0,123 Dollar und liegt damit laut Bericht 63 Prozent im Minus.",
-   "e": "",
-   "tk": "ADA",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFNsQk1KTEpuR25RTHY3YnhwRVd6OFNSQ1RtZWVHVE0xb185eDU0eXNZSUZvRG1KbWpLd082VV83WUQ3YlRVTmoweXUtdmVfVXVEQ3Z0bHpfckd2RmNTX0FXVUhQaHQ5OW5yN0JUNGlYRFNMTTJoX0dSUDlUYU5YaEtRcG1GUXBRekdXWVU3NGU2eGhobXoybDRYR0xHUnZ2bWNsVGNaTks?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-22T07:26:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "e6caa5d0722848c7",
-   "k": "trading",
-   "titel": "Solana Kurs: Wal schickt 540.000 SOL an vier Börsen – Verkauf oder nur Umzug? - AktienCheck.de",
-   "t": "Ein Wal hat 540.000 SOL an vier Börsen transferiert. Ob es sich um einen Verkauf oder nur einen Umzug handelt, ist laut Bericht noch offen.",
-   "e": "",
-   "tk": "SOL",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkJTWFJRZzVpSWdNYXZZLXFJWVpLYnVsTFZQTDRDS0NkUG1iclh4MzZJcmQ5TE5qLV91NkM1QTQxT1lVSEVMZUJXX3hYY0p2RkhHZC1keDdpZ0RLQ0xBd1pLRmhxSmhQdXhyQjJkM2ptZV9YcEhDRGpSSXVuZlhVbmJhaXo4SE5UNkE?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-22T07:26:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "612ac0b1696265f5",
-   "k": "trading",
-   "titel": "Coinbase Aktie: Armstrong erklärt die Token-Ära für beendet – was bleibt für Aktionäre bei 96,83 Dollar? - AktienCheck.de",
-   "t": "Coinbase-Chef Armstrong erklärt die Token-Ära für beendet. Die Aktie notiert laut Bericht bei 96,83 Dollar.",
-   "e": "",
-   "tk": "COIN",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEtPVk9sQ2NJVlRWSzM3Qi1nLUhwTjE3Q3NNQ1U2cW1TX0JyMWJxeVJoUXFFSkRna0wxMG44QlhsNEZ3YWRvczlHRllaSWhVWlFCRGhMbkxUQjAtbmsyX3Z1anhRaGdOVEdCUE1HMzdleFR0dU5PcEFZRkZLbGd2dFl5a3FnVDdZV2ZlVWRYR1ZxR0tTZGhjZ211Mld3X1ByZFdUbXZpbw?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-22T07:26:27+00:00",
-   "tag": null
-  },
-  {
-   "id": "7202790d275cd6f9",
-   "k": "finanzen",
-   "titel": "US-Anleihen: Zweijährige bei 4,86 Prozent – Fed-Vertreter erwarten 2027 zwei bis drei Zinserhöhungen, was ist davon eingepreist? - AktienCheck.de",
-   "t": "Die zweijährige US-Anleihe rentiert bei 4,86 Prozent; Fed-Vertreter erwarten für 2027 zwei bis drei Zinserhöhungen.",
-   "e": "Zinserhöhungen der Fed würden Finanzierungskosten steigen lassen und können Aktien- und Kryptomärkte unter Druck setzen.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZGowRzZSV0dOQ2ticjBVeW1JeTJScmlaRVEyd1FZeTRBZ1BmSml2czhmZWp4TldsYjV5endPb2RUUzk0bFhQRjgtejFoMFRBcTNJVGFORlZZOElWekpnM3B2Wm1BU3JtU1hhUlFKb1JpeU80eGNkRG1PWmZUdktFVkppYkZjbF9nbEhwdVA1NTA5M0R2TnE0NzZtWG1LektrY2RXdGRkNFhYT1ZM?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-22T07:26:22+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6555,7 +6560,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Tagesschau Ausland",
@@ -6625,7 +6630,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Fox News Politik",
@@ -6697,18 +6702,21 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 14
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6722,13 +6730,14 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "Google News Fed",
@@ -6736,9 +6745,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR."
-  ],
+  "markt": [],
   "briefing": null
  }
 }
