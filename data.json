@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T07:31:41.406134+00:00",
+ "aktualisiert": "2026-12-22T07:46:24.161250+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.820 $",
-   "delta": -2.5087657112910002
+   "wert": "44.855 $",
+   "delta": -2.384512202094874
   },
   {
    "name": "Ethereum",
-   "wert": "1.450 $",
-   "delta": -4.576394313824443
+   "wert": "1.451 $",
+   "delta": -4.603584361540352
   },
   {
    "name": "Gold",
-   "wert": "3.619 $",
-   "delta": -0.47580799275025454
+   "wert": "3.618 $",
+   "delta": -0.48955974646816003
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.820 $",
-   "delta": -2.5087657112910002
+   "wert": "44.855 $",
+   "delta": -2.384512202094874
   },
   {
    "name": "Ethereum",
-   "wert": "1.450 $",
-   "delta": -4.576394313824443
+   "wert": "1.451 $",
+   "delta": -4.603584361540352
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -3.9454614341566128
+   "delta": -3.5138649442869525
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,66 $",
-   "delta": -0.34171641818838694
+   "wert": "81,67 $",
+   "delta": -0.32951236680682783
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,134 @@
  },
  "items": [
   {
+   "id": "08bfcd3b60b56752",
+   "k": "trading",
+   "titel": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+   "t": "Die BitGo-Aktie steigt um 8 Prozent, nachdem ein Gericht Galaxy Digital zur Zahlung von 100 Millionen Dollar verurteilt hat. Galaxy hatte die Übernahme von BitGo 2022 wegen fehlender testierter Abschlüsse beendet.",
+   "e": "",
+   "tk": "BTGO",
+   "p": false,
+   "s": 7,
+   "x": "Der Kursanstieg wird durch ein Gerichtsurteil ausgelöst: Galaxy Digital muss nach dem gescheiterten Übernahmevertrag von 2022 100 Millionen Dollar zahlen. Die Meldung nennt keine konkreten Kursmarken, daher ist die weitere Richtung offen. Kurzfristig kann die Nachricht Momentum bringen, ob der Anstieg Bestand hat, hängt aber von Volumen und Marktstimmung ab. Bei einem noch jungen Wert mit geringer Historie sind Ausschläge in beide Richtungen möglich.",
+   "r": "neutral",
+   "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+   "quelle": "The Block",
+   "zeit": "2026-12-22T07:43:19+00:00",
+   "tag": null
+  },
+  {
+   "id": "ba41857185d481ee",
+   "k": "deutschland",
+   "titel": "19-Jähriger gerät in Gegenverkehr und kracht frontal in Transporter – seine Eltern sterben",
+   "t": "Ein 19-Jähriger verliert auf der B19 die Kontrolle über sein Auto und prallt gegen einen Kleintransporter. Seine Eltern sterben, vier Menschen werden schwer verletzt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/article6b2a1ec19418357c2b2fc36c/thueringen-19-jaehriger-geraet-in-gegenverkehr-und-kracht-frontal-in-transporter-seine-eltern-sterben.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T07:42:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "0c8d273d55838685",
+   "k": "welt",
+   "titel": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+   "t": "Die Revolutionsgarden melden nach eigenen Angaben einen Beschuss eines US-Raketenabwehrsystems in Kuwait. Zuvor sollen die USA iranische Ziele im Irak angegriffen haben, dabei gab es mehrere Tote.",
+   "e": "Die Eskalation betrifft US-Ziele im Nahen Osten und kann an den Märkten Risikoaufschläge und Ölpreisbewegungen auslösen.",
+   "tk": "",
+   "p": false,
+   "s": 8,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-22T07:41:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "5b22bc3ea0b7229f",
+   "k": "finanzen",
+   "titel": "U.K. Government Cut Borrowing in November",
+   "t": "Die britische Regierung hat im November weniger Geld geliehen als ein Jahr zuvor. Damit bleibt sie auf Kurs, das Haushaltsdefizit im zweiten Jahr in Folge zu senken.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/world/uk/u-k-government-cut-borrowing-in-november-b974437c?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-22T07:38:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "f307b6e079a88d32",
+   "k": "deutschland",
+   "titel": "Islamistischer Gefährder missachtete Weihnachtsmarktverbot – Polizei muss ihn schon bald freilassen",
+   "t": "Ein 23-jähriger Syrer soll trotz eines Verbots Weihnachtsmärkte in Berlin und Dortmund besucht haben. Die Polizei muss ihn am Samstag wieder freilassen.",
+   "e": "Der Fall wirft Fragen zu Schutzmaßnahmen nach einer Entlassung auf, betroffen wären auch Dortmund und damit die Region.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b2a204b369371d2290f152d/weihnachtsmarkt-islamistischer-gefaehrder-missachtete-verbot-polizei-muss-ihn-schon-bald-freilassen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T07:37:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "1d7e45567bb27a0e",
+   "k": "trading",
+   "titel": "Deutsche Bank-Aktie in der Chartanalyse: GD 200 nach oben gekreuzt - Finanzen.net",
+   "t": "Die Deutsche-Bank-Aktie hat laut Chartanalyse die 200-Tage-Linie nach oben gekreuzt.",
+   "e": "",
+   "tk": "DBK",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWFluWFpJU2p2aWUwY2ExU2N0RmtUclJPVDlZZ2Zadi1fSjY3MmZyZU9qdGdCb0dlMFd3aVY5VTJLV2tvdVA2SGJJeW9ReHhncDVZVFB4LXdOUHNuTm96MDhoaW1HazlET2NVbzhqWC13MnNqdG11OUo0MTFnY0VrT1lIMWVzRWtiNG5odTBUMm0xVndRXzlVRQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-22T07:36:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "ca8840c1e0b09843",
+   "k": "trading",
+   "titel": "Azimut: Die Bank von Italien und die EZB haben das Genehmigungsverfahren für den Kauf der Banca di Sconto durch FSI und die Gründung der TNB eingeleitet - MarketScreener Schweiz",
+   "t": "Die Bank von Italien und die EZB haben das Genehmigungsverfahren für den Kauf der Banca di Sconto durch FSI und die Gründung der TNB eingeleitet.",
+   "e": "",
+   "tk": "AZM",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWHpPQ3pyS1pMc1hPc3d0Y19GTTRQUWdvLW55cW81S3hMZURNdkJ5VG9SNmpxNWNGTWI2NFFWei1zdHdfLVY0QlNGdi00dHB1RjVBbEdMRFhsNHhEN2w5dUlZVjFSOXE1SUdwV3dJUEh1QVVvcDh1bzZlS2sxS1EyZ1o2SUhDMFREQ3lpel9DYU9DXzNlTWhiY0FrVFZ1MGZfNjlaOUFGM2FkOXdGVjdpVTBubmF4LWQzVWxGOW1sVEh1TlpKUENPY1FSczA2bDM3cjVpVERqUGdIV2dRelo2eHVNMjBibHhIckgwSGFFemdHRkNOaHpIQlp3?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-22T07:35:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "66a1b27cb506652b",
+   "k": "trading",
+   "titel": "Nasdaq 100 and S&P 500 Futures Lower on China Chip Export Controls - FXEmpire",
+   "t": "Die Futures auf Nasdaq 100 und S&P 500 geben nach, nachdem neue US-Exportkontrollen für Chips nach China bekannt wurden.",
+   "e": "",
+   "tk": "NQ",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ2tRajVYX0R5RVdYQWVNbWxDNmtWaUZQbXdEWnIwWGI1QjNka2N2LVpkRHlMamhscHVhNXhkMzF4UDl0MmRkRS12UWpaQVA2QkwzUm9ocF9CckROVjNVei1lRzR6TFNXOVhXS0NMbl90aEx6aVdQbVhONG5GUjdnYk9WcUpQdlFRRlNwUkgzOW0ycklaTjNVTkROWFhOQ0hGdDFCeFktdWJiRWdBYW9zNDVDS1pHb28?oc=5",
+   "quelle": "FXEmpire",
+   "zeit": "2026-12-22T07:30:47+00:00",
+   "tag": null
+  },
+  {
    "id": "b9721e75e6f16291",
    "k": "usa",
    "titel": "LIVE-TICKER - Die USA nach den Midterms: Kongress verbietet Wetten auf Todesfälle und Kriege",
@@ -145,6 +278,54 @@
    "link": "https://www.nzz.ch/international/die-usa-nach-den-midterms-jd-vance-auf-konservativer-jugendkonferenz-ausgebuht-ld.10056111",
    "quelle": "NZZ",
    "zeit": "2026-12-22T07:28:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "931558db6385ee83",
+   "k": "trading",
+   "titel": "Cardano Kurs: ADA fällt auf 0,123 Dollar, 63 Prozent im Minus – hält das Jahrestief? - AktienCheck.de",
+   "t": "Der Cardano-Kurs fiel auf 0,123 Dollar und liegt damit laut Bericht 63 Prozent im Minus.",
+   "e": "",
+   "tk": "ADA",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFNsQk1KTEpuR25RTHY3YnhwRVd6OFNSQ1RtZWVHVE0xb185eDU0eXNZSUZvRG1KbWpLd082VV83WUQ3YlRVTmoweXUtdmVfVXVEQ3Z0bHpfckd2RmNTX0FXVUhQaHQ5OW5yN0JUNGlYRFNMTTJoX0dSUDlUYU5YaEtRcG1GUXBRekdXWVU3NGU2eGhobXoybDRYR0xHUnZ2bWNsVGNaTks?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-22T07:26:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "e6caa5d0722848c7",
+   "k": "trading",
+   "titel": "Solana Kurs: Wal schickt 540.000 SOL an vier Börsen – Verkauf oder nur Umzug? - AktienCheck.de",
+   "t": "Ein Wal hat 540.000 SOL an vier Börsen transferiert. Ob es sich um einen Verkauf oder nur einen Umzug handelt, ist laut Bericht noch offen.",
+   "e": "",
+   "tk": "SOL",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkJTWFJRZzVpSWdNYXZZLXFJWVpLYnVsTFZQTDRDS0NkUG1iclh4MzZJcmQ5TE5qLV91NkM1QTQxT1lVSEVMZUJXX3hYY0p2RkhHZC1keDdpZ0RLQ0xBd1pLRmhxSmhQdXhyQjJkM2ptZV9YcEhDRGpSSXVuZlhVbmJhaXo4SE5UNkE?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-22T07:26:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "612ac0b1696265f5",
+   "k": "trading",
+   "titel": "Coinbase Aktie: Armstrong erklärt die Token-Ära für beendet – was bleibt für Aktionäre bei 96,83 Dollar? - AktienCheck.de",
+   "t": "Coinbase-Chef Armstrong erklärt die Token-Ära für beendet. Die Aktie notiert laut Bericht bei 96,83 Dollar.",
+   "e": "",
+   "tk": "COIN",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEtPVk9sQ2NJVlRWSzM3Qi1nLUhwTjE3Q3NNQ1U2cW1TX0JyMWJxeVJoUXFFSkRna0wxMG44QlhsNEZ3YWRvczlHRllaSWhVWlFCRGhMbkxUQjAtbmsyX3Z1anhRaGdOVEdCUE1HMzdleFR0dU5PcEFZRkZLbGd2dFl5a3FnVDdZV2ZlVWRYR1ZxR0tTZGhjZ211Mld3X1ByZFdUbXZpbw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-22T07:26:27+00:00",
    "tag": null
   },
   {
@@ -404,6 +585,22 @@
    "tag": null
   },
   {
+   "id": "36df63169edff4c5",
+   "k": "trading",
+   "titel": "Erfolg mit Teddybär: Wie Ralph Lauren den Luxuskonzernen davonzieht",
+   "t": "Ralph Lauren verzeichnet laut FAZ Erfolge mit seinem Teddybären und zieht im Luxussegment an europäischen Häusern vorbei.",
+   "e": "",
+   "tk": "RL",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/premium/meine-finanzen/aktien/ralph-lauren-wie-der-konzern-europas-luxushaeuser-alt-aussehen-laesst-accg-201796410.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-22T06:37:32+00:00",
+   "tag": null
+  },
+  {
    "id": "2272e2deb8c95d7f",
    "k": "deutschland",
    "titel": "Ärztepräsident Reinhardt fordert Strafgebühr",
@@ -433,6 +630,22 @@
    "link": "https://www.welt.de/politik/ausland/article6b2a0ede9418357c2b2fc244/russland-steigert-militaerfluege-nach-kaliningrad-riesige-transportmaschinen-im-einsatz.html",
    "quelle": "Welt",
    "zeit": "2026-12-22T06:33:55+00:00",
+   "tag": null
+  },
+  {
+   "id": "ba246c6e97e0c9d4",
+   "k": "trading",
+   "titel": "Vonovia: Neuer Zinsalarm – alles schon wieder vorbei? - Der Aktionär",
+   "t": "Die Vonovia-Aktie reagiert auf neue Zinsängste am Markt. Der Bericht fragt, ob die Lage schon wieder vorbei ist.",
+   "e": "",
+   "tk": "VNA",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU0pMNnV4ZWRzOXo0NzQtMmhNUzJSUWp3YUU1Ny1kZlFDTXZkcnlnYmFLR1FPdm12ZlZlSDlpNlZ1ckJ0SnUxNEJLbE1uRkdJVkdBRWNTRmh3Tlg2ejV6OUxPNUxJc3RzV2xlNlBpUTkzbXJmeVAtdDctN2dpYjRmNTgwS21TUmJpU0trQ0FOcjJYZ3E5TFN3VlpyQ3Raa0E2R3haMGZrT3EtZw?oc=5",
+   "quelle": "Der Aktionär",
+   "zeit": "2026-12-22T06:33:45+00:00",
    "tag": null
   },
   {
@@ -6343,215 +6556,6 @@
    "zeit": "2026-12-21T15:10:35+00:00",
    "tag": null,
    "auch": []
-  },
-  {
-   "id": "acb03d389f925cd8",
-   "k": "trading",
-   "titel": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-   "t": "Ein Trader, der sich nach eigenen Angaben mit dem Tiefstand im März positioniert hatte, setzt erneut auf steigende S&P-500-Kurse.",
-   "e": "",
-   "tk": "SPX",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-21T15:09:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "8869713c40654c11",
-   "k": "trading",
-   "titel": "Cerence Inc. Appoints Christine Boles to Board of Directors - Nasdaq",
-   "t": "Cerence hat Christine Boles in den Verwaltungsrat berufen.",
-   "e": "",
-   "tk": "CRNC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQako4ZEtyeVYwbjlYUGRrS09URkI5VW5CaGh0bC1qeWRZczBMZUZ3bnVDMFk4WFlLWl91MkE3bS1CdEpMWk03UEhUWG9VM18zaFBBRzFTNkNNTnhaMUV1UFoyV0JuZnpQcmFJd1pEYXlhNDVER0hMQUp4TC1jYlNMX2o3dmlVQkZOTUNZLQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-21T15:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "b46c7c452c7725f9",
-   "k": "finanzen",
-   "titel": "Währung: Eurokurs gestiegen - EZB-Referenzkurs: 1,0707 US-Dollar - News.de",
-   "t": "Der EZB-Referenzkurs für den Euro liegt bei 1,0707 US-Dollar.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb25sMGVnUmpEVHVPUHNWdEQtYjIxQzZESGpWb3hWWTJKejBrV0M1Ykdkd2ZvY1RFR2hLUXU0a1ZFOUhkYm9idHAzX2IzaXh3N3RabEFibHlTNUN6enlZYWM5UWdhbTJKRnkyb25BZWJtM0xMSXd6MTZqMk5xdHU2ZVJBR1BnU3VrODBoaF9LNzhXMjRwaE1EamVmdERncWdsSjNXb3dCMVNWQmlQLUk3cHRrb0VuNXR2Sm5ja3ZoMGxKdXV1TEMtRk1aaFV2QkhFV2c?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-21T15:07:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "52466640f14d1362",
-   "k": "finanzen",
-   "titel": "Warnstreiks bei Volkswagen ab Januar möglich – Tarifkommission stimmt einstimmig dafür",
-   "t": "Die Tarifkommission der IG Metall hat einstimmig Warnstreiks bei Volkswagen ab Januar gebilligt. Die Arbeitgeberseite fordert unter anderem längere Arbeitszeiten ohne Lohnausgleich.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/video6b293fe9369371d2290f0a4c/streit-um-arbeitszeit-warnstreiks-bei-volkswagen-ab-januar-moeglich-tarifkommission-stimmt-einstimmig-dafuer.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-21T15:06:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "254425334ddd38fa",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Polizei sucht Zeugen: Laserpointer-Attacke auf Rettungshubschrauber - tagesschau.de",
-   "t": "In Nordrhein-Westfalen sucht die Polizei Zeugen nach einer Laserpointer-Attacke auf einen Rettungshubschrauber.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbkU0SjNuejFmNFBRU1pPcUh3eEppXzZ3em83RFBuMjU2QUl3alpLa1VIXy1ORXNLNWZFaWl1UE9jTmJha0pKSVB0WFRWN1FUTXF5bF82Y2tzQkdZWnUyaW8xSWpyRDBLODhIcnJqeXo3Nnc4ZzdQQXpVRXNLN0xFME1RQ2xXaHRXR0UtT0dTT1RDb1RWNWI1b0FCYkVLc0x4bUNzdWxMRm9KVHlZZkxnMUpRaGtZbnFYUjF6TmZ4SEtOSThuN0NaajI1Sm54aGRhRGhGbjU1SQ?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-21T15:06:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "9cb57ae58ffede71",
-   "k": "finanzen",
-   "titel": "Business-Ticker: Meyer Werft erhält Milliardenauftrag für vier Kreuzfahrtschiffe",
-   "t": "Die Meyer Werft erhält einen Milliardenauftrag für vier Kreuzfahrtschiffe.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-meyer-werft-erhaelt-milliardenauftrag-fuer-vier-kreuzfahrtschiffe-faz-200452404.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-21T15:05:00+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "ac7d0c43de74c77d",
-   "k": "finanzen",
-   "titel": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
-   "t": "Ein Stratege von Panmure Liberum warnt, dass der KI-Boom dem Muster von 1969 ähnelt und der S&P 500 um 35 Prozent fallen könnte. Er verweist auf das im vierten Quartal ausgebliebene Kapitulationsverhalten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-21T15:05:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "84ddf920c7e9facb",
-   "k": "nrw",
-   "titel": "Weiterer Toter nach Hausexplosion in Oer-Erkenschwick in Nordrhein-Westfalen - Yahoo Nachrichten",
-   "t": "Nach einer Hausexplosion in Oer-Erkenschwick ist ein weiterer Mensch gestorben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3RUUDBnSGJpcGd6OElwbndCR0hBeHNtZWZnUmlkV2s3Q2EyeHhwSUR0azFaQkRHc2s2VGxuOGloSml0ZWVldWt0a3JRUFFVMXlUR3ZNYmpLeXI5TjFLa0dydWdUclBJUGtjYXJHMkd0aUZZbEpscHU1U1BsQWgxZFpCNFk4QzVpdTg5ZFh0aWtTLTdueXNCNw?oc=5",
-   "quelle": "Yahoo Nachrichten",
-   "zeit": "2026-12-21T15:04:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "a348b26699490595",
-   "k": "finanzen",
-   "titel": "Er war Powells rechte Hand bei der Fed. Jetzt spricht er von einem historischen Regimewechsel - Deutsche Wirtschaftsnachrichten",
-   "t": "Ein früherer enger Mitarbeiter von Fed-Chef Powell spricht von einem historischen Regimewechsel in der Geldpolitik.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQk52WnQ3QV9BS2lCWXhXUTM0VjlvZmdPcjFHZE90aUduTlk4WEEtV1p1bUl1bTZyVlpXNWVHWG9tODZ6d3hhS242UmpfbjhoZ1NIV3dkQXFzaElhbkV0aWpEZGRTSGxqLWpfMUduUzJtRkRjR2V3Z3l6VVhkOFR3aGRtTDVSZGROS1p4MzR6VTY0R081VFR6MVRuTExLTENNWEs5VU4yWGdDWTdWTW1QaFk5VkM0R1VqeDJUbzd1cFlneTgyWXh2akd5UTBhNGtPR1ExYkdrZlV4TTQ?oc=5",
-   "quelle": "Deutsche Wirtschaftsnachrichten",
-   "zeit": "2026-12-21T15:03:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "0f87f02859f95615",
-   "k": "welt",
-   "titel": "Mord an Journalist Hrant Dink: Neue Ermittlungen in der Türkei",
-   "t": "In der Türkei gibt es neue Ermittlungen zum Mord an dem türkisch-armenischen Journalisten Hrant Dink, der vor fast 20 Jahren in Istanbul erschossen wurde. Ein damals minderjähriger Nationalist war dafür verurteilt worden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-21T15:01:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "dec874a373fa36ad",
-   "k": "finanzen",
-   "titel": "Euro steigt leicht, aber hawkischer Fed-Ausblick belastet Erholung, US-PCE-Daten im Fokus - TradingView",
-   "t": "Der Euro legt leicht zu, die Erholung wird jedoch durch einen hawkischen Ausblick der Fed belastet; US-PCE-Daten stehen im Fokus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wWkM2eHpkdk9XbGRsTTRvcU9jZWR1dXh1S1MyaG13MkxMUnEyYW1QQmhDYkt6amdVTHNLY0puTjZmbW5jcFV4RnR5cGp6aWNJbjVOMHdXZlFxemc3WkpSZS1jb295MGFaZVE?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-21T15:00:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "87028c3b20953af7",
-   "k": "trading",
-   "titel": "Autobranche: Stellantis streicht CES-Auftritt – Filosa verschärft den Sparkurs",
-   "t": "Stellantis verzichtet auf einen Auftritt auf der CES in Las Vegas, um Ausgaben zu senken. Konzernchef Filosa will außerdem die Preise in den USA anheben.",
-   "e": "",
-   "tk": "STLA",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/autobranche-stellantis-streicht-ces-auftritt-filosa-verschaerft-den-sparkurs/100279525.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T15:00:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "f9d49d85f6e00c0f",
-   "k": "nrw",
-   "titel": "Terror-Verurteilter aus Iserlohn wird nicht langfristig untergebracht - Ikz-online",
-   "t": "Ein Terror-Verurteilter aus Iserlohn wird laut Ikz-online nicht langfristig untergebracht.",
-   "e": "Der Fall berührt die Sicherheitslage und den Umgang mit verurteilten Extremisten im Märkischen Kreis.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdE4yUnFSdXRZeWpvRmhyZGRhcVZoNVFDUjNHbS1HYTQ2MGxDX0pMcVR4NzBsT1BKd0E4cVFvYlVtSGl2M1lqdGlqR0ZtUTJqTDd2Z3FVY1Exejd6eFV0dFBQWVBidTJTaWJzRXJLV2ZIWHlKSzcxZTZyYUwtaTVsNk5CWklIZ0NUYm91ZWZleDh6a0syYURoMGVQVjdPSVlsVS1VM1JuWkM4b2FyV0V1cUw4TXA4NFQ0WGVrNHJZRUV3ZVRad2FhcnREdmYwbDN5cG9qR1drS1RwMjBzRmJ0SlZR?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-21T14:59:34+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6559,7 +6563,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 37
+    "n": 38
    },
    {
     "name": "Tagesschau Inland",
@@ -6569,7 +6573,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6589,7 +6593,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 34
+    "n": 36
    },
    {
     "name": "FAZ Finanzen",
@@ -6629,7 +6633,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "WSJ USA",
@@ -6655,7 +6659,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Decrypt",
@@ -6665,7 +6669,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 15
+    "n": 16
    },
    {
     "name": "Yahoo Finance",
@@ -6706,9 +6710,8 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6717,20 +6720,18 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 24
+    "n": 23
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
@@ -6744,14 +6745,11 @@
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
