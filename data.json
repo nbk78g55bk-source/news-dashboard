@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T21:45:56.715780+00:00",
+ "aktualisiert": "2026-12-22T22:01:38.306123+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.702 $",
-   "delta": 6.516885921554234
+   "wert": "47.949 $",
+   "delta": 6.846538044173081
   },
   {
    "name": "Ethereum",
-   "wert": "1.540 $",
-   "delta": 4.520166007224204
+   "wert": "1.548 $",
+   "delta": 4.882534432507296
   },
   {
    "name": "Gold",
-   "wert": "3.613 $",
-   "delta": -0.6188262314164916
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
+   "wert": "3.615 $",
+   "delta": -0.5638192165448586
   },
   {
    "name": "Fed Funds",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.702 $",
-   "delta": 6.516885921554234
+   "wert": "47.949 $",
+   "delta": 6.846538044173081
   },
   {
    "name": "Ethereum",
-   "wert": "1.540 $",
-   "delta": 4.520166007224204
+   "wert": "1.548 $",
+   "delta": 4.882534432507296
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 5.478575171103561
+   "delta": 6.123470362949032
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,52 $",
-   "delta": 3.148642276937519
+   "wert": "84,55 $",
+   "delta": 3.185254431082196
   },
   {
    "name": "EUR/USD",
@@ -550,6 +545,22 @@
    "link": "https://www.welt.de/wissenschaft/article6b2ad4f95a25007e0a3682eb/us-raumfahrtkonzern-spacex-faengt-erstmals-beide-stufen-von-starship-rakete-ein.html",
    "quelle": "Welt",
    "zeit": "2026-12-22T19:55:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "79b22578699e79e9",
+   "k": "trading",
+   "titel": "Dell Technologies Aktie News: Dell Technologies verzeichnet am Dienstagabend Verluste - Finanzen.net",
+   "t": "Die Dell-Technologies-Aktie verzeichnete am Dienstagabend Verluste. Die Meldung nennt weder das Ausmaß noch einen konkreten Auslöser.",
+   "e": "",
+   "tk": "DELL",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcU5rZFhWTzR1NUFGSUUzajJXSVR3S2VKM1ZlS1pLMS1udkJLSllqOUM0X1A5U2w1cWZTa1g1MFR4RXExYkdaT043RUZqVFBXeVprdXYwQVZxV1dHYnJpSDZoaEZGbXlldTNBMGd2eC1NUWRtdkFTZFVka3N4aDVnOHRvOUJ4bmpmTUxIVjZB?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-22T19:49:04+00:00",
    "tag": null
   },
   {
@@ -6536,22 +6547,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-22T10:08:58+00:00",
    "tag": null
-  },
-  {
-   "id": "19e5f8f5a1bf1d8c",
-   "k": "finanzen",
-   "titel": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Trump Announces 100% Tariff on Anthracit - Benzinga",
-   "t": "US-Index-Futures für Dow Jones und S&P 500 zeigen sich gemischt, nachdem Trump einen Zoll von 100 Prozent auf Anthrazit angekündigt hat.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWTRwdzV6dG1uaDFhRTdZVG50VHNNZmFCVTN6anZVQjlPZnlSWktKQjhXYWdIcnNScEk2RXY5VFFma01MdnZndnlac0NWeE1FWWxYRkZ4a2lpclBTZWdzQzVMM1NhOWlwUzRheG11MUE5TUhGVHlUeXFWdXVlVk9oYVVoOXd6MW5XaE1KWXRoRXlRT3hyaEpfUzdZUm41QmVYd05TNVRENVhkV2Z4cnZKcVVDMWhyb2NZM3JNME5BVTNpZC15ajlRV3QyMXhxQ2hUSTZJX0JUT1JmQnc4THhaUmNIdEl1dlk4S040b2hpQ0w2M3FsWmQ5UTFVZWRzc2RsdFRhSEw2TUFuMzBpY3Y3U3JPeUl6MGM?oc=5",
-   "quelle": "Benzinga",
-   "zeit": "2026-12-22T10:06:03+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6665,7 +6660,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 16
+    "n": 15
    },
    {
     "name": "Yahoo Finance",
@@ -6711,13 +6706,15 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6731,13 +6728,15 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 23
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
@@ -6745,7 +6744,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
