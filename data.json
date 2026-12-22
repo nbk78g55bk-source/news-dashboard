@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T20:46:09.015392+00:00",
+ "aktualisiert": "2026-12-22T21:02:06.381039+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.664 $",
-   "delta": 4.63199750366365
+   "wert": "46.914 $",
+   "delta": 5.067672594048345
   },
   {
    "name": "Ethereum",
-   "wert": "1.516 $",
-   "delta": 3.5145542476393072
+   "wert": "1.522 $",
+   "delta": 3.5925556273975645
   },
   {
    "name": "Gold",
-   "wert": "3.611 $",
-   "delta": -0.6820842985188813
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
+   "wert": "3.615 $",
+   "delta": -0.5638192165448586
   },
   {
    "name": "Fed Funds",
@@ -55,13 +50,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.310",
-   "delta": -0.5381588563744266
+   "wert": "7.318",
+   "delta": -0.4227715220435968
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.477",
-   "delta": -1.5099259122351327
+   "wert": "27.528",
+   "delta": -1.325059082935931
   },
   {
    "name": "DAX",
@@ -70,8 +65,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,42",
-   "delta": 2.4705882352941355
+   "wert": "17,38",
+   "delta": 2.2352941176470464
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.664 $",
-   "delta": 4.63199750366365
+   "wert": "46.914 $",
+   "delta": 5.067672594048345
   },
   {
    "name": "Ethereum",
-   "wert": "1.516 $",
-   "delta": 3.5145542476393072
+   "wert": "1.522 $",
+   "delta": 3.5925556273975645
   },
   {
    "name": "Solana",
-   "wert": "59 $",
-   "delta": 4.63973878421059
+   "wert": "60 $",
+   "delta": 4.877775901727807
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,57 $",
-   "delta": 3.209662533845292
+   "wert": "84,49 $",
+   "delta": 3.1120301227928415
   },
   {
    "name": "EUR/USD",
@@ -137,6 +132,102 @@
  },
  "items": [
   {
+   "id": "1e81fde06bb671ff",
+   "k": "welt",
+   "titel": "Data-Center Developers Scorned in the U.S. See a Welcome Mat in Canada",
+   "t": "Anthropic, Meta und Microsoft errichten Rechenzentren zunehmend in Kanada, unter anderem wegen verfügbarer Flächen und Energie. In den USA wächst der lokale Widerstand gegen solche Projekte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/tech/ai/data-center-developers-scorned-in-the-u-s-see-a-welcome-mat-in-canada-ea4c43d3?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-22T21:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "d532919df87334ef",
+   "k": "trading",
+   "titel": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "t": "Inverse ETFs, die auf fallende Nvidia-Kurse setzen, sind im vierten Quartal deutlich gestiegen, laut CNBC um rund 40 Prozent. CNBC weist darauf hin, dass solche Produkte für Langfristanleger nicht die beste Wahl sind.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-22T20:56:26+00:00",
+   "tag": null
+  },
+  {
+   "id": "34e6c4bb47470891",
+   "k": "trading",
+   "titel": "Nachfolge: Nvidia-Chef Huang legt Plan für plötzlichen Ausfall vor",
+   "t": "Nvidia-Chef Jensen Huang hat ein Übergangsteam und einen Nachfolgeplan für einen plötzlichen Ausfall vorgestellt. Zudem will der Konzern neue Kontrollen einführen, um Exportregeln besser einzuhalten.",
+   "e": "Ein dokumentierter Nachfolgeplan ist keine Personalentscheidung, aber ein Governance-Signal bei dem wichtigsten Chip-Wwert des KI-Booms, und die Exportkontrollen betreffen das China-Geschäft.",
+   "tk": "NVDA",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/nachfolge-nvidia-chef-huang-legt-plan-fuer-ploetzlichen-ausfall-vor/100279834.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T20:51:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "ba4b2f408343a942",
+   "k": "usa",
+   "titel": "Senators at odds over congressional stock trading ban as fight spills into new Congress: 'Totally corrupt'",
+   "t": "Demokraten fordern vor dem Machtwechsel im Januar ein vollständiges Verbot des Aktienhandels durch Kongressabgeordnete. Im Senat gibt es darüber Streit.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/senators-odds-congressional-stock-trading-ban-fight-spills-new-congress-totally-corrupt",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-22T20:50:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "d083fdbd0f17f5de",
+   "k": "usa",
+   "titel": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+   "t": "Heimatschutzministerin Markwayne Mullin hat somalischen Staatsbürgern mit Flüchtlingsstatus eine Frist bis 15. Februar gesetzt. Wer bis dahin nicht freiwillig über die CBP-Home-App ausreist, muss mit sofortiger Abschiebung rechnen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-22T20:48:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "a48173c565475ba7",
+   "k": "finanzen",
+   "titel": "Abgeordnetenkammer: Italiens Haushalt für 2027 nimmt erste parlamentarische Hürde",
+   "t": "Die italienische Abgeordnetenkammer hat den Haushaltsentwurf für 2027 gebilligt. Der Senat muss noch zustimmen, und im Etat gibt es Streit, bei dem auch die EU eine Rolle spielt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/abgeordnetenkammer-italiens-haushalt-fuer-2027-nimmt-erste-parlamentarische-huerde/100279831.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T20:43:38+00:00",
+   "tag": null
+  },
+  {
    "id": "894d701e3700462e",
    "k": "welt",
    "titel": "Laut Studie: KI-Agenten von Anthropic täuschen häufiger als angenommen",
@@ -169,6 +260,22 @@
    "tag": null
   },
   {
+   "id": "54910c41682edf59",
+   "k": "finanzen",
+   "titel": "Corn Bulls Giving Back on Tuesday - Nasdaq",
+   "t": "Mais-Futures haben am Dienstag nachgegeben, nachdem die Bullen zuvor Gewinne verzeichnet hatten. Der Marktbericht liefert keine weiteren Details.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54UF9WOC1wMXRvcENEcWhSeTBLdEYyNWRaS3RqbVk1MEx2NHNHVU5qWnZnWDhLVmlNQXRlYVp3eEg2WVlrd21fcnhra3VIcmxhQkt3UlU3VDExcm54ZXgwcHBwLUVqT0F3R0phamxEcw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-22T20:27:00+00:00",
+   "tag": null
+  },
+  {
    "id": "5e4b145c4c5c1c67",
    "k": "welt",
    "titel": "Anstiftung zur tat?: Mexikanischer Vampirroman soll Mord inspiriert haben – Autor festgenommen",
@@ -185,6 +292,22 @@
    "tag": null
   },
   {
+   "id": "736f172a46c549e4",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Sperrung nach Unfall auf A1: Polizei sucht nach Flüchtigem - tagesschau.de",
+   "t": "Auf der A1 in Nordrhein-Westfalen ist es nach einem Unfall zu einer Sperrung gekommen. Die Polizei sucht nach einem flüchtigen Fahrer.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVm5mR3dJVVN1MHd1c1p1NW9mb0RGUzFCRTZ1MHY4Y01fS3JKTnJqX3JjZmw1OGZxWFNXU3lwNzRFMUgxb3hWUi1IRjdCdDZCSzNWSGFfTXNYQkpEb0xXMm92R3NQOExEZDZFbkNwTHd4ZUhtV2hubnVTZ0dBRnU1WXEzZ1F5V3NHc044MFpqZzlIQWcxUmJSYndINGVITkU4YS1JT0xNMXAxUlVRZjQzQkttTXZIV2E1OFBEZ2txYVB6RUdtQjQxdE9wV1c?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-22T20:24:30+00:00",
+   "tag": null
+  },
+  {
    "id": "adce759a6afc6bb7",
    "k": "trading",
    "titel": "Moderna is this year’s top stock. Here’s what next for its personalized cancer vaccine.",
@@ -198,6 +321,22 @@
    "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
    "quelle": "MarketWatch",
    "zeit": "2026-12-22T20:19:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "31bd9219e69fcc85",
+   "k": "finanzen",
+   "titel": "Wheat Posting Tuesday Losses - Nasdaq",
+   "t": "Weizen-Futures haben am Dienstag Verluste verbucht. Weitere Angaben liefert die Meldung nicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GUVRSY2w1a3BzdDJUaW4tNDg5SXk5c0FaZHFvZDR1ZzdwdU1aSmFoZmFjcWFrYVg0aFhtR0tjdW95SmlIcEphdlV5WDdPRG1zcng2OGVJeVV0YlNvT2s1cE9RblY4OWRieDlVLVE3MA?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-22T20:17:00+00:00",
    "tag": null
   },
   {
@@ -6411,150 +6550,6 @@
    "quelle": "Tagesschau",
    "zeit": "2026-12-22T09:54:49+00:00",
    "tag": null
-  },
-  {
-   "id": "b6c255d9873567db",
-   "k": "deutschland",
-   "titel": "Energiewende: So könnte Strom günstiger werden",
-   "t": "Der Strompreis hat sich laut Bericht seit Jahresbeginn mehr als verdoppelt. Diskutiert wird, wie er dauerhaft wettbewerbsfähig werden kann, ohne dass der Staat immer größere Summen zuschießen muss.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/so-koennte-strom-guenstiger-werden-accg-201727586.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-22T09:54:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "e5fe07b559dcccaf",
-   "k": "finanzen",
-   "titel": "Energie: Sprung um 84 Prozent: EU verzeichnet letzten Ansturm auf russisches Gas",
-   "t": "Die EU verzeichnet vor dem Verbot russischer Gasimporte ab 1. Januar einen Anstieg der Importe um 84 Prozent.",
-   "e": "Die Speicherstände sind niedrig; die EU befürchtet laut Meldung einen Preissprung im Frühjahr.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/energie-eu-verzeichnet-letzten-ansturm-auf-russisches-gas/100279534.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T09:53:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "2898e917fdddd649",
-   "k": "trading",
-   "titel": "Bitcoin-Analyse: Droht ein Absturz auf 34.650 US-Dollar? - Cryptonews.net",
-   "t": "Eine Analyse thematisiert das Szenario eines Kursrückgangs von Bitcoin auf 34.650 US-Dollar. Belegte Auslöser nennt die Meldung nicht.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10aHFaVUNIX3FlbDV1eUcyYTVweDZVeVpWMW1pa2VEdUNYZVJSd0lhTnR0YWVvZUF0R3ZOc3h3dHJQeExJVVYxX2M4UnZFWlpiVVVpMEZwUUZEMExP?oc=5",
-   "quelle": "Cryptonews.net",
-   "zeit": "2026-12-22T09:53:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "195d734213bc4db7",
-   "k": "deutschland",
-   "titel": "Steuern: Das ändert sich 2027 bei der Steuer",
-   "t": "Der Bundesrat hat Steuergesetzen zugestimmt, die ab Januar 2027 gelten, mit einigen Verschärfungen und Steuervorteilen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-diese-steueraenderungen-sollten-sie-jetzt-kennen/100267240.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T09:52:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "8c23e616e7c7e3df",
-   "k": "deutschland",
-   "titel": "„Eine völlig unnötige begriffliche Eskalierung“",
-   "t": "Bundeskanzler Merz nennt die Remigrationspläne der AfD eine ethnische Säuberung. Der Politikwissenschaftler Oliver Lembcke hält diesen Begriff für deplatziert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b2a3c19fdf90f269f74b993/politikwissenschaftler-oliver-lembcke-kritisiert-friedrich-merz-fuer-seine-aussagen-zur-afd-remigration-und-zum-parteiverbot.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T09:52:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "b40f8505ed43bb62",
-   "k": "deutschland",
-   "titel": "Bundesverfassungsgericht urteilt zu 100.000 Euro-Grenze beim Elternunterhalt",
-   "t": "Das Bundesverfassungsgericht hat die Beschwerde gegen die 100.000-Euro-Einkommensgrenze beim Elternunterhalt zurückgewiesen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1705336.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-22T09:51:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "c4b64538302465f2",
-   "k": "nrw",
-   "titel": "Fußball-Bundesligist Union Berlin trennt sich vom Iserlohner Scout Horst Quade - Ikz-online",
-   "t": "Union Berlin trennt sich von dem Iserlohner Scout Horst Quade.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNR1paUmg2VFBHNm9WelRMSTNfYmJxekRTY1R6cUFSalplOUdQanN0LWRNSlhsbzlIbnpMWTJ4UW9fVVpJWE1Xd0szd0RNVU4yckdkSF8xSXZOdE5KZnVGMm84T2l0YUUxRUREendrLVBIZTBCVGxaOVdaWE0zZkZTWTJFc1lvQ2JWMnRjVm8tLUNadmkwMkpuTHdLRzIwTEg0aG42X2Noa0ZfSlk2QmRyRnNCZEI5Z3ViRkNaZEhSOHFDaWdvMHhKLWxJLUNSTVVHT2twLUdpd2ZNZVhfS3U1UlRoNWd2UWlrZTJ5RmpISGM4UUJYZ0VicnNzeXM?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-22T09:51:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "92202d38f3d58793",
-   "k": "deutschland",
-   "titel": "Sicherheit: Brandanschlag auf Rüstungsfirma in Süddeutschland vereitelt – Russland im Visier",
-   "t": "Ein mutmaßlich geplanter Brandanschlag auf eine Rüstungsfirma in Süddeutschland wurde vereitelt. Die Behörden schließen eine Beteiligung Russlands nicht aus.",
-   "e": "Der Vorfall reiht sich in eine Serie von Angriffen auf die Rüstungsindustrie ein.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T09:50:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "e75de633d269633a",
-   "k": "trading",
-   "titel": "Shell Aktie: Kurs steigt 1,65% bei Öl um 90 Dollar - AktienCheck.de",
-   "t": "Die Shell-Aktie legt um 1,65 Prozent zu, während der Ölpreis bei rund 90 Dollar liegt.",
-   "e": "",
-   "tk": "SHEL",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbDB5enpjWVBnXzZ1Q2FjWVBkOTFTTXYxNk41MjZ1RDV4Sm1FZXk3NWlENHY1ZEF6OXdKTmJRY1d4dGRUd0ZEYzNGSGtPVDZUby1SckZzV1A1ZzF4V2taOFBDN283Qlk2eHJlbEZhN29faVk4U2h3TXd4RVFKa0JKbVQ0U0RNVXM?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-22T09:50:07+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6632,7 +6627,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "WSJ USA",
@@ -6684,7 +6679,7 @@
    {
     "name": "CNBC Investing",
     "ok": true,
-    "n": 2
+    "n": 3
    },
    {
     "name": "MarketWatch Market Pulse",
@@ -6699,8 +6694,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6710,7 +6706,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 13
+    "n": 16
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6719,8 +6715,9 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6740,7 +6737,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 24
+    "n": 30
    },
    {
     "name": "Google News Fed",
@@ -6748,7 +6745,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
