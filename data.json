@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T21:32:03.751382+00:00",
+ "aktualisiert": "2026-12-22T21:45:56.715780+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.712 $",
-   "delta": 6.4971013025406075
+   "wert": "47.702 $",
+   "delta": 6.516885921554234
   },
   {
    "name": "Ethereum",
-   "wert": "1.534 $",
-   "delta": 4.162630902388669
+   "wert": "1.540 $",
+   "delta": 4.520166007224204
   },
   {
    "name": "Gold",
-   "wert": "3.616 $",
-   "delta": -0.5445667613397931
+   "wert": "3.613 $",
+   "delta": -0.6188262314164916
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.712 $",
-   "delta": 6.4971013025406075
+   "wert": "47.702 $",
+   "delta": 6.516885921554234
   },
   {
    "name": "Ethereum",
-   "wert": "1.534 $",
-   "delta": 4.162630902388669
+   "wert": "1.540 $",
+   "delta": 4.520166007224204
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 5.54185794139258
+   "delta": 5.478575171103561
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,53 $",
-   "delta": 3.160846328319078
+   "wert": "84,52 $",
+   "delta": 3.148642276937519
   },
   {
    "name": "EUR/USD",
@@ -1330,6 +1335,22 @@
    "link": "https://www.faz.net/aktuell/politik/ausland/catherine-pollard-ist-die-erste-frau-an-der-un-spitze-uebergangsweise-201799416.html",
    "quelle": "FAZ",
    "zeit": "2026-12-22T17:55:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "e076ed311cf34ccf",
+   "k": "finanzen",
+   "titel": "Verbrauchervertrauen schwächt sich wegen Sorgen über Fed-Zinsen und Arbeitsmarkt ab - MarketScreener Deutschland",
+   "t": "Das US-Verbrauchervertrauen hat sich abgeschwächt. Sorgen über die Zinspolitik der Fed und den Arbeitsmarkt belasten die Stimmung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVnRKVW1keUZzdWdmamlrMlpQelgyeGR0SmJ1b2lNMW1jU2hZX3YtRWg3NXd1b0xfSk8tQ2ZoNU84c3BZcWgyVllrM3k1UDZJZUZTMUhQejZlbUZWRFYyVklYUVlSa3VIT1Nrd2pyMTNpMnNCVGdpVEVFU1ljMEJ1amJXWE1EelJ2S095OUhjYWlSNW9YVEpWSlVobXhZdGRhTFhUTVJjVEc2NkdrMlIyblg4Tk1STnU4ZHRDQmItSFNPc010YUF3cUY2cVVNdkZvcVFYNTVleWc5bV9OdGFUWlBhT0V3QQ?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-12-22T17:44:22+00:00",
    "tag": null
   },
   {
@@ -6531,22 +6552,6 @@
    "quelle": "Benzinga",
    "zeit": "2026-12-22T10:06:03+00:00",
    "tag": null
-  },
-  {
-   "id": "53458d6a74cd973c",
-   "k": "trading",
-   "titel": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-   "t": "Das US-Justizministerium hat 48 Domains beschlagnahmt, die mit dem Krypto-Schneeballsystem PO Wealth Sharing in Verbindung stehen. Früheren Anlegern wurden laut Ermittlern Auszahlungen aus neuen Einzahlungen gezahlt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-   "quelle": "Decrypt",
-   "zeit": "2026-12-22T10:05:07+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6639,7 +6644,7 @@
    {
     "name": "New York Post Politik",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "CoinDesk",
@@ -6702,7 +6707,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 16
+    "n": 14
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6721,9 +6726,8 @@
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
@@ -6732,20 +6736,16 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 23
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
