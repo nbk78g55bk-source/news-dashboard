@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21T23:46:04.975109+00:00",
+ "aktualisiert": "2026-12-22T00:01:11.542846+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.935 $",
-   "delta": -2.9802131038591417
+   "wert": "44.981 $",
+   "delta": -3.092119460245203
   },
   {
    "name": "Ethereum",
-   "wert": "1.483 $",
-   "delta": -3.559067750515353
+   "wert": "1.486 $",
+   "delta": -3.5700328646194754
   },
   {
    "name": "Gold",
-   "wert": "3.641 $",
-   "delta": -1.011444121142191
+   "wert": "3.644 $",
+   "delta": -0.9217190038844469
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.935 $",
-   "delta": -2.9802131038591417
+   "wert": "44.981 $",
+   "delta": -3.092119460245203
   },
   {
    "name": "Ethereum",
-   "wert": "1.483 $",
-   "delta": -3.559067750515353
+   "wert": "1.486 $",
+   "delta": -3.5700328646194754
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": -2.429957813703665
+   "delta": -2.490585667765708
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,79 $",
-   "delta": 0.6646153846153968
+   "wert": "81,83 $",
+   "delta": 0.7138461538461538
   },
   {
    "name": "EUR/USD",
@@ -214,6 +214,22 @@
    "link": "https://www.welt.de/politik/deutschland/article6b2995d89418357c2b2fbf29/afd-moeglicherweise-schleuse-geoeffnet-antisemitismusbeauftragte-warnt-vor-ns-verharmlosung.html",
    "quelle": "Welt",
    "zeit": "2026-12-21T23:00:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "1093e251f3f3a2f8",
+   "k": "trading",
+   "titel": "Stifel Financial Corp. Reports November 2026 Operating Data - Nasdaq",
+   "t": "Stifel Financial Corp. hat seine Betriebsdaten für November 2026 veröffentlicht.",
+   "e": "",
+   "tk": "SF",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc0R5VEVMNmhUWkVrTW82VWF2dWNNWklJWlFyTm1KLVlEVzdpeU1uQm5OOHFHdXJFaVBicjlaX25PVVhVZkxtSV95eWpCMHN4d3JLZVZOWHVBNzZQSnBtcy00ZXBQbVR0aXl1SXNvU2Zyb1BwdDRZaHJTNTJPRjFhMUs0a0tieFVXcm91dS0yMTYtSDZK?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-21T22:59:00+00:00",
    "tag": null
   },
   {
@@ -6541,22 +6557,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-21T11:29:00+00:00",
    "tag": null
-  },
-  {
-   "id": "775cbbc36de2ddca",
-   "k": "trading",
-   "titel": "Guinness boomt, Dividende schrumpft: Was ist los bei Diageo? - HKCM",
-   "t": "Die Guinness-Marke von Diageo entwickelt sich laut HKCM gut, während die Dividende sinkt.",
-   "e": "",
-   "tk": "DGE",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkVxSlJzaG0xVDdxSnVJSzM4TUpjNnJ0Vzh2emNULXlaa2pZUkxwTnVWeXJzY2RlS1dzcjFqMzVpQU96RDRLR0tORFFGdC01YTRvUlhtZjk5T3NRSUdwX2RHVXgtR05STGZpX1hQLUZYRGdiODUwUmxoQW9KTDExdFZnZ3NvUFJ2NUlzbU84bjh2YUstaVV1ZmQ2YThCWDdKMnc?oc=5",
-   "quelle": "HKCM",
-   "zeit": "2026-12-21T11:28:35+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6706,13 +6706,14 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6727,7 +6728,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Google News NRW",
@@ -6742,7 +6743,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "Google News Fed",
