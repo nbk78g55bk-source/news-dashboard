@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-22T14:16:41.900028+00:00",
+ "aktualisiert": "2026-12-22T14:31:22.150776+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,45 €",
-   "delta": 2.149483676901509
+   "wert": "130,56 €",
+   "delta": 2.2356196922672433
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,87 €",
-   "delta": -1.8106959399716516
+   "wert": "43,97 €",
+   "delta": -1.5913535237901288
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,28 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "226,05 €",
-   "delta": 2.7967286376600287
+   "wert": "226,30 €",
+   "delta": 2.9104166808337384
   },
   {
    "name": "Bitcoin",
-   "wert": "45.327 $",
-   "delta": 0.6560082533937025
+   "wert": "45.286 $",
+   "delta": 0.6405495449868576
   },
   {
    "name": "Ethereum",
-   "wert": "1.473 $",
-   "delta": -0.8529598756998719
+   "wert": "1.471 $",
+   "delta": -0.4933863616020702
   },
   {
    "name": "Gold",
-   "wert": "3.602 $",
-   "delta": -0.9186144624669157
+   "wert": "3.608 $",
+   "delta": -0.7783465745442419
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.349",
-   "delta": 0.6550850511237716
+   "wert": "7.314",
+   "delta": -0.477607719844686
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.898",
-   "delta": 0.2557115344162364
+   "wert": "27.503",
+   "delta": -1.4144815204146455
   },
   {
    "name": "DAX",
-   "wert": "25.923",
-   "delta": 0.5293731413688496
+   "wert": "25.927",
+   "delta": 0.5446521752862532
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,77",
-   "delta": 4.529411764705871
+   "wert": "17,55",
+   "delta": 3.2352941176470695
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,03 %",
+   "wert": "5,02 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "45.327 $",
-   "delta": 0.6560082533937025
+   "wert": "45.286 $",
+   "delta": 0.6405495449868576
   },
   {
    "name": "Ethereum",
-   "wert": "1.473 $",
-   "delta": -0.8529598756998719
+   "wert": "1.471 $",
+   "delta": -0.4933863616020702
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -0.47528189971181906
+   "delta": -0.46259057853698493
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,48 $",
-   "delta": 3.0998260714112824
+   "wert": "84,47 $",
+   "delta": 3.0876220200297233
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,118 @@
  },
  "items": [
   {
+   "id": "1543c79183f4f912",
+   "k": "finanzen",
+   "titel": "EZB-Refinanzierung: Banken fragen 53 Milliarden Euro nach – Was heißt das für Bankaktien und den DAX? Jahresendeffekt oder Vorsorge? - AktienCheck.de",
+   "t": "Banken haben bei der EZB 53 Milliarden Euro nachgefragt. Ob Jahresende oder Vorsorge dahintersteckt, bleibt laut AktienCheck offen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYmJoSFFQMzdMQmdGMVlhLWpuMnZScUhsVE9IUGZDaXhpcmdXaXJJd29HdXFrOVFqUHBwOV9kekx2NGkzWENLQmp2MGdnRkdWcjhweUFhZGRKOTdfU2pYQVhoLXVUMGg3bVJ5bHdhRjJfS0k5bXVubHZVVWVpeFBpZ0Y4UVFCZkdCWUthTURfR3dmeG1Od1hLY3VLRlFzcU9fQnJITnBib0JwVW8?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-22T14:28:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "8a680f56f22e2022",
+   "k": "usa",
+   "titel": "Trump-Regierung will Einfluss auf Abschiebungen in Europa prüfen",
+   "t": "Die US-Regierung will laut Welt prüfen, wie Abschiebungen in Europa beeinflusst werden können. Ein Fragebogen aus Washington soll klären, was Abschiebungen behindert. EU-Migrationskommissar Brunner nimmt dazu Stellung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b2a87085d22e006c25df1d8/fragenbogen-an-bruessel-trump-regierung-will-einfluss-auf-abschiebungen-in-europa-pruefen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T14:24:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "a18b1bdd71265005",
+   "k": "usa",
+   "titel": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?",
+   "t": "Laut Tagesschau ist ein Verkauf des Gebäudekomplexes der US-Zentrale des Roten Kreuzes an eine Trump-Stiftung im Gespräch.",
+   "e": "Das Gebäude nahe dem Weißen Haus wird dem Roten Kreuz seit 1913 vom Kongress überlassen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html",
+   "quelle": "Tagesschau Ausland",
+   "zeit": "2026-12-22T14:22:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "a05ed549a0c1ac24",
+   "k": "deutschland",
+   "titel": "Sachsen-Anhalts AfD prüft Akten zur Einstufung als rechtsextremistisch",
+   "t": "Sachsen-Anhalts AfD-Innenminister Matthias Büttner lässt die Einstufung seiner Partei als rechtsextremistisch überprüfen und Verfassungsschutz-Akten sichten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b2a804685328b2dcf4ead97/verbotsdebatte-sachsen-anhalts-afd-prueft-akten-zur-einstufung-als-rechtsextremistisch.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T14:20:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "159ebe11c314cb8f",
+   "k": "deutschland",
+   "titel": "Anschlag auf Rüstungsfirma vereitelt – „Es heißt, dass man auch Russland in den Blick nehme“",
+   "t": "In Südbaden wurden zwei Männer festgenommen, die laut Verdacht einen Brandanschlag auf ein Rüstungsunternehmen vorbereitet haben sollen. Die Hintermänner sind bislang unbekannt.",
+   "e": "Ein vereitelter Anschlag auf einen Rüstungsbetrieb ist ein Sicherheitsthema, und Russland wird laut Welt als möglicher Hintergrund geprüft.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b2a84095a25007e0a367ba0/nahe-freiburg-anschlag-auf-ruestungsfirma-vereitelt-es-heisst-dass-man-auch-russland-in-den-blick-nehme.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T14:18:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "e5214f374fce12ad",
+   "k": "deutschland",
+   "titel": "Polizei fahndet nach Anschlag auf Israelladen mit Fotos nach Tatverdächtigem",
+   "t": "In Ludwigsburg veröffentlicht die Polizei nach einem Brandanschlag auf ein Geschäft mit israelischen Produkten Fotos eines Tatverdächtigen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/article6b2a7afe5d22e006c25df027/baden-wuerttemberg-polizei-fahndet-nach-anschlag-auf-israelladen-mit-fotos-nach-tatverdaechtigem.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T14:16:33+00:00",
+   "tag": null
+  },
+  {
+   "id": "e889365fc320ef03",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Zwei Festnahmen nach Tötung von 24-Jährigem in Geilenkirchen - n-tv.de",
+   "t": "Nach der Tötung eines 24-Jährigen in Geilenkirchen wurden zwei Personen festgenommen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX1RSRDFKVUJkQkN6eXczWUpQNGtyS3h2amZ6b3JIYk1xclFFZ3ctdW40VnVMbC1paEt2M3A2R3Z6YzBCSVQxeUtZVjhKbkk3dGI4UW1rRm5HaWwyUlViVWVDcTRjM0hrbkNMUFdYRXBVSDRmaFJIZFk3UjVMMDZfYkZYT19SVGlwSDQwTkR1THNBUnZHMEl3NjdZMm5ZNGpYYlg4NkxNMEZNWENJdE5PbVlTdXhXbXR3dy1kZXRWeUxSVDBhbzFYbg?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-22T14:14:27+00:00",
+   "tag": null
+  },
+  {
    "id": "16958a3a6eebf67b",
    "k": "finanzen",
    "titel": "Fed hält die Kapitalzuschläge für JPMorgan und Bank of America bis 2027 aufrecht. - de.qz.com",
@@ -161,6 +278,22 @@
    "link": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews",
    "quelle": "WSJ Welt",
    "zeit": "2026-12-22T14:11:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "0d618d6306aee486",
+   "k": "deutschland",
+   "titel": "In die Schweiz: Verdächtiger nach Krawallen in Frankfurt abgeschoben",
+   "t": "Vier Wochen nach den Krawallen in der Halloween-Nacht in Frankfurt wurde ein weiterer Tatverdächtiger festgenommen und in die Schweiz abgeschoben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/rhein-main/frankfurt/nach-krawallen-in-frankfurt-verdaechtiger-in-die-schweiz-abgeschoben-201799669.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-22T14:10:56+00:00",
    "tag": null
   },
   {
@@ -497,6 +630,22 @@
    "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-ernennt-neuen-ukrainischen-botschafter-in-den-usa/27982126.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-22T13:35:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "18161c88ef0e80b2",
+   "k": "trading",
+   "titel": "Bitcoin ringt um 45.000 Dollar: ETF-Abflüsse belasten Kurs - Investor-Verlag",
+   "t": "Bitcoin notiert laut Investor-Verlag um 45.000 Dollar und wird durch ETF-Abflüsse belastet.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOck1BMFdMaW1hU2YtbHRvQl93T0ZUTURSSUNra3VhaDNXdUhQNnR5Z205dGVzUmEtRkRPZkF3d3hub3dXVHExOGUtQnZZVXhoa0RlWThYS21nbGV3TS03d2NOT21TYmNDZDNYbE5ZZlNLQkhzVmlnNzJJWHl4NVVkQjF3NHhVbDhJcWJGaFBiS09KenFpR0NDNUNvNlpVLUJmTGFQUXB2LUxZMGlWR2xid3dYOE9xbFF1OGRjT3V0aUI?oc=5",
+   "quelle": "Investor-Verlag",
+   "zeit": "2026-12-22T13:34:09+00:00",
    "tag": null
   },
   {
@@ -977,6 +1126,22 @@
    "link": "https://www.handelsblatt.com/technik/it-internet/software-sap-will-franzoesischen-ki-spezialisten-pigment-uebernehmen/100279705.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-22T12:43:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "2fd8693a21bd7ba2",
+   "k": "trading",
+   "titel": "Anthropic-Aktie nach NASDAQ 100-Debüt weiter unter Druck: Was die DeClaude-Bewegung für Anleger bedeutet - Finanzen.net",
+   "t": "Die Anthropic-Aktie steht nach ihrem Debüt im Nasdaq 100 weiter unter Druck. Als Hintergrund wird eine sogenannte DeClaude-Bewegung genannt.",
+   "e": "",
+   "tk": "Anthropic",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV25FMG1ESUNNQ3EtY2NaNVdkZld5QzJVaDNqWnNOakxZaXkyd2lHQV9taGJMeWZScGFRRkJscDdmTUtiY0lzS2hrU3lEQl93M3JIX2VLWTVFMFZrcFFQalppTklYd3JtcGRoWG5ENm1VNVpBcnRkQ1pfVVJjUmRjQlZyUDg5Zl82M3l1RGRQNHRGSkpCNzZCM3BXLXpMNkNJN2hCdTlCT1ltX1V0UEltZC03MzVWWk1xazJTVVJjbmw1MHhzWUMyTElYa203LWtBaDA3V0dnYlptR2s?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-22T12:41:00+00:00",
    "tag": null
   },
   {
@@ -1649,6 +1814,22 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-im-visier-anschlagsversuch-zwei-letten-in-haft-wegen-terrorverdachts/100279707.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-22T11:38:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "776635e08afc8d3b",
+   "k": "nrw",
+   "titel": "Toter in Haus in Nordrhein-Westfalen: Polizei geht von Mord nach Einbruch aus - Yahoo Nachrichten",
+   "t": "In Nordrhein-Westfalen wurde ein Toter in einem Haus gefunden. Die Polizei geht nach einem Einbruch von Mord aus.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZDR0RTBRVlJVTnhYdnZEa2dkbFpWQUgzYzloaFBTNjRDdDVZem1jWVE1cVJvd255QlJzeEZhLUE4OXpENTdSb0YwQnBWMHMxQjdBYmhLNmU2alYtWm44MXdiOVFpc0FuX3hLQV9hd2g2SVVZZ25Xd3V5Nm04TTc1OFdUb3lxd1BnYnpfVDhPMHhibHJhR3UyNQ?oc=5",
+   "quelle": "Yahoo Nachrichten",
+   "zeit": "2026-12-22T11:38:12+00:00",
    "tag": null
   },
   {
@@ -6370,182 +6551,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-22T03:01:20+00:00",
    "tag": null
-  },
-  {
-   "id": "e1373bca9d7bb619",
-   "k": "deutschland",
-   "titel": "„Nichts anderes als eine ethnische Säuberung“ – Kanzler Merz verurteilt AfD-Pläne zu Migration",
-   "t": "Bundeskanzler Merz bezeichnet die AfD-Pläne zur Remigration als ethnische Säuberung und erklärt, die AfD sei kein Partner für die CDU. Zur Debatte über ein AfD-Verbot äußert er sich kritisch.",
-   "e": "Die klare Abgrenzung des Kanzlers von der AfD ist vor dem Hintergrund der Verbotsdebatte politisch bedeutsam.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b2987d99418357c2b2fbe6d/friedrich-merz-nichts-anderes-als-eine-ethnische-saeuberung-kanzler-verurteilt-afd-plaene-zu-migration.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T03:01:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "c06e0d1225462b51",
-   "k": "welt",
-   "titel": "Hängepartie um Amt: Krise der UN? Was eine Generalsekretärin auf Zeit bedeutet",
-   "t": "Der UN-Sicherheitsrat hat sich auf eine Übergangslösung an der UN-Spitze verständigt. Der eigentliche Personalstreit ist damit nicht beigelegt.",
-   "e": "Die Übergangslösung zeigt, wie tief der Streit über die Führung der Vereinten Nationen reicht.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/haengepartie-um-amt-krise-der-un-was-eine-generalsekretaerin-auf-zeit-bedeutet/100279603.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T03:01:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3f715de0c272a005",
-   "k": "deutschland",
-   "titel": "Handwerk: Branche: Handwerksleistungen dürfen kein „Luxusgut“ werden",
-   "t": "Der Handwerkspräsident sagt, von einer Konjunkturwende sei im Handwerk bisher wenig zu spüren. Die Firmen haben steigende Kosten, die sich auf die Preise für Kunden auswirken.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/handwerk-branche-handwerksleistungen-duerfen-kein-luxusgut-werden/100279605.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T03:00:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "575509cb92fa4331",
-   "k": "finanzen",
-   "titel": "Viele Einflussfaktoren: Preise für Gold und Silber - worauf es 2027 ankommen dürfte",
-   "t": "Gold und Silber hatten ein turbulentes Jahr mit starken Kursschwankungen. Ein Branchenexperte sieht für 2027 mehrere gegenläufige Kräfte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/viele-einflussfaktoren-preise-fuer-gold-und-silber-worauf-es-2027-ankommen-duerfte/100279604.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T03:00:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "4af933429017d34b",
-   "k": "deutschland",
-   "titel": "Germany’s Firewall Against the Far Right Is Beginning to Crumble",
-   "t": "Nach Wahlniederlagen denken einige konservative Establishment-Politiker in Deutschland offenbar um, wie sie mit der AfD umgehen. Die bisherige Abgrenzung gerät laut WSJ ins Wanken.",
-   "e": "Ein Kurswechsel der Union gegenüber der AfD wäre ein folgenreicher Schritt für die politische Lage in Deutschland.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/europe/germanys-firewall-against-the-far-right-is-beginning-to-crumble-016958bf?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-22T03:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d721e45ecb29e9a7",
-   "k": "usa",
-   "titel": "Sam Altman’s $30M Napa Valley doomsday compound sparks congresswoman’s call for AI crackdown: ‘This isn’t normal’",
-   "t": "Eine Abgeordnete aus Arizona fordert strengere KI-Regulierung, nachdem Berichte über Millionenausgaben von OpenAI-Chef Sam Altman für die Sicherung seines Anwesens in Napa Valley öffentlich wurden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/21/us-news/rep-ansari-urges-ai-crackdown-over-sam-altmans-napa-valley-bunker/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-22T03:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "4f2e1b80bb602319",
-   "k": "welt",
-   "titel": "See How Mexico’s Cartels Broke Into Pieces—and Came Back Deadlier",
-   "t": "Mexikanische Kartelle haben sich über rund 50 Jahre durch Festnahmen, Verrat und Revierkämpfe in mehr als 30 gewalttätige Gruppen aufgespalten, die international agieren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/articles/see-how-mexicos-cartels-broke-into-piecesand-came-back-deadlier-cb9b8846?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-22T03:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "64960752b7738b31",
-   "k": "finanzen",
-   "titel": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-   "t": "Die Renditen chinesischer Staatsanleihen sind auf Rekordtiefs gefallen. Haushalte sparen statt zu konsumieren, Unternehmen borgen zurückhaltend, und überschüssige Liquidität fließt in Staatsanleihen.",
-   "e": "Die Debatte über eine japanartige Stagnation zeigt, wie stark Chinas Konjunkturschwäche inzwischen auf den Anleihemärkten sichtbar wird.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-22T02:48:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "a3e5c2e8ef029b8c",
-   "k": "finanzen",
-   "titel": "US Federal Reserve Raises Interest Rates, Signals Further Hikes in 2027 - INDIA New England News",
-   "t": "Die US-Notenbank Fed hebt die Leitzinsen an und signalisiert weitere Zinserhöhungen im Jahr 2027.",
-   "e": "Weitere Zinsschritte der Fed wirken auf Dollar, Anleihen und Aktienbewertungen weltweit.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjJMNU84M3cwZXB4Unh5UWl1bTcySlVuVmtuaEF3QTRKc3Z5ZXVybkJZUFZ3YjJzcjhYRmxaLWNSMjdCUldGQktPdURvUzNLUlhpaXRXSXpOay1oMk9JWTRDU2pTVDhSdGk2RGVUWnQzTDVPanJmcXN1aVR0MVNaMk1yMlhScU5OQUNmWDJpOWhGZ1ZlNnJvSTR1THdqOG95?oc=5",
-   "quelle": "INDIA New England News",
-   "zeit": "2026-12-22T02:46:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "e602ce9ad96f6fcd",
-   "k": "finanzen",
-   "titel": "Bond traders keep their guard up for testing January - The Economic Times",
-   "t": "Anleihehändler bleiben vor den Tests im Januar vorsichtig. Die Meldung nennt keine konkreten neuen Kursbewegungen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU2VZTWxPVGVlcE5RXzhPU29SaHUxX1h4RDljakZDbW9HRTVndzViclU3ODVjWlIzRDhneFJtVjFEc1ROSGgxUm1HUjJiZnVvZmJ1NVd1eUVJdlZsaDA4MnItQ2o3TDlPVVVvY0picGdfZEpaYVZTZTNjQmJ1SFlBZjN0S3pibDU4QzZFLTRlWDBZd0JZZnFHVkg5X3RhUkw5OWEwUkh1N3Z6Yzc2UGQtVV9mNUZESHNHZm9kQzRRZ05IMGRjckdGcNIBzgFBVV95cUxPWkplUTJGU2ZGX3ZsVW56dXJ5dTJNWlJDWTFYSjBkOWQyM3JCSVBKRnZyMzFEbzYyaDYzSlhqTnNTbF9uYWYxMGNkcmNqbTZodFU5bWxoOHRTTTR4dUk4c0ljLTZhNjFpOUQxMnZXdWR2blN0UkpNaG9PUEg5SlhZWVVMNnZjSHh1ZlgwMnQyN1NjMVZoTjQtYW1Kbndfb3N5RGVpWmNIeFBzYXNKWDUxQlJVZUJ4UTI1Uk1BMVJZMFY3M1FMVUJaX1dUNDdEZw?oc=5",
-   "quelle": "The Economic Times",
-   "zeit": "2026-12-22T02:44:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "7cf738650dac469f",
-   "k": "finanzen",
-   "titel": "Gold extends losses as dollar firms ahead of U.S. inflation data - CNBC",
-   "t": "Gold verliert weiter an Wert, weil der Dollar vor den US-Inflationsdaten an Stärke gewinnt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzhsVDlzZzIza2pta21GR0xUNnVVSktaX2g1YVBRbFZCM1Y2N0N1YXU3cDFwYWFhWGNCVWROa2RPbjJiR0wxMHVLRXR3ampWYWFhNVlVbXBTUkRGb1RUNWw2bDRvYmNGV2V4ZWIzSDJKTVZwU3lwUTZPZFJQZ0JZbDR30gGHAUFVX3lxTE5FTlV6cVNDWm95MkFPSld0ZXZiMHpILXlqX09waEdtZVgxa1A4S3VuUk5hNmduaWlHVS15M1lmalptNUFlM2g1WTJnRldMaVAyTXdpU18yY2s3MlFmN2ZYZWRLZkZnYXo3d2FqOG9LLWk2Wjd0LUtETGVEcjNtY19SSWdRdm5sQQ?oc=5",
-   "quelle": "CNBC",
-   "zeit": "2026-12-22T02:44:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6558,17 +6563,17 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 23
+    "n": 24
    },
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 9
+    "n": 8
    },
    {
     "name": "Welt",
@@ -6701,7 +6706,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6731,7 +6736,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 24
+    "n": 23
    },
    {
     "name": "Google News Fed",
@@ -6739,9 +6744,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR."
-  ],
+  "markt": [],
   "briefing": null
  }
 }
