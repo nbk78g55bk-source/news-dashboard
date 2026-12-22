@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-22T13:31:57.752137+00:00",
+ "aktualisiert": "2026-12-22T13:46:27.147490+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,30 €",
-   "delta": 2.0320254741300836
+   "wert": "130,31 €",
+   "delta": 2.039856020981512
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,79 €",
-   "delta": -1.9830364098285536
+   "wert": "43,80 €",
+   "delta": -1.9561781547859147
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,28 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "226,50 €",
-   "delta": 3.0013671153726884
+   "wert": "226,05 €",
+   "delta": 2.7967286376600287
   },
   {
    "name": "Bitcoin",
-   "wert": "45.215 $",
-   "delta": 0.5376552757196421
+   "wert": "45.155 $",
+   "delta": 0.27259775479975407
   },
   {
    "name": "Ethereum",
-   "wert": "1.468 $",
-   "delta": -1.0354857539839308
+   "wert": "1.465 $",
+   "delta": -1.1440897327604245
   },
   {
    "name": "Gold",
    "wert": "3.594 $",
-   "delta": -1.1633956786456956
+   "delta": -1.1523942756713645
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,38 +65,38 @@
   },
   {
    "name": "DAX",
-   "wert": "25.853",
-   "delta": 0.2564833909203035
+   "wert": "25.903",
+   "delta": 0.44855713455702606
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "18,13",
-   "delta": 6.647058823529406
+   "wert": "18,00",
+   "delta": 5.882352941176472
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,01 %",
+   "wert": "5,02 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "45.215 $",
-   "delta": 0.5376552757196421
+   "wert": "45.155 $",
+   "delta": 0.27259775479975407
   },
   {
    "name": "Ethereum",
-   "wert": "1.468 $",
-   "delta": -1.0354857539839308
+   "wert": "1.465 $",
+   "delta": -1.1440897327604245
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -0.8318410960604452
+   "delta": -0.7078673042967516
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,35 $",
-   "delta": 2.941173403451014
+   "wert": "84,48 $",
+   "delta": 3.0998260714112824
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,102 @@
  },
  "items": [
   {
+   "id": "a932973971e98210",
+   "k": "finanzen",
+   "titel": "Versorger kaufen 84 Prozent mehr russisches Flüssiggas – EU fürchtet Preissprung bei Kälte",
+   "t": "Europäische Versorger kauften im November 84 Prozent mehr russisches Flüssiggas als im Oktober. Die EU fürchtet vor dem anstehenden Verbot einen Preissprung bei Kälte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b2a64c75d22e006c25ded6d/gasspeicher-versorger-kaufen-84-prozent-mehr-russisches-gas-bruessel-fuerchtet-drastischen-preissprung-bei-kaelte.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T13:36:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "b6d9829454850639",
+   "k": "usa",
+   "titel": "US-Regierung will Sitz des Roten Kreuzes verkaufen",
+   "t": "Die US-Regierung plant, den Sitz des Roten Kreuzes zu verkaufen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1705458.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-22T13:35:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "6851412c7cd99bae",
+   "k": "welt",
+   "titel": "+++ Ukraine-Krieg +++: Selenskyj ernennt neuen ukrainischen Botschafter in den USA",
+   "t": "Selenskyj ernennt einen neuen Botschafter in den USA. Die EU zahlt der Ukraine fast zehn Milliarden Euro aus. Bei russischen Angriffen in Donezk sterben sechs Menschen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-ernennt-neuen-ukrainischen-botschafter-in-den-usa/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T13:35:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "5aa58ec2bb01c7cb",
+   "k": "finanzen",
+   "titel": "Dezember: Philadelphia-Fed-Index für die Aktivität außerhalb des verarbeitenden Gewerbes bei -12,7 gegenüber erwarteten -8,9 und zuvor -1,5 - MarketScreener Schweiz",
+   "t": "Der Philadelphia-Fed-Index für die Aktivität außerhalb des verarbeitenden Gewerbes lag im Dezember bei -12,7. Erwartet wurden -8,9, zuvor stand er bei -1,5.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNLXQxbXFYVjROYVZVZVVNTjliN1VqRFR4bGREU0RIUmNoajdpb1hVUGVBZUpmOG1OUF9zS0kzakoxODJxUFQ0bTJJYkJZS1NXdnlSRHhaNDhNTjNjQjd1SFlwMGlWaEQ4ZjFIM25pbEJ4THE3OGZNZ3FBSm9QdmRsblYxQnljazMzdHhBcFdXSnRmNzhDdkR2VnpOZ2NkZWlURnptLUFFNU10MHkxdGFfVURLVWttemplLTE2U2YtN01EQTRodW9FYUdpcHYwMnlfQ1NSendrel9pSElfUS1wWHQ4YXNrcFZhajdhamJoc3J3WXpZYjY5LXdCMA?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-22T13:33:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "444176ab5fef1dba",
+   "k": "trading",
+   "titel": "Stacks moves up post-quantum upgrade target to Q1 2027",
+   "t": "Stacks Labs verschiebt das Post-Quantum-Upgrade vor und peilt Q1 2027 an. Ein Vault mit zweiter, quantenresistenter Signatur für Auszahlungen soll im Februar im Mainnet starten.",
+   "e": "",
+   "tk": "STX",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-22T13:32:19+00:00",
+   "tag": null
+  },
+  {
+   "id": "14b1c17ab752c2c0",
+   "k": "deutschland",
+   "titel": "Milliarden-Steuerschaden: Staatsanwaltschaft Frankfurt sieht bei Cum-Cum keinen Anfangsverdacht",
+   "t": "Die Frankfurter Generalstaatsanwaltschaft sieht im Cum-Cum-Komplex keinen Anfangsverdacht gegen frühere Bankmanager und lehnt Ermittlungen ab. Die Begründung umfasst 28 Seiten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/finanzen/cum-cum-aktiengeschaefte-frankfurter-generalstaatsanwaltschaft-sieht-keinen-anfangsverdacht-201794946.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-22T13:27:50+00:00",
+   "tag": null
+  },
+  {
    "id": "e7dffe43927986ad",
    "k": "finanzen",
    "titel": "„Wir wissen nicht, was passiert und auch nicht wie die Märkte darauf reagieren“",
@@ -161,6 +262,22 @@
    "link": "https://www.welt.de/wissenschaft/article6b2a326866f4895ef19b8467/archaeologie-verschollenes-grab-der-familie-von-pharao-ramses-ii-in-aegypten-entdeckt.html",
    "quelle": "Welt",
    "zeit": "2026-12-22T13:25:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "506b20c4eedda603",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Rätselhafte Hilferufe aus dem Wald - tagesschau.de",
+   "t": "In einem Wald in Nordrhein-Westfalen wurden rätselhafte Hilferufe gemeldet. Die Hintergründe sind bislang unklar.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNGYydDdJOFVKNWVkQmxEUW5vcFk0eUFoVnFNS3VmYW0wMVZRc1dSbjVhM1ZwZFdBRUs2X2lqSWV2ZGRPY0dSVkNGU21mWldhNF9wX1JmVVFVYlh6MVRlVVZIcmtjSUZmS0JqQ1pZV2plSDRieUl6c2haNUVRNTVOaThQNjlhcm0zZlRUMWtJbHdhSURacWNoNHFOLTF6RmZQX3BQcU5hVGl1aFFEWFdtdjFFUVU3eVBKRms1aGRCbjVIMHFBX0tsZHBfbFJWLWVvaGFmUHU2anB1d0Ni?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-22T13:23:00+00:00",
    "tag": null
   },
   {
@@ -209,6 +326,22 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMFNySDBTbVMxRmg1NllBZWpHZm14dTRycXZSaW5BNC1XZ2JaM1hkQkY5eW92RTE4cjQ2Vkp1WW5JbDZDdG5sQmtKX0xqUVB6c1B3S3l5alZvOWVPV2JNbTlUUm41d0kwRWdEa2syVzYwR3BpLS1PR1hibXZTOFF3bG42eDBXUnZWSDJ1ak9kNVYtdXAyVFNoT0JiMlk5TVZBMi04U2t2UkZiWnhVQXBrbmVyLVU5ZHItdy1GUk5ocWhsM1BnSE1zaUo1SGtOdw?oc=5",
    "quelle": "investingLive",
    "zeit": "2026-12-22T13:18:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "02d29986138ca2b7",
+   "k": "nrw",
+   "titel": "Tanzikone Bausch: Weniger New York, mehr Wuppertal",
+   "t": "Die Stadt Wuppertal hält am Projekt des Pina-Bausch-Zentrums fest, entscheidet sich aber für eine kleinere Lösung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/wuppertal-bekennt-sich-zu-pina-bausch-zentrum-201799292.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-22T13:18:44+00:00",
    "tag": null
   },
   {
@@ -1393,6 +1526,22 @@
    "link": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-22T11:14:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "5c3672684ff919a8",
+   "k": "trading",
+   "titel": "Nasdaq 100 futures plunge 290 points: 5 things to know before Wall Street opens - TradingView",
+   "t": "Nasdaq-100-Futures verlieren vor Handelsbeginn an der Wall Street rund 290 Punkte.",
+   "e": "",
+   "tk": "NQ",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVll0dnZoZXBKMzJlYldjck1Ib1EycFpxRURQNkdULUlWalY1RWVQRy1iT1BOZVk2SWFieWRJenFhSXk0S0VZdG1wTzVadGFFVzFoQWpKb1E0Q1dfLTJneFRPRXA1TnlaVS1MaE9LdlBacGhvMDNkMEpEcmVxNWtDb3M1am1CSGlZMzdRLTFiNlQyVVpwSjRZQkdiZGJEa0JYQnBDNU9kQndrVXBVLUdmdXVPVlV3YkthSldEVHRmdndEeUJoaUxHNmdoYUdCdmhY?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-22T11:11:20+00:00",
    "tag": null
   },
   {
@@ -5225,6 +5374,22 @@
    "tag": null
   },
   {
+   "id": "98d34a4db08f5755",
+   "k": "finanzen",
+   "titel": "Corn Rallies on Monday, with South American Weather Shifts - Nasdaq",
+   "t": "Maisnotierungen steigen am Montag, nachdem sich das Wetter in Südamerika verändert hat.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNckJSclVMQnhZVHNYNzZTWE11TGMzTHdvY2NrdWpFWGZod21ucUl4U09aNXVySlJ0elpubEV0bE9iNXgyOW1FNjlzeU4tNU92ejZQM0NFZTY1UVJSTVg3VnI1N2NrN1p1ZUVEajRnRnpUMHRENFVya1RxVVJUUG9nWTIxdU9FR2lJ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-22T04:48:00+00:00",
+   "tag": null
+  },
+  {
    "id": "d1f5042e6de0bae9",
    "k": "trading",
    "titel": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
@@ -6386,166 +6551,6 @@
    "quelle": "Newsquawk",
    "zeit": "2026-12-22T00:48:00+00:00",
    "tag": null
-  },
-  {
-   "id": "3b512cf48ce0dd15",
-   "k": "finanzen",
-   "titel": "Soybeans Rally on Monday with Drier Brazil Forecasts - Nasdaq",
-   "t": "Sojabohnen legten am Montag zu, nachdem Wetterprognosen für Brasilien trockenere Bedingungen anzeigten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNllzX2w2OWpSTXppUDlNYmtBR2RuOVdIendGaUtVWXQ0a3NReUlyUlFodmE4ajl3SmM1azJSQ21hdDUzdGc4YTVlR1kwZmQxZ3k0TDV4dDVKRE81amt1b1BiZlc4QkdUaklkek1hV2NRZkNZV0JuMzMwWWxMbVpVaWNR?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-22T00:44:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "94d76efdf009c286",
-   "k": "finanzen",
-   "titel": "Europa ruft Bürger auf, Bargeld zu halten, da Cybervorfälle bei Banken sich verdoppeln - BeInCrypto",
-   "t": "Die Europäische Union bzw. europäische Stellen rufen Bürger laut Bericht auf, Bargeld vorrätig zu halten, weil sich Cybervorfälle bei Banken nach Angaben der Meldung verdoppelt haben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IX19DY1g3MWpPX25iVUlOdWE3dV9sT244eTEtRGNPN2VnQ2sxdlg1bTNvOGxROXZjVklxalUzQ0Zud0g3VVNDTXh0ei1ibE5PWVgwa3k4RGxKd0N4eDNhM01iNUNVdlJ4WE5GRmMtOERBVzY2RWc?oc=5",
-   "quelle": "BeInCrypto",
-   "zeit": "2026-12-22T00:41:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "df5615e483d33290",
-   "k": "trading",
-   "titel": "Unifi, Inc. Enters Into New $80.0 Million Senior Secured Asset-Based Revolving Credit Facility and Terminates Existing Facilities - Nasdaq",
-   "t": "Unifi schließt eine neue asset-besicherte Kreditfazilität über 80 Mio. US-Dollar ab und beendet bestehende Kreditlinien.",
-   "e": "",
-   "tk": "UFI",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSDJlRGI4OG9BTTZqNy0tQTNsYjRKMUJ5TWN0Q0VVVjA2TkFLdERyMkUyVjU3cjdmdENnaGQ4ZnBEenI0UGY4amhzZlZYUTZzb3lSYkYtSjlHRDZtcHpYMFJCTUQwY3VwcEsxMUtCaGgwUDJfakNQazM4OHotV2JUdjBxQ3l2aTlMdFQxdzByTVk2a1ZLdy1LNlFKcnlSeEIyeEQ1Q2luZi0xOWhVaXE1Sm1NRVNIVFY0cW1FdGFn?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-22T00:38:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "41f69772e56ee7d4",
-   "k": "trading",
-   "titel": "U.S. stock futures steady after Wall St rises for 4th consecutive session - Yahoo Finance",
-   "t": "US-Aktienfutures zeigen sich nach vier steigenden Handelstagen in Folge der Wall Street stabil.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdlRlTlR2WlpoblVISlhmYW9mN0ZQeXRJSzFPcWthWEhBS1VlUGFPWjBKYmZaQXNGRmljRWRvZ1VwN1JwRkFNVWtQOXk0Rl9PQ3NjMGdIaDVuYmxqaVlIeVBuSVlhU25qOFNHV1FlaW52M18xNFZiaG44T09TX2QwSl9yejNuQjlLaWRFa3d6eXI2VkJyS2Rz?oc=5",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-22T00:38:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "600ff5e2dd4c4434",
-   "k": "finanzen",
-   "titel": "Cotton Closes Mixed on Monday, with Front Months Falling - Nasdaq",
-   "t": "Baumwolle schloss am Montag uneinheitlich, die vorderen Liefermonate gaben nach.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSXpiazB5TEtRYlJPUmNybW4tZ0pHcFlyQnFLLVZmYmVNMmdOV1RJeGtNT0xmZ296TjdiYlY5cWdNMExxaVM0V1hhaVQ5eFJQNTBFSGo5T0xQQkVSUmxYTFRKa0lXdmxDODV1clQwdERkVHNFM185SUozdFVta3N2cnV1SV9OQQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-22T00:38:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "59dd464b348c179e",
-   "k": "finanzen",
-   "titel": "Hogs Start the Holiday Week with Gains - Nasdaq",
-   "t": "Schweinepreise legten zum Start der Feiertagswoche zu.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EakRia3o4dG0wWXFKSWtZUTBGTVktb2Q5bnR2TjlDYUlSMGNlR1FnQlpJQ0w2MFJPQWxFQXotU08wQU5aU3RqLXVPZjFLcVhoT19qMjBDUTRmZGVuXzhkN21PZFoya3Z4YS1rcFVB?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-22T00:38:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "122e9f787884cab7",
-   "k": "trading",
-   "titel": "Sun Communities, Inc. files prospectus supplement for resale of shares - Nasdaq",
-   "t": "Sun Communities hat einen Prospektnachtrag zur Weiterveräußerung von Aktien eingereicht.",
-   "e": "",
-   "tk": "SUI",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVUdWM0FZaTg5R19Lb0hjZ0pTenZMYUQyeG5obDIya21PZEZjUlV2RjE2cjNCVW85VnFfSm16TXpHaER3XzI2XzRBODlOVnFYSlFZLVMxNFZyMkZYTGduYmRjWjM3U3VxQ2U5em5QcVcxei10aE8zSFpyMmdBdFhHeWVaTlByby1SYzk2NUI5LTd0cVNNRTJ1eg?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-22T00:38:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "46248d4e8e2d0fd7",
-   "k": "trading",
-   "titel": "Reviva Pharmaceuticals Holdings, Inc. Adjourns Annual Meeting to January 15, 2027 to Vote on Proposed Reverse Stock Split - Nasdaq",
-   "t": "Reviva Pharmaceuticals hat die Hauptversammlung auf den 15. Januar 2027 vertagt, um über einen geplanten Reverse-Aktiensplit abzustimmen.",
-   "e": "",
-   "tk": "RVPH",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOFdraVlRbEY1NDBGakZPNGJtOGlIem5YOWpWMlYtUUUtakNQMHBQOVRvVEliZEVXalU4RG5HbkhBeTJqUTk5dVJCUlBHS3BhbkxEVjdNWGk1REdGa1Y0SU81QkRVMGNMLXU5WGdJV01OYWsxREdZdlhTM1FQZmZDeFVJNDNJSW50NDlBcjV3bVJyaGtNMEw2OXllYmZyS3VHOGhveldSZkpjSm40dHVPeXRsV2FpSUFKSkUyUVl3?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-22T00:28:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "40805418a925b2f6",
-   "k": "trading",
-   "titel": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-   "t": "Der Bitcoin-Wallet-Anbieter Casa warnt Kunden vor Phishing-Versuchen nach einem Datenleck. Offengelegt wurden E-Mail-Adressen und Abo-Details, nicht aber Telefonnummern oder Anschriften.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-22T00:25:54+00:00",
-   "tag": null
-  },
-  {
-   "id": "b08bc79af52f75a2",
-   "k": "finanzen",
-   "titel": "CICC: The More Credible the Federal Reserve's Hawkish Guidance, the Fewer Actual Rate Hikes - BigGo Finance",
-   "t": "Die Investmentbank CICC argumentiert, dass je glaubwürdiger der restriktive Ausblick der Federal Reserve ist, desto weniger tatsächliche Zinserhöhungen nötig werden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93ZFRhN3ZfVmJaSjdCaW1pM01kcU0taDZLcXVhenE0OTlqRE5WU0FaZi15MFRyWmhwSEpKRXpJS24xY1lWY1YtbU9JMl9OUnhuRVFXNE93b0NjVFlGX0wyOENmcmU1OXFodVJOLU9XZkVaN3RDUkE?oc=5",
-   "quelle": "BigGo Finance",
-   "zeit": "2026-12-22T00:25:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6588,7 +6593,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 9
+    "n": 10
    },
    {
     "name": "NZZ",
@@ -6695,13 +6700,14 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 11
+    "n": 10
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6739,9 +6745,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
