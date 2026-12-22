@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T23:01:54.435215+00:00",
+ "aktualisiert": "2026-12-22T23:16:23.694650+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.761 $",
-   "delta": 8.176599565093278
+   "wert": "48.390 $",
+   "delta": 7.59350579571358
   },
   {
    "name": "Ethereum",
-   "wert": "1.564 $",
-   "delta": 5.492890255756803
+   "wert": "1.558 $",
+   "delta": 5.331625291906887
   },
   {
    "name": "Gold",
-   "wert": "3.616 $",
-   "delta": -0.5528178135705275
+   "wert": "3.618 $",
+   "delta": -0.4868093957245745
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.761 $",
-   "delta": 8.176599565093278
+   "wert": "48.390 $",
+   "delta": 7.59350579571358
   },
   {
    "name": "Ethereum",
-   "wert": "1.564 $",
-   "delta": 5.492890255756803
+   "wert": "1.558 $",
+   "delta": 5.331625291906887
   },
   {
    "name": "Solana",
-   "wert": "62 $",
-   "delta": 6.526050583347052
+   "wert": "61 $",
+   "delta": 5.495661420475711
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,52 $",
-   "delta": 3.148642276937519
+   "wert": "84,42 $",
+   "delta": 3.0266017631219277
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,86 @@
   ]
  },
  "items": [
+  {
+   "id": "47e70d9f69c936f2",
+   "k": "welt",
+   "titel": "Einschläge, Stromausfall, Dunkelheit vor Waffenruhe – Russland beschießt Kiew mit Raketen",
+   "t": "Russland hat Kiew in der Nacht vor einer Waffenruhe mit ballistischen Raketen angegriffen. Wohnblöcke sowie Strom- und Wasserversorgung wurden getroffen.",
+   "e": "Der Angriff kurz vor einer Waffenruhe kann die laufenden Verhandlungen belasten und zeigt die Lage der Zivilbevölkerung in der Hauptstadt.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b2affa1690a1123deaaa958/ukraine-krieg-einschlaege-stromausfall-dunkelheit-vor-waffenruhe-russland-beschiesst-kiew-mit-raketen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T23:03:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "bd12fa3a5243d303",
+   "k": "trading",
+   "titel": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+   "t": "Die türkische Krypto-Börse Paribu hat Auszahlungen nach einem Vorfall mit einer Hot Wallet gestoppt. Gründer Yasin Oral erklärt, Kundengelder seien sicher, der Großteil der Assets liege in Cold Wallets.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-22T23:02:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "99c06a3d679a08e9",
+   "k": "trading",
+   "titel": "Aflac Incorporated Realigns Reportable Segments to Include Aflac Re - Nasdaq",
+   "t": "Aflac kündigt an, seine berichtspflichtigen Segmente neu zu ordnen; dazu gehört auch Aflac Re.",
+   "e": "",
+   "tk": "AFL",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWExxU1luU1BWMmkteXAxZVUzMlFpRnFkcEVjU21CcWlQNjcyNzFnWE1fMnloWEwycU5VRncyUzNydDdPQThMSl9DY0l3N3Fpemg3Y2VJV0kyOHRQRm5Sa1lZaUhLWkdpSlFVVlRHMEJPVFdxU0tWNDhpdEtCSmQ3czVNZzg5MWtHaXZVSE8wSDlqb0pQdWlKTVc0T00?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-22T22:48:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "9026e78192de5bed",
+   "k": "trading",
+   "titel": "BWX Technologies, Inc. Announces New $375 Million Share Repurchase Authorization - Nasdaq",
+   "t": "BWX Technologies hat ein neues Aktienrückkaufprogramm über 375 Millionen US-Dollar beschlossen.",
+   "e": "",
+   "tk": "BWXT",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdm91NC1oQWoyVXdSczJwc0VrdmxzbGtTR1dQMkJDc1V6azN6eEZvcmtpbkRySWdPMnZrd2VwTnlmM1JuUGNZV2pqdzNNSDJCMm1MeDczQ29lVzYwZFN3dkZ6S1ZPUm5TMXZVVmEtVE9ocl9LNGIwWlRHaW1nay1uYW12VmY2TXNQaldFdTVuUVN0TVJLSm5XNzZEeG9fbU9vTHRTWVFGTHFuWnBsWVE?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-22T22:39:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "46063fe80a246851",
+   "k": "finanzen",
+   "titel": "After Dollar Surges 7% in Q4, Gao Fu Investment Director: Hard to Break 110 in 2027, De-dollarization Remains a Concern - BigGo Finance",
+   "t": "Laut Bericht ist der Dollar im vierten Quartal um 7 Prozent gestiegen. Ein Investment-Direktor von Gao Fu hält einen Kurs über der Marke 110 im Jahr 2027 für schwer erreichbar und sieht die Entdollarisierung weiter als Thema.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CcGFoaUJ5a0RKQVM5RkxubUxCb2tNX0FvMTF4bF83akN2d1V2QmpyajFsVDJKSmFmanVxR3BKNE5OaEtOZ2JOb2Nwd3duQ1hzQ0xySG00U2V4bkZubVNDamhRbG9LX2xpRGx0SGowSWVRdUFCUGc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-22T22:35:00+00:00",
+   "tag": null
+  },
   {
    "id": "ea2d2fbfe6cbc4ac",
    "k": "usa",
@@ -3318,7 +3403,8 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVXo2dVJPY2EyUV9jRWNZWHFuMk9fM05EWW1wcV9fUVhLOFdRZjhsZEt3dmtaQmkzS3haZTM4ZFFYUGRGQm5RVFZLWEhsaTJsRmVNZVdKS2JaeHBwTWFRc09nSFpJNXRZVGJoWDlZSllENXVrZl9aRXBGa2xDYl9Wakh0LUpUUEhycHdjLXhEVHFNV01DbHZJ?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-22T15:09:19+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "62f0cdbcf218745d",
@@ -6464,86 +6550,6 @@
    "quelle": "FAZ",
    "zeit": "2026-12-22T10:42:02+00:00",
    "tag": null
-  },
-  {
-   "id": "a2e6db751e70249c",
-   "k": "trading",
-   "titel": "Carl Zeiss Meditec-Aktie sinkt: DZ Bank senkt Kursziel nach schwachen Zahlen - Finanzen.net",
-   "t": "Die DZ Bank hat ihr Kursziel für Carl Zeiss Meditec nach schwachen Zahlen gesenkt, die Aktie gibt nach.",
-   "e": "",
-   "tk": "AFX",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU2ptTkpPOFpYNWR6a1l0ZVVieU02T0JOUlk4SENKOGIxdkZheFV5TFJuVGdlVmRMbnYwdmpEd2tUZEdMSHRib29oSlRfM2VrQ3pMUmxNZWkxZlJwZ2VFOFhHTUljR2JtNS1iZURZNnFiZFdQQWVRUlF0U1NHaW9odUQxOFRBOUlIYzQ1alhjcTZva3ZobXBuaU1XY1QyeWdvMHJGaldnRktpY0YtMldMaDM2V013Zm9ySW12bFktbGZadkppQTJKQ1J1MW54d3c?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-22T10:38:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "406078b858e6c76a",
-   "k": "trading",
-   "titel": "Bitcoin droht Negativrekord – was erwartet Anleger 2027? - Bitcoin2Go",
-   "t": "Ein Artikel befasst sich mit einem möglichen Negativrekord bei Bitcoin und dem Ausblick für Anleger 2027. Es handelt sich um eine Einschätzung, nicht um eine belegte Entwicklung.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQWlKTkh0aWNlUVZqbm1UR0pkZWttVlVHbnNDSjZORVBqb0NVUkxVT0U0MmtiZjJZNUJWaTBPYXNSMDZUMmVEMnQyd1BVaG94YVlYcGhtSkl6UlNvLWF3SExvUldiUlBab0JTUFg3aTJaaTNxOFViVEJ0dWN2akZOOVp2WQ?oc=5",
-   "quelle": "Bitcoin2Go",
-   "zeit": "2026-12-22T10:37:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "78e588f9e555c4aa",
-   "k": "finanzen",
-   "titel": "Preisverfall für Edelsteine: Der Fluch der Labor-Diamanten",
-   "t": "Die Preise für Edelsteine fallen, weil günstigere Labor-Diamanten aus China den Markt verdrängen. Betroffen sind auch afrikanische Bergarbeiter.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/preisverfall-fuer-edelsteine-der-siegeszug-der-labor-diamanten-bedroht-afrikas-minen-accg-201763074.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-22T10:33:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "23dd1988e9796249",
-   "k": "trading",
-   "titel": "Krypto-Steuer 2027: Weiß das Finanzamt bald alles über Anleger? - BTC-ECHO",
-   "t": "Ein Bericht behandelt geplante Neuerungen bei der Krypto-Steuer ab 2027, wonach das Finanzamt künftig mehr Informationen über Anleger erhalten könnte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeG5zd3pEWHRQUkRKSkpqcjhWVE1KUW5vbzZaUjloYnBBSTVjQThlTGltdGJJSGxFM2RZRjZNendHa1BqSXVqZUoyNVlBMDZhSFdpQ09kMWxrV1FoSjgwZGdpTjJvb2RCUzVXMXdoRzkydHgyYk9Gc2E3MGhSSjBHaVBWTVpRcllxYThYSjNTeUpuZnV2bEVJbkJ2VTExbXhyRUZYY3FsNUxiRnZiV1F6MGdyVm1iZHhJMzFCWkV3?oc=5",
-   "quelle": "BTC-ECHO",
-   "zeit": "2026-12-22T10:33:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "91f05634ecd1494c",
-   "k": "welt",
-   "titel": "The Cheating Allegations Rocking One of America’s Most Prestigious Math Tests",
-   "t": "Beim Math Prize for Girls, einem US-Mathematikwettbewerb, gibt es Betrugsvorwürfe nach auffälligen Ergebnissen. Die Veranstalter haben Privatermittler beauftragt, setzen Metalldetektoren ein und planen einen Wiederholungstest im Januar.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f?mod=rss_usnews",
-   "quelle": "WSJ USA",
-   "zeit": "2026-12-22T10:30:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6651,8 +6657,9 @@
    },
    {
     "name": "Decrypt",
-    "ok": true,
-    "n": 15
+    "ok": false,
+    "n": 0,
+    "fehler": "HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=20)"
    },
    {
     "name": "The Block",
@@ -6703,9 +6710,8 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6714,15 +6720,13 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 28
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
@@ -6732,7 +6736,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 20
+    "n": 23
    },
    {
     "name": "Google News Fed",
@@ -6740,9 +6744,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
