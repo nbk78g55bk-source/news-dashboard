@@ -1,18 +1,5 @@
 {
  "seen": {
-  "cf3b56a2b1133b5f": 1797372928.6443112,
-  "c88f5e5f1ca8f7f6": 1797372928.6443112,
-  "549d9d3b3cd416c2": 1797372928.6443112,
-  "f574902c8595f846": 1797372928.6443112,
-  "fda2edeab79c54a6": 1797372928.6443112,
-  "f6d8480fe2aaa9a6": 1797372928.6443112,
-  "4e4e9ab1e73aed0d": 1797372928.6443112,
-  "5a00359c35dcb382": 1797372928.6443112,
-  "fdfd03eda37f0ad7": 1797372928.6443112,
-  "ed752ca7ba616664": 1797372928.6443112,
-  "a05305a6a141df0b": 1797372928.6443112,
-  "6a769fd35817eeca": 1797372928.6443112,
-  "94741638366f672e": 1797372928.6443112,
   "8968dcd5b1f471e4": 1797373838.253788,
   "b4936c48cc4ffeb8": 1797373838.253788,
   "bff9339bab6b0112": 1797373838.253788,
@@ -10528,7 +10515,14 @@
   "c924a5313d3b2837": 1797975932.5686843,
   "375a3372e58f4085": 1797975932.5686843,
   "549540831123be07": 1797975932.5686843,
-  "79b22578699e79e9": 1797976852.6029687
+  "79b22578699e79e9": 1797976852.6029687,
+  "e8cc797e0928593c": 1797977734.9541419,
+  "f9d00fb86691a2a8": 1797977734.9541419,
+  "1b123e1737241884": 1797977734.9541419,
+  "74d2120025d7a618": 1797977734.9541419,
+  "d22d5743d0f35e77": 1797977734.9541419,
+  "2c4481b54202d22e": 1797977734.9541419,
+  "1cbcf470a0ce8cea": 1797977734.9541419
  },
  "push": {
   "datum": "2026-12-22",
@@ -10538,48 +10532,6 @@
  },
  "briefing_slot": "2026-12-22-19",
  "archiv": {
-  "4e4e9ab1e73aed0d": {
-   "id": "4e4e9ab1e73aed0d",
-   "k": "trading",
-   "titel": "HEICO-Aktie gibt trotz übertroffener Quartalszahlen nach - Investing.com",
-   "t": "Die HEICO-Aktie gibt nach, obwohl das Unternehmen die Erwartungen bei den Quartalszahlen übertroffen hat.",
-   "e": "",
-   "tk": "HEI",
-   "x": "",
-   "r": "",
-   "s": 4,
-   "quelle": "Investing.com",
-   "zeit": "2026-12-15T22:06:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc1c2Q2RfOEZ0dk0xRks1YVVqUXVndms2LVN1RklJNzI0X0FKcVpiMmJOQVdIazdxZVdjbUs0ak9odWE2UEQxYU9VekJrLWdMcW9mLU5kYTNMX1lueU5lN0pGUXBUaktEU2FWbC1zSlJuQnd5Tkx2VjYwY24wUVkxMDFRLXJuVlZaak9xQ2tnM2d6R2J1YURIc0lORHY2X3NYZU9Dbg?oc=5"
-  },
-  "fda2edeab79c54a6": {
-   "id": "fda2edeab79c54a6",
-   "k": "usa",
-   "titel": "Soldier Says Bets on Maduro Capture Were Based on Public Information",
-   "t": "Ein Soldat verteidigt sich vor Gericht gegen den Vorwurf, auf Polymarket vor der Maduro-Operation mit vertraulichen Informationen gehandelt zu haben. Er sagt, seine Wetten beruhten auf öffentlich zugänglichen Informationen.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 4,
-   "quelle": "WSJ USA",
-   "zeit": "2026-12-15T22:03:00+00:00",
-   "link": "https://www.wsj.com/us-news/law/soldier-says-bets-on-maduro-capture-were-based-on-public-information-e59122aa?mod=rss_usnews"
-  },
-  "f6d8480fe2aaa9a6": {
-   "id": "f6d8480fe2aaa9a6",
-   "k": "trading",
-   "titel": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "t": "Bitcoin-Bestände, die seit rund 15 Jahren ruhten, werden laut Galaxy in Rekordtempo bewegt. Die Coins wandern dabei zu Adressen mit geringerer Angriffsfläche für mögliche Kryptoangriffe.",
-   "e": "",
-   "tk": "BTC",
-   "x": "",
-   "r": "",
-   "s": 5,
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-15T22:02:20+00:00",
-   "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
   "bff9339bab6b0112": {
    "id": "bff9339bab6b0112",
    "k": "finanzen",
@@ -10636,34 +10588,6 @@
    "zeit": "2026-12-15T22:17:46+00:00",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbTZEVkdEdU1JTnJyMzlGbUZJMUFoc0NHemFuRWNsa3ZQT2I4c2ZLTDZ4ZHR1VnljMjlza0tPQXpzaExkQ3IzcXVFN2d1aUU5RHV2VVdBUVFrY2lETVJhWGVfQlRMTWc4OGtTb3p0TEtyXzJCUGRXc2c3VG96V19QX2pXWjJ2QmREM2tnYlRXNUZOMzBSWUpqRDBRYS1Gc1pMdDg4VGNhd3JsOXBZRUdn?oc=5"
   },
-  "54e2a128bc5d905b": {
-   "id": "54e2a128bc5d905b",
-   "k": "finanzen",
-   "titel": "Dollar Erases Early Gains as Crude Prices and Bond Yields Fall - Nasdaq",
-   "t": "Der Dollar hat seine frühen Gewinne abgegeben, nachdem Rohölpreise und Anleiherenditen gefallen sind.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 4,
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T22:16:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLWRpd3NidVBxRWgtMENMSW1RRnY4eDZfUTdzdEVHOFdmTWpfYklCaHBSQ3JxOXl5blpRczJmY3RmUkVLRVhHWnhRbkZKa0FyZ2hhNEx3YnJUN3l3Zml6ck1ieUYwTFBJalpSYzR6RENtNmszMmo4eXVhOUJEdHZra2lUaGtwQlplMS0yaGpfb0tvMlFlM0E?oc=5"
-  },
-  "3704c6a68a1e036a": {
-   "id": "3704c6a68a1e036a",
-   "k": "finanzen",
-   "titel": "Above-Normal US Storage Weighs on Nat-Gas Prices - Nasdaq",
-   "t": "Überdurchschnittlich volle US-Gasspeicher drücken die Erdgaspreise.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 3,
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-15T22:16:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVmdPczlmd1FaQ1RkZ2tjcHp1bGNUOXM4MW13b2xDWnFYSUs5RHplQU5HTGlkNzRwR3cxeXR5UFJTTjZ5WGF0VUJkVWc1ckNUN3FWcFVPcnlqbm1vWl8wSi1MWC14VE1OMFYzWnZNc2g4LVRDczlJazRCY1R3bHB0OUFrRQ?oc=5"
-  },
   "017d4bd29aa06e1e": {
    "id": "017d4bd29aa06e1e",
    "k": "welt",
@@ -10705,20 +10629,6 @@
    "quelle": "TradingView",
    "zeit": "2026-12-15T22:25:13+00:00",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54X2xaUnczZ1ZPOGE1Sk8xTEpTNFZiQXowRzNTbWZNckdtaU1rU2FNbXNHLWtyRnVSUFJVZ2w4U0huUGdXZUZzaWRMZzRXVXVMVlhYeGFmQUNMeldhYXlrM3IxR2szR0JK?oc=5"
-  },
-  "8cbef3879658a79a": {
-   "id": "8cbef3879658a79a",
-   "k": "deutschland",
-   "titel": "Erste Regierungserklärung von Sachsen-Anhalts Ministerpräsidenten Ulrich Siegmund",
-   "t": "Sachsen-Anhalts Ministerpräsident Ulrich Siegmund hat seine erste Regierungserklärung abgegeben.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 4,
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-15T22:13:51+00:00",
-   "link": "https://www.tagesschau.de/tagesthemen/video-1701878.html"
   },
   "96f025ed31e7223d": {
    "id": "96f025ed31e7223d",
@@ -78885,6 +78795,76 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-22T19:49:04+00:00",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcU5rZFhWTzR1NUFGSUUzajJXSVR3S2VKM1ZlS1pLMS1udkJLSllqOUM0X1A5U2w1cWZTa1g1MFR4RXExYkdaT043RUZqVFBXeVprdXYwQVZxV1dHYnJpSDZoaEZGbXlldTNBMGd2eC1NUWRtdkFTZFVka3N4aDVnOHRvOUJ4bmpmTUxIVjZB?oc=5"
+  },
+  "74d2120025d7a618": {
+   "id": "74d2120025d7a618",
+   "k": "finanzen",
+   "titel": "EZB-Zinsen steigen heute: Sparer hoffen, Kredite teurer - myheimat.de",
+   "t": "Laut Meldung steigen die EZB-Zinsen heute. Sparer hoffen auf höhere Erträge, Kredite werden teurer.",
+   "e": "Höhere EZB-Zinsen wirken auf Sparzinsen, Kreditkosten und Bewertungen an den Börsen; die Überschrift lässt offen, welcher Zinssatz genau gemeint ist.",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 7,
+   "quelle": "myheimat.de",
+   "zeit": "2026-12-22T21:53:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOakxqdnFoaFlzaUYzQ1plS0c2bTRUU0JXck5XNmhZc3FiQ2tXZWRERkxORnVxa0NkR3pFallDbEZZMG1Sc3RoeDFPNGhnbVBRamgtdENpTWxnc2NUYXpSX3hnNktLQTJ0dFZORkZTcS1HR051bkhLWWVNcTJDVkdBMUxrNWVDb0ZDbzBqZEpFUEc3aHhEVk5MWVJnelZzSHNaUWxoNjBrMVVBMjlIc05tdEJnaEtWdw?oc=5"
+  },
+  "1b123e1737241884": {
+   "id": "1b123e1737241884",
+   "k": "trading",
+   "titel": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
+   "t": "Die US-Futures geben von wichtigen Marken nach, Nvidia, Anthropic und KI-Werte verlieren deutlich. Am Markt stehen zudem Inflationsdaten der Fed an.",
+   "e": "Schwächere KI- und Chipwerte belasten den breiten Markt, und die anstehenden Inflationsdaten könnten die Zinserwartungen verschieben.",
+   "tk": "NVDA",
+   "x": "",
+   "r": "",
+   "s": 6,
+   "quelle": "Investor's Business Daily",
+   "zeit": "2026-12-22T21:43:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5"
+  },
+  "f9d00fb86691a2a8": {
+   "id": "f9d00fb86691a2a8",
+   "k": "trading",
+   "titel": "Warum steigt der Bitcoin-Kurs heute um 5,1 %? - Traders Union",
+   "t": "Der Bitcoin-Kurs steigt heute um 5,1 Prozent. Den konkreten Auslöser nennt die Überschrift nicht.",
+   "e": "Ein Plus von 5,1 Prozent ist für Bitcoin deutlich, aber kein Ausnahmeereignis, und der Grund bleibt in der Meldung offen.",
+   "tk": "BTC",
+   "x": "",
+   "r": "",
+   "s": 6,
+   "quelle": "Traders Union",
+   "zeit": "2026-12-22T21:02:49+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV0xLMkNNdEcwVzF5OGxwcWxZSjZNc081aGs0TWxtWnlqR0xFU3JlOHQzVVpWelRqYWNiYm01d2FFNDQ3YjJSOXhFT3gtb1hrdEhqcTBfenR5U1MtTUxnaGh6Ny05WTlXN2pEQXVFTk05S19RSFNzakRDQlVYa2YxemJqWm1RcEprYml2UWo0dHNxRXVjWi04MXJaeExmX3hnUktSdQ?oc=5"
+  },
+  "d22d5743d0f35e77": {
+   "id": "d22d5743d0f35e77",
+   "k": "welt",
+   "titel": "Gadi Eisenkot trifft sich in Florida mit Donald Trump, um über den Iran zu sprechen. - Aurora Israel",
+   "t": "Der israelische Politiker Gadi Eisenkot trifft in Florida Donald Trump, um über den Iran zu sprechen.",
+   "e": "",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 4,
+   "quelle": "Aurora Israel",
+   "zeit": "2026-12-22T20:56:23+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU182Y0ZKMjFQandvbTRWRlFlNldOV2pnYVB5dHlJekdmbzdzLUVXaGJCRjF5UW13LVIxbjAyd2FyVzV2a2lWRHNfcW5UaEp5b1FCUDNMOU8tdi1ldlNlT3NFQmRqN1FLY2FFUUFXWWFPTl9MdWpFdUEzR01SaTh4a1lucFozUDlyc1ZjOGw0OW5hUGRQSXN2dE1fc2RlUVc1dEZra3p3RnVIN3VPaWxpRExmUno2MW1qNUdCNEk2ejBRU0k?oc=5"
+  },
+  "2c4481b54202d22e": {
+   "id": "2c4481b54202d22e",
+   "k": "finanzen",
+   "titel": "Importpreise: Energie zuletzt 77,9 Prozent teurer – was bringt die Zahl am Mittwoch für DAX, EZB und Inflation? - AktienCheck.de",
+   "t": "Die Importpreise für Energie liegen zuletzt 77,9 Prozent über dem Vorjahr. Die Zahl wird am Mittwoch veröffentlicht.",
+   "e": "Stark steigende Energieimportpreise sind ein Inflationstreiber und dürften in die Zinsdebatte der EZB einfließen.",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 6,
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-22T19:14:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTkVQVVdDdzIwMmhhNk1FckVrQ2phRFcwams4UnFia2tPNVpTVllrQWNJMWRiNzlLcGJLLS1ibTN4ekFMRzA0UjlZOHdTa19YSDRlVWQzOW1hTHdONS1hTUJmTS1uMkhrSmZWYUYtQWVocElMTGxYZlA2RTNHZE1DSzd3NGZUVUVpdFlhTmthSl8?oc=5"
   }
  }
 }
