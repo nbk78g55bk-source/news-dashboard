@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T00:16:01.049690+00:00",
+ "aktualisiert": "2026-12-22T00:31:36.908646+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.949 $",
-   "delta": -2.7903123262200005
+   "wert": "44.991 $",
+   "delta": -2.700305449632059
   },
   {
    "name": "Ethereum",
-   "wert": "1.483 $",
-   "delta": -3.334177637921355
+   "wert": "1.485 $",
+   "delta": -3.15610295485108
   },
   {
    "name": "Gold",
-   "wert": "3.644 $",
-   "delta": -0.9271568897788574
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
+   "wert": "3.639 $",
+   "delta": -1.054947208297452
   },
   {
    "name": "Fed Funds",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "44.949 $",
-   "delta": -2.7903123262200005
+   "wert": "44.991 $",
+   "delta": -2.700305449632059
   },
   {
    "name": "Ethereum",
-   "wert": "1.483 $",
-   "delta": -3.334177637921355
+   "wert": "1.485 $",
+   "delta": -3.15610295485108
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": -2.0111147500704836
+   "delta": -1.9697029478285215
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,82 $",
-   "delta": 0.7015384615384423
+   "wert": "81,77 $",
+   "delta": 0.6399999999999961
   },
   {
    "name": "EUR/USD",
@@ -136,6 +131,22 @@
   ]
  },
  "items": [
+  {
+   "id": "c0433eae93c7e55f",
+   "k": "trading",
+   "titel": "Chipindustrie: US-Kongress beschließt schärfere Chip-Exportkontrollen nach China",
+   "t": "Der US-Kongress hat schärfere Exportkontrollen für Chips nach China beschlossen. Sie sollen den Zugang zu KI-Chips und zu Maschinen für deren Herstellung einschränken; betroffen sind laut Handelsblatt auch ASML und Zeiss.",
+   "e": "",
+   "tk": "ASML",
+   "p": false,
+   "s": 7,
+   "x": "Die Meldung nennt keinen konkreten Kursausschlag, der unmittelbare Kursgrund ist daher nicht belegt. Die regulatorische Verschärfung belastet ASML voraussichtlich über den China-Umsatz, weshalb ein kurzfristiger Abschlag wahrscheinlicher wirkt als eine Fortsetzung nach oben. Dagegen spricht, dass der Markt die Gefahr schon länger kennt und die Nachricht teilweise eingepreist sein kann. Als nächste Punkte zählen die Unterzeichnung durch Trump, die genauen Gerätebeschränkungen und Aussagen von ASML zum China-Geschäft; die Einschätzung ist unsicher.",
+   "r": "baerisch",
+   "link": "https://www.handelsblatt.com/politik/international/chipindustrie-neuer-ki-chip-bann-des-us-kongresses-trifft-auch-europaeische-konzerne/100279582.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T00:23:57+00:00",
+   "tag": null
+  },
   {
    "id": "75e5a062b7dd8fff",
    "k": "welt",
@@ -6542,22 +6553,6 @@
    "quelle": "News.de",
    "zeit": "2026-12-21T11:34:02+00:00",
    "tag": null
-  },
-  {
-   "id": "bc0460908240f9a6",
-   "k": "welt",
-   "titel": "„Europa steht ziemlich blank da“ – Zerstörtes Werk in Serbien verschärft TNT-Engpass",
-   "t": "Die Zerstörung eines Sprengstoffwerks in Serbien verschärft den TNT-Engpass in Europa. Die Produktion konzentriert sich nun auf einen Standort in Polen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/video6b28febe1be86a0cc7505c25/zerstoertes-sprengstoffwerk-in-serbien-verschaerft-europas-tnt-engpass.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-21T11:29:23+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6702,8 +6697,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6728,7 +6724,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "Google News NRW",
@@ -6751,7 +6747,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: 504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR."
+  ],
   "briefing": null
  }
 }
