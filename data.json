@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-22T13:01:45.502837+00:00",
+ "aktualisiert": "2026-12-22T13:16:16.964369+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,59 €",
-   "delta": 2.263026606247265
+   "wert": "130,43 €",
+   "delta": 2.1338225831986746
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,93 €",
-   "delta": -1.6764046647584796
+   "wert": "43,85 €",
+   "delta": -1.8644124500569181
   },
   {
    "name": "Deka S&P 500",
@@ -18,8 +18,8 @@
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "182,58 €",
-   "delta": 1.4446073642522705
+   "wert": "182,16 €",
+   "delta": 1.211248096572426
   },
   {
    "name": "Deka DAX",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.195 $",
-   "delta": 0.3705508363275388
+   "wert": "45.183 $",
+   "delta": 0.21163113363013708
   },
   {
    "name": "Ethereum",
    "wert": "1.464 $",
-   "delta": -1.495635276855579
+   "delta": -1.6346560563029962
   },
   {
    "name": "Gold",
-   "wert": "3.595 $",
-   "delta": -1.122140417491968
+   "wert": "3.591 $",
+   "delta": -1.2321544472352342
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "25.921",
-   "delta": 0.5216172865884605
+   "wert": "25.895",
+   "delta": 0.42013192678684863
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,70",
-   "delta": 4.117647058823515
+   "wert": "17,94",
+   "delta": 5.529411764705894
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.195 $",
-   "delta": 0.3705508363275388
+   "wert": "45.183 $",
+   "delta": 0.21163113363013708
   },
   {
    "name": "Ethereum",
    "wert": "1.464 $",
-   "delta": -1.495635276855579
+   "delta": -1.6346560563029962
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -0.5840998418822484
+   "delta": -1.1090121044184296
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,29 $",
-   "delta": 1.6475439570057482
+   "wert": "84,51 $",
+   "delta": 3.1364382255559597
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,150 @@
   ]
  },
  "items": [
+  {
+   "id": "55e1f181c881db9a",
+   "k": "finanzen",
+   "titel": "EZB-Zinsen: Kazimir sieht Spielraum für weitere Erhöhungen – wie viel Zinsangst steckt im DAX? - AktienCheck.de",
+   "t": "EZB-Ratsmitglied Kazimir sieht laut AktienCheck.de Spielraum für weitere Zinserhöhungen. Der Bericht fragt, wie stark die Zinsangst im DAX ist.",
+   "e": "Weitere EZB-Zinsschritte wären für Zinsen, Anleihen und zinssensible Aktien ein relevanter Faktor.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNmVmSjctb0JwMkt0M2QtTWtxSFhGLW4zY3B1c05tU2t5cWItYW9abmRyY2tCWHZWUkxJdi1DWnRVZWoxTkFSbEJZVGRrZkIzTXdZOEpETWlCeldsX0kwQWFwY1MxSVJKcFRHT2ttNXZ2eUY4MlRVMVhaVWphSVJrRFA2N3BsdUtlYS1sOHhBU0d0OUp5TFdSQldMYW8xd3F4dk1KYmdqT2hDTS0xaGc?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-22T13:12:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "63a3d47736c2dae2",
+   "k": "welt",
+   "titel": "Drei Mers-Fälle in China geben Rätsel auf – Frau stirbt an Virus-Infektion",
+   "t": "Die WHO untersucht drei Mers-Infektionen in China; eine Frau ist an dem Virus gestorben. Keiner der Erkrankten soll direkten Kontakt zu Kamelen gehabt haben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/gesundheit/article6b2a67945a25007e0a367802/virus-drei-mers-faelle-in-china-geben-raetsel-auf-frau-stirbt-an-infektion.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T13:11:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "f6d348bde0e47c48",
+   "k": "trading",
+   "titel": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+   "t": "Tom Lees Bitmine hat nach eigenen Angaben 5 Prozent des Ethereum-Angebots erreicht. Ob und wie das Unternehmen weiter akkumuliert, ist offen.",
+   "e": "",
+   "tk": "ETH, BMNR",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-22T13:06:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "f471f7f7d5284fdf",
+   "k": "trading",
+   "titel": "RF Industries, PowerFleet And Other Big Stocks Moving Lower In Tuesday’s Pre-Market Session - Benzinga",
+   "t": "Mehrere Einzelwerte, darunter RF Industries und PowerFleet, geben im vorbörslichen Handel am Dienstag nach.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM0F6UG12MHNqc05wNTVqUVNxdngwNlNFSUVwQkNBSjBsdGN3bFhCU2tncUh2ZnlCUjVUMEs2bTYxSjNvWHROYk0xeDVsTWVmRzZFaDZoa0ZWZ1hWemQzbENiV01MQ3J4ZElXdV9YUHhLemJmQ0U0ejRtZXVBcFZ4WGhydnRXb3JiSThvT2hkVm9IM1VsSjFHb2Q2VU9lSGxfUjF1SXRfTGpnU05sR0tPWl9rYURHVnNSbHhneFVKOGpnUVJaVU5rbFF1RXZjTm1ORDBibUNBZnZUcDE1eGRRVmZfNjg?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-22T13:04:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "4474051f1436bc55",
+   "k": "finanzen",
+   "titel": "An S&P 500 drop of 12% usually triggers fund outflows. Here’s what kept investors from flinching this time.",
+   "t": "Trotz eines Rückgangs des S&P 500 um 12 Prozent sind Anleger laut MarketWatch nicht in großem Umfang aus Fonds abgeflossen. Historisch verlagern Investoren im Januar oft Geld in internationale Märkte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-22T13:03:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "53bbc2dfef6294a3",
+   "k": "trading",
+   "titel": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+   "t": "Fireblocks-CEO Michael Shaulov sagt, dass sich Bitcoin-Investoren bei einer möglichen Abspaltung des Netzwerks finanziell für eine Kette einsetzen könnten, die anfällige Coins einfriert.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-22T13:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e7b55e00549923e5",
+   "k": "trading",
+   "titel": "Bitcoin-Kurs vor Weihnachten: Zinserhöhungen und ETF-Abflüsse - Finanzen.net",
+   "t": "Zum Jahresende werden für Bitcoin Zinserhöhungen und Abflüsse aus ETFs als belastende Faktoren genannt.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaG9wb3Z2RW5YbnUyLVkyNkhrQmNXT3dKT2FNQTlmVThPWE5Hc1hTdWRxUjNzVlpwQ3BHYkJ4aGVuSUEyLTJBQmJDR09aMHJON3pHNDJNZFY0dWYxcy1LX1hRNS1BblVBWGpmSlN1Y29EbklNalUxSzNQWVUzaW9VLWxyNHRPMFQtTXFqb0NrQ2NwVkUxR01wVHd4anBMTlFYZFhtekRXa0lURjZKZWJnd3d3bDNfc2J5UWZIRDg2SVRTVHBxZThCSEd3N3pOWWJod2RoY3dyaDJXWFRVZjZzNllxOENKRV9MeXRQZ3N3?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-22T13:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "93147c6fe4fb57fb",
+   "k": "nrw",
+   "titel": "„Das bin wirklich ich!“: Die Geschichte hinter dem Ölgemälde dieses Iserlohners - Ikz-online",
+   "t": "Der Ikz-Online-Bericht erzählt die Geschichte hinter einem Ölgemälde eines Iserlohners.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV0R2cHdydVBMVDJrS0p1TFZOdEdWRTJfNnpEVzBNOWFldTd2eXdnc0ZuWC1paXpqZTN4S1Y4UW9lYnMtR2Y2N2NwTkdEWUdjNnJnX0RpZ3FXNnVULTA4c1l1ampRVE5TUlpQQUZGRVdpbU81d1JwN193MFV6b1NpanlpVnhDSDRHbjZuSWhhNDhXd21Mbm1SOTE5U3ppejNPU29oUG1QTzUtNDBQMklObjU4OGI0NEtIVUJvMUhTV3lBVWlGOXhKUVpxRFc3YjVpdG1KYWN3UDZZZw?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-22T13:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "9f1c1f43eb5861e2",
+   "k": "trading",
+   "titel": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+   "t": "Ein US-Gericht hat entschieden, dass Galaxy Digital BitGo 100 Millionen Dollar zahlen muss, weil das 1,2 Milliarden Dollar schwere Fusionsvorhaben gescheitert ist. Das Gericht sah zudem vor, dass Galaxy einen SEC-Brief vor BitGo verborgen hatte.",
+   "e": "Das Urteil betrifft einen großen Krypto-Dienstleister und zeigt Rechtsrisiken bei Krypto-Übernahmen.",
+   "tk": "GLXY",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-22T12:56:57+00:00",
+   "tag": null
+  },
   {
    "id": "2bbea84b3b8e46cc",
    "k": "trading",
@@ -177,6 +326,22 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IU2NXeU8yX3d3cHBERVZyZHZXZHNKcjlZaHdmQjFuUUtzWEh1elY5OHdkSFljdFF2TjFMTVcxNWdxQlhLZE9naFFtTkd1UTJZSXFBYkQyTUlTdUY1czRfWEliWEU?oc=5",
    "quelle": "Presseportal",
    "zeit": "2026-12-22T12:40:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "949f2e23e13beb33",
+   "k": "trading",
+   "titel": "International Paper Company Announces the Completion of Delisting from the London Stock Exchange - Nasdaq",
+   "t": "International Paper hat den Rückzug von der Londoner Börse abgeschlossen.",
+   "e": "",
+   "tk": "IP",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNTZCX2hZMmNsc3hza2w5UE5hWlY4Ul9oRnJpUTNkMjE4RHFrVkRrMEN2TjdHa2JLVGp0dnhoR3FhRDFqeHZNek0ySW51RTRGajNaOHNBZ0xBdFJPOG13NVBsRVEtNVVtQXZiaFVXVWMyLVJMU3RkMTRjY01DdGhZbE5fWVJWdVAzanJ6Y2ZQMXM2dXZpckI5SldRODZ2R2FCaVNXSVRXVEx0N19EOXNkbWZB?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-22T12:39:00+00:00",
    "tag": null
   },
   {
@@ -897,6 +1062,22 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXNmeWtDQmlxaE1aSnN3eUN4UTBPZ3hGUlZfcmFlWmQ4TjNNdS1GLWRiM1plUDJyeHJfYlh4cXpBdkdvWEVwdE1NYl9ORHhuZVRNQ2tSRjBFck5abjFlbTByNHpodFRiaUZBLXhRZlJwTkE4MVB6c3JqZVhJTHMzd3NIN2tSbGY0eHZ0cA?oc=5",
    "quelle": "WSJ",
    "zeit": "2026-12-22T11:28:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "839f19722575079c",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Explosion vor Kölner Club: Jugendlicher soll Auftrag gehabt haben - tagesschau.de",
+   "t": "Vor einem Kölner Club gab es eine Explosion. Laut Ermittlungen soll ein Jugendlicher im Auftrag gehandelt haben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRF8wUU11STJXMG5aZ3pRVVVvemNURGpLSTVYV1lXRHVHS1JJaHY1akNOcjVVS0Q2bkVabTRNaHJtYUliVG9KOVFrbHRNUHYwZDd5VFgwNS1fZEllTm5GNS1nS3pfOFk3ZlUtTzVXd3BLc2RDVUZWT1VDcGlGQS01UGZHdXhIaEU4YUdjdDZPS1VzZTU3cElfYjdnWl82SWJZdjRyUVJhUnZNWmRJQVR4cTlubUNGM0xISmpWWHJVdi04bFQya045ZTdYTTExMEpkN3lhMWdR?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-22T11:26:34+00:00",
    "tag": null
   },
   {
@@ -6367,182 +6548,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-21T22:49:00+00:00",
    "tag": null
-  },
-  {
-   "id": "7073bca72f4f63fe",
-   "k": "finanzen",
-   "titel": "Federal Reserve weighs changes to rate projections - Finance & Commerce",
-   "t": "Die US-Notenbank Fed prüft Änderungen an ihren Zinsprojektionen für die kommenden Jahre.",
-   "e": "Die Zinsprojektionen der Fed gelten als wichtige Orientierung für die Zinserwartungen an den Märkten.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUWVKa2RJMl9lNUg0QTdmbGR4djVrZ08zNElwRmZ6bWhZQTdNdDZkWmtmX3FnUjQ5YjJWZ0I4QVR3Y3NtZFIweGtOdlktYnllY2NEU3AyckRTZlF0TUVSMmZzUWNCSXFuWmQ3a05yd05jNWNqY3JCTTZMMUdhUlc3SzVCMWVzNzJ1ZmRCRFhIS2p1UQ?oc=5",
-   "quelle": "Finance & Commerce",
-   "zeit": "2026-12-21T22:40:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "91c71865d97f23a2",
-   "k": "trading",
-   "titel": "KLX Energy Services Holdings, Inc. Enters Into First Amendment to Indenture and Authorizes Share Repurchase Program - Nasdaq",
-   "t": "KLX Energy Services hat einen Nachtrag zum Anleihevertrag (Indenture) unterzeichnet und ein Aktienrückkaufprogramm autorisiert.",
-   "e": "",
-   "tk": "KLXE",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZkpzdVB4bHZBd0ZrNVVFVnI2Zzd2YkoyNW8wRHQ0U3V2M0tYb3FYSUtZck1iaWhySnBkN2ZZZlFjdHhfSDhWM1JqeUtaX3d1dG1wWFRjOHIxY292dWIxU3k5b0J6aVl0WUZGRmxaQzFwam9CYUZkazgxcU5TVnJJcjlrTzRsbFBFVGdjUkZjV3J3NGJwOHdCd2liOUpTWDhzQzN5UGNwdzIyVEdUVHJYbmNqdWxXd0w3cUE?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-21T22:39:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a37424a22b21a773",
-   "k": "trading",
-   "titel": "US-Kongress beschließt Gesetze zu Chiplieferungen nach China - WEB.DE",
-   "t": "Der US-Kongress beschließt Gesetze zu Chiplieferungen nach China.",
-   "e": "",
-   "tk": "NVDA, AMD",
-   "p": false,
-   "s": 7,
-   "x": "Auslöser ist der Beschluss der US-Gesetzgebung zu Chiplieferungen nach China, die Meldung nennt jedoch keine konkreten Auswirkungen auf einzelne Unternehmen. Die Märkte hatten bereits zuvor auf US-Chip-Restriktionen mit Verlusten in Asien reagiert. Wahrscheinlicher wirkt daher eine seitwärts bis leicht schwächere Tendenz, bis klar ist, welche Unternehmen konkret betroffen sind und wie Umsetzung und Ausnahmen aussehen. Unsicher bleibt, wie stark die Regeln tatsächlich greifen. Bei hohem Hebel können solche Nachrichten zu schnellen Ausschlägen führen.",
-   "r": "neutral",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMS05eEh0Q25wVWxzMW9uT0N2a2p2d3VxRHhHbFdZUVdKTWpuT21CdW1lWVlzUlhuanhCenVvaWhGcnFPLUhlb09US1g1amktVHBfQkltZy0xX0dHakxST2FXVDVUdjVSVkExRHl0dUliVFVtZmhwenJHeG1zWlJYdlpsX01wMklDUkFHaHNpeWQxM3JrNU5lX2lBZGZBT214U3Mtbk9HWkc?oc=5",
-   "quelle": "WEB.DE",
-   "zeit": "2026-12-21T22:32:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "5f6e6350a376877b",
-   "k": "trading",
-   "titel": "Autolus Therapeutics Reports Anticipated Full-Year 2026 AUCATZYL® Revenue - Nasdaq",
-   "t": "Autolus Therapeutics hat die erwarteten AUCATZYL-Umsätze für das Gesamtjahr 2026 veröffentlicht.",
-   "e": "",
-   "tk": "AUTL",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEFhYzJwTkpyQWl1TVhZXzZtdlBLZzBMeEZJZng5UWs1Mkw2TWlQQXdxdFp3YkVndWtTbnU2Q3Nic1VVSG95Y202MmduMlpDRWNZczdfb1JoVExlbVdLcjB5WFVsLW5JRFBnUHRuX2d0ZEFoRjZ5NmZpa0RqMDBsMHA5WW8zSnI5S2F5RWx3WGw3UnBma0E2OU9ueVlFalZydWM3QlBNRHk?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-21T22:28:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a1c1060458004571",
-   "k": "welt",
-   "titel": "Al-Hijazi Calls for Formation of Technical and Financial Committee to Negotiate with US Federal Reserve on Lifting Restrictions - libyaupdate.com",
-   "t": "Der libysche Politiker Al-Hijazi fordert die Bildung eines technischen und finanziellen Komitees, das mit der US-Notenbank Fed über die Aufhebung von Beschränkungen verhandeln soll.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNmVQMFctcGpveDgtZUtPU3hubjZqM2N3bGpIZVloT2lMRy1BT0ZaRWVmczN1VGtmOV9fMnJpTWhDODdsOGNNWV8wY01qajVKUFVpeEdlNUZuN3ROZ1lsUGZjY2pwRjd5ejktd0gxZS1ySW1Fa3p6cVR2Qzk0UXlNQ3oyTGcyUjdKWHp0ZG5iSGdvdE1nRzM3dXA0WkpRallScTh3UkxXUWp2Qm9JZThDcGZYYXBtMTNhYVBERGtKamVIWEN5emxnN1JlM2lXaTRpS1pkSzF5Z0tpWEZJUVhvdnVXSm5XZUU?oc=5",
-   "quelle": "libyaupdate.com",
-   "zeit": "2026-12-21T22:22:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "ea5f91c57aa2539f",
-   "k": "trading",
-   "titel": "Übernahmekampf: Commerzbank-Vorstände bieten Aufhebungsvereinbarung an",
-   "t": "Vorstände der Commerzbank bieten laut Handelsblatt eine Aufhebungsvereinbarung an, im Übernahmekampf mit UniCredit deutet sich eine weitere Entspannung an.",
-   "e": "",
-   "tk": "CBK",
-   "p": false,
-   "s": 7,
-   "x": "Der Übernahmekonflikt zwischen UniCredit und Commerzbank entschärft sich laut Handelsblatt, weil Vorstände eine Aufhebungsvereinbarung anbieten. Die Meldung nennt keine Kursreaktion, der Kursauslöser ist damit nur indirekt belegt. Kurzfristig spricht das eher für Stabilisierung als für eine starke Bewegung, offen bleibt, wie UniCredit darauf reagiert. Als Nächstes zählen konkrete Vereinbarungen und offizielle Schritte der Bieterseite.",
-   "r": "neutral",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahmekampf-commerzbank-vorstaende-bieten-aufhebungsvereinbarung-an/100279578.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T22:20:42+00:00",
-   "tag": null
-  },
-  {
-   "id": "7c8c1d3ee01ea665",
-   "k": "trading",
-   "titel": "SS&C Technologies Holdings, Inc. Enters Credit Agreement Amendment and Issues Convertible Notes Settlement Election - Nasdaq",
-   "t": "SS&C Technologies hat eine Änderung seines Kreditvertrags vereinbart und eine Abwicklungswahl für Wandelanleihen ausgegeben.",
-   "e": "",
-   "tk": "SSNC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEtJXzJCYlY1MUR5VS1ieTFpVUhfd0RtUU1fZHU4NVYzNW8tMGFvWWttWVNVMjBVb1hRcjZFLWczR2pGRFpBbXJmV1labTNOdjVvMlJJQWxBTUlwbGh2bFlRSXlPQnRNWVk3Q203Y3YyS3VIbGlkbXZXQ1lrTFRnUmVpbUlCcVM0cVlsMDcwekttSnBibkxFRHJvcWJRTHBOZkktM25IZVk0WnpfdUppM2RacWxiNXFZTlE?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-21T22:19:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "01cbd2035ff47e68",
-   "k": "trading",
-   "titel": "Travere Therapeutics, Inc. Appoints John Torell as Chief Accounting Officer and Principal Accounting Officer - Nasdaq",
-   "t": "Travere Therapeutics hat John Torell zum Chief Accounting Officer und Principal Accounting Officer ernannt.",
-   "e": "",
-   "tk": "TVTX",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXBOdzNSOUd1MlZYei1nbTVOVTdzYWN5NzNFckhoZHZKNzNUTU9haGVNLVhDU2JGWjRFdzJwYTNqdUxtck9UR01ZdHBUTk50RmlIYVc4YV9Ha3BWMm5qREE2OEM0OHduNEcwMXgxMWozQXZDWXVtZVZraXJvdF9wSjZ5c2JVeHJsMWZNbE00elNZdWNtbVY5aHg1ejgzVk5oODhXZ01mQjY1Um5oY092eU8xU3JWcUU?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-21T22:19:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "42354d0e5e376ad5",
-   "k": "trading",
-   "titel": "Banco Santander (Brasil) S.A. Announces Executive Board Changes - Nasdaq",
-   "t": "Banco Santander (Brasil) hat Veränderungen im Vorstand bekanntgegeben.",
-   "e": "",
-   "tk": "SANB",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb28xQmtkaU9pcmFHNGVOVnk2VVBpV25Edk9oLU0yd2tvaF9IZXgzdzFCYlZyanlJaEV3M00zcmh5bFBOckpfclFGcmIyMXVjaldTUXFaN1Nhc3RwZWpaOWN2SnRmM3VQZENfZVg0M3c1MktBbFpxRHNSVVZXdmV1ZUpWbU03TmJnb1BJWUVIeDdiUmRhYUE?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-21T22:19:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "075d01111aae93a9",
-   "k": "usa",
-   "titel": "DSA breaks with Mamdani for teaming with 'fascist' Trump to tackle subway crime, cites mass incarceration",
-   "t": "Die Democratic Socialists of America kritisieren Zohran Mamdani und Kathy Hochul, weil sie bei der Verfolgung wiederholter Täter in der New Yorker U-Bahn mit der Trump-Regierung zusammenarbeiten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/dsa-breaks-mamdani-teaming-fascist-trump-tackle-subway-crime-cites-mass-incarceration",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-21T22:09:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "54b69113d31391d2",
-   "k": "finanzen",
-   "titel": "Federal Reserve Freezes Capital Requirements for Major Banks Through 2027 - FF News",
-   "t": "Die Federal Reserve friert die Eigenkapitalanforderungen für große Banken bis 2027 ein.",
-   "e": "Die Entlastung betrifft die Kapitalpuffer großer US-Banken und ist damit für Bankaktien und die Regulierungsrichtung der Fed relevant.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPel95azlYQktsV3JzNjZWSHl0ZzhiNTZjUkJHTFNpVmRiNXc2dVR3eVJmUjBGVEkwRVhidE8tM0Q4aGxjTTZmNXQ2bzlCTFFxVHliYzkyd1UwSk9JcjlPTnllZlRRNVM2Um51QXg1UklpSDZ1emxUUEhxVHg5ZVFwRkRXVmx4SjdGUllORUpCekNMc2FTRDJOMFVkRzVNVEtUWGxRNTJlR3A5ZlVIeUZmWnh5bw?oc=5",
-   "quelle": "FF News",
-   "zeit": "2026-12-21T22:08:13+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6550,7 +6555,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 36
+    "n": 37
    },
    {
     "name": "Tagesschau Inland",
@@ -6580,7 +6585,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 39
+    "n": 38
    },
    {
     "name": "FAZ Finanzen",
@@ -6651,7 +6656,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 10
+    "n": 12
    },
    {
     "name": "The Block",
@@ -6698,7 +6703,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 10
+    "n": 11
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6717,31 +6722,26 @@
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 21
+    "n": 23
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR."
-  ],
+  "markt": [],
   "briefing": null
  }
 }
