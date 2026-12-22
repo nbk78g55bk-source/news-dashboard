@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T18:02:05.221110+00:00",
+ "aktualisiert": "2026-12-22T18:16:14.193801+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.005 $",
-   "delta": 0.36328131349583237
+   "wert": "44.973 $",
+   "delta": 0.3794329307455313
   },
   {
    "name": "Ethereum",
-   "wert": "1.460 $",
-   "delta": -1.2606083202625054
+   "wert": "1.459 $",
+   "delta": -1.4187409228813415
   },
   {
    "name": "Gold",
-   "wert": "3.605 $",
-   "delta": -0.8581067461081227
+   "wert": "3.604 $",
+   "delta": -0.8691081490824315
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.292",
-   "delta": -0.777097723219855
+   "wert": "7.294",
+   "delta": -0.7445770004544605
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.369",
-   "delta": -1.8968078027210677
+   "wert": "27.370",
+   "delta": -1.8925171602525492
   },
   {
    "name": "DAX",
@@ -65,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,66",
-   "delta": 3.88235294117647
+   "wert": "17,63",
+   "delta": 3.705882352941181
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "45.005 $",
-   "delta": 0.36328131349583237
+   "wert": "44.973 $",
+   "delta": 0.3794329307455313
   },
   {
    "name": "Ethereum",
-   "wert": "1.460 $",
-   "delta": -1.2606083202625054
+   "wert": "1.459 $",
+   "delta": -1.4187409228813415
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -0.4853240082468753
+   "delta": -0.7360407189216557
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,31 $",
-   "delta": 2.8923571979247775
+   "wert": "84,12 $",
+   "delta": 2.6604802216751544
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,70 @@
  },
  "items": [
   {
+   "id": "d26b6f631e338b5e",
+   "k": "deutschland",
+   "titel": "„Mein Eindruck ist, dass Jesus sehr wohl zu Ulrich Siegmund gegangen wäre“",
+   "t": "Die Sternsinger wollen die Staatskanzlei in Magdeburg im Januar nach der Wahl von Ulrich Siegmund (AfD) zum Ministerpräsidenten nicht wie üblich besuchen. Die katholische Kirche wird in der Meldung mit Kritik zitiert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b2ab8385d22e006c25df636/sternsinger-meiden-staatskanzlei-mein-eindruck-ist-dass-jesus-sehr-wohl-zu-ulrich-siegmund-gegangen-waere.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T18:09:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "60dcd9d406a92ead",
+   "k": "deutschland",
+   "titel": "Sachsen-Anhalts Justizminister Brämer holt verurteilten Gewalttäter als Büroleiter ins Ministerium",
+   "t": "Der neue Büroleiter von Justizminister Brämer wurde wegen gefährlicher Körperverletzung verurteilt. 2019 soll er einen Gegendemonstranten an einer Ampel angefahren haben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b2ab6e425b94238ad8390af/afd-minderheitsregierung-sachsen-anhalts-justizminister-braemer-holt-verurteilten-gewalttaeter-als-bueroleiter-ins-ministerium.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-22T18:07:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "e04feff428050db7",
+   "k": "finanzen",
+   "titel": "Interview: UBS-Strategin Sonja Laud: „Wir erleben gerade einen Realitätscheck“",
+   "t": "UBS-Strategin Sonja Laud sieht als Grund für die Nervosität der Aktieninvestoren fehlende KI-Effizienzgewinne. Kurzfristig nennt sie zwei Risiken, bis hin zu Verwerfungen am Anleihemarkt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien-wir-erleben-gerade-einen-realitaetscheck/100276478.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T18:02:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "76f2212f1cb92e54",
+   "k": "usa",
+   "titel": "Tom Hanks, SCOTUS Justice Elena Kagan disinvited from West Point events over ‘warrior mission’",
+   "t": "Tom Hanks und Richterin Elena Kagan wurden laut Bericht von Veranstaltungen der Militärakademie West Point ausgeladen. Hintergrund sei die Ausrichtung auf eine \"Warrior-Mission\" unter Verteidigungsminister Hegseth.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/22/us-news/tom-hanks-scotus-justice-elena-kagan-disinvited-from-west-point-events-over-warrior-mission/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-22T18:01:59+00:00",
+   "tag": null
+  },
+  {
    "id": "26a9ce027b457973",
    "k": "usa",
    "titel": "Blue city school leaves parents in the dark on kids transitioning — drawing federal funding threat",
@@ -145,6 +214,54 @@
    "link": "https://www.foxnews.com/politics/blue-city-school-leaves-parents-dark-kids-transitioning-drawing-federal-funding-threat",
    "quelle": "Fox News Politik",
    "zeit": "2026-12-22T18:00:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "7deed8bcfb1ef398",
+   "k": "trading",
+   "titel": "Hyperliquid-Analyse: Warum dem HYPE-Kurs eine Vorentscheidung droht - BTC-ECHO",
+   "t": "Eine Analyse betrachtet den HYPE-Kurs und sieht laut Überschrift eine mögliche Vorentscheidung.",
+   "e": "",
+   "tk": "HYPE",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWNwM3UxNjI1YkpRLUhoZU5oZUFHYWVuUDQ2M252QzI2cHp0SThkVnQ3V1E1bTAxcFhqXzY3WFcwRjFmZkRac2hnbHlnMnlMSzJ0anFxX2R0cUJOdUFwenlBSEI0WGU1N3dWLVFXNmNiUlhOVzRoQnVlUkhUblMyRy1EaHNwX3lmS1BPSUN3Mk9FMzlNOXRuMlhnc25MZw?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-22T18:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "8cb58e3591ccb64b",
+   "k": "trading",
+   "titel": "Singulus: Wie Musk einer deutschen Aktie zu einem Kursplus von 3300 Prozent verhalf",
+   "t": "Der Maschinenbauer Singulus verzeichnet laut FAZ ein Kursplus von rund 3300 Prozent. SpaceX bestellt Solarzellen bei dem Unternehmen, gewährt Kredite und könnte Aktionär werden.",
+   "e": "Bestellung und Kreditvergabe durch SpaceX sind die belegten Auslöser des Kursanstiegs.",
+   "tk": "SNG",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/finanzen/singulus-technologies-wie-elon-musk-eine-deutsche-aktie-um-3300-prozent-trieb-201798618.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-22T17:56:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "5c57db59263aaa33",
+   "k": "welt",
+   "titel": "Catherine Pollard: Die erste Frau an der UN-Spitze – übergangsweise",
+   "t": "Catherine Pollard übernimmt übergangsweise als erste Frau die UN-Spitze, um in einer tiefen Krise die Verwaltung am Laufen zu halten.",
+   "e": "Die UN befinden sich in einer tiefen Krise, die Verwaltung soll trotzdem weiter funktionieren.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/catherine-pollard-ist-die-erste-frau-an-der-un-spitze-uebergangsweise-201799416.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-22T17:55:05+00:00",
    "tag": null
   },
   {
@@ -337,6 +454,22 @@
    "link": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-bericht-nothdurft-war-jugendschutzbeauftragter-von-rechtsextremem-verlag-faz-110093143.html",
    "quelle": "FAZ",
    "zeit": "2026-12-22T17:22:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "81c84e72cabc4d8b",
+   "k": "finanzen",
+   "titel": "Tanker Attacks Lift WTI, Heighten Fed Rate Odds - Briefs Finance",
+   "t": "Tankerangriffe treiben den Ölpreis (WTI) nach oben. Laut Überschrift steigen dadurch die Chancen auf eine straffere Geldpolitik der Fed.",
+   "e": "Höhere Ölpreise erhöhen Inflationsrisiken und damit die Zinserwartungen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEFBZUN2clVnZUl3Smphb25pMzRCS0xMeXpPY3dSMWlQWlBCX2NCWmF2M01MZnFRRURuc2JZLXlCR2lJVHQxRGVTYS1tdzB2Rmk0a2g2eGNkR0xDZjFlOUVKNHppaXlIU1RuWEpULTBOZ3RlOU1QNWtzYkxZOE1YVVoxS25WLU01eFJYMUtPR1NVUQ?oc=5",
+   "quelle": "Briefs Finance",
+   "zeit": "2026-12-22T17:22:00+00:00",
    "tag": null
   },
   {
@@ -609,6 +742,22 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX3JhTlZ2TDE5Y0ZXR0NlT1poWVl2ak9ETVhEdU5nTnppVXVCWUxKZ1R1REdLT2Z3LTFaY0ZsM1NOaWZJREtoSnZFbzhjM0xWLTVWZ3VsRF9oSVBIZzZFVUh6MDYzS05YWUZxdXdDNEJ0a2o2ZWtlWFp1UmNNZ2ptcFBtOVhDeHBHTDJLTVhiSU00ekxyT0Zubl9NU0dXaGl2V2xlZ2tQVTZ5bDJyOUxLdDNlUDdOenJtaDJlX2F5NWtFemZJejdxSkFPcw?oc=5",
    "quelle": "Schwarzwälder Bote",
    "zeit": "2026-12-22T16:54:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "b585c372041bbc5e",
+   "k": "finanzen",
+   "titel": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks - Bloomberg.com",
+   "t": "Gold bleibt im Minus, während der Ölpreis steigt. Der Anstieg bei Rohöl belebt laut Bericht die Inflationssorgen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
+   "quelle": "Bloomberg.com",
+   "zeit": "2026-12-22T16:51:22+00:00",
    "tag": null
   },
   {
@@ -6397,151 +6546,6 @@
    "quelle": "News.de",
    "zeit": "2026-12-22T08:30:02+00:00",
    "tag": null
-  },
-  {
-   "id": "a9ab9e15d55175c0",
-   "k": "welt",
-   "titel": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
-   "t": "Spanien zählt in diesem Jahr rund 100 Millionen ausländische Besucher und dürfte damit Frankreich als meistbesuchtes Land ablösen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-22T08:29:09+00:00",
-   "tag": null
-  },
-  {
-   "id": "5c89b7a296f61db0",
-   "k": "trading",
-   "titel": "SAP SE Aktie News: SAP SE am Dienstagvormittag mit kaum veränderter Tendenz - Finanzen.ch",
-   "t": "Die SAP-Aktie zeigte am Dienstagvormittag kaum veränderte Kursbewegungen. Die Meldung ist ein Routine-Marktbericht ohne neuen Auslöser.",
-   "e": "",
-   "tk": "SAP",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU2ZFU1JIb1pwcXBOOG1jTk4tMEdITDVxMUNoUEwxVjV5b09xSXZwLTA5Q1hoa3ZTazRXVE43V1ltTUdjOVU1Ym9fSHl2bkRQeWs0UE8yZDBIWlhreFl6NFByZ2VHY1VqT292NHJ3SWlmNXl2a2p3M1gwa3lZNFpjem9FNkJfaklXUldiRVRkLUc?oc=5",
-   "quelle": "Finanzen.ch",
-   "zeit": "2026-12-22T08:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a8e99f24160e817c",
-   "k": "trading",
-   "titel": "K+S Aktie News: K+S am Vormittag mit Kursplus - Finanzen.net",
-   "t": "K+S notiert am Vormittag mit Kursplus.",
-   "e": "",
-   "tk": "SDF",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWW9ybWttODBaTzNRX2ZlRVI3cnpqak9iSVFFUXZ2MVRmQnZqeTNiNHVZaS12bGNOa2cwTUVFTzJGZ0txemduYl9FSVVKU0JMX2wwVGl3NE1QWl9KaVRvVmhsQktqRDR3MVVyUnlYT25FV0xqTWp0azdrQzlLd1oxV09DQ0JMdDVKczlYdA?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-22T08:28:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "2aaec9b0018ea2de",
-   "k": "trading",
-   "titel": "AFC Energy Aktie News: AFC Energy am Dienstagvormittag leichter - Finanzen.net",
-   "t": "AFC Energy notiert am Dienstagvormittag leichter.",
-   "e": "",
-   "tk": "AFC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnh3aml1bDM1M3VlaGpMcjRHTzJRYldfb3JRM1VaOG5YQVR4eW5FMW02RmdPVHNUX0pXUzBXal9SazhsUkl2aG5iOGRnQVp1dnU0MDZtdktmQzJBMUU3RjFGWE13V0xNRXZfbWNiMEFlS2ppaW1vSFc5My1VWjI2UFRZMDVSa290NU5pLWhzb21DVWI3aEE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-22T08:28:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "519701d43d69d816",
-   "k": "finanzen",
-   "titel": "Dax aktuell: Dax setzt Gewinnserie fort – und startet über 26.000 Punkten",
-   "t": "Der Dax setzt seine Gewinnserie fort und startet über 26.000 Punkten. Es ist der vierte Gewinntag in Folge.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-startet-ueber-26.000-punkten/100279658.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T08:26:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "3db16b322220d810",
-   "k": "trading",
-   "titel": "SMA Solar Aktie News: SMA Solar am Dienstagvormittag mit Verlusten - Finanzen.net",
-   "t": "SMA Solar notiert am Dienstagvormittag mit Verlusten.",
-   "e": "",
-   "tk": "S92",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPajdJVUw3ZWtoSTNvRkY0amFrUE96NXZoTVpyY1BlVkpTX0ZUZjdjMjNuRDg3cVJ4QnREM0pUYS13cFVDenh5T1g3anpaNnFodFo2ZEVCX3NxUHpsT2ZaTmRaUnl4UEJTRzRzdGlBVHVwUEZXLVdXYzRpelcxcFJNUlVua0I5LUlKWjZVbFhIeFRDcERG?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-22T08:26:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "a3383283418f105b",
-   "k": "trading",
-   "titel": "Porsche vz Aktie News: Porsche vz zeigt sich am Dienstagvormittag gestärkt - Finanzen.net",
-   "t": "Porsche vz zeigt sich am Dienstagvormittag gestärkt.",
-   "e": "",
-   "tk": "P911",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVU40V01JcXdnbTlOUW9uNGtVMEl4REZTQzFLd3Y1WUl5TmhDcVVtOTI5X2FSbFpCelNYRE52Tkk1R29qSFJ5MmVXVHRmUFRjVzBPbnJvanUtdmhvaS0zZkh5RTROQmVfaVFxUmhMSHN6cGNlYUg5X1hkNjRNWV9KTXNhOUFDU2xhY3ZJYVBTdF9IQ2VWVTNzMnFfT2hRSF9u?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-22T08:26:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "3a605394195da18f",
-   "k": "trading",
-   "titel": "Deutsche Telekom Aktie News: Deutsche Telekom am Dienstagvormittag im Aufwind - Finanzen.net",
-   "t": "Die Aktie der Deutschen Telekom legt am Dienstagvormittag zu.",
-   "e": "",
-   "tk": "DTE",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd2xEUFFtMUt5MlVzV2F1UG9fQ2FsOXhmbnlGS1gxTzZmNzBmSWI4R0hKY0taaFhlQVphallxd2JpamhOQlhneldXb1RKaGdFWXNCQXQ3SUFNdktlYlI5WG9CZWNUaUhfXy1LWXJFYTlyZk11cjJHYlNlNi1iQW81dXZqZkRfaDFxSGptbFZaZl9JSGNkckUzczZTLXl5QQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-22T08:26:30+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "daf5955c173b430e",
-   "k": "trading",
-   "titel": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz präsentiert sich am Dienstagvormittag stärker - Finanzen.net",
-   "t": "Die Volkswagen-Vorzugsaktie zeigt sich am Dienstagvormittag stärker.",
-   "e": "",
-   "tk": "VOW3",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVEtFZXVTbXduM295X0dlQ1pBN3Z3bVNpWFpzeGIxRkVGWmlCSWRtdnVaSV91aHNkTHlzRkx2ekJJelZZN2QtMGR2dnJjekhLdVVwQkw1Y2g0U2FScEhDOWdBZW5UcTRBeEctejY5X2hqWnU4ZTZiZEhYc1ViMHVSQU9UM1J3RUd1Xy1LUGFjUGc5QWtmVnM2Tm5R?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-22T08:26:30+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6655,7 +6659,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "Yahoo Finance",
@@ -6686,9 +6690,8 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6697,9 +6700,8 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 15
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6708,9 +6710,8 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6719,20 +6720,18 @@
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 23
+    "n": 24
    },
    {
     "name": "Google News Fed",
@@ -6740,9 +6739,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
