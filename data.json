@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-23T10:32:03.430366+00:00",
+ "aktualisiert": "2026-12-23T10:46:11.579112+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "131,00 €",
-   "delta": 0.5603578105677576
+   "wert": "130,97 €",
+   "delta": 0.5334915648262273
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,20 €",
-   "delta": 0.3656256570398808
+   "wert": "44,15 €",
+   "delta": 0.265702871002782
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.210 $",
-   "delta": 3.9318126043212667
+   "wert": "47.241 $",
+   "delta": 3.711728000000183
   },
   {
    "name": "Ethereum",
    "wert": "1.517 $",
-   "delta": 3.137815637493604
+   "delta": 2.8426906375664696
   },
   {
    "name": "Gold",
-   "wert": "3.622 $",
-   "delta": 0.39918917131811504
+   "wert": "3.620 $",
+   "delta": 0.3548346685503301
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "26.289",
-   "delta": 1.9456697828186487
+   "wert": "26.266",
+   "delta": 1.8577183896088423
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,21",
-   "delta": 1.2352941176470678
+   "wert": "17,24",
+   "delta": 1.4117647058823346
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.210 $",
-   "delta": 3.9318126043212667
+   "wert": "47.241 $",
+   "delta": 3.711728000000183
   },
   {
    "name": "Ethereum",
    "wert": "1.517 $",
-   "delta": 3.137815637493604
+   "delta": 2.8426906375664696
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 2.8139035353988167
+   "delta": 2.1597321198919497
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,45 $",
-   "delta": -3.426602399071077
+   "wert": "81,58 $",
+   "delta": -3.2724643795729813
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,86 @@
  },
  "items": [
   {
+   "id": "0e78c6c29fa39fa3",
+   "k": "welt",
+   "titel": "20 Tote bei Explosion in Sprengstofffabrik – Spuren führen offenbar zu russischem Geheimdienst",
+   "t": "Bei Explosionen in einer serbischen Sprengstofffabrik nahe Belgrad sind 20 Menschen ums Leben gekommen. Laut New York Times deuten erste Ermittlungen auf eine Beteiligung des russischen Militärgeheimdienstes hin.",
+   "e": "Eine mögliche Beteiligung staatlicher russischer Stellen wäre politisch brisant, ist aber bislang nicht bestätigt.",
+   "tk": "",
+   "p": false,
+   "s": 8,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/video6b2ba415e9cfd9da2668eb06/serbien-20-tote-bei-explosion-in-sprengstofffabrik-spuren-fuehren-offenbar-zu-russischem-geheimdienst.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-23T10:43:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "2304a8a04981d246",
+   "k": "trading",
+   "titel": "Bitmine-Aktie: Was steckte wirklich hinter dem ETH-Kaufrausch? - sharedeals.de",
+   "t": "Sharedeals.de beleuchtet die Hintergründe der Ethereum-Käufe des Unternehmens Bitmine und deren Wirkung auf die Aktie.",
+   "e": "",
+   "tk": "BMNR, ETH",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS2VuRm11RDJMOXRNQ3pBRUlaY0Z4emU5dExmY3RMYTNvQWh1QV9zTlg3R2h4RmFhNHduQVdYUUJMdlFwZXg1QkcwRnNwVVJld1FZYmMydmxTX21aNnNBMURBM09ZTWJob2EyUVVYUlpZVEZnc2xpM2dTVHNjaDBQcWhxamFsRUVyMkFTR2tfQy0?oc=5",
+   "quelle": "sharedeals.de",
+   "zeit": "2026-12-23T10:39:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "f3e2515b68fcd362",
+   "k": "welt",
+   "titel": "Drei Tote bei Brand in Pflegeeinrichtung in Norditalien",
+   "t": "In einer Pflegeeinrichtung nahe Como in Norditalien ist in den frühen Morgenstunden ein Feuer ausgebrochen. Zwei Bewohner starben am Unglücksort, ein Verletzter später im Krankenhaus.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/panorama/drei-tote-bei-brand-in-pflegeeinrichtung-in-norditalien-ld.10100357",
+   "quelle": "NZZ",
+   "zeit": "2026-12-23T10:38:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "f53767f451be83c1",
+   "k": "trading",
+   "titel": "Relative-Stärke-Aktie:Fortinet: Mit eigenen Chips und KI-Rückenwind auf Rekordkurs - Finanzen.net",
+   "t": "Die Fortinet-Aktie steht laut Finanzen.net auf Rekordkurs, getragen von eigenen Chips und KI-Nachfrage.",
+   "e": "",
+   "tk": "FTNT",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVXdQcld6VmV6MkU5aUtaVzJhVEtzNnVOQkZ5UG9DUlVlT0NKOHJ5dE1IQzBMbTVVWFROc2ZJWV9Pd1R6QTlkS3VVUXJnTFE2UmNEX3VvMENyOVhPeXE0UFRCYXJOdjByMFNid2ZwWEYzXzVqaVl6dVhBVU1ULUJiTV9VYUljM1BLUnRtdjJqOV80d2xvb3lZZlAtVzRxM2xUa0xsTmtmTlhCdHVMWlFrRThMMFB6UW9iMndTRHFRbUZCNlIzcDh2MVY3ajlpNUpnTDJxdF9RckN3SDFDN0ZuaHowVkJGS2JXRmcwWl9nOVFyWU1lSl9ndU1UMjYxX1pjaEE?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-23T10:33:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "169b71c6ce8e3b24",
+   "k": "trading",
+   "titel": "European Defense Stocks Regain Momentum as Russia Threats Escalate",
+   "t": "Europäische Rüstungsaktien haben nach starkem Kursanstieg zuletzt nachgegeben und gewinnen wieder an Schwung. Hintergrund sind wachsende Bedrohungen durch Russland und steigende Nachfrage nach Luftabwehr und Militärtechnik.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-23T10:30:00+00:00",
+   "tag": null
+  },
+  {
    "id": "c359fa4d27c6584b",
    "k": "welt",
    "titel": "Neue Fahrzeugklasse: Diese günstigen Kleinstwagen könnten den Automarkt verändern",
@@ -145,6 +230,22 @@
    "link": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/neue-fahrzeugklasse-diese-guenstigen-kleinstwagen-koennten-den-automarkt-veraendern/100279963.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-23T10:28:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "60ac6c674293ec40",
+   "k": "nrw",
+   "titel": "Wirsing als Ablenkung? Geldbörse einer Kundin in Iserlohner Discounter gestohlen - Ikz-online",
+   "t": "In einem Iserlohner Discounter wurde einer Kundin die Geldbörse gestohlen, offenbar während sie abgelenkt war.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU3JKU2Z1eUJ2ZjFYcDQwRm80Yi1CUWxub0NId0ZyMk5wMFZmRWNtUk81QVJKLWVUV24yWW1NV2JoRjU3bVhvU3FSMlJmTjdVSWhNSW50cHUxUmZtdmg0QXVkMjY5UDloLUdyZldHTTRTQURmVmEwYVdvSWk0QlNlakZNS3hxcGFJTzF4cGt1WXJLdnYzSzRhZGUzSk9iVV9KanF4VmpQcW9qNXo0RVk0TW9EZzFkMlo4bURlUWZndDh3eU9WWncxUG5RNW53SFNhNmF3V3ZSbWUzTWVRU0E?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-23T10:26:43+00:00",
    "tag": null
   },
   {
@@ -353,6 +454,22 @@
    "link": "https://www.tagesschau.de/inland/gesellschaft/friseure-kostenlose-haarschnitte-barber-angels-100.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-23T10:07:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "ce22e352d390ff89",
+   "k": "finanzen",
+   "titel": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg",
+   "t": "US-Aktienfutures notieren vor der Veröffentlichung des US-Inflationsberichts weitgehend stabil.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+   "quelle": "Bloomberg",
+   "zeit": "2026-12-23T10:06:06+00:00",
    "tag": null
   },
   {
@@ -4511,7 +4628,10 @@
    "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
    "quelle": "The Block",
    "zeit": "2026-12-22T21:25:07+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "Decrypt"
+   ]
   },
   {
    "id": "4fc2aab34eff862f",
@@ -6437,118 +6557,6 @@
    "quelle": "FAZ",
    "zeit": "2026-12-22T17:04:00+00:00",
    "tag": null
-  },
-  {
-   "id": "d141bbc34ad43673",
-   "k": "usa",
-   "titel": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-   "t": "Die US-Steuerbehörde IRS und das Finanzministerium schränken den Zugang zu vier erstattungsfähigen Steuergutschriften für einige Einwanderer ein, darunter die Kindergutschrift und die Earned Income Tax Credit. Bis zu 700.000 Steuerzahler könnten betroffen sein.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-22T17:02:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "0d0742adab1b8d94",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Kioskbesitzer schlägt Räuber in die Flucht - tagesschau.de",
-   "t": "Ein Kioskbesitzer in Nordrhein-Westfalen hat einen Räuber vertrieben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc3oyTXpLcnBMOVZ6Tk5WaTFrV2o0U01qeHBNY3NDc0VQY1FKdXhTQWhYVWpVYW9BeUFvMGFYb0d0NXhpUWRBdE1WTU1WV3cyRlFvd0pzandnNWUxdERkTEl6NWJVcnRkbnQ3YVZmSXZQMTZ3Z21hSFhWcEh4VXNYZ2dSUEU0SUZ4RnM0SzBWZlFQNzFNNURoNkRyQ0dVV2gzMVk2WENObFoxb3BfVzE4UnM3RGpKYjk1QlhEdWJ6Tkp3T1FmdlNZQ0hXRlRvcnFORzNFMTNrRQ?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-22T17:02:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3d007f94a2966219",
-   "k": "deutschland",
-   "titel": "Netzentgelt neu geregelt: Solarstrom darf nicht mehr gratis ins Netz",
-   "t": "Die Bundesnetzagentur will die Netzentgelte neu regeln, sodass Solarstrom nicht mehr kostenlos ins Netz eingespeist werden darf. Die genauen Kosten lassen sich laut Bericht noch nicht exakt berechnen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/solarstrom-darf-nicht-mehr-gratis-ins-netz-f-a-z-201795159.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-22T17:01:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "533483f98a4facfe",
-   "k": "deutschland",
-   "titel": "Cyber-Kriminalität: „d-you“-App vor dem Start: Hackerangriffe auf digitale Brieftasche des Bundes erwartet",
-   "t": "Das BSI hat für den geplanten Start der digitalen Brieftasche des Bundes „d-you“ am 2. Januar 2027 Auflagen erlassen. Cyberbehörde und Digitalministerium rechnen ab dem Start mit Angriffen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/d-you-app-cyberattacken-auf-digitale-brieftasche-des-bundes-erwartet/100279769.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T17:00:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "30aaa43aa9b7492d",
-   "k": "welt",
-   "titel": "Ermittlungen wegen Geldwäsche – Polizei durchsucht Büro von Flávio Bolsonaro",
-   "t": "In Brasília wurde das Büro des früheren Präsidentschaftskandidaten Flávio Bolsonaro durchsucht. Hintergrund sind Ermittlungen wegen Geldern mit potenziell illegaler Herkunft; Bolsonaro war nach der Wahl in die USA gereist.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/kriminalitaet/article6b2aa5f15d22e006c25df541/brasilien-ermittlungen-wegen-geldwaesche-polizei-durchsucht-buero-von-flavio-bolsonaro.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T16:59:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "6490da3c0d3e72ed",
-   "k": "nrw",
-   "titel": "Kommunen scheitern mit Klage gegen Grenze bei Elternunterhalt",
-   "t": "Sieben Kommunen aus NRW sind mit ihrer Klage gegen die Einkommensgrenze beim Elternunterhalt vor dem Bundesverfassungsgericht gescheitert. Der Bund hatte 2020 ein Gesetz beschlossen, das Angehörige von Pflegebedürftigen entlastet; die Kosten tragen die Kommunen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
-   "quelle": "Tagesschau Inland",
-   "zeit": "2026-12-22T16:56:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "4e70157203c94cd1",
-   "k": "finanzen",
-   "titel": "EZB-Zinserhöhung: Vier Prozent fürs Tagesgeld – aber es gibt einen Haken - Schwarzwälder Bote",
-   "t": "Nach einer EZB-Zinserhöhung bietet Tagesgeld laut Meldung rund vier Prozent. Der Haken wird im Teaser nicht näher beschrieben.",
-   "e": "Zinserhöhungen der EZB wirken direkt auf die Konditionen für Spareinlagen und Tagesgeld.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX3JhTlZ2TDE5Y0ZXR0NlT1poWVl2ak9ETVhEdU5nTnppVXVCWUxKZ1R1REdLT2Z3LTFaY0ZsM1NOaWZJREtoSnZFbzhjM0xWLTVWZ3VsRF9oSVBIZzZFVUh6MDYzS05YWUZxdXdDNEJ0a2o2ZWtlWFp1UmNNZ2ptcFBtOVhDeHBHTDJLTVhiSU00ekxyT0Zubl9NU0dXaGl2V2xlZ2tQVTZ5bDJyOUxLdDNlUDdOenJtaDJlX2F5NWtFemZJejdxSkFPcw?oc=5",
-   "quelle": "Schwarzwälder Bote",
-   "zeit": "2026-12-22T16:54:45+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6581,7 +6589,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 22
+    "n": 21
    },
    {
     "name": "FAZ",
@@ -6626,12 +6634,12 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Fox News Politik",
@@ -6703,9 +6711,8 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 12
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6714,9 +6721,8 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6735,9 +6741,8 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 15
    },
    {
     "name": "Google News Fed",
@@ -6745,9 +6750,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
