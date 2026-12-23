@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T08:01:41.365387+00:00",
+ "aktualisiert": "2026-12-23T08:16:02.867735+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.394 $",
-   "delta": 5.508346721832503
+   "wert": "47.288 $",
+   "delta": 5.376153416546651
   },
   {
    "name": "Ethereum",
-   "wert": "1.526 $",
-   "delta": 5.147647457951646
+   "wert": "1.523 $",
+   "delta": 5.062459534916576
   },
   {
    "name": "Gold",
-   "wert": "3.623 $",
-   "delta": 0.4352272048169459
+   "wert": "3.622 $",
+   "delta": 0.4102777970100613
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,8 +55,8 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.318",
-   "delta": 0.22927222431914362
+   "wert": "7.349",
+   "delta": 0.6550850511237716
   },
   {
    "name": "Nasdaq-100",
@@ -60,8 +65,8 @@
   },
   {
    "name": "DAX",
-   "wert": "25.940",
-   "delta": 1.8655070221941017
+   "wert": "25.787",
+   "delta": 1.2649544382471012
   },
   {
    "name": "VIX (Angstbarometer)",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.394 $",
-   "delta": 5.508346721832503
+   "wert": "47.288 $",
+   "delta": 5.376153416546651
   },
   {
    "name": "Ethereum",
-   "wert": "1.526 $",
-   "delta": 5.147647457951646
+   "wert": "1.523 $",
+   "delta": 5.062459534916576
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 3.8576561018235993
+   "delta": 4.096496036840677
   },
   {
    "name": "Rohöl WTI",
-   "wert": "82,86 $",
-   "delta": -1.7547977260531589
+   "wert": "82,84 $",
+   "delta": -1.7785112675144044
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,54 @@
  },
  "items": [
   {
+   "id": "a4fd8bbb62a6a264",
+   "k": "nrw",
+   "titel": "Erste Umfrage vor Landtagswahl NRW: Grafik zeigt Stimmungsbild – Wüst durchbricht 50-Prozent-Marke - Merkur.de",
+   "t": "Eine erste Umfrage vor der Landtagswahl in NRW sieht Ministerpräsident Wüst bei über 50 Prozent.",
+   "e": "Eine erste Umfrage ist nur eine Momentaufnahme, die Wahl selbst steht noch aus.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRlNkVThwT1k3SmgxTlFpX203UU1LRkJ0b0F0OEl1QWVSZS1URXVtVVphelZjOFZTWjRIa252YXRRSmhaelB0UEtIYU9qa20wYVNiSHo0aVlNcXoyN2ZlNkJqWXRSQUYtQXcwLUhib2ItSVpLRlhQNnpYQ2EwOFZfYnF6UUZ3eldUX3d4bl9kLWdOMloxMFV1dzlpRnBWaURNMkRIRDBpbEF5X2M?oc=5",
+   "quelle": "Merkur.de",
+   "zeit": "2026-12-23T08:10:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "c8db32132c29fd2e",
+   "k": "finanzen",
+   "titel": "Energie: Überraschende Energiepreis-Wende: Öl und Gas fast ein Drittel günstiger – drei Faktoren stecken dahinter",
+   "t": "Öl- und Gaspreise liegen laut Bericht fast ein Drittel unter ihren Spitzenwerten vom Oktober. Reeder setzen auf eine Spezialtaktik für die Straße von Hormus, China spielt eine Schlüsselrolle.",
+   "e": "Der Rückgang der Energiepreise seit dem Oktober wirkt auf Inflation und Energiekosten.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/energie/energie-was-steckt-hinter-der-weiteren-senkung-der-oel-und-gaspreise/100278393.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T08:06:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "4b618458beb26101",
+   "k": "finanzen",
+   "titel": "Wohnimmobilien: Immobilienpreise in Deutschland fallen erstmals seit zwei Jahren",
+   "t": "Die Immobilienpreise in Deutschland sind erstmals seit zwei Jahren gefallen und beenden sieben Quartalszuwächse in Folge. Als Gründe gelten hohe Materialkosten und gestiegene Bauzinsen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/immobilien/wohnimmobilien-immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren/100279919.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T08:01:24+00:00",
+   "tag": null
+  },
+  {
    "id": "e610622e4abfcde4",
    "k": "nrw",
    "titel": "Polizei-News Iserlohn, 23.12.26: Zeugensuche nach Diebstahlsdelikten - News.de",
@@ -145,6 +198,54 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd1dtREVWZDZfZS1YWS1wSWtGWDFSY1lNOER5Q25wNDlfeGxYWHI1NHJaOFdqM1luRHl4MWtzblljMUNZekxYMXc2Tkh3QzVQV29PRUtpT0l5MXNmNXVRdnpHQWJhMG5WQzI1WWVCZTBmV0VSUUZUeDJKTUh0VjR3ZDZoc2t0b3JRX2NRdHhvU0drTk9meUM5cDF4dzlrM1IzSzZJWTViZVc?oc=5",
    "quelle": "News.de",
    "zeit": "2026-12-23T08:00:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "5393ed18e56c79f8",
+   "k": "nrw",
+   "titel": "Land gibt 25 Millionen Euro für moderne Feuerwehrhäuser in Nordrhein-Westfalen - Westfalenpost",
+   "t": "Das Land Nordrhein-Westfalen stellt 25 Millionen Euro für moderne Feuerwehrhäuser bereit.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUnBMbWxlS29SWWRReW5oMG0xcGF5NE41eFFFclUxak1hNkhuUUU0ZWZZTjBneDl4NDA5WFlNTzhEWGh3NFB0MmhOTnlIN3lmRFNmNldQMlpKcFQ1aXRxZlpkemZzeUU0bmY5azRsblN2SWhhTGdKOU5yU0hUZVFzLV84eDJ2cXZDSHdsZ09vRWlmVVJuRXRFaG4tbnZvUW1zMldUcm1HQnRYOVJKTVdrUlh5Ty16cm9STzVwdkFuckVKMGVGWmpBTG93WElCN0swYjJHc3lkX1I?oc=5",
+   "quelle": "Westfalenpost",
+   "zeit": "2026-12-23T08:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "95a1a7008e1b4f68",
+   "k": "nrw",
+   "titel": "Mann bietet Hilfe an – und stiehlt 77-Jähriger die Geldbörse - come-on.de",
+   "t": "Ein Mann bot einer 77-Jährigen Hilfe an und entwendete dabei ihre Geldbörse.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcW9QdGQ0cUNOU2NyUG1INm85X2hDVUJRdmRXLXpSQWlRZ2UwbjM1bmFULXNjeDRkcTY1UmU5NnhoZFNtSUM1Qnl1TXNmbXo2cGZCdFFVX3JqNGVPYzcyZHRWZ3ZFaVlBMmhQN0VGdkFqb0dzWkhWOEMtN2pwaVc1dC14ZHFOdUlFTlZfOUNuNTZXdFdfRVEtNnZYQ1h4TlZLUk5wRldrdkFkZw?oc=5",
+   "quelle": "come-on.de",
+   "zeit": "2026-12-23T07:58:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "bdca1988ce94e877",
+   "k": "welt",
+   "titel": "Folge von El Niño: Mindestens 23 Tote bei Erdrutsch in Peru",
+   "t": "Bei einem Erdrutsch in Peru sind mindestens 23 Menschen ums Leben gekommen, 120 wurden verletzt. Eine Schlammlawine erfasste mehrere Busse und Autos.",
+   "e": "El Niño begünstigt in der Region oft Starkregen, der solche Erdrutsche auslösen kann.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/gesellschaft/peru-23-tote-und-120-verletzte-bei-erdrutsch-accg-201801237.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-23T07:52:30+00:00",
    "tag": null
   },
   {
@@ -193,6 +294,22 @@
    "link": "https://www.handelsblatt.com/politik/energie-eu-fuerchtet-preissprung-nach-dem-verbot-russischer-gasimporte/100279534.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-23T07:41:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "b9fe7518e813693c",
+   "k": "trading",
+   "titel": "Allianz-Aktie: Größter Dividendenzahler im DAX – wie viel Rekord steckt im Kurs? - AktienCheck.de",
+   "t": "Der Artikel behandelt die Dividende der Allianz und ihre Stellung als größter Dividendenzahler im DAX.",
+   "e": "",
+   "tk": "ALV",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZENheDU0RzNIVzc1cm5rdDM4UWtoQmNFSml1M0Y3SmhsS2xxZXFhc0FMZnlQeGpKM3UyZVN1SG8tWVctTGRjTWZlSWxEd3ZGNlhXNFZwNWRuMDZMWjc2alI3LTlycFNyQnRtWlAwajJHNjdHMmxReGRVckd1eVd0RzgzSW1JLTRkdzNvdllIVzM1U01uSUhkVjJ1aWJSX3VpLXMzaG9Xd3o1TjNjUXc?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-23T07:40:49+00:00",
    "tag": null
   },
   {
@@ -705,6 +822,22 @@
    "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-zweifelt-an-gesetz-fuer-strengere-exportkontrollen-bei-ki-chips-faz-19444916.html",
    "quelle": "FAZ",
    "zeit": "2026-12-23T06:11:19+00:00",
+   "tag": null
+  },
+  {
+   "id": "07d8f6ee43a615b3",
+   "k": "trading",
+   "titel": "Alphabet A (ex Google) Aktie News: Alphabet A (ex Google) am Abend auf rotem Terrain - Finanzen.net",
+   "t": "Die Alphabet-A-Aktie notiert am Abend im roten Bereich.",
+   "e": "",
+   "tk": "GOOGL",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUmZ6WllBY1BKcmpqcXN1azd3bFVtbmtUNHp4T202Ti00WHUyNmlWNHdMbURhMS1iQ2Z0T2o3R2dDelgwUkxLVU9YYkp3STdjaThhWG5fWTVDdVluMFRUR3lUV3VUbTZLNjdkWWk1YlNJOEtCbVJUQzhXaTh5blhSUE9BREUyY245aU1VYVlxZ1hXT1ZLdEE?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-23T06:11:15+00:00",
    "tag": null
   },
   {
@@ -2277,6 +2410,22 @@
    "link": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections",
    "quelle": "Fox News Politik",
    "zeit": "2026-12-22T23:58:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "2cc7e0b89db721b0",
+   "k": "finanzen",
+   "titel": "Gold falls Rs5,900 as global prices hit 3-week low - The Express Tribune",
+   "t": "Der Goldpreis fiel auf ein Dreiwochentief, in Pakistan um 5.900 Rupien.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2lrQ0QyeHVuUlA3VWV6djljQUFUcVczNUU5T2x5akRTRmMwSTlrS2ZUNl9SbFhNUDBJRGZvM0QxY0E2djFSTjJxTGVRajlFR1F1Y290bWZfaEFLS1dHRFdqNjd3TFBGeF8xbFFUNHRKS3kyV2dHSlpNdFFtNGhFWGlkZEtsUlpvSWl4bkFYVdIBlwFBVV95cUxQU2xQWFZCQlctQk5TX2tfdVRHVFhISlJNOHgtRERnLVNuTEJNODFKNDNrOGM0SUxXSTZxemNhcVczNWVTQTVTNUJiMkU4bk95VHNQSnpIYzNKazc0eUJsWTVDeUdEd240TzRlOUs2VlJhcjY5OW9BRXotVm1YVFY3RWoyZ0pxU1JteWZDVFFkT1RPTWVQekU4?oc=5",
+   "quelle": "The Express Tribune",
+   "zeit": "2026-12-22T23:58:50+00:00",
    "tag": null
   },
   {
@@ -6406,150 +6555,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-22T14:42:26+00:00",
    "tag": null
-  },
-  {
-   "id": "4d73dec5fd2f1fad",
-   "k": "deutschland",
-   "titel": "„Wenn es hart auf hart kommt, könnte man auch schon als 30-Jähriger in Pension gehen“",
-   "t": "Die Berliner Grünen-Politikerin Clara Herrmann hat nach 41 Jahren Anspruch auf eine lebenslange Pension von monatlich 4.500 Euro brutto, was in der Debatte scharf kritisiert wird.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b2a86da5d22e006c25df1cd/ruhestandsgehalt-mit-41-wenn-es-hart-auf-hart-kommt-koennte-man-auch-schon-als-30-jaehriger-in-pension-gehen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T14:37:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "2932ca1d97db8626",
-   "k": "deutschland",
-   "titel": "Melanie Böff, HR, zu den steigenden Preisen auf dem Wohnungsmarkt",
-   "t": "Melanie Böff, HR, zu den steigenden Preisen auf dem Wohnungsmarkt",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1705492.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-22T14:30:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "bea47f15e383d51c",
-   "k": "finanzen",
-   "titel": "Dollar on Track for Best Year Since 2015 - WSJ",
-   "t": "Dollar on Track for Best Year Since 2015 WSJ",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEE1RUk2NmVuSklaazJ1N0ppcW1iNDh4UkxjUUFjRlBNZ1p1VWQ4U2ZfMjVDOWdqcFU3bVl6WVRoRm8tc0kzd29jcWdKVkhBd1pIc3pqSWJWdUN1SHhNNXhJNEhTTXA3U0RyeEhNUWNuNmdmb0pzM0xyRFlhcTNVc2dfVk85dUlsMnlxZERxeElTemp0TFZGWmgtcmp6STdNc3htaFA0Tmh6V0laWVE?oc=5",
-   "quelle": "WSJ",
-   "zeit": "2026-12-22T14:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a6379fb53a4e0d09",
-   "k": "welt",
-   "titel": "Liveblog Ukrainekrieg: Russland schickt Merz angebliche Belege für „Neonazismus“ in der Ukraine",
-   "t": "Russland hat Merz angebliche Belege für Neonazismus in der Ukraine geschickt, nach einer Auseinandersetzung des Kanzlers mit Lawrow. Merz sieht zudem einen möglichen Zusammenhang der Explosion in Serbien mit dem Ukrainekrieg.",
-   "e": "Der diplomatische Streit zwischen Berlin und Moskau verschärft sich, während die Explosion in Serbien bisher ungeklärt ist.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russland-schickt-merz-angebliche-belege-fuer-neonazismus-in-der-ukraine-faz-110683325.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-22T14:29:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "1543c79183f4f912",
-   "k": "finanzen",
-   "titel": "EZB-Refinanzierung: Banken fragen 53 Milliarden Euro nach – Was heißt das für Bankaktien und den DAX? Jahresendeffekt oder Vorsorge? - AktienCheck.de",
-   "t": "Banken haben bei der EZB 53 Milliarden Euro nachgefragt. Ob Jahresende oder Vorsorge dahintersteckt, bleibt laut AktienCheck offen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYmJoSFFQMzdMQmdGMVlhLWpuMnZScUhsVE9IUGZDaXhpcmdXaXJJd29HdXFrOVFqUHBwOV9kekx2NGkzWENLQmp2MGdnRkdWcjhweUFhZGRKOTdfU2pYQVhoLXVUMGg3bVJ5bHdhRjJfS0k5bXVubHZVVWVpeFBpZ0Y4UVFCZkdCWUthTURfR3dmeG1Od1hLY3VLRlFzcU9fQnJITnBib0JwVW8?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-22T14:28:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "8eec493580538437",
-   "k": "trading",
-   "titel": "Opera Limited Announces Renewal of Search Distribution Agreement with Google - Nasdaq",
-   "t": "Opera hat laut Nasdaq die Verlängerung des Suchmaschinen-Vertriebsabkommens mit Google bekanntgegeben.",
-   "e": "",
-   "tk": "OPRA",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmt6OUlfOHl3c2FJX3N6SnB3d01xSWZnRHllZi1SdGNfS3d1SDVQeUtYTnRzUDRKNm1oRUV0ZTh4MGlOM3BBdkUtbU40U3RVUFNMYllxSm5jRFNYQUwtb0hOaFBlYjNnbVpIMTludEx3UV9hMlNWcDlkR0lXcFlDazNZTXZ2SE9xM0hjZnN1YWJmZXBBaUY1OUJOUWc3dktoWXc?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-22T14:28:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "8a680f56f22e2022",
-   "k": "usa",
-   "titel": "Trump-Regierung will Einfluss auf Abschiebungen in Europa prüfen",
-   "t": "Die US-Regierung will laut Welt prüfen, wie Abschiebungen in Europa beeinflusst werden können. Ein Fragebogen aus Washington soll klären, was Abschiebungen behindert. EU-Migrationskommissar Brunner nimmt dazu Stellung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b2a87085d22e006c25df1d8/fragenbogen-an-bruessel-trump-regierung-will-einfluss-auf-abschiebungen-in-europa-pruefen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T14:24:03+00:00",
-   "tag": null
-  },
-  {
-   "id": "a18b1bdd71265005",
-   "k": "usa",
-   "titel": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?",
-   "t": "Laut Tagesschau ist ein Verkauf des Gebäudekomplexes der US-Zentrale des Roten Kreuzes an eine Trump-Stiftung im Gespräch.",
-   "e": "Das Gebäude nahe dem Weißen Haus wird dem Roten Kreuz seit 1913 vom Kongress überlassen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html",
-   "quelle": "Tagesschau Ausland",
-   "zeit": "2026-12-22T14:22:53+00:00",
-   "tag": null
-  },
-  {
-   "id": "a05ed549a0c1ac24",
-   "k": "deutschland",
-   "titel": "Sachsen-Anhalts AfD prüft Akten zur Einstufung als rechtsextremistisch",
-   "t": "Sachsen-Anhalts AfD-Innenminister Matthias Büttner lässt die Einstufung seiner Partei als rechtsextremistisch überprüfen und Verfassungsschutz-Akten sichten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b2a804685328b2dcf4ead97/verbotsdebatte-sachsen-anhalts-afd-prueft-akten-zur-einstufung-als-rechtsextremistisch.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T14:20:07+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6705,13 +6710,12 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 15
+    "n": 14
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6721,7 +6725,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 29
+    "n": 30
    },
    {
     "name": "Google News NRW",
@@ -6736,7 +6740,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 15
+    "n": 14
    },
    {
     "name": "Google News Fed",
@@ -6744,9 +6748,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR."
-  ],
+  "markt": [],
   "briefing": null
  }
 }
