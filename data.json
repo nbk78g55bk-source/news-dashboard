@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T02:15:58.122499+00:00",
+ "aktualisiert": "2026-12-23T02:31:32.800105+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.870 $",
-   "delta": 4.146089253860426
+   "wert": "46.842 $",
+   "delta": 3.405406925910939
   },
   {
    "name": "Ethereum",
-   "wert": "1.511 $",
-   "delta": 1.736828988898262
+   "wert": "1.509 $",
+   "delta": 1.0079944889553507
   },
   {
    "name": "Gold",
-   "wert": "3.613 $",
-   "delta": 0.15801156251824544
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
+   "wert": "3.622 $",
+   "delta": 0.393644858472153
   },
   {
    "name": "Fed Funds",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.870 $",
-   "delta": 4.146089253860426
+   "wert": "46.842 $",
+   "delta": 3.405406925910939
   },
   {
    "name": "Ethereum",
-   "wert": "1.511 $",
-   "delta": 1.736828988898262
+   "wert": "1.509 $",
+   "delta": 1.0079944889553507
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": 1.569578002931143
+   "delta": 0.8992350436595918
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,15 $",
-   "delta": -0.22527430180271368
+   "wert": "84,03 $",
+   "delta": -0.36755555057020883
   },
   {
    "name": "EUR/USD",
@@ -182,6 +177,22 @@
    "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/genossenschaftsbank-vr-plus-altmark-baut-ihr-warengeschaeft-deutlich-ab/100279588.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-23T03:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "94be57deda8fde9e",
+   "k": "trading",
+   "titel": "MasTec, Inc. Announces Retirement of Director Robert J. Dwyer - Nasdaq",
+   "t": "MasTec gibt den Ruecktritt von Verwaltungsratsmitglied Robert J. Dwyer bekannt.",
+   "e": "",
+   "tk": "MTZ",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV0ZaVlJtU3RtZzlmSGpvRnZiS3pvNjdWM0VKazhkNzFjUGtPSHl4aDhOSm13U1V4NTViQndGRG1Zd0g5OEdEWVNQb1l1cUk1V0VOZE9OMWNzb0wwcGNVc2ZuOEUzZl9xejdhYzlLMnNuMDBqb1JSaW1DV013Y016emhxczc1RnBVS0xXYnRmcXE?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-23T02:08:00+00:00",
    "tag": null
   },
   {
@@ -6535,22 +6546,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-22T11:38:53+00:00",
    "tag": null
-  },
-  {
-   "id": "776635e08afc8d3b",
-   "k": "nrw",
-   "titel": "Toter in Haus in Nordrhein-Westfalen: Polizei geht von Mord nach Einbruch aus - Yahoo Nachrichten",
-   "t": "In Nordrhein-Westfalen wurde ein Toter in einem Haus gefunden. Die Polizei geht nach einem Einbruch von Mord aus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZDR0RTBRVlJVTnhYdnZEa2dkbFpWQUgzYzloaFBTNjRDdDVZem1jWVE1cVJvd255QlJzeEZhLUE4OXpENTdSb0YwQnBWMHMxQjdBYmhLNmU2alYtWm44MXdiOVFpc0FuX3hLQV9hd2g2SVVZZ25Xd3V5Nm04TTc1OFdUb3lxd1BnYnpfVDhPMHhibHJhR3UyNQ?oc=5",
-   "quelle": "Yahoo Nachrichten",
-   "zeit": "2026-12-22T11:38:12+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6568,7 +6563,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 22
+    "n": 21
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6583,7 +6578,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 26
+    "n": 25
    },
    {
     "name": "FAZ",
@@ -6720,8 +6715,9 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 28
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -6735,8 +6731,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 15
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
@@ -6744,7 +6741,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
