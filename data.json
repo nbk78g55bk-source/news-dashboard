@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-23T16:16:43.499003+00:00",
+ "aktualisiert": "2026-12-23T16:31:27.126127+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "131,21 €",
-   "delta": 0.7138792148051243
+   "wert": "131,19 €",
+   "delta": 0.7023651094873129
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,12 €",
-   "delta": 0.19303175388489802
+   "wert": "44,15 €",
+   "delta": 0.26343189859283633
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,28 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "230,10 €",
-   "delta": 1.5894039735099286
+   "wert": "230,00 €",
+   "delta": 1.5452538631346657
   },
   {
    "name": "Bitcoin",
-   "wert": "46.649 $",
-   "delta": 3.121413137272437
+   "wert": "46.785 $",
+   "delta": 3.3272854406052934
   },
   {
    "name": "Ethereum",
-   "wert": "1.498 $",
-   "delta": 2.2222423585475957
+   "wert": "1.501 $",
+   "delta": 2.20348080575625
   },
   {
    "name": "Gold",
-   "wert": "3.593 $",
-   "delta": -0.39641972207913323
+   "wert": "3.595 $",
+   "delta": -0.3326601243504368
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.321",
-   "delta": -0.37759629209332957
+   "wert": "7.329",
+   "delta": -0.272550275461958
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.616",
-   "delta": -1.0112256493137073
+   "wert": "27.653",
+   "delta": -0.8791620399006383
   },
   {
    "name": "DAX",
-   "wert": "26.354",
-   "delta": 2.198743324303254
+   "wert": "26.326",
+   "delta": 2.089734785364672
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "16,81",
-   "delta": -1.1176470588235343
+   "wert": "16,69",
+   "delta": -1.8235294117647016
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,02 %",
+   "wert": "5,03 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "46.649 $",
-   "delta": 3.121413137272437
+   "wert": "46.785 $",
+   "delta": 3.3272854406052934
   },
   {
    "name": "Ethereum",
-   "wert": "1.498 $",
-   "delta": 2.2222423585475957
+   "wert": "1.501 $",
+   "delta": 2.20348080575625
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 2.36035743844915
+   "delta": 2.231402061324505
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,37 $",
-   "delta": -3.52145656491607
+   "wert": "81,34 $",
+   "delta": -3.5570268771079383
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,86 @@
  },
  "items": [
   {
+   "id": "91892d29472e69b5",
+   "k": "finanzen",
+   "titel": "U.S. new home sales drop to more than four-year low in November",
+   "t": "Die Verkäufe neuer Häuser in den USA sind im November um 11,1 Prozent gesunken und liegen auf dem niedrigsten Stand seit mehr als vier Jahren.",
+   "e": "Ein schwacher Immobilienmarkt reagiert empfindlich auf Hypothekenzinsen und ist ein Konjunkturindikator.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-23T16:29:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "fcf254f61423af60",
+   "k": "deutschland",
+   "titel": "„Mit sofortiger Wirkung“ – News-Chef Martin Gradl verlässt RTL Deutschland",
+   "t": "RTL beendet die Zusammenarbeit mit News-Chef Martin Gradl, der die Geschäftsführung von RTL News und ntv verantwortete. In der Pressemitteilung kommt er nach Angaben der Meldung nicht zu Wort.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/article6b2bf1545a25007e0a369777/rtl-mit-sofortiger-wirkung-news-chef-martin-gradl-verlaesst-ueberraschend-den-sender.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-23T16:24:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "8ad0608be32e317e",
+   "k": "deutschland",
+   "titel": "„Rote Linien statt Brandmauern“ – FDP-Basis stimmt für neuen Umgang mit AfD",
+   "t": "Eine deutliche Mehrheit der FDP-Mitglieder in einer Befragung spricht sich dafür aus, das Abstimmungsverhalten nicht mehr von der AfD abhängig zu machen, sondern nach „roten Linien“ auszurichten.",
+   "e": "Die Entscheidung der Basis betrifft den künftigen Umgang der FDP mit der AfD bei Abstimmungen im Bundestag und in Landtagen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/plus6b2943439418357c2b2fb8d8/mitgliederbefragung-rote-linien-statt-brandmauern-fdp-basis-stimmt-fuer-neuen-umgang-mit-afd.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-23T16:20:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "926a25356e793b87",
+   "k": "finanzen",
+   "titel": "Isabel Schnabel: „Wir haben den Inflationsdruck zu spät erkannt“",
+   "t": "EZB-Direktoriumsmitglied Isabel Schnabel äußert sich im Abschiedsinterview zu ihrem vorzeitigen Rücktritt und sagt, der Inflationsdruck sei zu spät erkannt worden.",
+   "e": "Der Rücktritt eines Mitglieds des EZB-Direktoriums fällt in eine Phase, in der die Inflationsbekämpfung im Fokus steht.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/finanzen/isabel-schnabel-wir-haben-den-inflationsdruck-zu-spaet-erkannt-201796732.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-23T16:17:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "301999aa9f693a4d",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: 19-Jähriger tötet 17-Jährigen: Achteinhalb Jahre Jugendhaft - n-tv.de",
+   "t": "Ein 19-Jähriger wurde zu achteinhalb Jahren Jugendhaft verurteilt, nachdem er einen 17-Jährigen getötet hatte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRGFRZHdYd1JncjU2WVF6R0lQMUtId2JYOTBUeXFIOG1UMFFibHVJV1hta0Fmd1lXeDI2ZGxuQ3haNTcybUNtWWVtU2x2ckN2Vks2d0ZjcFJfUVhsYkwxUVF1VDFhcHU1SHpTYWJXdk0tUzltdkVnOWtRLVAyc05OdHd0NGlPWGdRRkFJc2NWMlY3NW5UakxEbzZaWjJNcWtnZnZXLTlBM0ZyNDEyUl91ZXhIaVpJZDNLdjVSSm9nUUdDOUU4R084?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-23T16:14:39+00:00",
+   "tag": null
+  },
+  {
    "id": "34ca08f7733ea444",
    "k": "finanzen",
    "titel": "Stock Market Today: S&P 500, Nasdaq Rise Despite Core Inflation Hitting 3.4% - Coinpaper",
@@ -161,6 +246,22 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOXFUNjFwZk5DWWQ5dlNuVjNLcmhoekdfMGJnVFhkNFNoNUNQVHllVHpCODk2UzJqRWJNZXVMb3FxZzhtbnMwZFNKamVNeWdZMFA2Z013SjZEM2N4ZWxTVHZrSEViMkQtRTJ4dEIxZVh3dEVBX2VUOEJnclUwdF9wdHFwal9MLUhjc05hTVcyVkI5UQ?oc=5",
    "quelle": "Virginia Business",
    "zeit": "2026-12-23T16:10:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "0c84f557ef837d20",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Messerattacke in Mülheim: Mann in seinem Garten niedergestochen - tagesschau.de",
+   "t": "In Mülheim an der Ruhr wurde ein Mann in seinem Garten niedergestochen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZVFSQkhkdDl4YVVHRGp0cS1SR0dkR1BnX194ZExkeWxCeHM5dE9xRHlWekpqczVYUUwycW9BQXgtQldXWXo1NkdKSXEyTVZjMkZtVHpZbUNCYTdXelJpQWpvNThEemlOWGxYMXNYTkxlaHhrbTEybEtKRXNkd2t5THBnQWxVR3NteDBVWjBEV3MzS0JRbVBVX1lDN3hOMGhJTnJDcFMtSVNpcS1zejlLdVZTVzB1V0pva05fTFZfUl91YWJSMy02aTN5ZG9LY042Zi1R?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-23T16:09:00+00:00",
    "tag": null
   },
   {
@@ -228,6 +329,22 @@
    "tag": null
   },
   {
+   "id": "e3c214d283f1c1cb",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Neues Polizeigebäude Schleiden gescheitert - tagesschau.de",
+   "t": "Das geplante neue Polizeigebäude in Schleiden ist gescheitert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRjkxcDd1OHlCMi05R1ZNYi02UVhORFNUY3hYR0s0RGpkWjZDNktTdGhyTnE5TDJOdmNLQmg0WnFkSEw1RFRBNlFHNVpQdnBHR2dPOUh3b3ZHNUxneDNaRnFOSUNSTHNUdXBmSjNJV1hZUjJaSVhtd1IxZGZOaFdaU2dCOGFHTXl1ZDJuS0lGb2pyYTBRbHp5ZTlYNFFvU1pkLUtJRXNEd2tNREM2M0s4eDhhZmppZE9xQndDaUFjLVJZcmRSOTFtc18zNWZGcU45TFBtUG5R?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-23T15:57:26+00:00",
+   "tag": null
+  },
+  {
    "id": "dac4c929bb484f56",
    "k": "trading",
    "titel": "Ethereum-Kurs steigt um 10 %, während Warteschlange für Staking-Ausstiege schrumpft - CoinMarketCap",
@@ -241,6 +358,22 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHZrcWdTc2RNVHlxZnN0Uk8yRmg4LXp2X0k0TTRwTmE4MmlmMFpodTBySG4wR21ybm8wUzR3eEJ2U3pqRVZlWWstYmtTaHQ4eXlrbFRWNi11Y05IcWRKeWxXUFNyNlVVUFNHXzhBdFJzU1JYMnBOZW9tdFU4cHhjRFRjdlljbkx0T1lDTkFXeldzZk0zbTI0?oc=5",
    "quelle": "CoinMarketCap",
    "zeit": "2026-12-23T15:56:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "9fb3d2ca9973f3a8",
+   "k": "finanzen",
+   "titel": "Letzter Inflationsbericht der USA 2026: Schlechte Aussichten für Bitcoin und Aktien - Yahoo! Finanzen Deutschland",
+   "t": "Yahoo Finanzen beschreibt den letzten US-Inflationsbericht des Jahres 2026 als ungünstig für Bitcoin und Aktien.",
+   "e": "Der Bericht fällt in eine Phase, in der Zinserhöhungserwartungen die Märkte beschäftigen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcEwwUUQ5Y2h3VHRxU19NcEFGSU1nZTlmdWJybHItczI1THRiRWUxR3V5UXBwUFJVWFJCY2FVWlljd3NPa3dBaDc1SjhnVm9WTmZoRFpXWjhGS0FlQlo3Y2ctN3BWaEFsSFJOX1FPRnBYWG5Zd2xrRkZ4ckY5Tk1zRHBiZVJFVldMXzNsQnBUamplelByV1plbDJFWWxGZHI5b2c?oc=5",
+   "quelle": "Yahoo! Finanzen Deutschland",
+   "zeit": "2026-12-23T15:46:23+00:00",
    "tag": null
   },
   {
@@ -337,6 +470,22 @@
    "link": "https://www.welt.de/wirtschaft/video6b2be6de756b1eb7ae8ad007/berlin-luxushotel-adlon-soll-verkauft-werden.html",
    "quelle": "Welt",
    "zeit": "2026-12-23T15:29:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "726d58b87462938e",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Seit Wochen Ausfälle in NRW: Funktionieren die ÖPNV-Apps bald wieder? - tagesschau.de",
+   "t": "In NRW gibt es seit Wochen Ausfälle bei ÖPNV-Apps; ob sie bald wieder funktionieren, ist offen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd3EycWJzTmRzRFlvTnEwR3puczRsa0FvWEFwSTZMUGNZRjBOTkdsMWpiWUhuS3ZPdGo3Sl9SOU5uNmRyTWtDOTdYdkluTUR5OC1ON25JQnZkVUdDRm1ybXdGLWxHeDNwZC1VMHZkYlNDWFE0SWEyMlBfLWRuZlBDUlV0OWF0dWNsb3V4elJIenBFbkpoZmJrUkFFRnRNVXllcHNxV2JxOE5Tbkk3YXBLVW81Tzl0aklfS1JoU09FeFlGU3RvSFpKc3hQWUJKeEVZbkVFeWVUYl9zUjQ?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-23T15:22:31+00:00",
    "tag": null
   },
   {
@@ -887,6 +1036,22 @@
    "tag": null
   },
   {
+   "id": "02b87ea5da3b78fa",
+   "k": "trading",
+   "titel": "Dow, S&P 500, Nasdaq: US-Börsen uneinheitlich – Seltene-Erden-Aktien legen zu",
+   "t": "Die US-Börsen zeigen sich vor Weihnachten uneinheitlich, Seltene-Erden-Aktien legen zu. Mögliche Exportbeschränkungen für die Technologiebranche belasten weiter.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-uneinheitlich-seltene-erden-aktien-legen-zu/100279949.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T14:53:30+00:00",
+   "tag": null
+  },
+  {
    "id": "72160ce75dfe7d53",
    "k": "nrw",
    "titel": "Nordrhein-Westfalen: Coup in Gütersloh: Diebe erbeuten Schmuck im zweistelligen Millionenwert - tagesschau.de",
@@ -1256,6 +1421,22 @@
    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOeGplUzRUbnhxUzZOOVluWDJGOU1PNTF5YXJuRkUtZjE2cFAwMWlvQ2thS0pzVzhBN2Y0c1pnZjRzVVE2bXFPSWdxOW9RUlE1NzJ0QzR2VDh4YXVBZ0kxOHU3SGpxSlczc0lkU3hZMUhkV3ZYMFR4ZlZvdkFrTUQ4dkdOaGRBT05VTmFhNGQ2ZlVVRld2cUlwMjRTdmlRblFranFIdER5QktXaHVDaUJwM3RTZklqV01oZzM2dkRVUG5ZV2xSQWtQd0x5MHl6MGhvN3YyVHcwUlhzQlAtZEduVjAwbFVfdFF1RnMwSTNyalBSYjZybUVaRERrcVBPSWJnSlpZVXh3QV9HOXd6eTRlSW9tN1RvZU5HbzVtenROSkRjWXk5NkVuek9R?oc=5",
    "quelle": "24/7 Wall St.",
    "zeit": "2026-12-23T14:12:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "506570732ab129ed",
+   "k": "finanzen",
+   "titel": "Gold fällt unter 3.600 $, da US-PCE-Daten die Erwartungen an eine Zinserhöhung der Fed aufrechterhalten - TradingView",
+   "t": "Gold fiel unter 3.600 US-Dollar; laut TradingView halten die US-PCE-Daten die Erwartungen an eine Zinserhöhung der Fed aufrecht.",
+   "e": "Höhere Zinserwartungen belasten Gold, da es keine laufenden Zinsen abwirft.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2QkVydEVXUFRJd1g1aGl1TVlmUUctRVJvTkEtVjI2aFk4V2xDN3o3Y0dtYzJmZmprTUFQVFJnWFQ2dmRxRkJndWIwZzRLMmtMak9zS21nYU5zUVN6NXA5Vmx1eEEwN01O?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-23T14:11:17+00:00",
    "tag": null
   },
   {
@@ -6381,185 +6562,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-23T06:11:15+00:00",
    "tag": null
-  },
-  {
-   "id": "a47d50d4e2d51640",
-   "k": "deutschland",
-   "titel": "Letztes Mittel Beugehaft – Baden-Württemberg soll seine Klimaziele aufgeben",
-   "t": "Klima-Initiativen fordern, Baden-Württemberg solle sein Ziel der CO2-Neutralität 2040 streichen. Die Deutsche Umwelthilfe prüft ein Vollstreckungsverfahren gegen die Landesregierung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b2a4625b3d7a2398e63f847/offener-brief-an-die-landesregierung-letztes-mittel-beugehaft-baden-wuerttemberg-soll-seine-klimaziele-aufgeben.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-23T06:08:24+00:00",
-   "tag": null,
-   "auch": [
-    "Welt Wirtschaft"
-   ]
-  },
-  {
-   "id": "49d5a883a7cc7ad6",
-   "k": "deutschland",
-   "titel": "Ulrich Siegmund bringt AfD-Wahlversprechen auf den Weg",
-   "t": "In Sachsen-Anhalt treibt der AfD-Politiker Ulrich Siegmund die Kündigung der Medienstaatsverträge voran. Bundeskanzler Merz lehnt eine Bund-Länder-Arbeitsgruppe zum Umgang mit der AfD ab und wird dafür kritisiert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b2b57f8690a1123deaaab58/sachsen-anhalt-ulrich-siegmund-bringt-afd-wahlversprechen-auf-den-weg.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-23T06:05:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "0331dfd12cf09a93",
-   "k": "nrw",
-   "titel": "Graue Weihnachtstage in Nordrhein-Westfalen - n-tv.de",
-   "t": "Für Nordrhein-Westfalen werden zu Weihnachten graues, trübes Wetter erwartet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTGFJRjJ2dGVVUnJuS0J6dGd2UllrLVh0em5mLW11d19wSkZuYWRHcktNNVJZcDdEVm5DUFBaTFJZTkpXdV9ybEJKeVl2RjBLZ3ZNNXRGbGx5WmRiMk1CWTFPYm5nSHBMVWdfcnVwMVF1SzFwdkZmczVIMXl5WjBVSEJXREVueWFUdG0xQndOVF9aR2pLamRnNGRVb1lRWERmZFFCSGx2b2dKQ0pvVTVF?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-23T06:00:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "7b2dcbb0e885b5d3",
-   "k": "trading",
-   "titel": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "t": "Nvidia hat 2026 Investitionen von rund 70 Milliarden Dollar in KI-Unternehmen getätigt. Dadurch wächst deren Abhängigkeit vom Chiphersteller.",
-   "e": "Nvidia tritt zunehmend als Finanzier der KI-Branche auf, was die Abhängigkeit der Kunden vom Konzern vertieft.",
-   "tk": "NVDA",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-23T06:00:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "67252d13d234b431",
-   "k": "nrw",
-   "titel": "Vorstrafen und eine Vielzahl an Taten sprachen nach Auffassung des Amtsgerichts Iserlohn gegen eine Bewährungsstrafe. - Ikz-online",
-   "t": "Das Amtsgericht Iserlohn lehnt eine Bewährungsstrafe ab, da Vorstrafen und eine Vielzahl an Taten dagegen sprechen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNby0wMWJ6M3dvcEZBQkJhcmhyRTItSTB5bzEwakgwV0ozU202LWpub0ZYWHQ0R0ZXUkR6cnZDX1lGcEh1RWZCQUNoTjlUdHBKOVFTMkx1dTE3N3dXQ2VzY2tqbl9Kc3BQbE1YbjI1NnhKMlBfZmRoaDRUTWNWcnFVSmgxV1VYZ3EzMjhjN1Jld1VtVVBEamU3SmZsQ2ZwTW5CNlp1anFTWkVMYk0wMUs4U3dKYUNJZlplYXZhQ0xVaENKTkY5WUJLVTN3?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-23T06:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "dd219621c7ee1a4f",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Feuerwehr lässt Scheune abbrennen - tagesschau.de",
-   "t": "In Nordrhein-Westfalen lässt die Feuerwehr eine Scheune kontrolliert abbrennen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkNhZzZ5WTdhOWpUZEZEcW11eHAzS2wzZWZITi1uOEJRV0FGVGRVb2FRTXp4YUp3d2g1aS1UcHhzMTBHWWl0cHNidE5SNUFFVDhKaWp3YXFRTFBBRTVOZkNlajZEM2xYSy11emh5UUR4Q0UyTnZPdjhuMG5MVTFyWmNJZHlvcU5BT1dUWUhkM1lfRFRYNldua1ZXOXRWd1l5T183Z3RuZDBoYnB0eEdWMFVzWUlBQjNMckhGWk5QZjVic0lFenFDdElGODR6Q0Vi?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-23T05:57:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "e4fe1ed0c640df94",
-   "k": "usa",
-   "titel": "Trump says no ‘immediate situation’ requires military action in Cuba",
-   "t": "Trump sagt, es gebe keine unmittelbare Lage, die ein militärisches Vorgehen gegen Kuba erfordere, solange keine Waffen auf der Insel auftauchen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-23T05:55:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "13d56ea7cad10be9",
-   "k": "trading",
-   "titel": "Chip-Gesetz: Warum Washington künftig über Zeiss mitentscheidet",
-   "t": "Der US-Kongress hat ein Gesetz beschlossen, das Verbündete verpflichtet, ihre Exportkontrollen für Chipanlagen an die amerikanischen anzugleichen. Betroffen sind laut FAZ auch deutsche Zulieferer wie Zeiss.",
-   "e": "Das Gesetz betrifft die Lieferkette der Chipindustrie und damit Zulieferer wie ASML und Zeiss.",
-   "tk": "ASML",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/premium/digitalwirtschaft/transformation/match-act-was-der-neue-us-chipkontrollzwang-fuer-zeiss-und-asml-bedeutet-accg-201800232.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-23T05:50:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "edf012337d1e6395",
-   "k": "welt",
-   "titel": "Eisenkot trifft Trump",
-   "t": "US-Präsident Trump empfängt den israelischen Politiker Gadi Eisenkot in Florida und stellt Unterstützung für ein militärisches Vorgehen gegen die Hamas in Aussicht, das an Bedingungen geknüpft ist.",
-   "e": "Eine US-Unterstützung wäre für die israelische Haltung gegenüber der Hamas und die weitere Lage in Gaza politisch bedeutsam.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/video6b2b5853690a1123deaaab70/treffen-in-florida-eisenkot-trifft-trump.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-23T05:46:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "6f05490c18c428c9",
-   "k": "finanzen",
-   "titel": "Gold on track for biggest annual decline since 2013 - Latest news from Azerbaijan",
-   "t": "Gold steuert auf den größten Jahresrückgang seit 2013 zu.",
-   "e": "Ein solcher Rückgang wäre der stärkste seit über einem Jahrzehnt und zeigt einen deutlichen Stimmungswechsel am Goldmarkt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wZm9jUHlscTB5dFdTdTFlV0h6bjNDZ3JhM3N5Zm5WdzA4T0FGazJtVUtjQkVobGlPRUZPRTJKNVlyME82S1g2MENqTzlaaVU2U0hYejNOM29xNE1XNTBpLXFmX0JDaGpaVmlmS1hNZnZvMGRrWUdURGJfalI?oc=5",
-   "quelle": "Latest news from Azerbaijan",
-   "zeit": "2026-12-23T05:44:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "26b12af3a44b3a4f",
-   "k": "usa",
-   "titel": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
-   "t": "In rund 20 US-Metropolregionen kann man bereits per Drohne bestellen. Rund um Dallas beklagen sich Anwohner über Lärm.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
-   "quelle": "Tagesschau Ausland",
-   "zeit": "2026-12-23T05:43:58+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6592,12 +6594,12 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 25
+    "n": 23
    },
    {
     "name": "FAZ",
     "ok": true,
-    "n": 36
+    "n": 37
    },
    {
     "name": "FAZ Finanzen",
@@ -6637,7 +6639,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "WSJ USA",
@@ -6714,8 +6716,9 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 7
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6725,7 +6728,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 35
+    "n": 34
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6753,9 +6756,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
