@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T06:31:30.588881+00:00",
+ "aktualisiert": "2026-12-23T06:45:59.188865+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.213 $",
-   "delta": 5.148971295205273
+   "wert": "47.102 $",
+   "delta": 5.286702197648661
   },
   {
    "name": "Ethereum",
-   "wert": "1.524 $",
-   "delta": 4.173390860130981
+   "wert": "1.519 $",
+   "delta": 4.590779560304641
   },
   {
    "name": "Gold",
-   "wert": "3.608 $",
-   "delta": 0.01108727209992999
+   "wert": "3.607 $",
+   "delta": -0.0027735100149972602
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.213 $",
-   "delta": 5.148971295205273
+   "wert": "47.102 $",
+   "delta": 5.286702197648661
   },
   {
    "name": "Ethereum",
-   "wert": "1.524 $",
-   "delta": 4.173390860130981
+   "wert": "1.519 $",
+   "delta": 4.590779560304641
   },
   {
    "name": "Solana",
-   "wert": "59 $",
-   "delta": 2.862893844735117
+   "wert": "58 $",
+   "delta": 2.9783356138667743
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,73 $",
-   "delta": -0.7232586724889023
+   "wert": "83,64 $",
+   "delta": -0.8299696090645292
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,38 @@
   ]
  },
  "items": [
+  {
+   "id": "11f9580bdebe3a08",
+   "k": "usa",
+   "titel": "Kurz vor Weihnachten: Wintersturm gefährdet Reiseverkehr in den USA",
+   "t": "Ein Wintersturm gefährdet den Reiseverkehr in den USA. Tausende Flüge sind bereits ausgefallen oder verspätet, am reisestärksten Tag der Weihnachtszeit zieht der Sturm Richtung Osten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/panorama/kurz-vor-weihnachten-wintersturm-gefaehrdet-reiseverkehr-in-den-usa-ld.10100224",
+   "quelle": "NZZ",
+   "zeit": "2026-12-23T06:42:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "273e9e3ae0c87c39",
+   "k": "finanzen",
+   "titel": "Gute Chance auf weitere Kursgewinne",
+   "t": "Am letzten Handelstag der Woche bleibt dem DAX die Chance auf eine Fortsetzung der Weihnachtsrally. Die Sorge um striktere Exportkontrollen der USA bleibt im Hintergrund.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
+   "quelle": "Tagesschau Wirtschaft",
+   "zeit": "2026-12-23T06:41:45+00:00",
+   "tag": null
+  },
   {
    "id": "8aaa0ea2a57cfd40",
    "k": "deutschland",
@@ -2706,7 +2743,8 @@
    "link": "https://www.welt.de/wissenschaft/article6b2ad4f95a25007e0a3682eb/us-raumfahrtkonzern-spacex-faengt-erstmals-beide-stufen-von-starship-rakete-ein.html",
    "quelle": "Welt",
    "zeit": "2026-12-22T19:55:04+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "79b22578699e79e9",
@@ -6511,39 +6549,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-22T13:36:21+00:00",
    "tag": null
-  },
-  {
-   "id": "b6d9829454850639",
-   "k": "usa",
-   "titel": "US-Regierung will Sitz des Roten Kreuzes verkaufen",
-   "t": "Die US-Regierung plant, den Sitz des Roten Kreuzes zu verkaufen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1705458.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-22T13:35:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "6851412c7cd99bae",
-   "k": "welt",
-   "titel": "+++ Ukraine-Krieg +++: Selenskyj ernennt neuen ukrainischen Botschafter in den USA",
-   "t": "Selenskyj ernennt einen neuen Botschafter in den USA. Die EU zahlt der Ukraine fast zehn Milliarden Euro aus. Bei russischen Angriffen in Donezk sterben sechs Menschen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-ernennt-neuen-ukrainischen-botschafter-in-den-usa/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T13:35:00+00:00",
-   "tag": null,
-   "auch": []
   }
  ],
  "status": {
@@ -6576,7 +6581,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "FAZ",
@@ -6699,7 +6704,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6729,7 +6734,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 16
+    "n": 15
    },
    {
     "name": "Google News Fed",
@@ -6737,9 +6742,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
