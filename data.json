@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-23T10:01:43.404906+00:00",
+ "aktualisiert": "2026-12-23T10:16:20.539831+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,99 €",
-   "delta": 0.5450056701440387
+   "wert": "130,96 €",
+   "delta": 0.5258154946143678
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,17 €",
-   "delta": 0.31339329161139684
+   "wert": "44,16 €",
+   "delta": 0.2747867606425203
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.118 $",
-   "delta": 3.933226435868921
+   "wert": "47.299 $",
+   "delta": 4.282886778208725
   },
   {
    "name": "Ethereum",
    "wert": "1.519 $",
-   "delta": 3.6039695058641614
+   "delta": 3.635020081660429
   },
   {
    "name": "Gold",
-   "wert": "3.619 $",
-   "delta": 0.32156879147449136
+   "wert": "3.618 $",
+   "delta": 0.307708009359553
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,8 +65,8 @@
   },
   {
    "name": "DAX",
-   "wert": "26.251",
-   "delta": 1.7983861005387514
+   "wert": "26.261",
+   "delta": 1.8394921308748868
   },
   {
    "name": "VIX (Angstbarometer)",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.118 $",
-   "delta": 3.933226435868921
+   "wert": "47.299 $",
+   "delta": 4.282886778208725
   },
   {
    "name": "Ethereum",
    "wert": "1.519 $",
-   "delta": 3.6039695058641614
+   "delta": 3.635020081660429
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 2.9310201971805707
+   "delta": 3.199750825027705
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,79 $",
-   "delta": -3.0234721942298814
+   "wert": "81,64 $",
+   "delta": -3.2013237551892337
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,134 @@
  },
  "items": [
   {
+   "id": "ed176cc4442bb2a3",
+   "k": "deutschland",
+   "titel": "„Ist das Satire? Nein, das ist wirklich ernst gemeint“",
+   "t": "Das Bundesamt für Migration und Flüchtlinge empfiehlt, Begriffe wie „Asylant“ oder „Dritte Welt“ zu vermeiden. Die Welt zeigt, welche Ersatzbegriffe vorgeschlagen werden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/video6b2b971205caa4d61c095e59/das-bundesamt-fuer-migration-und-fluechtlinge-bamf-empfiehlt-alternative-begriffe-fuer-asylant-fluechtling-und-dritte-welt.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-23T10:10:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "bd2e1f74930b63f1",
+   "k": "usa",
+   "titel": "FBI broke Section 702 domestic surveillance rules, newly released court ruling shows",
+   "t": "Ein neu veröffentlichtes Gerichtsurteil stellt fest, dass FBI-Suchen in abgefangener Kommunikation gegen Regeln des FISA-Abschnitts 702 verstoßen haben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/fbi-broke-section-702-domestic-surveillance-rules-newly-released-court-ruling-shows",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-23T10:08:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "47c8b01914835205",
+   "k": "trading",
+   "titel": "Autohersteller: Toyota auf Wachstumskurs – Zehn Millionen Autos und ein möglicher Nissan-Einstieg",
+   "t": "Toyota plant für 2027 weltweit zehn Millionen Fahrzeuge. Zudem sollen Gespräche mit Nissan über engere Zusammenarbeit und eine mögliche Beteiligung laufen.",
+   "e": "",
+   "tk": "7203, 7201",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/mobilitaet-toyota-ist-auf-wachstumskurs-moeglicher-einstieg-bei-nissan/100279943.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T10:07:55+00:00",
+   "tag": null
+  },
+  {
+   "id": "d2d71efdb96fc7b3",
+   "k": "deutschland",
+   "titel": "\"Barber Angels\" arbeiten kostenlos: Ein Haarschnitt für mehr Selbstvertrauen",
+   "t": "Ehrenamtliche „Barber Angels“ schneiden Bedürftigen kostenlos die Haare. Die Aktion soll Selbstwert vermitteln.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/friseure-kostenlose-haarschnitte-barber-angels-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-23T10:07:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "1d6605b42461b2cb",
+   "k": "trading",
+   "titel": "Bis zu 229 Prozent Plus – Diese Aktien sind die neuen deutschen Dividenden-Könige",
+   "t": "Im Dax könnten laut Welt-Auswertung 17 Konzerne ihre Dividenden um mehr als zehn Prozent erhöhen, während andere Ausschüttungen kürzen müssen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/finanzen/plus6b265c3c27544939c2f0f5d0/exklusive-zahlen-bis-zu-229-prozent-plus-diese-aktien-sind-die-neuen-deutschen-dividenden-koenige.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-23T10:04:33+00:00",
+   "tag": null
+  },
+  {
+   "id": "b8a0c4a3aac4a954",
+   "k": "deutschland",
+   "titel": "„Sie geben sich rechtschaffen, doch in Wahrheit ist es ein korrupter Haufen mit vielen Kriminellen“",
+   "t": "Der innenpolitische Sprecher der Grünen, Marcel Emmerich, kritisiert Kanzler Merz’ Haltung zu einem AfD-Verbotsverfahren und fordert eine Bundesbeteiligung bei der Materialsammlung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b2b9015a11b8fcd31846908/afd-in-sachsen-anhalt-sie-geben-sich-rechtschaffen-doch-in-wahrheit-ist-es-ein-korrupter-haufen-mit-vielen-kriminellen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-23T10:02:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "617a20a942c33a67",
+   "k": "finanzen",
+   "titel": "Bargeld-Rat der EZB: Werbung für den digitalen Euro? - BTC-ECHO",
+   "t": "Der Bargeld-Rat der EZB wird im Zusammenhang mit dem digitalen Euro diskutiert, Kritiker sehen darin eine Werbung für das Projekt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWp2QnpfalowcGFQcWpzREtUS2RnemFSbGE3bHNJWGVJUEVXVGZKVmpfQzRGQ2RwNUlBVF9WQzB0MXBTWVhic19ZUzRkOG81MlhMRmYwV2dfLXhRa3lKSU00MlBRQVlnS1lzNkdpZWVKX0hlb2NiaXU1ckc4aXRCZ3M0eWdqSGN6SFFhVy1LMlFjSXZfeXE3YzR2R2lsbGR2R043X0ZlbTZpbFVnWEhTdnN6bw?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-23T10:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "14f3707b7b2adb4b",
+   "k": "finanzen",
+   "titel": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
+   "t": "Laut einer Goldman-Sachs-Auswertung läge der S&P 500 ohne die Renditen an Fed-Zinsentscheidungstagen und dem Handelstag davor deutlich niedriger. Die Analyse betont die Bedeutung dieser Tage für die Indexentwicklung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-23T09:59:00+00:00",
+   "tag": null
+  },
+  {
    "id": "19066bfe998f3b29",
    "k": "usa",
    "titel": "USA intensivieren laut Medienbericht Planungen für mögliche Militärangriffe auf Kuba",
@@ -145,6 +278,38 @@
    "link": "https://www.welt.de/politik/ausland/article6b2b8f3b5a25007e0a368ab0/usa-intensivieren-laut-medienbericht-planungen-fuer-moegliche-militaerangriffe-auf-kuba.html",
    "quelle": "Welt",
    "zeit": "2026-12-23T09:58:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "f843b0c234823cf9",
+   "k": "deutschland",
+   "titel": "Keine Erhöhungswelle 2027: Umfrage unter Kassen: 15 senken Beitrag, 9 erhöhen",
+   "t": "Eine Umfrage unter gesetzlichen Krankenkassen ergibt: 15 wollen ihren Beitrag senken, 9 erhöhen ihn.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/steuern-recht/keine-erhoehungswelle-2027-umfrage-unter-kassen-15-senken-beitrag-9-erhoehen/100276476.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T09:58:33+00:00",
+   "tag": null
+  },
+  {
+   "id": "c9e8f0ced0851cd0",
+   "k": "deutschland",
+   "titel": "Robotaxis: Autonome Testfahrten in Berlin ab Frühjahr geplant",
+   "t": "In Berlin sind autonome Testfahrten mit Robotaxis ab dem Frühjahr geplant, zunächst in einer Testphase.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/technik/it-internet/robotaxis-autonome-testfahrten-in-berlin-ab-fruehjahr-geplant/100279950.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T09:58:17+00:00",
    "tag": null
   },
   {
@@ -193,6 +358,22 @@
    "link": "https://www.welt.de/wirtschaft/plus6b2a9ec3690a1123deaaa531/krieg-gegen-die-ukraine-putin-stellt-russlands-wirtschaftliche-situation-ziemlich-realistisch-dar.html",
    "quelle": "Welt",
    "zeit": "2026-12-23T09:49:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "526fe300e44bcf27",
+   "k": "deutschland",
+   "titel": "Datenanalyse: Wo noch Wohnungen leer stehen",
+   "t": "Eine Datenanalyse zeigt, in welchen Regionen Deutschlands noch Wohnungen leer stehen, vor dem Hintergrund eines schwachen Wohnungsbaus.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/wo-gibt-es-noch-leere-wohnungen-eine-datenanalyse-zeigt-wo-sie-fuendig-werden-201784519.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-23T09:48:08+00:00",
    "tag": null
   },
   {
@@ -353,6 +534,22 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95R2d2bDZEcWV1N3B0U1dtbi01TmxyUDZZQmFsQnZQUjFQaUttYWxRSzY2dENEbWdBTUJVMldpZlAxVUZUY0ctZGRqS2tWcmxiQkh1ZFVsc2k4bEZpX1R6T2xnc2hGRk96R3pfWg?oc=5",
    "quelle": "Presse-Service",
    "zeit": "2026-12-23T09:32:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "80dcebb109ed0ad1",
+   "k": "trading",
+   "titel": "AKTIE IM FOKUS: Omterra bleibt auf Erholungskurs - boerse.de",
+   "t": "Die Aktie Omterra setzt ihre Erholung fort, Details zu Kursniveau und Auslösern nennt die Kurzmeldung nicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVh6VlJlZTcwbkpreVNJN3plc3p5NTd5SWNyXzEwdmZaTHZCdlNyUkJxb1ZCUTZlNnRkZkVpR0dGZW5HdS05Q1hRUS1IMzh5OHdleTJ6a2syelMyM0V2U0MxdUdPdnJGQ2VvekhYRDJzbm5EbEdjWFhxVThaRWpJZXVDU0JVajR0dm1waDFjeW1aaEty0gGaAUFVX3lxTFBtX1BlbTNxejdxV3RhYl91SzdKWFUtWnZfY2pUTFg2WGRRTl9aYS1iaVdDaW1ESXRYQTE3MlRNSlR6R0EwZDB5WkJfMmdyOVpCYTJCWGVaei0tcTdpdHlmaFpFY0ZhcnZQTGFocUI2WjJfZXpaT2V5U3kxTDFzQk9SS2FFRlBXREM2QXZrejBVLVJ6V2R5OHJmdFE?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-23T09:30:39+00:00",
    "tag": null
   },
   {
@@ -609,6 +806,22 @@
    "link": "https://www.welt.de/politik/ausland/video6b2b7f9ce9cfd9da2668e44a/heftige-angriffe-vor-waffenruhe-kann-gut-sein-dass-die-russen-jetzt-nochmal-nachlegen.html",
    "quelle": "Welt",
    "zeit": "2026-12-23T08:51:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "c8dacb2e81003c35",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: So stehts um die NRW-Gesundheitsversorgung - tagesschau.de",
+   "t": "Ein Bericht beleuchtet den Stand der Gesundheitsversorgung in Nordrhein-Westfalen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVW1lQzNFcnJreElabTlYSFMwdWZIbzR0WjZiQjRxaGNtU2FybVdicnpZMFpoZ0sydTNEZlpieGRNemtYOFJVR0o2MTIxUUxlazBPU18zQXpxR2RTVHN5cnRGYXZkX1ljdEFLZjNCRDRsWDNiRFZ0TjY0UjZCR081RDhBOTI2bFlUOWlVVmd1bVh3cV9kS0RndEV4N055OVRSakJjampOdE41cmY0eGgwWUljdlhsMFJQNHFiZU92QnRxZ3dLbFZEdmgyOGFKVGxTYTR6RThVQlE?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-23T08:50:26+00:00",
    "tag": null
   },
   {
@@ -4582,6 +4795,22 @@
    "auch": []
   },
   {
+   "id": "b2e0e34ae7512817",
+   "k": "usa",
+   "titel": "Kauf des Rotkreuz-Hauptquartiers am Weißen Haus: Donald Trump bestätigt umstrittenen Immobiliendeal - Frankfurter Rundschau",
+   "t": "Donald Trump hat den umstrittenen Kauf des Rotkreuz-Hauptquartiers am Weißen Haus bestätigt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGZlSmEzT3N3dUpCaFI0YnpOLWFQUG5sTXpwY00xa2xsR3BreEdHQjEyNERZaGVCeWpMMVM2YVlHbngwajlUR1VVWFl3cUMydWQyV0wtd3NNdGNOUlpjQmZialh2NEVqSjFXSS1US05Sd0RmUGJRR1pyQndxNzNwRTFxcERJeFJrbEFOMlFiSFRSWkJrVFZfeEtlR3R0eW5MZmdxOU5RQQ?oc=5",
+   "quelle": "Frankfurter Rundschau",
+   "zeit": "2026-12-22T19:54:17+00:00",
+   "tag": null
+  },
+  {
    "id": "79b22578699e79e9",
    "k": "trading",
    "titel": "Dell Technologies Aktie News: Dell Technologies verzeichnet am Dienstagabend Verluste - Finanzen.net",
@@ -6325,230 +6554,6 @@
    "quelle": "Financial Times",
    "zeit": "2026-12-22T16:30:01+00:00",
    "tag": null
-  },
-  {
-   "id": "98b6811a3cbf154b",
-   "k": "deutschland",
-   "titel": "Nach Streit um Lärm: Nachbar vom Mordvorwurf freigesprochen",
-   "t": "Das Landgericht Hanau hat einen Mann vom Vorwurf des Mordes an seiner Nachbarin freigesprochen. Er hatte rund eineinhalb Jahre in Untersuchungshaft gesessen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/indizien-zu-schwach-laermempfindlicher-nachbar-von-mordvorwurf-freigesprochen-201800228.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-22T16:28:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "09c67da01624d3ab",
-   "k": "trading",
-   "titel": "Stantec Inc. Files Base Shelf Prospectus in Canada - Nasdaq",
-   "t": "Stantec hat in Kanada einen Basis-Shelf-Prospekt eingereicht, der kuenftige Kapitalmassnahmen vorbereitet.",
-   "e": "",
-   "tk": "STN",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX1JGd1Q1c25ZazhuZm1XbjhQZ3hsbVl0YVZTcko4ZTVoZmFqcHFDaHotQzQwcS1PbEVHcGJxRnNhM0RXbEI5RjUwZzJwSENGcFFIaHpDa3dUTWRSQ3FENndZR2RRWVhZaHpGb3QyX3hwaS0yLXVibjVnNmxrTE90VTg5R1o?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-22T16:28:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "fdc10084248147db",
-   "k": "trading",
-   "titel": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
-   "t": "Nvidia testet nach eigenen Angaben seine Nachfolgeplanung und richtet ein vorläufiges operatives Führungsteam ein. Huang äußerte sich damit erstmals in einem Podcast seit dem Bekanntwerden eines Skandals.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-22T16:25:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "2da97222042abace",
-   "k": "finanzen",
-   "titel": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-   "t": "Die US-Derivateaufsicht CFTC klagt gegen Kalifornien und versucht, dessen Klage gegen Kalshi zu blockieren. Sie warnt, ein hartes Vorgehen könne eine Liquiditätskrise auslösen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-   "quelle": "The Block",
-   "zeit": "2026-12-22T16:23:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "761f9a4335bfcb9c",
-   "k": "usa",
-   "titel": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-   "t": "Der designierte Vorsitzende des Senatsausschusses für die Streitkräfte, Jack Reed, hat Verteidigungsminister Pete Hegseth zu einer Anhörung im Januar vorgeladen. Thema ist der Krieg mit dem Iran.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-22T16:23:03+00:00",
-   "tag": null
-  },
-  {
-   "id": "4115cfca03f03a31",
-   "k": "trading",
-   "titel": "Handelsblatt Live: US-Börsenexperte Koch: Weihnachtswoche könnte für den Tech-Sektor ungewöhnlich verlaufen",
-   "t": "Markus Koch erwartet, dass die Weihnachtswoche für den Tech-Sektor ungewöhnlich verlaufen könnte, weil Restriktionen aus Washington belasten. Üblich seien dünnes Handelsvolumen und eine breite Marktbreite.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/video/finanzen/handelsblatt-live-us-boersenexperte-koch-weihnachtswoche-koennte-fuer-den-tech-sektor-ungewoehnlich-verlaufen/100279809.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T16:21:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "f229382d3c5ae3d0",
-   "k": "finanzen",
-   "titel": "Interest Rate Forecast 2027: 22 of 32 Central Banks Raised Rates - Coinpaper",
-   "t": "Laut Coinpaper haben 22 von 32 Zentralbanken ihre Leitzinsen angehoben. Zudem wird eine Zinsprognose für 2027 genannt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWg0V1d5SkJHRGx4M2hmTDVkbVNZT2JCSlRWNXFJNlRxSHRLUmN6bEFoZWE0NnQtS0lGVWllQ1NrVjFYQkRSd1ZkMkcyRlRJaXI4WWtaSjdrMXp4LUFwVzYwaDR2aHpUUXl2cDNTSkZNdDFVVlA1MmNzQUJZZk5oYWdtd1o3ZWdiU2JtdDJJRTBQNng1Tmc?oc=5",
-   "quelle": "Coinpaper",
-   "zeit": "2026-12-22T16:21:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e9b110303d3d2dae",
-   "k": "trading",
-   "titel": "Alamos Gold Announces Renewal of Normal Course Issuer Bid - Nasdaq",
-   "t": "Alamos Gold hat die Erneuerung seines Aktienrückkaufprogramms im Rahmen eines normalen Kurses (Normal Course Issuer Bid) bekanntgegeben.",
-   "e": "",
-   "tk": "AGI",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV0tuTzRhSWdmTFFlcTJRWll0UUJyMmJha0ZlREVYUkNyWU10TVh6OVp6X1Y2aVE0Yk5kWVpKTHlQRXN4TmZUZlRzMldTWnd3STRtR2ZEYklIQTJDN3VLRnVJa01RRkpFTmpGVUJHUDVvMXVOU3ZfalFNcHZJVjV5MUh3RjZ1NzJLMGRQZTlFQQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-22T16:18:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "09ebd3654a477ec0",
-   "k": "finanzen",
-   "titel": "Vorweihnachtlicher Knall bei der Zürcher Kantonalbank: Die erfolgreiche Leiterin des Private Banking tritt per sofort zurück",
-   "t": "Die Leiterin des Private Bankings der Zürcher Kantonalbank tritt per sofort zurück. Hintergrund ist ein Streit über die künftige Strategie der Sparte, die verwalteten Vermögen hatten sich in den vergangenen Jahren fast verdoppelt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/wirtschaft/vorweihnachtlicher-knall-bei-der-zuercher-kantonalbank-die-erfolgreiche-leiterin-des-private-banking-tritt-per-sofort-zurueck-ld.10099445",
-   "quelle": "NZZ",
-   "zeit": "2026-12-22T16:16:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "7bcc763d35860a4e",
-   "k": "deutschland",
-   "titel": "Linksextremisten zündeten mutmaßlich Strommast an – Gericht erklärt Durchsuchungen für rechtswidrig",
-   "t": "Mutmaßliche Linksextremisten sollen im vergangenen Jahr einen Strommast in Brand gesetzt haben, rund 50.000 Kunden waren betroffen. Das Berliner Landgericht hat Durchsuchungen bei vier Verdächtigen für rechtswidrig erklärt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/kriminalitaet/article6b2a99e985328b2dcf4eb10d/berlin-linksextremisten-zuendeten-mutmasslich-strommast-an-gericht-erklaert-durchsuchungen-fuer-rechtswidrig.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T16:15:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "1b9a26f558afef16",
-   "k": "usa",
-   "titel": "‘A target on my children’s back’: ICE agents reveal how threats follow them home",
-   "t": "Sanctuary policies, enhanced technology, social media and anti-ICE agitators have threatened the safety and wellbeing of immigration officers children",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/target-childrens-back-ice-agents-reveal-threats-follow-them-home",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-22T16:11:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "f50a218b3a90cbbd",
-   "k": "finanzen",
-   "titel": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-   "t": "Laut MarketWatch könnten US-Hauskäufer im kommenden Jahr mit Hypothekenzinsen von rund 7 Prozent konfrontiert sein, was der Autor auf die KI-bezogene Kreditaufnahme zurückführt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-22T16:10:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "83a3129c144dc8f8",
-   "k": "trading",
-   "titel": "Pearson plc Notified of Change in Major Holdings by BlackRock, Inc. to 9.870000 - Nasdaq",
-   "t": "BlackRock hat eine Änderung seines Stimmrechtsanteils bei Pearson plc auf 9,87 Prozent gemeldet.",
-   "e": "",
-   "tk": "PSO",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVhfdmxJSWl3NlY4VmV1ZFEtQ2toemg2R010WjctYnFoTXgwUmVkN1F5bXd5QnFPQzJrR2l3bFB5TW9LVEpuamN1a3pLRHBYSzY5MGpfS2t6cUY0aXJWamVDcVhHeWxqQnVUWk1aNG8tTDF4VTdTWU5sdHV2Q2hRUmxmbHdWS3R2M3BQRnNwWEdfMnY4OUp2YVJBekg?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-22T16:09:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c00bae31fb3081ac",
-   "k": "trading",
-   "titel": "First Internet Bancorp Appoints Michael Langellier to Board of Directors - Nasdaq",
-   "t": "First Internet Bancorp hat Michael Langellier in den Verwaltungsrat berufen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1FxZHlZLS14Y2lMb1VwSC14NVJSOEprU1BlM2NLMVdzU2lkd01GSklsX2JiWW5SUFBvX0xFUnFXTElLODdGQWpoWENPWDNtZmV4SXkyS2dPYTd1cXhOSk5IcGJrMVd5eF90cTZwRWRGeUJaVW9Tem9rcEpBSndLa09obUV6Zjh4WFNqTms4VU5nVFRmVEd2dzVreDJIaTA?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-22T16:09:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6561,7 +6566,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "Tagesschau Ausland",
@@ -6581,7 +6586,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "FAZ",
@@ -6719,7 +6724,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 32
+    "n": 33
    },
    {
     "name": "Google News NRW",
@@ -6734,7 +6739,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 15
+    "n": 16
    },
    {
     "name": "Google News Fed",
@@ -6742,9 +6747,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
