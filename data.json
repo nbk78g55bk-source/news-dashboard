@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-23T14:31:19.111801+00:00",
+ "aktualisiert": "2026-12-23T14:46:15.189513+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "131,17 €",
-   "delta": 0.6870129690635718
+   "wert": "130,90 €",
+   "delta": 0.4797590733431667
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,04 €",
-   "delta": 0.020437850729893015
+   "wert": "43,98 €",
+   "delta": -0.12490438350589717
   },
   {
    "name": "Deka S&P 500",
@@ -18,8 +18,8 @@
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "182,82 €",
-   "delta": 0.7161721556527612
+   "wert": "182,64 €",
+   "delta": 0.6170095312789448
   },
   {
    "name": "Deka DAX",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.699 $",
-   "delta": 2.9293498983562776
+   "wert": "46.490 $",
+   "delta": 2.536486664231645
   },
   {
    "name": "Ethereum",
-   "wert": "1.501 $",
-   "delta": 1.7405656656096076
+   "wert": "1.491 $",
+   "delta": 1.2371453306410922
   },
   {
    "name": "Gold",
-   "wert": "3.595 $",
-   "delta": -0.3354322807734289
+   "wert": "3.599 $",
+   "delta": -0.22177386743095218
   },
   {
    "name": "EZB Zins",
@@ -55,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.302",
-   "delta": -0.6441573627939068
+   "wert": "7.337",
+   "delta": -0.16192539007167106
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.426",
-   "delta": -1.693244238989311
+   "wert": "27.622",
+   "delta": -0.9873385637580001
   },
   {
    "name": "DAX",
-   "wert": "26.306",
-   "delta": 2.0131844986820857
+   "wert": "26.336",
+   "delta": 2.130181568044476
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,26",
-   "delta": 1.5294117647058902
+   "wert": "17,36",
+   "delta": 2.117647058823535
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,03 %",
+   "wert": "5,01 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "46.699 $",
-   "delta": 2.9293498983562776
+   "wert": "46.490 $",
+   "delta": 2.536486664231645
   },
   {
    "name": "Ethereum",
-   "wert": "1.501 $",
-   "delta": 1.7405656656096076
+   "wert": "1.491 $",
+   "delta": 1.2371453306410922
   },
   {
    "name": "Solana",
-   "wert": "59 $",
-   "delta": 2.014609059608243
+   "wert": "58 $",
+   "delta": 1.4687493810399583
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,41 $",
-   "delta": -3.474029481993579
+   "wert": "81,09 $",
+   "delta": -3.853446145373529
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,150 @@
   ]
  },
  "items": [
+  {
+   "id": "6f167f403a64cb54",
+   "k": "finanzen",
+   "titel": "Peter Spuhler steigt bei einem kriselndem Maschinenbauer ein – gemeinsam mit SVP-Parteikollege Thomas Matter",
+   "t": "Der Industrielle Peter Spuhler will gemeinsam mit Thomas Matter und weiteren Investoren den kriselnden Maschinenbauer Klingelnberg übernehmen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/wirtschaft/peter-spuhler-steigt-bei-einem-kriselndem-maschinenbauer-ein-gemeinsam-mit-svp-parteikollege-thomas-matter-ld.10100355",
+   "quelle": "NZZ",
+   "zeit": "2026-12-23T14:39:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "3e69cbadf1e80b4e",
+   "k": "deutschland",
+   "titel": "Mit Stimmen von Grünen und Linken – Sachsens Landtag beschließt Haushalt mit Neuverschuldung",
+   "t": "Der sächsische Landtag hat den Haushalt beschlossen, der Neuverschuldung von knapp 1,5 Milliarden Euro vorsieht. Grüne und Linke stimmten mit, nachdem sie Änderungen am Regierungsentwurf durchgesetzt hatten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b2bd00c756b1eb7ae8ace3e/sachsen-mit-stimmen-von-gruenen-und-linken-landtag-beschliesst-haushalt-mit-neuverschuldung.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-23T14:37:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "fb625cbe4169b57c",
+   "k": "welt",
+   "titel": "Roboter bringt ukrainischen Soldaten Weihnachtsüberraschung",
+   "t": "An der ukrainischen Front transportiert ein Roboter Essen zu Soldaten, weil Drohnen den Weg für Menschen gefährlich machen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/video6b2bd818a11b8fcd31847217/ukraine-krieg-roboter-bringt-ukrainischen-soldaten-weihnachtsueberraschung.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-23T14:36:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "d1fa245f95189cb9",
+   "k": "welt",
+   "titel": "„Ich gehe davon aus, dass der Charakter dieser Waffenruhe eingehalten wird“",
+   "t": "Der frühere General Roland Kather erwartet, dass die Waffenruhe in der Ukraine über Weihnachten hält, und sieht darin ein mögliches taktisches Manöver Putins.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/video6b2bd809a11b8fcd31847212/ukraine-krieg-ich-gehe-davon-aus-dass-der-charakter-dieser-waffenruhe-eingehalten-wird.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-23T14:36:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "6aa2ae7ce8ba3463",
+   "k": "finanzen",
+   "titel": "Federal Reserve Extends Check Processing as Treasury Shifts to Digital Payments - FF News",
+   "t": "Die US-Notenbank verlängert die Scheckverarbeitung, während das Finanzministerium zunehmend auf digitale Zahlungen umstellt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb1BmTEQ1enZnbUdFRUtQNUlEZzQ0YnNmZ1pYOWdDSHVDM0o0dEZoWXRwZzFVVzAxSlE4bEVtRHJjcmhBMDNiQTFjVlNhYU9Ta2c0RGZpWWF2dTVaalVlYmVJOGZsajF0cmRpTnJ3VzJiYW5yNmlmLUdFRnB1dzk1U3FMVVVhX1k5?oc=5",
+   "quelle": "FF News",
+   "zeit": "2026-12-23T14:33:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "fb9fdb73037db2b8",
+   "k": "welt",
+   "titel": "Belgien: „Sagt noch einmal so etwas Idiotisches“: US-Botschafter geht belgische Partei hart an",
+   "t": "Der US-Botschafter hat einen belgischen Politiker öffentlich scharf kritisiert. Hintergrund ist der vertagte Kauf von F-35-Kampfjets, der wegen der Regierungskrise in Belgien verschoben wurde.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/belgien-kampfjet-streit-us-botschafter-greift-belgische-partei-hart-an/100279994.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T14:32:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "7d5095fa79a07333",
+   "k": "finanzen",
+   "titel": "Christian Fischer: Kann dieser Mann Bosch vor dem Abstieg retten?",
+   "t": "Bosch hat mit Christian Fischer einen neuen Chef, der den Konzern nach Angaben der FAZ aus einer Phase des Niedergangs führen soll.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/bosch-chef-christian-fischer-kann-er-den-konzern-vor-dem-abstieg-retten-201785358.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-23T14:30:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "e5e047f7749edd30",
+   "k": "finanzen",
+   "titel": "U.S. Inflation Rate Hit 3.8% In November - TradingView",
+   "t": "Die US-Inflationsrate lag im November bei 3,8 Prozent.",
+   "e": "Die Verbraucherpreisinflation liegt damit über dem von der Fed beobachteten PCE-Wert von 3,4 Prozent und ist für die Zinserwartungen relevant.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSlhwUVhHY3NaSnpXQWFrMUo0Ml9ybFpGSnhsTzJnRWZsTGRfTVA2QUNUYnY5TjRvcnoyQUZJTVVNaE9lbGNCTzI0eVZIeDU1eXVTRDVGbkJJLVVpQ3lfUmVkbEo2Yk1TaWo3VVBOVTA5ZktpRFJpd0JMOFh3NGkyVGRHcGZkbVoxdHJ5V2F1TFE4ZDFycHZfTlYzdUt6WUk?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-23T14:25:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "7b6037e7c80f7662",
+   "k": "deutschland",
+   "titel": "Die Pläne der AfD: Reform ja, Abrissbirne nein",
+   "t": "Die AfD-Regierung in Sachsen-Anhalt will per Gesetz Rechtssicherheit für Pläne zur Änderung der Medienordnung schaffen. Andere Bundesländer lehnen dies ab.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/was-sagen-die-laender-ueber-die-medienpolitik-der-afd-201801934.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-23T14:18:40+00:00",
+   "tag": null
+  },
   {
    "id": "638062f215bc7a39",
    "k": "trading",
@@ -182,6 +326,22 @@
    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOeGplUzRUbnhxUzZOOVluWDJGOU1PNTF5YXJuRkUtZjE2cFAwMWlvQ2thS0pzVzhBN2Y0c1pnZjRzVVE2bXFPSWdxOW9RUlE1NzJ0QzR2VDh4YXVBZ0kxOHU3SGpxSlczc0lkU3hZMUhkV3ZYMFR4ZlZvdkFrTUQ4dkdOaGRBT05VTmFhNGQ2ZlVVRld2cUlwMjRTdmlRblFranFIdER5QktXaHVDaUJwM3RTZklqV01oZzM2dkRVUG5ZV2xSQWtQd0x5MHl6MGhvN3YyVHcwUlhzQlAtZEduVjAwbFVfdFF1RnMwSTNyalBSYjZybUVaRERrcVBPSWJnSlpZVXh3QV9HOXd6eTRlSW9tN1RvZU5HbzVtenROSkRjWXk5NkVuek9R?oc=5",
    "quelle": "24/7 Wall St.",
    "zeit": "2026-12-23T14:12:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "87120b937bafc080",
+   "k": "trading",
+   "titel": "Vistagen Therapeutics, Inc. filed a Certificate of Change with the Nevada Secretary of State to effect a 1-for-30 reverse split of the Company's authorized, issued and outstanding shares of common stock - Nasdaq",
+   "t": "Vistagen Therapeutics hat einen Reverse-Split im Verhältnis 1 zu 30 bei den Stammaktien beim Handelsregister in Nevada eingetragen.",
+   "e": "",
+   "tk": "VTGN",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVXdfS1RKS3pERlF3dk0wVUREakxhM1VteDhUMU1OZ0pLZTN0N0lTV1NLMzViRlluWkNxN013amFTa2g1T3BSYVpodlJsNFhuajdyZ1Nwb3d5QTlhUHEzVnBRTXRaTFU4Wk5hdFFOUlpFQzJRMlNrNExHWF9aV2JSdW9RZEV6bkcxZVlvbW5WVkxXbU5Vb2tSSkI1UmRBdXVXWV94eUc0WEt5a0dEX19JUVRIQVh1WUds?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-23T14:09:00+00:00",
    "tag": null
   },
   {
@@ -358,6 +518,22 @@
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcnlnV3JEc3MtZC1rcXN3eWVUSUpqQzREVG85QTNZZlpEM0tpNERpSUJyVVRmcXVqSUJKaWQ2d1NKU0FDS0VITTMyS1ZRZDZGRFFZQkZOTXVYS3JvMENtZm9ldlY1aUlfdElsWXMwcUFXZk84ejBObGJieUJpY19rV25ibWFDVWxGT2lLVVdYVzRFMm1DdGFTRnpUWnNaNnJ3M3Y1NFdXb2w5TzlfMnVYMWpkdTItMmk4RmZwV3IyNlhpNURXRE5nWmtXMFJjSGFxek1wQWgzTQ?oc=5",
    "quelle": "Ikz-online",
    "zeit": "2026-12-23T14:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "ea0e23147028ea00",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Fremdenfeindliche Post in Kölner Briefkästen - tagesschau.de",
+   "t": "In Kölner Briefkästen wurde fremdenfeindliche Post verteilt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcHdKTzZ5Xy1NaVE1dTA5VlN3b2ZsMUMySzdnSDRrT1dEZkpLNVdPZ21TOEw2bWMyYUlYWnprbm9WdzdUT3E2dnlwOUdWajloaDFWVE94ajdUSWdwZWtyYURacnFnNVVTSHc5VDJVMldDS2NLY2dhSnU4d2lTTi1QWENhVktaX0lXVWFxMzdmRlN5bHNMcDRCZTR3OW5ZY2lFNVdodXVvQmg2Q1g2T2VRQW1acDRaR042Szk1NHo1SExNN0REZElxb2JsbjJUcVp6TTFlZk1xQQ?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-23T13:59:30+00:00",
    "tag": null
   },
   {
@@ -1158,6 +1334,22 @@
    "link": "https://www.welt.de/politik/deutschland/video6b2bbcd5a11b8fcd31846f4e/insa-chef-hermann-binkert-sieht-friedrich-merz-im-umfragetief-und-bezweifelt-einen-erneuten-wahlsieg-der-cdu-csu.html",
    "quelle": "Welt",
    "zeit": "2026-12-23T12:34:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "9cc9b22e92e2c4fc",
+   "k": "welt",
+   "titel": "Wie steht es um die Wirtschaft Russlands? Kaum Wachstum, Leitzins bei 14 Prozent, teurer Krieg - Nacionale",
+   "t": "Russlands Wirtschaft wächst kaum, der Leitzins liegt bei 14 Prozent und der Krieg belastet die Staatsfinanzen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjE4T3ZjcTBtdDFXY0lHYmdSekNfb1NKRUJaZkpDV1BrUDZyWUVoU3JPcFVaODVYRC1ZbDhkeTZLbGtWMmhKOUdJMzhOOTVfaUxYX3p3NkhyQkJYUnhic3oyZ3NoczNuanJyVUJVQ29URWw0TVZ0MVlrUU5Fbi1mYzd2VmdpR1dsSUhFWjVKRXczZUVGT1B3RDFWYw?oc=5",
+   "quelle": "Nacionale",
+   "zeit": "2026-12-23T12:33:12+00:00",
    "tag": null
   },
   {
@@ -3275,6 +3467,22 @@
    "link": "https://www.welt.de/wirtschaft/plus6b2a9ec3690a1123deaaa531/krieg-gegen-die-ukraine-putin-stellt-russlands-wirtschaftliche-situation-ziemlich-realistisch-dar.html",
    "quelle": "Welt",
    "zeit": "2026-12-23T09:49:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "687e20e38d500f3f",
+   "k": "trading",
+   "titel": "Bitcoin hält einen Teil seiner Vortagesrally – Weniger Sicherheitsängste - Moneycab",
+   "t": "Bitcoin hält einen Teil seiner Gewinne vom Vortag, nachdem die Sicherheitsängste nachgelassen haben.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVHJYX043M05ibXNVTkVqN0xaVk90eld4dTdUOGJKc2JGS0JkWmdCa3llaUg3bjMwRGljNkMxQmpwU1Q0NEdZVjlSRDA5VGFGOUJOZmJQNTNoNXNkcGlXd1VnQmNtSlhsQ0lFTjZZd2RCbUVtcEdVWS11TDVwMlFGOG1ZV20tZkNrTkkyVzNwQ2RGTTlLeXVkcUFrZlY5ajl4ZzFHa3lEdU3SAa4BQVVfeXFMUHlrOU5HQjVydmtaZWFaMUhjS3gzQmlaa2JyaVlQaHlWZjF1UHdvTE41R3Y1ek1iMDg2d1o4YjJkSkhHM1dkTWFuSmxlN0l6V1lqZVRCWlVIcTVYdVhaNms4NjZkTVpSR0hNVXRpUzNtZmk2V0ZnNldEc1dsb1hkSlpGb2pOdFVFNy1YZXNpYm93bFRFUmUyV0U3eW9ubzcwZ2hEbDV5SU5yUlZ0N1Vn?oc=5",
+   "quelle": "Moneycab",
+   "zeit": "2026-12-23T09:48:29+00:00",
    "tag": null
   },
   {
@@ -6345,214 +6553,6 @@
    "quelle": "RP Online",
    "zeit": "2026-12-23T01:47:06+00:00",
    "tag": null
-  },
-  {
-   "id": "43f5018d798ef53a",
-   "k": "trading",
-   "titel": "Federal Reserve outlook keeps institutional demand for XRP in check as risk appetite remains subdued - Traders Union",
-   "t": "Ein Bericht sieht die institutionelle Nachfrage nach XRP durch den Ausblick der Federal Reserve gedämpft, da die Risikobereitschaft gering bleibt.",
-   "e": "",
-   "tk": "XRP",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0c4YkxFVGVVdklOYVZ5UVNkTGJyY1dzVDFPUVVEWXZzRV9MM0ZWNTFYb2Y3bUFWa2ZIQmlKb25pdFViOVVRSmlJUnZYV0RjYkM2NVFxUjZITFpFQjAwQzB1VThXOWlnLTVVZi04ZUI2SEVPcW9EVG54NkRrc2p1WlJOMDBpRXB0U1ZDOWJjYnBUNW40VE0zSEtn?oc=5",
-   "quelle": "Traders Union",
-   "zeit": "2026-12-23T01:43:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "73a8d667a0303917",
-   "k": "trading",
-   "titel": "reAlpha Tech Corp. Issues Common Stock for Merger Consideration - Nasdaq",
-   "t": "reAlpha Tech Corp. gibt im Zusammenhang mit einer Fusion neue Aktien als Gegenleistung aus.",
-   "e": "",
-   "tk": "AIRE",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObWZETGstVno4MVRSODA0dTgxam8weHNNYzN4dzFBeE5Id1NVUHZZdDhsY05LMmRlUlp3cmdVWllha1lUaG45Rm1Fd3doWjhFSHppNk1LOExoOUl0bXNkZ2s1dmc2bmM4MG90LUhydnNtMmVoWExhUnB4UFowMS1veFpXTGdfZnJiZjFPWEV6YUdmT3k0?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T01:38:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "054ca13b74788717",
-   "k": "trading",
-   "titel": "KLX Energy Services Holdings, Inc. Receives Unsolicited Acquisition Proposal from Steel Partners Holdings L.P. - Nasdaq",
-   "t": "KLX Energy Services hat ein unaufgefordertes Übernahmeangebot der Steel Partners Holdings L.P. erhalten.",
-   "e": "Ein unaufgefordertes Übernahmeangebot kann Kursreaktionen auslösen, ist aber nicht bindend; der weitere Verlauf ist offen.",
-   "tk": "KLXE",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOWJ3c0JfODRmbW51ZE9nTjJXMkZEWEdiOGhaMUhZeHNja3hpS2VibWVQXzFtYUZjZEEwXzN3OTVXSWRDcFlETWR6aElGZk5IVWlHUlBZNkhFSzlOVmh3UUdhcmJKcm96aG9BVnFzMmRTZHNEMXdqanBXOTN0aXNJRDZQODFCOUY2MzJSRm5QbS03WVM0cjI4R180NTVRWktUbHFhaGxrMmtENnluS1M4RFd1VTBKbzRlRUtrbUR3?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T01:28:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "87528a977fb5de05",
-   "k": "trading",
-   "titel": "Enlivex Ltd. Announces 1-for-5 Reverse Share Split Effective December 28, 2026 - Nasdaq",
-   "t": "Enlivex führt zum 28. Dezember 2026 einen Reverse Split im Verhältnis 1:5 durch.",
-   "e": "",
-   "tk": "ENLV",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTG94R3ZCWUxQa0xqa2h5cGFvVVFmdUZsU3RpRjU0ZUVEMkVlMXZaNDNUdXlYdDRxQXVYOGFaYnJBcndIU2l3QzhoSXE1X2EzV0lNOWduMG1YMWt2LWk5Rl9mLVVCM1NMQlpfWjJKa1p3RFFlOFVveFVlamswOXAzVkJ3NjV0XzNBNnVLR05GWGtBcTNyVTVvclBudUxncXVyRVptaGNvbw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T01:28:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "541a79395a873237",
-   "k": "trading",
-   "titel": "Agassi Sports Entertainment Corp. Announces Updated Company Presentation and Mobile Application Launch Timing - Nasdaq",
-   "t": "Agassi Sports Entertainment Corp. hat eine aktualisierte Unternehmenspräsentation und einen aktualisierten Starttermin für eine mobile Anwendung angekündigt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLURaTnF5WU93ZUF5WFlQd2xaOWp5SE5YSmVXRzRzUTYxRXB1VHpiLTNVSW9BbXllVzRlNmVDSkZobVRoMm5PcjZKSHlDLXc5Y1AxY1ZsZzROQ0ZaY1BpZG1jNTRZS21aOGhVanNLTlJLVzF1Y1hqWmc4a0lEVGRoeEhxb25HTG9nMmEyLXNQVDdoR256OUxKYVNhSDBFZlFfQ0l1Z1h3RmphMkZ6YURpT3RGSnA?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T01:18:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "cbe08a2aa7e47bb8",
-   "k": "finanzen",
-   "titel": "Euro angesichts des Energieschocks und divergierender Zinserwartungen der Fed und EZB unter Druck - TradingView",
-   "t": "Der Euro gerät unter Druck, da der Energieschock und unterschiedliche Zinserwartungen von Fed und EZB die Währung belasten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xT3lXb0JSalBsMG9pYzFOS3JFV0Y3R1pIaGdHbFJxelFVNGg0UEkzMnRYbVU3MV9RRWlxbEtZQ0NwWTktQ29La2xINW1kMktiTnk1NEpONjFqRk50ZUlWV2NqZXExT3dX?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-23T01:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "9c1103f694cd07d2",
-   "k": "trading",
-   "titel": "Compass Diversified Confirms Receipt of Director Nominations from ADW Capital - Nasdaq",
-   "t": "Compass Diversified bestätigt den Eingang von Kandidatenvorschlägen für den Aufsichtsrat durch ADW Capital.",
-   "e": "",
-   "tk": "CODI",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMG9UYTZHTEwzdzRKMGVVdjJ6VWttamV6eXhEQkk5Z1NZTVVPcTB1N1ZYeXZHWXF5dVU3OVV6WW0zZnpGRmU4ajQwRXdTcktLclVKeVdOZ29Nb2JIZnJadTNYMy03VGtKMjNBREdyYWtZeG40MGtRTXEwWTRwU2c5WmJKTlRab3BhRHNLOFRBcXdod0VWemJxaHppY1VCQWpSdFpV?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T01:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "62e7fcfdb75ff42c",
-   "k": "trading",
-   "titel": "Sprout Social, Inc. Announces Conversion of 5,309,357 Shares of Class B Common Stock - Nasdaq",
-   "t": "Sprout Social meldet die Umwandlung von 5.309.357 Class-B-Aktien in Class-A-Aktien. Es handelt sich um eine routinemäßige Kapitalmaßnahme ohne direkte Kursauswirkung.",
-   "e": "",
-   "tk": "SPT",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN2RWRW45ZFU2eUk4WkdLSjJlVFpob1JnSERzM3N4QXJhODhEdDNVZHM4cVI2Z3ZxdnMwZzRHT3E2NXQ3RUlyc29KTDJ5dGNKUXdPUzRXNk5SbFc0WWJkcXV2ak9kekU3VTkzVWNQLUZFQXpxS0Y3QThnbmkycXpEWkt0dVNXdHFWektVR01CZHpjdEV4U1g3bU1sd0VEdmxIOG9iR1lEcjJvUQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T00:58:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "01164735b5d8337a",
-   "k": "trading",
-   "titel": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-   "t": "Ein parteiübergreifender Brief des US-Kongresses fordert 48 Finanzorganisationen, darunter vier Krypto-Verbände, zum Umstieg auf post-quantensichere Verfahren auf. Hintergrund sind Sorgen über KI-gestützte Kryptoanalyse.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-23T00:55:18+00:00",
-   "tag": null
-  },
-  {
-   "id": "8d8c3b533795eb44",
-   "k": "welt",
-   "titel": "US-Militär führt Übungen bei Kuba durch - Handelsblatt",
-   "t": "Das US-Militär führt Übungen in der Nähe von Kuba durch.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeFJ5NG5xZUZZSEdRbkE0M1pSTEdNYlIzcHRSZjNJeDRMR1FxZTV0dS1tOGdmcnZDVER0UjR1MUNEYkxfMFowVlYybTJmaW1aQi1vUnYyc0RnZE5nX1hnY2dhdDQ0VVM2UGtOek1aZ1VxRUl3cVdyVElKTElSWU9TOUJyWC0wb2hLREowVW93NTN2eHY1aXZld2JGMC11VldqRlBnUU5OMm11R1gtam9JcWw0RGpXc3ZFRWVDSQ?oc=5",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T00:52:16+00:00",
-   "tag": null
-  },
-  {
-   "id": "ca667f91c629a6d6",
-   "k": "trading",
-   "titel": "Hub Group, Inc. Reports Changes in Certifying Accountant and Nasdaq Extension Request Update - Nasdaq",
-   "t": "Hub Group meldet einen Wechsel beim zertifizierenden Wirtschaftsprüfer und ein Update zu einem Nasdaq-Fristverlängerungsantrag.",
-   "e": "",
-   "tk": "HUBG",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVm1PMzMyZjNQb3VUbld4dnlyOVU5Tk91eWF0NG1YVEk1RlU2dTFPY0trZ29mTE1Tdk8wbENwQ25vOU00X2dOZzlEd3pFejBCdEdkSG9YYW5JZ1o1SkxmRHVmZVBldVM5cHB5dXZlLWZnMmlDMFU1VjlDNVpzaS1lOV9KUXJ0eUUzSU00SDduWi1EWGVnUTlrVDZhSEpFcDJJemlOVzJubTNmRUEyVHI5YzIzd2FVZjFVMmJF?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T00:48:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "f62d989a96267b9b",
-   "k": "welt",
-   "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-   "t": "Russland hat Kiew mit ballistischen Raketen angegriffen. In Saporischschja starben laut Bericht sechs Menschen während eines fast dreistündigen Beschusses.",
-   "e": "Der Angriff erfolgt kurz vor einer Waffenruhe, die Lage im Ukrainekrieg bleibt angespannt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-   "quelle": "Tagesschau Ausland",
-   "zeit": "2026-12-23T00:44:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "93d3477f7530f402",
-   "k": "trading",
-   "titel": "Amplify Energy Corp. Extends and Increases Share Repurchase Program - Nasdaq",
-   "t": "Amplify Energy Corp. verlängert und erhöht sein Aktienrückkaufprogramm.",
-   "e": "",
-   "tk": "AMPY",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWlRDZW12YThOd2t5NXlnTFEybEdjQmlzaE02SFJuQ3RPRzBsdkVxMGdNbzhna3pFT1d1Z2pCZ0MxNENOUWQ0Skl4eXZPb2N1X3Z5bU1BRlpwaG04SW9wdmF2UTdPWE5NX3dQZk5UenkyLThqRVpPa3UtQzJSNGdVNm9maTRYTDJXaWtPNGJlRmR2UW9wMktjaklqNS01NlU?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T00:38:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6560,7 +6560,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 38
+    "n": 39
    },
    {
     "name": "Tagesschau Inland",
@@ -6590,7 +6590,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 38
+    "n": 36
    },
    {
     "name": "FAZ Finanzen",
@@ -6661,12 +6661,12 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "The Block",
     "ok": true,
-    "n": 13
+    "n": 12
    },
    {
     "name": "Yahoo Finance",
@@ -6723,7 +6723,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 22
+    "n": 21
    },
    {
     "name": "Google News NRW",
@@ -6737,9 +6737,8 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 14
    },
    {
     "name": "Google News Fed",
