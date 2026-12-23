@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T17:31:22.028136+00:00",
+ "aktualisiert": "2026-12-23T17:46:10.186272+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.868 $",
-   "delta": 4.243657908184946
+   "wert": "46.963 $",
+   "delta": 4.30554448632756
   },
   {
    "name": "Ethereum",
-   "wert": "1.507 $",
-   "delta": 3.3819023465347064
+   "wert": "1.513 $",
+   "delta": 3.591946308943592
   },
   {
    "name": "Gold",
-   "wert": "3.615 $",
-   "delta": 0.20513822170902252
+   "wert": "3.617 $",
+   "delta": 0.26889781943773006
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.337",
-   "delta": -0.1593400606468176
+   "wert": "7.348",
+   "delta": -0.009527023974353899
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.670",
-   "delta": -0.815185944012542
+   "wert": "27.726",
+   "delta": -0.6165689856329593
   },
   {
    "name": "DAX",
@@ -70,33 +70,33 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "16,33",
-   "delta": -3.941176470588248
+   "wert": "16,27",
+   "delta": -4.294117647058826
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,03 %",
+   "wert": "5,02 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "46.868 $",
-   "delta": 4.243657908184946
+   "wert": "46.963 $",
+   "delta": 4.30554448632756
   },
   {
    "name": "Ethereum",
-   "wert": "1.507 $",
-   "delta": 3.3819023465347064
+   "wert": "1.513 $",
+   "delta": 3.591946308943592
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 3.2923589666065034
+   "delta": 3.3290669982095946
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,39 $",
-   "delta": -3.4977430234548246
+   "wert": "81,35 $",
+   "delta": -3.5451701063773267
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,86 @@
  },
  "items": [
   {
+   "id": "0e232ac38cc2b666",
+   "k": "trading",
+   "titel": "Emirati royal pulls out of Trump crypto-venture World Liberty Financial",
+   "t": "Der Emirati-Royal Tahnoon bin Zayed steigt aus dem Trump-nahen Krypto-Projekt World Liberty Financial aus und gibt seinen 49-Prozent-Anteil ab.",
+   "e": "",
+   "tk": "WLFI",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/23/us-news/emirati-royal-pulls-out-of-trump-crypto-venture-world-liberty-financial/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-23T17:41:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "3f5a45c045e9849a",
+   "k": "trading",
+   "titel": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "t": "Bitcoin notiert nahe 47.000 US-Dollar, nachdem die US-Inflation die Zinserhöhungserwartungen anheizt. Im Dezember verzeichneten US-Spot-Bitcoin-ETFs Nettoabflüsse von rund 2 Mrd. US-Dollar.",
+   "e": "Hohe Zinserhöhungserwartungen machen Krypto als spekulative Anlage unattraktiver, und die ETF-Abflüsse zeigen nachlassendes institutionelles Interesse.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-23T17:40:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "009038819f58b483",
+   "k": "finanzen",
+   "titel": "U.S. Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
+   "t": "US-Aktien legen leicht zu, während unklar ist, ob Präsident Trump ein Gesetz zur Beschränkung von Chipexporten nach China unterzeichnet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-23T17:38:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "bed6dba5dab80796",
+   "k": "usa",
+   "titel": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "t": "Präsident Trump will die erste Farm Bill seit 2018 unterzeichnen; sie stärkt das Agrar-Sicherheitsnetz und verschiebt Kürzungen bei SNAP-Leistungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-23T17:36:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "1a2212a9b50ad3be",
+   "k": "usa",
+   "titel": "$2M for prison yoga, gastric bypass pill for beagles: Rand Paul highlights government waste in Festivus report",
+   "t": "Senator Rand Paul veröffentlicht einen Festivus-Bericht, in dem er staatliche Verschwendung und Betrug von über 2 Billionen US-Dollar anprangert, darunter Projekte wie Gefängnisyoga.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/2m-prison-yoga-gastric-bypass-pill-beagles-rand-paul-highlights-government-waste-festivus-report",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-23T17:30:40+00:00",
+   "tag": null
+  },
+  {
    "id": "3a8e6507a26aa076",
    "k": "finanzen",
    "titel": "Expectations for additional Federal Reserve tightening keep Silver pressured by higher opportunity costs - Traders Union",
@@ -166,6 +246,22 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjJLTEhZejRoZmVPcV96WFBKWjlIRW1PbWJkdkNTWVZGYlRNU21MUnJxNUUtVk9MdHo2ZzlMTzlVdEVUMXRMemVhRlJFM0RPdmI4SmllN3lsU0czUnFQQmpLUHFFbXV0S205UjlDQnd6S29JRnRXZHlDcjhRVHJOOENGTQ?oc=5",
    "quelle": "tixio - Nachrichten",
    "zeit": "2026-12-23T17:21:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "5d4b1fb7d018d01c",
+   "k": "deutschland",
+   "titel": "Branchenweite Attacke: Cyberangriff auf Finanzdienstleister Paycenter",
+   "t": "Der Finanzdienstleister Paycenter meldet eine Betriebsunterbrechung nach einem Cyberangriff und arbeitet nach eigenen Angaben mit Hochdruck an einer Lösung. Die Attacke wird als branchenweit beschrieben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-auf-finanzdienstleister-paycenter-201803355.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-23T17:18:44+00:00",
    "tag": null
   },
   {
@@ -726,6 +822,22 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcEwwUUQ5Y2h3VHRxU19NcEFGSU1nZTlmdWJybHItczI1THRiRWUxR3V5UXBwUFJVWFJCY2FVWlljd3NPa3dBaDc1SjhnVm9WTmZoRFpXWjhGS0FlQlo3Y2ctN3BWaEFsSFJOX1FPRnBYWG5Zd2xrRkZ4ckY5Tk1zRHBiZVJFVldMXzNsQnBUamplelByV1plbDJFWWxGZHI5b2c?oc=5",
    "quelle": "Yahoo! Finanzen Deutschland",
    "zeit": "2026-12-23T15:46:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "36949beaf3ca1fc7",
+   "k": "finanzen",
+   "titel": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target - PBS",
+   "t": "Das von der Fed bevorzugte Inflationsmaß PCE stieg im letzten Monat um 3,8 Prozent und liegt damit über dem Zielwert der Notenbank.",
+   "e": "Die Inflation liegt deutlich über dem Fed-Ziel von 2 Prozent und stützt die Erwartung weiterer Zinserhöhungen.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3BOWjVRdkdWa2RReHFIQklVcnNINzlKY1c4S3Y0ZzFZeF85S2NmRUZSazZtcG9rY3FiMldVT2kweWt4UV93aGdYS3gybEN1T3VyajlZUTNhM3pNMzVWVjdvdjBSSE1ueGUtWENVNXZtQ056cE1UelFKcng5c2tyek5jb0pXR2F3NjFRNXVkbjREVzEtN01XbTNEdnVCMGtLVGo1ckpQYnphRUlpYkd6NTRZc2ZtcTdxQlVRQ1hhdmhKZ1BlaGhfclJoZWpWbXM?oc=5",
+   "quelle": "PBS",
+   "zeit": "2026-12-23T15:38:28+00:00",
    "tag": null
   },
   {
@@ -6448,121 +6560,6 @@
    "quelle": "Fox News Politik",
    "zeit": "2026-12-23T07:39:18+00:00",
    "tag": null
-  },
-  {
-   "id": "276cffbfa4118974",
-   "k": "welt",
-   "titel": "„Da glaubt keiner wirklich dran“",
-   "t": "Zu Weihnachten sollen im Ukraine-Krieg die Waffen 48 Stunden ruhen. Die Meldung zitiert Zweifel, dass die Waffenruhe eingehalten wird.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/mediathek/talk/meine-welt-meine-meinung/video6b2b725c5a25007e0a3687d9/vereinbarte-waffenruhe-da-glaubt-keiner-wirklich-dran.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-23T07:35:10+00:00",
-   "tag": null
-  },
-  {
-   "id": "4106f53b31208f07",
-   "k": "finanzen",
-   "titel": "Zentralbank von Thailand belässt Leitzins bei 1 % – Erholung verläuft uneinheitlich - Investing.com Deutsch",
-   "t": "Die Zentralbank von Thailand lässt den Leitzins unverändert bei 1 Prozent. Die Erholung der Wirtschaft verläuft uneinheitlich.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUng1SEgwN0tkS3Vjc2htWGlUa2JkaGN1dWNxREhyMFpISWEybEpqWDNHek1MX1ZsaVU4ZDcxWjh5SmhmbmpwVjZuZkp2OUppQnd1bzZWMTRrRF82emVBMGN6MUlEVWt3ZFJXQnJOY2xUVDlMdnlpQ19wc1ZOeS10WWF6QXlNdTk4cklOUjNzaVB0TVdaVVplczBEbWx0ZF9vSHJMVGhjRnNKTHJNMDFodUw5U1lJWWlySU93UHNXZm1UbnFrRkFkTnBaNy15ZC0zNkFPeGpmVzVudw?oc=5",
-   "quelle": "Investing.com Deutsch",
-   "zeit": "2026-12-23T07:33:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "69e8dc48cb3ad259",
-   "k": "trading",
-   "titel": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-   "t": "US-Abgeordnete fordern Finanz- und Krypto-Firmen auf, sich auf Quantenrisiken vorzubereiten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-   "quelle": "The Block",
-   "zeit": "2026-12-23T07:31:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "962496e2ad0fa1e0",
-   "k": "trading",
-   "titel": "Nvidia Aktie mit Fehlsignal: Nervenprobe zwischen den Jahren - 4investors.de",
-   "t": "Die Nvidia-Aktie zeigt laut 4investors.de ein Fehlsignal im Chart, Anleger warten zwischen den Jahren ab.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVUzROWTliNVU0dHh0X2ZzUWIzN2N5V2Z6VWkwT0RYQjBVZllPajZ5d1l4eXNxTWdOa19malBKN1NnS2lwNUpKWTVha29fM19aM19td1RwVkVGWFpCRW5TNVl3eEhnWUxVTWttY1NNUy1rRTMwTW0zbmY3SDI?oc=5",
-   "quelle": "4investors.de",
-   "zeit": "2026-12-23T07:31:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "cb35f86c29006aea",
-   "k": "nrw",
-   "titel": "POL-MK: Einbrecher und Diebe - Presseportal",
-   "t": "Die Polizei im Märkischen Kreis meldet Einbrüche und Diebstähle.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWZ0J6WHNUS2tHNWJmTW56VEtxaDI3TEZmekp1bEdxaWc4MEp2WkRkOF9iWWN0LWRkV3QzbDVZVUpkbWtmUzctWWlHMFU1N19JT3BmMEFEckMtUnprXzNiaFJWYWU?oc=5",
-   "quelle": "Presseportal",
-   "zeit": "2026-12-23T07:29:45+00:00",
-   "tag": null
-  },
-  {
-   "id": "5913bd4a981dda06",
-   "k": "finanzen",
-   "titel": "Cyberangriffe nehmen rasant zu: EZB-Aufseherin rät zu Bargeld - Deutsche Wirtschaftsnachrichten",
-   "t": "Eine EZB-Aufseherin rät angesichts stark steigender Cyberangriffe zu Bargeld.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY2w2VDZnYVZnTW9yWEsxOWdMczhZT3gxTWdVMVBZUmR2Ti1uNnpVWlVJTVlqVk56VzhXdHFObDZic2RmWTRod3R4cTFWS1FUUjdoV0ZHVjRTNTlqdnZXZHJncDgwcGlxdGZKYnAtZGlyNUV5MlpOREFDV3h6LWk3TU9tcUwzeG1vTmNxRFZNbm03eUZYZmdfb3B1bjMzVWpqb3o2ZW0weUZEYVFOY1BVd0ZR?oc=5",
-   "quelle": "Deutsche Wirtschaftsnachrichten",
-   "zeit": "2026-12-23T07:27:00+00:00",
-   "tag": null,
-   "auch": [
-    "Pasquale Pillitteri"
-   ]
-  },
-  {
-   "id": "8058c9185bb71015",
-   "k": "nrw",
-   "titel": "POL-MK: Betrug beim Kleider verkaufen - Presseportal",
-   "t": "Die Polizei im Märkischen Kreis meldet einen Betrugsfall beim Verkauf von Kleidung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRRlg4VWV5MDJyMFRUWWFWYkUxU1NVTTFrT203MjhBcllTTGc2YjZEQ2RyN3RmOU9Ka0dabEtURmxFbHBvcTJBejRFekZSbWZ1b05ZX2YxTFNKWlI1bXN2ZWJIZTc?oc=5",
-   "quelle": "Presseportal",
-   "zeit": "2026-12-23T07:25:49+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6575,7 +6572,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Tagesschau Ausland",
@@ -6625,7 +6622,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "CNBC Finance",
@@ -6640,12 +6637,12 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 28
+    "n": 27
    },
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 16
+    "n": 14
    },
    {
     "name": "Fox News Politik",
@@ -6707,9 +6704,8 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
