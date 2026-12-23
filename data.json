@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T07:31:44.154633+00:00",
+ "aktualisiert": "2026-12-23T07:46:24.145138+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.364 $",
-   "delta": 5.55384487559367
+   "wert": "47.276 $",
+   "delta": 5.3749920894470025
   },
   {
    "name": "Ethereum",
-   "wert": "1.526 $",
-   "delta": 5.150577153725033
+   "wert": "1.524 $",
+   "delta": 5.012522432669173
   },
   {
    "name": "Gold",
-   "wert": "3.612 $",
-   "delta": 0.13583431113435296
+   "wert": "3.616 $",
+   "delta": 0.23285978593889922
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.364 $",
-   "delta": 5.55384487559367
+   "wert": "47.276 $",
+   "delta": 5.3749920894470025
   },
   {
    "name": "Ethereum",
-   "wert": "1.526 $",
-   "delta": 5.150577153725033
+   "wert": "1.524 $",
+   "delta": 5.012522432669173
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 3.570158479336274
+   "delta": 3.505731054676695
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,20 $",
-   "delta": -1.3516675212119522
+   "wert": "83,06 $",
+   "delta": -1.5176623114406929
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,102 @@
   ]
  },
  "items": [
+  {
+   "id": "289c504205ae6a69",
+   "k": "trading",
+   "titel": "HORNBACH-Aktie: Gute Nachrichten, aber Berenberg bremst die Euphorie - Finanzen.net",
+   "t": "Die HORNBACH-Aktie reagiert auf gute Nachrichten, Berenberg bremst jedoch die Euphorie.",
+   "e": "",
+   "tk": "HBH",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN0lDN0NySVJ6M0F2TXBUYU12SE1SNmxGQlctV1M4dTlwNUpoN0FKTkZvTjNybkhSbW93aWgxcmpnb1hXVDVhZXhsVW5lNVVuSVFNcmF2NWtHNzFteFlwblYxakZNSi1mX2E4Zm9XVHk0UnNuX2ZBNUFvWTVndWdVYWF2UlNrQjNEZlF2Y1BxRVl0UU03QWY4OWw1emVTTXhQVENKZ0J2cUtSWFlkVGdEZmVMbDNna3F0THBlM2hHb0ZZQnpoa1VlNjl0eUhJRE91N2RtMUxxR1Zsamd4MzNLdFJzTHc?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-23T07:40:33+00:00",
+   "tag": null
+  },
+  {
+   "id": "db04e2f19b1c4d8d",
+   "k": "usa",
+   "titel": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
+   "t": "Trump ernennt Jarrod Agen zum Kommunikationsdirektor des Weißen Hauses und ersetzt Steven Cheung, der nach knapp zwei Jahren ausscheidet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-23T07:39:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "276cffbfa4118974",
+   "k": "welt",
+   "titel": "„Da glaubt keiner wirklich dran“",
+   "t": "Zu Weihnachten sollen im Ukraine-Krieg die Waffen 48 Stunden ruhen. Die Meldung zitiert Zweifel, dass die Waffenruhe eingehalten wird.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/mediathek/talk/meine-welt-meine-meinung/video6b2b725c5a25007e0a3687d9/vereinbarte-waffenruhe-da-glaubt-keiner-wirklich-dran.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-23T07:35:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "4106f53b31208f07",
+   "k": "finanzen",
+   "titel": "Zentralbank von Thailand belässt Leitzins bei 1 % – Erholung verläuft uneinheitlich - Investing.com Deutsch",
+   "t": "Die Zentralbank von Thailand lässt den Leitzins unverändert bei 1 Prozent. Die Erholung der Wirtschaft verläuft uneinheitlich.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUng1SEgwN0tkS3Vjc2htWGlUa2JkaGN1dWNxREhyMFpISWEybEpqWDNHek1MX1ZsaVU4ZDcxWjh5SmhmbmpwVjZuZkp2OUppQnd1bzZWMTRrRF82emVBMGN6MUlEVWt3ZFJXQnJOY2xUVDlMdnlpQ19wc1ZOeS10WWF6QXlNdTk4cklOUjNzaVB0TVdaVVplczBEbWx0ZF9vSHJMVGhjRnNKTHJNMDFodUw5U1lJWWlySU93UHNXZm1UbnFrRkFkTnBaNy15ZC0zNkFPeGpmVzVudw?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-23T07:33:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "69e8dc48cb3ad259",
+   "k": "trading",
+   "titel": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+   "t": "US-Abgeordnete fordern Finanz- und Krypto-Firmen auf, sich auf Quantenrisiken vorzubereiten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+   "quelle": "The Block",
+   "zeit": "2026-12-23T07:31:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "962496e2ad0fa1e0",
+   "k": "trading",
+   "titel": "Nvidia Aktie mit Fehlsignal: Nervenprobe zwischen den Jahren - 4investors.de",
+   "t": "Die Nvidia-Aktie zeigt laut 4investors.de ein Fehlsignal im Chart, Anleger warten zwischen den Jahren ab.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVUzROWTliNVU0dHh0X2ZzUWIzN2N5V2Z6VWkwT0RYQjBVZllPajZ5d1l4eXNxTWdOa19malBKN1NnS2lwNUpKWTVha29fM19aM19td1RwVkVGWFpCRW5TNVl3eEhnWUxVTWttY1NNUy1rRTMwTW0zbmY3SDI?oc=5",
+   "quelle": "4investors.de",
+   "zeit": "2026-12-23T07:31:01+00:00",
+   "tag": null
+  },
   {
    "id": "cb35f86c29006aea",
    "k": "nrw",
@@ -241,6 +342,22 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zM0pjUXlhSUFRdzUtVWwyTmttRldraDVXNi1rUml4cWhFbVVHTkFsYWFUUEdWTzlxbS1lb2h2WEFtaUE2dzgzaWMwOXVoOENyc2RtTnJRTGRzZXlYeE4yS1hkM3dCSEtKNzFjcmVWQWloYkpWc09oMHFUYVc?oc=5",
    "quelle": "4investors.de",
    "zeit": "2026-12-23T07:14:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "b1379330b2e7f207",
+   "k": "finanzen",
+   "titel": "Zinsjahr 2026: EZB erhöht dreimal, Fed zweimal, Bank of England pausiert – was bedeutet das für DAX und Bankaktien? Wer dreht 2027 zuerst? - AktienCheck.de",
+   "t": "Rückblick auf das Zinsjahr 2026: Die EZB hat laut Artikel dreimal erhöht, die Fed zweimal, die Bank of England pausierte. Gefragt wird, welche Notenbank 2027 zuerst dreht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc0lXaFhjMm5oN0dNSzNpaE40bkFnNi1VZkh6TVdnVGlZTzNkcDhLQXduNmNhZkx3UEdIQjhpUmVfdVM0U3ZSNEt4Um9naUZ0eXRYejhjam1FQ0EzaGwxbWsxdkM3bmtVSVFoNzVQYmRNZ2pLZEdkcXRibzIwNVpjay1yRkVhSU9jUDBR?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-23T07:13:15+00:00",
    "tag": null
   },
   {
@@ -6435,118 +6552,6 @@
    "quelle": "de.qz.com",
    "zeit": "2026-12-22T14:12:03+00:00",
    "tag": null
-  },
-  {
-   "id": "663cdc3de9663b45",
-   "k": "welt",
-   "titel": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
-   "t": "Angriffe breiten sich im Persischen Golf aus, Ziele im Irak und in Kuwait wurden getroffen. Der Irak meldet, dass bei einem Drohnenangriff ein Kommandeur einer iranisch unterstützten Miliz getötet wurde, Iran feuerte Raketen auf Kuwait.",
-   "e": "Die Ausweitung auf mehrere Staaten der Region erhöht das Risiko für Energiemärkte und Schifffahrt.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-22T14:11:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "0d618d6306aee486",
-   "k": "deutschland",
-   "titel": "In die Schweiz: Verdächtiger nach Krawallen in Frankfurt abgeschoben",
-   "t": "Vier Wochen nach den Krawallen in der Halloween-Nacht in Frankfurt wurde ein weiterer Tatverdächtiger festgenommen und in die Schweiz abgeschoben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/rhein-main/frankfurt/nach-krawallen-in-frankfurt-verdaechtiger-in-die-schweiz-abgeschoben-201799669.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-22T14:10:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "302c7f31f49ee2a2",
-   "k": "usa",
-   "titel": "USA: Einwanderungsbehörde ICE setzt verstärkt auf Überwachung",
-   "t": "Laut einer Reuters-Auswertung gibt die US-Einwanderungsbehörde ICE Hunderte Millionen Dollar für Daten, Überwachungswerkzeuge und Ermittlungsanalysten aus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/video/politik/usa-einwanderungsbehoerde-ice-setzt-verstaerkt-auf-ueberwachung/100279784.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T14:09:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "e1d05add9be47a83",
-   "k": "deutschland",
-   "titel": "Hubertus Heil lehnt Unionsvorschlag zur abschlagsfreien Rente ab",
-   "t": "Hubertus Heil lehnt den Unionsvorschlag ab, die abschlagsfreie Rente nach 45 Versicherungsjahren auf Härtefälle zu beschränken. Er verweist auf Menschen, die früh ins Berufsleben eingestiegen sind.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b2a7ffe85328b2dcf4ead91/reform-hubertus-heil-lehnt-unionsvorschlag-zur-abschlagsfreien-rente-ab.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T14:08:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "9ca8aeb573a5650b",
-   "k": "deutschland",
-   "titel": "Der Milliarden-Coup der verschwiegenen deutschen Panzer-Dynastie",
-   "t": "Die Familie Bode verkauft ihre Beteiligung am Rüstungskonzern KNDS für Milliarden an den Bund.",
-   "e": "Der Staat wird damit direkter Eigentümer eines zentralen europäischen Panzerbauers.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b2a6f595d22e006c25deed0/knds-der-milliarden-coup-der-verschwiegenen-deutschen-panzer-dynastie.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T14:07:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "76aedcf5a4ec627e",
-   "k": "trading",
-   "titel": "Xerox-Aktie springt 42 Prozent – der Grund ist kurios - Der Aktionär",
-   "t": "Die Xerox-Aktie ist um 42 Prozent gestiegen. Der Auslöser wird in der Meldung nur als kurios beschrieben und nicht näher belegt.",
-   "e": "",
-   "tk": "XRX",
-   "p": true,
-   "s": 8,
-   "x": "Warum: Die Meldung nennt keinen belegten Auslöser, der Grund ist unklar. Kurzfristig ist nach einem so starken Sprung oft mit Gegenbewegungen und hoher Volatilität zu rechnen, da die Liquidität dünn sein kann. Ob Fortsetzung oder Korrektur folgt, lässt sich ohne Kursmarken und Volumendaten nicht sicher sagen. Bei hohem Hebel können Ausschläge in beide Richtungen sehr schnell zu großen Verlusten führen.",
-   "r": "neutral",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUttd2hmYkFjeXdOTlBKYWxMRURFVDY1QlZ2dURyeEZVMzlzSXBsOVNPSnc3blR6TGZIWTVmYUJWZVJldDZDdlVTVTBaRENLajhiVnpKZ3ZNREdMN3oxZkZaSHNfWmh0ZFVVUUV4MGFCS2dOVm1wQUFrLV9WV2lJRngzWWx5aDk4QjdibFlFeGpVOWNXb2hpV0hTVU1WWktxT3dEZG9OWWVzTnU0?oc=5",
-   "quelle": "Der Aktionär",
-   "zeit": "2026-12-22T14:07:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "15312d63316f3c3c",
-   "k": "trading",
-   "titel": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-   "t": "Circle stellt im Rahmen einer Derivate-Partnerschaft mit Variational 300 Millionen Dollar für das Arc-Netzwerk bereit, darunter eine Series-B-Investition von 100 Millionen Dollar. Geplant ist eine institutionelle Handelsplattform.",
-   "e": "",
-   "tk": "USDC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-22T14:04:58+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6564,7 +6569,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 21
+    "n": 22
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6589,7 +6594,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "NZZ",
@@ -6660,7 +6665,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 15
+    "n": 16
    },
    {
     "name": "Yahoo Finance",
@@ -6717,25 +6722,22 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 27
+    "n": 29
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 14
    },
    {
     "name": "Google News Fed",
@@ -6743,9 +6745,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: 504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR."
-  ],
+  "markt": [],
   "briefing": null
  }
 }
