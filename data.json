@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T00:46:27.154774+00:00",
+ "aktualisiert": "2026-12-23T01:01:25.412160+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.537 $",
-   "delta": 5.594145182036953
+   "wert": "47.469 $",
+   "delta": 5.612223437587403
   },
   {
    "name": "Ethereum",
-   "wert": "1.533 $",
-   "delta": 3.2768628146368344
+   "wert": "1.528 $",
+   "delta": 3.0710163005660753
   },
   {
    "name": "Gold",
-   "wert": "3.617 $",
-   "delta": -0.522563955391131
+   "wert": "3.621 $",
+   "delta": -0.42080097787861037
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,8 +55,8 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.349",
-   "delta": 0.6550850511237716
+   "wert": "7.318",
+   "delta": -0.4230436619830691
   },
   {
    "name": "Nasdaq-100",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.537 $",
-   "delta": 5.594145182036953
+   "wert": "47.469 $",
+   "delta": 5.612223437587403
   },
   {
    "name": "Ethereum",
-   "wert": "1.533 $",
-   "delta": 3.2768628146368344
+   "wert": "1.528 $",
+   "delta": 3.0710163005660753
   },
   {
    "name": "Solana",
-   "wert": "60 $",
-   "delta": 2.8917190794675407
+   "wert": "59 $",
+   "delta": 2.867069634758253
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,30 $",
-   "delta": 2.8801531465432184
+   "wert": "84,32 $",
+   "delta": 2.9045612493063366
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,38 @@
  },
  "items": [
   {
+   "id": "01164735b5d8337a",
+   "k": "trading",
+   "titel": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+   "t": "Ein parteiübergreifender Brief des US-Kongresses fordert 48 Finanzorganisationen, darunter vier Krypto-Verbände, zum Umstieg auf post-quantensichere Verfahren auf. Hintergrund sind Sorgen über KI-gestützte Kryptoanalyse.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-23T00:55:18+00:00",
+   "tag": null
+  },
+  {
+   "id": "8d8c3b533795eb44",
+   "k": "welt",
+   "titel": "US-Militär führt Übungen bei Kuba durch - Handelsblatt",
+   "t": "Das US-Militär führt Übungen in der Nähe von Kuba durch.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeFJ5NG5xZUZZSEdRbkE0M1pSTEdNYlIzcHRSZjNJeDRMR1FxZTV0dS1tOGdmcnZDVER0UjR1MUNEYkxfMFowVlYybTJmaW1aQi1vUnYyc0RnZE5nX1hnY2dhdDQ0VVM2UGtOek1aZ1VxRUl3cVdyVElKTElSWU9TOUJyWC0wb2hLREowVW93NTN2eHY1aXZld2JGMC11VldqRlBnUU5OMm11R1gtam9JcWw0RGpXc3ZFRWVDSQ?oc=5",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T00:52:16+00:00",
+   "tag": null
+  },
+  {
    "id": "f62d989a96267b9b",
    "k": "welt",
    "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
@@ -145,6 +182,54 @@
    "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
    "quelle": "Tagesschau Ausland",
    "zeit": "2026-12-23T00:44:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "93d3477f7530f402",
+   "k": "trading",
+   "titel": "Amplify Energy Corp. Extends and Increases Share Repurchase Program - Nasdaq",
+   "t": "Amplify Energy Corp. verlängert und erhöht sein Aktienrückkaufprogramm.",
+   "e": "",
+   "tk": "AMPY",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWlRDZW12YThOd2t5NXlnTFEybEdjQmlzaE02SFJuQ3RPRzBsdkVxMGdNbzhna3pFT1d1Z2pCZ0MxNENOUWQ0Skl4eXZPb2N1X3Z5bU1BRlpwaG04SW9wdmF2UTdPWE5NX3dQZk5UenkyLThqRVpPa3UtQzJSNGdVNm9maTRYTDJXaWtPNGJlRmR2UW9wMktjaklqNS01NlU?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-23T00:38:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "ed0a03e297290ea3",
+   "k": "trading",
+   "titel": "Jin Medical International Ltd. Reports Changes in Certifying Accountant - Nasdaq",
+   "t": "Jin Medical International meldet einen Wechsel des zertifizierenden Wirtschaftsprüfers.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVF4MjFIeTRVM0hydTB3UVhQU0p1V2xTSlZvaFFYcUdWSmJZTFVaNzFOenRqU2FaWURLT194TmpVajd3N2ZhYTRkY0FwUjRTbXVVRFhBazBSMndhSEYzUFR0UFdFSVV0TWVUbzdWOU1Mam9kVHNVcms0R3E3QlByVE9IeWo0OTJ5VUFTR0dfY2Y4a0V5SUtVb2I5YmhSWjdX?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-23T00:38:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "547cb5857fe248a5",
+   "k": "finanzen",
+   "titel": "Cattle Post Mixed Trade on Tuesday, with Feeders the Upside Leaders - Nasdaq",
+   "t": "Am Dienstag zeigte der Rindermarkt gemischte Umsätze, wobei Mastrinder die stärksten Gewinner waren.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOREJkSW02VFk0cWF6QUM3UnY5LTRybVVLektrQWJRRFJPOWo3eGotZFJ1aTJJREZ6enpxSlVLdlhoTlY5X2tDSW80b2RqU0gyeGcxeVUtamJnbFdkd0JGYTJYOVk0VUJ5aHAtM2piZ0tjajYxVzZYcDZsLUFlM2xFTGdqOERRcUFET2ZNT2hIZw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-23T00:34:00+00:00",
    "tag": null
   },
   {
@@ -177,6 +262,38 @@
    "link": "https://nypost.com/2026/12/22/us-news/nvidia-chips-found-in-iranian-drones-that-attacked-us-forces-despite-decades-old-export-ban/",
    "quelle": "New York Post Politik",
    "zeit": "2026-12-23T00:28:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "32c9d10ac3b24ae1",
+   "k": "trading",
+   "titel": "Akanda Corp. Announces Receipt of Nasdaq Delisting Determination and Intention to Request Hearing - Nasdaq",
+   "t": "Akanda Corp. hat einen Nasdaq-Bescheid zur Streichung (Delisting) erhalten und will eine Anhörung beantragen.",
+   "e": "",
+   "tk": "AKAN",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMjlqQ0lVZ2ZQZ1p0YUZwRldzZ1NnT0FsYVhzWmhjdkhPSXlIcGhyYWhuOVl6Z0hEMmo3cUVmZGhKek9tbWxuSEhHOEZOQ195ODVMeFF4T0ZxSXVmMTFXdGhvQ1lUaEZWWVR6NktJUm42RWhrNnpmZklfVDN5WTJ5UlBYVFNIZkZ5VHJQSVZWSFZvT1BTeUQyMkNwMXNwdG1mNkJCeTQ3T2dONlN5Wm92MDNfdG9kQkRJeDhySkdFWQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-23T00:28:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6f65c5011abfa2eb",
+   "k": "trading",
+   "titel": "American Water Works Company, Inc. Subsidiary Receives Final Decision in California Rate Case and Kentucky Order - Nasdaq",
+   "t": "Eine Tochtergesellschaft von American Water Works erhält eine endgültige Entscheidung im Tarifverfahren in Kalifornien und eine Verfügung in Kentucky.",
+   "e": "",
+   "tk": "AWK",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc2VlY0NxVTJZWlBhem1JckNiZ0pFSkswVEx6TzRrRDBvcUpleDkzNHcwVG9qTDJzaHZOWWRmM1BwbndLbGhSTVBjajFrR3ViNUNHZElzV3E3a3dGN1FoUjB3ZzlZUlFpcmxsWmdHeUFnTmh6UDdtNmlGbDBYWUlqbmlPUGJWQ0pENlVkaUdXazVMU3I4MXNBdUdIMXZWUHFpRDhJY2JUNHZfT3lQWGxNQzE5NURicjRHZ2stUQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-23T00:28:00+00:00",
    "tag": null
   },
   {
@@ -529,6 +646,22 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CcGFoaUJ5a0RKQVM5RkxubUxCb2tNX0FvMTF4bF83akN2d1V2QmpyajFsVDJKSmFmanVxR3BKNE5OaEtOZ2JOb2Nwd3duQ1hzQ0xySG00U2V4bkZubVNDamhRbG9LX2xpRGx0SGowSWVRdUFCUGc?oc=5",
    "quelle": "BigGo Finance",
    "zeit": "2026-12-22T22:35:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "2646609c665f444a",
+   "k": "finanzen",
+   "titel": "Was passiert, wenn Anleger das Vertrauen in Frankreich verlieren? Ökonomen untersuchen das Risiko einer Schuldenkrise - CEO Magazyn",
+   "t": "Ökonomen untersuchen, welche Folgen ein Vertrauensverlust der Anleger in Frankreich haben könnte und wie groß das Risiko einer Schuldenkrise ist.",
+   "e": "Frankreichs Staatsschulden und politische Unsicherheit sind ein Thema für Anleihemärkte und damit auch für Zinsen in Europa.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81cnZ3TUxDclhQbnBEU29jQy1UQXJNdjEzWXhjaG85ZjZHM3RHTTVUSk1XNG9BQkgwQVRZVmxMNFJJbmR0U29TckoxWDc4MlJKd3lTRG05VTQ1ZkM0YnRJdzJ0VWYtSVFhbHJLQmU3dG4?oc=5",
+   "quelle": "CEO Magazyn",
+   "zeit": "2026-12-22T22:25:45+00:00",
    "tag": null
   },
   {
@@ -1233,6 +1366,22 @@
    "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705746.html",
    "quelle": "Tagesschau",
    "zeit": "2026-12-22T19:40:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "2614c2065bf374af",
+   "k": "deutschland",
+   "titel": "Verurteilter Straftäter wird Büroleiter von AfD-Justizminister in Sachsen-Anhalt",
+   "t": "Ein verurteilter Ex-JA-Landeschef aus NRW wird Büroleiter des neuen AfD-Justizministers in Sachsen-Anhalt. Das Ministerium verweist auf gesetzliche Vorgaben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/felix-alexander-cassel,verurteilter-straftaeter-justizminister-buero-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-22T19:33:24+00:00",
    "tag": null
   },
   {
@@ -6402,150 +6551,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-22T11:19:00+00:00",
    "tag": null
-  },
-  {
-   "id": "f38c811811d0514a",
-   "k": "trading",
-   "titel": "Enlight Renewable Energy Ltd. Announces Bond Issuance Rating - Nasdaq",
-   "t": "Enlight Renewable Energy hat eine Ratingeinstufung für eine geplante Anleiheemission bekanntgegeben.",
-   "e": "",
-   "tk": "ENLT",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSFBsYTd6dy1wZlhibFMxWWlGV0U4aWxDVUg5Z0QwWlViM3JqMXhaX3h0MUZYUzgyaERVd1NRZXZaWUlVLVR5bVFSZHZRMnNMMGFOQlFTMnp1QnQycnFyU2U3MXZRdVUzZXo5d05vRXF4aHJUMHBHakJBaUFKM3RPMF9JQnBpU05RVUViZWFLeG9uOE1ndkE?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-22T11:19:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "7bbbc5921ceeaaeb",
-   "k": "welt",
-   "titel": "Golden Visa: Griechenland lockt Immobilienkäufer aus der Türkei mit Reisefreiheit im Schengenraum",
-   "t": "Griechenland wirbt mit Golden Visa um Immobilienkäufer aus der Türkei. Wohlhabende Türken investieren zunehmend in griechische Immobilien, was Griechenland Chancen eröffnet, aber auch Ängste weckt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/golden-visa-griechenland-lockt-immobilienkaeufer-aus-der-tuerkei/100277182.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T11:18:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "28724924fd143480",
-   "k": "deutschland",
-   "titel": "Aus für telefonische Krankschreibung - oder nicht?",
-   "t": "Schwarz-Rot hatte sich auf das Ende der telefonischen Krankschreibung geeinigt. Ob sie zum 1. Januar wie geplant wegfällt, ist laut Meldung kurz vor dem Jahreswechsel unklar.",
-   "e": "Die Regelung betrifft viele Arbeitnehmer, und der Zeitpunkt der Umsetzung ist derzeit offen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-22T11:14:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "5c3672684ff919a8",
-   "k": "trading",
-   "titel": "Nasdaq 100 futures plunge 290 points: 5 things to know before Wall Street opens - TradingView",
-   "t": "Nasdaq-100-Futures verlieren vor Handelsbeginn an der Wall Street rund 290 Punkte.",
-   "e": "",
-   "tk": "NQ",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVll0dnZoZXBKMzJlYldjck1Ib1EycFpxRURQNkdULUlWalY1RWVQRy1iT1BOZVk2SWFieWRJenFhSXk0S0VZdG1wTzVadGFFVzFoQWpKb1E0Q1dfLTJneFRPRXA1TnlaVS1MaE9LdlBacGhvMDNkMEpEcmVxNWtDb3M1am1CSGlZMzdRLTFiNlQyVVpwSjRZQkdiZGJEa0JYQnBDNU9kQndrVXBVLUdmdXVPVlV3YkthSldEVHRmdndEeUJoaUxHNmdoYUdCdmhY?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-22T11:11:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "58b1c4009d59cc45",
-   "k": "welt",
-   "titel": "Der erfolgreiche Kampf gegen die Clankriminalität – und seine Schattenseiten",
-   "t": "El Salvadors Präsident Bukele geht hart gegen Gangkriminalität vor, auch über sein Land hinaus. Sein Kurs macht ihn in Lateinamerika populär, ist aber umstritten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/plus6b28d6d98046f03a1d38f681/el-salvador-der-erfolgreiche-kampf-gegen-die-clankriminalitaet-und-seine-schattenseiten.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T11:10:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "a7dd9d5021ee345c",
-   "k": "deutschland",
-   "titel": "„Schüler sagen mir: Wir brauchen viel Mut, uns als Christen zu bekennen“, sagt der Erzbischof",
-   "t": "Berlins katholischer Erzbischof Heiner Koch sieht, dass Christen in der Hauptstadt zur Minderheit werden, und warnt davor, dass die Stimmung kippen könnte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b2a467cfdf90f269f74bade/berlin-schueler-sagen-mir-wir-brauchen-viel-mut-uns-als-christen-zu-bekennen-sagt-der-erzbischof.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T11:08:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "02d13d4a3aa89fe9",
-   "k": "deutschland",
-   "titel": "„Rechne fest damit, dass da noch weiterverhandelt wird“",
-   "t": "Bundeskanzler Merz lehnt nach eigener Aussage eine gemeinsame Bund-Länder-Arbeitsgruppe zu einem möglichen AfD-Verbot ab. Es gebe noch viele offene Punkte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b2a473a9418357c2b2fc7a8/afd-verbotsverfahren-rechne-fest-damit-dass-da-noch-weiterverhandelt-wird.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T11:06:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "0a0fa1735493d573",
-   "k": "trading",
-   "titel": "Porsche vz Aktie News: Porsche vz gewinnt am Dienstagmittag an Boden - Finanzen.net",
-   "t": "Die Porsche-Vorzugsaktie legt am Dienstagmittag leicht zu.",
-   "e": "",
-   "tk": "P911",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc3U0VUxHaUtYY0l1NUZmcUE3cmppSHh1ZjJPR01UTHdxMEtZNjl2cjE1ZjZobUVvZXBVNWh6VXhTdlRCc2hGS25IRFNnNFNERHNaRFBJN1JMVk5MNmU5VWtxNEdleHQyRkhKZ001M2FxU3JidU5hLUtaQmpGV2RyQ0VxeW8wLUJTNmNaN2YweW00Zjg4elJITDFYZVVUQUFH?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-22T11:05:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "db5b8ab3e57eae21",
-   "k": "trading",
-   "titel": "K+S Aktie News: K+S reagiert am Mittag positiv - Finanzen.net",
-   "t": "Die K+S-Aktie reagiert am Mittag positiv.",
-   "e": "",
-   "tk": "SDF",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcC1wSDh0cjQyUW9taEhzWXJxWHZSREJPWklpVmpNbzJGTENESkN4cVl4aVZMUTgyLUJXdVJSYUZ1dm1wa0FyeEFRRmY5YzdBRm1CS3hVRDhJcVRQakZxQ2dDaEE0VGZBT0pjaTQ0ZnlpVzV3aHdCQ09SWjhSb3pfRmpBNVI1TU5zcEZsYg?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-22T11:05:03+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6563,7 +6568,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6628,7 +6633,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "Fox News Politik",
@@ -6701,7 +6706,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6731,7 +6736,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Google News Fed",
@@ -6739,9 +6744,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
