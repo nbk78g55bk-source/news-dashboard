@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-23T14:46:15.189513+00:00",
+ "aktualisiert": "2026-12-23T15:01:39.329702+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "130,90 €",
-   "delta": 0.4797590733431667
+   "wert": "131,43 €",
+   "delta": 0.8865907945721174
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,98 €",
-   "delta": -0.12490438350589717
+   "wert": "44,23 €",
+   "delta": 0.43375482933791787
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "229,65 €",
-   "delta": 1.3907284768212014
+   "wert": "230,25 €",
+   "delta": 1.655629139072845
   },
   {
    "name": "Bitcoin",
-   "wert": "46.490 $",
-   "delta": 2.536486664231645
+   "wert": "46.527 $",
+   "delta": 2.354179181992242
   },
   {
    "name": "Ethereum",
-   "wert": "1.491 $",
-   "delta": 1.2371453306410922
+   "wert": "1.492 $",
+   "delta": 1.3487263301064751
   },
   {
    "name": "Gold",
-   "wert": "3.599 $",
-   "delta": -0.22177386743095218
+   "wert": "3.597 $",
+   "delta": -0.2744448394677135
   },
   {
    "name": "EZB Zins",
@@ -55,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.337",
-   "delta": -0.16192539007167106
+   "wert": "7.344",
+   "delta": -0.06477143168464039
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.622",
-   "delta": -0.9873385637580001
+   "wert": "27.697",
+   "delta": -0.7216879338632354
   },
   {
    "name": "DAX",
-   "wert": "26.336",
-   "delta": 2.130181568044476
+   "wert": "26.377",
+   "delta": 2.2879356542779172
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,36",
-   "delta": 2.117647058823535
+   "wert": "16,83",
+   "delta": -1.000000000000012
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,01 %",
+   "wert": "5,02 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "46.490 $",
-   "delta": 2.536486664231645
+   "wert": "46.527 $",
+   "delta": 2.354179181992242
   },
   {
    "name": "Ethereum",
-   "wert": "1.491 $",
-   "delta": 1.2371453306410922
+   "wert": "1.492 $",
+   "delta": 1.3487263301064751
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": 1.4687493810399583
+   "delta": 1.4447730419099827
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,09 $",
-   "delta": -3.853446145373529
+   "wert": "81,15 $",
+   "delta": -3.7823055209897816
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,118 @@
   ]
  },
  "items": [
+  {
+   "id": "45f8133d6376c127",
+   "k": "welt",
+   "titel": "In Nordchina werden drei Fälle einer Mers-Infektion entdeckt. Das weckt Sorgen, denn der Erreger ist ein Verwandter des Coronavirus",
+   "t": "In Nordchina wurden drei Mers-Infektionen entdeckt. Bisher gibt es keine Hinweise auf einen größeren lokalen Ausbruch, die Ansteckungsquelle ist unklar.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/wissenschaft/mers-faelle-in-nordchina-gefahr-einer-neuen-pandemie-ld.10100263",
+   "quelle": "NZZ",
+   "zeit": "2026-12-23T14:58:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "e2fb5a085342c80f",
+   "k": "welt",
+   "titel": "Aristoteles schulte hier Alexander den Großen. 2300 Jahre später taucht ein prachtvolles Mosaik auf",
+   "t": "In Makedonien haben Ausgrabungen ein großes antikes Mosaik freigelegt. Laut Bericht soll Aristoteles dort den jungen Alexander vorbereitet haben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wissenschaft/article6b2b94965a25007e0a368b7d/archaeologie-prachtvolles-antikes-mosaik-in-der-schule-alexander-des-grossen-freigelegt.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-23T14:56:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "d85435d8cb4c8b19",
+   "k": "trading",
+   "titel": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+   "t": "Die Ethereum Foundation hat 17 KI-Modelle getestet, ob sie künftige Upgrades in fünf großen Ethereum-Clients umsetzen können.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+   "quelle": "The Block",
+   "zeit": "2026-12-23T14:55:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "4dc13ef00821670c",
+   "k": "finanzen",
+   "titel": "Rüstungsindustrie: Co-Chef von Drohnen-Startup Quantum verkündet Rückzug",
+   "t": "Florian Seibel, Mitgründer des Drohnen-Startups Quantum Systems, gibt seinen Posten als Co-Chef ab. Sven Kruck führt das Unternehmen ab Januar allein.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/quantum-ceo-co-chef-von-drohnen-startup-quantum-verkuendet-rueckzug/100280023.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T14:53:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "a19878df73cfb218",
+   "k": "trading",
+   "titel": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+   "t": "Ein Scheich aus den VAE hat seine 49-Prozent-Beteiligung an der Krypto-Firma World Liberty Financial der Trump-Familie aufgegeben, kurz vor dem Machtwechsel im Kongress.",
+   "e": "",
+   "tk": "WLFI",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-23T14:53:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "8f40260757f093fc",
+   "k": "finanzen",
+   "titel": "Dow, S&P 500, Nasdaq: US-Börsen starten positiv in den vorweihnachtlichen Handel",
+   "t": "Die US-Börsen starten vor Weihnachten positiv. Mögliche Exportbeschränkungen für die Technologiebranche bleiben ein Thema.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-starten-positiv-in-den-vorweihnachtlichen-handel/100279949.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T14:53:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "7bcf24e9851406d4",
+   "k": "deutschland",
+   "titel": "Steuern: Eine Vermögensteuer ab 100 Millionen Euro, die die Wirtschaft nicht trifft: Kann das gehen?",
+   "t": "Die Grünen wollen eine Vermögensteuer ab 100 Millionen Euro, die die Wirtschaft nicht belasten soll. Der Beitrag prüft, ob das Konzept umsetzbar ist.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/steuern-eine-wirtschaftsfreundliche-vermoegensteuer-kann-das-klappen/100278429.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T14:44:29+00:00",
+   "tag": null
+  },
   {
    "id": "6f167f403a64cb54",
    "k": "finanzen",
@@ -249,6 +361,38 @@
    "tag": null
   },
   {
+   "id": "6da91132b9002310",
+   "k": "trading",
+   "titel": "TransDigm Group Incorporated Completes Acquisition of Woodward Product Lines - Nasdaq",
+   "t": "TransDigm hat die Übernahme von Produktlinien von Woodward abgeschlossen.",
+   "e": "",
+   "tk": "TDG",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLVRaTFZjdlk4TzBLRnFWX3pOZ0hzc2tXM21BRmpIMGtWajhOaGZXS3JzLWFxTWVJTDhjV2xiOHc2T05pN05YVmdaMEFZTzlweEFrb0ZlR2ZhanVHdUVwbWZUM1ViWGVFRjBZbGxEaGxVWkUySnM3dVlnNVVYb0NoLURaWi1MWUx6NFE3TnpBMTMyak1BYXQ3RkZLUEdhN1BkNUI2OTFuQjY?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-23T14:28:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "886bd1ffda378795",
+   "k": "trading",
+   "titel": "Uxin Limited Announced Receipt of Minimum Bid Price Notice from Nasdaq - Nasdaq",
+   "t": "Uxin hat vom Nasdaq eine Mitteilung über die Unterschreitung des Mindestgebotspreises (Minimum Bid Price) erhalten.",
+   "e": "",
+   "tk": "UXIN",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVjV1I1U1ZYeDdtTG1EcEJ3Yl95c3B6Q2EzOTdFSVVFa2N5UnR4cC1wcWdZQUNFbFRtdnVnQlo3b1dPN1AyOFpqTTFCRWpRdnBONVJVNWNrelp0X29oaVZFNVNURmxPRk4yMjJSSl81TkZJZmh4Vno0aWxKYWhVTi1GUDV2R3Z4d2lpVWYtbFR6RHphV29kb1pn?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-23T14:28:00+00:00",
+   "tag": null
+  },
+  {
    "id": "e5e047f7749edd30",
    "k": "finanzen",
    "titel": "U.S. Inflation Rate Hit 3.8% In November - TradingView",
@@ -262,6 +406,22 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSlhwUVhHY3NaSnpXQWFrMUo0Ml9ybFpGSnhsTzJnRWZsTGRfTVA2QUNUYnY5TjRvcnoyQUZJTVVNaE9lbGNCTzI0eVZIeDU1eXVTRDVGbkJJLVVpQ3lfUmVkbEo2Yk1TaWo3VVBOVTA5ZktpRFJpd0JMOFh3NGkyVGRHcGZkbVoxdHJ5V2F1TFE4ZDFycHZfTlYzdUt6WUk?oc=5",
    "quelle": "TradingView",
    "zeit": "2026-12-23T14:25:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6777d8d17ec7563a",
+   "k": "trading",
+   "titel": "SAP-Aktie: Kursrally, KI-Strategie und 10.000 Stellen weniger? - WirtschaftsWoche",
+   "t": "Die SAP-Aktie ist zuletzt stark gestiegen. Thematisiert werden die KI-Strategie und ein möglicher Abbau von rund 10.000 Stellen.",
+   "e": "",
+   "tk": "SAP",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSG1UaldlUUwyRE1MdWtIYjJqT1RxN0htT2JZYVlyUW83VWlVbGdqcC1mNUtzQjZLNnduSklJNG5iNUM3T0JPaUd6eElxYzlYa190QWhtQjRyOXNuZWJQU084YWgzZ25VWWozWjRKVGZlcEhlQ2JhQ3N5aEU0UkpKVncwTmhlWkNydXdXeVNETG51UGFVU2dvTjdzNzhsUVZmMUpCby1FX1JfamE0VWc?oc=5",
+   "quelle": "WirtschaftsWoche",
+   "zeit": "2026-12-23T14:21:35+00:00",
    "tag": null
   },
   {
@@ -2089,7 +2249,8 @@
    "link": "https://www.faz.net/aktuell/politik/inland/in-der-sicherheitspolitik-loeste-die-regierung-ihre-reformversprechen-ein-accg-201798605.html",
    "quelle": "FAZ",
    "zeit": "2026-12-23T11:37:52+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "58b6a5834f76ad73",
@@ -6393,166 +6554,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-23T02:41:23+00:00",
    "tag": null
-  },
-  {
-   "id": "50bc6027305f6b7a",
-   "k": "finanzen",
-   "titel": "Citi: 2027 FX Outlook Hawkish Fed, AI Buildout Momentum Expected to Continue Supporting USD - AASTOCKS.com",
-   "t": "Citi erwartet für 2027 einen restriktiven Kurs der Fed und anhaltende KI-Investitionen, die den US-Dollar stützen sollten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BWGtuQThfRmdtenJKZUZFVDJoeGU4VnJMZ0JVeGNvWVJRTmFqVUdxMzFqVnprZS1jcHIwQmw2Q01IV2pHZkRGeVV0RS1qblYyek5iZ1VoQVM5U3pnb0lhcUwyUjNWY18xMlExZ2QxeFI?oc=5",
-   "quelle": "AASTOCKS.com",
-   "zeit": "2026-12-23T02:27:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "044b8b164b67e528",
-   "k": "finanzen",
-   "titel": "Uneinheitliche Goldpreise: Festerer Dollar und Fed-Zinssorgen belasten das Edelmetall - Investing.com Deutsch",
-   "t": "Der Goldpreis zeigt sich uneinheitlich. Ein fester Dollar und Sorgen um die Zinspolitik der US-Notenbank Fed belasten das Edelmetall.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOazM2YVd0QnFpSWkxaFVCNDNOWmlOUHJJdGVJN2hSV0c1S3hwVFd0QkExaHJvd202RDc2Vk11a2FMSUk5VnJ2ZmxIVGRSTnIxT004OS04VVNkRk03MDRoMFFGYm0xOFJnSUg0WVBDZy1CTW5tX2lSMUEwYW9rcENYcUY5dkdRbFJMclIzVVNwM2phUW56OHhkaG5rb1JRVDYtR0FBbUNWZDNzLUI2Yl9MSWpqN043WmRzUmtzdWtXTFM4Z0prZmkzMVJpZUZaUE5xZ1hSUE9GUlV5N29PR19uWHZxcw?oc=5",
-   "quelle": "Investing.com Deutsch",
-   "zeit": "2026-12-23T02:15:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "94be57deda8fde9e",
-   "k": "trading",
-   "titel": "MasTec, Inc. Announces Retirement of Director Robert J. Dwyer - Nasdaq",
-   "t": "MasTec gibt den Ruecktritt von Verwaltungsratsmitglied Robert J. Dwyer bekannt.",
-   "e": "",
-   "tk": "MTZ",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV0ZaVlJtU3RtZzlmSGpvRnZiS3pvNjdWM0VKazhkNzFjUGtPSHl4aDhOSm13U1V4NTViQndGRG1Zd0g5OEdEWVNQb1l1cUk1V0VOZE9OMWNzb0wwcGNVc2ZuOEUzZl9xejdhYzlLMnNuMDBqb1JSaW1DV013Y016emhxczc1RnBVS0xXYnRmcXE?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T02:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "b9f1471b3203ed44",
-   "k": "finanzen",
-   "titel": "Banken melden der EZB doppelt so viele Cybervorfälle - nachrichten.fr",
-   "t": "Banken melden der EZB laut Bericht doppelt so viele Cybervorfälle wie zuvor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaXk5U0MzQkdhbU9OTHZzX1Bhb3JqRGNLd2ZBUzdsM3VjUGRXdWtSYzFwQ0IxWE9yMEJDQTgtbV92QzV2dWtlVXdrazZ6dVg3cEZzM1dwTjB0UGxLeHNzMjA3RzhzRUszdXRfM2ZBakgzZWZSNkJRRXFXYjREWVRTTUJjTQ?oc=5",
-   "quelle": "nachrichten.fr",
-   "zeit": "2026-12-23T02:02:03+00:00",
-   "tag": null
-  },
-  {
-   "id": "88cb6f3628b9563b",
-   "k": "usa",
-   "titel": "Commerce Balked on Blacklisting Dozens of Firms Including Megaspeed",
-   "t": "Laut Bericht hat das US-Handelsministerium die Sperrung (Blacklisting) mehrerer Dutzend Firmen, darunter Megaspeed, verzögert, obwohl ein interbehördliches Gremium sie empfohlen hatte. Dies hat zu Differenzen zwischen den Behörden geführt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-23T02:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "37fbd45feeccf66c",
-   "k": "trading",
-   "titel": "Ellington Financial Inc. Announces Estimated Book Value Per Common Share as of November 30, 2026 - Nasdaq",
-   "t": "Ellington Financial hat den geschätzten Buchwert je Stammaktie zum 30. November 2026 veröffentlicht.",
-   "e": "",
-   "tk": "EFC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWV6cHBhYjFwLTZDWGRNeUxtUWdMamE1Mk53aGxTVUhaQ2dxTWVjR3UteXVpSmdFcVdFOGRhNUhRWXQwS20zQkQ0c0lWRlo2S3BaZmpTLTRNUlZfTTVtbUNvRXdSa1lDQ1FibHhwVUp4bE9ZOHRra3EzdVlNcUFHY0dmV3FIanhHaGprRm1RWTVDbjFZXy1XUkt2U243MndGS0dPTVpFcjFIMzlmN3BYNW1STHU0YWs?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T01:58:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "f97a2177d18ef758",
-   "k": "trading",
-   "titel": "Maison Solutions Inc. Adjourns Special Meeting of Stockholders to January 12, 2027 - Nasdaq",
-   "t": "Maison Solutions hat seine außerordentliche Hauptversammlung auf den 12. Januar 2027 vertagt.",
-   "e": "",
-   "tk": "MSS",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdlBBNzk3YktRc2Z0S1VjT0V5Y3dQYmdQd1NueWdoTFd0TmxWelNVSVhobTR3SmhyTm5MT0pRcU9NcDRLREx5YlJCYlpOZHZLSUFUS1VLdy0xTGhicm9lU0lyYTdBSTBEeVBYenZfb3dfUHZia29QdkNtdjM5REZmSWhHVFFRdUFMQ0dYVnFqTjA3aWZNWmxFcmRsS0hNcnBMcllpVzMwTnhPQQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T01:58:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "2c8d6f700f279cb8",
-   "k": "trading",
-   "titel": "Gelteq Limited Enters into At The Market Offering Agreement on December 22, 2026 - Nasdaq",
-   "t": "Gelteq Limited hat am 22. Dezember eine At-the-Market-Vereinbarung geschlossen, die den Verkauf neuer Aktien über den offenen Markt ermöglicht.",
-   "e": "",
-   "tk": "GLTQ",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSU1xTWZIUm1kS0FHdGpHMTdQdVc5eTVScE1TbGJjdHZfWFk2dVM3cG9xSWtJMGxmUFNqNEpnRUlZdllCMlo2UzNnaEpNT3dXWnV6LXllMHdkRGtwSGY5MVluWTIxTUpMWmxBbXpIWV9nRGNSTEd2Z1hwNnQzdjZSanNDcFBOVWdjWm1jMU9hUXd5TXhWUld5M3hLdTY?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T01:58:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "0f249935e3146f97",
-   "k": "finanzen",
-   "titel": "Corn Gives Gains Back on Tuesday - Nasdaq",
-   "t": "Mais hat am Dienstag die zuvor erzielten Kursgewinne wieder abgegeben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mZFpfTktmbWZlRmMwU3FLMmtROXJCZ1dHMHhTdXdKeHRIOEktOXFvRzB5d05MSV9QcE9pOHAteW1MR3ZTU1pOTDBxTTJTbW4xekxNMEY0ZFhKUHVJVF9fQkhPS0FXUGpoNWFaUlZn?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T01:54:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "4c989837be854145",
-   "k": "usa",
-   "titel": "Vertrag mit US-Behörde: Trump will sich Hauptsitz des Roten Kreuzes einverleiben - RP Online",
-   "t": "Laut Bericht will die Trump-Regierung über einen Vertrag mit einer US-Behörde den Hauptsitz des Roten Kreuzes übernehmen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTU1GckItSWxLbnZucENydmRMNDY3NVZFT0hjSXVsZTlFVWg0dWF0SzNRUmNiMlhtVGgtTTBaT2xkUEJxaHBBR0RxOElmNTRZS1E2em9HLXZGeGxtUmRNVnNuVEdBbng1NU1QSDlUZE9HRWtab2RSanRQRUZUd2RwcGQwSjR1ckUtZEFObU1KbnhkNC1BeXVybXNHY0lCNEJhcUd5YTRLTVlTY1k?oc=5",
-   "quelle": "RP Online",
-   "zeit": "2026-12-23T01:47:06+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6575,7 +6576,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 13
+    "n": 12
    },
    {
     "name": "Welt",
@@ -6666,7 +6667,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "Yahoo Finance",
@@ -6702,13 +6703,14 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 9
+    "n": 8
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6718,27 +6720,30 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 35
+    "n": 36
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 21
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Google News Fed",
