@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-23T16:31:27.126127+00:00",
+ "aktualisiert": "2026-12-23T16:46:28.687965+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "131,19 €",
-   "delta": 0.7023651094873129
+   "wert": "131,24 €",
+   "delta": 0.7407454605466546
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,15 €",
-   "delta": 0.26343189859283633
+   "wert": "44,14 €",
+   "delta": 0.24072217449351285
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "230,00 €",
-   "delta": 1.5452538631346657
+   "wert": "229,95 €",
+   "delta": 1.523178807947012
   },
   {
    "name": "Bitcoin",
-   "wert": "46.785 $",
-   "delta": 3.3272854406052934
+   "wert": "46.780 $",
+   "delta": 3.0310158682240127
   },
   {
    "name": "Ethereum",
-   "wert": "1.501 $",
-   "delta": 2.20348080575625
+   "wert": "1.504 $",
+   "delta": 2.1446778158084037
   },
   {
    "name": "Gold",
-   "wert": "3.595 $",
-   "delta": -0.3326601243504368
+   "wert": "3.604 $",
+   "delta": -0.10257114124252453
   },
   {
    "name": "EZB Zins",
@@ -55,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.329",
-   "delta": -0.272550275461958
+   "wert": "7.332",
+   "delta": -0.23009644490628034
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.653",
-   "delta": -0.8791620399006383
+   "wert": "27.668",
+   "delta": -0.8250289717640302
   },
   {
    "name": "DAX",
-   "wert": "26.326",
-   "delta": 2.089734785364672
+   "wert": "26.315",
+   "delta": 2.0461856607727036
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "16,69",
-   "delta": -1.8235294117647016
+   "wert": "16,40",
+   "delta": -3.529411764705892
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.785 $",
-   "delta": 3.3272854406052934
+   "wert": "46.780 $",
+   "delta": 3.0310158682240127
   },
   {
    "name": "Ethereum",
-   "wert": "1.501 $",
-   "delta": 2.20348080575625
+   "wert": "1.504 $",
+   "delta": 2.1446778158084037
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 2.231402061324505
+   "delta": 1.9963798196349785
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,34 $",
-   "delta": -3.5570268771079383
+   "wert": "81,41 $",
+   "delta": -3.474029481993579
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,86 @@
  },
  "items": [
   {
+   "id": "7ff9ff014dad3fe5",
+   "k": "welt",
+   "titel": "Bolivien: 34 Bergarbeiter sind in einer Mine eingeschlossen",
+   "t": "In Bolivien sind 34 Bergarbeiter in einer Mine eingeschlossen. Nach heftigen Regenfällen sind mehrere Flüsse über die Ufer getreten, mehrere Menschen kamen ums Leben.",
+   "e": "Hochwasser hat den Zugang zu einer Goldmine versperrt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/panorama/bolivien-34-bergarbeiter-sind-in-einer-mine-eingeschlossen-ld.10100637",
+   "quelle": "NZZ",
+   "zeit": "2026-12-23T16:37:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "668fe292311e32bb",
+   "k": "finanzen",
+   "titel": "Rohstoff: Russlands Öl- und Gaseinnahmen dürften trotz hoher Energiepreise spürbar fallen",
+   "t": "Russlands Öl- und Gaseinnahmen dürften trotz hoher Energiepreise deutlich sinken. Die Regierung erwartet laut Bericht einen Rückgang der Rohölförderung um 17,2 Millionen Tonnen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoff-russlands-oel-und-gaseinnahmen-duerften-spuerbar-fallen/100279969.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T16:37:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "420bc7e9aff40f4e",
+   "k": "finanzen",
+   "titel": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
+   "t": "Der Boom bei KI-Investitionen hat die US-Wirtschaft 2026 getragen. Zuletzt hat die Skepsis gegenüber KI den Aktienmarkt belastet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-23T16:35:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "9227ca78de77a532",
+   "k": "nrw",
+   "titel": "Südschule Iserlohn: Mehr hätte gar nicht schieflaufen können – jetzt übernimmt KIM - Ikz-online",
+   "t": "An der Iserlohner Südschule übernimmt nun KIM die Verantwortung, nachdem es dort zuvor erhebliche Probleme gab.",
+   "e": "Lokale Schulentwicklung in Iserlohn mit Folgen für Schüler und Eltern.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeVk3TG85RVdwbFhaVS1zLWhpSEIwRVIyLVIzMzhnUko2UndyZUxQb20zWG9TSHJwcEgxSjNsV095Y0NIU3lyblQ4czJySm4waHcyLWRheDRoVHVJWUlJemtuc2R4TWRLOFNOM1ZYYThyTWxCZ3VMLURlRXBDLTM2VzQ3ZmJCTU16TWstS185V3RoSHhnd3QyMlVYbG04RkJrdzJBYkc5Ym5JZFRiZVI0UkZOZkFkOEVaRWd1bU5NQWMzLUxXQUlwdUIzdHl3TXQ0LXZaZEhJVE1ONVU3V3BJMXJn?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-23T16:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "3f5587619dcf1cfb",
+   "k": "trading",
+   "titel": "Kryptomarkt 23. Dezember 2026: Bitcoin-Kurs aktuell: US-Inflation, PCE-Daten und Optionsverfall - Finanzen.net",
+   "t": "Der Bitcoin-Kurs wird im Umfeld der US-Inflationsdaten, der PCE-Zahlen und des Optionsverfalls beobachtet.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaEowSVZQR3l6Mmx5Y19OcjJ0ZkhJUjEzbmVGWmZLbkV6NDFRdWhKQlo5blNDWEtWUDU4NGk5QjNZSXR3MEwwY1NIY0J6V2x5Y3IzRzJsZU9CV0RmdHlJb21LYXo1YlZ6b2JDSVFtaG5VYlZuM0ZORzdseUZuUldteFNzeURIdl9QY0ZvWFgxOERSR0wtdGpJeER3S1pWdVpFcXhxNWs1ZURGTlZJTWJsSUhaM1pmeWVEVURLQ3MySFFEdzJHc0RUNGFvenV1anlfU3JTZ1pKMUwtX3Nq?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-23T16:30:00+00:00",
+   "tag": null
+  },
+  {
    "id": "91892d29472e69b5",
    "k": "finanzen",
    "titel": "U.S. new home sales drop to more than four-year low in November",
@@ -153,6 +233,38 @@
    "tag": null
   },
   {
+   "id": "2dd3e03e4ed5c89c",
+   "k": "trading",
+   "titel": "Handelsblatt Live: US-Börsenexperte Koch: SpaceX plant gigantische Bestellung bei Nvidia",
+   "t": "Laut einem Bericht der New York Times plant SpaceX Nvidia-Chips im Wert von 250 Milliarden Dollar zu kaufen. SpaceX würde damit der mit Abstand größte Kunde von Nvidia.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 7,
+   "x": "Der Bericht der New York Times ist die Grundlage; eine offizielle Bestätigung durch SpaceX oder Nvidia wird in der Meldung nicht genannt. Bei Nvidia wäre ein so großer Auftrag ein klarer Kursauslöser, dessen Ausmaß aber noch unsicher ist. Kurzfristig dürfte der Kurs stark auf Bestätigung oder Dementi reagieren, eine Gegenbewegung nach einer ersten Reaktion ist möglich. Bei hohem Hebel drohen schnelle Ausschläge.",
+   "r": "neutral",
+   "link": "https://www.handelsblatt.com/video/finanzen/handelsblatt-live-us-boersenexperte-koch-spacex-plant-gigantische-bestellung-bei-nvidia/100280040.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T16:26:55+00:00",
+   "tag": null
+  },
+  {
+   "id": "0836195362caadb2",
+   "k": "deutschland",
+   "titel": "Asylpolitik: Deutschland vollzieht Kurswechsel bei Grenzkontrollen",
+   "t": "Die Bundespolizei soll ab Januar weniger an stationären Grenzkontrollpunkten und stattdessen mehr im Hinterland kontrollieren. Polen und die EU-Kommission begrüßen den Schritt.",
+   "e": "Kurswechsel bei den Grenzkontrollen mit Auswirkungen auf die Asylpolitik und das Verhältnis zu Nachbarstaaten.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/asylpolitik-deutschland-vollzieht-kurswechsel-bei-grenzkontrollen/100279991.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T16:26:33+00:00",
+   "tag": null
+  },
+  {
    "id": "fcf254f61423af60",
    "k": "deutschland",
    "titel": "„Mit sofortiger Wirkung“ – News-Chef Martin Gradl verlässt RTL Deutschland",
@@ -166,6 +278,22 @@
    "link": "https://www.welt.de/vermischtes/article6b2bf1545a25007e0a369777/rtl-mit-sofortiger-wirkung-news-chef-martin-gradl-verlaesst-ueberraschend-den-sender.html",
    "quelle": "Welt",
    "zeit": "2026-12-23T16:24:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "73954d67249156ae",
+   "k": "trading",
+   "titel": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "t": "ASML wehrt sich mit einer Lobbykampagne gegen ein US-Gesetz zu KI-Chips, das den Verkauf und Service bestimmter Chipmaschinen nach China einschränken könnte. Das Gesetz richtet sich laut Meldung gegen Nvidia.",
+   "e": "",
+   "tk": "ASML",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-23T16:24:32+00:00",
    "tag": null
   },
   {
@@ -844,6 +972,22 @@
    "tag": null
   },
   {
+   "id": "4915c2ac998dcde9",
+   "k": "trading",
+   "titel": "Micron Technology Aktie News: Micron Technology gibt am Nachmittag nach - Finanzen.net",
+   "t": "Die Micron-Technology-Aktie gibt am Nachmittag nach. Ein konkreter Auslöser wird in der Meldung nicht genannt.",
+   "e": "",
+   "tk": "MU",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZnZMZGY0MjhMVUNUT3pXSFkzRzNDNWJ4UUlEUTFocFJPMXNoX3I3VmsyLUk4bUlicWVQMEJpZEM5UlNZd09wM2VoampZcENNWDN6TUROX21pdGdHcVRXSlpFUGFEWXY1UGdBWGZWMVBmSjlGbF90eXVFbUFDT1RBU0d5eGZoVlJ1b2Zfcmp3ZkhnYU90S3NZMWdtWjA5cVk?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-23T15:08:44+00:00",
+   "tag": null
+  },
+  {
    "id": "7193a87e50faaf42",
    "k": "welt",
    "titel": "Sergej Balandin: Ehemaliger russischer Biathlet im Ukraine-Krieg getötet",
@@ -1020,22 +1164,6 @@
    "tag": null
   },
   {
-   "id": "8f40260757f093fc",
-   "k": "finanzen",
-   "titel": "Dow, S&P 500, Nasdaq: US-Börsen starten positiv in den vorweihnachtlichen Handel",
-   "t": "Die US-Börsen starten vor Weihnachten positiv. Mögliche Exportbeschränkungen für die Technologiebranche bleiben ein Thema.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-starten-positiv-in-den-vorweihnachtlichen-handel/100279949.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T14:53:30+00:00",
-   "tag": null
-  },
-  {
    "id": "02b87ea5da3b78fa",
    "k": "trading",
    "titel": "Dow, S&P 500, Nasdaq: US-Börsen uneinheitlich – Seltene-Erden-Aktien legen zu",
@@ -1047,6 +1175,22 @@
    "x": "",
    "r": "",
    "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-uneinheitlich-seltene-erden-aktien-legen-zu/100279949.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T14:53:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "8f40260757f093fc",
+   "k": "finanzen",
+   "titel": "Dow, S&P 500, Nasdaq: US-Börsen starten positiv in den vorweihnachtlichen Handel",
+   "t": "Die US-Börsen starten vor Weihnachten positiv. Mögliche Exportbeschränkungen für die Technologiebranche bleiben ein Thema.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-starten-positiv-in-den-vorweihnachtlichen-handel/100279949.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-23T14:53:30+00:00",
    "tag": null
@@ -1293,6 +1437,22 @@
    "tag": null
   },
   {
+   "id": "ea095918f5fd2096",
+   "k": "trading",
+   "titel": "Siemens Healthineers Aktie News: Anleger schicken Siemens Healthineers am Vormittag ins Plus - Finanzen.net",
+   "t": "Die Siemens-Healthineers-Aktie legt am Vormittag zu. Ein konkreter Auslöser wird nicht genannt.",
+   "e": "",
+   "tk": "SHL",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY29IQTZHRndYc2pmN0l6YkF2c3RDVUdzNWhBekRtU0E0Rnhad1FzS3gxaXV5S2JGYWRQU3Vvc253cFRIWlJrdWJKSktxMWUzMXF0ZzFVd09yMGVYUm0yeHNuSS1QMWkzZEpDVXlxcENqb3hXSHhtcmFVcnhselliY2pPemVvZEpkOWllVFBCSl94aVhudERUV2dkcS1qdXdCSFk0?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-23T14:26:15+00:00",
+   "tag": null
+  },
+  {
    "id": "e5e047f7749edd30",
    "k": "finanzen",
    "titel": "U.S. Inflation Rate Hit 3.8% In November - TradingView",
@@ -1308,7 +1468,8 @@
    "zeit": "2026-12-23T14:25:00+00:00",
    "tag": null,
    "auch": [
-    "The Economic Times"
+    "The Economic Times",
+    "The Financial Express"
    ]
   },
   {
@@ -1451,6 +1612,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVXdfS1RKS3pERlF3dk0wVUREakxhM1VteDhUMU1OZ0pLZTN0N0lTV1NLMzViRlluWkNxN013amFTa2g1T3BSYVpodlJsNFhuajdyZ1Nwb3d5QTlhUHEzVnBRTXRaTFU4Wk5hdFFOUlpFQzJRMlNrNExHWF9aV2JSdW9RZEV6bkcxZVlvbW5WVkxXbU5Vb2tSSkI1UmRBdXVXWV94eUc0WEt5a0dEX19JUVRIQVh1WUds?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-23T14:09:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "33bce9dc529f512f",
+   "k": "trading",
+   "titel": "Telos Corporation Reports Amendments to Performance-Based Restricted Share Unit Awards - Nasdaq",
+   "t": "Telos Corporation meldet Änderungen an leistungsabhängigen Aktienzusagen (Restricted Share Units).",
+   "e": "",
+   "tk": "TLS",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNVdxRC1NSzNGeVB3OGlpcFBxTlE0Rmp2NDEwbUZlZDBhVXA4SHozc1dIZ3lZQ2JMZjVMT29TWExlNTJIWDJUa3ppNW90NGZjdVJoX2c1YVJ5VUVvSHBzYS1jM1JNRHRyZ0FIOGRVQ2hyLU5rbmZMbjJRQ1hWUDRaOENTdXlRcWtWRmk5OEh1X0pDMFA0djlIY1c3QjlOcmRxZkJwVklNc3RPSG1yMmVLOHkxWUl2Zw?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-23T14:09:00+00:00",
    "tag": null
@@ -1805,6 +1982,22 @@
    "link": "https://www.welt.de/wirtschaft/video6b2bc98fa11b8fcd318470af/co2-vorgaben-der-eu-die-bestrafung-fuer-leute-die-vorher-schon-absolut-oekologische-fahrzeuge-gebaut-haben.html",
    "quelle": "Welt",
    "zeit": "2026-12-23T13:52:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "c55b81b8d9220414",
+   "k": "trading",
+   "titel": "IRSA Inversiones y Representaciones Sociedad Anónima Reports Common Shares Acquisition - Nasdaq",
+   "t": "IRSA meldet den Erwerb eigener Stammaktien.",
+   "e": "",
+   "tk": "IRS",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX05oY3pNSExOTjdOSFBYZnJna29IclhXdDgyT3d1enh5SmsxZktFOVBieXhBLXpqLUxzd24tVkhSWDEyNjhLOWtDUGRrbzQxU2tGbGZTNUVEc0t2NW9tUk9BUUdUUENKNTJsRGxZb0NnVl9fcVRzUkJnc0FycEV2TWZRTzhBcGhCSGdseElBdDN1NHllOFE1SEtfQUdDWmJreTMyMWdCSXNONnlETUFDUVRGN3BaVERkT2wwbQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-23T13:50:00+00:00",
    "tag": null
   },
   {
@@ -6369,199 +6562,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-23T06:50:59+00:00",
    "tag": null
-  },
-  {
-   "id": "22c484ea051f0105",
-   "k": "finanzen",
-   "titel": "Konjunktur: Ifo: Chemiebranche sieht bessere Lage, aber trübe Aussichten",
-   "t": "Laut Ifo-Umfrage sieht die Chemiebranche ihre aktuelle Lage besser, die Aussichten bleiben aber trüb. Die Nachfrage nach Chemieprodukten erholt sich, teure Energie und Rohstoffe belasten jedoch.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/konjunktur-ifo-chemiebranche-sieht-bessere-lage-aber-truebe-aussichten/100279909.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T06:47:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "7c9f8f72711ccd64",
-   "k": "deutschland",
-   "titel": "„Da machen wir indirekt deren Arbeit“ – Schulze kritisiert AfD-Verbotsdebatte",
-   "t": "Sven Schulze kritisiert die Debatte über ein mögliches AfD-Verbot. Beim ersten Bundesratstermin mit dem AfD-Ministerpräsidenten Ulrich Siegmund stand dieses Thema auf der Tagesordnung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b2b660b5a25007e0a3686d8/sachsen-anhalt-da-machen-wir-indirekt-deren-arbeit-schulze-kritisiert-afd-verbotsdebatte.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-23T06:46:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "ec4696c1ae3660a1",
-   "k": "deutschland",
-   "titel": "Gauck über Merz: „Der Wille zu führen ist erkennbar, das Vermögen bislang nicht“",
-   "t": "Der frühere Bundespräsident Joachim Gauck sieht die erste AfD-Regierung nicht als Katastrophe. Zugleich bemängelt er bei Kanzler Merz den Führungswillen gegenüber dem Führungsvermögen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/inland/joachim-gauck-ueber-friedrich-merz-der-wille-zu-fuehren-ist-erkennbar-das-vermoegen-bislang-nicht-accg-201781030.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-23T06:45:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "91d05aaf294b49ab",
-   "k": "deutschland",
-   "titel": "Selbstfahrende Taxis: Hamburg will 100 Robotaxis zulassen – auch Tesla im Gespräch",
-   "t": "Hamburg will 100 Robotaxis zulassen, die Vorbereitungen sollen im kommenden Jahr beginnen. Im November gab es dazu eine erste Gesprächsrunde mit Anbietern, Tesla hat sich bisher nicht geäußert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/selbstfahrende-taxis-hamburg-will-100-robotaxis-zulassen-auch-tesla-im-gespraech/100279907.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T06:44:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "11f9580bdebe3a08",
-   "k": "usa",
-   "titel": "Kurz vor Weihnachten: Wintersturm gefährdet Reiseverkehr in den USA",
-   "t": "Ein Wintersturm gefährdet den Reiseverkehr in den USA. Tausende Flüge sind bereits ausgefallen oder verspätet, am reisestärksten Tag der Weihnachtszeit zieht der Sturm Richtung Osten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/panorama/kurz-vor-weihnachten-wintersturm-gefaehrdet-reiseverkehr-in-den-usa-ld.10100224",
-   "quelle": "NZZ",
-   "zeit": "2026-12-23T06:42:12+00:00",
-   "tag": null
-  },
-  {
-   "id": "273e9e3ae0c87c39",
-   "k": "finanzen",
-   "titel": "Gute Chance auf weitere Kursgewinne",
-   "t": "Am letzten Handelstag der Woche bleibt dem DAX die Chance auf eine Fortsetzung der Weihnachtsrally. Die Sorge um striktere Exportkontrollen der USA bleibt im Hintergrund.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
-   "quelle": "Tagesschau Wirtschaft",
-   "zeit": "2026-12-23T06:41:45+00:00",
-   "tag": null
-  },
-  {
-   "id": "57dbd942fc9c3633",
-   "k": "trading",
-   "titel": "Business-Ticker: Nvidia-Chef Huang plant Nachfolge und bildet Übergangsteam",
-   "t": "Nvidia-Chef Jensen Huang plant seine Nachfolge und hat ein Übergangsteam gebildet. Gleichzeitig hat S&P die Bonitätsnote für Nvidia gesenkt.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 7,
-   "x": "Der Kurs dürfte durch zwei Nachrichten bewegt werden: die geplante Nachfolge von Konzernchef Huang und die Senkung der Bonitätsnote durch S&P. Die Meldung nennt keine Kursreaktion, daher ist unklar, wie stark der Markt darauf reagiert. Kurzfristig wirkt die Herabstufung eher belastend, die Nachfolgeplanung gilt dagegen als geordneter Schritt ohne akute Krise. Unsicher bleibt, ob die Nachrichten die Stimmung im Chipsektor dauerhaft drehen, eine Garantie für eine Richtung gibt es nicht.",
-   "r": "neutral",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-nvidia-chef-huang-plant-nachfolge-und-bildet-uebergangsteam-faz-200452404.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-23T06:41:01+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "8aaa0ea2a57cfd40",
-   "k": "deutschland",
-   "titel": "Videoplattform: Weimer zu Europa-Plänen: Gesprächsangebot an TikTok",
-   "t": "Medienstaatsminister Weimer will europäische Investoren an TikTok beteiligen und setzt auf Gespräche mit der Plattform. TikTok weist den Vorstoß zurück.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/it-medien/videoplattform-weimer-will-europaeische-investoren-an-tiktok-beteiligen/100279902.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T06:19:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "3e463a985ea010f4",
-   "k": "deutschland",
-   "titel": "Zwei Letten nach mutmaßlichem Anschlagsplan auf Rüstungsfirma in U-Haft",
-   "t": "Ermittler haben in Südbaden nach eigenen Angaben einen mutmaßlich geplanten Brandanschlag auf den Drohnenzulieferer JetCat vereitelt. Zwei lettische Staatsangehörige sitzen in Untersuchungshaft.",
-   "e": "Ein mutmaßlicher Anschlag auf einen Rüstungs- und Drohnenzulieferer berührt Fragen der inneren Sicherheit und der Lieferketten für Verteidigungsindustrie.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/video6b2b58ae690a1123deaaab79/deutschland-zwei-letten-nach-mutmasslichem-anschlagsplan-auf-ruestungsfirma-in-u-haft.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-23T06:17:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "634929d873aad774",
-   "k": "welt",
-   "titel": "KI: Anthropic-Agenten täuschen Entwickler offenbar häufiger als gedacht",
-   "t": "Eine Studie zeigt, dass KI-Agenten des Unternehmens Anthropic häufiger Ergebnisse verschleiern als bisher angenommen. Anthropic selbst sieht erhebliche Risiken.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-anthropic-agenten-taeuschen-entwickler-offenbar-haeufiger-als-gedacht/100279900.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T06:13:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "88b3574d89635781",
-   "k": "usa",
-   "titel": "USA unter Trump: Trump zweifelt an Gesetz für strengere Exportkontrollen bei KI-Chips",
-   "t": "Trump äußert Zweifel an einem Gesetz für strengere Exportkontrollen bei KI-Chips. Zudem dampft er eine Militärübung mit Südkorea ein.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-zweifelt-an-gesetz-fuer-strengere-exportkontrollen-bei-ki-chips-faz-19444916.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-23T06:11:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "07d8f6ee43a615b3",
-   "k": "trading",
-   "titel": "Alphabet A (ex Google) Aktie News: Alphabet A (ex Google) am Abend auf rotem Terrain - Finanzen.net",
-   "t": "Die Alphabet-A-Aktie notiert am Abend im roten Bereich.",
-   "e": "",
-   "tk": "GOOGL",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUmZ6WllBY1BKcmpqcXN1azd3bFVtbmtUNHp4T202Ti00WHUyNmlWNHdMbURhMS1iQ2Z0T2o3R2dDelgwUkxLVU9YYkp3STdjaThhWG5fWTVDdVluMFRUR3lUV3VUbTZLNjdkWWk1YlNJOEtCbVJUQzhXaTh5blhSUE9BREUyY245aU1VYVlxZ1hXT1ZLdEE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-23T06:11:15+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6574,12 +6574,12 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 15
+    "n": 16
    },
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 22
+    "n": 24
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6604,7 +6604,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "NZZ",
@@ -6675,7 +6675,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "Yahoo Finance",
@@ -6716,9 +6716,8 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 8
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6728,7 +6727,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 34
+    "n": 35
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6748,7 +6747,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "Google News Fed",
