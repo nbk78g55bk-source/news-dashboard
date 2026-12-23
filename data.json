@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T23:46:30.135560+00:00",
+ "aktualisiert": "2026-12-23T00:01:24.280372+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.930 $",
-   "delta": 6.6446629048649175
+   "wert": "48.010 $",
+   "delta": 6.699385876031318
   },
   {
    "name": "Ethereum",
-   "wert": "1.545 $",
-   "delta": 4.169168366201072
+   "wert": "1.547 $",
+   "delta": 4.133859321565358
   },
   {
    "name": "Gold",
-   "wert": "3.618 $",
-   "delta": -0.49231009721173447
+   "wert": "3.620 $",
+   "delta": -0.4318023808529414
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.930 $",
-   "delta": 6.6446629048649175
+   "wert": "48.010 $",
+   "delta": 6.699385876031318
   },
   {
    "name": "Ethereum",
-   "wert": "1.545 $",
-   "delta": 4.169168366201072
+   "wert": "1.547 $",
+   "delta": 4.133859321565358
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 4.392542113745213
+   "delta": 4.083597179232198
   },
   {
    "name": "Rohöl WTI",
-   "wert": "84,35 $",
-   "delta": 2.941173403451014
+   "wert": "84,34 $",
+   "delta": 2.928969352069455
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,70 @@
   ]
  },
  "items": [
+  {
+   "id": "5ff36bdfd84bcd29",
+   "k": "finanzen",
+   "titel": "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts - Bushwick Daily",
+   "t": "Der Chef der New Yorker Fed warnt, dass hohe Investitionen in KI die Inflation antreiben und weitere Zinserhöhungen nötig machen könnten. Gleichzeitig drängt das Weiße Haus auf Zinssenkungen.",
+   "e": "Der Konflikt zwischen Notenbank und Regierung über den Zinskurs ist für die Erwartungen an künftige Fed-Entscheidungen relevant.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ2pPejFGS3RBcnZEWF9vU1pyVGRXdjhLd1pwNG4yMzlRdEJCbElUVzN2MUpmbUZoRUVla2dDMmc5cHQ3WVFYMHdKRnJhdVNBYXpxeFhGZnplVGNWU21xV3VMdGYtYmhxbjYzU0JRZlJJMU5pMXFHYUtZeUtXOHNwUEVSaGlEMC1pY09ZZ0pHTEp6cXBJN2R2MWx3cXpjZ29oUmpVcjlmZVN5dHhyVWNDeWNVX2R3T0JXNDM1bTlVaEpLNXdCNWc?oc=5",
+   "quelle": "Bushwick Daily",
+   "zeit": "2026-12-22T23:54:48+00:00",
+   "tag": null
+  },
+  {
+   "id": "a35f7f1776629e24",
+   "k": "usa",
+   "titel": "California council members spark firestorm by refusing to stand for Pledge of Allegiance: ‘You don’t belong in public office’",
+   "t": "In Kalifornien verweigern zwei Stadträtinnen das Stehen beim Pledge of Allegiance. Die Frauen haben unterschiedliche Begründungen angegeben, was eine Debatte ausgelöst hat.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/22/us-news/chico-council-members-sit-for-pledge-drawing-gop-backlash/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-22T23:54:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "fe81308bc0ab3311",
+   "k": "welt",
+   "titel": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+   "t": "Vermögende Käufer aus Asien kaufen laut CNBC verstärkt Immobilien in den Schweizer Alpen, etwa in Andermatt. Als Gründe nennt der Bericht die Stabilität der Schweiz, niedrige Kreditkosten und den Franken.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-22T23:45:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "4a31046a0a3fd9dd",
+   "k": "trading",
+   "titel": "Blackstone Inc. Announces Intra-Quarter Realization Update Relating to the Fourth Quarter - Nasdaq",
+   "t": "Blackstone veröffentlicht ein Update zur Realisierung von Beteiligungen im laufenden vierten Quartal. Die Mitteilung enthält keine vollständigen Quartalszahlen.",
+   "e": "",
+   "tk": "BX",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3JXQjhVTnEtLXhvVjk0eExHRFItcU1wU0FSVjhwVGFhSUZFaHZhOUs3cDhhUkc1YzR2QUlwWGFfMVh5ZC00ZVpIMHZJS21fbzFZd012ZkZrZnA1XzZHaW9qTGVBbnJUYmRnSjlPWlg5RndiS29PNXhRelNUd3hGTU5WSnRZQkhuUm5YLTRwekpIenBnajlQeUwxMXlEZVRDdzZXOElXNl95alJtX2ZKcnJXQQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-22T23:40:00+00:00",
+   "tag": null
+  },
   {
    "id": "1dd64589877ac5f9",
    "k": "usa",
@@ -193,6 +262,22 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWDBoeUlFdnhTS2dKMzN5RE9vaVZfUlhQaDd5SXBjZmk1Y3Z6Tm8zbDVGVWZ5MkxRYUpoc1BzRFdwYjdfaG9GWFRaMFZ1TmltZVg4aDJJZ1NabGpURXJGR09YOGVHOE4zY0ZhTEF5WTVxckl1Y0tOeThQSmIxaVpjRW5hc3MzSDNzVFRlak0xejBHeDk4MW9VaQ?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-22T23:20:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "820679cac31e3354",
+   "k": "trading",
+   "titel": "KB Home Reports Fourth Quarter 2026 Revenues of $1.54 Billion and Diluted Earnings Per Share of $1.07 - Nasdaq",
+   "t": "KB Home meldet für das vierte Quartal 2026 einen Umsatz von 1,54 Milliarden Dollar und einen verwässerten Gewinn je Aktie von 1,07 Dollar. Laut Earnings-Call-Bericht lagen die Ergebnisse unter den Schätzungen, und die Aktie gab nachbörslich leicht nach.",
+   "e": "Die Zahlen sind relevant, weil die Aktie vor den Zahlen wegen eines Auftragseinbruchs unter Druck stand; der Wert der Auftragslage zeigt sich in den kommenden Berichten.",
+   "tk": "KBH",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWRDMm1MLUNJc3ZuRV9fRGZsQ3NwNHdIcU01bklVVE94WTlJTDN5RGdKV1N3UlVhWU1iRnhheVd6YURfQlZRQW9xel82TWdKQ0gzSWIxdVB4Y0lScEtHbnZRY2VnZW42T1A0Uno2WWxfUWZBSjhfcUZubHhIQ0xHUUhUQy02bFJ5cS1GS1N0M2FNc21XQVg2cHRUY216YVc0VUlLVzY1bngzOXlVTURTSjU2UnNLUmJhdm1R?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-22T23:19:00+00:00",
    "tag": null
   },
   {
@@ -385,6 +470,22 @@
    "link": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-armee-greift-kiew-mit-ballistischen-raketen-an-faz-110683325.html",
    "quelle": "FAZ",
    "zeit": "2026-12-22T22:11:59+00:00",
+   "tag": null
+  },
+  {
+   "id": "53f4f2ae788007cc",
+   "k": "finanzen",
+   "titel": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks - Livemint",
+   "t": "Der Goldpreis setzt seinen Rückgang fort, da Händler die Inflationsrisiken durch steigende Energiepreise abwägen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOURkY1ZmcjJPc0U3aDdZWmxDYl9yU2JqT2ZRMHp2S3U0cXNJTHJBcnlJN3NmWHZQUEhKNVQ2QkZOWGxfVlFZUFBTZkY0QjJZcENaNTM5Q29IUURxRkR6OHRBbjRIZjFjaWxrWFVPdzFSNUwxaXBQUjc3WjBEUzVHb29Ob0l3VW4tck5zZDVxRjQ2WVVpcjl4Uy12d1VxNnNqMzJIUDY1WXNhSVNBcDZwVWxFdTY4MHfSAbwBQVVfeXFMTVlqSmpRN3pndlRWRlp2Ykt6UzFIM0cxYXZLekhXMl9ycFRHVjZmbUh3VzN6MEd1eWtmSGxoMU9ZbXZsVGhwYmYzTU9CUU1KQ09HUHhjMloxS0RDX0p6ZmNzT0pWZTdnWFA1ZGpGS2hlNV8wM2psVEtQYmdCTDQ1TXFrNkVJOV94aGYzR3FZanFMbUxJd0s5TWMxZnNqUGdfd1FOaUt5czFRYVNOaWtuZzNrWWthUTBGOFNXdHg?oc=5",
+   "quelle": "Livemint",
+   "zeit": "2026-12-22T22:08:16+00:00",
    "tag": null
   },
   {
@@ -6451,102 +6552,6 @@
    "quelle": "NZZ",
    "zeit": "2026-12-22T11:00:00+00:00",
    "tag": null
-  },
-  {
-   "id": "19db40447a1797ef",
-   "k": "trading",
-   "titel": "Private Equity: Finanzinvestor DBAG verkauft Verpackungsspezialisten Cartonplast",
-   "t": "Die Deutsche Beteiligungs AG verkauft den Verpackungsspezialisten Cartonplast an den britischen Pensionsfonds USS und den US-Infrastrukturinvestor Astatine.",
-   "e": "",
-   "tk": "DBAG",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/private-equity-dbag-verkauft-verpackungsspezialisten-cartonplast/100278616.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T11:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "743dedd58d8abae7",
-   "k": "finanzen",
-   "titel": "Banken fragen 27,819 Milliarden Euro mehr EZB-Liquidität nach - MarketScreener Schweiz",
-   "t": "Banken haben bei der EZB zusätzliche Liquidität in Höhe von 27,819 Milliarden Euro abgerufen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVTdIU19wOHNwMkRDVDVCc24xU0l6WElIM2E4UUJaN3lSdFVDVUEydlJrTTJfTUtjZERPWE4zT1JGRm1OVThxcVh2N0lYSndIM1h3WEM5bGpIdHVIRzl2cWIxanB4Sl9wbDQwejZYWEpha1FYSVZManhhNGNPR09vSjJjRXMxWk9ESjd2cXlfXzJta3NNblVKbXdnNXJ3Ynh4TTZZMTdSYWxLU0k4M2xsdFFEVWZqVUFYOXd1bnQxMkZST0FLdnhv?oc=5",
-   "quelle": "MarketScreener Schweiz",
-   "zeit": "2026-12-22T10:59:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "44d4f375c0c5164f",
-   "k": "nrw",
-   "titel": "WHU-Umzug: Wie Vallendar seine Hochschule verloren hat",
-   "t": "Die Eliteuni WHU verlegt ihren Standort von Vallendar (Rheinland-Pfalz) nach Düsseldorf. Für die Gemeinde mit rund 9000 Einwohnern drohen große finanzielle Verluste.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/wochenende/bildung-so-bringt-der-wegzug-der-whu-eine-kleinstadt-in-finanzielle-not/100267632.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T10:59:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "233686197dfae920",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Mount Everest: Bielefelder Jost Kobusch auf seiner \"Mission Impossible\" - tagesschau.de",
-   "t": "Der Bielefelder Bergsteiger Jost Kobusch plant eine Besteigung des Mount Everest.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSW5sR1RwVTZua0pVTnZtRHp3S0lTQml4Qm45UWszWFBxUkF4RzNjVUFKX0pDSEd6NUFzVGRSWGdvQ0tHVnhTQWhoMm5yd1V1NHlMc0dxMng1Sm9LZVl2a3hXdFVNN3RGNnlqRXJPbUlxZzZaVXZMcVN4d2FDZ1h5OGNfZVlXNmVzcFd3eS1heEgxaXk5UXVnVmZEaGpUWS1nSmc3alVDcHgxb25uRWI5blBJU2NOb0k4U1drOHhFRXZ6NlB1ZlF1MTBlRVNrMjJNdjNKLVRlMDU2dw?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-22T10:59:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "7ff5182dbfc73930",
-   "k": "nrw",
-   "titel": "Testballon vor der Landtagswahl: NRW-Schulministerin denkt laut über höhere Hürden fürs Gymnasium nach - News4teachers",
-   "t": "NRW-Schulministerin Feller denkt laut über höhere Hürden für den Zugang zum Gymnasium nach.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdG5fZ3VuWllINFZUenk5WVFiUEZaS2ZkejNBbkJMUHhSUmFtcnotVUZycUdrMFJ2anZxNTFIdVp0aXhzd29Sb0VCRU9qYnNmbDJDd0dlLVE0MFZ0ZjdQV0k3Zzh3N3ltb2FNZElLak9leEt0WjBwT084NEpjcjdVVVhrRGNVdXNXSGpXSV9LNFJtX0RzN1EyX3ktSUhfbS1fU2EwSDU5LTZXdVRqeDlOckNUTU5FSU8xZkx5eXFfQ1BhWXdXclExa2JTNTB3azh5aXlKNENJOXdVSlnSAeMBQVVfeXFMTUk1UTlCMUlHSXNfWFJwMmF6aG53NFdEMW1mSVpRTWdmc3dhNXdTdjFwTmtsN2lNbklmWmxlNFY1aFdGdEF5SXBiajZBY0dYQVZVM3BkS1ZzSHlHZFRlWE5QRVVmd2xRME5qcjdLN3lYQllUX09GMEVocmgxcUxmbzkwejVNdnBmRjJ0bGFrU21OTUw1OTFYYno5VFFXbTFoODRJc0tLajFldnZ1eFRubjR0REhORVg3OUpZZ081eHNEeXJMQW9pRWR0aUZGRE5ORl9ZaVdWdGJLUHQxY1RfRHhOZEU?oc=5",
-   "quelle": "News4teachers",
-   "zeit": "2026-12-22T10:57:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "389c9d3140bb653f",
-   "k": "trading",
-   "titel": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-   "t": "Nach der Verabschiedung strengerer Exportregeln für Chips durch den Kongress fallen Nvidia- und ASML-Aktien vorbörslich. Analysten gehen davon aus, dass China mit Vergeltung eventuell noch wartet.",
-   "e": "Die Exportbeschränkungen betreffen den Chipsektor unmittelbar und sind damit für Halbleiterwerte relevant.",
-   "tk": "NVDA, ASML",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-22T10:57:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6740,9 +6745,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
