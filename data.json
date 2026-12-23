@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T22:31:18.174566+00:00",
+ "aktualisiert": "2026-12-23T22:46:14.732474+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.162 $",
-   "delta": -3.1895500873838483
+   "wert": "47.041 $",
+   "delta": -2.759582788737258
   },
   {
    "name": "Ethereum",
-   "wert": "1.527 $",
-   "delta": -2.640712116215279
+   "wert": "1.521 $",
+   "delta": -2.000123952923093
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.162 $",
-   "delta": -3.1895500873838483
+   "wert": "47.041 $",
+   "delta": -2.759582788737258
   },
   {
    "name": "Ethereum",
-   "wert": "1.527 $",
-   "delta": -2.640712116215279
+   "wert": "1.521 $",
+   "delta": -2.000123952923093
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -3.8110516576344073
+   "delta": -3.817078465503055
   },
   {
    "name": "Rohöl WTI",
@@ -6718,7 +6718,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6737,13 +6737,15 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
