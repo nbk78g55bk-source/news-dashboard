@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T05:31:50.176022+00:00",
+ "aktualisiert": "2026-12-23T05:46:26.359668+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.978 $",
-   "delta": 4.437873048705723
+   "wert": "47.024 $",
+   "delta": 4.745461874314518
   },
   {
    "name": "Ethereum",
-   "wert": "1.516 $",
-   "delta": 3.3779210322179627
+   "wert": "1.520 $",
+   "delta": 3.8056035554187053
   },
   {
    "name": "Gold",
-   "wert": "3.600 $",
-   "delta": -0.20514092889303281
+   "wert": "3.606 $",
+   "delta": -0.041583699936798
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.978 $",
-   "delta": 4.437873048705723
+   "wert": "47.024 $",
+   "delta": 4.745461874314518
   },
   {
    "name": "Ethereum",
-   "wert": "1.516 $",
-   "delta": 3.3779210322179627
+   "wert": "1.520 $",
+   "delta": 3.8056035554187053
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": 2.162474764010781
+   "delta": 2.5314602726262603
   },
   {
    "name": "Rohöl WTI",
-   "wert": "83,69 $",
-   "delta": -0.7706857554114044
+   "wert": "83,75 $",
+   "delta": -0.6995451310276679
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "26b12af3a44b3a4f",
+   "k": "usa",
+   "titel": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+   "t": "In rund 20 US-Metropolregionen kann man bereits per Drohne bestellen. Rund um Dallas beklagen sich Anwohner über Lärm.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
+   "quelle": "Tagesschau Ausland",
+   "zeit": "2026-12-23T05:43:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "2c600e6870f738a3",
+   "k": "welt",
+   "titel": "Russland landet heftige Treffer vor Waffenruhe",
+   "t": "Russland greift die Ukraine kurz vor einer geplanten 48-stündigen Weihnachtspause mit Raketen an. Kiew meldet einen eigenen Treffer.",
+   "e": "Die Angriffe nähren Zweifel, ob die geplante Waffenruhe eingehalten wird.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/video6b2b5825690a1123deaaab64/krieg-in-der-ukraine-russland-landet-heftige-treffer-vor-waffenruhe.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-23T05:42:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "18c640533ce29c16",
+   "k": "welt",
+   "titel": "+++ Nahost-Konflikt +++: Iran verbaute offenbar Nvidia-Chips in Drohnen",
+   "t": "Laut Bericht hat Iran offenbar Nvidia-Chips in Drohnen verbaut. Die USA und Israel planen laut Newsblog derzeit keine neue Militäraktion gegen Iran.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-verbaute-offenbar-nvidia-chips-in-drohnen/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T05:40:21+00:00",
+   "tag": null
+  },
   {
    "id": "fa246a28b545e055",
    "k": "deutschland",
@@ -353,6 +406,22 @@
    "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asiatische-boersen-geben-nach-us-sanktionsplaene-setzen-tech-werte-unter-druck/100279883.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-23T04:35:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "a008fbe848ffa831",
+   "k": "trading",
+   "titel": "Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data — SPCX, AGLT, KODK, COHR, KBH In Focus - Yahoo Finance",
+   "t": "Die US-Futures für Dow, S&P 500 und Nasdaq geben über Nacht nach, belastet durch einen Ausverkauf bei Chipwerten. Anleger warten auf US-Inflationsdaten.",
+   "e": "",
+   "tk": "NQ, ES",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkJfQ0V5M2x5MEtzZm1qNFV6dkE3eHFOOWZvUUhHLWNoYVR3c2JoVUREN1RMT1dYRVNra3VpZ3R5eXhaRjNFWm5qcU5HXzFheXhfazEyZkYyRmxRNmNhQTU0bDMzTWFZMEVzd1VHbEFEYlIyWFJXbTdLQ1RMMHpCN0gzd1dKeG5WOFAyX29SWWpDWEE?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-23T04:34:00+00:00",
    "tag": null
   },
   {
@@ -6480,70 +6549,6 @@
    "quelle": "FAZ",
    "zeit": "2026-12-22T13:18:44+00:00",
    "tag": null
-  },
-  {
-   "id": "fcc4afaec48aff5c",
-   "k": "trading",
-   "titel": "Riot Platforms Aktie: 573-Millionen-Kredit fällig am 31. Dezember, Miete erst ab 2027 – wer schließt die Lücke? - AktienCheck.de",
-   "t": "Riot Platforms muss einen Kredit über 573 Millionen Dollar am 31. Dezember zurückzahlen, die Mieteinnahmen fallen erst ab 2027 an.",
-   "e": "",
-   "tk": "RIOT",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWnpGdWtvWHFkX1ZWZHphaGpUYWt2RTFqMk9yWEwyUkpmcnppNWxiNWxMbG5EMFoxNkVPMHZXdzNQZmJZNnZ3NXZ1aDhtbnBVOV92a2NVbnlpSGt4UnZxWmtUc0pVLU82TGZ6ZEVEQTVaQXhkQUNZWmdaV21lM1FUUnhDWl81OGdIb0RvR1JjbzhpbmlMTk1xTTVYeEVMVEUxdVNCeTk4RQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-22T13:16:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "3400b2648cac6d2a",
-   "k": "finanzen",
-   "titel": "Wie stark steigen Mieten und Hauspreise in den kommenden Jahren?",
-   "t": "Wirtschaftsforscher erwarten, dass Mieten und Kaufpreise in den kommenden Jahren weiter steigen, allerdings eher moderat. Knapper Wohnraum bleibt ein großes Problem.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-22T13:16:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "d1839a3cc635a147",
-   "k": "welt",
-   "titel": "Cybersicherheit: Ikea, Flaconi, Patagonia: Datenleck bei Dienstleister legt Kundendaten offen",
-   "t": "Durch eine Sicherheitslücke bei einem Dienstleister sind Kundendaten mehrerer großer Unternehmen, darunter Ikea, Flaconi und Patagonia, offengelegt worden. Die Liste der betroffenen Konzerne wächst.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/technik/it-internet/cybersicherheit-datenleck-bei-dienstleister-kundendaten-betroffen/100279763.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T13:15:48+00:00",
-   "tag": null
-  },
-  {
-   "id": "47dcbddf3536cf8e",
-   "k": "deutschland",
-   "titel": "Sachsen-Anhalts Regierung leitet Kündigung von Rundfunkstaatsverträgen ein",
-   "t": "Sachsen-Anhalts Regierung leitet die Kündigung der Rundfunkstaatsverträge ein. Ministerpräsident Siegmund spricht zudem von gezielter Sabotage bei der Übergabe der Amtsgeschäfte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b2a761485328b2dcf4eac32/sachsen-anhalt-ulrich-siegmund-afd-bringt-kuendigung-von-medienstaatsvertraegen-auf-den-weg.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-22T13:15:32+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6566,7 +6571,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 9
+    "n": 10
    },
    {
     "name": "Welt",
@@ -6699,7 +6704,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6713,13 +6718,15 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 28
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6737,9 +6744,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
