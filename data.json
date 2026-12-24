@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T18:01:47.136990+00:00",
+ "aktualisiert": "2026-12-24T18:16:21.143554+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.533 $",
-   "delta": 5.6443857820898415
+   "wert": "49.193 $",
+   "delta": 5.012900958003154
   },
   {
    "name": "Ethereum",
-   "wert": "1.571 $",
-   "delta": 3.8633798192125814
+   "wert": "1.566 $",
+   "delta": 3.642880963265295
   },
   {
    "name": "Gold",
-   "wert": "3.644 $",
-   "delta": 0.6908722066288009
+   "wert": "3.647 $",
+   "delta": 0.7903581930004844
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -51,7 +56,7 @@
   {
    "name": "S&P 500",
    "wert": "7.431",
-   "delta": 0.7122109688641576
+   "delta": 0.7113977888359102
   },
   {
    "name": "Nasdaq-100",
@@ -65,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "15,01",
-   "delta": -4.272961046784052
+   "wert": "14,77",
+   "delta": -5.803573261892103
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.533 $",
-   "delta": 5.6443857820898415
+   "wert": "49.193 $",
+   "delta": 5.012900958003154
   },
   {
    "name": "Ethereum",
-   "wert": "1.571 $",
-   "delta": 3.8633798192125814
+   "wert": "1.566 $",
+   "delta": 3.642880963265295
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 3.2929475843102276
+   "delta": 3.1610978524167637
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,70 $",
-   "delta": -0.7257976490127493
+   "wert": "80,54 $",
+   "delta": -0.9226238246776486
   },
   {
    "name": "EUR/USD",
@@ -164,6 +169,54 @@
    "tag": null
   },
   {
+   "id": "e23afa4fbda83f07",
+   "k": "welt",
+   "titel": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
+   "t": "Ein Mann berichtet nach seiner Evakuierung aus der ukrainischen Stadt Oleschky, die monatelang unter Beschuss stand und von der Außenwelt abgeschnitten war, dass seine Frau dort durch eine Drohne getötet wurde.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-24T18:00:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "8a575fc2430bdba2",
+   "k": "welt",
+   "titel": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+   "t": "Laut Danny Ryan, Mitgründer von Etherealize, zwingen Fortschritte bei KI Banken, ihre Sicherheitssysteme gegen Quantenangriffe schneller umzurüsten als bisher erwartet, möglicherweise bis 2027.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-24T18:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "b6cf2d489b2765ac",
+   "k": "finanzen",
+   "titel": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+   "t": "Der US-Einzelhandelspreis für Diesel ist erstmals seit dem Sommer unter 5 Dollar pro Gallone gefallen, während Benzin und Dieselbestände zulegten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-24T17:59:00+00:00",
+   "tag": null
+  },
+  {
    "id": "779a14559e98736f",
    "k": "trading",
    "titel": "Salesforce-Aktie: 41 % Minus bei 13 % Umsatzplus – wie viel KI-Angst steckt im Kurs? - AktienCheck.de",
@@ -177,6 +230,38 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTk5tZEdnUkZBd0Z2UTJ1QmNhUHQ5aEp5STBKRHI3dFFoNk5JV005M2ZJR3hEWmpBRlVkMUp6aVJhVDAtek5OZ1pWOHczOVB1c2kzbnlLZlNCbnZmdnR0OXhWXzFqcVV2b1dmS3BVTUUwSHRZYXRpUVUxUDRYNzRrVUFvU2tESkR3ZWVncmxSLXRBSzFEdUpjNE15ZHFWQWZ5bV93azdTRHRLUkU?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-24T17:56:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "14e6d3cd9a23a502",
+   "k": "usa",
+   "titel": "Ro Khanna pushes ‘America’s next New Deal’ with $25 minimum wage as he weighs presidential bid: report",
+   "t": "Der demokratische Abgeordnete Ro Khanna wirbt mit einem Programm aus 25 Dollar Mindestlohn, Medicare for All und einer Milliardärssteuer, während er eine Präsidentschaftskandidatur für 2028 prüft.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/ro-khanna-pushes-americas-next-new-deal-25-minimum-wage-weighs-presidential-bid-report",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-24T17:55:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "35306452526bd655",
+   "k": "trading",
+   "titel": "Nach Cyberangriff-Sorgen: Bitcoin-Kurs zieht kräftig an - finanzen.at",
+   "t": "Der Bitcoin-Kurs legt nach einem Bericht über Sorgen vor einem Cyberangriff kräftig zu.",
+   "e": "Die Annäherung an die Marke von 50.000 Dollar ist ein psychologisch wichtiger Bereich für Anleger.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzR2WmFEMW1zR3RnUXlZSU5iYUkwZHN3c0lLRG1GaGhERGl6Y2lCbngtMDVPXzJvRFJ6Mjl6Y3ozc1JKb2pWQmhWbG0xWl82ZVVqRTJ2MFQ2TkNjT2U3MDlnRDRMdGVfSWUyY2pRdWZCdXNrNXprMFd3aVdhalV2ZzVNSjdDMHdiZjZCWVJfdnlfRWZIX0p6SGt3cnF2UC1sR1pQUzFJX3FKQXVxVWc?oc=5",
+   "quelle": "finanzen.at",
+   "zeit": "2026-12-24T17:53:51+00:00",
    "tag": null
   },
   {
@@ -241,6 +326,22 @@
    "link": "https://nypost.com/2026/12/24/us-news/cancer-stricken-ben-sasse-fires-back-at-trump-over-ai-graveyard-image-of-him-notdeadyet/",
    "quelle": "New York Post Politik",
    "zeit": "2026-12-24T17:42:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "f3be8e09accf3396",
+   "k": "trading",
+   "titel": "Microsoft-Aktie: 677 Mrd. Dollar Aufträge, 27 % weniger Cashflow – wer zahlt die KI-Rechnung? - AktienCheck.de",
+   "t": "Microsoft meldet laut Titel Aufträge im Volumen von 677 Mrd. Dollar, während der Cashflow um 27 Prozent gesunken ist.",
+   "e": "Der Rückgang des Cashflows bei gleichzeitig großen KI-Investitionen wirft die Frage nach der Finanzierung der Infrastruktur auf.",
+   "tk": "MSFT",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUVdTa3lwaEdYaDVIZzNqQ1FyR0NISnJhbHZ1aEhVeC14RDZTWXZhM2hlQkZaWDNIYklEQzE2U2pFX0ozUnFKYmo5dzZ6WmtwbTBMdkFNTm9UcTZabDdNblg2V0hrQ1pBbWRPVmdLd0lQTnM1SE81MDhHYXZoT0Y1Tlp4bmIydkdzX0hFaHBEb0d0cTVVS2kzRDdDUUxqOERrWDJ4UE80U2RSRG5p?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-24T17:39:10+00:00",
    "tag": null
   },
   {
@@ -6449,102 +6550,6 @@
    "quelle": "FinanceFeeds",
    "zeit": "2026-12-23T22:10:08+00:00",
    "tag": null
-  },
-  {
-   "id": "4094ae1148ee1ee1",
-   "k": "finanzen",
-   "titel": "Sticky US Inflation Keeps Fed on Track for 2027 Rate Hikes - GV Wire",
-   "t": "Hartnäckige US-Inflation lässt laut Analyse Zinserhöhungen der Fed im Jahr 2027 möglich erscheinen.",
-   "e": "Die Fed hat zuletzt eher Zinssenkungen signalisiert, weshalb eine Erwartung von Zinserhöhungen einen Kurswechsel in der Markterwartung bedeuten würde.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGZ0UFpWTGotejh2OWJ4aGREcW05RU5PRU11djVOczBVZW1NMDhkOS1KVkl4SEZDelVRZGp6SVZxdkREVjlvUjR4c3N2WEdSdXl1b2xIcjlTbnVYU3FkVWhNWWM0QzladUpYYmxNX1diaXVGUEhxN3BnanVFcHVDNk1CRnR5UU9UV28yMXRZWC0xVnM?oc=5",
-   "quelle": "GV Wire",
-   "zeit": "2026-12-23T22:09:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "13b46d03ee9b0e13",
-   "k": "trading",
-   "titel": "Vireo Growth Inc. Announces Board of Directors Changes - Nasdaq",
-   "t": "Vireo Growth Inc. hat Änderungen im Verwaltungsrat bekanntgegeben.",
-   "e": "",
-   "tk": "VREO",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZlU1UUVkUzVpMU9oTnZHVzUtVUE0OVZ4NVcwemR3N0NhZk5vaHczdWFQT2szSkxEekpXcjBqVjZWOW41ZWg2Si0tSFBlMENaVDdoOWxucFhNUl83TG1UNEM5TEVVUE1heDFsZGRWR3dtdmdDZURnVmRvMVM3M204a0Z2ajdRdF8tSWc?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T22:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3db7b1da80748d58",
-   "k": "trading",
-   "titel": "AXIS Capital Holdings Limited Entered into a New Revolving Credit Agreement - Nasdaq",
-   "t": "AXIS Capital Holdings hat einen neuen revolvierenden Kreditvertrag abgeschlossen.",
-   "e": "",
-   "tk": "AXS",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHpUZ2FsQmRlOU5iWEh5cThISkN5LWNoN29PakQzZW05RzhKTTh4YUR0RlJqbDJ2R0c5V1o5eW1iYy1XbXhVM1RISDFaZXJITzZmNHNvNFVpR3Rzd0pyZ0t2SlJydlk5RjhSVXZsMnNLY2k3d2txeXEyU1JUNFFXODdSd3EtOUFaNnF5T01hZUtYVHlMOEMzQkczNkVXUmlaUFE?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T22:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "26da29a6bdc432c8",
-   "k": "trading",
-   "titel": "Datavault AI Inc. Reports Resignation of Board Member - Nasdaq",
-   "t": "Datavault AI meldet den Rücktritt eines Vorstandsmitglieds.",
-   "e": "",
-   "tk": "DVLT",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOenpUWldSYTRSUEhudjA3NUVxaUdfdzJrWEhraDNKcjExZWVBandwRjYxTlZXQVo4bDRuQ05rZ2pubzluVm1RVXNoVUVpNTNfQXgydzVLTU96T0NJU3l3aEVEQk9jUUlEdVc2dG9ZaFVzOFFVejFiSE95NXE5YmZRVkFOWk5HeXZa?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T22:08:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3b4233fdf151ec47",
-   "k": "finanzen",
-   "titel": "Warm US Temps and Abundant Supplies Weigh on Nat-Gas Prices - Nasdaq",
-   "t": "Milde Temperaturen in den USA und reichliche Vorräte drücken die Erdgaspreise.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcjl1MUVJWjFYSmxTYlp0cmQ3Rlk3a0I0RG82amVhVGQ5VHRCREFodHBCaXhNZERTMGYyUXRYNkVlY0hDbGFQTnRqMEV0QVhueGphenZOWXkySzNqMG5kS2FwZjRyMEdQUEtud3BULVIxWlV4MVUtci1ZWkdSel85Snh2WHNKV0xlTHJabkNyc1VFdw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T22:03:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "b208e20fc4a0c0be",
-   "k": "deutschland",
-   "titel": "Frieden unterm Weihnachtsbaum?: Bamf zieht „Spickzettel“ für Migrationsdiskussionen zurück",
-   "t": "Das Bamf hat ein Hinweispapier mit Tipps für Migrationsdiskussionen zu Weihnachten zurückgezogen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/frieden-unterm-weihnachtsbaum-bamf-zieht-spickzettel-fuer-migrationsdiskussionen-zurueck/100280066.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T21:59:59+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6648,12 +6653,12 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 10
+    "n": 11
    },
    {
     "name": "The Block",
@@ -6694,9 +6699,8 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
@@ -6716,7 +6720,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "Google News NRW",
@@ -6725,14 +6729,13 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 28
+    "n": 24
    },
    {
     "name": "Google News Fed",
@@ -6740,9 +6743,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
