@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T04:45:59.345798+00:00",
+ "aktualisiert": "2026-12-24T05:01:26.984764+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.157 $",
-   "delta": -0.2198587698380453
+   "wert": "47.183 $",
+   "delta": -0.023124743698753225
   },
   {
    "name": "Ethereum",
    "wert": "1.531 $",
-   "delta": 0.34769110465201025
+   "delta": 0.6130419184133091
   },
   {
    "name": "Gold",
-   "wert": "3.654 $",
-   "delta": 0.9782761672581186
+   "wert": "3.655 $",
+   "delta": 1.0169651619582165
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.157 $",
-   "delta": -0.2198587698380453
+   "wert": "47.183 $",
+   "delta": -0.023124743698753225
   },
   {
    "name": "Ethereum",
    "wert": "1.531 $",
-   "delta": 0.34769110465201025
+   "delta": 0.6130419184133091
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 0.693436486131891
+   "delta": 0.8703917461984864
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,86 $",
-   "delta": -0.5289714733478501
+   "wert": "80,85 $",
+   "delta": -0.5412731093269119
   },
   {
    "name": "EUR/USD",
@@ -166,6 +166,22 @@
    "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-jenoptik-verkauft-tochter-hommel-etamic-und-passt-prognose-an/24098412.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-24T20:24:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e19dcbfcb0176f8e",
+   "k": "nrw",
+   "titel": "Nach Ende von Autoproduktion - Bericht: NRW spricht mit Rüstungskonzernen über Ansiedlung auf Ford-Gelände - Deutschlandfunk",
+   "t": "Laut Bericht führt die Landesregierung NRW Gespräche mit Rüstungskonzernen über eine Ansiedlung auf dem Ford-Gelände, dessen Autoproduktion endet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWZIMkJoa0RaNEsyUGVZMXU1SVNwSktzWlZYTGN2WVpsXy1ocEROTk1XY0dmVDVIakdGT08xdG1WbzVSeE1USGxnRmFNYU0yWVNUVEhpcEhHUnliZlhkazJRZXl5OXBMa3FoME5SY2ZXbnoyX0xMVk1Qc3RzSnFHUVdoLXVHQzUtZTdwUW8wYVVBT2NvdnpxMFAyLVpmaEVxV05GU2R0OFVqaDJINEhtMlVscXdNRTdu?oc=5",
+   "quelle": "Deutschlandfunk",
+   "zeit": "2026-12-24T05:00:00+00:00",
    "tag": null
   },
   {
@@ -6541,22 +6557,6 @@
    "quelle": "NZZ",
    "zeit": "2026-12-23T13:39:04+00:00",
    "tag": null
-  },
-  {
-   "id": "65748cf3daa11898",
-   "k": "trading",
-   "titel": "Nano-X Announces Wind-Down of Core Business Operations, CEO Departure and Additional Cash Preservation Measures - Nasdaq",
-   "t": "Nano-X kündigt die Abwicklung seines Kerngeschäfts, den Abgang des CEO und zusätzliche Maßnahmen zur Liquiditätssicherung an.",
-   "e": "",
-   "tk": "NNOX",
-   "p": false,
-   "s": 7,
-   "x": "Der Kursauslöser ist die angekündigte Abwicklung des Kerngeschäfts zusammen mit dem CEO-Abgang und Sparmaßnahmen. Wie der Kurs darauf reagiert, lässt sich der Meldung nicht entnehmen. Kurzfristig spricht das eher für eine schwache Tendenz, weil eine Abwicklung die Perspektive für Aktionäre unsicher macht. Offen bleibt, wie groß die verbleibenden Mittel sind und ob es Restrukturierungs- oder Übernahmeoptionen gibt. Bei kleinen Werten können Kursausschläge schnell und groß ausfallen.",
-   "r": "baerisch",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaG5YWU9Ed1BYQXlDckd6cUpyNmJJb2tIUUctV0dGaXk1N0dFZlRJaTRUUHpGZVlzeENuYWVlaV95MEdESWFFY1VxS1IxVUFsajNDSzQ1UmVNbFh5S1E2MlhiZWhia0E4SGFENnVEZXZCLXhnOWtock1NTkhGWFNiT2NfdHRoc0VlaDJKYjBlTG5OVHNxTVFUM0dhdURqMU16WUhaV1d4SkNnM0RvYlFKVXRPSW5YNE90?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-23T13:39:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6701,18 +6701,21 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 4
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6746,8 +6749,9 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
