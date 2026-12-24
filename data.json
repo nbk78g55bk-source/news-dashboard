@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T15:16:54.121083+00:00",
+ "aktualisiert": "2026-12-24T15:31:26.747046+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.780 $",
-   "delta": 7.227661301128699
+   "wert": "49.487 $",
+   "delta": 6.895617808407397
   },
   {
    "name": "Ethereum",
-   "wert": "1.598 $",
-   "delta": 6.902058530801268
+   "wert": "1.588 $",
+   "delta": 6.551829844596642
   },
   {
    "name": "Gold",
    "wert": "3.661 $",
-   "delta": 1.1606671422728754
+   "delta": 1.1661941415157528
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.430",
-   "delta": 0.6987934983980315
+   "wert": "7.431",
+   "delta": 0.7073318886946511
   },
   {
    "name": "Nasdaq-100",
-   "wert": "28.089",
-   "delta": 0.8052848481450159
+   "wert": "28.080",
+   "delta": 0.7709515031296243
   },
   {
    "name": "DAX",
@@ -65,37 +70,37 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "15,24",
-   "delta": -2.806124340638838
+   "wert": "15,12",
+   "delta": -3.5714304481928694
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,03 %",
+   "wert": "5,02 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "49.780 $",
-   "delta": 7.227661301128699
+   "wert": "49.487 $",
+   "delta": 6.895617808407397
   },
   {
    "name": "Ethereum",
-   "wert": "1.598 $",
-   "delta": 6.902058530801268
+   "wert": "1.588 $",
+   "delta": 6.551829844596642
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 6.457827832433432
+   "delta": 6.17421967654877
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,68 $",
-   "delta": -0.7504009209708618
+   "wert": "80,69 $",
+   "delta": -0.7380992849918111
   },
   {
    "name": "EUR/USD",
-   "wert": "1,0678",
+   "wert": "1,0695",
    "delta": null
   }
  ],
@@ -164,6 +169,86 @@
    "tag": null
   },
   {
+   "id": "9e50fa1444688f25",
+   "k": "trading",
+   "titel": "Strategy: Kursziel auf 149 Dollar gesenkt, Cantor sieht 157% Potenzial - Cryptonews.net",
+   "t": "Cantor Fitzgerald hat das Kursziel für Strategy auf 149 Dollar gesenkt und sieht dennoch 157 Prozent Potenzial. Das Analystenurteil bezieht sich auf die Bitcoin-Strategie des Unternehmens.",
+   "e": "",
+   "tk": "MSTR",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OaHNMQTF3RDlyb3N3WFBYWmZSd3NPWGlSeG1FUEdQck50dmhSdngwdnkwNWhoQV9rZzl6X1AycE9oWHhnVE5EZnVnN3daRmtGMmxSRm5SU3hqTTRj?oc=5",
+   "quelle": "Cryptonews.net",
+   "zeit": "2026-12-24T15:25:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "c226a5e545d36adf",
+   "k": "welt",
+   "titel": "Mann wirft drei Monate alte Zwillinge der Ex-Partnerin aus drittem Stock – ein Mädchen tot",
+   "t": "In einem Pariser Vorort hat ein 48-Jähriger seine drei Monate alten Zwillinge der Ex-Partnerin aus dem dritten Stock geworfen. Ein Mädchen starb im Krankenhaus, ihre Zwillingsschwester ist lebensbedrohlich verletzt. Anwohner hielten den Mann bis zum Eintreffen der Polizei fest.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/article6b2d33fb3624fe4e6d91ade9/paris-mann-wirft-drei-monate-alte-zwillinge-der-ex-partnerin-aus-drittem-stock-ein-maedchen-tot.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-24T15:24:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "2ccb8b28f6c431c0",
+   "k": "welt",
+   "titel": "Frankreich-Wahl: Mélenchon macht Weihnachten zum Wahlkampf",
+   "t": "Frankreichs Linke verteilt eine Broschüre, mit der junge Anhänger im Familienkreis für Jean-Luc Mélenchon werben sollen. Auch andere Parteien nutzen die Weihnachtszeit für den Wahlkampf.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/frankreich-wahl-melenchon-macht-weihnachten-zum-wahlkampf/100279481.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-24T15:22:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "1fdd9ea262931cb4",
+   "k": "trading",
+   "titel": "Bitcoin Kurs: 99.200 BTC Abfluss aus US-ETFs im November, Stablecoin-Angebot schrumpft um 12,4 Milliarden Dollar – flieht das Geld in Cash? - AktienCheck.de",
+   "t": "Im November flossen laut Bericht 99.200 BTC aus US-ETFs ab. Das Stablecoin-Angebot schrumpfte um 12,4 Milliarden Dollar.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTVBOTTRFRzFkOXpueTZRN0l2djNDaFk5WjJVM19Pc2loaXJQV2s4UlJjbUtzTFRUSzhVeWgyU2g2VkI4TTc2N0hmZjl6ZmNpSGtGYlk3SGs5Wm9yQWIyVVpfczVPNVBqQXg3N3AwVGdBVXFTVUdhZllvekVvdGtDZWJHemhERlp6Zi12ZjB3MHdMLVMwTm5neXZWdWhISko5bC1ZYw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-24T15:16:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "c3b58915398704c2",
+   "k": "deutschland",
+   "titel": "Ökonomin Schnitzer: Chefin der Wirtschaftsweisen für schärfere Pflegereform: „Haus-Verkauf ist zumutbar“",
+   "t": "Die Wirtschaftsweise Monika Schnitzer fordert eine schärfere Pflegereform. Sie hält einen Verkauf des Hauses im Alter für zumutbar und empfiehlt eine Zusatzversicherung zum Schutz des Hauses.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/chefin-der-wirtschaftsweisen-fuer-schaerfere-pflegereform-haus-verkauf-ist-zumutbar-accg-201804549.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-24T15:13:53+00:00",
+   "tag": null
+  },
+  {
    "id": "38a6c14c9ecec260",
    "k": "trading",
    "titel": "D-Wave Quantum Aktie News: D-Wave Quantum tendiert am Nachmittag fester - Finanzen.net",
@@ -194,7 +279,8 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWxWLXhXVURpb05Ya1RBMTY0Z1JQaXNTYjBzT0xwTEZnaTVVaFlWMkp1NU9CTTk5U05OWlpRajYyMVdNTFkzbS01TGpOUUhncUdMTDFkNlF3b0RnYVBrWXdnTy1iVnFQcXQwbUc5b2c0aXk3b0pNb284aXkxQUdOV045LTM3VU4xSk5EWjZsdzVqX3I3Q2lvaUhkS2VfVGdyVVBLYg?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-24T15:08:32+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "841e57e4b78bb714",
@@ -246,6 +332,22 @@
    "auch": []
   },
   {
+   "id": "52dafed5e050c5cf",
+   "k": "trading",
+   "titel": "Trump Media Technology Aktie News: Trump Media Technology am Nachmittag in Rot - Finanzen.net",
+   "t": "Die Trump-Media-Technology-Aktie notiert am Nachmittag im Minus. Eine konkrete Ursache nennt die Meldung nicht.",
+   "e": "",
+   "tk": "DJT",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGZGRjg4dy04T0JYcFlvV01PRnlJQ3dvTDJOaFdTb2g3NWVwTGUxS2hqWGNsdE1pUDJNYklvMTBmNmVBeTl4a0FKQlhacElMMlpyclotQ3NpYVdoRUhxYVFKbE96MTRJbkgxaEdfT3FLRl9tUjY3dldiWkdLMHpWWEdhOTh5N0JyVUFMTVJGdEFRRkUxRDZ0bU1jb201U2ZXa0hoSmRR?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-24T15:08:31+00:00",
+   "tag": null
+  },
+  {
    "id": "e2b93e6528123123",
    "k": "trading",
    "titel": "Dollarama Aktie: Acht Kursziele steigen nach den Zahlen - AktienCheck.de",
@@ -259,6 +361,22 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMm93d2ZLdXZ2MFpBWmRheXJ6NXNXZnZLb1BIMnRVaGdTNFBkdlh4Y0p3YVV1YXVreWNSelF3OVhTQXBjX0hfRzhJNUZGaHZHOFNVb3ZmRWlCTl9LQ3VyaUh3YjhfSnZBVUgzYzRYVWtaajd5OEQyUndsSEthQW94OHBtTlU1VE9qU2c?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-24T15:06:23+00:00",
+   "tag": null
+  },
+  {
+   "id": "9f6662de1f15e7cc",
+   "k": "welt",
+   "titel": "Hintergründe unklar: Berichte: Mindestens 30 Tote bei Überfall auf Dorf in Burkina Faso",
+   "t": "In Burkina Faso sollen Bewaffnete ein Dorf überfallen und mindestens 30 Menschen getötet haben. Überlebende sprechen von einem Massaker, die Täter sind bislang unklar.",
+   "e": "Die Hintergründe sind unklar, da offen ist, ob Armee-Angehörige oder Dschihadisten verantwortlich sind.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/berichte-mindestens-30-tote-bei-ueberfall-auf-dorf-in-burkina-faso-accg-201804541.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-24T15:00:26+00:00",
    "tag": null
   },
   {
@@ -723,6 +841,22 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTh6b1hLZFZrejRQNld5Y09VTjZmNlZ6aTBzemNxaV9pUXFYWXhLYVREd0dSaUZKQm5zTDBXMHY3QmZYTWNoODZsNE54YnFQYldDWUI5eF9XQlY3RGtPWUVMRmhhc05MQzktM3VWeFNCSWFKQW0tTVVhV0s2d2pnbEE3bEhad0MzdEc1SGNCQlpzSkNCNTdvRlIwY1FyZ01nc3lfN0xuVzNTQjBxZ0xRbA?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-24T13:13:53+00:00",
+   "tag": null
+  },
+  {
+   "id": "1e1e71eb943c72a7",
+   "k": "trading",
+   "titel": "Futures Rise Into Holiday Session; Anthropic, Nvidia, SpaceX In Focus - Investor's Business Daily",
+   "t": "Die US-Index-Futures steigen vor dem Feiertagshandel, Anthropic, Nvidia und SpaceX stehen im Fokus. Es handelt sich um einen Marktüberblick ohne konkreten Einzelauslöser.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0wzbDZmVjAyQkkycF9JWXNDcl84eXdxclkxaGVhaG9GZ3F5SGFrVFlUZ2EzM2RZd2ZUV1NCM2wwTk1sb1d3eW5sQmZJOXlmOVJSMGxmRW96Q0hjRWFZYjRfRllIQTJTb1p0WXJJckxHaldwaEdpNC0wMEVKNzNwQ2NFMUpYQnc0ZFozeXgtZ2h4aXRvVzc2T29WNHZtdGF0dFozaXVLMkJpUWY1OU9xQnVXT2txM3Y2M0tOdWF3?oc=5",
+   "quelle": "Investor's Business Daily",
+   "zeit": "2026-12-24T13:11:00+00:00",
    "tag": null
   },
   {
@@ -6416,136 +6550,6 @@
    "zeit": "2026-12-23T19:25:41+00:00",
    "tag": null,
    "auch": []
-  },
-  {
-   "id": "267d0f6bb7aaf65a",
-   "k": "trading",
-   "titel": "BigBearai Aktie News: BigBearai wird am Abend ausgebremst - Finanzen.net",
-   "t": "Die Aktie von BigBearai wurde am Abend ausgebremst und notierte im Minus.",
-   "e": "",
-   "tk": "BBAI",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeFhVOG1zTjJFd3JsWkpGc3BlOGdOdnJIUzdCYnZ3bVpUVV9QbUJaVi16RDRlZVJHMExTRGtmRGpkLUJfckxmb19FOXBURUhWRzhneHpDMGxJOFJDWXE2Q1c5T0ZKa0NyRlI3bkNoSnJnSXVRX01RZ2dBOF84TUJEd0RVM2N4aXRKQW9zQzRGWi1NR0FvU2c?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-23T19:25:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "2552c0f6a97d20af",
-   "k": "trading",
-   "titel": "Gilead Sciences Aktie News: Gilead Sciences am Abend höher - Finanzen.net",
-   "t": "Die Aktie von Gilead Sciences notierte am Abend höher.",
-   "e": "",
-   "tk": "GILD",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWF5dkJRel95MTBTSnZTNkVDUm5NQ1NjQS1aSkV4N3pfRGF5OUFQdFpqOHlsU29OenNBSFFDTURESmRfT09nZzY2R0czaUpPbkFHd1dvLTExTTZoUGE4Um93NEhfVEY0QndTSWRlcExETnNQTDhFMGJVVUM0a2lvbnE1Y0hKN0xIeS1tUEZHbGQ4NmJBNUtCUTBPSHE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-23T19:25:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "e2189be9c94bb832",
-   "k": "trading",
-   "titel": "GE Aerospace (ex General Electric) Aktie News: GE Aerospace (ex General Electric) am Abend gefragt - Finanzen.net",
-   "t": "Die Aktie von GE Aerospace war am Abend gefragt und legte zu.",
-   "e": "",
-   "tk": "GE",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTU4wWkNvWTBnUFNkejd5VV9ieTgwUXZXYWFveWktVzc2T2xqSjhlUnRCU2FBWko3aEJnUVJRZW8xQmwwXzFkZUtVOFA2VmFuYUszdjRYTy1zLWROZlJybU9FYWNtYXVFUDBETmdCY3ZoNVUzSmVOSmRXd29WVWllSEI1ZjFXenNCVW1ERmlXVDVWZG1yVjR3Mg?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-23T19:25:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "3ffc0f198512122b",
-   "k": "trading",
-   "titel": "Hims Hers Health Aktie News: Hims Hers Health am Abend mit Aufschlag - Finanzen.net",
-   "t": "Die Aktie von Hims Hers Health notierte am Abend mit Aufschlag.",
-   "e": "",
-   "tk": "HIMS",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZzlGdm5tOVd3djY2Tlo1WG1FakxRcWpoc280M282YjFDc3JuOWUtVHVMVDVTeHpVYVFnVmZHZlBYNjFDRm5pcHN4a1AzNlRnZGFTLVNXYTZvY2otUjE4Vl9hUVBtTHR1bVR2MXFuaEhWLWFjek1xYlItcGhkakxnX2dETHVUaTlUamxPSDdtQUwweGloSlpFdTdLUi0?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-23T19:25:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "2c1f407c693ad2ff",
-   "k": "trading",
-   "titel": "Alphabet A (ex Google) Aktie News: Alphabet A (ex Google) am Abend mit Kurseinbußen - Finanzen.net",
-   "t": "Alphabet-Aktie notierte am Abend mit Kursverlusten. Ein konkreter Auslöser wird in der Meldung nicht genannt.",
-   "e": "",
-   "tk": "GOOGL",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPREZxZENxbTJwWVdzUURJakctZEp4Uml0Qkd0cWdvMnRuTkt3Z1hrbDBuS3lFalZVSUxlczVMWkpkTG9KcFpuRUtWdEtzQkJ4OERhOVJyMUtrTE1ZS2k0N1hFb2UwaVlCU1gzZTZEUnE4Q21fSDFTWVJRc1FJN1NUc3RYUEhfcGdtVXp6TUpvbHhmejdjZVE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-23T19:25:41+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "fe83fcfb8acbecc1",
-   "k": "trading",
-   "titel": "Under Armour Aktie News: Under Armour am Mittwochabend in Grün - Finanzen.net",
-   "t": "Die Under-Armour-Aktie notiert am Mittwochabend im Plus; einen konkreten Auslöser nennt die Meldung nicht.",
-   "e": "",
-   "tk": "UAA",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOFdPWnJZc0hTelJXRUFzb21hM09md3dpdldtbzFiQk1Fdl83RHF5cndfR25DTGQ0NkZDZUxZTFhWcUYta05fT2RrZ3A4YU5qZVREVHNnV0JHbWFkWE1GcnBLQkJWMnNzSWVBVndtWF9qcDF0QkpSYllVaDlPXzRnM0Q5MnB6UlpnZVhEMlZmSC14bTZrd1VWWg?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-23T19:25:41+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "f89e6a5f31e15250",
-   "k": "trading",
-   "titel": "Hewlett Packard Enterprise Aktie News: Hewlett Packard Enterprise verteuert sich am Mittwochabend - Finanzen.net",
-   "t": "Die Aktie von Hewlett Packard Enterprise legte am Mittwochabend zu.",
-   "e": "",
-   "tk": "HPE",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVkJicHFvQ0Q3RTAzYWZlZ0lFRlhyV3NIMDlXcFJ0VWFQNFNzRklDU1pSWWhENXp5YjhjWkRJejdPTDVmaUVYTTZaZ1BTbWxKbG1QT04tMnV3aEFzWlNmWV9iMkpuMnR5cl9XazloNHVZYkJpM1c3dGF1MUdISjd5SDNadExibUN4WS1GRWVPWkJkcER6MmN4U2FoXzEtM2VtcHMxN2gxMDVkXzA?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-23T19:25:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "c977baff3bc3100d",
-   "k": "trading",
-   "titel": "Ulta Beauty Aktie News: Anleger schicken Ulta Beauty am Mittwochabend auf rotes Terrain - Finanzen.net",
-   "t": "Die Aktie von Ulta Beauty geriet am Mittwochabend ins Minus.",
-   "e": "",
-   "tk": "ULTA",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaTM2dGVwZ29EalJTS2pVQkEyNHZGQnZrSk11RTdtWHgxS1JPQXRsR1ZJTC1xUnVWdnp3elUxa0x2Si1aMzc3REUzX0l0TXFGcFNQc2thRjVBMWFTNTU1b3pqdXlicDg3ODg3UEJvWHEtX3JiLVBzVHFOMXlJUDk1UWRlOVo1SFRNZGlTQ0NQQ2M4ZjFWSmtJ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-23T19:25:41+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6613,7 +6617,7 @@
    {
     "name": "CNBC Finance",
     "ok": true,
-    "n": 3
+    "n": 2
    },
    {
     "name": "MarketWatch",
@@ -6654,7 +6658,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "The Block",
@@ -6701,7 +6705,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6710,13 +6714,14 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 13
+    "n": 12
    },
    {
     "name": "Google News NRW",
@@ -6732,18 +6737,15 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 25
+    "n": 29
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
