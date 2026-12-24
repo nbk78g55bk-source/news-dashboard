@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T05:31:38.029295+00:00",
+ "aktualisiert": "2026-12-24T05:46:04.004948+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.396 $",
-   "delta": 0.9093516355185546
+   "wert": "47.458 $",
+   "delta": 0.9143322137568956
   },
   {
    "name": "Ethereum",
-   "wert": "1.539 $",
-   "delta": 1.4806650037649127
+   "wert": "1.538 $",
+   "delta": 1.1816874639444241
   },
   {
    "name": "Gold",
-   "wert": "3.662 $",
-   "delta": 1.1938291377300958
+   "wert": "3.661 $",
+   "delta": 1.1717211407586081
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.396 $",
-   "delta": 0.9093516355185546
+   "wert": "47.458 $",
+   "delta": 0.9143322137568956
   },
   {
    "name": "Ethereum",
-   "wert": "1.539 $",
-   "delta": 1.4806650037649127
+   "wert": "1.538 $",
+   "delta": 1.1816874639444241
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 2.0258141967481382
+   "delta": 1.7694792339057315
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,83 $",
-   "delta": -0.5658763812850243
+   "wert": "80,93 $",
+   "delta": -0.44286002149444004
   },
   {
    "name": "EUR/USD",
@@ -6711,9 +6711,8 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 4
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6728,7 +6727,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "Google News NRW",
@@ -6737,15 +6736,13 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 30
    },
    {
     "name": "Google News Fed",
