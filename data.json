@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T14:46:28.517110+00:00",
+ "aktualisiert": "2026-12-24T15:01:25.958532+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.459 $",
-   "delta": 4.2063024936013065
+   "wert": "49.036 $",
+   "delta": 5.123336055324016
   },
   {
    "name": "Ethereum",
-   "wert": "1.563 $",
-   "delta": 4.789774075275257
+   "wert": "1.576 $",
+   "delta": 5.222941202646232
   },
   {
    "name": "Gold",
-   "wert": "3.649 $",
-   "delta": 0.8483916850506423
+   "wert": "3.651 $",
+   "delta": 0.8870806797507402
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.415",
-   "delta": 0.4927878912411421
+   "wert": "7.417",
+   "delta": 0.525586152380586
   },
   {
    "name": "Nasdaq-100",
-   "wert": "28.037",
-   "delta": 0.6162450987951207
+   "wert": "28.049",
+   "delta": 0.6616353097028682
   },
   {
    "name": "DAX",
@@ -65,33 +70,33 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "15,39",
-   "delta": -1.8494917061963045
+   "wert": "15,29",
+   "delta": -2.4872467958246602
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,02 %",
+   "wert": "5,03 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "48.459 $",
-   "delta": 4.2063024936013065
+   "wert": "49.036 $",
+   "delta": 5.123336055324016
   },
   {
    "name": "Ethereum",
-   "wert": "1.563 $",
-   "delta": 4.789774075275257
+   "wert": "1.576 $",
+   "delta": 5.222941202646232
   },
   {
    "name": "Solana",
-   "wert": "60 $",
-   "delta": 3.5785842649673034
+   "wert": "61 $",
+   "delta": 4.31129766007318
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,62 $",
-   "delta": -0.824210736845199
+   "wert": "80,63 $",
+   "delta": -0.8119091008661594
   },
   {
    "name": "EUR/USD",
@@ -164,6 +169,22 @@
    "tag": null
   },
   {
+   "id": "1c9b5e1d98211ba3",
+   "k": "deutschland",
+   "titel": "Klimaresistenter Hopfen - schmeckt das Bier bald anders?",
+   "t": "Hopfen reagiert empfindlich auf die Erderwärmung, weshalb die Branche stärker auf hitzeresistente Neuzüchtungen setzt. Für Brauereien bedeutet das eine Umstellung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-24T14:46:07+00:00",
+   "tag": null
+  },
+  {
    "id": "91e7238157dd4d54",
    "k": "finanzen",
    "titel": "Trump calls Federal Reserve biggest US problem - The Bangladesh Today",
@@ -209,6 +230,22 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcy01U3RlUExqaG9uR0tLQ012clhfc1JVSTVhalVxcnlCSFVIX3ROOENrM3VRWHlsSzR0dnh5dmdfQ29lX1RXbFpYWDNacURTMU05SE5TbHF0M3BGa2JqUUZEaGMySkJWZWtrNzg3ZDBEMDd6U1VOVFhxUG9GZjMtS3BPWkM5eTcteEVlVzNzOXpkcHlMZzhaUDNwSUJBWlJ0WUZnZGo2cEdkN1djMHdjcUQ1ZnBBYnpyS1E?oc=5",
    "quelle": "BTC-ECHO",
    "zeit": "2026-12-24T14:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "f0fba99303a80b8e",
+   "k": "finanzen",
+   "titel": "Our top 10 things to watch in the stock market Thursday",
+   "t": "Vorschau auf den Handelstag an der Wall Street: Die Börse will die Dezember-Erholung fortsetzen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/investingclub/2026/12/24/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-24T14:27:06+00:00",
    "tag": null
   },
   {
@@ -6514,38 +6551,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-23T19:19:06+00:00",
    "tag": null
-  },
-  {
-   "id": "034599ba9f628c43",
-   "k": "trading",
-   "titel": "Gram Kurs: Telegram übernimmt das TON-Netzwerk, Kernentwickler gehen – wird aus Toncoin ein Konzern-Token? - AktienCheck.de",
-   "t": "Telegram übernimmt laut Bericht das TON-Netzwerk, und zentrale Kernentwickler verlassen das Projekt.",
-   "e": "Mit der Übernahme durch Telegram stellt sich die Frage nach der Unabhängigkeit des Toncoin-Netzwerks.",
-   "tk": "TON",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVWVsaGFQMXlvZUdabDh6enlsY01NX2VfVklwZ0MzMDRtMmNkcGYwNmhGNllvQm9LZXEzajViN0FyaFNPZ3VHUjZjYnh3S1J3UllJSTlwdE9MSHpib3pqMExqS3hTbWxFTmhVTU0zSXBSbHRHbnVlYmRvQVNlNHF4R3lXS1J2RVVLVUgxSQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-23T19:19:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "12575a45104fa9f6",
-   "k": "trading",
-   "titel": "Stellar Kurs: Erste Quanten-Transaktion über MoneyGram, XLM 51 Prozent unter dem Hoch – kann die Wall-Street-Anbindung den Kurs drehen? - AktienCheck.de",
-   "t": "Über das Netzwerk von MoneyGram wurde laut Bericht die erste Quanten-Transaktion abgewickelt. XLM liegt rund 51 Prozent unter seinem Hoch.",
-   "e": "",
-   "tk": "XLM",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2JLdndZSGdxOFNqWDNIQlctYV9kLWN0U2lBTTUtYzVxdWM0VldKeEd4YjBnNDZROVhLQ3QwMkNrYlVFdW5rU2hyYi1IZjVfRkJmSmtLZDZYZlptNWVMWnhUUFU1R3M3MURrblNPVXI3QVBlYTlSM0FVR2R6eXRTYk9QVHZoOE9mcmN5V0hSeFJJeGRiMTJuZGtIVQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-23T19:19:05+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6608,7 +6613,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "CNBC Finance",
@@ -6628,7 +6633,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 12
+    "n": 14
    },
    {
     "name": "Fox News Politik",
@@ -6690,8 +6695,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6700,18 +6706,21 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 7
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6725,13 +6734,14 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "Google News Fed",
@@ -6739,9 +6749,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
