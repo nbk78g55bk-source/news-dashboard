@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T01:45:55.137427+00:00",
+ "aktualisiert": "2026-12-24T02:01:46.919223+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.079 $",
-   "delta": -0.23359040436705014
+   "wert": "47.060 $",
+   "delta": -0.25640373407178785
   },
   {
    "name": "Ethereum",
-   "wert": "1.528 $",
-   "delta": 0.5598503965145127
+   "wert": "1.530 $",
+   "delta": 0.39328890659090443
   },
   {
    "name": "Gold",
-   "wert": "3.628 $",
-   "delta": 0.24871226719911377
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
+   "wert": "3.638 $",
+   "delta": 0.5333527282069817
   },
   {
    "name": "Fed Funds",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.079 $",
-   "delta": -0.23359040436705014
+   "wert": "47.060 $",
+   "delta": -0.25640373407178785
   },
   {
    "name": "Ethereum",
-   "wert": "1.528 $",
-   "delta": 0.5598503965145127
+   "wert": "1.530 $",
+   "delta": 0.39328890659090443
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 0.2300291636057693
+   "delta": 0.32767857465195716
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,37 $",
-   "delta": 0.09841196158404397
+   "wert": "81,28 $",
+   "delta": -0.012302762227467401
   },
   {
    "name": "EUR/USD",
@@ -6635,7 +6630,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "WSJ USA",
@@ -6713,7 +6708,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6737,21 +6732,25 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 25
+    "n": 31
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
