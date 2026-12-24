@@ -1,18 +1,5 @@
 {
  "seen": {
-  "6a2ea280c708909c": 1797465653.495609,
-  "9f7f769c298fce02": 1797465653.495609,
-  "0c2c922f4c3e933b": 1797465653.495609,
-  "7d8e6263ba28bd39": 1797465653.495609,
-  "20ee22345e556841": 1797465653.495609,
-  "24ce9107785f7f68": 1797465653.495609,
-  "702ea72ae4950e0c": 1797465653.495609,
-  "470ae9eab55c57e1": 1797465653.495609,
-  "2e639faa7aa5b95e": 1797465653.495609,
-  "0cdd0fb5d5de1435": 1797465653.495609,
-  "29cba221242852b0": 1797465653.495609,
-  "97a521582fe02460": 1797465653.495609,
-  "55c642fe188a882b": 1797465653.495609,
   "bf5a315a0e69dd0b": 1797466554.3485227,
   "6fa805af218297a5": 1797466554.3485227,
   "23b3811de723d566": 1797466554.3485227,
@@ -10186,7 +10173,12 @@
   "e7575ac24ee5395c": 1798069554.6354575,
   "1d4c06dcf9f097e1": 1798069554.6354575,
   "861a9c04ccc6acd2": 1798069554.6354575,
-  "29079e54b6348b49": 1798069554.6354575
+  "29079e54b6348b49": 1798069554.6354575,
+  "a84555cefbccee37": 1798070459.3854525,
+  "ff9ee8308ad6f366": 1798070459.3854525,
+  "e0d49f211a0fb49a": 1798070459.3854525,
+  "bcd5adbeed61a05b": 1798070459.3854525,
+  "88171ae7cb513a7b": 1798070459.3854525
  },
  "push": {
   "datum": "2026-12-24",
@@ -10196,34 +10188,6 @@
  },
  "briefing_slot": "2026-12-23-19",
  "archiv": {
-  "7d8e6263ba28bd39": {
-   "id": "7d8e6263ba28bd39",
-   "k": "usa",
-   "titel": "Senate passes bill banning Chinese automakers in U.S.",
-   "t": "Der US-Senat hat ein Gesetz verabschiedet, das chinesische Autohersteller in den USA ausschließt und Technik mit Bezug zu China und anderen ausländischen Gegnern einschränkt.",
-   "e": "Betrifft die Autoindustrie und vernetzte Fahrzeugtechnik und ist ein weiterer Schritt im Technologiestreit zwischen den USA und China.",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 6,
-   "quelle": "CNBC",
-   "zeit": "2026-12-16T23:54:43+00:00",
-   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
-  },
-  "29cba221242852b0": {
-   "id": "29cba221242852b0",
-   "k": "trading",
-   "titel": "Treasury Secretary Bessent says AI slowdown ‘could be healthy’— warns Trump will veto any ‘knee-jerk’ tech regulation",
-   "t": "Finanzminister Bessent sagt, eine Verlangsamung des KI-Booms könnte für die Branche gesund sein. Trump werde jede überhastete Technikregulierung per Veto stoppen.",
-   "e": "",
-   "tk": "NVDA",
-   "x": "",
-   "r": "",
-   "s": 4,
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-16T23:53:18+00:00",
-   "link": "https://nypost.com/2026/12/16/us-news/treasury-secretary-bessent-says-ai-slowdown-could-be-healthy-warns-trump-will-veto-any-knee-jerk-tech-regulation/"
-  },
   "bf5a315a0e69dd0b": {
    "id": "bf5a315a0e69dd0b",
    "k": "welt",
@@ -10252,20 +10216,6 @@
    "zeit": "2026-12-17T00:26:10+00:00",
    "link": "https://www.welt.de/politik/deutschland/article6b2327b72f70ce7336a30b27/scheitern-der-merz-regierung-waere-eines-landes-wie-deutschland-unwuerdig-wirtschaftsweisen-chefin-warnt-vor-neuwahlen.html"
   },
-  "ee3c01f30cd3ada1": {
-   "id": "ee3c01f30cd3ada1",
-   "k": "finanzen",
-   "titel": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-   "t": "Vor der Zinsentscheidung am Donnerstag erwarten Märkte Zinserhöhungen um jeweils 0,25 Prozentpunkte durch die Bank of England und die EZB, auf 4,25 beziehungsweise 2,75 Prozent. Die europäischen Notenbanken würden damit dem Kurs der Fed folgen.",
-   "e": "Zinserhöhungen der EZB verteuern Kredite im Euroraum und wirken auf Euro und Anleihen; die Erwartung ist laut Meldung bereits eingepreist.",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 7,
-   "quelle": "CNBC Markets",
-   "zeit": "2026-12-17T00:01:01+00:00",
-   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
-  },
   "4025081a1039bc82": {
    "id": "4025081a1039bc82",
    "k": "welt",
@@ -10279,48 +10229,6 @@
    "quelle": "Tagesschau",
    "zeit": "2026-12-17T00:40:22+00:00",
    "link": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html"
-  },
-  "020306a31c3e82d3": {
-   "id": "020306a31c3e82d3",
-   "k": "trading",
-   "titel": "Stratum Holdings Corp. Reports Results of Annual Meeting of Stockholders - Nasdaq",
-   "t": "Stratum Holdings meldet die Ergebnisse seiner jährlichen Aktionärsversammlung. Konkrete Kursauswirkungen sind nicht erkennbar.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 3,
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T23:59:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaFRaRjdGMW5oSldhOVIwdXhPbUpWWHAwejJhaUtLQ3BId1ZzNC1ROFY3a0kxOTFCVFNRLUFmQmdrZmRHRXo3WXZLOEpMdGVSaHJ6Z3RRckhKUlhEakZuTmxURzZtcVVzUFg2Nkg4c0NJd24tbkdQNVFQVGxCZ0NnRk5mSGNZWkZVbmd5UWI2QUVadVU4UUduLUpSaFA0QQ?oc=5"
-  },
-  "bd1c082b72fefde1": {
-   "id": "bd1c082b72fefde1",
-   "k": "trading",
-   "titel": "Public Service Enterprise Group Incorporated Announces New Jersey Board of Public Utilities Grants Temporary Deferral Accounting Authority to PSE&G - Nasdaq",
-   "t": "Die New Jersey Board of Public Utilities gewährt PSE&G eine vorübergehende Erlaubnis zur Bilanzierung mit Abgrenzung (Deferral Accounting). Das betrifft die Kostenbehandlung des Versorgers.",
-   "e": "",
-   "tk": "PEG",
-   "x": "",
-   "r": "",
-   "s": 3,
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T23:59:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRlBiUHVWcE1rRDBsNWFEY3hZZjdYUWllVDNFaWw0eDJYbDJWcUtFLV9FdnNxM1BxMDBqYjR5WGROdnFpWW5iNUJ3OUFieFBXNmQtUXhZaFBreHpxR3g0TkhyV0lMbm9vemhNNXZnREhsbjc1SmV6Y3J2YUVPRjQ3Skx6X2xtY2N3S240TjJIOTVFZWNnUnFYcUNQcFNaSmlyQUJweTdZaWxtamxFLWNKRkVnMGFIWGJFc0liZQ?oc=5"
-  },
-  "a8108d149e7e7aed": {
-   "id": "a8108d149e7e7aed",
-   "k": "trading",
-   "titel": "Interactive Strength Inc. Reports Unregistered Sales of Equity Securities - Nasdaq",
-   "t": "Interactive Strength meldet nicht registrierte Aktienverkäufe. Solche Emissionen können auf eine Verwässerung der Aktionäre hindeuten.",
-   "e": "",
-   "tk": "TRNR",
-   "x": "",
-   "r": "",
-   "s": 3,
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-16T23:49:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYW41bGxESl81cE5ZRm1FQlI0b3N4YVpHN1o0R0xxS0xRdUh4X1ZpaF9EdF9tWkdkdDNkdnZVLTNKN3p5SHVZRTROSEI2bHNCZzBrNUYyRDdIVVFxdVRmSDZ1aTZGSTBhZVdQbU9zZEdFV0pTVDJKeGF4bjFyTTk1WFpieTFXcVVOWlIyZHFLLTJvOHlVNTJweWJ5NEMweUZiM19j?oc=5"
   },
   "28cf7ffefc25b012": {
    "id": "28cf7ffefc25b012",
@@ -76177,6 +76085,34 @@
    "quelle": "eishockey-magazin.com",
    "zeit": "2026-12-23T19:00:43+00:00",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObXBYX2ZOTUNJRDNHZTJ6bEt4WHgyVWR6VjJkd3VjeUNydGUwdlB4cE9hWkNSZmlCc1R2VUNtekd6WGpENF9mYWhDSHNncWVteE10R2tkM25WemVFSnpycjdRTEw4eWxkLW5EbkhoVl92UDhxdVN2MzFoSHhLZ2xJZDhhRVlKTV96U25qU2NwMnUwcXVDTk81RGVmZm5TLXBPNlR4VkxwcTJfdFktQ0c2M2daN3JaWGFqVW1obWZLNmFjc29KdzlrU0pzREI4bENmaFR6RE5ZR1B0dHFDa3BVcllfX1IzNEU?oc=5"
+  },
+  "e0d49f211a0fb49a": {
+   "id": "e0d49f211a0fb49a",
+   "k": "trading",
+   "titel": "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
+   "t": "US-Aktien schlossen höher, gestützt von positiven US-Konjunkturdaten und einer Entspannung im Handelsstreit.",
+   "e": "",
+   "tk": "SPX",
+   "x": "",
+   "r": "",
+   "s": 4,
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-23T23:28:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNlgycU5xak5YVGh5eEd0VGtpQnc5U3JETUprWnlfUllMcWxZaVVGSTB5N2wwNnE2REt4a0VKSXotc1M1T3liT0hMTmdzaVlzQVpCc29ua1ZaeEw0UDNIMmZzbTM0ZUNmY0g3bGYzeXpjTkRMeTAxZkVPRjVqbFFJMExfZmRhMjl0amFlQlVrdW1FNHUzOEFkelJKOC0wWGdia2t2SzhFMA?oc=5"
+  },
+  "ff9ee8308ad6f366": {
+   "id": "ff9ee8308ad6f366",
+   "k": "trading",
+   "titel": "Ballard Power Aktie News: Ballard Power am Mittwochnachmittag mit positiven Vorzeichen - Finanzen.net",
+   "t": "Die Ballard-Power-Aktie notiert am Mittwochnachmittag im Plus. Eine konkrete Ursache nennt die Meldung nicht.",
+   "e": "",
+   "tk": "BLDP",
+   "x": "",
+   "r": "",
+   "s": 3,
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-23T19:17:41+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZlB4VGNaQVp5V3VoRkUxR08xT2ZkbXp0a1FibkFGendnNlhPVWRhb2g0T2xETU9wQ1JPMm1fU1RnTktuSk45RFBpOERua1AxMjRtYWY2UVlEMGt2TG5QUldsTHFFdHdjNTA1UEpUVU5iWC1pVWJnX0h0b0MxYy1aZDREaWcwcXA0UDl1VkhKQ3NhVXJlOEFjQ1pn?oc=5"
   }
  }
 }
