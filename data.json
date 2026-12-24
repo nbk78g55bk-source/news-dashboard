@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T06:31:50.649517+00:00",
+ "aktualisiert": "2026-12-24T06:46:06.297069+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.803 $",
-   "delta": 1.337835049977158
+   "wert": "47.776 $",
+   "delta": 1.3674619792256315
   },
   {
    "name": "Ethereum",
-   "wert": "1.546 $",
-   "delta": 1.4532703251574313
+   "wert": "1.545 $",
+   "delta": 1.6789057266018335
   },
   {
    "name": "Gold",
    "wert": "3.672 $",
-   "delta": 1.4867600976022688
+   "delta": 1.4618886010093535
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.803 $",
-   "delta": 1.337835049977158
+   "wert": "47.776 $",
+   "delta": 1.3674619792256315
   },
   {
    "name": "Ethereum",
-   "wert": "1.546 $",
-   "delta": 1.4532703251574313
+   "wert": "1.545 $",
+   "delta": 1.6789057266018335
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 1.9296284923783151
+   "delta": 2.032127746924261
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,60 $",
-   "delta": -0.8488140088033225
+   "wert": "80,74 $",
+   "delta": -0.6765911050965356
   },
   {
    "name": "EUR/USD",
@@ -161,6 +166,22 @@
    "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-jenoptik-verkauft-tochter-hommel-etamic-und-passt-prognose-an/24098412.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-24T20:24:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "84c312b5d6ac9541",
+   "k": "deutschland",
+   "titel": "Steinmeier ruft in Weihnachtsansprache zu Dankbarkeit auf",
+   "t": "Bundespräsident Frank-Walter Steinmeier wirbt in seiner letzten Weihnachtsansprache für mehr Dankbarkeit. Dankbarkeit könne das gesellschaftliche Klima verändern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/video6b2cb9bc5a25007e0a369e96/bundespraesident-steinmeier-ruft-in-weihnachtsansprache-zu-dankbarkeit-auf.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-24T06:34:58+00:00",
    "tag": null
   },
   {
@@ -6536,22 +6557,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-23T14:00:20+00:00",
    "tag": null
-  },
-  {
-   "id": "68dcf2e14ffa1bef",
-   "k": "usa",
-   "titel": "Latest in Supreme Court leak probe raises question over who decides what staff can tell DOJ",
-   "t": "Im Verfahren um die Dobbs-Leck-Affäre stellt sich die Frage, welche Mitarbeiter dem Justizministerium Auskunft geben dürfen. Das Oberste Gericht soll sich auf richterliche Beratungsvertraulichkeit berufen haben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/latest-supreme-court-leak-probe-raises-question-who-decides-what-staff-can-tell-doj",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-23T14:00:13+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6569,7 +6574,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6589,12 +6594,12 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 35
+    "n": 33
    },
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "NZZ",
@@ -6706,9 +6711,8 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 4
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6723,15 +6727,13 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 17
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
@@ -6741,18 +6743,15 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 25
+    "n": 29
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
