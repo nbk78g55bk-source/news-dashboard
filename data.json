@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T22:01:43.784413+00:00",
+ "aktualisiert": "2026-12-24T22:16:04.438442+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.569 $",
-   "delta": 3.5413981732016646
+   "wert": "48.715 $",
+   "delta": 3.218144322908239
   },
   {
    "name": "Ethereum",
-   "wert": "1.548 $",
-   "delta": 2.068602861897193
+   "wert": "1.552 $",
+   "delta": 1.2818856120001252
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.569 $",
-   "delta": 3.5413981732016646
+   "wert": "48.715 $",
+   "delta": 3.218144322908239
   },
   {
    "name": "Ethereum",
-   "wert": "1.548 $",
-   "delta": 2.068602861897193
+   "wert": "1.552 $",
+   "delta": 1.2818856120001252
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 2.6464194011995006
+   "delta": 2.1042386608552266
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,38 @@
   ]
  },
  "items": [
+  {
+   "id": "65bef24e3d0221fb",
+   "k": "welt",
+   "titel": "Christmette im Petersdom: Papst: Friede von Weihnachten soll sich in Welt ausbreiten",
+   "t": "Papst Leo XIV. ruft in seiner Weihnachtsbotschaft zum Frieden auf und sagt, auch in schwierigen Zeiten sei Frieden möglich.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/christmette-im-petersdom-papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten/100280164.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-24T22:03:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "f9c7ea2de3d67eeb",
+   "k": "trading",
+   "titel": "Anthropic Aktie: Rekordschluss, aber 160 $ waren zu viel - AktienCheck.de",
+   "t": "Laut AktienCheck.de hat die Anthropic-Aktie einen Rekordschluss erreicht, die Marke von 160 Dollar lag dabei aber über dem Kurs. Die Meldung nennt keine konkreten Ausloeser.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zd0c5eWJfS3R1U1RkY2lFZ1hXTklacEFRV0JrMTVrTV9vQ3BWOHAwNzJrZnkzZGRwZ3R3NDVadVFHcm9ESUktNTZBbzNRdnc4M0lfeWtYczVpRjRmeFhnRHdabDVIRWhCZXBV?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-24T21:55:45+00:00",
+   "tag": null
+  },
   {
    "id": "ed3b48b77620fb13",
    "k": "usa",
@@ -321,6 +358,22 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPajFhMENGQWx6bndMcFpZcEVOaFJBX0RKOHU4aUJuS2dTRG1DU0JpY2ZJOUVBQUR5TEZ6N3UwMUlPdXQ1aGRDZDZaTklTQ2VOemRPQjlpMnpERU5JNjlvN2p1a0hVV3BqeEtOMjYtakxuTE1NS1cteDhjTmdidnNoQw?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-24T20:53:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "34d30276dc2bfd3f",
+   "k": "trading",
+   "titel": "NVIDIA-Aktie: Trump unterschreibt Gesetz zu Chip-Exporten nach China - Finanzen.net",
+   "t": "US-Praesident Trump hat ein Gesetz zu Chip-Exporten nach China unterzeichnet. Eine Kursreaktion wird in der Meldung nicht genannt.",
+   "e": "",
+   "tk": "NVDA",
+   "p": false,
+   "s": 7,
+   "x": "Die Unterzeichnung eines Gesetzes zu Chip-Exporten nach China ist der belegte Ausloeser. Die Meldung nennt keine Kursbewegung, daher ist unklar, wie stark der Markt darauf reagiert. Kurzfristig wirkt das Thema eher neutral, weil die Verschaerfung bereits seit Tagen bekannt war. Entscheidend wird sein, welche Details des Gesetzes und welche Reaktion Chinas folgen. Unsicherheit bleibt hoch.",
+   "r": "neutral",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd1RnYjZpSlNDWVhPRWhoTjNvOHZ4aWpIOTQyaHZqZEpoYzBGb3d3cXRSLU1obHhaMVM2MWlUcFZxcXdzTnVLVXU2SFd4RC1xT3V1UWRTQUI3eWI0OW5LS0RiajRESDEteFozRzNtZWQ0bUpycVd1cF9BRllXQ3Vnck5MR2F2RjQ5NkdsaW1SVVUxNi1MTVA1cVE2NlF5WVZVUVJ5UTR1QUs5cVBadm1STVN2cWdrOHZDcEFULVoybDc3UEdOSGhra0thU1ZKVlU?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-24T20:52:41+00:00",
    "tag": null
   },
   {
@@ -6503,54 +6556,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-24T01:58:00+00:00",
    "tag": null
-  },
-  {
-   "id": "84dc79a6b3b273cc",
-   "k": "trading",
-   "titel": "BRC Group Holdings, Inc. Launches Exchange Offers for Up to $200 million of Senior Notes - Nasdaq",
-   "t": "BRC Group Holdings startet Tauschangebote für Senior Notes im Volumen von bis zu 200 Millionen US-Dollar.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcXEtcFU2WDVuWVdUZ0pYZUlOSG1LWUk5empveUloUkppejNCVkFRTlpPaldHZnpxb0ZkMVkzNUZPX3Y1eVp6OURfX2tRVHlWS2xYbXJ6MUp5Q1BieDRZYmFqNElGQ09LV09vTDJ0c0FFbHN3YS1TRWlZdElEblB0R01rVExuNTRzUjRpUE5odF9aRGJZYVJyUGUxOGlkNWtGMFNvLTdYOA?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-24T01:48:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e89033dc34c5a1fa",
-   "k": "trading",
-   "titel": "RxSight, Inc. Announces Executive Leadership Changes, Retention Bonus, and Board Appointment - Nasdaq",
-   "t": "RxSight hat Änderungen in der Geschäftsführung, einen Halteprämien-Bonus und eine Berufung in den Verwaltungsrat bekanntgegeben.",
-   "e": "",
-   "tk": "RXST",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWmNFZThjU1Uzcm5NaVpFeV9LV0EwNDYyYnozejF4eU5UaURKeURwcmc2TGd3RmpuMnFOR1J0TTRRS3V3eFUxWkFaTFdZNlBRbmRpUFNObjZ5eVdPakgtZ1dWSUlUQ193WVpQUHc4ZDB6WnoyNkVTUnlxOTBBQkxwRC1oRmF0OVJtdEJ3cE9LUmtNckQ3bG9JcHRfV20tc1l6SVFWbEtnSjdRMVpPNHc4WjlDOGZCRTczNGJGOQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-24T01:48:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "afc889d8a135e10c",
-   "k": "finanzen",
-   "titel": "U.S. Stocks Rise as Tech Bounces Back - WSJ",
-   "t": "US-Aktien steigen, getragen von einer Erholung der Technologiewerte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5",
-   "quelle": "WSJ",
-   "zeit": "2026-12-24T01:42:42+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6705,9 +6710,8 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 7
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6722,7 +6726,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "Google News NRW",
@@ -6737,7 +6741,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 24
+    "n": 22
    },
    {
     "name": "Google News Fed",
@@ -6745,9 +6749,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
