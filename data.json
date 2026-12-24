@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T20:01:58.119215+00:00",
+ "aktualisiert": "2026-12-24T20:15:58.004933+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.354 $",
-   "delta": 2.7540876344012717
+   "wert": "48.209 $",
+   "delta": 2.4650088963713164
   },
   {
    "name": "Ethereum",
-   "wert": "1.533 $",
-   "delta": 1.2596291436110714
+   "wert": "1.529 $",
+   "delta": 0.8872875427553613
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.354 $",
-   "delta": 2.7540876344012717
+   "wert": "48.209 $",
+   "delta": 2.4650088963713164
   },
   {
    "name": "Ethereum",
-   "wert": "1.533 $",
-   "delta": 1.2596291436110714
+   "wert": "1.529 $",
+   "delta": 0.8872875427553613
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 0.7067204009420176
+   "delta": 0.60141399702603
   },
   {
    "name": "Rohöl WTI",
@@ -161,6 +166,22 @@
    "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-jenoptik-verkauft-tochter-hommel-etamic-und-passt-prognose-an/24098412.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-24T20:24:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "f49aa9904493941e",
+   "k": "welt",
+   "titel": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
+   "t": "In Kinshasa sind nach heftigen Regenfällen in den vergangenen Tagen mindestens 115 Menschen gestorben. Neben der Sorge vor weiteren Unwettern wächst in der Hauptstadt der Demokratischen Republik Kongo die Sorge um die Versorgung.",
+   "e": "Die Zahl der Todesopfer ist für eine einzelne Unwetterlage ungewöhnlich hoch und deutet auf fehlende Schutzmaßnahmen in dicht besiedelten Stadtgebieten hin.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-24T20:11:33+00:00",
    "tag": null
   },
   {
@@ -1073,6 +1094,22 @@
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUVJkb3pXQzNqZnRqYzhDMmJqZWw2ZllOSTQzVUhMZ1NBaHB2Q2twWUh6R1l6WDlHdkZvLUJVaFYtUno1YWRfS01kcWxwdnBmQVJQaC1NZGxneXlxbmtZaWZIaE1ZSHlyc1k1d2N2bHhrRk9MZ1dZRFBOQjJGWjgzM1B0QlVBRDlFcVEza2ZiZUVNUGdodmRkd2FScDVSZkpPMXk1WFBqTmxCVERNR1hsZmJaNEJTOFNhOTJQZW5HM3ZPeEFFR3lJVXlWR1hQMU11blIyaEt6clFIQXNidjlV?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-24T16:23:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "05a77496cb90de5a",
+   "k": "finanzen",
+   "titel": "Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside - AOL.co.uk",
+   "t": "US-Präsident Trump hat die Federal Reserve laut Bericht am Heiligabend als größeres Problem bezeichnet als China. Die Äußerung fiel in einer breit angelegten Kritik.",
+   "e": "Öffentlicher Druck auf die Fed berührt deren Unabhängigkeit und damit die Erwartungen der Märkte an künftige Zinsentscheidungen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPamp5VzV1MTJHREd6RGpaVnFPYnRfU2FMSW9fS2pJZWRqNTRHcHB4MV9Jemw0SFhfRzRnX0ZOY0QyeXJMcmx6WVB2dHhHM1NuQWdtOUJRcWlpeWtncmxVc2RpdThDc1RuZWlvamNmRWNUUEhlOVV5cWI1V3ljZnA3OGNPZnB2UQ?oc=5",
+   "quelle": "AOL.co.uk",
+   "zeit": "2026-12-24T16:18:18+00:00",
    "tag": null
   },
   {
@@ -6516,38 +6553,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-24T00:06:25+00:00",
    "tag": null
-  },
-  {
-   "id": "7a3bfcaf08ccf618",
-   "k": "deutschland",
-   "titel": "Die Deutschen haben Angst um ihren Arbeitsplatz",
-   "t": "Nach drei Jahren wachsender Zuversicht blicken die Deutschen wieder pessimistischer in die Zukunft. Jeder Fünfte hält den eigenen Arbeitsplatz für unsicher.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/article6b22a6a413d9c2a4b2c3e1f3/die-stimmung-kippt-die-deutschen-haben-angst-um-ihren-arbeitsplatz.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-24T00:04:45+00:00",
-   "tag": null
-  },
-  {
-   "id": "55f57ac100f4d085",
-   "k": "deutschland",
-   "titel": "Deutschland erlebt einen Glasfaser-Boom – doch am Ende hakt es",
-   "t": "In fast jeder zweiten deutschen Kommune sind mehr als 50 Prozent der Haushalte mit Glasfaser versorgt. Beim Ausbau gibt es jetzt neue Engpässe.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b2550ed8046f03a1d38c886/exklusive-studie-deutschland-erlebt-einen-glasfaser-boom-doch-am-ende-hakt-es.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-24T00:02:11+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6625,7 +6630,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 28
+    "n": 27
    },
    {
     "name": "WSJ USA",
@@ -6692,15 +6697,13 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
@@ -6714,14 +6717,13 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "Google News NRW",
@@ -6730,25 +6732,21 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 23
+    "n": 25
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
