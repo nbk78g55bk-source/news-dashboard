@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T05:46:04.004948+00:00",
+ "aktualisiert": "2026-12-24T06:01:40.816273+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.458 $",
-   "delta": 0.9143322137568956
+   "wert": "47.734 $",
+   "delta": 1.4114663587242755
   },
   {
    "name": "Ethereum",
-   "wert": "1.538 $",
-   "delta": 1.1816874639444241
+   "wert": "1.544 $",
+   "delta": 1.517205344434481
   },
   {
    "name": "Gold",
-   "wert": "3.661 $",
-   "delta": 1.1717211407586081
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
+   "wert": "3.662 $",
+   "delta": 1.1938291377300958
   },
   {
    "name": "Fed Funds",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.458 $",
-   "delta": 0.9143322137568956
+   "wert": "47.734 $",
+   "delta": 1.4114663587242755
   },
   {
    "name": "Ethereum",
-   "wert": "1.538 $",
-   "delta": 1.1816874639444241
+   "wert": "1.544 $",
+   "delta": 1.517205344434481
   },
   {
    "name": "Solana",
-   "wert": "59 $",
-   "delta": 1.7694792339057315
+   "wert": "60 $",
+   "delta": 2.121873079497503
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,93 $",
-   "delta": -0.44286002149444004
+   "wert": "80,77 $",
+   "delta": -0.6396861971593615
   },
   {
    "name": "EUR/USD",
@@ -106,32 +101,32 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 19,
-  "stand": "2026-12-23T18:01:41.060604+00:00",
+  "slot": 7,
+  "stand": "2026-12-24T06:01:40.816250+00:00",
   "punkte": [
    {
     "k": "finanzen",
-    "t": "Die US-Inflationsrate lag im November bei 3,8 Prozent. Laut Handelsblatt gilt ein weiterer Zinsschritt der Fed als ausgemacht. Die Marktdaten nennen den Fed Funds mit 4,14 % und den EZB-Zins mit 2,75 %."
+    "t": "Die Kerninflation nach PCE ist im November auf 3,4 % gestiegen, ein Dreijahreshoch. Laut Meldung steigt dadurch die Wahrscheinlichkeit einer Zinserhöhung der Fed im Januar. Das von der Fed bevorzugte Inflationsmaß lag insgesamt bei 3,8 %."
    },
    {
     "k": "finanzen",
-    "t": "Der Deka DAX 229,65 € und der Deka S&P 500 142,72 € sind die Kurse der ETFs in den Marktdaten. Bitcoin notiert laut Marktdaten bei 46.810 $ und laut einer Meldung nahe 47.000 US-Dollar, nachdem die Inflationsdaten die Erwartungen an Zinserhöhungen angeheizt haben."
-   },
-   {
-    "k": "deutschland",
-    "t": "Die Bundespolizei soll ab Januar weniger an stationären Grenzkontrollpunkten und stattdessen mehr im Hinterland kontrollieren. Polen und die EU-Kommission begrüßen den Schritt."
-   },
-   {
-    "k": "deutschland",
-    "t": "Nach der Gewalttat an einer Thüringer Grundschule wurden beim 17-jährigen Verdächtigen Sympathien für Rechtsextremismus festgestellt, laut Berichten ist mindestens ein Hakenkreuz erkennbar. Welche Rolle dies bei der Tat spielte, wird noch ermittelt."
+    "t": "Zuletzt notierten Deka DAX 229,65 €, iShares MSCI World 131,24 € und Deka S&P 500 142,72 €. Der Leitzins der Fed (Fed Funds) lag bei 4,14 %. Bitcoin kostete 47.734 $, Gold 3.662 $."
    },
    {
     "k": "welt",
-    "t": "Bei Explosionen in einer Sprengstofffabrik nahe Belgrad in Serbien kamen 20 Menschen ums Leben. Laut New York Times deuten erste Ermittlungen auf eine Beteiligung des russischen Militärgeheimdienstes hin."
+    "t": "Russland hat Kiew vor Beginn einer vereinbarten Weihnachtswaffenruhe stundenlang mit Raketen und Drohnen angegriffen. Mindestens 17 Menschen wurden getötet, ein Gebäude des Roten Kreuzes brannte."
    },
    {
-    "k": "finanzen",
-    "t": "China erwägt laut Medienberichten im Chipstreit mit den USA ein Exportverbot für Seltene Erden, Aktien von Seltenerdmetall-Firmen steigen deutlich. Zudem ist der CLARITY Act zur Krypto-Regulierung im US-Senat gescheitert."
+    "k": "deutschland",
+    "t": "Nach einer Gewalttat an einer Thüringer Grundschule wurden beim 17-jährigen Verdächtigen Sympathien für Rechtsextremismus festgestellt. Welche Rolle dies bei der Tat spielte, wird ermittelt."
+   },
+   {
+    "k": "deutschland",
+    "t": "Die Bundespolizei soll ab Januar weniger an stationären Grenzkontrollpunkten und stattdessen mehr im Hinterland kontrollieren. Polen und die EU-Kommission begrüßen den Kurswechsel."
+   },
+   {
+    "k": "usa",
+    "t": "Trump bezeichnet laut Bericht die Fed und nicht China als größtes Problem der USA und fordert die niedrigsten Zinsen. Die USA verlängern zugleich die Pause im Zollstreit mit China um sechs Monate."
    }
   ]
  },
@@ -6564,7 +6559,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 37
+    "n": 38
    },
    {
     "name": "Tagesschau Inland",
@@ -6624,7 +6619,7 @@
    {
     "name": "CNBC Finance",
     "ok": true,
-    "n": 4
+    "n": 3
    },
    {
     "name": "MarketWatch",
@@ -6712,7 +6707,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 4
+    "n": 3
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6742,7 +6737,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 30
+    "n": 31
    },
    {
     "name": "Google News Fed",
@@ -6750,7 +6745,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
