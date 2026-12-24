@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T23:15:59.599676+00:00",
+ "aktualisiert": "2026-12-24T23:31:09.937664+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.121 $",
-   "delta": 4.411967325817927
+   "wert": "49.080 $",
+   "delta": 4.371072632802426
   },
   {
    "name": "Ethereum",
-   "wert": "1.559 $",
-   "delta": 2.4620078350392998
+   "wert": "1.558 $",
+   "delta": 2.358811046293971
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.121 $",
-   "delta": 4.411967325817927
+   "wert": "49.080 $",
+   "delta": 4.371072632802426
   },
   {
    "name": "Ethereum",
-   "wert": "1.559 $",
-   "delta": 2.4620078350392998
+   "wert": "1.558 $",
+   "delta": 2.358811046293971
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 3.4772406464016483
+   "delta": 3.288327523856339
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "dd399fc75645ab07",
+   "k": "usa",
+   "titel": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+   "t": "Der US-Kongress hat den Entwurf zu Ausfuhren von Hochleistungschips einstimmig gebilligt, Trump will ihn unterzeichnen. Peking erwägt laut Reuters Exportbeschränkungen für Seltene Erden.",
+   "e": "Die mögliche chinesische Gegenmaßnahme über Seltene Erden könnte den Handelskonflikt zwischen den USA und China verschärfen.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-24T23:19:16+00:00",
+   "tag": null
+  },
   {
    "id": "5fef755d12f47ac2",
    "k": "finanzen",
@@ -6542,22 +6558,6 @@
    "quelle": "MarketScreener Schweiz",
    "zeit": "2026-12-24T02:27:11+00:00",
    "tag": null
-  },
-  {
-   "id": "f12445bb1e7360c4",
-   "k": "trading",
-   "titel": "Künstliche Intelligenz: SK Hynix investiert zehn Milliarden Dollar in KI und Halbleiter",
-   "t": "SK Hynix plant laut Handelsblatt Investitionen von zehn Milliarden Dollar in Künstliche Intelligenz und Halbleiter, die 2027 wirksam werden sollen. Der Konzern will sein Engagement über das bisherige Kerngeschäft hinaus ausbauen.",
-   "e": "",
-   "tk": "000660.KS",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-sk-hynix-investiert-zehn-milliarden-dollar-in-ki-und-halbleiter/100280084.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T02:18:23+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6687,7 +6687,7 @@
    {
     "name": "CNBC Investing",
     "ok": true,
-    "n": 3
+    "n": 2
    },
    {
     "name": "MarketWatch Market Pulse",
@@ -6712,8 +6712,9 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 7
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6722,18 +6723,20 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
