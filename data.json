@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T12:02:00.028199+00:00",
+ "aktualisiert": "2026-12-25T12:16:21.342129+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.325 $",
-   "delta": 4.351276164347716
+   "wert": "50.305 $",
+   "delta": 4.311917558040852
   },
   {
    "name": "Ethereum",
-   "wert": "1.609 $",
-   "delta": 3.096234818368013
+   "wert": "1.612 $",
+   "delta": 3.229239079875895
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.325 $",
-   "delta": 4.351276164347716
+   "wert": "50.305 $",
+   "delta": 4.311917558040852
   },
   {
    "name": "Ethereum",
-   "wert": "1.609 $",
-   "delta": 3.096234818368013
+   "wert": "1.612 $",
+   "delta": 3.229239079875895
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 3.226294440380336
+   "delta": 3.03926119250152
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,70 @@
   ]
  },
  "items": [
+  {
+   "id": "f2b322dfa68c02f6",
+   "k": "welt",
+   "titel": "Bund rät: Jeder sollte 60 Franken in bar zu Hause haben - Nau.ch",
+   "t": "Der Schweizer Bund empfiehlt, jeder Haushalt solle 60 Franken in bar zu Hause haben, als Teil der Krisenvorsorge.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1lmWFUycnk5YTVjbmZEdVphSi1TRzRJcDlERmNGMUNPMkRUa3MwOVBIQkhmcDhUS1JHcmlBRlFhNEhPalJYaHdPbGdxaDhhSnhUMm1XVDRta1lsYVdIY0IwV2hISlZkTGJ4ZDFKalByZXhjcm1jMXgtTVdDYXhZbUhSekE0dTJSYTlXekpNS18yc1AwQklPY2ZoTQ?oc=5",
+   "quelle": "Nau.ch",
+   "zeit": "2026-12-25T12:07:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "0eb4a3a16b1e8d1a",
+   "k": "deutschland",
+   "titel": "Peek & Cloppenburg schließt Filiale in der Innenstadtlage – prüft aber Alternativen - Merkur.de",
+   "t": "Peek & Cloppenburg schließt eine Filiale in einer Innenstadtlage und prüft Alternativen für den Standort.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdGZBWjltTEdDMGM1TUtwMXp3eDR4VGJ5b0JuYVJnR2pJS20zZk9BOFd5MDNISVBVTkxSNm9XZUN1M01sVERiZGxPQVdpbEM3OFNQdDMybUVTM2djS0ZCUDNoUDZabVdpbHRWV2ZtVUIzYmcyM2c0QzhMVzhLRl85WjlXZEFZaXo2VEF6RFpyUGFjSlg3eGM5WU5pQnNRM01YV2dlWktkN0FlVkVFc1N3Wg?oc=5",
+   "quelle": "Merkur.de",
+   "zeit": "2026-12-25T12:05:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "7dd9842753e6123f",
+   "k": "welt",
+   "titel": "Ukraine-Krieg: In Kiew fehlt es nach Luftangriffen an Strom und Fernwärme",
+   "t": "In Kiew fehlt es nach Luftangriffen an Strom und Fernwärme. Ein Versorger beschreibt, dass jeder Haushalt nur kurzzeitig Strom erhält, und die Stadt rechnet mit mehreren Tagen bis zur Besserung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-in-kiew-fehlt-es-nach-luftangriffen-an-strom-und-fernwaerme/100280183.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-25T12:03:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "1273eb10e0032689",
+   "k": "finanzen",
+   "titel": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
+   "t": "PIMCO argumentiert, dass der Höhepunkt der Inflation erreicht sein könnte. Damit wird die Frage aufgeworfen, ob die Fed die Zinsen zu lange hoch hält.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
+   "quelle": "The Dark Side Of The Boom",
+   "zeit": "2026-12-25T12:01:58+00:00",
+   "tag": null
+  },
   {
    "id": "b4b3a99dff052190",
    "k": "nrw",
@@ -6487,70 +6556,6 @@
    "quelle": "TradingView",
    "zeit": "2026-12-24T12:01:15+00:00",
    "tag": null
-  },
-  {
-   "id": "4a331f6d0fee382b",
-   "k": "trading",
-   "titel": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
-   "t": "Im laufenden Jahr flossen rekordverdächtige 64 Milliarden Dollar in Derivate-Einkommens-ETFs. Anleger prüfen nun die Risiken dieser komplexen Produkte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
-   "quelle": "MarketWatch",
-   "zeit": "2026-12-24T12:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ad3458660fac3f54",
-   "k": "trading",
-   "titel": "China: Pop Mart muss jetzt beweisen, dass es mehr kann als Labubu",
-   "t": "Pop Mart muss nach dem Abklingen des Labubu-Booms zeigen, dass das Unternehmen mehr kann als eine Figur. Das Unternehmen expandiert weiter, Experten äußern sich skeptisch.",
-   "e": "",
-   "tk": "9992.HK",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/china-pop-mart-muss-jetzt-beweisen-dass-es-mehr-kann-als-labubu/100274387.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T11:55:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "34846751236dca5e",
-   "k": "deutschland",
-   "titel": "Immobilien: Vorbild Bayreuth? Günstige Mieten werden zur Herausforderung",
-   "t": "Bayreuth zeigt mit kommunalen und genossenschaftlichen Wohnungsunternehmen, wie sozialverträgliche Mieten möglich sind. Das Modell stößt inzwischen an seine Grenzen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-vorbild-bayreuth-guenstige-mieten-werden-zur-herausforderung/100274093.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T11:55:48+00:00",
-   "tag": null
-  },
-  {
-   "id": "ffdf1bdf50871c87",
-   "k": "trading",
-   "titel": "Telekommunikation: Eine Italienerin und ein Franzose krempeln den britischen Vodafone-Konzern um",
-   "t": "Vodafone-Chefin Margherita Della Valle hat den Turnaround vorangebracht. Der neue Großaktionär Xavier Niel dürfte den Erfolgsdruck weiter erhöhen.",
-   "e": "Der Einstieg von Xavier Niel als Großaktionär verändert die Machtverhältnisse beim britischen Konzern.",
-   "tk": "VOD",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/technik/it-internet/vodafone-eine-italienerin-und-ein-franzose-krempeln-den-britischen-konzern-um/100268514.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T11:52:16+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6588,7 +6593,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 33
+    "n": 34
    },
    {
     "name": "FAZ Finanzen",
@@ -6706,7 +6711,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 7
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6716,7 +6721,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 34
+    "n": 33
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6736,7 +6741,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "Google News Fed",
@@ -6744,9 +6749,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
