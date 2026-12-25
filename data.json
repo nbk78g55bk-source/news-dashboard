@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T22:45:58.198985+00:00",
+ "aktualisiert": "2026-12-25T23:01:08.469620+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.847 $",
-   "delta": 1.8952920110820817
+   "wert": "49.842 $",
+   "delta": 1.6485680225184751
   },
   {
    "name": "Ethereum",
-   "wert": "1.591 $",
-   "delta": 2.3696800368514834
+   "wert": "1.586 $",
+   "delta": 1.894485523312845
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.847 $",
-   "delta": 1.8952920110820817
+   "wert": "49.842 $",
+   "delta": 1.6485680225184751
   },
   {
    "name": "Ethereum",
-   "wert": "1.591 $",
-   "delta": 2.3696800368514834
+   "wert": "1.586 $",
+   "delta": 1.894485523312845
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 0.9201299038957266
+   "delta": 0.5576767759886309
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "80138361f5f94bfa",
+   "k": "welt",
+   "titel": "Ukraine-Krieg: Kurz nach Waffenruhe-Ende: Explosionen in Kiew gemeldet",
+   "t": "Kurz nach dem Ende der zweitägigen Weihnachts-Waffenruhe sind in Kiew Explosionen gemeldet worden. Laut Meldung kamen ballistische Raketen zum Einsatz.",
+   "e": "Die Feuerpause hatte dem ukrainischen Hinterland nur kurze Ruhe gebracht, an den Fronten waren trotz Waffenruhe auch Zivilisten betroffen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-kurz-nach-waffenruhe-ende-explosionen-in-kiew-gemeldet/100280260.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-25T22:37:10+00:00",
+   "tag": null
+  },
   {
    "id": "2d14b25ee678cc35",
    "k": "usa",
@@ -6536,22 +6552,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-24T18:43:00+00:00",
    "tag": null
-  },
-  {
-   "id": "969b0ee77efc069b",
-   "k": "finanzen",
-   "titel": "Atlanta Fed cuts Q4 GDPNow estimate below 1% - Crypto Briefing",
-   "t": "Die Atlanta Fed hat ihre GDPNow-Schätzung für das vierte Quartal auf unter 1 Prozent gesenkt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0Ri1pZ2ZDZUZwTTNjaEgzZlljXzlqdk9DV3lJRW9VTER4X2xNMHRva3V3bjdlcWZaTlBHR1NNazgxdU5kVnN4SFNjcWdaM0ZlU3hTdlJZS2UyWTF1bkNyOFJma0s1d2xKampGQjdIbVVCSVN6TjFnekZBZw?oc=5",
-   "quelle": "Crypto Briefing",
-   "zeit": "2026-12-24T18:41:58+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6559,7 +6559,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 38
+    "n": 37
    },
    {
     "name": "Tagesschau Inland",
@@ -6569,7 +6569,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 22
+    "n": 21
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6584,7 +6584,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 18
+    "n": 17
    },
    {
     "name": "FAZ",
@@ -6639,7 +6639,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "New York Post Politik",
@@ -6707,12 +6707,13 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 3
+    "n": 4
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
@@ -6722,7 +6723,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "Google News NRW",
@@ -6732,7 +6733,7 @@
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 31
+    "n": 30
    },
    {
     "name": "Google News USA",
