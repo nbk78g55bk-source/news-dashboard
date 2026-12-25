@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T03:31:25.806282+00:00",
+ "aktualisiert": "2026-12-25T03:47:18.630471+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.241 $",
-   "delta": 4.690599237880583
+   "wert": "49.408 $",
+   "delta": 5.049532730850013
   },
   {
    "name": "Ethereum",
-   "wert": "1.562 $",
-   "delta": 2.1233799486645477
+   "wert": "1.565 $",
+   "delta": 2.530298172819319
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.241 $",
-   "delta": 4.690599237880583
+   "wert": "49.408 $",
+   "delta": 5.049532730850013
   },
   {
    "name": "Ethereum",
-   "wert": "1.562 $",
-   "delta": 2.1233799486645477
+   "wert": "1.565 $",
+   "delta": 2.530298172819319
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 3.9158362924436383
+   "delta": 4.044616653963369
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "eef7c878a69d1373",
+   "k": "deutschland",
+   "titel": "Krimiautor Volker Kutscher ist „fassungslos“ über Siegmund-Wahl – und fordert AfD-Verbot",
+   "t": "Der Krimiautor Volker Kutscher zeigt sich nach der Wahl von Siegmund in Sachsen-Anhalt „fassungslos“ und fordert ein AfD-Verbotsverfahren. Er sieht darin einen Warnruf, weil Konservative schon einmal einer rechtsextremen Partei zur Macht verholfen hätten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b2de372a11b8fcd318484f1/babylon-berlin-autor-ein-bundesland-ist-doch-keine-bratwurstbude-volker-kutscher-fordert-afd-verbotsverfahren.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-25T03:42:53+00:00",
+   "tag": null
+  },
   {
    "id": "bfb48f5a9898f2ed",
    "k": "welt",
@@ -6542,22 +6563,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-24T05:03:31+00:00",
    "tag": null
-  },
-  {
-   "id": "e19dcbfcb0176f8e",
-   "k": "nrw",
-   "titel": "Nach Ende von Autoproduktion - Bericht: NRW spricht mit Rüstungskonzernen über Ansiedlung auf Ford-Gelände - Deutschlandfunk",
-   "t": "Laut Bericht führt die Landesregierung NRW Gespräche mit Rüstungskonzernen über eine Ansiedlung auf dem Ford-Gelände, dessen Autoproduktion endet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWZIMkJoa0RaNEsyUGVZMXU1SVNwSktzWlZYTGN2WVpsXy1ocEROTk1XY0dmVDVIakdGT08xdG1WbzVSeE1USGxnRmFNYU0yWVNUVEhpcEhHUnliZlhkazJRZXl5OXBMa3FoME5SY2ZXbnoyX0xMVk1Qc3RzSnFHUVdoLXVHQzUtZTdwUW8wYVVBT2NvdnpxMFAyLVpmaEVxV05GU2R0OFVqaDJINEhtMlVscXdNRTdu?oc=5",
-   "quelle": "Deutschlandfunk",
-   "zeit": "2026-12-24T05:00:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6702,58 +6707,66 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 5
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 39
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 11
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 23
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
