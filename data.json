@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T08:01:38.401138+00:00",
+ "aktualisiert": "2026-12-25T08:16:02.447532+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.000 $",
-   "delta": 4.645544612336816
+   "wert": "49.768 $",
+   "delta": 3.9052737730194056
   },
   {
    "name": "Ethereum",
-   "wert": "1.581 $",
-   "delta": 1.8009716241144655
+   "wert": "1.578 $",
+   "delta": 1.1464643861250863
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.000 $",
-   "delta": 4.645544612336816
+   "wert": "49.768 $",
+   "delta": 3.9052737730194056
   },
   {
    "name": "Ethereum",
-   "wert": "1.581 $",
-   "delta": 1.8009716241144655
+   "wert": "1.578 $",
+   "delta": 1.1464643861250863
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 3.7478683962131156
+   "delta": 3.0806007502638675
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,38 @@
   ]
  },
  "items": [
+  {
+   "id": "b723c2e28544b837",
+   "k": "welt",
+   "titel": "Verkehrssicherheit: China setzt Touchscreens im Auto Grenzen",
+   "t": "China will die Bedienung von Autos per Touchscreen einschränken und nimmt dabei nach den Türgriffen weitere Funktionen aus Sicherheitsgründen ins Visier. Die Meldung nennt keine konkrete Vorschrift.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/verkehrssicherheit-china-setzt-touchscreens-im-auto-grenzen/100280220.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-25T08:01:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "f352c88562735d0a",
+   "k": "nrw",
+   "titel": "NRW prüft Rüstungsansiedlung im Kölner Ford-Werk nach Produktionsende - aktien.news",
+   "t": "Die Landesregierung NRW prüft, ob nach dem Produktionsende im Kölner Ford-Werk dort Rüstungsproduktion angesiedelt werden kann.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZjlJWkxWc1BHS3k1MGx5U3FEWWhyMHBTbl9nUGJSODJwVURaUkhjaXU3UTBrc3NYczZZRzlVdFhvdGJsTXBkMXRxMDUxMXdNU3pzdTgxSy1XbC0xUER4R1dlOU1tV2d2TktfMFQtZXlHSjhlRmhtT0VnUlp4RG1WQXB4N3kwVVdGUDhVZGk2ZHJadVF1NFNkeA?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-25T08:00:41+00:00",
+   "tag": null
+  },
   {
    "id": "ecb15bae9366934c",
    "k": "nrw",
@@ -356,6 +393,22 @@
    "tag": null
   },
   {
+   "id": "5a1ae825494f423b",
+   "k": "trading",
+   "titel": "Rocket Lab Aktie: Neutron frisst länger Geld - Finanztrends",
+   "t": "Laut Finanztrends-Bericht verbraucht die Entwicklung der Neutron-Rakete des Raumfahrtunternehmens Rocket Lab länger Kapital als bisher. Die Meldung enthält keine Zahlen.",
+   "e": "",
+   "tk": "RKLB",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdzh5emlKclh4U0x5QlgyRzFuVzMzaUp2c2tiVERYYmY3Z1dYMWF4Q28yQ2NMUFJOWE02Rjljd0J0ZHA1TFBfRmRXRjNQNW1Rc0l0Y3dpSG9DWUJFWFFNc21XajUxMk4wd0tmdmZjSjJzV1RoT3ZmZ1YxbzVObmFDSGpjQW8?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-25T06:15:06+00:00",
+   "tag": null
+  },
+  {
    "id": "47151accfd53ed8c",
    "k": "deutschland",
    "titel": "Der Fall eines einzigen abgelehnten Asylbewerbers – und die gravierenden Folgen für Abschiebungen",
@@ -433,6 +486,22 @@
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Qa3h5UnloMmVHXzVXNDJzS2tNSTFkTkx0U1pXOGJxYWtWdGc5LTBpWEs1TVZoOVFvVlZfQzljT1FaX3pyU01qZml4YlBWcWlCdzRyQUlVenZZSTR5eW1NWFhSRE1MRHpaektDSGxpRGh0bTVyQTFfSQ?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-25T06:01:56+00:00",
+   "tag": null
+  },
+  {
+   "id": "043a2bf5f6f78168",
+   "k": "trading",
+   "titel": "Here’s what happened in crypto today",
+   "t": "Tagesüberblick zu Krypto-Entwicklungen rund um Bitcoin, DeFi, Web3 und Regulierung. Der Teaser nennt keine einzelnen Ereignisse.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-25T06:00:00+00:00",
    "tag": null
   },
   {
@@ -6496,73 +6565,6 @@
    "quelle": "NZZ",
    "zeit": "2026-12-24T08:18:35+00:00",
    "tag": null
-  },
-  {
-   "id": "37a02a7ea3be96ae",
-   "k": "welt",
-   "titel": "„Die Lage ist sehr kritisch“ – Mehr als 60 Menschen sterben bei Schlammlawine in Peru",
-   "t": "In Peru sind nach einer Schlammlawine in den Anden 61 Menschen gestorben, 60 gelten als vermisst. Der Starke El Niño ist der stärkste seit mehr als 75 Jahren.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/article6b2ccc1e5a25007e0a369fca/erdrutsch-in-san-gaban-die-lage-ist-sehr-kritisch-mehr-als-60-menschen-sterben-bei-schlammlawine-in-peru.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-24T08:17:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "3262873f1ee263e9",
-   "k": "usa",
-   "titel": "Donald Trump: US-Präsident schwankt zum Rednerpult - Experten in Sorge um seine Gesundheit - News.de",
-   "t": "US-Präsident Donald Trump ist bei einem Auftritt zum Rednerpult geschwankt, woraufhin Experten Sorgen um seine Gesundheit äußern.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYTc2bFN5eE9paDU1SG1qM2c5bUd4cVg1bmJRLXl6dHpObHlxdTdqODh6RzVHN3pTaXdMODVDMHVaQ0U0RUFSU0U2LXN0NlMzTkVZcHRxbnJ2X0dRazlacXNVODNBQTRIRDktaTd1ckRpNENIZ2JGVUhfd20wZWZLSEl2WHRObmdKcTYtTmFUZUhxc1o4TWVKUGRyNHdqYUw5QnhUVTZmZklHb0Z0NjJtaUhsYTEtWEh1M0RfNmsycUNocVdhUWRVRUdIZ0FxVjg4bUxDejhzQUsya1NneVJnMV9zbjlsM0pwZC01Q3dQZ2VYaWE0ckZlZHRR?oc=5",
-   "quelle": "News.de",
-   "zeit": "2026-12-24T08:17:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "6c3b9025d0ef5610",
-   "k": "trading",
-   "titel": "Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues",
-   "t": "Anglo American verlängert den Betriebsstopp seiner Kupfermine in Chile um 15 Geschäftstage, während Arbeiten an Verschüttungen laufen. Der Konzern will die Auswirkungen auf Produktion und Kosten später bewerten.",
-   "e": "",
-   "tk": "AAL",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/business/anglo-american-extends-chile-copper-mine-suspension-as-work-on-spills-continues-456e419d?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-24T08:15:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ef98843ed40994e8",
-   "k": "trading",
-   "titel": "SAP Aktie • 716460 • DE0007164600 - Onvista",
-   "t": "Kurzmeldung zur SAP-Aktie ohne inhaltliche Angaben im vorliegenden Text.",
-   "e": "",
-   "tk": "SAP",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BT296aTNjUnN6Q0Yyd0NYV1JRRnVPYmY4c0dlTzY5SDJSOUhnTzBwdGo1R1R6VkQ0ZXhWRXZ2bGdRd0FfTlo4OFdCdHV6THk2eS1uQ0dMam5vaDRIV2NXR2V3?oc=5",
-   "quelle": "Onvista",
-   "zeit": "2026-12-24T08:07:44+00:00",
-   "tag": null,
-   "auch": [
-    "BörsenNEWS.de"
-   ]
   }
  ],
  "status": {
@@ -6722,20 +6724,18 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 35
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 8
+    "n": 9
    },
    {
     "name": "Google News NRW",
@@ -6749,20 +6749,16 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 21
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
