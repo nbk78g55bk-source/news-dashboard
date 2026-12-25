@@ -634,8 +634,6 @@ def main():
         max_n = cfg.get("push_max_pro_tag", 5)
         min_eil = cfg.get("push_min_score_eil", 7)
         min_w = cfg.get("push_min_score_watchlist", 8)
-        tg_min = cfg.get("telegram_min_score", 9)
-        tg_max = cfg.get("telegram_max_pro_tag", 3)
         kandidaten = []
         for i in neue_items:
             w = watch_hit(cfg, i)
@@ -649,13 +647,10 @@ def main():
                 continue
             try:
                 kopf = ("WATCHLIST " + w) if w else (("AKTIEN/KRYPTO" + (" " + i["tk"] if i.get("tk") else "")) if i["k"] == "trading" else i["k"].upper())
-                tg_ok = bool(tg) and i["s"] >= tg_min and state["push"].get("tg_anzahl", 0) < tg_max
-                if not topic and not tg_ok:
+                if not topic and not tg:
                     continue
-                push(topic, tg if tg_ok else None, f"{kopf}: {i['titel']}", i["t"], i["link"])
+                push(topic, tg, f"{kopf}: {i['titel']}", i["t"], i["link"])
                 state["push"]["anzahl"] += 1
-                if tg_ok:
-                    state["push"]["tg_anzahl"] = state["push"].get("tg_anzahl", 0) + 1
             except Exception as ex:
                 log("Push fehlgeschlagen:", ex)
 
