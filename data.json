@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T00:16:05.136856+00:00",
+ "aktualisiert": "2026-12-25T00:31:14.622943+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.112 $",
-   "delta": 4.50294144000241
+   "wert": "49.178 $",
+   "delta": 4.4305393820335315
   },
   {
    "name": "Ethereum",
    "wert": "1.558 $",
-   "delta": 2.130288379396272
+   "delta": 1.783453571003987
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.112 $",
-   "delta": 4.50294144000241
+   "wert": "49.178 $",
+   "delta": 4.4305393820335315
   },
   {
    "name": "Ethereum",
    "wert": "1.558 $",
-   "delta": 2.130288379396272
+   "delta": 1.783453571003987
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 3.2636549024682133
+   "delta": 3.2934139621238043
   },
   {
    "name": "Rohöl WTI",
@@ -249,22 +249,6 @@
    "tag": null
   },
   {
-   "id": "618c81e207ef777c",
-   "k": "finanzen",
-   "titel": "Corn Slips Lower into the Christmas Holiday - Nasdaq",
-   "t": "Mais ist vor dem Weihnachtsfeiertag leicht gefallen. Die Bewegung blieb moderat.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCTlRTVWdjcXZjbC1Gd3NtdjJTREpsRjVaTXYtTHlqMzU5VmlnNTl0WE4xYjYzb0p4bENURFJNSkhsYWxMVFdBYWtXWWViRGtFdmhYWm1oVTNtSjJ4WTBtYnp3a2EyZC1mVUN6VkRMS1gzRjB0?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-24T22:42:00+00:00",
-   "tag": null
-  },
-  {
    "id": "c08a33bbef4d6f9f",
    "k": "finanzen",
    "titel": "Cotton Posts Christmas Eve Weakness - Nasdaq",
@@ -276,6 +260,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzbDBuX3c3bmVzbFNqTGJDcjJPWG03Q1p3b2pWcGtNbHhxdUhTTmRvVEMtNzZDXzMzTklDT0cxM0tvempSbnQtLTgtMXh1UXRTMUcwNk04Mjc3Ui1Ya0xRaHpZclR3TV80cGQ1X1d2MHhLUnhBWGc?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-24T22:42:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "618c81e207ef777c",
+   "k": "finanzen",
+   "titel": "Corn Slips Lower into the Christmas Holiday - Nasdaq",
+   "t": "Mais ist vor dem Weihnachtsfeiertag leicht gefallen. Die Bewegung blieb moderat.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCTlRTVWdjcXZjbC1Gd3NtdjJTREpsRjVaTXYtTHlqMzU5VmlnNTl0WE4xYjYzb0p4bENURFJNSkhsYWxMVFdBYWtXWWViRGtFdmhYWm1oVTNtSjJ4WTBtYnp3a2EyZC1mVUN6VkRMS1gzRjB0?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-24T22:42:00+00:00",
    "tag": null
@@ -6725,13 +6725,15 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 11
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -6740,8 +6742,9 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",

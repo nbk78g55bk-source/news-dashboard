@@ -1,15 +1,5 @@
 {
  "seen": {
-  "15ef646b0a502d1e": 1797552932.5042517,
-  "6e61d1041d998779": 1797552932.5042517,
-  "fec2ea46ed6a17ab": 1797552932.5042517,
-  "a30ced8dfa41ac49": 1797552932.5042517,
-  "89bc68795b0f957e": 1797552932.5042517,
-  "a7e5d7104af1f475": 1797552932.5042517,
-  "8d55d4a71c71817a": 1797553843.511793,
-  "d1a0e4b346e51544": 1797553843.511793,
-  "1c9a4bdd43b6c2f7": 1797553843.511793,
-  "aca3fb05d6124239": 1797553843.511793,
   "1baff532539249ce": 1797554734.5118701,
   "292c04c963953b2a": 1797554734.5118701,
   "c64dbeb0ee549a0c": 1797555650.5428693,
@@ -9409,7 +9399,9 @@
   "47860b0573053233": 1798157731.1814985,
   "666a3519f8b91d98": 1798157731.1814985,
   "5f8efb4add948baa": 1798157731.1814985,
-  "c08a33bbef4d6f9f": 1798157731.1814985
+  "c08a33bbef4d6f9f": 1798157731.1814985,
+  "08350ace4c5cb460": 1798158644.1497078,
+  "b94143f2576a1316": 1798158644.1497078
  },
  "push": {
   "datum": "2026-12-25",
@@ -9419,34 +9411,6 @@
  },
  "briefing_slot": "2026-12-24-19",
  "archiv": {
-  "8d55d4a71c71817a": {
-   "id": "8d55d4a71c71817a",
-   "k": "deutschland",
-   "titel": "Linke-Abgeordnete fehlen im Bundestag am häufigsten – dicht gefolgt von der AfD",
-   "t": "Im Bundestag haben Abgeordnete der Linksfraktion die meisten Sitzungen verpasst, knapp gefolgt von der AfD. Als Gründe werden Krankheit und Elternzeit genannt.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 3,
-   "quelle": "Welt",
-   "zeit": "2026-12-18T00:26:27+00:00",
-   "link": "https://www.welt.de/politik/deutschland/article6b247941c07b4235d0164f8a/fehlzeiten-im-parlament-linke-abgeordnete-fehlen-im-bundestag-am-haeufigsten-dicht-gefolgt-von-der-afd.html"
-  },
-  "aca3fb05d6124239": {
-   "id": "aca3fb05d6124239",
-   "k": "usa",
-   "titel": "Folgen von Trumps Einwanderungspolitik? US-Bevölkerungswachstum auf historischem Tiefstand - 재경일보",
-   "t": "Das US-Bevölkerungswachstum hat laut einem Bericht einen historischen Tiefstand erreicht. Die Einwanderungspolitik unter Trump wird als mögliche Ursache diskutiert.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 5,
-   "quelle": "재경일보",
-   "zeit": "2026-12-18T00:20:16+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwOG1JSXd1Tl9VY2tVTklnWkhFeUtZSzllLWVfWFBraWFIeTV6NXA1anJSV2NMdG5OUWVvV2VoQzBCSlU4SE0ta3NHZHJrUnRNMXY1dXRya1hYTHMyLXB4WQ?oc=5"
-  },
   "c64dbeb0ee549a0c": {
    "id": "c64dbeb0ee549a0c",
    "k": "trading",
@@ -9656,20 +9620,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-18T01:28:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXV0NF90NDF6cVZyR1h2eUdzeXZoQnlCNXVUd1JyZHBsVEt5bkJ6U2dCMGoyMURENnlvd19uT1dweFJ5UHNqUVg1TDVPcTdoOWIzem5ZWXVFcG9UV2JIeGZjMXRON0Nlb2NkRGEtaEM2X2pwY0FRcHRELXY4MzZkYkdJbTQ5WEk0clpDdXJzc0gxcHFKSHhMakM4TTRjS3pwX0E?oc=5"
-  },
-  "75b524e79c87c528": {
-   "id": "75b524e79c87c528",
-   "k": "trading",
-   "titel": "Millennium Group International Holdings Limited Supplements Extraordinary General Meeting Agenda to Include Proposed Company Name Change - Nasdaq",
-   "t": "Millennium Group International Holdings hat die Tagesordnung seiner außerordentlichen Hauptversammlung um eine geplante Namensänderung ergänzt.",
-   "e": "",
-   "tk": "MGIH",
-   "x": "",
-   "r": "",
-   "s": 3,
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-18T00:29:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ2V5NTc3NV9WTEFlRmNJSXdULTRPWDRSNWU4YWlwWkVLZWxlZDFhajMyQmszcXVnc1c1dVo5eUt3cVNfVkxtd0R6YmV6dEUyZFhMWVEtYmYtRUhxN1FWVjVOM083M0Z5YTdwME5SVThJdHk4MDB2eERlYnBxOGtTMlNfeXk0VzNDRnNRazc3U2hQdmJ3cXFQYmM0cVVsZDlkdTZkQWxfX0RzSi1WMzJNU0haMk1yOVM0cmhWYzZB?oc=5"
   },
   "8bd8ccce2fe4be9e": {
    "id": "8bd8ccce2fe4be9e",
@@ -10958,20 +10908,6 @@
    "quelle": "Yahoo! Finanzen Deutschland",
    "zeit": "2026-12-18T03:02:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ0JUUlZsbEI3bWwtVHlWajdjU3VhbFBaWkxSZVJJb0J1TXBfQV80THdJRmNndnVwZlo0WUhWa3VWdlVtQnUxWnBoMEdybm5FYmFmblRnak85Zkk4b2hnTWRfeVdDM0FCMXhWUnRTZTI1MEF5ZmdCWXh6VG1JdUZxYlB1Tk9hY0R5OU1EZGo3eFAzVnpaVER5Sw?oc=5"
-  },
-  "6f4f34b1b0aeeab5": {
-   "id": "6f4f34b1b0aeeab5",
-   "k": "trading",
-   "titel": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus - Yahoo Finance",
-   "t": "Nasdaq-Futures geben nach, nachdem Micron-Quartalszahlen den Erwartungen nach einer starken KI-Erholung nicht gerecht wurden. NVDA, MU, MRNA und GOOG stehen im Fokus.",
-   "e": "Micron gilt als Stimmungsbarometer für den KI-Chipsektor, daher wirkt die Enttäuschung auf den breiteren Technologiemarkt.",
-   "tk": "MU, NVDA",
-   "x": "",
-   "r": "",
-   "s": 6,
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-18T00:29:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVdDNC11R0JncUk2Rk1lRmZhNkd1WkRnbHJueER5aHFQcHhYZWwyeUN5VGdqTkludzJPb252V0JQdUpId0JmY1VLRXFHTlN5MHRibmZZdGFVRWwxQzA4cnlFbGJuVkIyWjVfMkhGZ05xUmJaZ1NGWFhhQkZObDcySEo1X0RvS3FpQ3lFaDZUZXl5Q3B3NkJhQTdPSElCRWJocmc?oc=5"
   },
   "ef8727d821ddead4": {
    "id": "ef8727d821ddead4",
