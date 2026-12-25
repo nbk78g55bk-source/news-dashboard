@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T20:46:23.828233+00:00",
+ "aktualisiert": "2026-12-25T21:01:09.113809+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.388 $",
-   "delta": 2.041017314487301
+   "wert": "49.361 $",
+   "delta": 1.6616860573680499
   },
   {
    "name": "Ethereum",
-   "wert": "1.575 $",
-   "delta": 2.1189913693938736
+   "wert": "1.573 $",
+   "delta": 1.8126318250081475
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.388 $",
-   "delta": 2.041017314487301
+   "wert": "49.361 $",
+   "delta": 1.6616860573680499
   },
   {
    "name": "Ethereum",
-   "wert": "1.575 $",
-   "delta": 2.1189913693938736
+   "wert": "1.573 $",
+   "delta": 1.8126318250081475
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 1.350990168589031
+   "delta": 0.9566123810603299
   },
   {
    "name": "Rohöl WTI",
@@ -962,7 +967,8 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWNjREROaXVQMWVaM3ZDUUpUczA2WkJpSE5kTElDaXFhVTh0RENlZm5zYkVhOVp3UEVoLXFLX2NUbVlnOGwxbjAxRWd4RkpRVzJMNEVoeG9GUFV5N195YktDU3gwVEttWUhYR0pKZVJxenF2dFVta2h1ZzE4d1FCQTlVb0dybERjT0tLMnZMa19sZ2hZT3luVjNxSEdWZG9Z?oc=5",
    "quelle": "Börse Express",
    "zeit": "2026-12-25T15:19:03+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "9b529824f5b3f8b5",
@@ -1746,7 +1752,10 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YWF9vaHN3eFE5dEp4TnRzcHRLWjNvX0N5dE5SU0xHaUYxLXBaakEtemtHblp3TFZMUExnNm1zVEtKOF9wU3dOQ3JsWDBtZU4yLUJzSUJjeExoSUVIbUZ1cHVDSk9qS2FFc0pFSjRhd25jYjNT?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-25T11:25:40+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "Börse Express"
+   ]
   },
   {
    "id": "e00dcd14fe060490",
@@ -6551,7 +6560,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 37
+    "n": 38
    },
    {
     "name": "Tagesschau Inland",
@@ -6621,7 +6630,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "WSJ USA",
@@ -6699,7 +6708,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 4
+    "n": 3
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6709,7 +6718,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 27
+    "n": 28
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6724,7 +6733,7 @@
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 35
+    "n": 34
    },
    {
     "name": "Google News USA",
@@ -6737,9 +6746,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
