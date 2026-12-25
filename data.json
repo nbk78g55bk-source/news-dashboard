@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T12:16:21.342129+00:00",
+ "aktualisiert": "2026-12-25T12:31:23.007920+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.305 $",
-   "delta": 4.311917558040852
+   "wert": "50.339 $",
+   "delta": 4.149746205341087
   },
   {
    "name": "Ethereum",
    "wert": "1.612 $",
-   "delta": 3.229239079875895
+   "delta": 3.089460487007396
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.305 $",
-   "delta": 4.311917558040852
+   "wert": "50.339 $",
+   "delta": 4.149746205341087
   },
   {
    "name": "Ethereum",
    "wert": "1.612 $",
-   "delta": 3.229239079875895
+   "delta": 3.089460487007396
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 3.03926119250152
+   "delta": 2.8912659726481755
   },
   {
    "name": "Rohöl WTI",
@@ -630,6 +630,22 @@
    "link": "https://www.handelsblatt.com/politik/international/weihnachtliche-feuerpause-moskau-beklagt-verstoesse-der-ukraine-gegen-feuerpause/100280183.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-25T10:38:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "7ba811df50e0344d",
+   "k": "usa",
+   "titel": "Trump leistet sich Aussetzer: Süden ist Norden, und Mar-a-Lago das Weiße Haus - n-tv.de",
+   "t": "Trump hat sich laut n-tv verhaspelt: Er verwechselte Süden und Norden und bezeichnete Mar-a-Lago als Weißes Haus.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRXEtdEd2aWpKWEVxWVpmUU1HUzBXMEZQdk1WeVFKcjl1Rkl3djN3QllncWo2SDU5MGs0TU5BdkJnTjJ3QjliV25qc1lHa05PVlh6dHNFZGMxWGFpNlc2eVZzcjkzY2NQcTNuRERCa3JuSGxrcTNWU1dxbm1Xblh1MjlxdlR2SnczZzJ6ekllV2c5ejJuNmwwZEZMNU5yeTdLVFh1czRfSjFLZXhGMVlEbnRzYWFNUERYM3JfVFhwYXdNckxmM1J2ZHVGNVVtcnBoTGlaQg?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-25T10:34:00+00:00",
    "tag": null
   },
   {
@@ -6540,22 +6556,6 @@
    "quelle": "tagesschau.de",
    "zeit": "2026-12-24T12:01:56+00:00",
    "tag": null
-  },
-  {
-   "id": "3ab679a1832ae848",
-   "k": "trading",
-   "titel": "Sensex Sheds 755 Points, Nifty Slips Below 25,300 on Fed Fears - TradingView",
-   "t": "Der indische Leitindex Sensex verliert 755 Punkte, der Nifty rutscht unter 25.300 Punkte. Als Grund werden Sorgen vor der Fed genannt.",
-   "e": "",
-   "tk": "SENSEX, NIFTY",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbGprNFE4bnBWRXN6S0JiUkNuTUlIVWlmN3Flb1lIN1ljU2xmWm5ESVNQdWhjNTlHcDA5U2xLRG1fWFBPRF9kVW9YRHhyUjRaYnJhaVpOeHo0ZEVrcm1SYmV1QURkUlV0RU15TGg2c2NhU3RPcG1QSkVxM1k1YXp3Zkx2VmRHQmVQSHh0S2I2M1otSUVxeWtOc3JNalRsX3llWXhuNzNwdmtKRWtaMkhuT1RtWVZZODVNaGc?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-24T12:01:15+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6573,7 +6573,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6588,7 +6588,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "FAZ",
@@ -6659,7 +6659,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "Decrypt",
@@ -6700,18 +6700,21 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 6
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6720,8 +6723,9 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 33
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6735,13 +6739,14 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "Google News Fed",
