@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T05:45:55.756831+00:00",
+ "aktualisiert": "2026-12-25T06:01:59.423458+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.738 $",
-   "delta": 4.747402535900541
+   "wert": "49.631 $",
+   "delta": 4.09913394711122
   },
   {
    "name": "Ethereum",
-   "wert": "1.575 $",
-   "delta": 2.3553856382586105
+   "wert": "1.572 $",
+   "delta": 1.9169857432329327
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -80,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.738 $",
-   "delta": 4.747402535900541
+   "wert": "49.631 $",
+   "delta": 4.09913394711122
   },
   {
    "name": "Ethereum",
-   "wert": "1.575 $",
-   "delta": 2.3553856382586105
+   "wert": "1.572 $",
+   "delta": 1.9169857432329327
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 3.857249850799745
+   "delta": 3.5528784844749155
   },
   {
    "name": "Rohöl WTI",
@@ -106,36 +101,52 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 19,
-  "stand": "2026-12-24T18:01:47.136967+00:00",
+  "slot": 7,
+  "stand": "2026-12-25T06:01:59.423436+00:00",
   "punkte": [
    {
     "k": "welt",
-    "t": "Laut Meldungen hat Iran in der Straße von Hormus eine US-Seedrohne zerstört. Saudi-Arabien wehrte eine Huthi-Rakete ab, und der Irak meldet Drohnenangriffe auf zwei Öltanker."
+    "t": "Laut Meldung hat Iran in der Straße von Hormus eine US-Seedrohne zerstört. Saudi-Arabien wehrte eine Huthi-Rakete ab, und der Irak meldet Drohnenangriffe auf zwei Öltanker."
    },
    {
     "k": "finanzen",
-    "t": "Die Commerzbank verliert nach einem Übernahmekampf ihre Eigenständigkeit. Die Rendite der 30-jährigen US-Staatsanleihe liegt laut AktienCheck.de nach heißen Inflationsdaten über 5,4 Prozent, und die Kern-PCE-Inflation erreichte im November 3,4 Prozent, ein Dreijahreshoch."
+    "t": "Die Fed Funds liegen bei 4,14 %. Trump nennt die Fed das \"größte Problem\" und kritisiert Zinserhöhungen, die Wall Street erwartet laut Meldung zwei weitere Anhebungen ab Januar. Die US-Inflation hat laut TheStreet ein Dreijahreshoch erreicht."
    },
    {
     "k": "finanzen",
-    "t": "Marktdaten: Deka DAX 229,65 €, Deka S&P 500 142,72 €, Deka Nasdaq-100 183,70 €, iShares MSCI World 131,24 €. Der Leitzins der Fed (Fed Funds) liegt bei 4,14 %. Bitcoin notiert bei 49.533 $, Gold bei 3.644 $."
+    "t": "Am Markt notieren Deka DAX 229,65 €, iShares MSCI World 131,24 €, Deka S&P 500 142,72 € und Deka Nasdaq-100 183,70 €. Bitcoin kostet laut Marktdaten 49.631 $, Gold 3.647 $."
    },
    {
     "k": "finanzen",
-    "t": "EZB-Ratsmitglied Stournaras signalisiert eine Zinspause und warnt vor Cyberrisiken für Banken. Die Salesforce-Aktie verliert trotz 13 Prozent Umsatzplus deutlich, laut AktienCheck.de wird offenbar Angst vor KI-Konkurrenz eingepreist."
+    "t": "Der US-Investor Warren Buffett ist laut NZZ gestorben. Im Mittelpunkt des Berichts steht ein Abend in New York, bei dem Spender für ein Essen mit ihm Millionen zahlten."
+   },
+   {
+    "k": "usa",
+    "t": "Trump will das Gesetz zu Ausfuhren von Hochleistungschips unterzeichnen, das der Kongress einstimmig gebilligt hat. Peking droht laut Meldung mit Gegenmaßnahmen und erwägt Exportbeschränkungen für Seltene Erden."
    },
    {
     "k": "deutschland",
-    "t": "Nach der Amoktat in Mühlhausen sitzt ein 17-jähriger Tatverdächtiger wegen des Verdachts auf versuchten Mord in Untersuchungshaft. Ermittler prüfen Hinweise auf eine rechtsextreme Gesinnung und ein mögliches Rachemotiv."
-   },
-   {
-    "k": "nrw",
-    "t": "Bei einer Explosion in einem Wohnhaus in Nordrhein-Westfalen wird eine Person vermisst. Weitere Angaben zu Ursache und Hergang enthält die Meldung nicht."
+    "t": "Nach einer Amoktat in Mühlhausen sitzt ein 17-jähriger Tatverdächtiger wegen des Verdachts auf versuchten Mord in Untersuchungshaft. Ermittler prüfen Hinweise auf eine rechtsextreme Gesinnung und ein mögliches Rachemotiv."
    }
   ]
  },
  "items": [
+  {
+   "id": "90d55e8c31c1d216",
+   "k": "usa",
+   "titel": "Die neuen US-Demokraten, die ihre Partei auf die Probe stellen",
+   "t": "Drei Demokraten, die ihren christlichen Glauben offensiv herausgestellt haben, konnten bei den Midterms gewinnen. Sie heben sich damit innerhalb ihrer Partei ab.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/plus6b1d5460c406446a2f004107/christliche-senatoren-die-neuen-demokraten-die-ihre-partei-auf-die-probe-stellen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-25T05:59:14+00:00",
+   "tag": null
+  },
   {
    "id": "e0117c2732c3d956",
    "k": "welt",
@@ -3610,6 +3621,22 @@
    "tag": null
   },
   {
+   "id": "a7c2da8515adbc83",
+   "k": "finanzen",
+   "titel": "Trump says the Federal Reserve, not China, is America's most serious problem, but he handpicked its chairman - We Got This Covered",
+   "t": "Trump bezeichnet laut Bericht die Federal Reserve, nicht China, als gravierendstes Problem der USA, obwohl er deren Vorsitzenden selbst ausgewählt hat.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjNOamZfOHNFUDlHQjJFOVFYc3BPcHJxVXo3Mm4zM2tDRGRMdU90Wi1WWERKTDJ0ZURhZFVFa2xaOEtmb1YxUUlsLWw1OFc2OUxXVFdlMU95ekppZjR4SjVVQWVwWjZFMFI2U1p0U3VSMkRmd2Z3a2Izb1Bsd0QwYVNuRWcwZU9SQkFHVUY0c3lJUDlGalhRa18zLVVoQm5pUXloX1JkQ2Q4dEJzWlN5cUlmQmpIOUJJVE1xVk5nUjVDcGxNRkZ2Z3dfNWNmRzJCWkRRUkp3?oc=5",
+   "quelle": "We Got This Covered",
+   "zeit": "2026-12-24T15:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "907627eff336f88e",
    "k": "trading",
    "titel": "Strategy Aktie: Bitcoin nahe 49.000 Dollar treibt den Kurs - AktienCheck.de",
@@ -6533,38 +6560,6 @@
    "quelle": "Cryptonews.net",
    "zeit": "2026-12-24T07:13:49+00:00",
    "tag": null
-  },
-  {
-   "id": "e78588fa420fbd40",
-   "k": "nrw",
-   "titel": "NRW nimmt 227 neue Windräder in Betrieb - T-Online",
-   "t": "In Nordrhein-Westfalen wurden 227 neue Windräder in Betrieb genommen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU1JhZHpnX0VoNGpBRGdGTXY3dHlubVBEUmlOSDFZeTd3Q2JLbG84MlpuTFBkeVVicWhFTk9xM0RGanBHN1ZBS3BoM0NubFFibGFFUE9GQlNoZXZqUFNuRVlUYjJjb0VxQ3gwYVpGbTZCNTZuUklDQmVzZVZYWlhkdlBPSGFZNk5nSXMwenhHd2Z0S2tHd2tFY0kzY0Z2WW1jb0JpcUtDeW4?oc=5",
-   "quelle": "T-Online",
-   "zeit": "2026-12-24T07:09:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "9648f70754438e9f",
-   "k": "welt",
-   "titel": "Steuern: Griechenlands Steuerwunder – und was Deutschland davon lernen kann",
-   "t": "Griechenland setzt digitale Rechnungen, vernetzte Daten und KI gegen Steuerhinterziehung ein und erzielt dadurch nach Angaben des Handelsblatts erhebliche Einnahmen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/steuern-griechenlands-steuerwunder-und-was-deutschland-davon-lernen-kann/100273683.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T07:08:55+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6668,7 +6663,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "Decrypt",
@@ -6678,7 +6673,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 13
+    "n": 12
    },
    {
     "name": "Yahoo Finance",
@@ -6720,7 +6715,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 6
+    "n": 7
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6729,13 +6724,15 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 12
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -6749,9 +6746,8 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 21
    },
    {
     "name": "Google News Fed",
@@ -6759,7 +6755,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
