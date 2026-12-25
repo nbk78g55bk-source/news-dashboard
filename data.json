@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T09:46:34.300365+00:00",
+ "aktualisiert": "2026-12-25T10:01:24.228881+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.258 $",
-   "delta": 4.310377077062769
+   "wert": "50.313 $",
+   "delta": 4.389745372360011
   },
   {
    "name": "Ethereum",
    "wert": "1.596 $",
-   "delta": 1.8642212718883788
+   "delta": 1.5296053735633395
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.258 $",
-   "delta": 4.310377077062769
+   "wert": "50.313 $",
+   "delta": 4.389745372360011
   },
   {
    "name": "Ethereum",
    "wert": "1.596 $",
-   "delta": 1.8642212718883788
+   "delta": 1.5296053735633395
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 2.969137748817971
+   "delta": 2.692455719875991
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "e346afefeb1bec31",
+   "k": "trading",
+   "titel": "Solana-Strategie gescheitert? Treasury-Firma liquidiert 35 Prozent - BTC-ECHO",
+   "t": "Laut BTC-ECHO hat eine Treasury-Firma mit Solana-Strategie 35 Prozent ihrer Bestände liquidiert.",
+   "e": "Solche Treasury-Verkäufe können zusätzlichen Verkaufsdruck auf SOL erzeugen.",
+   "tk": "SOL",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObDR3ZXBtTXVqQS1LemR2OEkwWmFlNkZNd0E2Nks1ZkhNZjJDMk5mUExkNWpZUk9rajlIQkdiemw2LXhidFBoX05sQWxJYnpuZkY3ZndGbzNjU1NtQkpSU3lSX245a1JGTmxTZ2hCYXlUOEZhWmlibTdKX200eUx3enRrWDJxM09CQVBfSWVOVVVBU3gzdzRNWGdXQVo?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-25T09:48:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "6ca07b68922e6010",
+   "k": "finanzen",
+   "titel": "Nikkei und Topix: Börsen in Japan und China im Minus – Techwerte belasten",
+   "t": "Die Börsen in Japan und China notieren im Minus, Techwerte belasten. Schwache US-Technologiewerte und Sorgen vor verschärften US-Exportkontrollen drücken auf die Chipbranche.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-boersen-in-japan-und-china-im-minus-techwerte-belasten/100280225.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-25T09:46:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "1e6e4653d21d52b5",
+   "k": "deutschland",
+   "titel": "Gigantische Hängeseilbrücke über deutscher Großstadt geplant – „Meilenstein erreicht“ - Saarbrücker Zeitung",
+   "t": "Für eine deutsche Großstadt ist eine große Hängeseilbrücke geplant; laut Saarbrücker Zeitung ist ein Meilenstein erreicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZE1NM1BXdzNaRjlxWDlmOVZKRlBXSUF2LUhQQi01MXR2WUJkVW1qMHZUYXRSUjF4RVRBbE5INFlTRVBDd244bzFVNnpUTWdGbG5yNXlPQXVkdzdDallMM1drWUE4b0lDT3BRZkNQeFVTQmhjaVVvLTA3NXVMdFpDX0tXT2lERXBMMnlsZUdpRkdCeTZrVVN5RXVCMHcwRDh4M010UTlVaGh3djd0YjdBdWpUaVNTTDZHQXpKaS1CRFQ0X21XUFY2NDlXRGpYcEtsbUE?oc=5",
+   "quelle": "Saarbrücker Zeitung",
+   "zeit": "2026-12-25T09:44:00+00:00",
+   "tag": null
+  },
   {
    "id": "a52ca2e437bc5afa",
    "k": "deutschland",
@@ -192,6 +245,22 @@
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNMGRjS2lxUmJWbTliSDN2SHUyb1MwNlMxQVlvdnR0Vlh6cUZ3RFNNeGRHSXZSN2lHRE4xQ0xHRjJ3V01DQmJ6X2llYjJqMG9Rd2ZrR0tvc2lHMEphNUFYLU5nUTlrTDR0OTlEeGw0NzNFYTNselhPeVdoUXdoczB4MjRiazk2S18tbktScnAzZUdQQUVGTEhQdjAxREY0WEpZeEpHN0IyNlBIa3phdGRfNE5TNnRfZVRMY19KM2lLWk95clVsTzdOWERtZTNSSWExMGZsQ0NFeWtkempHLW9FNTB3NVFIOXM5X3RUZE9sVF9CWlA5SU5wcGZRYmNNdXlyUi1CdDhwam9VbkFaWWU2ZDNPVXRLS1RoZnhHYjh0RXBMV2h3Q2JKb0xfS2dXZlB0bGxNOFJTQlY0U0lMMkYxbDhMd3pGT1NCcnhpd0pNVUdZcUFDNDBzVGFBc0RZaFI5RkhV?oc=5",
    "quelle": "News.de",
+   "zeit": "2026-12-25T09:35:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "a63d61965cd700dd",
+   "k": "nrw",
+   "titel": "15 Millionen Euro für lebendige Dörfer – auch der Kreis Minden-Lübbecke profitiert - Neue Westfälische",
+   "t": "Für lebendige Dörfer stehen 15 Millionen Euro bereit, auch der Kreis Minden-Lübbecke profitiert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQc2xkQmlHTnExT0c4Z1VjTEVLNzAwSTlndEg4WDZfNXRVX2ZKTzQ3RFdqbXBrdWh4YjAxVlo0d1FXM3gtSDZwbVJua1Joc0dDQnUzeWtZMER2ak5jZDlQNmJEa29kc1lUaTZaQ3ZHR003V1FTUVcwcTNjSl9YVGtTalV0ellyWVZEUy1hVWU1ZHZHX196R2xpWWFFMl85U09SU0NhdWhScUVqTndIZWU1SmgycHVwYXBua1ZzMUZZY3JyZ1hLYm5ya1Y1dTI3TFlZSVRvcldrdWVEODhLWkY3YkdOT1RYWnNTX1E?oc=5",
+   "quelle": "Neue Westfälische",
    "zeit": "2026-12-25T09:35:00+00:00",
    "tag": null
   },
@@ -657,6 +726,22 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OXzFjX2g1ZnEzYnBicnpDcGhpLVNvdEJVX3dwaXRJUFFKc3F2WjBBYkZRYmtnMGxsdS1ESzFZVUhCTEp0c0dnUmxCOHBOeVY3QUlDT2xQLWlHekZrMmhDTVIxZFNrMk1rR3lJNXJzV28zNGVsZEhkTVhWZTQ2Y0k?oc=5",
    "quelle": "Finanztrends",
    "zeit": "2026-12-25T07:13:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "22a891cd32049972",
+   "k": "finanzen",
+   "titel": "U.S. Debt Hits Record as Borrowing Rises by More Than $2.3 Trillion in 2026 - International Business Times",
+   "t": "Die US-Staatsverschuldung hat laut International Business Times einen Rekord erreicht, die Neuverschuldung lag 2026 bei über 2,3 Billionen US-Dollar.",
+   "e": "Eine hohe Staatsverschuldung ist relevant für Staatsanleihen, Zinsen und die Erwartungen an die Notenbanken.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uMnZndUtFbFh0dHJUMW5JcGpFRm1YOHVhN25WYUVRdWRWdlFVVTNXTVVJWjRYem5KX0pmdmZrcnZNZW4xQ1BPNzlrOFVLdVdDMTBETFpUU0ZkdTVYN093c3R3by1qZw?oc=5",
+   "quelle": "International Business Times",
+   "zeit": "2026-12-25T07:10:43+00:00",
    "tag": null
   },
   {
@@ -1873,6 +1958,22 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCTlRTVWdjcXZjbC1Gd3NtdjJTREpsRjVaTXYtTHlqMzU5VmlnNTl0WE4xYjYzb0p4bENURFJNSkhsYWxMVFdBYWtXWWViRGtFdmhYWm1oVTNtSjJ4WTBtYnp3a2EyZC1mVUN6VkRMS1gzRjB0?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-24T22:42:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "57a6a9e64bd558c1",
+   "k": "trading",
+   "titel": "Ist Bitcoin tot? Was für und was gegen die Warnung des Economist spricht - Finanzen.net",
+   "t": "Finanzen.net prüft die Warnung des Economist, Bitcoin sei tot, und stellt Argumente dafür und dagegen gegenüber.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWmNJM1JLZHZUZ0Z0cm5zcU9HbEZlOFcxTjNITG93bmJ1dDl3U3ZjVUJrYTFycG82c3Q4NGhmOFVkWVE5cEw5SnRXTU9od1NrYURBQndOeFZsMHNITHpzZFRjWWtieFJEQkh4REFXQ1BoQmpxaFpwZlNhUnUzR3JHeXM2cXNhcmN4WnFXcDl6TW1LMHpxTi1SdVRjakZrLUlmMGlkR3lObGZad2Q2bmxWU1RKTWdJbXJkdGFwaUp1SWNBY3NJRHJIakJScm9DRkJnQy01M05aVmhlUm1F?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-24T22:41:00+00:00",
    "tag": null
   },
   {
@@ -6458,102 +6559,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-24T09:36:23+00:00",
    "tag": null
-  },
-  {
-   "id": "3b6ca9cc56d51f6e",
-   "k": "finanzen",
-   "titel": "Sparerzinsen: Banken zahlen auf Einlagen bis ein Jahr 2,47 Prozent, der Schatz rentiert 3,09 – wie groß ist der Abstand zum Jahreswechsel? - AktienCheck.de",
-   "t": "Banken zahlen auf Einlagen bis ein Jahr im Schnitt 2,47 Prozent, der Bund rentiert mit 3,09 Prozent. Die Meldung vergleicht den Abstand zum Jahreswechsel.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnNEWi1hVWZucmJQOWtZbVFzMWtuVnRfZWg1VlNPMDRWaldHeF9yVVQ4SlczQjI0VG9rdWduSGdheWZ0emZrQmJINmg2dDlDMXZuMzl5ZXFudG45WUJZdnVOWl9qN1JQZFVqMllQRFQ2eXJOdTdXaFlKRld5TXhsR3ZXVGhFRkxXY3pfSVBBdE9MTWI1OHZwU1F1c2pnU2hu?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-24T09:36:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "713142bd9a77eb9c",
-   "k": "deutschland",
-   "titel": "Rechtsextremismus: „Rechtsstaatlich besonders heikel“ – Staatsrechtler setzen AfD bei eigener Einstufung enge Grenzen",
-   "t": "Staatsrechtler erklären, warum Sachsen-Anhalts Innenminister die Einstufung der AfD durch den Verfassungsschutz nicht aus politischen Gründen aufheben darf.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/rechtsextremismus-staatsrechtler-setzen-afd-bei-eigener-einstufung-enge-grenzen/100280009.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T09:34:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "3f6c4c7b2203814e",
-   "k": "trading",
-   "titel": "Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars - TradingView",
-   "t": "Coinbase hat laut TradingView seine Stablecoin-Prognose um 60 Prozent gesenkt, weil höhere US-Staatsanleihenrenditen Anleger anziehen.",
-   "e": "",
-   "tk": "COIN",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLVN2aDN3bHNVVGRvWlRrTkpmbldzR2MwX29Mb3R0cjNSa3l4YXV1YlVLMHhyRy1rZk1Gd212eUR2WHltaG5OM2psVFNEaWF5TnVlRDktOUR1TWVkbXNhTjRBZVZiNk1GbEdwOUJnS1pnaWZmU2thY2lfbmdjb19MUEZKeWwwWjR4U0Vld01kQ1JrLWNaWlhjMFhnZWhxS25UN3NfWGc0cVNadjJuNmxILWNnS1g4LXR4U1h1QkZsTnp5NFBMcUZDUVM2R3Z4MWR2MmJSLTYzaF9fUUJKR21ienpnTVpoRWhZRVAwQkw4VzE?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-24T09:34:08+00:00",
-   "tag": null
-  },
-  {
-   "id": "8dd2346c1c0c7432",
-   "k": "usa",
-   "titel": "USA: Schneestürme durchkreuzen an Weihnachten Reisepläne von Millionen Menschen",
-   "t": "Schneestürme in den USA bringen kurz vor Heiligabend die Flugpläne durcheinander. Laut Meldung sind rund 8.600 Flüge verspätet und 425 Verbindungen gestrichen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/schneestuerme-in-den-usa-tausende-fluege-zu-weihnachten-verspaetet-oder-gestrichen-accg-201804177.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-24T09:33:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "3f394e4fddcfdca7",
-   "k": "nrw",
-   "titel": "Liminski: „Iron Dome“-Produzent ist an Ansiedlung in NRW interessiert - WAZ",
-   "t": "NRW-Wirtschaftsminister Liminski berichtet, dass der Hersteller des Iron Dome an einer Ansiedlung in Nordrhein-Westfalen interessiert ist.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTE9GOGRxZ0tqZDdjRnVNaWdkQzZiM3JNNFAtS2xLdVdrbGFXUUh3d2hjWE9WNV94VG9zS0Q5RDEtbWN0ZzJ6SFZsXzdSQXpvVmdjTGtPQnpwa1lJcTNra0EzNnF2TnFoSmJsQ3Q5SlhHMlpuVVhlSEplbV9lVEVaOXc5THlId2d0bGdfZGtJSUZ6UEFQOURlMHlMaVc4RGQ2OURldlZaX08zN08xSWprWFpFdHB1dw?oc=5",
-   "quelle": "WAZ",
-   "zeit": "2026-12-24T09:32:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "1e83135f1fe20470",
-   "k": "trading",
-   "titel": "Why Commerce.com Shares Are Trading Higher By Over 25%; Here Are 20 Stocks Moving Premarket - Benzinga",
-   "t": "Commerce.com-Aktien steigen im vorbörslichen Handel um über 25 Prozent. Die Überschrift nennt keinen Auslöser.",
-   "e": "Ein Kurssprung dieser Größe ohne genannten Grund ist für kurzfristiges Trading relevant, der Auslöser ist aber unklar.",
-   "tk": "CMRC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeWNSdmZqcWVSdE16X3laRm9mUDJYV0NMWTFxZzJPMm5JMzZyTTRLTTVmaF9CUF9LZm5ERm94bUVoVlRmVC1xVzN3VlRvWHpNaVVYcWhFWEtOQnljbTVrRUswQ0xtbWtjOXVNWEhrTXNmN3hZMnBzN0t0LWlzdlBFdXJBU0JlVTkxVVhYWHRfOXFiX1otb3F6cnl5OUdmQVBvRUZFbVFPNVhQUmxIUGlmaG1VMWlmazM5eW9WaGxlTFpVWHNscEs3RmFBQ3dKb1NjUGlZaHdCV2xjYUR2NXFiTUNjQ0w?oc=5",
-   "quelle": "Benzinga",
-   "zeit": "2026-12-24T09:27:26+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6586,7 +6591,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "FAZ",
@@ -6657,7 +6662,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "Decrypt",
@@ -6709,7 +6714,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 4
+    "n": 5
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6747,9 +6752,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
