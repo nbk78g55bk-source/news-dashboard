@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T06:46:28.482541+00:00",
+ "aktualisiert": "2026-12-25T07:01:36.389394+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.692 $",
-   "delta": 4.054283141386779
+   "wert": "49.720 $",
+   "delta": 4.502994454279005
   },
   {
    "name": "Ethereum",
-   "wert": "1.572 $",
-   "delta": 1.7760944855000793
+   "wert": "1.573 $",
+   "delta": 2.16779087708724
   },
   {
    "name": "Gold",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.692 $",
-   "delta": 4.054283141386779
+   "wert": "49.720 $",
+   "delta": 4.502994454279005
   },
   {
    "name": "Ethereum",
-   "wert": "1.572 $",
-   "delta": 1.7760944855000793
+   "wert": "1.573 $",
+   "delta": 2.16779087708724
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 3.630360986872376
+   "delta": 3.71240267474888
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +131,22 @@
   ]
  },
  "items": [
+  {
+   "id": "df7bb1d60c5ff0ca",
+   "k": "deutschland",
+   "titel": "Reform: Das teure Hin und Her in der Pflege",
+   "t": "Die Bundesregierung wollte die Pflege günstiger machen. Nach Darstellung der FAZ könnte sie nun sogar teurer werden, dies wird am Fall eines Betroffenen namens Jürgen erläutert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/pflegereform-warum-das-hin-und-her-bei-pflegegraden-teuer-wird-accg-201753714.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-25T06:46:02+00:00",
+   "tag": null
+  },
   {
    "id": "b3b32803d73c6ae2",
    "k": "usa",
@@ -6544,22 +6560,6 @@
    "quelle": "tagesschau.de",
    "zeit": "2026-12-24T07:37:35+00:00",
    "tag": null
-  },
-  {
-   "id": "ca8ae1cb41cbb199",
-   "k": "welt",
-   "titel": "Papst Leo XIV. feiert traditionelle Christmette im Petersdom",
-   "t": "Papst Leo XIV. feiert an Heiligabend die traditionelle Christmette im Petersdom und wird voraussichtlich gegen Krieg und Gewalt sprechen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/video6b2cc78ed4eb15f3dd38733a/vatikan-papst-leo-xiv-feiert-traditionelle-christmette-im-petersdom.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-24T07:35:08+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6597,7 +6597,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 31
+    "n": 30
    },
    {
     "name": "FAZ Finanzen",
@@ -6704,18 +6704,20 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6724,13 +6726,14 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "Google News NRW",
@@ -6739,8 +6742,9 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
@@ -6749,8 +6753,9 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [
