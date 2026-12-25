@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T19:46:06.732960+00:00",
+ "aktualisiert": "2026-12-25T20:01:06.233154+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.429 $",
-   "delta": 2.2530254490777253
+   "wert": "49.428 $",
+   "delta": 2.2210047097893124
   },
   {
    "name": "Ethereum",
    "wert": "1.576 $",
-   "delta": 2.7502437730596143
+   "delta": 2.763474924748721
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.429 $",
-   "delta": 2.2530254490777253
+   "wert": "49.428 $",
+   "delta": 2.2210047097893124
   },
   {
    "name": "Ethereum",
    "wert": "1.576 $",
-   "delta": 2.7502437730596143
+   "delta": 2.763474924748721
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 2.117304424557979
+   "delta": 2.0047313790021453
   },
   {
    "name": "Rohöl WTI",
@@ -6715,7 +6715,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6735,12 +6735,13 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
