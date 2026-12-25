@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T06:01:59.423458+00:00",
+ "aktualisiert": "2026-12-25T06:17:11.028019+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.631 $",
-   "delta": 4.09913394711122
+   "wert": "49.704 $",
+   "delta": 4.013805543512093
   },
   {
    "name": "Ethereum",
-   "wert": "1.572 $",
-   "delta": 1.9169857432329327
+   "wert": "1.573 $",
+   "delta": 1.8159811228056297
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.631 $",
-   "delta": 4.09913394711122
+   "wert": "49.704 $",
+   "delta": 4.013805543512093
   },
   {
    "name": "Ethereum",
-   "wert": "1.572 $",
-   "delta": 1.9169857432329327
+   "wert": "1.573 $",
+   "delta": 1.8159811228056297
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 3.5528784844749155
+   "delta": 3.5320772443463655
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,38 @@
   ]
  },
  "items": [
+  {
+   "id": "e4e4770b63418b15",
+   "k": "welt",
+   "titel": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
+   "t": "In Bethlehem haben Einheimische und Besucher die Mitternachtsmesse gefeiert. Der Gaza-Krieg und seine Folgen überschatteten den Gottesdienst.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-25T06:12:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "844f25166a30b50a",
+   "k": "deutschland",
+   "titel": "Regierungsbildung: Eralp zu Rot-Grün-Rot: Noch keine Einigung beim Haushalt",
+   "t": "Die Koalitionsverhandlungen von Linken, Grünen und SPD in Berlin gehen in die entscheidende Phase. Beim Haushalt gibt es noch keine Einigung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/regierungsbildung-eralp-zu-rot-gruen-rot-noch-keine-einigung-beim-haushalt/100280215.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-25T06:03:00+00:00",
+   "tag": null
+  },
   {
    "id": "90d55e8c31c1d216",
    "k": "usa",
@@ -6528,38 +6565,6 @@
    "quelle": "investrends.ch",
    "zeit": "2026-12-24T07:15:55+00:00",
    "tag": null
-  },
-  {
-   "id": "a1b8ade0fad1aea6",
-   "k": "welt",
-   "titel": "Christen in Israel: Am häufigsten sind Spuckattacken",
-   "t": "Christen in Israel berichten laut FAZ häufig von Spuckattacken; die Lage wird als bedrängt beschrieben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ausland/in-israel-sind-christen-gerade-nicht-willkommen-accg-201802055.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-24T07:14:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "ca3927cf96e2ab44",
-   "k": "trading",
-   "titel": "Krypto am Morgen: Bitcoin zeigt Stärke trotz schlechter Nachrichten aus den USA - Cryptonews.net",
-   "t": "Laut Morgenbericht zeigt Bitcoin trotz schlechter Nachrichten aus den USA Stärke. Welche Nachrichten gemeint sind, geht aus dem Ausschnitt nicht hervor.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ja2NHaVNtaGVHVjdpWXY1YVdTX3RaeUFDVHlELS1RWDRoRTlZQW56REJsMnM2dzJ0ZHd6TWIwOUFvUnFNWUFpLXNFcE8wd1NVWnhUUW9NWE1aTUVz?oc=5",
-   "quelle": "Cryptonews.net",
-   "zeit": "2026-12-24T07:13:49+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6577,7 +6582,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6592,7 +6597,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 26
+    "n": 25
    },
    {
     "name": "FAZ",
@@ -6704,60 +6709,66 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 7
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
     "ok": false,
     "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": false,
     "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 21
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
