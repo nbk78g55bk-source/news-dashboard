@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T04:46:06.814978+00:00",
+ "aktualisiert": "2026-12-25T05:01:25.184886+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.319 $",
-   "delta": 4.61903437161693
+   "wert": "49.335 $",
+   "delta": 4.6177185055931185
   },
   {
    "name": "Ethereum",
-   "wert": "1.565 $",
-   "delta": 2.237453344609294
+   "wert": "1.564 $",
+   "delta": 2.1826919056133076
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.319 $",
-   "delta": 4.61903437161693
+   "wert": "49.335 $",
+   "delta": 4.6177185055931185
   },
   {
    "name": "Ethereum",
-   "wert": "1.565 $",
-   "delta": 2.237453344609294
+   "wert": "1.564 $",
+   "delta": 2.1826919056133076
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 4.0352894640953165
+   "delta": 3.813782968473671
   },
   {
    "name": "Rohöl WTI",
@@ -4718,6 +4718,22 @@
    "tag": null
   },
   {
+   "id": "4f9d251236d1a0ff",
+   "k": "finanzen",
+   "titel": "Gold gewinnt über 3.600 USD an Boden, aber der hawkishe Ausblick der Fed bleibt ein Gegenwind - TradingView",
+   "t": "Gold legt über 3.600 USD zu, während der restriktive Ausblick der Fed als Gegenwind wirkt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92RGVHNVBXekhodUswTDh3Rm5xN3c2NWcwN3pHeDE2STdyTFliZElLSDRUQXYxWlQ2a1YxaFFMNm5nME1JTWU3WUlkNlMzYV9BcEJiYkZrTXJnZ1pndUJCZE1IMERLdWpZNVE?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-24T11:07:00+00:00",
+   "tag": null
+  },
+  {
    "id": "29f9b61e676e2d52",
    "k": "usa",
    "titel": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks",
@@ -6549,22 +6565,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-24T06:01:44+00:00",
    "tag": null
-  },
-  {
-   "id": "a684a934d116051f",
-   "k": "trading",
-   "titel": "IREN Aktie: 3,2 Gigawatt Netzstatus in Texas, doch die Aktie liegt bei 12,65 Dollar – reicht der Strom-Vorsprung für die KI-Wende? - AktienCheck.de",
-   "t": "IREN verfügt laut Meldung über einen Netzanschluss von 3,2 Gigawatt in Texas. Die Aktie notiert bei 12,65 Dollar.",
-   "e": "",
-   "tk": "IREN",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTzJ4ODNfb0xiQlZ3WnU3dEtvWUlZdFVlVDhTT0pJMzNxZmYxel9TcndIVWROdHAzbEZpNVU0WTZ0MEdVY1F1UGVqTFNKYW9KZk5senBnNUJhSi11ZE1TbUJQeG9pZUlIdEs0ekRQYlltcmtrZUItdXBYMVNlbjdDSEpqdV9HamY2R2laQjFrbkIydGZVV3hUYlpXSlJBXzVJZUswRC1IZw?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-24T06:01:44+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6719,13 +6719,15 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 5
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
@@ -6750,12 +6752,13 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
