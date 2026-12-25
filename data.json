@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T19:01:46.437950+00:00",
+ "aktualisiert": "2026-12-25T19:16:17.594955+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.462 $",
-   "delta": 1.685584071807778
+   "wert": "49.358 $",
+   "delta": 2.0041932072221784
   },
   {
    "name": "Ethereum",
-   "wert": "1.576 $",
-   "delta": 1.9466900695948703
+   "wert": "1.572 $",
+   "delta": 2.3001023045168565
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.462 $",
-   "delta": 1.685584071807778
+   "wert": "49.358 $",
+   "delta": 2.0041932072221784
   },
   {
    "name": "Ethereum",
-   "wert": "1.576 $",
-   "delta": 1.9466900695948703
+   "wert": "1.572 $",
+   "delta": 2.3001023045168565
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 1.4164888433933764
+   "delta": 1.6066686612844303
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "191f9b847959a84f",
+   "k": "usa",
+   "titel": "Automatic military draft registration for young men sparks fear and outrage as Trump threatens Iran",
+   "t": "Junge Männer zwischen 18 und 25 Jahren werden in den USA laut Bericht automatisch in den Pool für die Wehrpflicht eingetragen. Das sorgt bei Eltern für Ängste vor Einberufung, während Trump Iran mit Konsequenzen droht.",
+   "e": "Die automatische Erfassung betrifft einen großen Teil der jungen Generation und verbindet innenpolitische Debatten mit dem Konflikt um Iran.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/25/us-news/automatic-military-draft-registration-sparks-fears-and-outrage-as-trump-threatens-iran/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-25T19:11:11+00:00",
+   "tag": null
+  },
+  {
+   "id": "2ee3530b4aaceba0",
+   "k": "trading",
+   "titel": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+   "t": "Rückblick auf die zwölf wichtigsten Krypto-Themen des Jahres 2026, darunter die Bitcoin-Schwäche, Strategys BTC-Verkäufe, tokenisierte Aktien und ein Hack bei Binance über 6,3 Milliarden Dollar.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+   "quelle": "The Block",
+   "zeit": "2026-12-25T19:01:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "b977178b8a82d0fe",
+   "k": "deutschland",
+   "titel": "„Lebenslanger Pranger“ – Grüne und Linke wollen Öffentlichkeitsfahndung für Kleinkriminelle stoppen",
+   "t": "Grüne und Linke wollen die Öffentlichkeitsfahndung mit Fotos von Tatverdächtigen bei geringfügigen Straftaten stoppen. Die Strafprozessordnung erlaubt solche Veröffentlichungen nur bei Straftaten von erheblicher Bedeutung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b2eb5d91810bd3057bd3002/strafverfolgung-lebenslanger-pranger-gruene-und-linke-wollen-oeffentlichkeitsfahndung-fuer-kleinkriminelle-stoppen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-25T18:57:30+00:00",
+   "tag": null
+  },
   {
    "id": "8b0a74674e163e7f",
    "k": "usa",
@@ -3310,6 +3363,22 @@
    "tag": null
   },
   {
+   "id": "3a1b94ab74868912",
+   "k": "finanzen",
+   "titel": "Asia shares find footing after bruising month, dollar set for third monthly gain - DD News",
+   "t": "Asiatische Aktien haben sich nach einem schwierigen Monat stabilisiert, während der Dollar auf seinen dritten Monatsgewinn in Folge zusteuert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMVUxbmdoaDl4dUItbGhodm9YVFRRcWIwUUpGS1Njc3BCR3JnTV9JQi03Uk5DU1VGdFZqdDlzVGgtM2JpQkRrMGpSSU1KbDIwU2JZR0gzbktjcVY5X0lWMTNJTGJ4bGwyUVFraWZSZ0pSenVqVTBScTJ6bEdKLWZ5dXlERGxwOVBpdUlLWkdVcEJsWXRzQUo0Yi11OFAxNGZTWWZpRU96aEE?oc=5",
+   "quelle": "DD News",
+   "zeit": "2026-12-25T04:58:53+00:00",
+   "tag": null
+  },
+  {
    "id": "804a39b04610e7e9",
    "k": "deutschland",
    "titel": "Ermüdung erkennbar?: Sekundenschlaf am Steuer: Kippt Gericht Führerscheinentzug?",
@@ -3451,6 +3520,22 @@
    "link": "https://www.welt.de/politik/deutschland/article6b2de73ca11b8fcd3184850c/hessischer-ministerpraesident-so-sollte-man-nicht-miteinander-arbeiten-rhein-kritisiert-bundesregierung.html",
    "quelle": "Welt",
    "zeit": "2026-12-25T04:14:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "6d91df5b45f66245",
+   "k": "finanzen",
+   "titel": "Christmas Eve open: futures drift higher with an empty calendar |... - Quantisnow",
+   "t": "Vor dem Heiligabend-Handel tendieren die US-Index-Futures leicht höher, der Handelskalender ist dünn besetzt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fOE12bFVDMnF4d2p0RmRob0JJQmg4VUdOTE9FX1BxMWxYaXBoZllqUlZyWmJZX0RGbFZJTnEycDVrLXl2UkdQdmJvMEx5dnNNZ3pNQVYyMklqMDMy?oc=5",
+   "quelle": "Quantisnow",
+   "zeit": "2026-12-25T04:09:54+00:00",
    "tag": null
   },
   {
@@ -4094,6 +4179,22 @@
    "tag": null
   },
   {
+   "id": "84cda0a64058f4b4",
+   "k": "finanzen",
+   "titel": "Wall Street Revises 2027 Stock Market Outlook After Volatility - cwibc.co.id",
+   "t": "Wall Street hat nach den Schwankungen seine Aktienmarkt-Prognose für 2027 überarbeitet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sNW1kR2FrQW5FSWNCZmE3YkdBM0ZNTi14a0V5NnYxTzlWMG9EeFlDMmgxcmFvdF9Dci1ydkhKcWozd3prYVVDeE5wekpCdFpWcEJuQ0hZSlRQRFotTlFwY3IyN1Y?oc=5",
+   "quelle": "cwibc.co.id",
+   "zeit": "2026-12-25T00:29:17+00:00",
+   "tag": null
+  },
+  {
    "id": "5b016222506ddde6",
    "k": "finanzen",
    "titel": "Dollar heads for biggest annual gain in 4 years on Fed rate expectations - Chosunbiz",
@@ -4363,6 +4464,22 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkNrakluOWg2UnhweHljSlN0ZTFTcnh2b2hrVkE1OF9maUo1elNuRlFKdWxVTnlaZ3RCTzd4d19kU0FEWVE4WEQxb2Z1NHFaX05KaUppRGJXYzRYM0kyVndvbDN2YlB5UGFKdkg0WVZndGN3VHdrTmRkNkFtT1VsME13VDBjb01Zc1JLTUVSMFd0Uksz?oc=5",
    "quelle": "www.stonex.com",
    "zeit": "2026-12-24T22:53:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "aa5a7b2deee5e0e2",
+   "k": "finanzen",
+   "titel": "US Stocks Rise Across the Board Amid Expectations for 'Santa Rally' - SBS 뉴스",
+   "t": "US-Aktien sind im Handel breit gestiegen, Anleger hoffen auf eine traditionelle Weihnachtsrally.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yQTRMU3U3V2I3SjUxVndlRXRUSHRORmFvR1RjcWRJQjhsbWNLUVJTVkdacU96MTlBNlJ2Y0cyOGxvclVmeUtSVmJrSGNjbFExUmxEZ3FwMWR2bGVIaHF6RklvZ0tSR2VjTVlhS2Zn0gFmQVVfeXFMTkFsaUMwQmx2YlNaZEJEamRnOTBEZUNZbVd2Wk9ub0wxb283dlZURHZBeGRJenNGeEVSQW9yZDFPVUoxN1g5Y3VodjhNcy1NMkRDLUU5UU1Za1lyUkEzSEJuQTktUkVB?oc=5",
+   "quelle": "SBS 뉴스",
+   "zeit": "2026-12-24T22:48:09+00:00",
    "tag": null
   },
   {
@@ -6433,118 +6550,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-24T16:29:47+00:00",
    "tag": null
-  },
-  {
-   "id": "aaf5825460e4ae59",
-   "k": "finanzen",
-   "titel": "US-Arbeitsmarkt: Cyberangriffe stören die Arbeitslosen-Statistik – wie verlässlich sind 181.000 Erstanträge für Dow Jones und Fed? - AktienCheck.de",
-   "t": "Cyberangriffe stoeren laut Bericht die US-Arbeitslosenstatistik. Die Erstantraege lagen bei 181.000.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWjloeVV4WDNnSzV5MVNYUjZjMzlaeGM5Z2ZXb1kzSUtXdkoxRHQwWFBtMXJ4cE9tdkZvREFpNFQ5ZFJRSTQyRG50SUhQbHRYS0t2RHhkNVBFRTdNcEtkVUpOaHExVkxVbUQ4Wm9kM2JKTVIxc0RIblRQZG1ITDRxMndxRXlZcTk1UU9QZGxURlpOYjZiQUp0UVpObE9zWDdYQWpHX2dyeFd1d3RF?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-24T16:29:47+00:00",
-   "tag": null
-  },
-  {
-   "id": "b5f5cb15c7c0af9b",
-   "k": "nrw",
-   "titel": "Übersetzen in Straelen: Auf der Kuhstraße zur Weltliteratur",
-   "t": "Das Europäische Übersetzer-Kollegium in Straelen am Niederrhein ist nach Baumaßnahmen wiedereröffnet worden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/wiedereroeffnet-das-europaeische-uebersetzerkollegium-in-straelen-accg-201753486.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-24T16:25:34+00:00",
-   "tag": null
-  },
-  {
-   "id": "c7d8b589f8c78461",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Windkraftausbau kommt voran – Brände, Ermittlungen und Dauerregen beschäftigen das Land - Das Verbraucherschutzforum",
-   "t": "Nordrhein-Westfalen: Windkraftausbau kommt voran – Brände, Ermittlungen und Dauerregen beschäftigen das Land Das Verbraucherschutzforum",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONHVMaVJYM1lCb1B1V3ZJSkFCT3pCNk8zR2oyOG8yV2J3LXE4el9VSWxGRmpGcjFuLVZNV2hjcVd6SHBkZXpJRDlpdVI2c1JCbnk0TGZzbzZEQ0M2S2EtTWYtWi1Ja3oxSk5XWFh4UzBrdlRLdk9xYU5fbmtQSUVtZy1MemhQZ25SYW4tMWloTUpLVDJwRE5qeDR3d0lqMWo2RUpoUzdVQm1RM1h0TmxuX1JmV3JNLTRVUWlPeE4yOXluY3FOZ3dhc2NUdlFqcTVraVp2RzRPV3JjODlFdUtORl9EOVd5a0NGU3d0ekVJSHpBR3EwdFE?oc=5",
-   "quelle": "Das Verbraucherschutzforum",
-   "zeit": "2026-12-24T16:23:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "f7aa3d9b64cc07af",
-   "k": "trading",
-   "titel": "Live-Kurse: Kryptowährungen am Donnerstagnachmittag im Detail - Finanzen.net",
-   "t": "Marktbericht zu Kryptowährungen am Donnerstagnachmittag mit Live-Kursen einzelner Coins. Die Meldung nennt keine konkreten Kursbewegungen oder Auslöser.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUVJkb3pXQzNqZnRqYzhDMmJqZWw2ZllOSTQzVUhMZ1NBaHB2Q2twWUh6R1l6WDlHdkZvLUJVaFYtUno1YWRfS01kcWxwdnBmQVJQaC1NZGxneXlxbmtZaWZIaE1ZSHlyc1k1d2N2bHhrRk9MZ1dZRFBOQjJGWjgzM1B0QlVBRDlFcVEza2ZiZUVNUGdodmRkd2FScDVSZkpPMXk1WFBqTmxCVERNR1hsZmJaNEJTOFNhOTJQZW5HM3ZPeEFFR3lJVXlWR1hQMU11blIyaEt6clFIQXNidjlV?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-24T16:23:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "05a77496cb90de5a",
-   "k": "finanzen",
-   "titel": "Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside - AOL.co.uk",
-   "t": "US-Präsident Trump hat die Federal Reserve laut Bericht am Heiligabend als größeres Problem bezeichnet als China. Die Äußerung fiel in einer breit angelegten Kritik.",
-   "e": "Öffentlicher Druck auf die Fed berührt deren Unabhängigkeit und damit die Erwartungen der Märkte an künftige Zinsentscheidungen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPamp5VzV1MTJHREd6RGpaVnFPYnRfU2FMSW9fS2pJZWRqNTRHcHB4MV9Jemw0SFhfRzRnX0ZOY0QyeXJMcmx6WVB2dHhHM1NuQWdtOUJRcWlpeWtncmxVc2RpdThDc1RuZWlvamNmRWNUUEhlOVV5cWI1V3ljZnA3OGNPZnB2UQ?oc=5",
-   "quelle": "AOL.co.uk",
-   "zeit": "2026-12-24T16:18:18+00:00",
-   "tag": null
-  },
-  {
-   "id": "c0c7fda9aa143b90",
-   "k": "usa",
-   "titel": "Massiver Wintereinbruch in den USA führt zu Reisechaos",
-   "t": "Ein massiver Wintereinbruch in den USA führt zu Reisechaos.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1706604.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-24T16:08:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "05d85cbc7d5dd521",
-   "k": "trading",
-   "titel": "What's Going On With Mastercard Stock On Thursday? - TradingView",
-   "t": "Die Mastercard-Aktie zeigt am Donnerstag eine Kursbewegung. Der konkrete Auslöser geht aus der Überschrift nicht hervor.",
-   "e": "",
-   "tk": "MA",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNFhhcXhGRUpjeFlkNS1pV1FLWU1rcHZfVEp6V2dGVlQ5ZEZZVTAtNVVCTjJHc0I0bElmbXVEaE1ySmJmTU1NNi11R0owWnBfaDJyV3piY1dpX3VFRXNZYjNabFRrNmEyQWpHUUxTdXFDakNyLVRoU2lSSTV0VWw4VU10TWhTM1gyY1NHN3hOYlhiWlJ5eVFhYUlFMVFDWklLT3V6Y1RlNGxxNnJo?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-24T16:08:11+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6632,7 +6637,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "New York Post Politik",
@@ -6658,7 +6663,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 10
+    "n": 11
    },
    {
     "name": "Yahoo Finance",
@@ -6704,14 +6709,13 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6739,9 +6743,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
