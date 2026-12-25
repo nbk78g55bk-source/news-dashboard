@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T10:45:56.341182+00:00",
+ "aktualisiert": "2026-12-25T11:01:54.826864+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.556 $",
-   "delta": 4.690715706501272
+   "wert": "50.398 $",
+   "delta": 4.72080781171522
   },
   {
    "name": "Ethereum",
-   "wert": "1.618 $",
-   "delta": 3.093861991689578
+   "wert": "1.611 $",
+   "delta": 3.024108194914887
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -80,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.556 $",
-   "delta": 4.690715706501272
+   "wert": "50.398 $",
+   "delta": 4.72080781171522
   },
   {
    "name": "Ethereum",
-   "wert": "1.618 $",
-   "delta": 3.093861991689578
+   "wert": "1.611 $",
+   "delta": 3.024108194914887
   },
   {
    "name": "Solana",
-   "wert": "63 $",
-   "delta": 3.652063253712186
+   "wert": "62 $",
+   "delta": 3.436862064987283
   },
   {
    "name": "Rohöl WTI",
@@ -106,36 +101,84 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 7,
-  "stand": "2026-12-25T06:01:59.423436+00:00",
+  "slot": 12,
+  "stand": "2026-12-25T11:01:54.826842+00:00",
   "punkte": [
    {
+    "k": "finanzen",
+    "t": "US-Präsident Trump bezeichnet die Fed als „größtes Problem“ und kritisiert Zinserhöhungen. Laut Meldung liegt die Marktwahrscheinlichkeit für eine Entscheidung im Januar bei 86 Prozent, die Wall Street erwartet zwei weitere Zinsanhebungen ab Januar. Der Fed Funds steht bei 4,14 %."
+   },
+   {
+    "k": "finanzen",
+    "t": "Der Deka DAX kostet 229,65 €, der iShares MSCI World 131,24 €, der Deka S&P 500 142,72 € und der Deka Nasdaq-100 183,70 €. Bitcoin notiert bei 50.398 $, Gold bei 3.647 $. Spot-Bitcoin-ETFs verzeichneten am Heiligabend Zuflüsse von 282 Mio. Dollar."
+   },
+   {
     "k": "welt",
-    "t": "Laut Meldung hat Iran in der Straße von Hormus eine US-Seedrohne zerstört. Saudi-Arabien wehrte eine Huthi-Rakete ab, und der Irak meldet Drohnenangriffe auf zwei Öltanker."
-   },
-   {
-    "k": "finanzen",
-    "t": "Die Fed Funds liegen bei 4,14 %. Trump nennt die Fed das \"größte Problem\" und kritisiert Zinserhöhungen, die Wall Street erwartet laut Meldung zwei weitere Anhebungen ab Januar. Die US-Inflation hat laut TheStreet ein Dreijahreshoch erreicht."
-   },
-   {
-    "k": "finanzen",
-    "t": "Am Markt notieren Deka DAX 229,65 €, iShares MSCI World 131,24 €, Deka S&P 500 142,72 € und Deka Nasdaq-100 183,70 €. Bitcoin kostet laut Marktdaten 49.631 $, Gold 3.647 $."
-   },
-   {
-    "k": "finanzen",
-    "t": "Der US-Investor Warren Buffett ist laut NZZ gestorben. Im Mittelpunkt des Berichts steht ein Abend in New York, bei dem Spender für ein Essen mit ihm Millionen zahlten."
+    "t": "Laut Handelsblatt-Newsblog hat der Iran in der Straße von Hormus eine US-Seedrohne zerstört. Kuwait meldet erneut Drohnenabwehr, und die Huthi melden Angriffe auf Saudi-Arabien."
    },
    {
     "k": "usa",
-    "t": "Trump will das Gesetz zu Ausfuhren von Hochleistungschips unterzeichnen, das der Kongress einstimmig gebilligt hat. Peking droht laut Meldung mit Gegenmaßnahmen und erwägt Exportbeschränkungen für Seltene Erden."
+    "t": "Der US-Kongress hat den Entwurf zu Ausfuhren von Hochleistungschips einstimmig gebilligt, und Trump will ihn unterzeichnen. China droht laut Meldung mit Gegenmaßnahmen, Peking erwägt Exportbeschränkungen für Seltene Erden."
+   },
+   {
+    "k": "nrw",
+    "t": "Nach einer Explosion ist ein Haus in NRW einsturzgefährdet. In Sachsen wurden bei einer Detonation zehn Menschen verletzt."
    },
    {
     "k": "deutschland",
-    "t": "Nach einer Amoktat in Mühlhausen sitzt ein 17-jähriger Tatverdächtiger wegen des Verdachts auf versuchten Mord in Untersuchungshaft. Ermittler prüfen Hinweise auf eine rechtsextreme Gesinnung und ein mögliches Rachemotiv."
+    "t": "Nach der Amoktat in Mühlhausen sitzt ein 17-jähriger Tatverdächtiger wegen des Verdachts auf versuchten Mord in Untersuchungshaft. Ermittler prüfen Hinweise auf eine rechtsextreme Gesinnung und ein mögliches Rachemotiv."
    }
   ]
  },
  "items": [
+  {
+   "id": "7c7fb92d42bc8f66",
+   "k": "deutschland",
+   "titel": "Wohnungsbau: Diese vier Projekte muss die Bauministerin 2027 angehen",
+   "t": "Bauministerin Verena Hubertz hat laut Handelsblatt vier Wohnungsbauprojekte für 2027 benannt. Der Wohnungsbau gilt bisher als zu langsam.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/wohnungsbau-diese-vier-projekte-muss-die-bauministerin-2027-angehen/100275988.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-25T10:57:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "7d11d3f8d82bb54e",
+   "k": "deutschland",
+   "titel": "Explosionen an Weihnachten: Haus in NRW einsturzgefährdet, zehn Verletzte nach Detonation in Sachsen - Merkur.de",
+   "t": "Ein Haus in NRW ist nach einer Explosion einsturzgefährdet. In Sachsen wurden bei einer Detonation zehn Menschen verletzt.",
+   "e": "Die Jülich-Explosion vom Heiligabend ist bereits gemeldet; das Ereignis in Sachsen ist neu.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQjk2a0FIc0FRVmh4N0Exd3o1a2x4UTdGdHFWaVQxOFdYa203Z2xLUGhfTTJvVmYwRlNiYUdhaDVGZE5Xd2RmUEVCR3NleGN4a281WFlFUHRMd0lnWERwM05GOUx5YUczaVp5NHBkMlhxSVc4SkpzN0pyakVkZzNqak94QTZSUVo2aWY4bFNsRUEwUTZMcHRJa3hVV3pNc3F0ZjA2QUgzaDVpUVlP?oc=5",
+   "quelle": "Merkur.de",
+   "zeit": "2026-12-25T10:50:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "8ff45721fa7970ce",
+   "k": "welt",
+   "titel": "Inmitten eines Machtkampfs: Eisenkot trifft Netanjahu inmitten politischer Spannungen",
+   "t": "Israels neuer Ministerpräsident Gadi Eisenkot hat sich mit Oppositionsführer Netanjahu getroffen. Netanjahu hat seine Anhänger zuvor zum Sturz der Regierung aufgerufen.",
+   "e": "Der Konflikt zwischen Regierung und Opposition in Israel verschärft sich, was die politische Stabilität des Landes berührt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/inmitten-eines-machtkampfs-eisenkot-trifft-netanjahu-inmitten-politischer-spannungen/100280233.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-25T10:49:09+00:00",
+   "tag": null
+  },
   {
    "id": "cb7e27b6d67053c1",
    "k": "nrw",
@@ -153,6 +196,22 @@
    "tag": null
   },
   {
+   "id": "242eaa2dce3ac7e7",
+   "k": "usa",
+   "titel": "Vance zu \"Breitbart News European Summit\" in Athen erwartet - Kleine Zeitung",
+   "t": "US-Vizepräsident JD Vance wird laut Kleine Zeitung beim Breitbart News European Summit in Athen erwartet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlJ3NlpVLXhzVktmZkhMYjFXX2NIUmV1bnpDNTVkRUx6QWowc2R1V21xaVJfM3hmenk3bjdObEx0OEh6MHFlRXNIVTRjcDcyMmZ4N2E0Q1dLX3UwalJ4b0hvNHBoQk44TDItQlp4OTJRTjJ6V290QUw3WEJBdGM5MnBUOFpYNEQyVDJzaXJwcWRpbE4ta3VFWGlHRXI4QU5XZTNfc0xR?oc=5",
+   "quelle": "Kleine Zeitung",
+   "zeit": "2026-12-25T10:43:22+00:00",
+   "tag": null
+  },
+  {
    "id": "01ffe3be20d4e6f6",
    "k": "deutschland",
    "titel": "„Gut zwölf Millionen Flüchtlinge teilten sein Schicksal“",
@@ -166,6 +225,22 @@
    "link": "https://www.welt.de/kultur/literarischewelt/article6b23b2072864999b0c269fa1/deutsche-vertriebene-gut-zwoelf-millionen-fluechtlinge-teilten-sein-schicksal.html",
    "quelle": "Welt",
    "zeit": "2026-12-25T10:39:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "40be4030ae0d0417",
+   "k": "welt",
+   "titel": "Weihnachtliche Feuerpause: Moskau beklagt Verstöße der Ukraine gegen Feuerpause",
+   "t": "Russland wirft der Ukraine Verstöße gegen die Weihnachts-Feuerpause vor, unter anderem Drohnenangriffe und Artilleriefeuer. Die Vorwürfe lassen sich nicht unabhängig prüfen.",
+   "e": "Die Feuerpause ist nur kurz und ihre Einhaltung ist umstritten, was den Verhandlungsspielraum beeinflussen kann.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/weihnachtliche-feuerpause-moskau-beklagt-verstoesse-der-ukraine-gegen-feuerpause/100280183.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-25T10:38:22+00:00",
    "tag": null
   },
   {
@@ -6479,86 +6554,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-24T10:51:54+00:00",
    "tag": null
-  },
-  {
-   "id": "31a611754b1823b6",
-   "k": "finanzen",
-   "titel": "EZB-Ratsmitglied Stournaras: Zinspause bei nächster Sitzung 'sehr wahrscheinlich' - MarketScreener Deutschland",
-   "t": "EZB-Ratsmitglied Stournaras hält eine Zinspause bei der nächsten Sitzung für sehr wahrscheinlich.",
-   "e": "Der EZB-Einlagesatz liegt laut Meldung bei 2,75 Prozent; eine Pause wäre ein Signal für eine Stillstandsphase bei den Leitzinsen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdXpZLTdVU09VZGlmTk1kZE1qSHFTWGlsNlNKQUZGUUlUeFU1NEZ6dXJZTkY2MV9HRFAtVmNtNlJpM2doc2dFZTBwZmVsOEUzNXZYa3FMbkNYWEw1LWhYZkp6SFZvLVpXaFBRNlkwUEEwR0Y1d2FwcWt5MHZOcjc4N055RXJuSThwdHp2bm96MWJzWDlaM3dyMm9JSE1lckhaTEx0SkJIYVAyTURTT3VDdlJqa1FIS2tKMTh5TncwWnNocDRuYjdldVpmNjlYdm5VRmNjeVAyRjkzUGN5U3c?oc=5",
-   "quelle": "MarketScreener Deutschland",
-   "zeit": "2026-12-24T10:49:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "f03d84bde10b7081",
-   "k": "deutschland",
-   "titel": "In seiner letzten Weihnachtsansprache würdigt Bundespräsident Steinmeier den Wert gesellschaftlichen Engagements",
-   "t": "Bundespräsident Steinmeier würdigt in seiner letzten Weihnachtsansprache den Wert gesellschaftlichen Engagements.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1706518.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-24T10:43:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "e7ad9a81cf680504",
-   "k": "trading",
-   "titel": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, C - Benzinga",
-   "t": "Die US-Index-Futures für Dow, S&P 500 und Nasdaq steigen, nachdem die Handelswaffenruhe mit China verlängert wurde.",
-   "e": "Die Verlängerung der Handelswaffenruhe mit China stützt die Marktstimmung vor Börsenöffnung.",
-   "tk": "DJI, SPX",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVhGb3NiTmU4cU8wcmJQMkVtdngxTjFqSEZpSElSNlJ4WEZ2VE1BaHNlcEgxOERtVnZtTncxQ1prcnNsRm9PMldtUVA3anZTVTU4UGNOd0w1Wl9BdDNQNHNRXzZ1dWxocUh1OGxEcUNnZmk1RWJaU090WnVZWmRfN2Y1cW1NcTlIVGdQNExRcmtmRXpnRlRBVDU0M1hWSUNNdFo1Z0hmbjhvMHlqMVNlRUJNTThrbW9GRkVHUFV5dkFuSk5TWFo4YTJMRlJPb2J3WXhpWFo3TkxoT0ZCMFRlNC1vdjZ6RlVpaVE2Z1NBMkc5RXBTMGEwQ0JB?oc=5",
-   "quelle": "Benzinga",
-   "zeit": "2026-12-24T10:39:14+00:00",
-   "tag": null
-  },
-  {
-   "id": "6cb0227dbdffffa5",
-   "k": "trading",
-   "titel": "AXA Aktie Prognose: Kurs nahe Rekord bei 48,67 Euro, Kursziele von 49,50 bis 77 Euro – warum liegen Analysten so weit auseinander? - AktienCheck.de",
-   "t": "Die AXA-Aktie notiert nahe ihrem Rekordhoch bei 48,67 Euro. Die Kursziele der Analysten reichen von 49,50 bis 77 Euro.",
-   "e": "",
-   "tk": "AXA",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTVhEWW1panNyOWEyY1JoS0t5ZmYzVm85eUJrOEZ0aS1aTkxPVEdSUjJ6cTcweGdYMkJqMk1ramVOYWZwZmZVSjlBUnBlNUtlWGZDOWt5MmFob25lOEdvdk5iem9Ka1hRWDBleU5yVVJ1WEdycFZaUGFoZjljUF9mTjRLb1VoMVBHM0s5WFRPalpLbmdvRlU2WkY0UVZuNkQ4ME1kYkFrbWpBWTBVTEwySQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-24T10:35:39+00:00",
-   "tag": null
-  },
-  {
-   "id": "588310df9c28a916",
-   "k": "trading",
-   "titel": "KI-Aufsicht: OpenAI will eine US-Behörde mit Stoppbefugnis – was heißt das für die Microsoft Aktie - AktienCheck.de",
-   "t": "OpenAI spricht sich fuer eine US-Behoerde mit Stoppbefugnis fuer KI aus. Die Meldung nennt Microsoft als Beteiligten.",
-   "e": "",
-   "tk": "MSFT",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFhZamFKMGZ3UWNxV1Q5NGR5U3M2QnQyUzJ5VVpqcUxTOFVJVGh6UU0yZHZ5SHNURzRraWdKd0trYV9wbzFhOFI0UnFhQU9SQTBUdW05Y0NVZDNoOTVlencyNGFzNkZ3SURsdWctSUVHcTFUSXR1YkFmdzFYZnVGV0o3Y1FLbnpObjFEZTJFOVdEYVpRNzljTTlDWQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-24T10:35:37+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6581,7 +6576,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 7
+    "n": 6
    },
    {
     "name": "Welt",
@@ -6646,7 +6641,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 25
+    "n": 23
    },
    {
     "name": "New York Post Politik",
@@ -6662,7 +6657,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 22
+    "n": 21
    },
    {
     "name": "Decrypt",
@@ -6714,7 +6709,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6744,7 +6739,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 19
+    "n": 18
    },
    {
     "name": "Google News Fed",
@@ -6752,7 +6747,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
