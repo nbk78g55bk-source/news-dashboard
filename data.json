@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T22:31:27.447163+00:00",
+ "aktualisiert": "2026-12-25T22:45:58.198985+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.877 $",
-   "delta": 1.0170994554783992
+   "wert": "49.847 $",
+   "delta": 1.8952920110820817
   },
   {
    "name": "Ethereum",
    "wert": "1.591 $",
-   "delta": 1.6448199247754751
+   "delta": 2.3696800368514834
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.877 $",
-   "delta": 1.0170994554783992
+   "wert": "49.847 $",
+   "delta": 1.8952920110820817
   },
   {
    "name": "Ethereum",
    "wert": "1.591 $",
-   "delta": 1.6448199247754751
+   "delta": 2.3696800368514834
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 0.22234877740286577
+   "delta": 0.9201299038957266
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "2d14b25ee678cc35",
+   "k": "usa",
+   "titel": "Outgoing lefty Rep. Jasmine Crockett had a wildly successful year in the stock market",
+   "t": "Die scheidende US-Abgeordnete Jasmine Crockett hat laut Bericht 2026 das bestlaufende Aktienportfolio unter den Kongressmitgliedern. Sie verlässt den Kongress.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/25/us-news/outgoing-lefty-rep-jasmine-crockett-had-a-wildly-successful-year-in-the-stock-market/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-25T22:36:55+00:00",
+   "tag": null
+  },
   {
    "id": "5f3a864cda7c0cd2",
    "k": "welt",
@@ -1555,6 +1576,22 @@
    "link": "https://www.faz.net/aktuell/finanzen/immer-mehr-unternehmen-in-eigentum-von-private-equity-accg-201742936.html",
    "quelle": "FAZ Finanzen",
    "zeit": "2026-12-25T12:58:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "0deed3706c947a77",
+   "k": "trading",
+   "titel": "S&P 500 Closed for Christmas at 7,430.93 After 1.8% Weekly Gain: What to Expect on Monday When Wall Street Reopens - BBN Times",
+   "t": "Der S&P 500 schloss vor Weihnachten bei 7.430,93 Punkten und legte in der Woche um 1,8 Prozent zu. Der Handel wird am Montag wieder aufgenommen.",
+   "e": "",
+   "tk": "SPX",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPODE1VGp1eXAyaTFRUkNRRENUVkg4SC1ZZWtPbnVocmN2cnd1QVgxOWc5Y2V0RWJtQ2dYUTEwVnNtV0dVRFJrazRwWExNenFGX2s4eVZMZWNadGhBNFdKYUdpYjIzMEh6eEFoNVZ5NW1pcDdpWEpLLUFUbHZLZXE5cGU5T1M4YXdkdzNLWk1JX0czVTVCeW9YU1ZBTEIxYU1EQlBpX2NqS1JRVzFLVy1udENneDJPN01DTkN0V21rYV83VzRMVC10NHRUem14Q0dVWFFlamgycFVRNHd3c2RvaUxyUGRjaUk?oc=5",
+   "quelle": "BBN Times",
+   "zeit": "2026-12-25T12:47:21+00:00",
    "tag": null
   },
   {
@@ -6515,38 +6552,6 @@
    "quelle": "Crypto Briefing",
    "zeit": "2026-12-24T18:41:58+00:00",
    "tag": null
-  },
-  {
-   "id": "1267084ac595a709",
-   "k": "usa",
-   "titel": "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears",
-   "t": "Trump kündigt an, ein Gesetz zu unterzeichnen, das den Export fortschrittlicher Computerchips nach China stärker beschränkt, obwohl er einen Handelskonflikt befürchtet.",
-   "e": "Das Gesetz betrifft den Halbleiterhandel mit China und kann Chipwerte wie Nvidia berühren, falls es zu Gegenmaßnahmen kommt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/24/us-news/trump-caves-to-congress-vows-to-sign-china-chip-crackdown-despite-trade-war-fears/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-24T18:41:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "18a2ef610277abb7",
-   "k": "usa",
-   "titel": "Radical city council goes too far for progressive mayor in forcing $10M police cuts days after chief’s murder",
-   "t": "Der Stadtrat von Minneapolis hat ein Veto von Bürgermeister Jacob Frey überstimmt und 10 Millionen Dollar aus dem Polizeibudget gestrichen. Rund ein Drittel der zivilen Mitarbeiter der Polizei ist betroffen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/radical-city-council-goes-too-far-progressive-mayor-forcing-10m-police-cuts-days-after-chiefs-murder",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-24T18:30:18+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6624,7 +6629,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 22
+    "n": 21
    },
    {
     "name": "WSJ USA",
@@ -6702,7 +6707,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 4
+    "n": 3
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6712,12 +6717,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 27
+    "n": 25
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "Google News NRW",
@@ -6732,7 +6737,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "Google News Fed",
@@ -6740,9 +6745,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
