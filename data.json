@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T00:45:58.544352+00:00",
+ "aktualisiert": "2026-12-25T01:01:34.085990+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.266 $",
-   "delta": 4.831778216441657
+   "wert": "49.292 $",
+   "delta": 4.9726045778085055
   },
   {
    "name": "Ethereum",
-   "wert": "1.559 $",
-   "delta": 2.1376965067690463
+   "wert": "1.560 $",
+   "delta": 2.3996311990727017
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -80,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.266 $",
-   "delta": 4.831778216441657
+   "wert": "49.292 $",
+   "delta": 4.9726045778085055
   },
   {
    "name": "Ethereum",
-   "wert": "1.559 $",
-   "delta": 2.1376965067690463
+   "wert": "1.560 $",
+   "delta": 2.3996311990727017
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 3.9219936673770337
+   "delta": 4.05407182442746
   },
   {
    "name": "Rohöl WTI",
@@ -6664,7 +6659,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 24
+    "n": 23
    },
    {
     "name": "Decrypt",
@@ -6705,8 +6700,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6754,7 +6750,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
