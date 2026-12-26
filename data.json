@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T16:01:55.951300+00:00",
+ "aktualisiert": "2026-12-26T16:16:22.409509+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.343 $",
-   "delta": -0.09831843388866837
+   "wert": "49.302 $",
+   "delta": -0.20060853442501902
   },
   {
    "name": "Ethereum",
-   "wert": "1.574 $",
-   "delta": 0.14183025175504013
+   "wert": "1.573 $",
+   "delta": -0.003567535476309679
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.343 $",
-   "delta": -0.09831843388866837
+   "wert": "49.302 $",
+   "delta": -0.20060853442501902
   },
   {
    "name": "Ethereum",
-   "wert": "1.574 $",
-   "delta": 0.14183025175504013
+   "wert": "1.573 $",
+   "delta": -0.003567535476309679
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -1.5326357190096989
+   "delta": -1.678639402810652
   },
   {
    "name": "Rohöl WTI",
@@ -132,6 +137,86 @@
  },
  "items": [
   {
+   "id": "90643c5c76f69ec8",
+   "k": "welt",
+   "titel": "KI-Ausbau: Warum Rechenzentren keine Umweltsünde sein müssen",
+   "t": "Rechenzentren verbrauchen immer mehr Strom und Wasser, und in der Bevölkerung gibt es teils großen Widerstand. Der Beitrag fragt, wie solche Gebäude gebaut und betrieben werden können, ohne die Umwelt stark zu belasten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rechenzentren-in-deutschland-wie-sie-nachhaltiger-und-effizienter-werden-accg-201678083.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-26T16:11:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "ed06c8fa5c057fe5",
+   "k": "finanzen",
+   "titel": "Fed’s $1 Coin Stockpile Falls to 17-Year Low - CoinNews",
+   "t": "Der Bestand der Fed an 1-Dollar-Münzen ist auf den niedrigsten Stand seit 17 Jahren gefallen. Die Meldung beschreibt den Rückgang ohne weitere Ursachenanalyse.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaldmeEZWYlRPd1p2SlNOR2Q5ckVhbkZ2NnNEQktMODY1eWliX3FnS1pnN2hoSnRkd3V6LWZXazk1d0ZZT1lGMDJiaUlKT3UwZU56d3hQREgxRUhkdkVyblNNU3JtR0YxR1B3bkRsUnlEM1JuWlUyX3RqVlE1V2xlQ1FGMS10UQ?oc=5",
+   "quelle": "CoinNews",
+   "zeit": "2026-12-26T16:10:41+00:00",
+   "tag": null
+  },
+  {
+   "id": "0a7351a6de9c399e",
+   "k": "deutschland",
+   "titel": "Cyberangriff: Hackerangriff auf Chaos Computer Club – Tausende falsche Warnmails verschickt",
+   "t": "Ein Unbekannter hat laut Bericht Zehntausende falsche Warnmails verschickt, um Teilnehmer des bevorstehenden Hackerkongresses vom Besuch abzuhalten. Die Veranstalter konnten den Versand nach eigenen Angaben verhindern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/it-sicherheit-hackerangriff-auf-chaos-computer-club/100280328.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T16:06:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "b66d1718192860b8",
+   "k": "usa",
+   "titel": "From federal raids to fiery hearings: 6 moments that defined Capitol Hill in 2026",
+   "t": "Rückblick auf das Jahr 2026 im Kongress in Washington, unter anderem mit einer hitzigen Anhörung im Finanzausschuss des Repräsentantenhauses, bei der Finanzminister Scott Bessent auftrat.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/from-federal-raids-fiery-hearings-6-moments-defined-capitol-hill-2026",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-26T16:00:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "05b8084ca79ea54c",
+   "k": "nrw",
+   "titel": "Innovatia in Lüdenscheid: 2027 spielen Katja Riemann und andere die Geschichte - come-on.de",
+   "t": "Die Innovatia in Lüdenscheid wird Schauplatz einer Verfilmung, in der 2027 unter anderem Katja Riemann mitspielt. Der Film erzählt die Geschichte des Unternehmens.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTHRZaEt6dE5kY25JN0wyQ3JyaS05em8wV1NEVl9oa1g5LTd5X2RRVGhCMi13SFNEV3dic0FHQXlKS2xseGppaURxYXh1WmlHaVZ5WHU5bHRodm9WWlI5WjN4MlNOQUJFSHZBRFdlcVJQUXRmMDhQd2J3bk9Xd0VXQmZ0TUNoTjdOS1JFRVBnZ1F0VWtQSkdRVkx0RnVWeEtRaFMzbFppbldEQkE1bHlTdDNTWDR3bW02empOdldreGhfamM0NGpR?oc=5",
+   "quelle": "come-on.de",
+   "zeit": "2026-12-26T16:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "408989bc9c02af72",
    "k": "deutschland",
    "titel": "Finanzen: Bürger schenken Staat weniger zur Schuldentilgung",
@@ -145,6 +230,22 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/finanzen-buerger-schenken-staat-weniger-zur-schuldentilgung/100280329.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-26T15:50:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "da10c63e4e3e217e",
+   "k": "trading",
+   "titel": "SpaceX Aktie: Bald werden 352 Millionen Stück frei - AktienCheck.de",
+   "t": "Laut Bericht werden bald 352 Millionen SpaceX-Aktien handelbar, weil eine Haltefrist ausläuft. Die Meldung nennt keine Kursreaktion.",
+   "e": "",
+   "tk": "SpaceX",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTVKTWxFZk5jcEg0dzlDRExRZnFhYmViWG5MNWFqbFZTYWtubThpV3JMZm1ycW5sc01yZDlLRTd2d3hOMFM1RWNvVHMwWW5iQkVXMHFHSWpUa1NNUFZmeG5mNFZmR3Q1SW5ENXZYcG5DNUpTd1cyNUl6Z2p1aXNVUFM1aVBMV3FHQl9F?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-26T15:49:56+00:00",
    "tag": null
   },
   {
@@ -721,6 +822,22 @@
    "link": "https://nypost.com/2026/12/26/us-news/more-states-rolling-out-safeguards-for-kids-use-of-social-media-in-2027/",
    "quelle": "New York Post Politik",
    "zeit": "2026-12-26T13:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "123b0e22c4b7eb0a",
+   "k": "nrw",
+   "titel": "Detonation in Jülich: Vermisstensuche nach Explosion in Wohnhaus dauert an - General-Anzeiger Bonn",
+   "t": "Nach einer Explosion in einem Wohnhaus in Jülich dauert die Suche nach Vermissten an. Weitere Einzelheiten nennt die Meldung nicht.",
+   "e": "Eine Explosion mit noch vermissten Personen ist ein schwerer Vorfall; Ursache und Zahl der Betroffenen sind laut Meldung noch offen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3U3Y21fR2dsTEtZYUVJenhqM0VLd0tOVkdKZnhYVG9mRVNOMzZsTl9tZFFHU3A4VDJCbHdTYjhSMmR6ekZUQS1wR2w5Ni1ycW1XdFEwdWQ3U1ZiejR2OUdWNW9IanVjVGVWR0xOdDUxMklKbGc1dWZnWHo0SDRLUmJWeFVHeGMyOHFEVA?oc=5",
+   "quelle": "General-Anzeiger Bonn",
+   "zeit": "2026-12-26T12:53:00+00:00",
    "tag": null
   },
   {
@@ -1649,6 +1766,22 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkdZbnB6SFFkOTFaWGtGSkNBS1dMTFl2QVp2dW1DVjQtQVhKRHJhaFJLYzZJNDI4dVFWTzBLTExMZW9BTThoUUl0VlRZWnIwTTRGUi1nd0pDeVcyY0NQN0pKZlVNX2RsNjM5VHZqN1drdU9iRWh3MkdtaE1rek1zWDVMdVczcjhRaDJNMHpBV082QjJCZmVJb0tpWnVtalRn?oc=5",
    "quelle": "Frankfurter Rundschau",
    "zeit": "2026-12-26T09:39:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "c7bf750290b35adb",
+   "k": "finanzen",
+   "titel": "Inflation, AI and debt will test central bankers' mettle in 2027 - Awani International",
+   "t": "Ein Ausblick sieht Inflation, KI und Staatsverschuldung als zentrale Herausforderungen für die Notenbanken im Jahr 2027. Der Beitrag ist eine Einschätzung ohne neue Daten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUHAwS3pMTHZjRTdVOUVBWU53c3FVdlM0bFIyTDdQcnRxSUVEdS0wdVdRa19EZ3pfcHB6aXZ0Rmk5cGV2ZVBJYlVHbmhIU3l0Qm1mOVFpOUtxUjdOd25NSXpmYkQwUDRxNVJ4Rmc1RlNOUlU3TnJNckZRblV6czFMaXAwNmhIajNCMlJJWlRuOWJjT0xTUVVoQXEteFp6azltRzVLOE1PeVY1bG5tT3pZ?oc=5",
+   "quelle": "Awani International",
+   "zeit": "2026-12-26T09:39:30+00:00",
    "tag": null
   },
   {
@@ -3753,6 +3886,22 @@
    "tag": null
   },
   {
+   "id": "9640edf0c513f953",
+   "k": "trading",
+   "titel": "Vanguard’s tech ETF beat its S&P 500 counterpar... - Pluang",
+   "t": "Ein Vergleich zeigt, dass der Tech-ETF von Vanguard den S&P-500-Vergleichswert übertroffen hat. Der Artikel liefert keine neuen Ereignisse.",
+   "e": "",
+   "tk": "VGT",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcExvOHBHdXhlbWhxTlJidHpyZFhkZ19GSDNWamxPcWt1RVhraE02dl80OG4yQTM5d3RXMXRMdVFTX0F2T1p6MmtSOXpNUjNvTVBMYmZENG1zUGcwLUtiRDJIaFVnaU9xWHhnN1pVYmRGbTJ2LTZqLUU5M1BhR3NNTjdFcENJUkNfeEJHSg?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-26T01:52:58+00:00",
+   "tag": null
+  },
+  {
    "id": "55b87ef7c5cb72cc",
    "k": "trading",
    "titel": "Vom Schürfen zum Vermieten: Warum Bitcoin-Miner wie IREN & Co. auf KI-Rechenleistung umschwenken - finanzen.ch",
@@ -3932,6 +4081,22 @@
    "tag": null
   },
   {
+   "id": "8cf5c6155ba3987c",
+   "k": "trading",
+   "titel": "AKTIE IM FOKUS: Evotec steigen kräftig - Zusammenarbeit mit UCB ausgeweitet - Finanzen.net",
+   "t": "Die Evotec-Aktie legt deutlich zu, nachdem die Zusammenarbeit mit UCB ausgeweitet wurde. Konkrete Zahlen zum Kursanstieg nennt die Meldung nicht.",
+   "e": "",
+   "tk": "EVT",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLVNDYm1wZ0RPS1VHSDlZTGM4VDM4UlBkdGRscHZkOWNIYWNfdnRzYl9CSHU1SDZNU0pHT2ZaR3YwSEtLa2I4dUdLeFZQclYzbGdKZWhiY2Y4VVM1UUN4WDM0bGFJWjlYT1lYRDhaM0c5cUJpNkVpNjZ4d2ZpODNCcUpscVBvSkdKZW0wWVlob0xTVm9ydmNuUjBFRmJzeXp0MFdhZFFkRmlBbmwxd2Y4N294VEZmeFl1Nm5CYU5uNTRNOWpLQ01kdXViZG0?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-25T23:35:25+00:00",
+   "tag": null
+  },
+  {
    "id": "96a82c29df5ceec0",
    "k": "finanzen",
    "titel": "US Dollar Index Surges Nearly 8% for Year, Best in Four Years; Euro Plunges 8.8% for Worst Showing in 11 Years - BigGo Finance",
@@ -3945,6 +4110,22 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DSTFaX0dqdzJTUVVKVXlUNTg3UENwWnAwQk1GYTFWcEh1aXdzUUxrQ0lWTGFfUzRrX240a2pDcGFxb2FhTEZ4XzZGZGNPTFVHWmxrN3FRNm1mSjZCOC1WWW43dHJmVThzcHNDMVhibUp3MVctNFE?oc=5",
    "quelle": "BigGo Finance",
    "zeit": "2026-12-25T23:25:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "37410a4dacbf18a1",
+   "k": "trading",
+   "titel": "Münchener Rückversicherungs-Gesellschaft-Aktie in der Charttechnik: long-Signal - Finanzen.net",
+   "t": "Die Charttechnik der Munich-Re-Aktie zeigt ein Long-Signal. Es handelt sich um eine technische Einschätzung ohne neue Unternehmensdaten.",
+   "e": "",
+   "tk": "MUV2",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ3I4OEtSSEVoalkzUzM0RXN0bk1mNW1Ed2ZNSzI3QWhvNTVGclBpSVY3M295Sy1zb0pKTmxxTHlzQzBoSXl5UUNBeHJEQS1KZVVBOW50amVhcTJvUy1WdThqaFhES1RQelNsLVZBcXZ4Qlc4NlJqNXZEb2lpUUVTaXZzS3FOdF9oUE9BdUlVQUdGbjg?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-25T23:17:58+00:00",
    "tag": null
   },
   {
@@ -6371,185 +6552,6 @@
    "quelle": "bfsi.economictimes.indiatimes.com",
    "zeit": "2026-12-25T11:37:54+00:00",
    "tag": null
-  },
-  {
-   "id": "85fce59742dfebca",
-   "k": "welt",
-   "titel": "Finnland hat mit „sehr hoher Wahrscheinlichkeit“ russischen Marschflugkörper abgeschossen",
-   "t": "Finnland hat nach eigenen Angaben mit sehr hoher Wahrscheinlichkeit einen russischen Marschflugkörper abgeschossen. Präsident Stubb spricht von einem äußerst ernsten und außergewöhnlichen Vorfall, sieht aber keine unmittelbare militärische Bedrohung.",
-   "e": "Finnland ist seit 2023 NATO-Mitglied, daher erhöht ein solcher Vorfall die Spannungen an der Ostflanke des Bündnisses.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/article6b2e508e5a25007e0a36b017/laut-praesident-stubb-finnland-hat-mit-sehr-hoher-wahrscheinlichkeit-russischen-marschflugkoerper-abgeschossen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-25T11:33:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "cde4013db2334797",
-   "k": "welt",
-   "titel": "Katholische Kirche: Papst prangert Leid der Kinder in Ukraine, Gaza und Sudan an",
-   "t": "Papst Leo XIV. hat in seiner traditionellen Weihnachtsbotschaft auf das Leid von Kindern in der Ukraine, in Gaza und im Sudan hingewiesen und die Menschheit zum Handeln aufgerufen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/katholische-kirche-papst-prangert-leid-der-kinder-in-ukraine-gaza-und-sudan-an/100280236.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-25T11:30:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "2a02f52fbf83bb02",
-   "k": "trading",
-   "titel": "Ukraine verschärft Krypto-Gesetz: Militärabgabe für Bitcoin-Anleger 2027 - BTC-ECHO",
-   "t": "Die Ukraine verschärft ihr Krypto-Gesetz: Ab 2027 soll eine Militärabgabe für Bitcoin-Anleger gelten.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNmFPQ2szQ3kzTHRWamlLQ2dUOWxYaGpHdHFMakVUSWVzVG4xYWdQLWVyM0RWeE9GVS1CNmU3S1h2YTNFNWsweFhBbUJPZUZ5ZkRRZlJfY2NsMGYtTWNHVlRadGE0MUZXaDdZRmpQaGZPd3lKSzNXdXp5ZExMUV9OQm1MeV9JaTRPZEI1amx1YXMwR3VvQ1VDNA?oc=5",
-   "quelle": "BTC-ECHO",
-   "zeit": "2026-12-25T11:30:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "f486d0b73fefbc4d",
-   "k": "finanzen",
-   "titel": "EZB Bargeld und Cyberangriffe auf Banken – Konto nach Hackerangriff leer: Zahlt die Einlagensicherung in der Schweiz den Verlust - Hassan KOHEN",
-   "t": "Nach einem Hackerangriff ist ein Konto bei einer Schweizer Bank leer. Es wird diskutiert, ob die Einlagensicherung den Verlust ersetzt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQamplcHlLOG1OYWU1NmZaalVsLS13WmZoalNESlJJbVBwU0VlUWcyeXlkcmVEZzNIWFpwQm50djJrX202SWNpYWo1ZkE4Z05OQ2htSVJYWkVpR1U1bmVrZEZZb25QUUJxZDE2YnRZMmRreXhwZ0E0bV9Hc0J3M2hEWHJTSTFhbTdZbG51R0xPdE1oRi1oR3JjY181dlN0dFo4bWdQSg?oc=5",
-   "quelle": "Hassan KOHEN",
-   "zeit": "2026-12-25T11:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "1480aa75d2452d7c",
-   "k": "welt",
-   "titel": "Außerplanmäßiger Außeneinsatz für ISS-Astronauten während Heiligabend",
-   "t": "Für ISS-Astronauten war am Heiligabend ein außerplanmäßiger Außeneinsatz angesetzt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1706752.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-25T11:25:44+00:00",
-   "tag": null
-  },
-  {
-   "id": "14ed2d770e28c159",
-   "k": "trading",
-   "titel": "Tesla Aktie: Banken rechnen mit fast 500.000 Autos - AktienCheck.de",
-   "t": "Laut Bericht rechnen Banken mit Tesla-Auslieferungen von fast 500.000 Fahrzeugen.",
-   "e": "",
-   "tk": "TSLA",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LclZaZmQxSlZwblhPb203cGdaVFhkNHFHeDUyV0JYamJzNi1sMkxkT1ZUeHk4SzNhdUEwb3RvbFNlLUY5UzBabk9PS0t2ellRb0xfclRldy1ENDhCYXZUVFVHUHotNjZvSl9pSWRDQmhUVjRibmc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-25T11:25:41+00:00",
-   "tag": null
-  },
-  {
-   "id": "5cbabb7edd086ce8",
-   "k": "trading",
-   "titel": "Meta Aktie: Kurs überholt das Ziel von Morgan Stanley - AktienCheck.de",
-   "t": "Die Meta-Aktie hat das Kursziel von Morgan Stanley überschritten.",
-   "e": "",
-   "tk": "META",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YWF9vaHN3eFE5dEp4TnRzcHRLWjNvX0N5dE5SU0xHaUYxLXBaakEtemtHblp3TFZMUExnNm1zVEtKOF9wU3dOQ3JsWDBtZU4yLUJzSUJjeExoSUVIbUZ1cHVDSk9qS2FFc0pFSjRhd25jYjNT?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-25T11:25:40+00:00",
-   "tag": null,
-   "auch": [
-    "Börse Express"
-   ]
-  },
-  {
-   "id": "b97f87dcb4115455",
-   "k": "finanzen",
-   "titel": "BNR-Zinsentscheid am 19. Januar 2027: Bleibt es bei 6,50 %? - Admirals",
-   "t": "Vor dem Zinsentscheid am 19. Januar 2027 wird diskutiert, ob der Leitzins bei 6,50 Prozent bleibt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTlBqUHgtOTFXZFJiOWNuODlUU25RTUg2aVBpZVotMldpdnFrejhFUl9HTmZkR0F1czRRQWRraWRRSDkzaTl1dG9pd1ZEcS1jNTMyNVh1eFItazFvVGtBUkcwSkhaaUFJb2NoNEJ1b2kwVUVkcFRDWDJpWVFreEJZNTkwaG13VUZPemV0Sg?oc=5",
-   "quelle": "Admirals",
-   "zeit": "2026-12-25T11:22:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "e00dcd14fe060490",
-   "k": "usa",
-   "titel": "Wetterchaos in den USA",
-   "t": "Die Tagesschau meldet Wetterchaos in den USA, weitere Details liegen hier nicht vor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1706748.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-25T11:22:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "72bbb9b2bf88166d",
-   "k": "usa",
-   "titel": "‘All of us are going to pay’: 30% of Americans are taking out BNPL loans to pay for groceries, and it’s probably going to cost you - Fortune",
-   "t": "Laut Bericht nutzen rund 30 Prozent der Amerikaner Buy-now-pay-later-Kredite, um Lebensmittel zu bezahlen. Die Autoren erwarten höhere Kosten für alle.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamNrNGtGQkk3QzhoREJYZEo2QThZSnNLUGtubmZKQjRHdnIxbks5TXVvQ3JSWXdyREFFR01HTG5EM0U0SFQ0UEMxdnVXdEJReUVyU256VE1tWmNnTWozVGhQMHJkT1R2UXlpaFNJdHdmS0VOWTJOREJCT0R6dkxZRDB1WTJwUjFsLVVhd1g0VkxIeEhDX1BkczJtdFkwNXphQnpNSTRGQ0RFU0NtUEVqNmhMMVVydw?oc=5",
-   "quelle": "Fortune",
-   "zeit": "2026-12-25T11:22:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "f3fd3879f6955300",
-   "k": "trading",
-   "titel": "S&P 500 Options: A Narrow Year-End Range and 100,000 New Puts - Investing.com",
-   "t": "Eine Analyse der S&P-500-Optionsmaerkte sieht eine enge Jahresendspanne und rund 100.000 neue Put-Optionen.",
-   "e": "",
-   "tk": "SPX",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdXBCX3hGLUJOdTB3Yldoa0d2RFRNWVFQQThxOFZYY3RUQ1BpcFVoamEyNkxCZlQ1TEFYVHRFMkZLLWU0QlpzLWJVUGEtR1pTZ0tXYXdIRk5pRFVGV25DeG4zRXhmMGRTc3p2WkNTcUJaSEY2LU1nVUlnRWs0XzJDV1RuQi01QTZlTEFRM3NhR2dBbzFkR1ptZmdrYmdoRkluODBFeQ?oc=5",
-   "quelle": "Investing.com",
-   "zeit": "2026-12-25T11:21:56+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6607,7 +6609,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 9
+    "n": 8
    },
    {
     "name": "CNBC Politik",
@@ -6632,12 +6634,12 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "New York Post Politik",
@@ -6694,9 +6696,8 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6705,26 +6706,23 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 1
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 24
+    "n": 28
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 7
    },
    {
     "name": "Google News NRW",
@@ -6733,25 +6731,21 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 37
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 28
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
