@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T01:02:03.158234+00:00",
+ "aktualisiert": "2026-12-26T01:16:07.950264+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.892 $",
-   "delta": 1.2120508825397664
+   "wert": "49.808 $",
+   "delta": 0.7448390097319223
   },
   {
    "name": "Ethereum",
-   "wert": "1.588 $",
-   "delta": 1.8212054118335295
+   "wert": "1.585 $",
+   "delta": 1.2768610223365422
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.892 $",
-   "delta": 1.2120508825397664
+   "wert": "49.808 $",
+   "delta": 0.7448390097319223
   },
   {
    "name": "Ethereum",
-   "wert": "1.588 $",
-   "delta": 1.8212054118335295
+   "wert": "1.585 $",
+   "delta": 1.2768610223365422
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": -0.010191388130320443
+   "delta": -0.47853283761763565
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "1dd79dcc99bc72ed",
+   "k": "welt",
+   "titel": "Unwetter in den USA: Viele Haushalte zu Weihnachten ohne Strom",
+   "t": "In den USA sind nach einer Unwetterfront am ersten Weihnachtstag Zehntausende Haushalte ohne Strom. Ein weiterer Sturm zieht laut Bericht auf.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/panorama/unwetter-in-den-usa-viele-haushalte-zu-weihnachten-ohne-strom-ld.10101702",
+   "quelle": "NZZ",
+   "zeit": "2026-12-26T01:07:31+00:00",
+   "tag": null
+  },
   {
    "id": "12d15ce42b765a10",
    "k": "usa",
@@ -321,6 +342,22 @@
    "link": "https://www.handelsblatt.com/politik/international/machtkampf-eisenkot-will-netanjahu-regelmaessig-treffen/100280233.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-25T22:13:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "d4fdcea1e9d6942d",
+   "k": "finanzen",
+   "titel": "Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News",
+   "t": "Vier als eher restriktiv geltende Fed-Präsidenten verlieren laut Bericht bei der FOMC-Rotation für 2027 ihr Stimmrecht.",
+   "e": "Die Rotation der Stimmrechte im FOMC ist regulär geplant, kann aber die Mehrheitsverhältnisse bei künftigen Zinsentscheiden verschieben.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQk9WMWlCWi1yWDNfdndaQmdXem82R1JYZFY0eGQ0VWdtY1lLOF80Wks1MHMyN2JTbEN0TmV6M09kZVpHT1hWTE56TUs5RlUxY2pEV1RERXRxYnYtV0kxMmxiT2hiZHNUM0NBcG1yODd3V0lqTkFPTWtuWi1wTzlkWGF5b1hJR3RocDBmS3JCQVBPYXM?oc=5",
+   "quelle": "Bitcoin News",
+   "zeit": "2026-12-25T22:00:00+00:00",
    "tag": null
   },
   {
@@ -6513,38 +6550,6 @@
    "quelle": "BigGo Finance",
    "zeit": "2026-12-24T19:28:52+00:00",
    "tag": null
-  },
-  {
-   "id": "706506a746f44ef5",
-   "k": "finanzen",
-   "titel": "Viele Einzelhändler sind mit der Bilanz des Weihnachtsgeschäfts unzufrieden",
-   "t": "Viele Einzelhändler sind mit der Bilanz des Weihnachtsgeschäfts unzufrieden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706634.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-24T19:25:27+00:00",
-   "tag": null
-  },
-  {
-   "id": "ba809c2ffd4848ed",
-   "k": "trading",
-   "titel": "GE Aerospace (ex General Electric) Aktie News: GE Aerospace (ex General Electric) zieht am Abend an - Finanzen.net",
-   "t": "GE Aerospace legt am Donnerstagabend zu.",
-   "e": "",
-   "tk": "GE",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORkRwaEdnbDFpNkRQbGxCSUpBRWhPcmtWZmN4cTN3amx1b281Wm1XZ2UzMDVQMXNUWGJ1Vy01SkRwU05NRlFucVBSR1ZSQXd2UDF6ZmdFZnQxa0dVclhKZ09JUUQwaVYtS3dWb3lsUGhOTjJXdmp3di02VFdVc3pqeHFWZ2lLRHFINlV4Vm9RUWh4MFcxNUhlRA?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-24T19:24:38+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6592,7 +6597,7 @@
    {
     "name": "NZZ",
     "ok": true,
-    "n": 15
+    "n": 16
    },
    {
     "name": "Handelsblatt",
@@ -6689,8 +6694,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6709,8 +6715,9 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 24
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6719,9 +6726,8 @@
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
@@ -6740,9 +6746,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
