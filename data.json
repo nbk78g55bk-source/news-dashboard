@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T00:16:12.613136+00:00",
+ "aktualisiert": "2026-12-26T00:31:17.163506+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.748 $",
-   "delta": 1.2403497917970765
+   "wert": "49.740 $",
+   "delta": 1.1363793276169236
   },
   {
    "name": "Ethereum",
-   "wert": "1.584 $",
-   "delta": 1.7285343446791903
+   "wert": "1.583 $",
+   "delta": 1.618209832639096
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.748 $",
-   "delta": 1.2403497917970765
+   "wert": "49.740 $",
+   "delta": 1.1363793276169236
   },
   {
    "name": "Ethereum",
-   "wert": "1.584 $",
-   "delta": 1.7285343446791903
+   "wert": "1.583 $",
+   "delta": 1.618209832639096
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 0.26173983207355284
+   "delta": 0.10642474172042934
   },
   {
    "name": "Rohöl WTI",
@@ -4904,6 +4904,22 @@
    "tag": null
   },
   {
+   "id": "e1b7b773d38334f0",
+   "k": "finanzen",
+   "titel": "Canada’s TSX climbs to two-week high as technology, financial stocks drive pre-Christmas rally - Tekedia",
+   "t": "Der kanadische Leitindex TSX ist auf ein Zwei-Wochen-Hoch gestiegen. Getragen wurde die Vorweihnachtsrally von Technologie- und Finanzwerten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREt1VlZsS1QtNnpsaHBiUEJlTmJNd2M4Z0l0ZlRxN1lNbkZ3ZzhnZmp3N00tZkNNQUIwckVTdlZNT0loMHYtclAwQTFsd0o2VlRGazlWWFQtTXJ1b3RPeGdUS3hOQVhlRGhRXzBLWUxkMGxmbk1FMU9mRnM2UmYwbFdRN3BNR1NnN1BwQkI0Q0RkT0gwc3N1M2ItaWZKODhHZnQ4V1VYWlk3WDN1ejNQNTM1bi1Dd29u?oc=5",
+   "quelle": "Tekedia",
+   "zeit": "2026-12-25T01:36:18+00:00",
+   "tag": null
+  },
+  {
    "id": "7a1413ea0bcfd76c",
    "k": "welt",
    "titel": "Wetterchaos trifft US-Ostküste an Weihnachten – Flugzeug kommt von Rollbahn ab",
@@ -6534,22 +6550,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-24T19:24:37+00:00",
    "tag": null
-  },
-  {
-   "id": "46506be8a00c121b",
-   "k": "trading",
-   "titel": "American Express Aktie News: American Express macht am Donnerstagabend Boden gut - Finanzen.net",
-   "t": "Die American-Express-Aktie legte am Donnerstagabend zu. Die automatische Marktmeldung nennt keinen Auslöser.",
-   "e": "",
-   "tk": "AXP",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNemhFeWMzWlpuNUhSQzh1QWtlaHBmUHNYbHI3bHdLcWNjc1BkR3JxeGhLaXVQanJTeE5HOWlaMkVZRFl3TjZhREpTRlRyMTJDT0VfYmNEVW1oMGN4X3RYZUFmaU9GcndpRFlBNXF0VzNsQ1FKb3N0cU1SMTFaTVhfemY1Y1I1MGZScE44OUdva3FHRGRwX3lLQ2JJWkxEZw?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-24T19:24:37+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6607,7 +6607,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 14
+    "n": 13
    },
    {
     "name": "CNBC Politik",
@@ -6653,7 +6653,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 18
+    "n": 17
    },
    {
     "name": "Decrypt",
@@ -6705,12 +6705,12 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 2
+    "n": 3
    },
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 40
+    "n": 37
    },
    {
     "name": "Google News Iserlohn",
@@ -6724,13 +6724,14 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "Google News USA",
