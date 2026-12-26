@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T15:01:45.779692+00:00",
+ "aktualisiert": "2026-12-26T15:16:08.636857+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.285 $",
-   "delta": -0.28215961052337246
+   "wert": "49.342 $",
+   "delta": 0.18320054261589544
   },
   {
    "name": "Ethereum",
-   "wert": "1.575 $",
-   "delta": 0.03163535381992894
+   "wert": "1.577 $",
+   "delta": 0.6477433024703501
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.285 $",
-   "delta": -0.28215961052337246
+   "wert": "49.342 $",
+   "delta": 0.18320054261589544
   },
   {
    "name": "Ethereum",
-   "wert": "1.575 $",
-   "delta": 0.03163535381992894
+   "wert": "1.577 $",
+   "delta": 0.6477433024703501
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -1.591579473760543
+   "delta": -1.2354725622561684
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "9c6bfc3c7f10fe20",
+   "k": "welt",
+   "titel": "Flüge gestrichen: Schwere Schneefälle in Japan",
+   "t": "Starke Schneefälle im Norden Japans haben hunderte Flugausfälle verursacht. Zudem wurde eine Sturmwarnung ausgesprochen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/flugausfaelle-wegen-schwerer-schneefaelle-in-japan-accg-201806359.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-26T15:09:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "673b2325f8ecad95",
+   "k": "usa",
+   "titel": "Trump beharrt auch an Weihnachten auf harter Einwanderungspolitik: Wahlniederlage lag nicht an mir - 재경일보",
+   "t": "Trump hält an Weihnachten an seiner harten Einwanderungspolitik fest und weist die Verantwortung für seine Wahlniederlage zurück.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WODVYOHhqblV5SHpmTDdqQncwQWY3QW1Ta2habGtEcG1Ba0NNQUJmNkgtb2FXUnhWbWJTTndPUkRndkl5YTM2SWx1d3RQMDE0RjVmRlNTMjNWRGxHS1U1cQ?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-26T15:05:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "416d82aed247f901",
+   "k": "trading",
+   "titel": "Börse: Warum Strategen auch 2027 auf Japan setzen",
+   "t": "Strategen setzen laut Handelsblatt auch 2027 auf den japanischen Aktienmarkt, nachdem er 2026 zu den stärksten Märkten zählte. Drei Risiken könnten das Bild trüben.",
+   "e": "",
+   "tk": "NIKKEI",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/anleger-tipp-warum-japans-boerse-2027-wieder-top-sein-koennte-auch-wegen-ki/100274829.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T15:00:00+00:00",
+   "tag": null
+  },
   {
    "id": "94a129c9eaef8560",
    "k": "finanzen",
@@ -753,6 +806,22 @@
    "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/bayer-auf-rekordkurs-wie-der-konzern-den-monsanto-fluch-abschuettelte-accg-201799769.html",
    "quelle": "FAZ",
    "zeit": "2026-12-26T12:05:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "f1e6b9e33ec66f1f",
+   "k": "trading",
+   "titel": "On-chain stock futures: Coinbase trades 3.36% below cash close - TOKENPOST",
+   "t": "Der Coinbase-Future im On-Chain-Handel notiert 3,36 Prozent unter dem Schlusskurs des regulären Handels.",
+   "e": "",
+   "tk": "COIN",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZV1pGUHozaXhpSnhac3lvNlRQVklRR2Y5NjY5c2wzcE5FZm5ULTRjN2stbHpUc3d1NE8zcFdseWJrLWphZ2cxbDNhamV2TnR2UEhWZnVzajZ1Zw?oc=5",
+   "quelle": "TOKENPOST",
+   "zeit": "2026-12-26T12:00:26+00:00",
    "tag": null
   },
   {
@@ -6486,70 +6555,6 @@
    "quelle": "Fox News Politik",
    "zeit": "2026-12-25T11:00:16+00:00",
    "tag": null
-  },
-  {
-   "id": "0adfe1bbbb2beca5",
-   "k": "usa",
-   "titel": "Emboldened Gov. Hochul vows to take on trial lawyers, overhaul costly Scaffold Law to lower costs: ‘I like to fight’",
-   "t": "New Yorks Gouverneurin Hochul kündigt an, im Gesetzgebungsjahr 2027 das sogenannte Scaffold Law reformieren zu wollen, um die hohen Baukosten zu senken.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/25/us-news/emboldened-hochul-vows-to-take-on-trial-lawyers-overhaul-costly-scaffold-law/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-25T11:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "273fdba4913e3fba",
-   "k": "trading",
-   "titel": "Erholt sich Bitcoin 2027? Die Antwort hängt von einer Post-Quanten-Lösung ab - CoinMarketCap",
-   "t": "CoinMarketCap diskutiert, ob sich Bitcoin 2027 erholt, und sieht die Antwort von einer Lösung für Post-Quanten-Kryptografie abhängen.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb0hFY3AzZXNuWFF5ZHdlNF9pVUhndExXVTNxczJLU1dPcGh3cjBTZjY0TXB4OG5CVVJIc0VvX3ZFODFvRThLcmNpNE1xcFBlYmx2YVhuekpQanptNHlSZEpteUZBZmNkRHFZM2NJdFlCcmVBNDctcklDRUlzNE1ZYzNldHg4bVl5S3lz?oc=5",
-   "quelle": "CoinMarketCap",
-   "zeit": "2026-12-25T11:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "1462fa5fbc8fc22d",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Maskierte Räuber überfallen Juwelierin in Geldern - n-tv.de",
-   "t": "In Geldern haben maskierte Räuber eine Juwelierin überfallen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ29zdVZQMFZZaDRXU25KS2xKcjNPWDhua0RYeGNMc3c5NUNqT1hSWFV3djhnQkUxcGJHVS1JVmdpUlR1Y2RDQWwydUxpZTVHLWJFMjI1c0NuX194WWg4aDgyQ3Fhemp5VE0ydzJxd1BTdXdBNGVZS0JBM1dOX2UyNjR0MUpoWk1CeGsyekJLd05SVkxJR21weUZfczBTSzRvMEZLWno4M0JQb2NlRHFFZnR0V2NzQTVUYXc?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-25T10:59:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "7c7fb92d42bc8f66",
-   "k": "deutschland",
-   "titel": "Wohnungsbau: Diese vier Projekte muss die Bauministerin 2027 angehen",
-   "t": "Bauministerin Verena Hubertz hat laut Handelsblatt vier Wohnungsbauprojekte für 2027 benannt. Der Wohnungsbau gilt bisher als zu langsam.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/wohnungsbau-diese-vier-projekte-muss-die-bauministerin-2027-angehen/100275988.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-25T10:57:57+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6587,7 +6592,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 30
+    "n": 27
    },
    {
     "name": "FAZ Finanzen",
@@ -6632,7 +6637,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 11
+    "n": 12
    },
    {
     "name": "Fox News Politik",
@@ -6658,7 +6663,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "The Block",
@@ -6715,12 +6720,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 29
+    "n": 26
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 6
+    "n": 7
    },
    {
     "name": "Google News NRW",
@@ -6735,7 +6740,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "Google News Fed",
@@ -6743,9 +6748,7 @@
     "n": 22
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
