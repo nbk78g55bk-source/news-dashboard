@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T22:31:18.087698+00:00",
+ "aktualisiert": "2026-12-26T22:45:56.066061+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.113 $",
-   "delta": -1.5437105989515187
+   "wert": "49.132 $",
+   "delta": -1.4401443711837805
   },
   {
    "name": "Ethereum",
-   "wert": "1.571 $",
-   "delta": -1.2773723781211355
+   "wert": "1.572 $",
+   "delta": -1.207985255966726
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.113 $",
-   "delta": -1.5437105989515187
+   "wert": "49.132 $",
+   "delta": -1.4401443711837805
   },
   {
    "name": "Ethereum",
-   "wert": "1.571 $",
-   "delta": -1.2773723781211355
+   "wert": "1.572 $",
+   "delta": -1.207985255966726
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.592094208420026
+   "delta": -2.6768365809344727
   },
   {
    "name": "Rohöl WTI",
@@ -230,6 +230,22 @@
    "link": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/schuesse-vor-imbiss-in-dresden-ein-toter-tatverdaechtiger-festgenommen-accg-201806568.html",
    "quelle": "FAZ",
    "zeit": "2026-12-26T21:10:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "a44a1c7cfeedf91e",
+   "k": "finanzen",
+   "titel": "Kevin Warsh Fed Policy: 2026 Rate Hikes And Inflation Focus - rancakmedia.com",
+   "t": "Ein Fachbeitrag thematisiert die Geldpolitik der Fed unter Kevin Warsh mit Blick auf mögliche Zinserhöhungen im Jahr 2026 und den Fokus auf die Inflation.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXItcEpFbExnVHVweFZPVFA1bGIwSWEyQjZLUnhuWUJ1eHNfMTFmTEd1d1JTS0RMNXZoUTl5UjJranphbWxMRWRkNWRpMFBLd3Zsa1BKS0VrdndxUFM3akxLTW1wMW9NOUVzSENsSFVaOHRJVDRQLXl2UEx5bndBSHFrSzhfWjRkVDYxaFh6X092enFVMHFCNlJ2cjBDRFAzR29CUQ?oc=5",
+   "quelle": "rancakmedia.com",
+   "zeit": "2026-12-26T21:04:31+00:00",
    "tag": null
   },
   {
@@ -6536,22 +6552,6 @@
    "quelle": "Das Verbraucherschutzforum",
    "zeit": "2026-12-25T16:06:32+00:00",
    "tag": null
-  },
-  {
-   "id": "b96105b264f663c1",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Komplett zerstört: Wohnmobil in Witten explodiert auf Parkplatz - tagesschau.de",
-   "t": "In Witten ist ein Wohnmobil auf einem Parkplatz explodiert und vollständig zerstört worden. Angaben zu Verletzten sind der Überschrift nicht zu entnehmen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU1fc25LQjVXMHp3aWtCODloam1WVVFFdlVhQXkxQkVjTnowTVpwcUlibEU1ejViVTBuTWxHcFFCUXItblFkNEVXamJMUWhOdUpFZTBIZVhfVE1Ob3lZb05uLUhWaC1IY0NibXJkQlI1b2tHNDdDaF9RZVdJM1M0RHpEVHY0bTJPNzRtSXp6eG9JczhuOHVBN1RsUFBPYmlVUHNhb2g2enZ5M0tMcnNjZUVyWGlMdVZvTlktYnlOY1JIUnVRMmpyQVVYZGt5MUdWMU1v?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-25T16:06:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6609,7 +6609,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 8
+    "n": 7
    },
    {
     "name": "CNBC Politik",
@@ -6701,14 +6701,13 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 1
+    "n": 2
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6718,7 +6717,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 30
+    "n": 29
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6727,9 +6726,8 @@
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
@@ -6743,9 +6741,8 @@
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 33
    }
   ],
   "markt": [],
