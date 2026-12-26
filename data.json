@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T12:16:20.950510+00:00",
+ "aktualisiert": "2026-12-26T12:31:07.784657+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.240 $",
-   "delta": -2.0878493890587433
+   "wert": "49.221 $",
+   "delta": -2.2383126824910047
   },
   {
    "name": "Ethereum",
-   "wert": "1.574 $",
-   "delta": -2.3529086727319917
+   "wert": "1.572 $",
+   "delta": -2.4443251842262694
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.240 $",
-   "delta": -2.0878493890587433
+   "wert": "49.221 $",
+   "delta": -2.2383126824910047
   },
   {
    "name": "Ethereum",
-   "wert": "1.574 $",
-   "delta": -2.3529086727319917
+   "wert": "1.572 $",
+   "delta": -2.4443251842262694
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -3.82697797849559
+   "delta": -3.7849561384767703
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "f5b3816de0b3868e",
+   "k": "welt",
+   "titel": "Nach einem Felssturz und wegen Lawinengefahr – Orte in Tirol sind abgeschnitten",
+   "t": "In Österreich sind mehrere Straßen wegen großer Lawinengefahr gesperrt, einige Orte in Tirol sind deshalb nicht mit dem Auto erreichbar. Zwei Skifahrer wurden verschüttet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/article6b2fad44a11b8fcd31849823/oesterreich-nach-einem-felssturz-und-wegen-lawinengefahr-orte-in-tirol-sind-abgeschnitten.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-26T12:18:04+00:00",
+   "tag": null
+  },
   {
    "id": "d66dc6c1c9fc9f66",
    "k": "trading",
@@ -6541,22 +6557,6 @@
    "quelle": "wallstreetONLINE",
    "zeit": "2026-12-25T09:32:31+00:00",
    "tag": null
-  },
-  {
-   "id": "e0875d28a0209fa3",
-   "k": "finanzen",
-   "titel": "Gold trades near one-month low as US rate-hike expectations persist despite easing inflation - Profit by Pakistan Today",
-   "t": "Gold notiert nahe einem Einmonatstief, weil Zinserhöhungserwartungen in den USA trotz nachlassender Inflation bestehen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObVZLTDBaSUtwdlBaUnZ2THNVX05aU1ZJQVlnaWhjLVZld3RZTDNoUG1Db0xhUzdtNVpaUURJNW1fVjhuWUFCVnhXUFhYbXBGaXY2TV9ob09OR2RBdlU5OUl1Z1l6eHV0TzNMSGE1R29NY3oxLU5aNzBzZG1qNUJCUU9jdjB5enRvcTB3R3ZCWjZ1LWhXMWxwV2VYakRaOHFIU1E2MFpDQ2ZsMWdhMlZBY3lFLVNmbVphcEhVaHg0QUlPNHJTWXQxZ000UGd4VHV5MF91RTRR?oc=5",
-   "quelle": "Profit by Pakistan Today",
-   "zeit": "2026-12-25T09:32:19+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6594,7 +6594,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "FAZ Finanzen",
@@ -6660,7 +6660,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 13
+    "n": 12
    },
    {
     "name": "Decrypt",
@@ -6741,14 +6741,13 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 17
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 26
+    "n": 25
    }
   ],
   "markt": [],
