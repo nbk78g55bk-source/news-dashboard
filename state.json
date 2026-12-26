@@ -1,13 +1,5 @@
 {
  "seen": {
-  "24345f994c49e6ac": 1797645668.5588074,
-  "8422c21e3034e145": 1797645668.5588074,
-  "3e5139a13e847cc0": 1797645668.5588074,
-  "916e39fe2a0ccb96": 1797645668.5588074,
-  "3d72e1b94e583966": 1797646533.2976427,
-  "449872d9dfafc52a": 1797646533.2976427,
-  "fe82781c79200a64": 1797646533.2976427,
-  "9c2410e29cc4a655": 1797646533.2976427,
   "c3e542b11d2ce71c": 1797647440.6149185,
   "a287284d17c0f0ac": 1797647440.6149185,
   "502e1da1e969076c": 1797647440.6149185,
@@ -8516,7 +8508,13 @@
   "79275d01d78a1c11": 1798250459.8919365,
   "af3ab8d14fabb658": 1798250459.8919365,
   "aa6064e500f009c5": 1798250459.8919365,
-  "964ed78844a032ad": 1798250459.8919365
+  "964ed78844a032ad": 1798250459.8919365,
+  "141f188ab2657fb8": 1798251336.5426774,
+  "3e541232994d7919": 1798251336.5426774,
+  "980b948c30b6e853": 1798251336.5426774,
+  "2ee8f9af58d6402d": 1798251336.5426774,
+  "c09e0e6e703cebb6": 1798251336.5426774,
+  "9e29bde8d386e944": 1798251336.5426774
  },
  "push": {
   "datum": "2026-12-26",
@@ -8526,48 +8524,6 @@
  },
  "briefing_slot": "2026-12-25-19",
  "archiv": {
-  "3d72e1b94e583966": {
-   "id": "3d72e1b94e583966",
-   "k": "trading",
-   "titel": "US-Börsen: Schnäppchenjäger treiben Wall Street zum dritten Gewinntag",
-   "t": "Die drei großen US-Indizes haben deutlich zugelegt und den dritten Gewinntag in Folge verbucht. Ein Händler nennt viele Werte unglaublich günstig, auch Nvidia schloss im Plus.",
-   "e": "",
-   "tk": "NVDA",
-   "x": "",
-   "r": "",
-   "s": 5,
-   "quelle": "FAZ",
-   "zeit": "2026-12-19T02:04:40+00:00",
-   "link": "https://www.faz.net/aktuell/finanzen/finanzmarkt/us-boersen-schnaeppchenjaeger-treiben-wall-street-zum-dritten-gewinntag-accg-201790926.html"
-  },
-  "a287284d17c0f0ac": {
-   "id": "a287284d17c0f0ac",
-   "k": "deutschland",
-   "titel": "„Jüngere zahlen die Zeche“ – Wirtschaftsweise kritisiert Schwesig bei „Rente mit 63“",
-   "t": "Die Vorsitzende des Sachverständigenrats, Monika Schnitzer, kritisiert die Äußerungen der designierten SPD-Vorsitzenden Schwesig zur Rente mit 63 und warnt vor dem Scheitern des Rentenpakets.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 5,
-   "quelle": "Welt",
-   "zeit": "2026-12-19T02:14:32+00:00",
-   "link": "https://www.welt.de/politik/deutschland/article6b25da1e27544939c2f0f049/rentenreform-juengere-zahlen-die-zeche-wirtschaftsweise-kritisiert-schwesig-bei-rente-mit-63.html"
-  },
-  "f37ad26293775b42": {
-   "id": "f37ad26293775b42",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Tod auf der A2: Autofahrer fährt in LKW auf Raststätte Bottrop - tagesschau.de",
-   "t": "Auf der A2 bei der Raststätte Bottrop ist ein Autofahrer in einen Lastwagen gefahren, dabei kam eine Person ums Leben.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 4,
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-19T02:05:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQclhfOGhwOGcyMXBlNXRJLVJHdm1GNFFKQUVMNGNKc1E4OG5IN3hXUExfT094dTZndGtIWFRpYTBoMnFPSERqS1hDWGU2S2RkRnlrS2M4U25sZEpwV2NzX0Q5YVRYNEN1S3Jick1nQ1g0eEJoVE9QdzJfV0J6YlFRbzhVbWkwcjJweU95Vm5vOGkxcjdZcnB0Z3lCYkZENk9EUnhBb1dQRlEzOHZGejdlcDVJY1JCN3dVa094TXB2OUt0MWtaQ2NZMFl4cVpySlpaYlNF?oc=5"
-  },
   "6a6ade05e803aebf": {
    "id": "6a6ade05e803aebf",
    "k": "deutschland",
@@ -13384,20 +13340,6 @@
    "zeit": "2026-12-19T03:18:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ1pVRjM5RFJSQnpsckhHbHdRQmtmSWhWdWk0akRTYmRqa04wVkhDMzlXUEdsNmNxaW1sSTdNak1NaWtlNjJaWU52Rk9IYmtFZVBZN2M4YTlCRFN0N2RxeHd2a2JGdnFQTG5Oc3hPVkJPX2dMdFZaZTVaeExWX01EQTFpZnI4dHhMQVpUc3NpR010VTVTanRVU1VlWUI1UWZn?oc=5"
   },
-  "91c7436a0ab1ee24": {
-   "id": "91c7436a0ab1ee24",
-   "k": "trading",
-   "titel": "byNordic Acquisition Corporation Enters Agreement for Note Assignments, Terminates Administrative Support Agreement and Secures Up to $600,000 in Additional Financing - Nasdaq",
-   "t": "byNordic Acquisition hat Notenabtretungen vereinbart, die Verwaltungsvereinbarung beendet und bis zu 600.000 US-Dollar zusätzliche Finanzierung gesichert.",
-   "e": "",
-   "tk": "BYNO",
-   "x": "",
-   "r": "",
-   "s": 3,
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-19T02:08:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUltSUtDZGduVjNoSjFISUZqSW1NMmtRcFdXU0FYZE9kZ0hXa2ZpYzRGaFdVMXdwSTM3Zk5KMDZIZGlGczFmMjZPdWlLaWpsYTMwXzVnOVdaazViaUdlRThFZzNGeTdIcW4ySVJoYXF2WFh2TFlzMDEwc0prS2RXbVFYYnZrMUFfaE85WGRoSmdoa2ZSdTg4cTU0ZnhVT1RZTmpobDlMdUxoWWNwQkE?oc=5"
-  },
   "65ac3f67e8ae8d53": {
    "id": "65ac3f67e8ae8d53",
    "k": "deutschland",
@@ -13467,34 +13409,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-19T02:48:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVWlnTEFLdGFxYmlwajJaWDgwQ1dlbE1WTFFBS1kxSDdoNXo1SXpuNzlncVRHNEFIdmtDRkxEbXlCMGdkeWZLXzBCejZtUzVfUG1qRGZUZkp1MGoxakFqSnhjX0ViUE83SmM2RzdrRUQ2Wlp1TmY0OHptZkprOURfeEZKdEFHVEhJRlVyaUx0WQ?oc=5"
-  },
-  "937c66ba9dbd510f": {
-   "id": "937c66ba9dbd510f",
-   "k": "trading",
-   "titel": "BellRing Brands, Inc. Announces the Passing of Chairman Robert V. Vitale - Nasdaq",
-   "t": "BellRing Brands meldet den Tod von Verwaltungsratschef Robert V. Vitale.",
-   "e": "",
-   "tk": "BRBR",
-   "x": "",
-   "r": "",
-   "s": 3,
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-19T02:08:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcENkaGZ5aEFoY1pRcHE3ZHg1TTk5eFJIVF9NWEhKeU9NYThwQm83ZkVYbnhJei10MFpscFBvRDVjS0VrU1l5UHl5MUtOcXJlcUlGbGR3bENoSG1yVVlVUmVjQ3hoSFdNX3kycWpxb3BMYXRnWE1ROFBETmxyclhlSVQ5YjhTck5MQU9VbVBMM1pLSVByb1NYZjNB?oc=5"
-  },
-  "34c18cb14ac4d019": {
-   "id": "34c18cb14ac4d019",
-   "k": "finanzen",
-   "titel": "US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets - LiveChennai",
-   "t": "Laut LiveChennai hat die US-Notenbank die Leitzinsen erhöht. Die Meldung nennt weder Höhe noch Datum, und eine zweite Quelle fehlt hier.",
-   "e": "Die Meldung passt zu den bereits gemeldeten Berichten über Zinserhöhungs-Erwartungen bei der Fed, sollte aber vor einer Bewertung bei Reuters, Bloomberg oder der Fed selbst geprüft werden.",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 7,
-   "quelle": "LiveChennai",
-   "zeit": "2026-12-19T02:04:05+00:00",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1meDVmaTJaYWloOXV4NkJndFgwY3F0amtVSnVCY2ZPem9lY01xYXRnQzR4OGIxVTBHWk5XQ2otMnB4WUpvLW9FMWtJaXdiX0pKLWRURTg3clV3ZFdqS2N4d29CRVFpYTJXTVk2MTlsejNCS2M?oc=5"
   },
   "0eec5e4ce16f6779": {
    "id": "0eec5e4ce16f6779",
@@ -63895,6 +63809,62 @@
    "quelle": "TIKR.com",
    "zeit": "2026-12-25T05:27:01+00:00",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNEJFcDI5WFU2UXR5Vkdvc1AyUkk4dlZQamZkVDJZa01ZalltRFN2VHFBdHRMdWQ3NmZHcjFSbmYtNFhlaHdkRzBHajBhTE9pMGJRWElGVTNzYlI2djlJb1BaRFZVOVRzazg0OU1keUpacm8yaDMyVl8xQ21yR3BSX2VYcnM2M3pIcVFiT1lGV2tXSUEyV3p5TWxadThrbUlHbjlZRVY4WDAyWmZ2RkJSb1QxVllBbmFhOF9heW9pUEx3eUxKVmdEMU1SVUxXaVBiZXVRUVgyZXFkSjNJYlJfVQ?oc=5"
+  },
+  "c09e0e6e703cebb6": {
+   "id": "c09e0e6e703cebb6",
+   "k": "deutschland",
+   "titel": "Hohe Kosten: Verbraucherzentralen: Auch 2027 ein teures Jahr",
+   "t": "Die Verbraucherzentralen erwarten, dass auch 2027 für viele Haushalte ein teures Jahr wird, unter anderem wegen Einkäufen und Nebenkosten für Wohnungen. Ob Entlastung in Sicht ist, bleibt laut Titel offen.",
+   "e": "",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 5,
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T02:00:08+00:00",
+   "link": "https://www.handelsblatt.com/politik/deutschland/hohe-kosten-verbraucherzentralen-auch-2027-ein-teures-jahr/100280270.html"
+  },
+  "9e29bde8d386e944": {
+   "id": "9e29bde8d386e944",
+   "k": "deutschland",
+   "titel": "Wissenschaftsspionage: Bund sieht Sicherheitsrisiko bei chinesischen Gastforschern",
+   "t": "Die Bundesregierung sieht ein Sicherheitsrisiko durch chinesische Gastforscher, weil sicherheitsrelevante Erkenntnisse abfließen könnten. Sie schließt nicht aus, Forschungsgelder künftig an Sicherheitsauflagen zu knüpfen.",
+   "e": "Die Debatte um Technologietransfer nach China und mögliche Auflagen für öffentlich geförderte Forschung betreffen Universitäten und Forschungseinrichtungen in Deutschland.",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 6,
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T02:00:00+00:00",
+   "link": "https://www.handelsblatt.com/politik/deutschland/wissenschaftsspionage-bund-sieht-sicherheitsrisiko-bei-chinesischen-gastforschern/100280252.html"
+  },
+  "2ee8f9af58d6402d": {
+   "id": "2ee8f9af58d6402d",
+   "k": "finanzen",
+   "titel": "European Central Bank raises interest rates but slows pace - bfsi.economictimes.indiatimes.com",
+   "t": "Laut Meldung hat die Europäische Zentralbank die Leitzinsen angehoben, das Tempo der Anhebung aber verringert. Details zu Höhe und Begründung enthält der Titel nicht.",
+   "e": "Zinsentscheide der EZB wirken auf Kreditkosten, Anleihenrenditen und Bankenwerte in Europa.",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 7,
+   "quelle": "bfsi.economictimes.indiatimes.com",
+   "zeit": "2026-12-25T14:46:50+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMjNTeVZ5WEFSay00Ml93MU5VMkdmc0VYdzE0clJYVEpzNEUzY2E0dDlSZzBoSDVSRi1mN0FLVWtyNUZaRG5Ud296c3JhY1hGSFRDZ3pXZHFPQlprRGYyT2NxcE5UTGFSYlBNeWhQX2xYNkNBby1yX2sxVThqYl9Ibkd5b2M1SVI0dW1xRkIyVG5oRzRMb2NyUV8tZHBYYWVfNGtiOVNpZEpxN2JOWnc1VThMeTXSAboBQVVfeXFMT1ZkSGN3emVOakNJYnFBSFRNcURKczBaMnZ6MEthMUtzWkdZeXdOX2gzMmVJODZRUGNOeGh3MjRfR3ZGZnhsWVI4NC0ySkc1VjBBdGdMVHVScUktSXFwOEdaVnRFMmZzcy1iUEgyZXFWUVZmRDV1bXFBWGVNN0Jka0hhbnllb3owUS1PaUhZZWxrWC1ka3hsY3U1UHhIRlAtQ01TUloxVUh4NnNlbkNnRHdfTGtvUnkyMEJB?oc=5"
+  },
+  "980b948c30b6e853": {
+   "id": "980b948c30b6e853",
+   "k": "trading",
+   "titel": "Morgan Stanley & Goldman Earnings Jan 2027: Deal Peak? - Admirals",
+   "t": "Vorschau auf die Quartalszahlen von Morgan Stanley und Goldman Sachs unter der Frage, ob der Dealmarkt seinen Höhepunkt erreicht hat. Die Meldung enthält nur einen Titel und keine belegten Zahlen.",
+   "e": "",
+   "tk": "MS,GS",
+   "x": "",
+   "r": "",
+   "s": 3,
+   "quelle": "Admirals",
+   "zeit": "2026-12-25T12:40:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSmVuWFlieWE3ajZlWmQxQ2NhR0R0Mld5TVFvd19XRzhlZlFqT2VNQTNZSy1iQ28xQnUxMm9zd3VqVUVjNmZrSU1GdktfdU9vVWExaTUzcWhzdktqSWtzZkR6bFNhMnpkMG5yX1NacGpER1RRODZoUUFBcE9iRU82QWh1SG5yVUJhakZNMlRlNmtFZmFWbC1lSWlwMWtvRF84ekE?oc=5"
   }
  }
 }
