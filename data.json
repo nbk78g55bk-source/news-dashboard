@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T15:45:57.322114+00:00",
+ "aktualisiert": "2026-12-26T16:01:55.951300+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.336 $",
-   "delta": 0.2100096811768695
+   "wert": "49.343 $",
+   "delta": -0.09831843388866837
   },
   {
    "name": "Ethereum",
-   "wert": "1.573 $",
-   "delta": 0.4341866945937319
+   "wert": "1.574 $",
+   "delta": 0.14183025175504013
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -80,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.336 $",
-   "delta": 0.2100096811768695
+   "wert": "49.343 $",
+   "delta": -0.09831843388866837
   },
   {
    "name": "Ethereum",
-   "wert": "1.573 $",
-   "delta": 0.4341866945937319
+   "wert": "1.574 $",
+   "delta": 0.14183025175504013
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -1.3342118986293037
+   "delta": -1.5326357190096989
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +131,22 @@
   ]
  },
  "items": [
+  {
+   "id": "408989bc9c02af72",
+   "k": "deutschland",
+   "titel": "Finanzen: Bürger schenken Staat weniger zur Schuldentilgung",
+   "t": "Auf dem seit 20 Jahren bestehenden Konto, auf das Bürger dem Staat Geld zur Schuldentilgung überweisen können, ist in diesem Jahr nur wenig zusammengekommen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/finanzen-buerger-schenken-staat-weniger-zur-schuldentilgung/100280329.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T15:50:44+00:00",
+   "tag": null
+  },
   {
    "id": "c771b889eb329c29",
    "k": "usa",
@@ -6539,22 +6550,6 @@
    "quelle": "Investing.com",
    "zeit": "2026-12-25T11:21:56+00:00",
    "tag": null
-  },
-  {
-   "id": "0795f40fc33d3f04",
-   "k": "finanzen",
-   "titel": "Jobs report shows hiring accelerated in October - ABC News - Breaking News, Latest News and Videos",
-   "t": "Ein US-Arbeitsmarktbericht zeigt, dass sich die Einstellungen im Oktober beschleunigt haben.",
-   "e": "Starke Arbeitsmarktdaten sind für die Fed relevant, da sie Spielraum für Zinsentscheidungen beeinflussen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmQ5Q1NmVjFvcUhnc1ZWa1ZYWE5fRjR1UjN0TGJmaFhLSjBiQ3hOYmhLNk1sRzJHcFNFcjZneS13NWlWdTIycmZwalRRSXpzLTktR0Q0NUhqdmU2Qkh4MnhHa1RkZjc0bks5a1d6eDJQbmtnbVh1QlVEU2hrRlFtcFZFZ2dGRG01aERMakNyNWFyRnY1d2dMeXQxVmVIM1dGZGZF0gGoAUFVX3lxTE5jZF9CMjZjVEZEdm5JZjh2dFlmUHIwWGVlZW9vdDdMQUt6S3hlUE5qaW5iRkNxTWhSM2cyYTRlbjBrWFZFZGFXbG1sbnVSZmRPaGRMMzZOaWtnUVVOeWF4blhUUGs5VVo4RWpiVGR1YjRvY1N6eVRjNDNqLVJ3ekVVcHcwNE0xcjEyb21OcjRTLTRzRnFIajZ3YmVGS3BBLTBPSklic1QxQg?oc=5",
-   "quelle": "ABC News - Breaking News, Latest News and Videos",
-   "zeit": "2026-12-25T11:20:35+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6572,7 +6567,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 21
+    "n": 22
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6663,7 +6658,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "The Block",
@@ -6699,8 +6694,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6709,23 +6705,26 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 1
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 7
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -6734,21 +6733,25 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 39
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 18
+    "n": 17
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 25
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
