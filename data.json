@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T05:01:10.589281+00:00",
+ "aktualisiert": "2026-12-26T05:17:28.926788+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.015 $",
-   "delta": -0.6398826427193104
+   "wert": "48.934 $",
+   "delta": -1.2343303008063788
   },
   {
    "name": "Ethereum",
-   "wert": "1.559 $",
-   "delta": -0.3080507750281573
+   "wert": "1.558 $",
+   "delta": -0.6774512853754998
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.015 $",
-   "delta": -0.6398826427193104
+   "wert": "48.934 $",
+   "delta": -1.2343303008063788
   },
   {
    "name": "Ethereum",
-   "wert": "1.559 $",
-   "delta": -0.3080507750281573
+   "wert": "1.558 $",
+   "delta": -0.6774512853754998
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.4317487612149637
+   "delta": -2.837593664567632
   },
   {
    "name": "Rohöl WTI",
@@ -2379,22 +2379,6 @@
    "tag": null
   },
   {
-   "id": "609bb75b90956afa",
-   "k": "finanzen",
-   "titel": "BIP Eurozone Q4 2026: Holt Deutschland am 29. Januar 2027 Spanien ein? - Admirals",
-   "t": "Vor den Quartalsdaten am 29. Januar 2027 wird erwartet, wie sich das BIP der Eurozone und die Lage in Deutschland und Spanien entwickeln.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ObHhBcU5hbWtsYlhvQ0dLTkg3T01UWjdyc1o2czdzUkdQQi1yampMV2hXanVFMVkzbzl1RFN3RnVjcU9HTkRnV2FWN2tleWlvanpKTE83dnhpX2FfdjkxRHJuYkRxS0Rpc21TdzcxSUZIWEVrS0MyOE1yREQ?oc=5",
-   "quelle": "Admirals",
-   "zeit": "2026-12-25T13:12:42+00:00",
-   "tag": null
-  },
-  {
    "id": "d877f7f7e8979139",
    "k": "finanzen",
    "titel": "Bank of England Entscheidung 4. Februar 2027: Kommen 4,25 %? - Admirals",
@@ -2406,6 +2390,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUmxNR29ySFczQ1hRTXI1dnlVRmlTMUZyTm9YVk9tSTI1WTRNQl9EZzlXbFZyMko4SERfRkttc3dIWGdUY1hVQjZRcVc2ZV9uUXpoQUdtT3RjeEkxekhEQkNhM2NYU3I5SFkzS2c0MXh3LVY0UEpDTUpZWU1BdTRhNE1jWl92OUdubUozNWhhSWgyeVVCNF84WGp2QQ?oc=5",
+   "quelle": "Admirals",
+   "zeit": "2026-12-25T13:12:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "609bb75b90956afa",
+   "k": "finanzen",
+   "titel": "BIP Eurozone Q4 2026: Holt Deutschland am 29. Januar 2027 Spanien ein? - Admirals",
+   "t": "Vor den Quartalsdaten am 29. Januar 2027 wird erwartet, wie sich das BIP der Eurozone und die Lage in Deutschland und Spanien entwickeln.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ObHhBcU5hbWtsYlhvQ0dLTkg3T01UWjdyc1o2czdzUkdQQi1yampMV2hXanVFMVkzbzl1RFN3RnVjcU9HTkRnV2FWN2tleWlvanpKTE83dnhpX2FfdjkxRHJuYkRxS0Rpc21TdzcxSUZIWEVrS0MyOE1yREQ?oc=5",
    "quelle": "Admirals",
    "zeit": "2026-12-25T13:12:42+00:00",
    "tag": null
@@ -6592,7 +6592,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 35
+    "n": 33
    },
    {
     "name": "FAZ Finanzen",
@@ -6612,7 +6612,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "CNBC Politik",
@@ -6699,53 +6699,63 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 2
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 38
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 25
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 6
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 20
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [],
