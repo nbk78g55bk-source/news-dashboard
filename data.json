@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T17:46:04.709707+00:00",
+ "aktualisiert": "2026-12-26T18:01:24.967701+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.362 $",
-   "delta": 0.04765935738694878
+   "wert": "49.339 $",
+   "delta": -0.05090647275383755
   },
   {
    "name": "Ethereum",
    "wert": "1.577 $",
-   "delta": 0.5780980199672994
+   "delta": 0.4260897093394989
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.362 $",
-   "delta": 0.04765935738694878
+   "wert": "49.339 $",
+   "delta": -0.05090647275383755
   },
   {
    "name": "Ethereum",
    "wert": "1.577 $",
-   "delta": 0.5780980199672994
+   "delta": 0.4260897093394989
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -1.254274768255235
+   "delta": -1.3156319605477675
   },
   {
    "name": "Rohöl WTI",
@@ -106,36 +106,84 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 12,
-  "stand": "2026-12-26T11:01:26.644157+00:00",
+  "slot": 19,
+  "stand": "2026-12-26T18:01:24.967680+00:00",
   "punkte": [
    {
     "k": "welt",
-    "t": "Nach dem Ende der Waffenruhe in der Ukraine hat Russland Kiew erneut mit Raketen angegriffen. Dabei starb mindestens ein Mensch, weitere wurden verletzt."
+    "t": "Der Irak hat seine Sicherheits- und Streitkräfte in höchste Alarmbereitschaft versetzt, nachdem eine irakische Miliz einen Angriff auf Kuwait für sich reklamiert hat. Iran meldet erneute Explosionen an Tankern."
    },
    {
     "k": "finanzen",
-    "t": "Die Rendite zehnjähriger US-Staatsanleihen ist über 5 Prozent gestiegen und liegt auf Kurs zum größten Jahresanstieg seit 2022. Der Fed-Leitzins (Fed Funds) liegt bei 4,14 %."
+    "t": "Die Rendite zehnjähriger US-Staatsanleihen ist über 5 Prozent gestiegen und liegt damit auf Kurs zum größten Jahresanstieg seit 2022. Zum Vergleich: EZB-Zins 2,75 %, Fed Funds 4,14 %."
    },
    {
     "k": "finanzen",
-    "t": "Die Europäische Zentralbank hat die Leitzinsen angehoben, das Tempo der Anhebung aber verringert. Der EZB-Zins liegt laut Marktdaten bei 2,75 %; Höhe und Begründung nennt die Meldung nicht."
+    "t": "Die NVIDIA-Aktie steigt laut Meldung um 17,3 Prozent, ohne dass die Meldung einen klaren Auslöser nennt. Die Deka DAX 229,65 € und der iShares MSCI World 131,24 € liegen aktuell bei diesen Kursen, Bitcoin notiert bei 49.339 $."
    },
    {
-    "k": "finanzen",
-    "t": "Der Deka DAX 229,65 € und der iShares MSCI World 131,24 € sind im Marktdatensatz erfasst. Bitcoin notiert bei 49.362 $ und ist in Richtung 50.000 Dollar gefallen, Glassnode warnt, dass der Boden womöglich noch nicht erreicht ist."
-   },
-   {
-    "k": "usa",
-    "t": "Ein US-Kriegsschiff wurde vor Kuba gesichtet, nachdem die USA eine große Militärübung angekündigt hatten. Die Sorge vor einem Militärschlag wächst, Kuba zeigt sich besorgt."
+    "k": "nrw",
+    "t": "Nach einer Explosion in einem Wohnhaus in Jülich dauert die Suche nach Vermissten an. Weitere Einzelheiten nennt die Meldung nicht."
    },
    {
     "k": "deutschland",
-    "t": "Bundeskanzler Friedrich Merz lehnt eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots ab. Dafür gibt es auch Kritik aus der CDU, vor allem an seiner Kommunikation."
+    "t": "In Berlin-Neukölln haben Unbekannte laut Meldung am Samstagmorgen zwei mutmaßliche Granaten in ein Büro geworfen, die Ermittlungen laufen."
+   },
+   {
+    "k": "usa",
+    "t": "Passagiere eines Kreuzfahrtschiffs haben an Heiligabend ein US-Marineschiff vor Kuba gesichtet. US-Beamte prüfen nach Angaben der Meldung mögliche militärische Optionen."
    }
   ]
  },
  "items": [
+  {
+   "id": "5b28ebb9c4aea128",
+   "k": "usa",
+   "titel": "Eagles frontman Don Henley went past legal limit with $43K donation to anti-Israel PAC: fed",
+   "t": "Laut Wahlkampffinanzberichten hat Don Henley 43.000 Dollar an Citizens Against AIPAC Corruption gespendet. Die Spende überschreitet nach Berichten die gesetzliche Grenze.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/26/us-news/eagles-frontman-don-henley-went-past-legal-limit-with-43k-donation-to-anti-israel-pac-fed/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-26T17:47:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "6fb7c5adf5a19432",
+   "k": "welt",
+   "titel": "Brasilien: Mindestens 14 Tote bei Brand in Seniorenheim an Weihnachten",
+   "t": "In einem Seniorenheim in Brasilien sind an Weihnachten mindestens 14 Menschen bei einem Brand ums Leben gekommen. Die Flammen breiteten sich in der Nacht schnell aus.",
+   "e": "Nach Berichten dürften Sauerstoffflaschen zum Ausmaß des Brandes beigetragen haben.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/gesellschaft/brandkatastrophe-in-brasilien-14-tote-in-seniorenheim-an-weihnachten-accg-201806488.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-26T17:44:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "cfb8ec218c880d45",
+   "k": "usa",
+   "titel": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
+   "t": "DNI Jay Clayton unterstützt den Plan des Bundes, die Sicherheit in der New Yorker U-Bahn zu erhöhen. Der Bund würde eingreifen, falls die Stadtverwaltung dies nicht leisten kann. Anlass ist die tödliche Attacke auf den Koch Jacky Liang.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/trumps-intel-chief-backs-feds-plan-ensure-new-york-city-subway-safety",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-26T17:44:10+00:00",
+   "tag": null
+  },
   {
    "id": "3088387854372c33",
    "k": "welt",
@@ -6503,54 +6551,6 @@
    "quelle": "Admirals",
    "zeit": "2026-12-25T13:12:42+00:00",
    "tag": null
-  },
-  {
-   "id": "3032e9ed387f9133",
-   "k": "deutschland",
-   "titel": "Niedersachsen & Bremen 22-Jähriger nach Gewalttat in Braunschweig in U-Haft - n-tv.de",
-   "t": "In Braunschweig wurde ein 22-Jähriger nach einer Gewalttat in Untersuchungshaft genommen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQndfSW9qdjBhVDFWM2QyMlAxSHpQeXVWbTlBVnp4TWpTdWF2UGtjZ0tDcnRPOTVBTWVabjlnR1hBYVQzS1dxSHhLdUUxbTVmMno5V2tEOGstMHJOOWZHMHIyeG1feU9VeEpEXzJtLUk1TWFwRUNydWZ6UzA5aWRTc2sxZy0tYkJIOV9fSTNzR3dKQnlZWHk5Q3BoMS1hYWVZZE9vblNLbFBGTjVmaGVpWWVINU02XzJNdGNIS2RCWU5HVTg?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-25T13:07:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "29833d0f98b18370",
-   "k": "deutschland",
-   "titel": "Inklusiver Spielplatz: Mit dem Rollstuhl auf das Trampolin",
-   "t": "In Kelkheim in Hessen wurde ein Spielplatz eröffnet, der mit Fördergeld des Landes für behinderte und nicht behinderte Kinder gebaut wurde.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/inklusiver-spielplatz-in-kelkheim-mit-dem-rollstuhl-aufs-trampolin-accg-201800248.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-25T13:06:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "11d8ebbcbbc25ec8",
-   "k": "finanzen",
-   "titel": "EZB: Neue Führung um Pablo Hernández de Cos muss Unabhängigkeit beweisen - FAZ",
-   "t": "Die neue EZB-Führung um Pablo Hernández de Cos steht vor der Aufgabe, ihre Unabhängigkeit zu beweisen.",
-   "e": "Die Spitze der Europäischen Zentralbank wechselt, und die Glaubwürdigkeit der Geldpolitik hängt davon ab, wie unabhängig die neue Führung auftritt.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMFdXS0Z4dUNTR2EwTW9tQTgwUFNpY3Ywdm9ramRrSS1GNjNyQ3pSSC1iTTFHcVIyNldicnZkQ3lZYVY0ZjZFRHVfR0hzV1JmNGFySm5QZ0oyd2NreG40SlkyU3RNc1ZKaS02WkJUemZQTHNuYXBkbmlkWmh6amRwcWhEc0x0Ry1IOC1ncEtQSDNkSnFwRnFsYTNXRDl5T2owODBTWllBZkpKMjl0a1lTMzJ3a3I5X09DZDZjWEIyM2FGZ3pvcm9wSHoya1FpVkRZRGNV?oc=5",
-   "quelle": "FAZ",
-   "zeit": "2026-12-25T12:59:50+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6568,7 +6568,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 22
+    "n": 21
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6588,7 +6588,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "FAZ Finanzen",
@@ -6654,7 +6654,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "Decrypt",
@@ -6700,8 +6700,9 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
@@ -6741,7 +6742,7 @@
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 31
+    "n": 30
    }
   ],
   "markt": [],
