@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-25T23:45:57.581047+00:00",
+ "aktualisiert": "2026-12-26T00:01:16.814813+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.947 $",
-   "delta": 1.32671637081564
+   "wert": "49.862 $",
+   "delta": 1.341087276077447
   },
   {
    "name": "Ethereum",
-   "wert": "1.591 $",
-   "delta": 1.8162088760577855
+   "wert": "1.589 $",
+   "delta": 1.8499586681445197
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.947 $",
-   "delta": 1.32671637081564
+   "wert": "49.862 $",
+   "delta": 1.341087276077447
   },
   {
    "name": "Ethereum",
-   "wert": "1.591 $",
-   "delta": 1.8162088760577855
+   "wert": "1.589 $",
+   "delta": 1.8499586681445197
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 0.2558264809062263
+   "delta": 0.2534919766007388
   },
   {
    "name": "Rohöl WTI",
@@ -6585,7 +6585,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "FAZ",
@@ -6702,8 +6702,9 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
@@ -6712,13 +6713,14 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6727,13 +6729,14 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 30
+    "n": 29
    },
    {
     "name": "Google News USA",
@@ -6742,8 +6745,9 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
