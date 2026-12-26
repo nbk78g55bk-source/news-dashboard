@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T13:01:44.239099+00:00",
+ "aktualisiert": "2026-12-26T13:16:21.623048+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.220 $",
-   "delta": -2.0364484799351885
+   "wert": "49.365 $",
+   "delta": -0.37358381824815756
   },
   {
    "name": "Ethereum",
-   "wert": "1.572 $",
-   "delta": -2.2237601128736433
+   "wert": "1.579 $",
+   "delta": -0.6200733763218377
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.220 $",
-   "delta": -2.0364484799351885
+   "wert": "49.365 $",
+   "delta": -0.37358381824815756
   },
   {
    "name": "Ethereum",
-   "wert": "1.572 $",
-   "delta": -2.2237601128736433
+   "wert": "1.579 $",
+   "delta": -0.6200733763218377
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -3.6344846907883794
+   "delta": -2.307152168558977
   },
   {
    "name": "Rohöl WTI",
@@ -131,6 +136,102 @@
   ]
  },
  "items": [
+  {
+   "id": "2fbffd73d8cf901d",
+   "k": "nrw",
+   "titel": "News, Nordrhein-Westfalen, Regional: Defekt an Pumpenstation schränkt Verkehr in Ibbenbüren-Dörenthe ein - tixio - Nachrichten",
+   "t": "Ein Defekt an einer Pumpenstation schränkt den Verkehr in Ibbenbüren-Dörenthe ein.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSkQyWXM0NzBlTnRrMXJNZmFaZU9JSVZqbkxVZzNxc3k2bzVXOThJUVEyejZKQkFPdzJ6aEtZeUx0dHd5YXFmN3hWcURvV1VNejdvWkVQclhvdzN1XzRXT2dUOWFjd0wxUWhYcUc3NDhvZzhLTkFneHB0WDd2ZnhNWllwQUc3d0FwVzFIcWVEUno1WGliUDFOT1pIcHJfRGZERE56bXBVSQ?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2026-12-26T13:13:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "394fd88a3306c8f3",
+   "k": "trading",
+   "titel": "Bitcoin Crash 2026: Von Trump bis Quantenpanik, die 5 schlimmsten Tage - Bitcoin News",
+   "t": "Ein Bitcoin-Artikel listet die fünf schlimmsten Tage, unter anderem mit Bezug zu Trump und Quantenrisiken. Neue, belegte Ereignisse nennt die Meldung nicht.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeV85TkJaeUFPVU5zM0ZUcVRyX0g0VXpiWnkzWmhZT2NDNVktNzk4QmI5YWRMWFRNUWpGVlBZMXVldjkxS1dYLUJMQllVNzRHdmp6dkZlZEVJTHhHbUllaml6REtiNmE3Wk9zWWQyQUxmcVJvNGZIMXRRd3RHSUtxTV9SN0pPYWNtNWNNLXJfWV94Z3ljWTZPckNsejF4aldhaG1jMldsS2tGQQ?oc=5",
+   "quelle": "Bitcoin News",
+   "zeit": "2026-12-26T13:06:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "f40641b51c0c10e4",
+   "k": "deutschland",
+   "titel": "Wetter nach Weihnachten: Sturm an der See und Schnee in den Bergen",
+   "t": "Nach Weihnachten wird es vor allem an der Küste stürmisch, in den Alpen fällt Neuschnee.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/gesellschaft/menschen/wetter-nach-weihnachten-sturm-an-der-see-und-schnee-in-den-bergen-accg-201806233.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-26T13:05:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "9b02f2a2492d5518",
+   "k": "trading",
+   "titel": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+   "t": "Laut MarketWatch sollen Nvidia und Micron das Gewinnwachstum des S&P 500 im kommenden Jahr noch stützen, danach werden die Fragen schwieriger.",
+   "e": "",
+   "tk": "NVDA,MU",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-26T13:01:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "429a53e707bf5155",
+   "k": "usa",
+   "titel": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
+   "t": "Im Verfahren zum Geburtsrecht vor dem Supreme Court hat Richterin Ketanji Brown Jackson mit einer Japan-Analogie zur Brieftasche Kritik von Regierungsanwalt John Sauer ausgelöst, der die Zuständigkeit des Gerichts infrage stellte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/japanese-wallet-theft-voting-rights-gun-bans-justice-jacksons-year-supreme-court-showdowns",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-26T13:00:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "6989500d7427fb22",
+   "k": "usa",
+   "titel": "More states rolling out safeguards for kids’ use of social media in 2027 — what parents need to know",
+   "t": "Mehrere US-Bundesstaaten führen 2027 neue Schutzregeln für die Nutzung sozialer Medien durch Kinder ein.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/26/us-news/more-states-rolling-out-safeguards-for-kids-use-of-social-media-in-2027/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-26T13:00:00+00:00",
+   "tag": null
+  },
   {
    "id": "16559e56f81b64c3",
    "k": "welt",
@@ -6454,103 +6555,6 @@
    "quelle": "SauerlandKurier",
    "zeit": "2026-12-25T09:56:59+00:00",
    "tag": null
-  },
-  {
-   "id": "74bbe7c8343f0156",
-   "k": "nrw",
-   "titel": "Unglück in Jülich: Explosion an Heiligabend: Person weiter vermisst - STERN.de",
-   "t": "In Jülich ist an Heiligabend eine Explosion passiert; eine Person wird weiterhin vermisst.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOEFEbjI4X2F4WVMzNmtBbERHN05RbDR6Ylh3cTY3M21wNnBTdzZOWmJsMmhNUjJ3MV9nd1NlYTVtRzIxbE5GYlZUVFp5bFNjelNoS2pTVzhOUjBPM3B3a3VjcWhyaG5xcG9PUTFpY0dHVzNmRmlrbzljd2hZLWhrbFpSdkIzMzN4S01KNThiZ1lhNWVsdGpPUHBRSnlodTVCeG13S3dEdnIweGNyLWFwbVlxRzdYNE04UFRqLVRmTGQtaFk1YUxhUjl2RkN3UDhQeTBiTENPUy1zWUdNWEJr?oc=5",
-   "quelle": "STERN.de",
-   "zeit": "2026-12-25T09:54:36+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "ce0a4e9295b42a41",
-   "k": "trading",
-   "titel": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - Forex.com",
-   "t": "Der Nasdaq 100 erholt sich laut Forex.com-Prognose vor der FOMC-Zinsentscheidung am folgenden Tag.",
-   "e": "",
-   "tk": "NDX",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUThIMkVHRzcwUXVDY0c5QzhFbzRoRDR6endMZnBiSXY0c19rSWQ2bEkyM1l6MWp0UnFQdXhTb042VVFWMU9aWE1YM0xpUGV2VThsWDVrbDhJQU81WVNVSEd2bkRxeF82MnpzNWR2QTJVMFZTS3NBbDFUcHItdEJ0aF82NV9kYWp5VlZ6WThZcV93TG1seXZpSHBERE42RC1yRWl3YWZTYlJ5N00zUV93WERpUW43MWM?oc=5",
-   "quelle": "Forex.com",
-   "zeit": "2026-12-25T09:50:44+00:00",
-   "tag": null
-  },
-  {
-   "id": "e346afefeb1bec31",
-   "k": "trading",
-   "titel": "Solana-Strategie gescheitert? Treasury-Firma liquidiert 35 Prozent - BTC-ECHO",
-   "t": "Laut BTC-ECHO hat eine Treasury-Firma mit Solana-Strategie 35 Prozent ihrer Bestände liquidiert.",
-   "e": "Solche Treasury-Verkäufe können zusätzlichen Verkaufsdruck auf SOL erzeugen.",
-   "tk": "SOL",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObDR3ZXBtTXVqQS1LemR2OEkwWmFlNkZNd0E2Nks1ZkhNZjJDMk5mUExkNWpZUk9rajlIQkdiemw2LXhidFBoX05sQWxJYnpuZkY3ZndGbzNjU1NtQkpSU3lSX245a1JGTmxTZ2hCYXlUOEZhWmlibTdKX200eUx3enRrWDJxM09CQVBfSWVOVVVBU3gzdzRNWGdXQVo?oc=5",
-   "quelle": "BTC-ECHO",
-   "zeit": "2026-12-25T09:48:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "17b7ef0efff338ac",
-   "k": "deutschland",
-   "titel": "Auf einen Krieg vorbereiten – aber die Bürger im Dunkeln lassen",
-   "t": "Die Politik bereitet Deutschland auf einen möglichen Krieg vor, informiert die Bevölkerung aber nach Kritik nur unzureichend darüber, was auf sie zukommen könnte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/plus6b2b8afde9cfd9da2668e5e9/bedrohung-durch-russland-auf-einen-krieg-vorbereiten-aber-die-buerger-im-dunkeln-lassen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-25T09:48:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "6ca07b68922e6010",
-   "k": "finanzen",
-   "titel": "Nikkei und Topix: Börsen in Japan und China im Minus – Techwerte belasten",
-   "t": "Die Börsen in Japan und China notieren im Minus, Techwerte belasten. Schwache US-Technologiewerte und Sorgen vor verschärften US-Exportkontrollen drücken auf die Chipbranche.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-boersen-in-japan-und-china-im-minus-techwerte-belasten/100280225.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-25T09:46:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "1e6e4653d21d52b5",
-   "k": "deutschland",
-   "titel": "Gigantische Hängeseilbrücke über deutscher Großstadt geplant – „Meilenstein erreicht“ - Saarbrücker Zeitung",
-   "t": "Für eine deutsche Großstadt ist eine große Hängeseilbrücke geplant; laut Saarbrücker Zeitung ist ein Meilenstein erreicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZE1NM1BXdzNaRjlxWDlmOVZKRlBXSUF2LUhQQi01MXR2WUJkVW1qMHZUYXRSUjF4RVRBbE5INFlTRVBDd244bzFVNnpUTWdGbG5yNXlPQXVkdzdDallMM1drWUE4b0lDT3BRZkNQeFVTQmhjaVVvLTA3NXVMdFpDX0tXT2lERXBMMnlsZUdpRkdCeTZrVVN5RXVCMHcwRDh4M010UTlVaGh3djd0YjdBdWpUaVNTTDZHQXpKaS1CRFQ0X21XUFY2NDlXRGpYcEtsbUE?oc=5",
-   "quelle": "Saarbrücker Zeitung",
-   "zeit": "2026-12-25T09:44:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6568,7 +6572,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6608,7 +6612,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "CNBC Politik",
@@ -6638,7 +6642,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "New York Post Politik",
@@ -6706,7 +6710,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 2
+    "n": 1
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6716,12 +6720,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 31
+    "n": 27
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "Google News NRW",
@@ -6730,9 +6734,8 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
@@ -6741,13 +6744,12 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 24
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
