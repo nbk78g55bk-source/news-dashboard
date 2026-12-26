@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T20:16:03.003821+00:00",
+ "aktualisiert": "2026-12-26T20:31:08.679184+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.364 $",
-   "delta": 0.045168733437036035
+   "wert": "49.379 $",
+   "delta": 0.0775722002716435
   },
   {
    "name": "Ethereum",
    "wert": "1.576 $",
-   "delta": 0.10409462765968201
+   "delta": 0.12704218197229222
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.364 $",
-   "delta": 0.045168733437036035
+   "wert": "49.379 $",
+   "delta": 0.0775722002716435
   },
   {
    "name": "Ethereum",
    "wert": "1.576 $",
-   "delta": 0.10409462765968201
+   "delta": 0.12704218197229222
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -1.1491509928245265
+   "delta": -1.1213963876600614
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "9d6f42ac44969c1a",
+   "k": "usa",
+   "titel": "Grafiken zur US-Politik 2026: Donald Trump, Iran-Krieg, Kongresswahlen – Bilanz eines Jahres - Frankfurter Rundschau",
+   "t": "Die Frankfurter Rundschau zieht mit Grafiken Bilanz zur US-Politik 2026, unter anderem zu Trump, dem Iran-Krieg und den Kongresswahlen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVXViQUREcldobndMZENNNms3Vlh5TmRlS3Z0S1NlQWRlOF9LSkZja1k3b2IySzVXVmtpQzBndm5yRGY0blBNOGxRQ0RLNDRtYXllcTN0SE5NS0xvQ19TNGFrMkpKRmtoSThfdmYyRVY3OWFLSk1CcVBYajhTRFJKTzFvZ2tvZUJzM3RpdUVKSXVYTlYwQ2dDMmh0ZmVXRWpfclE?oc=5",
+   "quelle": "Frankfurter Rundschau",
+   "zeit": "2026-12-26T20:16:29+00:00",
+   "tag": null
+  },
   {
    "id": "ba5186794b32bee9",
    "k": "nrw",
@@ -1334,7 +1350,8 @@
    "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-irak-versetzt-streitkraefte-in-hoechste-alarmbereitschaft/100136895.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-26T14:16:47+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "7d92a4aa1b42e152",
@@ -6536,22 +6553,6 @@
    "zeit": "2026-12-25T15:19:03+00:00",
    "tag": null,
    "auch": []
-  },
-  {
-   "id": "9b529824f5b3f8b5",
-   "k": "welt",
-   "titel": "Mindestens 115 Tote durch Überschwemmungen und Erdrutsche in der Demokratischen Republik Kongo",
-   "t": "In der Demokratischen Republik Kongo sind durch Überschwemmungen und Erdrutsche mindestens 115 Menschen ums Leben gekommen.",
-   "e": "Nach den Überschwemmungen warnen Behörden laut einer weiteren Meldung vor einem Cholera-Ausbruch.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1706800.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-25T15:17:09+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6741,8 +6742,9 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 33
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
