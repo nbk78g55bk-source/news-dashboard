@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T17:01:13.391240+00:00",
+ "aktualisiert": "2026-12-26T17:15:57.569442+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.325 $",
-   "delta": -0.40695582477161507
+   "wert": "49.396 $",
+   "delta": -0.16743901674553227
   },
   {
    "name": "Ethereum",
-   "wert": "1.576 $",
-   "delta": -0.09743889178296569
+   "wert": "1.577 $",
+   "delta": 0.29959605266559236
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.325 $",
-   "delta": -0.40695582477161507
+   "wert": "49.396 $",
+   "delta": -0.16743901674553227
   },
   {
    "name": "Ethereum",
-   "wert": "1.576 $",
-   "delta": -0.09743889178296569
+   "wert": "1.577 $",
+   "delta": 0.29959605266559236
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -1.5392510764097695
+   "delta": -1.2932375417937718
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "f33862726c58443c",
+   "k": "trading",
+   "titel": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+   "t": "Rückblick auf 2026: Ripple erhielt eine US-Bundesbanklizenz und ein Moody's-Rating, XRP fiel unter 1 Dollar. Inhaber verzeichneten laut Bericht einen Rückgang von 79 Prozent.",
+   "e": "",
+   "tk": "XRP",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-26T17:01:03+00:00",
+   "tag": null
+  },
   {
    "id": "219f7678c64ed94d",
    "k": "usa",
@@ -6535,22 +6551,6 @@
    "quelle": "Tagesschau",
    "zeit": "2026-12-25T12:32:47+00:00",
    "tag": null
-  },
-  {
-   "id": "56825767e4ae8240",
-   "k": "trading",
-   "titel": "Dow, S&P 500, Nasdaq Futures Mixed As Tech Rebounds Despite Nvidia CEO Crisis: AMD, CSCO, AMAT In Focus - Stocktwits",
-   "t": "Die US-Futures für Dow, S&P 500 und Nasdaq zeigen ein gemischtes Bild, nachdem sich Technologiewerte erholen. Die Meldung nennt zudem eine Krise beim Nvidia-Chef, ohne Details zu nennen.",
-   "e": "",
-   "tk": "AMD,CSCO,AMAT",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM3I0TW1RZlBHVWFHM3pIOEgxUmRTWDlUSFZxQlNvNjBWTW5obW40TVhwMjl5NkZqdVlJU085WW0tMWNnV0JHcHFZOTBQaXZpRDRXSmdSdGNmNkhFdUNMN1lDTWtmRjJpSmZGT1NnUWxodlZsTU9YRVNNT1hkZnh6RGVlN1BYSDRqNHFHZUFaRERpZTVwZGo5bklHaGx3bXBSZGV5WlFaaTBCR1B6d25QaWFaXzMtaDdza1kyNzlVdlJIbzFvUHRpNG5RY3NkYXJydVRQeEk3Sy05Rzl6SEFmcDJOSXMya2ZhZXZudU9KUTBTRkJQYk9sbkZ3?oc=5",
-   "quelle": "Stocktwits",
-   "zeit": "2026-12-25T12:30:24+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6568,7 +6568,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 21
+    "n": 22
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6593,7 +6593,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 7
+    "n": 8
    },
    {
     "name": "NZZ",
@@ -6613,7 +6613,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 1
+    "n": 2
    },
    {
     "name": "CNBC Finance",
@@ -6638,7 +6638,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 15
+    "n": 14
    },
    {
     "name": "New York Post Politik",
@@ -6659,12 +6659,12 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "The Block",
     "ok": true,
-    "n": 5
+    "n": 4
    },
    {
     "name": "Yahoo Finance",
@@ -6700,9 +6700,8 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
@@ -6716,15 +6715,13 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 28
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 7
    },
    {
     "name": "Google News NRW",
@@ -6738,9 +6735,8 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 19
    },
    {
     "name": "Google News Fed",
