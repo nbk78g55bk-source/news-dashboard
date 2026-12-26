@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T22:45:56.066061+00:00",
+ "aktualisiert": "2026-12-26T23:01:15.160028+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.132 $",
-   "delta": -1.4401443711837805
+   "wert": "49.219 $",
+   "delta": -1.3715504714365765
   },
   {
    "name": "Ethereum",
-   "wert": "1.572 $",
-   "delta": -1.207985255966726
+   "wert": "1.575 $",
+   "delta": -0.8387918075115892
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.132 $",
-   "delta": -1.4401443711837805
+   "wert": "49.219 $",
+   "delta": -1.3715504714365765
   },
   {
    "name": "Ethereum",
-   "wert": "1.572 $",
-   "delta": -1.207985255966726
+   "wert": "1.575 $",
+   "delta": -0.8387918075115892
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.6768365809344727
+   "delta": -2.314969206647933
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "080ade37a8d98ac2",
+   "k": "welt",
+   "titel": "Schwere Ausschreitungen in Tel Aviv – Netanjahu ruft zum Sturz der Regierung auf",
+   "t": "In Tel Aviv kam es zu gewaltsamen Ausschreitungen von Anhängern Netanjahus: Auf einer Autobahn brannte Feuer, und Polizisten wurden angegriffen. Netanjahu rief laut Bericht zum Sturz der Regierung auf. Ministerpräsident Eisenkot wirft ihm vor, mit Hassparolen Gewalt anzuzetteln.",
+   "e": "Die Eskalation markiert eine Verschärfung der innenpolitischen Krise in Israel, die über die bisherigen Protestwellen hinausgeht.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b3040a65a25007e0a36c6df/israel-schwere-ausschreitungen-in-tel-aviv-netanjahu-ruft-zum-sturz-der-regierung-auf.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-26T22:51:45+00:00",
+   "tag": null
+  },
   {
    "id": "4688e881301b32f4",
    "k": "usa",
@@ -6536,22 +6552,6 @@
    "quelle": "CEO Economy",
    "zeit": "2026-12-25T16:06:41+00:00",
    "tag": null
-  },
-  {
-   "id": "efdb44fde735c9b4",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Wohnhaus explodiert – Zoll warnt eindringlich vor gefährlichem Silvesterfeuerwerk - Das Verbraucherschutzforum",
-   "t": "In einem Wohnhaus in Nordrhein-Westfalen hat sich eine Explosion ereignet. Der Zoll warnt zugleich eindringlich vor gefährlichem Silvesterfeuerwerk.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeVpwV1RVUk1XdFlpX2t6T1llOTIxNUJCeTRCeExoWGRKQVQ3dXJ4UTA5U2pHNVhjWUpFYnBuTG41R3lRMUkwbE9CUnBrUFAyanNwbzNoOXg3Ui1OMDJKMWRwZ01tRmZOX3czd3VncUU5eUU4MC1hU2x1VjBmTVNzWG9wM1ZuOVRvME9nM2dzUDF5dUZWRzJjNU5qbE1KYWF2cUdDdjZBeTJZYmhrclJ3R2NwZXR4VW5lTHA1dVlNMUZ3NGdheVhheERCZWtTcHBaRmR4Rl9DYndHSkZJQTl0MDhSdlpSQTZQa09zbkRB?oc=5",
-   "quelle": "Das Verbraucherschutzforum",
-   "zeit": "2026-12-25T16:06:32+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6696,8 +6696,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6707,7 +6708,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 2
+    "n": 1
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6717,12 +6718,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 29
+    "n": 32
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 7
+    "n": 6
    },
    {
     "name": "Google News NRW",
@@ -6736,8 +6737,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 14
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
