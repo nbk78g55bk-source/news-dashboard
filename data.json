@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T18:16:02.082917+00:00",
+ "aktualisiert": "2026-12-26T18:31:15.109558+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.545 $",
-   "delta": 0.3731951675457591
+   "wert": "49.622 $",
+   "delta": 0.34012354127765465
   },
   {
    "name": "Ethereum",
-   "wert": "1.583 $",
-   "delta": 0.7864459651140484
+   "wert": "1.584 $",
+   "delta": 0.5377729219730364
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.545 $",
-   "delta": 0.3731951675457591
+   "wert": "49.622 $",
+   "delta": 0.34012354127765465
   },
   {
    "name": "Ethereum",
-   "wert": "1.583 $",
-   "delta": 0.7864459651140484
+   "wert": "1.584 $",
+   "delta": 0.5377729219730364
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -1.1594560640566511
+   "delta": -1.3277259587796217
   },
   {
    "name": "Rohöl WTI",
@@ -150,6 +150,22 @@
    "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
    "quelle": "The Block",
    "zeit": "2026-12-26T18:12:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "254491405ce89595",
+   "k": "welt",
+   "titel": "Verteidigung: Finnland und Polen melden mutmaßliche Luftraumverletzungen durch Russland",
+   "t": "Finnland und Polen melden mutmaßliche Luftraumverletzungen durch Russland. Zuvor hatte die finnische Luftwaffe am Mittwoch eine mutmaßlich russische Rakete über dem Zentrum Finnlands abgeschossen. Nun gab es einen weiteren Zwischenfall über dem Baltikum.",
+   "e": "Der Vorfall reiht sich in eine Serie mutmaßlicher russischer Luftraumverletzungen an der NATO-Ostflanke ein und hat sicherheitspolitisch Gewicht.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-und-polen-melden-mutmassliche-luftraumverletzungen-durch-russland/100280312.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T18:10:00+00:00",
    "tag": null
   },
   {
@@ -6535,22 +6551,6 @@
    "quelle": "www.stonex.com",
    "zeit": "2026-12-25T13:31:15+00:00",
    "tag": null
-  },
-  {
-   "id": "24f0fdd8477c4558",
-   "k": "deutschland",
-   "titel": "„Verhöhnt die Opfer“ – Strack-Zimmermann tadelt Altkanzler Schröder für Weihnachtsbotschaft",
-   "t": "Altkanzler Gerhard Schröder wirbt in seiner Weihnachtsbotschaft für Dialog und Frieden, ohne Russland oder Putin zu nennen. FDP-Politikerin Marie-Agnes Strack-Zimmermann kritisiert die Botschaft scharf.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/article6b2e65c52ec09196ea0bb6d4/appell-an-kraft-der-diplomatie-verhoehnt-die-opfer-strack-zimmermann-tadelt-altkanzler-schroeder-fuer-weihnachtsbotschaft.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-25T13:30:43+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6638,7 +6638,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 14
+    "n": 13
    },
    {
     "name": "New York Post Politik",
@@ -6700,13 +6700,15 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 1
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6715,33 +6717,38 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 29
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 6
+    "n": 7
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 19
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 32
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
