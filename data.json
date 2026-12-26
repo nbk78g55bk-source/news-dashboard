@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T06:01:44.569131+00:00",
+ "aktualisiert": "2026-12-26T06:15:50.792663+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.962 $",
-   "delta": -1.4361934312052484
+   "wert": "48.930 $",
+   "delta": -1.5875724003348917
   },
   {
    "name": "Ethereum",
-   "wert": "1.560 $",
-   "delta": -0.8576279776751303
+   "wert": "1.559 $",
+   "delta": -0.8860308099669552
   },
   {
    "name": "Gold",
    "wert": "3.647 $",
    "delta": 0.7765406948933018
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.962 $",
-   "delta": -1.4361934312052484
+   "wert": "48.930 $",
+   "delta": -1.5875724003348917
   },
   {
    "name": "Ethereum",
-   "wert": "1.560 $",
-   "delta": -0.8576279776751303
+   "wert": "1.559 $",
+   "delta": -0.8860308099669552
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.973554339627288
+   "delta": -2.979524644196607
   },
   {
    "name": "Rohöl WTI",
@@ -145,6 +150,22 @@
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY2ZoVjFrc1RRekJRaDZtQ1RNWjcyZTREVFZVaWUxR1Y3MEt0SWtwc2lla0xhRDhlTXVQd3M4Qzh4dkR6THQxX2tQaHhfNmhyZFYtSjRFQWdSUVN2SEF6ck53TnJWeXhON05XWUNKSjRyVXk5cmoxV19wc0p5ZlFRdDN2cTcwZk5hUXpmZFgyblpWZ1p2T1BMdzhuM3pXTGZhUmxLQVYzdXpzSEgxZFlaSkdvVjhUVnhhTzNDeU5qbVB2QktjZ19VUEtvQmZNb2JxdFdtY1Z0LTBWTXRQRVdTXw?oc=5",
    "quelle": "News.de",
    "zeit": "2026-12-26T05:48:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "41f63d6d19fc89cc",
+   "k": "welt",
+   "titel": "Abbas Araghtschi: Keine ernsthaften Gespräche mit den USA über einen Stopp des Krieges - Kurdistan TV",
+   "t": "Irans Außenminister Abbas Araghtschi erklärt, es gebe keine ernsthaften Gespräche mit den USA über ein Ende des Krieges.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2TnJlN0hNaldWTkdFbkNNTXJEdmFKWFpkNHRwd1ZTdmhQMkVFY0dVZWFlQ0l3dC1lUlB5NVNEeFZZcUhrR1hMbVBfNnZpd3dHaUoyLW1SM1c1dTZLcWdjaElsQ3c3dw?oc=5",
+   "quelle": "Kurdistan TV",
+   "zeit": "2026-12-26T05:36:02+00:00",
    "tag": null
   },
   {
@@ -6534,22 +6555,6 @@
    "quelle": "Fox News Politik",
    "zeit": "2026-12-24T23:39:27+00:00",
    "tag": null
-  },
-  {
-   "id": "2e8790bfefbdf313",
-   "k": "finanzen",
-   "titel": "China Extends US Trade Truce, Delaying Showdown Over Chip Curbs - Bloomberg.com",
-   "t": "China verlängert die Handelspause mit den USA, wodurch der Streit um Exportbeschränkungen für Chips vorerst aufgeschoben wird.",
-   "e": "Die verlängerte Handelspause verschiebt den Konflikt um Chip-Exporte, was für Halbleiterwerte und die Lieferketten zwischen den USA und China relevant bleibt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2tKMkhLYVhiUU1udmxvVGh5bXlYM1J5LWtaaDZXOGFfcWRUV09RQ1pZVktyMW9WRmdBYk9XaEtBcU5WZEtnVVhTa1FkakxMTEtJV1l4Q09nVkswWFNQSU4zU0ZET3JwY1ZHMlpWakt2aU03WEpoaG5rUU5acmRtZzBMaUJQVVFBLThCU1RyQ2dZYWVJRW9KSVQ3WFo3SHdnUktKMy1BeFJQWVg1UHByTWhEeEVWVFU?oc=5",
-   "quelle": "Bloomberg.com",
-   "zeit": "2026-12-24T23:38:53+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6710,7 +6715,7 @@
    {
     "name": "Google News Nasdaq Futures",
     "ok": true,
-    "n": 38
+    "n": 39
    },
    {
     "name": "Google News Iserlohn",
@@ -6720,7 +6725,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 6
+    "n": 5
    },
    {
     "name": "Google News NRW",
@@ -6735,7 +6740,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "Google News Fed",
@@ -6743,9 +6748,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
