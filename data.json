@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T22:15:57.930708+00:00",
+ "aktualisiert": "2026-12-26T22:31:18.087698+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.236 $",
-   "delta": -1.6737944224412402
+   "wert": "49.113 $",
+   "delta": -1.5437105989515187
   },
   {
    "name": "Ethereum",
-   "wert": "1.574 $",
-   "delta": -1.5539378256351377
+   "wert": "1.571 $",
+   "delta": -1.2773723781211355
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.236 $",
-   "delta": -1.6737944224412402
+   "wert": "49.113 $",
+   "delta": -1.5437105989515187
   },
   {
    "name": "Ethereum",
-   "wert": "1.574 $",
-   "delta": -1.5539378256351377
+   "wert": "1.571 $",
+   "delta": -1.2773723781211355
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.7389313651665645
+   "delta": -2.592094208420026
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "4688e881301b32f4",
+   "k": "usa",
+   "titel": "Feds reportedly issue at least 80 subpoenas in Ilhan Omar probe that includes alleged bro marriage",
+   "t": "Laut Medienberichten haben US-Bundesbehörden im Ermittlungsverfahren gegen die Abgeordnete Ilhan Omar mindestens 80 Vorladungen erlassen, darunter eine Vorladung zu einer mutmaßlichen Scheinehe. Den Umfang der Ermittlungen belegt laut New York Times eine Vorladung vom 12. November.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/26/us-news/feds-issue-at-least-80-subpoenas-in-sweeping-ilhan-omar-immigration-probe-that-includes-alleged-marriage-to-brother-report/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-26T22:28:27+00:00",
+   "tag": null
+  },
   {
    "id": "f9ac0931428d6df7",
    "k": "welt",
@@ -6536,22 +6552,6 @@
    "quelle": "tagesschau.de",
    "zeit": "2026-12-25T16:06:00+00:00",
    "tag": null
-  },
-  {
-   "id": "3a3a4bd45f795b1e",
-   "k": "trading",
-   "titel": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-   "t": "Bitcoin ist in Richtung 50.000 Dollar gefallen. Glassnode warnt, dass der Boden des Marktes womöglich noch nicht erreicht ist.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 7,
-   "x": "Der genaue Auslöser des Rückgangs geht aus der Meldung nicht klar hervor. Glassnode verweist auf historische Muster, nach denen Bitcoin nach einem großen Ausverkauf in den folgenden drei Monaten für neue Tiefstände anfällig bleibt. Dagegen spricht, dass die Meldung keine aktuellen Volumen- oder Zinsdaten nennt. Als nächste Marke zählt, ob die Unterstützung bei 50.000 Dollar hält; die Unsicherheit ist hoch, und bei Hebelprodukten können Ausschläge schnell erfolgen.",
-   "r": "baerisch",
-   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-25T16:04:58+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6559,7 +6559,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 35
+    "n": 34
    },
    {
     "name": "Tagesschau Inland",
@@ -6629,12 +6629,12 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 11
+    "n": 10
    },
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 9
+    "n": 8
    },
    {
     "name": "Fox News Politik",
@@ -6701,8 +6701,9 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
@@ -6717,7 +6718,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 28
+    "n": 30
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6726,8 +6727,9 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6741,8 +6743,9 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 32
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
