@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T20:45:56.989380+00:00",
+ "aktualisiert": "2026-12-26T21:01:12.625961+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.408 $",
-   "delta": 0.04082737060789731
+   "wert": "49.397 $",
+   "delta": 0.03715267048695888
   },
   {
    "name": "Ethereum",
    "wert": "1.579 $",
-   "delta": 0.2646051771912046
+   "delta": 0.3306484954129131
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.408 $",
-   "delta": 0.04082737060789731
+   "wert": "49.397 $",
+   "delta": 0.03715267048695888
   },
   {
    "name": "Ethereum",
    "wert": "1.579 $",
-   "delta": 0.2646051771912046
+   "delta": 0.3306484954129131
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -1.0843476153309095
+   "delta": -0.968965528840889
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "1bd915ec426bd779",
+   "k": "welt",
+   "titel": "INTERVIEW - Stadler-Patron Peter Spuhler fordert Abwehrmassnahmen: «Es ist eine Sauerei, wie chinesische Unternehmen mit subventionierten Preisen in Europa einbrechen»",
+   "t": "Stadler-Patron Peter Spuhler fordert Abwehrmaßnahmen gegen subventionierte chinesische Konkurrenz in Europa. Im Interview spricht er außerdem über die Krise bei Rieter.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/wirtschaft/stadler-patron-peter-spuhler-fordert-abwehrmassnahmen-es-ist-eine-sauerei-wie-chinesische-unternehmen-mit-subventionierten-preisen-in-europa-einbrechen-ld.10077296",
+   "quelle": "NZZ",
+   "zeit": "2026-12-26T20:45:00+00:00",
+   "tag": null
+  },
   {
    "id": "31cbf0339e38c558",
    "k": "usa",
@@ -6536,22 +6552,6 @@
    "quelle": "Börse Express",
    "zeit": "2026-12-25T15:34:05+00:00",
    "tag": null
-  },
-  {
-   "id": "d3482c05946ef233",
-   "k": "usa",
-   "titel": "Was kommt 2027?: Trump baut Washington zum zweiten Mar-a-Lago um",
-   "t": "Trump lässt Washington umbauen, unter anderem mit Ballsaal, Triumphbogen und weißen Säulen am Kennedy Center. Gerichte und Demokraten im Kongress könnten ihm 2027 öfter Grenzen setzen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/feuilleton/debatten/trumps-bauprojekte-2027-ballsaal-triumphbogen-kennedy-center-accg-201790220.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-25T15:31:30+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6716,8 +6716,9 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 28
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6731,8 +6732,9 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
@@ -6742,7 +6744,7 @@
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 27
+    "n": 30
    }
   ],
   "markt": [],
