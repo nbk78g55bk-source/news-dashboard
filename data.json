@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T02:45:53.727212+00:00",
+ "aktualisiert": "2026-12-27T03:01:19.512287+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.193 $",
-   "delta": -1.2664834541530963
+   "wert": "49.185 $",
+   "delta": -0.6815412935041765
   },
   {
    "name": "Ethereum",
-   "wert": "1.577 $",
-   "delta": -0.47829274302677627
+   "wert": "1.575 $",
+   "delta": 0.22718211522551848
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.193 $",
-   "delta": -1.2664834541530963
+   "wert": "49.185 $",
+   "delta": -0.6815412935041765
   },
   {
    "name": "Ethereum",
-   "wert": "1.577 $",
-   "delta": -0.47829274302677627
+   "wert": "1.575 $",
+   "delta": 0.22718211522551848
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.42915172874918
+   "delta": -1.7747238150866758
   },
   {
    "name": "Rohöl WTI",
@@ -6629,7 +6629,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 9
+    "n": 8
    },
    {
     "name": "WSJ USA",
@@ -6696,13 +6696,15 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
@@ -6711,18 +6713,19 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 32
+    "n": 31
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 7
+    "n": 8
    },
    {
     "name": "Google News NRW",
