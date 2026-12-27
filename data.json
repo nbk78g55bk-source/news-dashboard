@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T01:45:54.338635+00:00",
+ "aktualisiert": "2026-12-27T02:01:14.776920+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.261 $",
-   "delta": -1.4275414826566473
+   "wert": "49.247 $",
+   "delta": -1.5017996716977753
   },
   {
    "name": "Ethereum",
-   "wert": "1.580 $",
-   "delta": -0.7081787054251619
+   "wert": "1.579 $",
+   "delta": -0.6613883000182121
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.261 $",
-   "delta": -1.4275414826566473
+   "wert": "49.247 $",
+   "delta": -1.5017996716977753
   },
   {
    "name": "Ethereum",
-   "wert": "1.580 $",
-   "delta": -0.7081787054251619
+   "wert": "1.579 $",
+   "delta": -0.6613883000182121
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.6319271887219005
+   "delta": -2.4582708195341985
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "420f3eca483e746a",
+   "k": "finanzen",
+   "titel": "China Industrial Profit Growth Slows in November",
+   "t": "Die Industriegewinne in China sind im November langsamer gewachsen. Die Daten zeigen eine schwächere Lage in der chinesischen Industrie.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-27T01:53:00+00:00",
+   "tag": null
+  },
   {
    "id": "939171ae5cb4ff20",
    "k": "trading",
@@ -6536,22 +6552,6 @@
    "quelle": "STERN.de",
    "zeit": "2026-12-25T16:51:01+00:00",
    "tag": null
-  },
-  {
-   "id": "d9ea3a0a0ca8b571",
-   "k": "finanzen",
-   "titel": "EUR/USD Prognose Januar 2027: Fed zuerst, EZB 8 Tage später - Admirals",
-   "t": "Vorschau auf EUR/USD für Januar 2027: Zuerst entscheidet die Fed, acht Tage später die EZB.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlZnY3RfOHVOc3Vycms5UV9uUk9yQVdvcUxHODRrelJGYXNYNnJPanlJR3FpaUo1cWlZVkxJZENUd2llTjR0QmFBQVc0d01PUUtBcWJLN3UyaGdnNXdkVEJKa01QaVQ2dWh6MkZVVWNSWXlpUVNHRmRWeXJSSS1kcHZTMkhsZ2s?oc=5",
-   "quelle": "Admirals",
-   "zeit": "2026-12-25T16:47:14+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6559,7 +6559,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 36
+    "n": 37
    },
    {
     "name": "Tagesschau Inland",
@@ -6569,7 +6569,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 23
+    "n": 24
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6655,7 +6655,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "Decrypt",
@@ -6716,8 +6716,9 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 33
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
