@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T17:15:58.053413+00:00",
+ "aktualisiert": "2026-12-27T17:31:10.878936+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.876 $",
-   "delta": 0.9758911686143802
+   "wert": "49.884 $",
+   "delta": 0.9782463374078456
   },
   {
    "name": "Ethereum",
-   "wert": "1.595 $",
-   "delta": 1.069847727751942
+   "wert": "1.596 $",
+   "delta": 1.1317506783173812
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.876 $",
-   "delta": 0.9758911686143802
+   "wert": "49.884 $",
+   "delta": 0.9782463374078456
   },
   {
    "name": "Ethereum",
-   "wert": "1.595 $",
-   "delta": 1.069847727751942
+   "wert": "1.596 $",
+   "delta": 1.1317506783173812
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 0.731220471606338
+   "delta": 0.5824949782032327
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "633335aa1ea216c4",
+   "k": "finanzen",
+   "titel": "Fed-Chef Warsh: Vier Vorgänger knickten im ersten Jahr ein - AktienCheck.de",
+   "t": "Ein Bericht vergleicht die ersten Amtsjahre von Fed-Chef Warsh mit denen seiner Vorgänger. Demnach seien vier Vorgänger im ersten Jahr eingeknickt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQk9PSFp2OFRSNW1TUm92NUV2NnYzRVZqR3R0SkRWQ3VKTzNGTlYxUEhkZ2FEdEYzRUxERGxtS3QyQk9QSE5sQm9vazJoYXl5QzNVS3F3MFFDYmhFYlZWcm96X2dvUVB1dlAyTTh5STMzZjRIVldOM25fcWtDNlBmZTBlakdjTVZHLVpzR3JUeFJ5Q0xf?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-27T17:18:06+00:00",
+   "tag": null
+  },
   {
    "id": "e072dc70e6c51be7",
    "k": "nrw",
@@ -6529,22 +6545,6 @@
    "quelle": "FinanceFeeds",
    "zeit": "2026-12-26T14:31:36+00:00",
    "tag": null
-  },
-  {
-   "id": "66c3d4d0048a6f97",
-   "k": "finanzen",
-   "titel": "Citi erwartet USD/JPY um 160 Yen bis zu den Fed-Zinssenkungen - aktien.news",
-   "t": "Die Citi erwartet einen Kurs von USD/JPY um 160 Yen, bis die Fed Zinssenkungen vornimmt. Es handelt sich um eine Prognose der Bank.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa2R6ZXY4QnZxY2tIZWNpbHBiZk5pYXJ5VDVGajhDVko3em1ROUF2UTJZcm9vMnJpeFN1Q0lpNEI3QUdCc04yNnZuaVpLUmh0U2RWYldhYWVqWTlxZW9VYlBJRjJLVE15R09KUnZST3V2ZGZ0d01FWHJVY1V3U2VhMzNkU3RkaVpFaTQ4aw?oc=5",
-   "quelle": "aktien.news",
-   "zeit": "2026-12-26T14:28:08+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6577,7 +6577,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 21
+    "n": 20
    },
    {
     "name": "FAZ",
@@ -6710,7 +6710,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 31
+    "n": 30
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6730,12 +6730,13 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
