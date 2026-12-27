@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T03:45:54.219118+00:00",
+ "aktualisiert": "2026-12-27T04:01:12.582595+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.271 $",
-   "delta": -0.36787194677409524
+   "wert": "49.262 $",
+   "delta": 0.5719517898894132
   },
   {
    "name": "Ethereum",
-   "wert": "1.578 $",
-   "delta": 0.27973264776150575
+   "wert": "1.579 $",
+   "delta": 1.063232919750746
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.271 $",
-   "delta": -0.36787194677409524
+   "wert": "49.262 $",
+   "delta": 0.5719517898894132
   },
   {
    "name": "Ethereum",
-   "wert": "1.578 $",
-   "delta": 0.27973264776150575
+   "wert": "1.579 $",
+   "delta": 1.063232919750746
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -1.2941352916040938
+   "delta": -0.3119707734156375
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "efa1a17d2787b78b",
+   "k": "welt",
+   "titel": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
+   "t": "Das Klimaphänomen El Niño bringt in mehreren südamerikanischen Ländern Hitzewellen und Überschwemmungen mit sich.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html",
+   "quelle": "Tagesschau Ausland",
+   "zeit": "2026-12-27T03:51:34+00:00",
+   "tag": null
+  },
   {
    "id": "8cdcafc59cbc2c60",
    "k": "nrw",
@@ -4975,6 +4991,22 @@
    "tag": null
   },
   {
+   "id": "a86a0f0b324c16d5",
+   "k": "trading",
+   "titel": "BNB Analyse: Technische Analyse des BNB Charts - BTC-ECHO",
+   "t": "Eine technische Analyse des BNB-Charts beschreibt aktuelle Kursmuster, ohne ein konkretes neues Ereignis zu nennen.",
+   "e": "",
+   "tk": "BNB",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93bURVUTEtWnV5QXJ6dVNJNTJldHk3VHM0N1pObXBlbERiOVVGdHJIUW02MTFqbkEwWGJ6Zm5pSVVNQXNxYzBhUXltVkRVRzdDX0o4?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-26T05:05:00+00:00",
+   "tag": null
+  },
+  {
    "id": "b31901bb0088ff98",
    "k": "trading",
    "titel": "Kryptowährungen erleben ihr „schlechtestes Jahr in der Geschichte“, mit über 10 Milliarden Dollar an gestohlenen Geldern. - Vietnam.vn",
@@ -6520,38 +6552,6 @@
    "quelle": "Börse Express",
    "zeit": "2026-12-25T18:13:05+00:00",
    "tag": null
-  },
-  {
-   "id": "947a9bff1838dc25",
-   "k": "welt",
-   "titel": "Finnischer Grenzschutz: Abgeschossener Marschflugkörper stammt aus Russland",
-   "t": "Der finnische Grenzschutz bestätigt, dass der über Finnland abgeschossene Marschflugkörper aus Russland stammt. Finnland sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst.",
-   "e": "Die Herkunftsangabe ist die bisher belegte Neuigkeit zum Vorfall, der die Spannungen an der NATO-Ostflanke erhöht.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
-   "quelle": "Tagesschau Ausland",
-   "zeit": "2026-12-25T18:09:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "79cfbace0a8ac285",
-   "k": "trading",
-   "titel": "The 10 Most-Hyped Crypto Projects of 2026",
-   "t": "Rückblick auf die meistbeachteten Krypto-Projekte des Jahres 2026, darunter Wetten auf Öl, Prognosemärkte und ein Blockchain-Angebot für Aktien von Robinhood, das zum Spielplatz für Meme-Coins wurde.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-   "quelle": "Decrypt",
-   "zeit": "2026-12-25T18:01:02+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6569,7 +6569,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6717,27 +6717,28 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 33
+    "n": 31
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 8
+    "n": 7
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 39
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "Google News Fed",
