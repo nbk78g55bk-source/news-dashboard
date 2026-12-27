@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T15:16:04.918341+00:00",
+ "aktualisiert": "2026-12-27T15:31:11.942179+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.790 $",
-   "delta": 0.9139045210759835
+   "wert": "49.944 $",
+   "delta": 1.1196332845763521
   },
   {
    "name": "Ethereum",
-   "wert": "1.593 $",
-   "delta": 0.9695950724010096
+   "wert": "1.596 $",
+   "delta": 1.1911247204915267
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.790 $",
-   "delta": 0.9139045210759835
+   "wert": "49.944 $",
+   "delta": 1.1196332845763521
   },
   {
    "name": "Ethereum",
-   "wert": "1.593 $",
-   "delta": 0.9695950724010096
+   "wert": "1.596 $",
+   "delta": 1.1911247204915267
   },
   {
    "name": "Solana",
-   "wert": "60 $",
-   "delta": 0.5569247159916078
+   "wert": "61 $",
+   "delta": 0.8933070270068069
   },
   {
    "name": "Rohöl WTI",
@@ -137,6 +137,54 @@
  },
  "items": [
   {
+   "id": "bf2a2e3a22fac6c6",
+   "k": "welt",
+   "titel": "Mindestens vier Tote bei russischen Angriffen in der Ukraine",
+   "t": "Bei erneuten russischen Angriffen in der Ukraine sind mindestens vier Menschen ums Leben gekommen. Laut Präsident Selenskyj hat die Ukraine erstmals eine selbst entwickelte ballistische Rakete eingesetzt.",
+   "e": "Der Einsatz einer eigenen ballistischen Rakete ist eine militärische Neuerung im laufenden Krieg; die Opferzahlen sind noch vorläufig.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-27T15:19:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "d29eb90a963ed545",
+   "k": "finanzen",
+   "titel": "Geldanlage: Deutsche Investoren blenden US-Risiken aus",
+   "t": "Deutsche Anleger kaufen laut Handelsblatt trotz Sorgen über ein mögliches Ende des KI-Booms und hohe US-Staatsverschuldung in großem Umfang US-Wertpapiere, was den Dollar stützt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-deutsche-investoren-blenden-us-risiken-aus/100274836.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-27T15:16:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "f05f5ece07a54164",
+   "k": "welt",
+   "titel": "Vor 25 Jahren löste der Euro den Schilling ab - Dolomitenstadt",
+   "t": "Vor 25 Jahren wurde in Österreich der Schilling durch den Euro abgelöst.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNlloZnJ2TFpOY2o4WWgwbEFpY0hTSk1oU0g0anV4bl9RVVI4RUtIay0xWjBWaW1Sd0JiT203TnowbWtldENjSHRta05zVFR5eTNzWGZ2aDIwaUlaSFFaRTlSNXNwQ1hVRWpKZnpJTVB6MzB6Z1AtcTR2Z0JBa0d1VUw5TWd3cTJBNGxKM1A1UEN5QQ?oc=5",
+   "quelle": "Dolomitenstadt",
+   "zeit": "2026-12-27T15:16:00+00:00",
+   "tag": null
+  },
+  {
    "id": "4dbcfbb9a435829f",
    "k": "welt",
    "titel": "Sheikh Hasina mobilisiert Bangladesh: Grenzübertritt oder Bluff?",
@@ -150,6 +198,22 @@
    "link": "https://www.nzz.ch/international/sheikh-hasina-vor-der-heimkehr-bluff-oder-neuer-politischer-aufbruch-ld.10101987",
    "quelle": "NZZ",
    "zeit": "2026-12-27T15:07:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "3bddec80b05d6bdd",
+   "k": "trading",
+   "titel": "Critical Metals Aktie: Analyst Jaworski hält Kurs von 2,69 Euro für zu hoch - Börse Global",
+   "t": "Analyst Jaworski hält den Kurs der Critical-Metals-Aktie von 2,69 Euro für zu hoch.",
+   "e": "",
+   "tk": "CRML",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZVh6OGdDSUlvVjAxTTJnNEhjTWx2MVdLUzAxbGZ4VEJVRlhfYXh3WXJwc3lRWGoxYmNuZDlURjFDWDc5aXBzYkJHZ0ZyYlZzY1RoQWJkYk9TNHhvWGdDQjQxbW9iOFRBQlpSR1N0Y0JBSnR1ckxxOURHeFJaVTY5Q2s1Z0JYMWR2RUlvX1piTm1MYWtiSzJOTThJUjJybG1JMlAwQ2RPckZTTmNydHR3Wg?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-27T15:07:08+00:00",
    "tag": null
   },
   {
@@ -2055,6 +2119,22 @@
    "link": "https://www.welt.de/politik/ausland/video6b30caddaf4ae44d7fcffbe8/militaerexperte-thiele-die-russen-versuchen-den-westen-psychologisch-mit-kleinen-nagelstichen-zu-ermatten.html",
    "quelle": "Welt",
    "zeit": "2026-12-27T09:18:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "7fe466ad4d8943a9",
+   "k": "nrw",
+   "titel": "Unfallflucht in Altena - Newsflash24",
+   "t": "In Altena im Märkischen Kreis hat sich eine Unfallflucht ereignet. Die Polizei sucht nach dem flüchtigen Fahrzeug.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaXJQdTVreDR0TVI4SmwtRnFiQWdFZ0w3VkRxUnpXV2xweHItOHZTZmxuTzcwNlI2UVV5dVJ0SEVsZDlzZFFaMnQ2Rk9VYUREa3BCOXRnbW4tV0VZeVBfcUUyTk80WFdNZVFrSDNOeUJsWms4MmpkcHE3cFpWaFVzcXNB?oc=5",
+   "quelle": "Newsflash24",
+   "zeit": "2026-12-27T09:18:00+00:00",
    "tag": null
   },
   {
@@ -6465,86 +6545,6 @@
    "quelle": "Pluang",
    "zeit": "2026-12-26T12:23:01+00:00",
    "tag": null
-  },
-  {
-   "id": "f5b3816de0b3868e",
-   "k": "welt",
-   "titel": "Nach einem Felssturz und wegen Lawinengefahr – Orte in Tirol sind abgeschnitten",
-   "t": "In Österreich sind mehrere Straßen wegen großer Lawinengefahr gesperrt, einige Orte in Tirol sind deshalb nicht mit dem Auto erreichbar. Zwei Skifahrer wurden verschüttet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/article6b2fad44a11b8fcd31849823/oesterreich-nach-einem-felssturz-und-wegen-lawinengefahr-orte-in-tirol-sind-abgeschnitten.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-26T12:18:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "24a08d204b21cb03",
-   "k": "finanzen",
-   "titel": "US Federal Reserve Expected to Raise Rates in January and March - www.jordannews.jo",
-   "t": "Laut einem Bericht werden für die US-Notenbank Zinserhöhungen im Januar und März erwartet.",
-   "e": "Ein Zinsanstieg stünde im Widerspruch zu anderen Meldungen dieser Tage, die von Zinssenkungen der Fed ausgehen; die Quelle ist wenig bekannt, daher ist Vorsicht geboten.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWTZORjZiVEVZR1NoWWZjRVEwbjVQTGM3YkNkdnoxS2x2Tk1rN2djLXFKb3JHdFBUdTRfZXdORm01bmRwVVBGMExqcWtsMUtWT3BRYkhtUnRvdUNwRnhkZG8wZTNHS21hMWNaeDlvV0hpUmQxQlBRMElBa0ZfeWVaN0tNTmVZQ0JidHUzRTJCNm5IWGNCRGNnS1lTU0dXUWFEYkE1NnJWUkxRVjJGbV9zTUc1MVNrUQ?oc=5",
-   "quelle": "www.jordannews.jo",
-   "zeit": "2026-12-26T12:15:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "d66dc6c1c9fc9f66",
-   "k": "trading",
-   "titel": "Bitcoin Kurs bei 46.019,00 Euro – 0,38 % gefallen - tixio - Nachrichten",
-   "t": "Bitcoin notierte laut tixio bei 46.019,00 Euro und damit 0,38 Prozent niedriger. Eine Ursache wird nicht genannt.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUTdLd0ZqMVA4ODh3THVtVkk0cmwxVjhwY2JJdENVcGtaTEJlcUxhb2pYQVhheTFBbE5PSjVJcG9sMHRCb1BKOEwySzNvYXVBcDc1SGR6Zm1xSDB1QUZlbWoyUTEwOXVRVjFmaWJGbTYtNE9aMUNSbXpBOHNOUmY1V1htdw?oc=5",
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-12-26T12:14:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "2685ba017e807f27",
-   "k": "trading",
-   "titel": "Bitcoin-Kurs: Offener Vorschlag für Wallet-Warnung - AD HOC NEWS",
-   "t": "Es gibt einen offenen Vorschlag fuer eine Warnfunktion bei Bitcoin-Wallets. Die Meldung ist knapp und nennt keine konkreten Umsetzungsschritte.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM2x6YlBtM2tMdDAybzVHQ3d4cjFjTkFFNUJrU3pvWWVwUXFUSHJsekdKeXlEWndabHF0N2RreVA1RHNPclBPZXpHVnpJQ2dTMm93djdkekV5Z1FYMDNvN2x6VzVUMVZWa0kzdnZJUFZQU21wMzl6bDlpS1VRbVhva3hJeFBTRTR4LV94UXdWNzc2ZmtDYkh6YmV5X0ViNVEzdjh0Nkd1dlVERThvMVJubnNn?oc=5",
-   "quelle": "AD HOC NEWS",
-   "zeit": "2026-12-26T12:10:05+00:00",
-   "tag": null
-  },
-  {
-   "id": "3ac756014e2bc1b9",
-   "k": "deutschland",
-   "titel": "Islamistischer Gefährder in Berlin wieder frei – Weitere Überwachung mit Fußfessel",
-   "t": "Ein 23-jähriger Deutscher, der trotz Verbots einen Weihnachtsmarkt besucht hatte, ist in Berlin wieder auf freiem Fuß und wird mit einer Fußfessel überwacht. Auch eine islamistische Gefährderin soll gegen ihre Auflagen verstoßen haben.",
-   "e": "Die Entlassung unter Fußfessel zeigt, wie stark die Behörden bei Gefährdern auf Auflagen statt auf Haft setzen, und sie wirft Fragen zur Wirksamkeit dieser Kontrollen auf.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/kriminalitaet/article6b2fa7db63317b0431e5ae5d/unterbindungsgewahrsam-islamistischer-gefaehrder-in-berlin-wieder-frei-weitere-ueberwachung-mit-fussfessel.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-26T12:08:50+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6562,7 +6562,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6710,12 +6710,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 36
+    "n": 39
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 8
+    "n": 9
    },
    {
     "name": "Google News NRW",
@@ -6730,7 +6730,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 18
+    "n": 17
    },
    {
     "name": "Google News Fed",
