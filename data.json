@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T04:46:00.965341+00:00",
+ "aktualisiert": "2026-12-27T05:01:25.551268+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.216 $",
-   "delta": 0.6488293374720249
+   "wert": "49.175 $",
+   "delta": 0.23902091224286592
   },
   {
    "name": "Ethereum",
-   "wert": "1.578 $",
-   "delta": 1.4005892555776658
+   "wert": "1.577 $",
+   "delta": 1.1047229814558646
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.216 $",
-   "delta": 0.6488293374720249
+   "wert": "49.175 $",
+   "delta": 0.23902091224286592
   },
   {
    "name": "Ethereum",
-   "wert": "1.578 $",
-   "delta": 1.4005892555776658
+   "wert": "1.577 $",
+   "delta": 1.1047229814558646
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 0.2666543555160672
+   "delta": 0.07618172913883674
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,38 @@
   ]
  },
  "items": [
+  {
+   "id": "d89fa35f29eb865a",
+   "k": "welt",
+   "titel": "VIDEO - Der Brand in Crans-Montana: Was die Aufnahmen aus der Unglücksnacht zeigen",
+   "t": "In der Neujahrsnacht filmten Gäste in der Bar „Le Constellation“ in Crans-Montana die Party. Kurz darauf zeigen ihre Handyaufnahmen den Beginn des Brands. Eine Videorekonstruktion wertet die Aufnahmen aus.",
+   "e": "Die Auswertung der Videos kann helfen, den zeitlichen Ablauf des Unglücks nachzuvollziehen.",
+   "tk": "",
+   "p": false,
+   "s": 8,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/video/der-brand-in-crans-montana-was-die-aufnahmen-aus-der-ungluecksnacht-zeigen-ld.10095503",
+   "quelle": "NZZ",
+   "zeit": "2026-12-27T04:55:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "898778718d111747",
+   "k": "deutschland",
+   "titel": "„Fußball gehört uns allen“ – Linke fordert ein Bundesliga-Spiel pro Woche im Free-TV",
+   "t": "Die Linke fordert, dass pro Woche ein Bundesliga-Spiel im Free-TV läuft, weil Fans für Live-Übertragungen immer mehr zahlen müssen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/sport/article6b309534a11b8fcd3184a227/fraktionschef-pellmann-fussball-gehoert-uns-allen-linke-fordert-ein-bundesliga-spiel-pro-woche-im-free-tv.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-27T04:42:26+00:00",
+   "tag": null
+  },
   {
    "id": "aa4b418a6c2a01dd",
    "k": "deutschland",
@@ -6517,41 +6549,6 @@
    "quelle": "aktien.news",
    "zeit": "2026-12-25T19:32:39+00:00",
    "tag": null
-  },
-  {
-   "id": "7a44cb526414442f",
-   "k": "deutschland",
-   "titel": "Weihnachtsansprache des Bundespräsidenten Steinmeier",
-   "t": "Bundespräsident Frank-Walter Steinmeier hat eine Weihnachtsansprache gehalten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1706892.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-25T19:31:13+00:00",
-   "tag": null,
-   "auch": [
-    "Welt"
-   ]
-  },
-  {
-   "id": "bee046dbeb3c710d",
-   "k": "nrw",
-   "titel": "Bei der Explosion eines Böllers wurde in Bielefeld-Brake ein 12-jähriger Junge schwer verletzt - WDR",
-   "t": "Bei der Explosion eines Böllers in Bielefeld-Brake wurde ein 12-jähriger Junge schwer verletzt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMnptYXl5ZG9kRDE2VnYwQ1ZRU0MxamF6aDF3aWxEN3pDMTB2SWRETlFVVXhlZml1VzFrVklVNi04V3YyaGtSc2luR0h0a1VtUkJtT3JvSk1yeVhZNGpJTDM5YmplUDk0Z1BsSmg0NTlqYlRBMUtfd2RKb1lBeHFXb3Awajd2bG95dlE?oc=5",
-   "quelle": "WDR",
-   "zeit": "2026-12-25T19:29:58+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6696,8 +6693,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6706,8 +6704,9 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 2
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6731,18 +6730,20 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 39
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 30
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
