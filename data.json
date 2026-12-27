@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T12:16:13.004061+00:00",
+ "aktualisiert": "2026-12-27T12:31:26.341846+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.896 $",
-   "delta": 1.4518053211397113
+   "wert": "49.715 $",
+   "delta": 1.0263992817873744
   },
   {
    "name": "Ethereum",
-   "wert": "1.597 $",
-   "delta": 1.5797978787156954
+   "wert": "1.591 $",
+   "delta": 1.2080444446176402
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.896 $",
-   "delta": 1.4518053211397113
+   "wert": "49.715 $",
+   "delta": 1.0263992817873744
   },
   {
    "name": "Ethereum",
-   "wert": "1.597 $",
-   "delta": 1.5797978787156954
+   "wert": "1.591 $",
+   "delta": 1.2080444446176402
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 0.9477416712121876
+   "delta": 0.689901845031009
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "5444c9253bcf880c",
+   "k": "welt",
+   "titel": "Von Merckx bis Pogacar – Der Mann hinter den Rädern der Champions ist tot",
+   "t": "Der Gründer der Fahrradmarke Colnago, Ernesto Colnago, ist im Alter von 94 Jahren gestorben. Tour-Sieger Pogacar würdigte ihn mit persönlichen Worten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/sport/article6b30fd48a11b8fcd3184a847/ernesto-colnago-94-merckx-bis-pogacar-der-mann-hinter-den-raedern-der-champions-ist-tot.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-27T12:22:59+00:00",
+   "tag": null
+  },
   {
    "id": "9d8cae1cf9f47865",
    "k": "trading",
@@ -6529,22 +6545,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-26T09:19:36+00:00",
    "tag": null
-  },
-  {
-   "id": "c6d57c18e36605b1",
-   "k": "welt",
-   "titel": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-   "t": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut Kiew mit Raketen angegriffen. Dabei starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es für einige Regionen eine Feiertagsruhe gegeben.",
-   "e": "Der Angriff zeigt, dass die Waffenruhe nicht verlängert wurde und die Lage in der Ukraine wieder eskaliert.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-26T09:18:59+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6562,7 +6562,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 21
+    "n": 20
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6622,7 +6622,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 11
+    "n": 10
    },
    {
     "name": "WSJ USA",
@@ -6689,8 +6689,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6704,18 +6705,20 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 37
+    "n": 36
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 9
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -6734,8 +6737,9 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
