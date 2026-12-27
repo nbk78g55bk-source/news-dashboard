@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-26T23:46:04.502530+00:00",
+ "aktualisiert": "2026-12-27T00:01:27.047000+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.297 $",
-   "delta": -1.2928149843578223
+   "wert": "49.303 $",
+   "delta": -1.1380522023981723
   },
   {
    "name": "Ethereum",
    "wert": "1.578 $",
-   "delta": -0.7723459953697983
+   "delta": -0.648723562198813
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.297 $",
-   "delta": -1.2928149843578223
+   "wert": "49.303 $",
+   "delta": -1.1380522023981723
   },
   {
    "name": "Ethereum",
    "wert": "1.578 $",
-   "delta": -0.7723459953697983
+   "delta": -0.648723562198813
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.3827202772641534
+   "delta": -2.2540021626031956
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "bc7cc261e3908b7f",
+   "k": "welt",
+   "titel": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+   "t": "Israel hat nach Angaben der Tagesschau erstmals seit Monaten wieder einen Luftangriff nahe Beirut geflogen, wenige Kilometer südlich der libanesischen Hauptstadt. Laut israelischer Armee galt er dem Stabschef der Hisbollah. Der Tod des Ranghohen ist noch nicht bestätigt.",
+   "e": "Ein Angriff in Beirut-Nähe auf die Führungsebene der Hisbollah ist eine deutliche Eskalation gegenüber den vergangenen Monaten.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-26T23:53:19+00:00",
+   "tag": null
+  },
   {
    "id": "08042f7468485175",
    "k": "deutschland",
@@ -6536,22 +6552,6 @@
    "quelle": "finanzen.ch",
    "zeit": "2026-12-25T16:22:50+00:00",
    "tag": null
-  },
-  {
-   "id": "8a6bbe784888b6a0",
-   "k": "usa",
-   "titel": "Trump takes aim at NYC subway crime in fiery Christmas message targeting blue state ‘sickos,’ illegal immigrant ‘barbarians’",
-   "t": "Trump greift in einer Weihnachtsbotschaft die Kriminalität in der U-Bahn von New York an und kritisiert Politiker demokratisch regierter Bundesstaaten sowie illegale Einwanderung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/25/us-news/trump-targets-nyc-subway-crime-in-fiery-christmas-message-about-blue-state-sickos-illegal-immigrants/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-25T16:16:28+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6569,7 +6569,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6711,8 +6711,9 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
@@ -6732,7 +6733,7 @@
    {
     "name": "Google News Zinsen",
     "ok": true,
-    "n": 38
+    "n": 39
    },
    {
     "name": "Google News USA",
