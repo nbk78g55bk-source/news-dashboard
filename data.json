@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T06:45:57.705239+00:00",
+ "aktualisiert": "2026-12-27T07:01:12.466883+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.300 $",
-   "delta": 0.7395226756731351
+   "wert": "49.307 $",
+   "delta": 0.7046808336613776
   },
   {
    "name": "Ethereum",
-   "wert": "1.580 $",
-   "delta": 1.451071550551452
+   "wert": "1.581 $",
+   "delta": 1.4403050106682396
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.300 $",
-   "delta": 0.7395226756731351
+   "wert": "49.307 $",
+   "delta": 0.7046808336613776
   },
   {
    "name": "Ethereum",
-   "wert": "1.580 $",
-   "delta": 1.451071550551452
+   "wert": "1.581 $",
+   "delta": 1.4403050106682396
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 0.3388155496443516
+   "delta": 0.34453705759796194
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "383cf9df015031a5",
+   "k": "welt",
+   "titel": "„Typhus, Cholera – dann wäre Kiew nicht mehr bewohnbar“",
+   "t": "Russische Drohnen haben erneut gezielt Strom- und Wasserversorgung ukrainischer Städte getroffen. Ein WELT-Reporter beschreibt, welche gesundheitlichen Folgen bei länger ausbleibender Versorgung drohen.",
+   "e": "Ausfälle bei Wasser und Strom im Winter erhöhen das Risiko von Seuchen wie Typhus und Cholera, was die humanitäre Lage in Kiew zusätzlich verschärfen würde.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/videos/video6b30abcf5a25007e0a36c8f0/angriffe-auf-wasserversorgung-typhus-cholera-dann-waere-kiew-nicht-mehr-bewohnbar.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-27T06:50:51+00:00",
+   "tag": null
+  },
   {
    "id": "d3b26495e5109293",
    "k": "trading",
@@ -6531,22 +6547,6 @@
    "quelle": "BigGo Finance",
    "zeit": "2026-12-25T23:25:00+00:00",
    "tag": null
-  },
-  {
-   "id": "37410a4dacbf18a1",
-   "k": "trading",
-   "titel": "Münchener Rückversicherungs-Gesellschaft-Aktie in der Charttechnik: long-Signal - Finanzen.net",
-   "t": "Die Charttechnik der Munich-Re-Aktie zeigt ein Long-Signal. Es handelt sich um eine technische Einschätzung ohne neue Unternehmensdaten.",
-   "e": "",
-   "tk": "MUV2",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ3I4OEtSSEVoalkzUzM0RXN0bk1mNW1Ed2ZNSzI3QWhvNTVGclBpSVY3M295Sy1zb0pKTmxxTHlzQzBoSXl5UUNBeHJEQS1KZVVBOW50amVhcTJvUy1WdThqaFhES1RQelNsLVZBcXZ4Qlc4NlJqNXZEb2lpUUVTaXZzS3FOdF9oUE9BdUlVQUdGbjg?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-25T23:17:58+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6691,8 +6691,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6706,8 +6707,9 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
@@ -6716,13 +6718,15 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 9
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6731,13 +6735,15 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 16
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 31
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
