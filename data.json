@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T00:01:27.047000+00:00",
+ "aktualisiert": "2026-12-27T00:16:01.399554+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.303 $",
-   "delta": -1.1380522023981723
+   "wert": "49.359 $",
+   "delta": -0.7342035552538911
   },
   {
    "name": "Ethereum",
-   "wert": "1.578 $",
-   "delta": -0.648723562198813
+   "wert": "1.579 $",
+   "delta": -0.214448629239214
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.303 $",
-   "delta": -1.1380522023981723
+   "wert": "49.359 $",
+   "delta": -0.7342035552538911
   },
   {
    "name": "Ethereum",
-   "wert": "1.578 $",
-   "delta": -0.648723562198813
+   "wert": "1.579 $",
+   "delta": -0.214448629239214
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.2540021626031956
+   "delta": -2.03840654421575
   },
   {
    "name": "Rohöl WTI",
@@ -6711,9 +6711,8 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6743,7 +6742,7 @@
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 32
+    "n": 33
    }
   ],
   "markt": [],
