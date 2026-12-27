@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T21:15:57.198476+00:00",
+ "aktualisiert": "2026-12-27T21:31:10.733539+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.795 $",
-   "delta": 0.8589156042343976
+   "wert": "49.613 $",
+   "delta": 0.8612120448371359
   },
   {
    "name": "Ethereum",
-   "wert": "1.590 $",
-   "delta": 0.8940557733680028
+   "wert": "1.586 $",
+   "delta": 1.0633033792954134
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.795 $",
-   "delta": 0.8589156042343976
+   "wert": "49.613 $",
+   "delta": 0.8612120448371359
   },
   {
    "name": "Ethereum",
-   "wert": "1.590 $",
-   "delta": 0.8940557733680028
+   "wert": "1.586 $",
+   "delta": 1.0633033792954134
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 0.5184651076562016
+   "delta": 0.9347150414364206
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "d5eed9736cce90ac",
+   "k": "trading",
+   "titel": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+   "t": "Die Mining-Schwierigkeit von Bitcoin ist um 5,9 Prozent gesunken, 2026 ist damit erstmals ein Jahr mit einem Rückgang. Laut Luxor-Schätzung erreichten die Mining-Erlöse zuletzt einen Tiefstand, da immer mehr Miner auf KI-Geschäfte umschwenken.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+   "quelle": "The Block",
+   "zeit": "2026-12-27T21:20:35+00:00",
+   "tag": null
+  },
   {
    "id": "bfe2a575619ba4a6",
    "k": "usa",
@@ -6528,22 +6544,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-26T17:26:49+00:00",
    "tag": null
-  },
-  {
-   "id": "9fc149ab64086dca",
-   "k": "trading",
-   "titel": "UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition — Downgrades Lyft - Stocktwits",
-   "t": "Die Uber-Aktie nähert sich einem Zweijahrestief, nachdem Wells Fargo vor Konkurrenz durch Waymo und Tesla warnte und Lyft herabgestuft hat.",
-   "e": "",
-   "tk": "UBER, LYFT",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcXlCbzNOWEJ4bHhLNGp0NkZOOGMwRE9GMW1nMkoyZldjUnBGSG5aOEJrNmZKeGZiNlRGS3VIdGt4TjZJNFJaazM2MDYyMmpLaVAzbW1RVksxdDFpalQxd1hhcmwwMkJiT0g1XzFQcUVrSmJYRGxXVTFkcDZYN0ROZ3Q5UjdDbnpJWVhGMWZDSS1LVzIxQk9ZSmgxSEZmNFZDWXdIZTZ6WlpwTmhMck1qdW5HNjFQYTVnc3NxcE5JZ29jNURxcFB5YmVRS284OVYtODlqdFg3TnQ5QmhjSFpEQUExTkhTZFZJZnNNSVJ3?oc=5",
-   "quelle": "Stocktwits",
-   "zeit": "2026-12-26T17:24:59+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6551,7 +6551,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 36
+    "n": 37
    },
    {
     "name": "Tagesschau Inland",
@@ -6657,7 +6657,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 4
+    "n": 5
    },
    {
     "name": "Yahoo Finance",
@@ -6718,18 +6718,20 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "Google News Fed",
