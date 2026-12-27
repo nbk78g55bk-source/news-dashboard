@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T15:31:11.942179+00:00",
+ "aktualisiert": "2026-12-27T15:45:58.233628+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.944 $",
-   "delta": 1.1196332845763521
+   "wert": "49.873 $",
+   "delta": 1.1261325700856406
   },
   {
    "name": "Ethereum",
-   "wert": "1.596 $",
-   "delta": 1.1911247204915267
+   "wert": "1.594 $",
+   "delta": 1.348979198646319
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.944 $",
-   "delta": 1.1196332845763521
+   "wert": "49.873 $",
+   "delta": 1.1261325700856406
   },
   {
    "name": "Ethereum",
-   "wert": "1.596 $",
-   "delta": 1.1911247204915267
+   "wert": "1.594 $",
+   "delta": 1.348979198646319
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 0.8933070270068069
+   "delta": 1.1840918698327294
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,70 @@
   ]
  },
  "items": [
+  {
+   "id": "12ed0476f1424dd3",
+   "k": "welt",
+   "titel": "Liveblog Nahost: Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttaten bei Protesten an",
+   "t": "Israels Oppositionsführer Eisenkot kündigt ein entschiedenes Vorgehen gegen Gewalt bei Protesten an. Bei einer Demonstration gegen die Regierung gab es 100 Festnahmen und Dutzende Verletzte. Außerdem werden tödliche Huthi-Angriffe auf Riad und eine Schule im Jemen gemeldet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaten-bei-protesten-an-faz-200583539.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-27T15:32:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "9f27026397fb9284",
+   "k": "finanzen",
+   "titel": "Warum ist Gold 2026 um 16 % gefallen? Fed-Zinserhöhungen und starker Dollar - FinanceFeeds",
+   "t": "Laut FinanceFeeds ist der Goldpreis 2026 um 16 Prozent gefallen. Als Ursachen nennt der Artikel Zinserhöhungen der Fed und einen starken Dollar.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OOHVrWnhEc2tVZnphV2ZfU1l5Yl8tREVsYkktbWh1ZVMwQXRGQnp0ZWRYNVh1VGJ3aVhiRGpTc2dVRzBzMFlqaEc4OFpXTXNOdEx4dklYTTRCcmNGS29KSTZQSk11WlY1Z212WGtPTl9qS0JOOEl4bWxQMA?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-27T15:30:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "b0aeb3832c30597f",
+   "k": "deutschland",
+   "titel": "„Wir werden am 1. Januar voraussichtlich einen sehr starken Preisanstieg sehen“",
+   "t": "Kartellamtspräsident Andreas Mundt erwartet zum 1. Januar einen sehr starken Preisanstieg bei Kraftstoffen. Er räumt ein, dass seine Behörde steigende Spritpreise nur eingeschränkt kontrollieren kann. Auch mit dem neuen Preisdeckel werde es sprunghafte Anstiege geben.",
+   "e": "Der Hinweis zeigt, dass der angekündigte Preisdeckel die Schwankungen an der Tankstelle nicht vollständig verhindern wird.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/plus6b28f249d2f7b28c0d09f2e5/kartellamtspraesident-wir-werden-am-1-januar-voraussichtlich-einen-sehr-starken-preisanstieg-sehen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-27T15:28:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "c13480d9820d7e56",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Unfall mit drei Autos: A3 zwischen Hilden und Mettmann gesperrt - tagesschau.de",
+   "t": "Auf der A3 zwischen Hilden und Mettmann ist es zu einem Unfall mit drei Autos gekommen, die Autobahn ist gesperrt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSlhTSDhwUHRLLWpENTBKQTJJbzJKWlZEbU9rYmFFdV9qbE1lcUhOMHd4YmsyWTUzWFQxMmU1WVZYTXdlMWkxWGsxQVlBV0VZZU5fTGV6SkNYR2xWMlNQRmpDcE8xUVNuS0tPQVJPTHdZRER5R0FPcFZUTnUwLTNfWjFRRjg1aHMwUGNxU3FoWmJ5T0hLemh6Y09jNWRCTXlnNWtyQmR6STc1dFhSR2pEZi0xNWtiN29QeHdaS19CNEk1dVd4YW5xMDd5T2xkemQ1akE?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-27T15:28:00+00:00",
+   "tag": null
+  },
   {
    "id": "bf2a2e3a22fac6c6",
    "k": "welt",
@@ -6481,70 +6545,6 @@
    "quelle": "FAZ",
    "zeit": "2026-12-26T12:38:59+00:00",
    "tag": null
-  },
-  {
-   "id": "8732c2207bb8ab58",
-   "k": "nrw",
-   "titel": "Autofahrer bei schwerem Verkehrsunfall in Düsseldorf-Stockum lebensgefährlich verletzt - tixio - Nachrichten",
-   "t": "Ein Autofahrer ist bei einem schweren Verkehrsunfall in Düsseldorf-Stockum lebensgefährlich verletzt worden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMm1CM3VGMERtMGV5V2R2ZTBQZEEzTW45dnVCa3BreGttczNjTmZITWx4NnBEQ09leF9rcVlTem1lQWtWSThGVE9IUjlyNUxSa1BPcHBHT0N1QlNEekd0Q3doMzcwS0JJb2U1Qm04NEpRM1hVZ2xDZjJFQ1JuTVJuYlRZVVpGSEN3a3lIZEJpbkpZc0w4VThMT181S19PaG9uczdMbUN1YkdLNl84Y28zZFpwRTRuMUhCTTMyTFpnWQ?oc=5",
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-12-26T12:38:15+00:00",
-   "tag": null
-  },
-  {
-   "id": "ade35e30cde3279c",
-   "k": "deutschland",
-   "titel": "„Der Kanzler steht plötzlich wankelmütig da – und er hat ein neues Kommunikationsproblem geschaffen“",
-   "t": "Politikwissenschaftler Oliver Lembcke sieht in Friedrich Merz' Nein zu einer Bund-Länder-Gruppe zur AfD ein neues Kommunikationsproblem für den Kanzler.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b2faf9f5a25007e0a36bea0/merz-unter-druck-der-kanzler-steht-ploetzlich-wankelmuetig-da-und-er-hat-ein-neues-kommunikationsproblem-geschaffen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-26T12:30:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "7146678355f6622e",
-   "k": "trading",
-   "titel": "Ethereum Kurs bei 1.470,03 Euro – 0,17 % gestiegen - tixio - Nachrichten",
-   "t": "Ethereum notiert bei 1.470,03 Euro und liegt 0,17 Prozent höher.",
-   "e": "",
-   "tk": "ETH",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaGJ0Rm50eUNtaWhrOWxmREVoNWFZdnpNQUw2T3JINkJrTWF1X25JVGExdm5pTjN1a2c5OG5TeXV2b2hPLTZfc3JrSFR2c2lDYi03Yl9Xa3lmUjlHeWt6SUd5dmdUNmFpUnRpTjl6QWlrSk5IVk9sdW9KOFhNcnA2MVVJdDc?oc=5",
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-12-26T12:29:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "fcaa3b008b615011",
-   "k": "trading",
-   "titel": "With four of 10 S&P 500 bear-market warning sig... - Pluang",
-   "t": "Ein Bericht nennt vier von zehn Warnsignalen für einen Bärenmarkt im S&P 500 als erfüllt.",
-   "e": "",
-   "tk": "SPX",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUdsYlJtV041WmdTZE4wcjF0T2MtSEJZZlJkWlFIQjFjNXV0c2FPdHBLbm9YODdSeW9OTGNEWGx0dkw1a1RCSDdzTGV4SEw1bTJQUXplR0NHZHo2blh5TzNwbFV0cnQweGN1d3dHaFpUTUtBaXBGdVZzZ3dCYkFpd3dwWFlWUnc1VGRMZVBpRWpYanZ6Y054Ui00TGY?oc=5",
-   "quelle": "Pluang",
-   "zeit": "2026-12-26T12:23:01+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6577,7 +6577,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 18
+    "n": 19
    },
    {
     "name": "FAZ",
@@ -6710,12 +6710,12 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 39
+    "n": 37
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 9
+    "n": 8
    },
    {
     "name": "Google News NRW",
