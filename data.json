@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T08:45:50.045357+00:00",
+ "aktualisiert": "2026-12-27T09:01:18.769901+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.764 $",
-   "delta": 1.3883776462764146
+   "wert": "49.765 $",
+   "delta": 1.3404242681163976
   },
   {
    "name": "Ethereum",
-   "wert": "1.597 $",
-   "delta": 2.0177511599293267
+   "wert": "1.598 $",
+   "delta": 1.9821428524262317
   },
   {
    "name": "Gold",
@@ -80,18 +80,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.764 $",
-   "delta": 1.3883776462764146
+   "wert": "49.765 $",
+   "delta": 1.3404242681163976
   },
   {
    "name": "Ethereum",
-   "wert": "1.597 $",
-   "delta": 2.0177511599293267
+   "wert": "1.598 $",
+   "delta": 1.9821428524262317
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 0.9670125494860689
+   "delta": 0.7386770802381892
   },
   {
    "name": "Rohöl WTI",
@@ -136,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "3fae9fa8a8758a03",
+   "k": "usa",
+   "titel": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+   "t": "Die US-Luftwaffe verlegt Tankflugzeuge in die Nähe Kubas, ein Kriegsschiff ist ebenfalls beteiligt. Die US-Regierung erhöht den Druck auf Kuba. Ob ein Militäreinsatz geplant ist, ist offen.",
+   "e": "Die Verlegung von Tankflugzeugen ist ein militärischer Vorbereitungsschritt und verschärft die Spannungen zwischen USA und Kuba.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-27T08:56:13+00:00",
+   "tag": null
+  },
+  {
+   "id": "8d16ed9956d216bf",
+   "k": "welt",
+   "titel": "Ausschreitungen bei Protesten in Israel gegen neue Regierung",
+   "t": "In Israel kommt es bei Protesten gegen die neue Regierung zu Ausschreitungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1707190.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-27T08:49:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "822996a072ba0cf8",
+   "k": "trading",
+   "titel": "Kryptowährungen im Überblick: Aktueller Marktbericht zu Bitcoin & Co. - Finanzen.net",
+   "t": "Ein aktueller Marktbericht fasst die Entwicklung von Bitcoin und weiteren Kryptowährungen zusammen.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUGdQNHRyR2NUM1hkQzhDZEs2dTg0WkVLZ29mWTZ5b2d2Q1NFc2xNZ3VHSG5hdnF2NFRGVDN3ZXlpenNLaGFveWY4TUZrQlk3YTRWWEVldXhKZUNBNWNlTFg0RXlSVy1SZDQwQVZweVhvSjc1QjdaN1BuVFdzYldfMUFn?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-27T08:48:20+00:00",
+   "tag": null
+  },
   {
    "id": "28ef945f3c088710",
    "k": "finanzen",
@@ -1223,7 +1271,10 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/hohe-benzinpreise-rehlinger-zweifelt-an-entlastung-durch-spritpreisdeckel/100280365.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-27T03:00:04+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "Tagesschau"
+   ]
   },
   {
    "id": "fde7f1a72e1403b3",
@@ -2535,6 +2586,22 @@
    "link": "https://www.faz.net/aktuell/politik/inland/rheinland-pfalz-neue-schulden-statt-priorisierung-accg-201777185.html",
    "quelle": "FAZ",
    "zeit": "2026-12-26T17:21:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "7dc13f9e543bee5c",
+   "k": "trading",
+   "titel": "Tesla Stock Revs Up On Cybercab Buzz: Analyst Sees ‘Good Entry Point’ As Robotaxis Drive 30% Of Bull Case - Stocktwits",
+   "t": "Die Tesla-Aktie legt nach Berichten über das Cybercab zu. Ein Analyst sieht laut Bericht einen guten Einstiegspunkt, da Robotaxis 30 Prozent des Bull-Szenarios ausmachen.",
+   "e": "",
+   "tk": "TSLA",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNam5tRkotV3pEaUZYTGtLU2E1Y1F6VFl1Q0NsRjhqUFlmajZMTElER3o1bXRacFp4c0VxaWFvVnZCYjNSeks4c3JOWERsOFpYekdsSXQ5LVE4bkhweFVjTFBQRlFqa3llYzBiQ0Zpd29Ea1pGbWFvZURGMHNQQmM3NnBJMFVhOVZuNnc4bTl0OHF5dHVCczY2VDBnY0ZyYW1qay1UNXEwSklHWG41OWxHbmpSZmk3QlczbUE?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2026-12-26T17:11:51+00:00",
    "tag": null
   },
   {
@@ -6478,70 +6545,6 @@
    "quelle": "Börse Express",
    "zeit": "2026-12-26T04:34:07+00:00",
    "tag": null
-  },
-  {
-   "id": "bfce632b3d0c6995",
-   "k": "welt",
-   "titel": "Für Putin war es «die grösste geopolitische Katastrophe des 20. Jahrhunderts»",
-   "t": "Anlässlich des 35. Jahrestags der Auflösung der Sowjetunion wird die Sicht Putins auf dieses Ereignis als größte geopolitische Katastrophe des 20. Jahrhunderts dargestellt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/international/fuer-putin-war-es-die-groesste-geopolitische-katastrophe-des-20-jahrhunderts-ld.10096435",
-   "quelle": "NZZ",
-   "zeit": "2026-12-26T04:31:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "3b31507e83fb28ec",
-   "k": "deutschland",
-   "titel": "Kindergeld, Altersvorsorge, Mindestlohn, digitale Brieftasche: Das ändert sich 2027 in Deutschland",
-   "t": "Im neuen Jahr 2027 treten in Deutschland neue Regelungen unter anderem bei Kindergeld, Altersvorsorge, Mindestlohn und einer digitalen Brieftasche in Kraft.",
-   "e": "Die Änderungen betreffen viele Haushalte direkt und sind für Löhne, Familienleistungen und Vorsorge relevant.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/international/kindergeld-altersvorsorge-mindestlohn-digitale-brieftasche-das-aendert-sich-2027-in-deutschland-ld.10093310",
-   "quelle": "NZZ",
-   "zeit": "2026-12-26T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "1ea5bccb02b80ea2",
-   "k": "welt",
-   "titel": "S-400 gegen F-35: warum der türkische Verzicht das strategische Kalkül von Athen bis Peking verändert",
-   "t": "Nach dem türkischen Kauf russischer S-400-Systeme wurde die Türkei vom F-35-Programm ausgeschlossen. US-Präsident Trump eröffnet nun laut Bericht eine zweite Chance, ob es dazu kommt, ist offen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/pro/tuerkei-verzichtet-auf-s-400-und-soll-dafuer-wieder-f-35-erhalten-ld.10099835",
-   "quelle": "NZZ",
-   "zeit": "2026-12-26T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a62f7c89c40cd1c3",
-   "k": "finanzen",
-   "titel": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai",
-   "t": "Der Artikel thematisiert den Goldpreis vor der anstehenden Zinsentscheidung der US-Notenbank Fed. Er enthält keine neuen Fakten zu einem Ergebnis.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sTC1jVDBjcmdJaFAxdkhzNTJvMm4zWF82cy1yYzB6eUtpZ3dkWS1OenM3SmJTWkpTaWc5YjBRSmlJTEpJN1MtNjVIS3dOMUlvcE1fUEcydUlUQkFzNUZmOVVjcXJ5cHhlUGhZVjZKTlNrM2dVeVJIZldoMA?oc=5",
-   "quelle": "LiveChennai",
-   "zeit": "2026-12-26T04:26:37+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6559,7 +6562,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6579,7 +6582,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "FAZ Finanzen",
@@ -6707,12 +6710,13 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 32
+    "n": 31
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 9
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -6731,8 +6735,9 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 29
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
