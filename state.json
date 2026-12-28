@@ -1,15 +1,5 @@
 {
  "seen": {
-  "922940b0c26c3d11": 1797815732.594051,
-  "68aaf04aead2774e": 1797815732.594051,
-  "bb57b88613779ba3": 1797815732.594051,
-  "e2d5488114a6ce2f": 1797815732.594051,
-  "82c2c2b970646915": 1797815732.594051,
-  "2e70b66b133f0215": 1797815732.594051,
-  "02681c92fc0e9866": 1797815732.594051,
-  "550936856f5abaa2": 1797815732.594051,
-  "6a442b453812a90c": 1797815732.594051,
-  "7425941b10a17131": 1797815732.594051,
   "260d94fbdcff88dc": 1797816643.7054853,
   "400a9dd428814996": 1797816643.7054853,
   "1bcf5b8b8793fc14": 1797816643.7054853,
@@ -8270,7 +8260,13 @@
   "74b974a78663e4a7": 1798419668.0634341,
   "e6626e7307104b5e": 1798419668.0634341,
   "7c5ee921107fcf11": 1798419668.0634341,
-  "645eae48591e27e3": 1798419668.0634341
+  "645eae48591e27e3": 1798419668.0634341,
+  "54b3a35c40f7100e": 1798420532.888926,
+  "f2b9d74acec3a597": 1798420532.888926,
+  "76a0e028258d2aaf": 1798420532.888926,
+  "de30dedd252ca2f1": 1798420532.888926,
+  "8bff732f592ac0ab": 1798420532.888926,
+  "0dff4c744c4faac0": 1798420532.888926
  },
  "push": {
   "datum": "2026-12-28",
@@ -8280,48 +8276,6 @@
  },
  "briefing_slot": "2026-12-27-19",
  "archiv": {
-  "bb57b88613779ba3": {
-   "id": "bb57b88613779ba3",
-   "k": "usa",
-   "titel": "USA: US-Senat billigt strengere Exportregeln für KI-Chips",
-   "t": "Der US-Senat hat strengere Exportregeln für KI-Chips gebilligt. Auslöser ist, dass besonders leistungsfähige Nvidia-Chips trotz Ausfuhrbeschränkungen nach China gelangt sind.",
-   "e": "Die Regeln sollen Chip-Lieferungen nach China erschweren und können das Geschäft großer Halbleiterhersteller belasten.",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 6,
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T01:14:25+00:00",
-   "link": "https://www.handelsblatt.com/politik/international/usa-us-senat-billigt-strengere-exportregeln-fuer-ki-chips/100279311.html"
-  },
-  "2e70b66b133f0215": {
-   "id": "2e70b66b133f0215",
-   "k": "finanzen",
-   "titel": "KI-Schuldenkrise: Musk sieht sie „bereits da“ - AktienCheck.de",
-   "t": "Elon Musk erklärt, eine KI-Schuldenkrise sei bereits da. Belege werden in der Meldung nicht genannt.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 4,
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-21T01:04:45+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWkREQ1JjZ2VZUndFaF9zaTRxRHFkWGhxa0ZYU0cwVmhCSnhjdk5SU0c4Q0ZwLVdNT1J4bVNuTjBhRGY5Y1R6QzdDMEpIWXQtR2pZQkxaejNNc0oyd25iSVlhWDlPS2ZVeTdpcUt2bjhoQnFzYXk5Nzg1WWM4QWZwMS0wT1JVejRBWkIzVU96Y2c3WkpYcVlVSDhUNUJMTnAzOEE?oc=5"
-  },
-  "e2d5488114a6ce2f": {
-   "id": "e2d5488114a6ce2f",
-   "k": "trading",
-   "titel": "Bitcoin fällt in der Nacht: Japans Zinswende belastet - AktienCheck.de",
-   "t": "Bitcoin hat sich nachts nach unten bewegt. Als Belastung wird die japanische Zinswende genannt.",
-   "e": "",
-   "tk": "BTC",
-   "x": "",
-   "r": "",
-   "s": 5,
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-21T01:01:26+00:00",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PRk1lbUJZWWJCZk45enJjRmFJVG41djFzUnUxa0ZybUY1bUZWYlBsRGJ0SWlSdDA3bHR0UkZ1TnpWVDFzWDRQZ25TS2xNaWZGWk55LVZxS05lVDUwNElXMUw4YWotdTVqVnNReFgxOA?oc=5"
-  },
   "92adb13cccf86413": {
    "id": "92adb13cccf86413",
    "k": "finanzen",
@@ -8335,20 +8289,6 @@
    "quelle": "Livemint",
    "zeit": "2026-12-21T01:26:24+00:00",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPRGhGMUl2Mi1mZnkxdXQ5X2RXVnpIa0N1dTZKbGktSGJrZ0NGRk5RTU00Q0lzSGFyS0tDX3ZVVkgzU3g2Z0ZBeDVwNU1oYkpKWXM3NVFCWXdJa19NZnItN1NINkxvZkZXbHpDb3gzOWYwS2YtS1M5cFNBVkNUOHU0bkJxdUtWZTE0RGs2Nk5zZk1YNFNFOWZqREhyMnNIU2NuU0hkeWVjVG9xaEJ6LUY0YXBTM2lxdHl3T1NTeVY5czItejRRVndPLWhXa3psalJpbVhCYnh6TjFuVnBLdHNKZlR2Q3NRQ3IzQzVhOXFZTERid1l1UFlkTHpCSDFRXzBiNTk1TEZ1Z2g0UdIBigJBVV95cUxPRGhGMUl2Mi1mZnkxdXQ5X2RXVnpIa0N1dTZKbGktSGJrZ0NGRk5RTU00Q0lzSGFyS0tDX3ZVVkgzU3g2Z0ZBeDVwNU1oYkpKWXM3NVFCWXdJa19NZnItN1NINkxvZkZXbHpDb3gzOWYwS2YtS1M5cFNBVkNUOHU0bkJxdUtWZTE0RGs2Nk5zZk1YNFNFOWZqREhyMnNIU2NuU0hkeWVjVG9xaEJ6LUY0YXBTM2lxdHl3T1NTeVY5czItejRRVndPLWhXa3psalJpbVhCYnh6TjFuVnBLdHNKZlR2Q3NRQ3IzQzVhOXFZTERid1l1UFlkTHpCSDFRXzBiNTk1TEZ1Z2g0UQ?oc=5"
-  },
-  "3dfd00b08e280a2d": {
-   "id": "3dfd00b08e280a2d",
-   "k": "welt",
-   "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
-   "t": "In Israel untersucht eine neue Regierung die Hintergründe des Hamas-Angriffs vom 7. Oktober. Angehörige hoffen auf Aufklärung, unter anderem zu möglicherweise übersehenen Warnzeichen und der späten Reaktion der Armee.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 5,
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-21T01:15:00+00:00",
-   "link": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html"
   },
   "af1581d11e205008": {
    "id": "af1581d11e205008",
@@ -8503,34 +8443,6 @@
    "quelle": "The Economic Times",
    "zeit": "2026-12-21T01:23:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUG8zTEswMm5nYjk3bGN5c3ozNC0ySklZSWhMc2hKTjNydlRWV1E1LUFBazNJVjlQTzRjVllZUkw5OE12MWQ4WmtRUms3V092T2RaQmVVTUFaMEZoczVqTnZkOElNZ0dBOFNVWGJMYWpzcnlFY0plNTdpNV9JTFZLRm9KcVNkR0xZUFlxdXpkbFJ4Mk56TTFvVWZRQmk3SER5VUZrVHJteEZkTDlST1lXdE1EdU1uOWV3Z3JMMEZIamJjT0XSAcMBQVVfeXFMTlBvM0xLMDJuZ2I5N2xjeXN6MzQtMkpJWUloTHNoSk4zcnZUVldRNS1BQWszSVY5UE80Y1ZZWVJMOThNdjFkOFprUVJrN1dPdk9kWkJlVU1BWjBGaHM1ak52ZDhJTWdHQThTVVhiTGFqc3J5RWNKZTU3aTVfSUxWS0ZvSnFTZEdMWVBZcXV6ZGxSeDJOek0xb1VmUUJpN0hEeVVGa1RybXhGZEw5Uk9ZV3RNRHVNbjlld2dyTDBGSGpiY09F?oc=5"
-  },
-  "08b26cf53aec8ea1": {
-   "id": "08b26cf53aec8ea1",
-   "k": "finanzen",
-   "titel": "Dollar eases from highs but remains supported ahead of holidays - KLSE Screener",
-   "t": "Der US-Dollar gibt von seinen Hochs leicht nach, bleibt vor den Feiertagen aber gestützt.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 3,
-   "quelle": "KLSE Screener",
-   "zeit": "2026-12-21T01:07:47+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOXZTLUFkTE9WM3hHUUZwNlZhNXpudFpETzBEa01pSXhwWW9SWl9TMVRxU21vSW5BRzBSZ2RtTXZKQW1ERnVrY2FRdzVCN2ZDOFN0ZG92cERua3Q4bU05RllNQVROcGJWdExwb2FNSHFrSUowWm1TMHkyWlhUc0ZwdGJPbldrU1J1RlNwZmFLeXhoSkxISi0zYXhwam5TQVBDNTdtZGJ6U2hMQ2dxSjVKZXJOQQ?oc=5"
-  },
-  "cc530d937dbaa1a1": {
-   "id": "cc530d937dbaa1a1",
-   "k": "trading",
-   "titel": "Wall Street Sees S&P 500 at 8,250, Forecasts 13% Gain Amid Rate and AI Risks - 파이낸셜뉴스",
-   "t": "Wall-Street-Strategen sehen den S&P 500 bei 8.250 Punkten und erwarten rund 13 Prozent Plus, bei Zinsrisiken und KI-Risiken.",
-   "e": "",
-   "tk": "SPX",
-   "x": "",
-   "r": "",
-   "s": 4,
-   "quelle": "파이낸셜뉴스",
-   "zeit": "2026-12-21T01:04:13+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuNTlkNjdEdnQ4VDFqa2FVbkQ4VG8xSkhtdDJ5OUhTTElUNFBlY00wa2ltTDJXSDZhVlhHQWk2eEU5bm1mUzRnbFUxM2s2M2JOamdzSjNUX2k?oc=5"
   },
   "8a5f0c544e36436f": {
    "id": "8a5f0c544e36436f",
@@ -62921,6 +62833,48 @@
    "quelle": "ABC News - Breaking News, Latest News and Videos",
    "zeit": "2026-12-27T01:46:38+00:00",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5"
+  },
+  "f2b9d74acec3a597": {
+   "id": "f2b9d74acec3a597",
+   "k": "welt",
+   "titel": "Konflikt im Libanon: Explosionen in Beirut - erneut Hisbollah-Proteste",
+   "t": "Nach der Tötung des Hisbollah-Militärchefs durch die israelische Armee gibt es erneut Proteste im Libanon. Nächtliche Explosionen im Süden Beiruts sind bislang ungeklärt.",
+   "e": "Die Zuspitzung im Libanon erhöht die Spannungen in der Region, was sich auf Ölpreis und Risikostimmung an den Märkten auswirken kann.",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 6,
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T01:05:14+00:00",
+   "link": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-explosionen-in-beirut-erneut-hisbollah-proteste/100280484.html"
+  },
+  "8bff732f592ac0ab": {
+   "id": "8bff732f592ac0ab",
+   "k": "finanzen",
+   "titel": "Euro bewegt sich kaum, da die Aussichten der Fed und die Spannungen im Chipsektor die Stimmung belasten - DE.COM",
+   "t": "Der Euro tritt auf der Stelle, da die Erwartungen an die Fed und die Spannungen im Chipsektor die Stimmung belasten.",
+   "e": "",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 4,
+   "quelle": "DE.COM",
+   "zeit": "2026-12-28T01:02:49+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTVI4eHNZY0RqVV9taWNtMDhkLWE1MzFEVEM0N2VwWWFlWms5OC1Ccy1wU1N3eHFab1RrM1M1QU5lZllGdGFhdnhhbFVwVnpXLUJkVEZObnBMb19uMkRoZ3h3SDNaN2xTRXZRWFl4NlpCeGY1SF8xUFNTM3IwVFdLd2hfN1J4bG1aNTlCcVBpaFZkczZhaHotTk9IbmJhM3liNDdVaUpJNlBfLTRjNDFPMG9aY241SDNOWEt0Z3BLdmx2dlZHUFE4YXlGRDJTVUtVbWN2d1hYSF9GNklQUExyUkRR?oc=5"
+  },
+  "0dff4c744c4faac0": {
+   "id": "0dff4c744c4faac0",
+   "k": "trading",
+   "titel": "Crédit Agricole-Aktie: EZB-Kapitalvorgabe gilt ab 1. Januar 2027 - AD HOC NEWS",
+   "t": "Die EZB-Kapitalvorgabe für Crédit Agricole gilt ab dem 1. Januar 2027. Eine Kursreaktion wird in der Meldung nicht genannt.",
+   "e": "",
+   "tk": "ACA",
+   "x": "",
+   "r": "",
+   "s": 3,
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-27T16:15:45+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZkUtem9la0w1TEh2NG8xTzN5UWoxRjBUeW1qbldXT0tUeHdTLTlNd0JlQVBZdEJ1VDBSaUh4akpYYVRFbm1CczZFd3FOUlRTUVpVY1ZmTlVUT1hmU3VKWDlFdGxGQjBjSG9pSTcyMW03YTlITG1SdDFQZkN5UmR2c1lneDFIdllGWW5fSG1hNm0xZDM0M0l0MEQwNkNCc1dkOXpyNWZlZWUxT1hvdFJFb0Q4Ql84NU1mcndMOGN3YUJnU0U?oc=5"
   }
  }
 }
