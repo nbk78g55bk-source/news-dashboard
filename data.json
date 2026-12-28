@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T00:46:09.963972+00:00",
+ "aktualisiert": "2026-12-28T01:01:25.381193+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.101 $",
-   "delta": -0.4683868387351839
+   "wert": "49.205 $",
+   "delta": 0.006170036022473817
   },
   {
    "name": "Ethereum",
-   "wert": "1.574 $",
-   "delta": -0.3473170088687119
+   "wert": "1.576 $",
+   "delta": -0.007430766448817041
   },
   {
    "name": "Gold",
-   "wert": "3.633 $",
-   "delta": -0.3784229949447937
+   "wert": "3.636 $",
+   "delta": -0.29341463008045743
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.101 $",
-   "delta": -0.4683868387351839
+   "wert": "49.205 $",
+   "delta": 0.006170036022473817
   },
   {
    "name": "Ethereum",
-   "wert": "1.574 $",
-   "delta": -0.3473170088687119
+   "wert": "1.576 $",
+   "delta": -0.007430766448817041
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -0.4668925203681069
+   "delta": 0.011202510072320074
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,22 $",
-   "delta": -0.8773017453335807
+   "wert": "80,00 $",
+   "delta": -1.1491416059173143
   },
   {
    "name": "EUR/USD",
@@ -6688,8 +6688,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6709,22 +6710,25 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 28
+    "n": 29
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 8
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
