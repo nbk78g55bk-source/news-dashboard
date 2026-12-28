@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-28T14:16:30.042180+00:00",
+ "aktualisiert": "2026-12-28T14:31:27.727642+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "132,27 €",
-   "delta": 0.7848174822650433
+   "wert": "132,28 €",
+   "delta": 0.7962469240298642
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,98 €",
-   "delta": -0.46175977397968637
+   "wert": "44,08 €",
+   "delta": -0.2195632599561681
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.585 $",
-   "delta": -2.4119373501002164
+   "wert": "48.392 $",
+   "delta": -2.715179791795582
   },
   {
    "name": "Ethereum",
-   "wert": "1.543 $",
-   "delta": -3.129745321872959
+   "wert": "1.536 $",
+   "delta": -3.694005634819065
   },
   {
    "name": "Gold",
-   "wert": "3.608 $",
-   "delta": -1.0557477085413436
+   "wert": "3.609 $",
+   "delta": -1.0365522713138953
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.431",
-   "delta": 0.7113977888359102
+   "wert": "7.401",
+   "delta": -0.4093723808682115
   },
   {
    "name": "Nasdaq-100",
-   "wert": "28.004",
-   "delta": 0.49694147992906945
+   "wert": "27.790",
+   "delta": -0.7614965674294316
   },
   {
    "name": "DAX",
    "wert": "26.375",
-   "delta": 0.26545985860169097
+   "delta": 0.26279883018696104
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "16,90",
-   "delta": 14.035090067526834
+   "wert": "16,87",
+   "delta": 13.832660913560812
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.585 $",
-   "delta": -2.4119373501002164
+   "wert": "48.392 $",
+   "delta": -2.715179791795582
   },
   {
    "name": "Ethereum",
-   "wert": "1.543 $",
-   "delta": -3.129745321872959
+   "wert": "1.536 $",
+   "delta": -3.694005634819065
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -2.1387293455735006
+   "delta": -2.614105946131442
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,87 $",
-   "delta": -0.0741385208816503
+   "wert": "80,68 $",
+   "delta": -0.30890930956759544
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,118 @@
  },
  "items": [
   {
+   "id": "11c55f172e56aa9e",
+   "k": "finanzen",
+   "titel": "U.S. Natural Gas Futures Fall on Warmer Weather Forecasts",
+   "t": "US-Erdgasfutures fielen deutlich, nachdem kurz- und langfristige Wetterprognosen über das Feiertagswochenende wärmer wurden und den Heizbedarf dämpfen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_usnews",
+   "quelle": "WSJ USA",
+   "zeit": "2026-12-28T14:28:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "ffb26a3b469b07e2",
+   "k": "trading",
+   "titel": "Deep Read: Anfang vom Ende des Bitcoins? Was Experten für 2027 erwarten",
+   "t": "Der Bitcoin verzeichnet erstmals zwei verlustreiche Jahre in Folge. Die Kryptobranche diskutiert, was 2027 erwartet wird.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-experten-blicken-skeptisch-auf-die-entwicklung-der-kryptowaehrung/100274413.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T14:18:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "cd45c4399824874a",
+   "k": "trading",
+   "titel": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+   "t": "Strategy setzt seine Bitcoin-Käufe aus. Das Unternehmen hat 300 Mio. US-Dollar über Stammaktien eingesammelt und für 243 Mio. US-Dollar STRC-Vorzugsaktien zurückgekauft; 57,4 Mio. US-Dollar gehen in die Kasse.",
+   "e": "Strategy zählt zu den größten Bitcoin-Käufern, ein Stopp der Zukäufe fällt daher als möglicher Nachfrageausfall auf.",
+   "tk": "MSTR, BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-28T14:17:03+00:00",
+   "tag": null
+  },
+  {
+   "id": "e6638c0cb03fc01b",
+   "k": "welt",
+   "titel": "Slowakischer Regierungschef Fico trifft Putin in Moskau",
+   "t": "Der slowakische Regierungschef Fico hat erneut Kremlchef Putin in Moskau getroffen und dabei für engere Beziehungen zur EU geworben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-28T14:16:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "8b185fceedefc758",
+   "k": "welt",
+   "titel": "Kuba bricht diplomatische Beziehungen zu den USA ab – US-Diplomaten sollen Insel verlassen",
+   "t": "Kuba hat nach dem US-Angriff die diplomatischen Beziehungen zu den USA abgebrochen; US-Diplomaten sollen die Insel verlassen.",
+   "e": "Die Eskalation zwischen Washington und Havanna verschärft die geopolitische Lage, die auch an den Märkten aufmerksam verfolgt wird.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b3218065a25007e0a36deae/kuba-inselstaat-bricht-diplomatische-beziehungen-zu-den-usa-ab.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-28T14:15:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "ca30fa1262d2d5b8",
+   "k": "nrw",
+   "titel": "News, Nordrhein-Westfalen, Regional: Patient verletzt Pfleger in forensischer Klinik in Lippstadt-Eickelborn - tixio - Nachrichten",
+   "t": "In der forensischen Klinik Lippstadt-Eickelborn hat ein Patient einen Pfleger verletzt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzJHWUpxcDVfQkV1SE9UMFMxQW8wNnZrdmYwS0cxWUJKSkdIdHY4YUpZQTE4SzE2RC0ybFNpUGVyS2VJSEItclN4RjZEeGVYdE9kWGlIREtnUGpQc2N1X2M2bUl2VnVCT25yT2t4Zjkwc0ZBcU9iYWxPQWNzSXJVVFduY2xLM05Ya21DLTNFSDVPZ2pCcVl0cnhaNlg0UzhzVmlNcFhzNlU?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2026-12-28T14:15:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "ad4eee8c9a6a12a8",
+   "k": "finanzen",
+   "titel": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
+   "t": "Die deutsche Wirtschaft ist nach Jahren der Stagnation zuletzt wieder leicht gewachsen, eine spürbare Aufbruchsstimmung fehlt bislang.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-28T14:13:30+00:00",
+   "tag": null
+  },
+  {
    "id": "02094e02baabab88",
    "k": "deutschland",
    "titel": "Vermögen: Risiko Pflegeheim – wann Sie für Ihre Eltern zahlen müssen",
@@ -144,6 +261,22 @@
    "r": "",
    "link": "https://www.handelsblatt.com/finanzen/steuern-recht/recht/pflegekosten-wann-kinder-fuer-ihre-pflegebeduerftigen-eltern-zahlen-muessen/100246311.html",
    "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T14:09:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "b2d1d2ccdc33ddc0",
+   "k": "trading",
+   "titel": "Forafric Global Completes Acquisition of AL NASR, Putting Defense at the Center of Its Growth Strategy - Nasdaq",
+   "t": "Forafric Global hat die Übernahme von AL NASR abgeschlossen und setzt damit den Schwerpunkt seiner Wachstumsstrategie auf Verteidigung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQklzZ0stdnRfSE5RYklBY3pVQlpTQlpfZDZvS2I5RHJ5OGJHSHotY0JxRUJjejRZR3ZkX2JlRDZ1TGQxOEVib3g2bkV4THVPdlR1RTIwTGdGeWVJYUNEU0NJQmdwRXp1QVFRdDJ2Wl81b2J6ZVg5MUJhOXJBLWtEZC04UEdPdU8yLWxvckFYb2NvUjVUR0lRbUtWVmt4eHZRSTNBQ3VvSU1ZbHFNek5GdjZneWQzNDFoUGR2Rg?oc=5",
+   "quelle": "Nasdaq",
    "zeit": "2026-12-28T14:09:00+00:00",
    "tag": null
   },
@@ -176,6 +309,22 @@
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcFIyX0ZUZzF1WHBqNVdybTJLTjlPTEVpZUFQT2t6QS16Z1ZqTjQwT1cwMEJNdzdjbV9FOG1WRmdfOGRZci1uYjBoY0JVNHBMTEJLcGNJMzFjMFk1RGF4WTUxU3MtakVNS0ROME1qSkpOTnNxaWJGYkdTQkZLZ3drMlhOUmhvTUpWUTdYTDBCX0xLd0huRlRDYkVfSEZVWU1PdkxJbDAxQmh0dFNDUFE?oc=5",
    "quelle": "Ikz-online",
+   "zeit": "2026-12-28T13:59:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "50dd02f1f471c0d3",
+   "k": "trading",
+   "titel": "Sociedad Química y Minera de Chile S.A. Announces Credit Rating Update by Moody's - Nasdaq",
+   "t": "Moody's hat die Bonitätsbewertung der Sociedad Química y Minera de Chile aktualisiert.",
+   "e": "",
+   "tk": "SQM",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGVQWXJ3c1hKTE9FVGJRbnV2cll1bmZLVmtLUVA2aVRLaFlDUFVqRWgwSUpMcGhsZ0pXSjFxcHFCdU8tUGp6d1VJTjNmQkxJal9mREQwRUJRMDNpeWJrOFJTb3pBVm5wY1ZPWTE5R3Q1WG5XdjRnM0dYS1RGR2tXQmlEMmM1cFY4OC0wN2taNlA5WVE5ZUNVU21Pb21mNk1USFpaY2RoYjNUSU0?oc=5",
+   "quelle": "Nasdaq",
    "zeit": "2026-12-28T13:59:00+00:00",
    "tag": null
   },
@@ -225,6 +374,22 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ranE0NzlRa3h6MXh4dVQyYUtKQ2F3ZGMxU1JIYkc4Y3BVQmJETkZ1cHhoVjJub1BTdXNwVXdhZkxrMld4VXVjMjNoSGoyZ1U2cUVaMWVSRUhJelA1R213MEgzT0tKbTV1SW1TT2ljODNUVDBhb0tr?oc=5",
    "quelle": "WDR",
    "zeit": "2026-12-28T13:54:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "70dc779c72389141",
+   "k": "trading",
+   "titel": "Disney Aktie: Avengers fallen um 68 %, der Kurs hält - AktienCheck.de",
+   "t": "Laut Überschrift von AktienCheck.de sind die Avengers-Titel um 68 Prozent gefallen, der Disney-Kurs hält sich dennoch.",
+   "e": "",
+   "tk": "DIS",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3VCclFuREdUMEV6VTdNYXpVdDZQdFNuMlJWTjF4ODVpbnVESUszQUQzcGZnc3V1anRXSU1Kbm1aVnE5RTRweE8waG1oT293X0RDMzczRklLZWRSYXlUTU53b29yZEZPQkVDVlVrQmtwUnkwaXdwQm5DdVV2ZXpLVUx4QjZWelk?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-28T13:49:32+00:00",
    "tag": null
   },
   {
@@ -657,6 +822,22 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEFzUXRwTEstQkRlZTdiZU9WV3R0ZElOdG1TQUYzTVZPenpsNkVqWXdyNUlINlFhQ003RGUzcGVGdEZMTUxqcm1KWVUzeWlhYXIwSEZxQmN1TTdJZ3NJNllqMFJiME9jZlVsOEgzWlQ4NUpPWjlkSkVDTllnZWZrUWdYXzB2RlNDSHVGNkFZN1pPUm52SVR4cFN2QlY?oc=5",
    "quelle": "Fortune",
    "zeit": "2026-12-28T12:51:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "671f150303ad87c5",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen - Vierstöckiges Haus in Leverkusen eingestürzt - Suche nach Vermissten dauert an - Deutschlandfunk",
+   "t": "In Leverkusen ist ein vierstöckiges Haus eingestürzt; die Suche nach Vermissten dauert an.",
+   "e": "Ein Gebäudeeinsturz dieser Größe ist ein schwerer Vorfall; Zahl der Betroffenen und Ursache sind noch offen.",
+   "tk": "",
+   "p": false,
+   "s": 8,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWJIc1FvVVdqRGYtVmFjNUZZcmQ0MzRCY09sZHowY1FaQmFoYjBhMTRTWDlLVDd5ZW93V204R2hlRlRuVGMwLTc5MVJDSVBCZUJEMUFVYXZ4dW5Vbmh1Nl9VVmRCYnZja2pKM1hHa25VYWpOWl96eFFJMExSTEhSdWNMRWZsTGwwdUNKU1R1VmdNVjlBVjFYYTl2aFYwVEZPYlRhM0tGU25JNmtWeVY2RG9LM19oa0M1THc?oc=5",
+   "quelle": "Deutschlandfunk",
+   "zeit": "2026-12-28T12:50:50+00:00",
    "tag": null
   },
   {
@@ -6381,182 +6562,6 @@
    "quelle": "재경일보",
    "zeit": "2026-12-27T22:35:00+00:00",
    "tag": null
-  },
-  {
-   "id": "12598821fd3cf8c7",
-   "k": "welt",
-   "titel": "Nudifier-Apps: Kritik an Andreessen Horowitz trotz EU-Verbot - Dosya Haber",
-   "t": "Der Risikokapitalgeber Andreessen Horowitz steht wegen Investments in sogenannte Nudifier-Apps in der Kritik, obwohl die EU solche Apps verboten hat.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNckNXMGR3MmxjREhsall4S25VNmZpdG93NlRoQzBtN3JHaEpodEx5dDNVT2NobGhETVo2eG5wdjd0c1BreHJBcUhaakNHemt1VkdPVER4WnNsVTFtTmg1VG9jNmpKSnowcUQxY25MMC04WjI5bV9FVzU4V25FM2pDSzcxTVZNbEE0bE80bExMeUpxWEkzMUZ1WVVuMkVUTEhwUEhhcg?oc=5",
-   "quelle": "Dosya Haber",
-   "zeit": "2026-12-27T22:04:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "b619329248110f18",
-   "k": "trading",
-   "titel": "S&P 500 rebound puts a normal 2026 return within reach after a volatile quarter - PrimeXBT",
-   "t": "Der S&P 500 hat sich nach einem schwankungsreichen Quartal erholt, sodass eine normale Jahresrendite 2026 in Reichweite liegt.",
-   "e": "",
-   "tk": "SPX",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc0ozYXRmY1BSRUhRRW1VeThaS3VpZUFOaDJCSlo4NDJwTWZMYkp3MUFGaHVnejJERk9tMDNzb1FEcUxubXhCUm16RUFhZHNLY2FibXZaQmRaN0tJN3phQndiX2JJeWVIaWtMenRCdXBwVjlLOTRLZDhlU09FcHdmTWIzaHFBcmdCdmNsWEt1djczcjZpMWtMdmp1VGdmT0hPalpIZW9tVGM?oc=5",
-   "quelle": "PrimeXBT",
-   "zeit": "2026-12-27T22:01:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "705c680772f098ac",
-   "k": "usa",
-   "titel": "Trump says he won’t veto China chip ban — despite warning of ‘dangerous harms,’ including to Taiwan",
-   "t": "Trump will das Gesetz zum Chip-Verbot gegen China nicht unterzeichnen, es aber auch nicht durch ein Veto stoppen. Er warnt laut Meldung zugleich vor gefährlichen Folgen, auch für Taiwan.",
-   "e": "Die Entscheidung betrifft Exportbeschränkungen für Chips und kann Halbleiterwerte sowie das China-Geschäft der Branche berühren.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/27/us-news/trump-wont-veto-china-chip-ban-despite-warning-of-harms-including-to-taiwan/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-27T22:01:44+00:00",
-   "tag": null
-  },
-  {
-   "id": "fcd34855dd62c0d2",
-   "k": "finanzen",
-   "titel": "Goldpreis heute (28. Dezember): Gold steht vor einer Bewährungsprobe zum Jahresende. - Vietnam.vn",
-   "t": "Laut einem Marktbericht vom 28. Dezember steht Gold zum Jahresende vor einer Bewährungsprobe.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDQyellvNGFEbTgzMlZ5RWI3Sk9YUTBWTGRXeGQ5MmRpcGoxR3hyMWFkaC1fNmI2WFZOeGdGaER0czNPaWRzLU1IR3BLR2ZZX0V3RFNvZlVOVVU3cmdxNVlNbzRJUTJzRVNSVkNENnRTVkdyYXBDSGpDQzRXTkxNTXBQNHViNDBE?oc=5",
-   "quelle": "Vietnam.vn",
-   "zeit": "2026-12-27T21:54:08+00:00",
-   "tag": null
-  },
-  {
-   "id": "322a5698b431ab0b",
-   "k": "welt",
-   "titel": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
-   "t": "Trump warnt laut Bericht, eine chinesische Invasion Taiwans sei nach dem Beschluss des Kongresses zu Chip-Exportkontrollen unvermeidlich. Er sagte, das Gesetz könne zu einem Dritten Weltkrieg führen, werde aber dennoch in Kraft treten.",
-   "e": "Das Gesetz betrifft Exportkontrollen für Halbleiter und verbindet Handelsstreit und Taiwan-Konflikt, was Chipwerte und Lieferketten berühren kann.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-27T21:53:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "48d6330cdf554297",
-   "k": "finanzen",
-   "titel": "Trump calls Federal Reserve ‘biggest and most dangerous enemy’ - Crypto Briefing",
-   "t": "Donald Trump bezeichnet die US-Notenbank Federal Reserve als seinen 'größten und gefährlichsten Feind'. Die Aussage wird in einem Krypto-Medium berichtet.",
-   "e": "Die scharfe Kritik des US-Präsidenten an der Fed erhöht den politischen Druck auf die Notenbank, während mit Kevin Warsh ein neuer Fed-Chef im Amt ist.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzRDY2tIdHBlalgwZ21TYmV0ampIZmY1Njh3WHZZbklralg5VzUxMG1COFNmZnd5MnNIa2JpVjgyblVWSTVPMU42VVBHTVFrTmNfOXlGdmpZdEY3aG0ySkkwb28wejJRWGtpTlRfbmRZbk4xMnc1bGRvS19pVEpWaHowaXd0bHNfTkpzMEN3Y1U3Zw?oc=5",
-   "quelle": "Crypto Briefing",
-   "zeit": "2026-12-27T21:30:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "f6c0d7704ca835fa",
-   "k": "nrw",
-   "titel": "Absage für NRW-Stadt: Festival findet 2027 nicht im Ruhrgebiet statt - SauerlandKurier",
-   "t": "Das Festival findet 2027 nicht im Ruhrgebiet statt, wie der SauerlandKurier berichtet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM3pGWURaeEdHYjlkRGZ4SWVHdTAxNHRjVGtVaGJyQzFoOUpaeXQwWUQ4Tk5GN3l1WkFVYlBKNFk3S1VianRvdGJGQW1oRFRXZ1NlQk5MdWJjSXJ6emVaUVR2dUxIUldMZ3Q2cm5VWWZ6bGx0LXN3V2FaYmFxRXg1cGxXZFNjNkwwUjhCdmlDNmRLX2gzODFfampYYVFyOUtMRG5hSndCd3NVbXYzbENXTTh1UkxDMm1uLXpaYmNfbVp6M3pNOV9vamNVd3RhQ2l5cmc?oc=5",
-   "quelle": "SauerlandKurier",
-   "zeit": "2026-12-27T21:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d5eed9736cce90ac",
-   "k": "trading",
-   "titel": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-   "t": "Die Mining-Schwierigkeit von Bitcoin ist um 5,9 Prozent gesunken, 2026 ist damit erstmals ein Jahr mit einem Rückgang. Laut Luxor-Schätzung erreichten die Mining-Erlöse zuletzt einen Tiefstand, da immer mehr Miner auf KI-Geschäfte umschwenken.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-   "quelle": "The Block",
-   "zeit": "2026-12-27T21:20:35+00:00",
-   "tag": null
-  },
-  {
-   "id": "bfe2a575619ba4a6",
-   "k": "usa",
-   "titel": "Mögliche US-Invasion in Kuba: Ausgerechnet Trumps treueste MAGA-Anhänger stellen sich quer - Frankfurter Rundschau",
-   "t": "Auch Anhänger von Trumps MAGA-Bewegung stellen sich gegen eine mögliche US-Invasion in Kuba.",
-   "e": "Der Widerstand aus der eigenen Basis ist innenpolitisch bedeutsam, weil diese Gruppe Trumps Kernunterstützung bildet.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSkZSd2c0NE9qMVMtS2J0QXZrcFVJeHJQRTBVb2JPYTFmTTg5WkQzS0RNTTUxYkpMTFZKRS0wU0VLSEEtcTdkQnBJb3pIdWZRY24yMFFXbkl0UWpvXzBSWUUxYWlCa1RGRHpQRkxmUDFKLTdNU3NLVDg4UWdyTnI4V0JpQ010T2NDdWZrS0lUdHNVQ00yX29obWpPXzRuWTdhUmhTSg?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "zeit": "2026-12-27T20:47:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "9ba4f93836ce8a54",
-   "k": "usa",
-   "titel": "Warnung vor neuem Krieg: US-Abgeordnete warnen Trump vor Militärschlag gegen Kuba - RP Online",
-   "t": "US-Abgeordnete warnen Trump davor, einen Militärschlag gegen Kuba durchzuführen.",
-   "e": "Die Warnung kommt aus dem Kongress, während Havanna nach Truppenbewegungen eigene Vorbereitungen auf einen US-Angriff meldet.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcl9oNXNycXlPM3pOUWIyOGdGZF9kODlYeWZOQlNRX0dOcndWbzhlLU9idDFGRlo2Ri1lNXdSeDh3Mk5TUkgxalFoZXJoUE15cnhGYVdldVVnTXdBWWl3b2FTYmZuWEhYNmxoYUdmdFRyNE16SWJvejlDbnd4QlNFVDg0NlUwU0VoQk0xczRnLTZvX3hVOV9aRHJveGFpMGdEbi1rMG5DN0htaFh4?oc=5",
-   "quelle": "RP Online",
-   "zeit": "2026-12-27T20:44:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d0bebb9222478209",
-   "k": "usa",
-   "titel": "Democratic ‘blue tsunami’ sends ‘unvetted’ lawmakers to Congress next week — including one who had to Google his salary",
-   "t": "Vor der Vereidigung des neuen Kongresses in einer Woche gibt es Bedenken, dass einige demokratische Abgeordnete, die bei der Wahl im November gewählt wurden, nicht ausreichend überprüft wurden. Ein Abgeordneter soll sein eigenes Gehalt nicht gekannt haben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/27/us-news/democratic-blue-tsunami-sends-unvetted-lawmakers-to-congress-next-week-including-one-who-had-to-google-his-salary/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-27T20:40:35+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6579,7 +6584,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 9
+    "n": 11
    },
    {
     "name": "Welt",
@@ -6639,7 +6644,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 14
+    "n": 15
    },
    {
     "name": "Fox News Politik",
@@ -6660,7 +6665,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Decrypt",
@@ -6722,7 +6727,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 38
+    "n": 39
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6750,9 +6755,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
