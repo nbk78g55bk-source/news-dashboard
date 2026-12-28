@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T00:01:39.663516+00:00",
+ "aktualisiert": "2026-12-28T00:16:21.726626+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.233 $",
-   "delta": -0.14231094248760656
+   "wert": "49.046 $",
+   "delta": -0.6643767864987582
   },
   {
    "name": "Ethereum",
-   "wert": "1.577 $",
-   "delta": -0.036559593324285135
+   "wert": "1.573 $",
+   "delta": -0.4218765460712548
   },
   {
    "name": "Gold",
-   "wert": "3.640 $",
-   "delta": -0.18098421203406323
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
+   "wert": "3.634 $",
+   "delta": -0.34277432580813727
   },
   {
    "name": "Fed Funds",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.233 $",
-   "delta": -0.14231094248760656
+   "wert": "49.046 $",
+   "delta": -0.6643767864987582
   },
   {
    "name": "Ethereum",
-   "wert": "1.577 $",
-   "delta": -0.036559593324285135
+   "wert": "1.573 $",
+   "delta": -0.4218765460712548
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -0.23531514420566674
+   "delta": -0.7651425470825992
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,33 $",
-   "delta": -0.7413818150417195
+   "wert": "80,23 $",
+   "delta": -0.8649453880343216
   },
   {
    "name": "EUR/USD",
@@ -137,6 +132,22 @@
  },
  "items": [
   {
+   "id": "ecd8e0c1eac47b0a",
+   "k": "welt",
+   "titel": "Donald Trump geht erneut auf die Schweiz los - Nau.ch",
+   "t": "Der US-Präsident äußert sich erneut kritisch über die Schweiz.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2hUS0hjUWFzdlFyLXdKalFmTlNMWkZqS3hVVEpNSnI5ZEZZZGtXbGFQVWZWYlNPdENxbkk5Z04tSVVrT0QzdXQ1eTJrRFlRQ2duQTRhZ05PS3NrMkxvNVZWNFJZVVVpVXMydi1jVW1sTTBiYV9SS2wwYlF2cGcxbDBLM2hSVkJ0VldEUWZn?oc=5",
+   "quelle": "Nau.ch",
+   "zeit": "2026-12-28T00:10:42+00:00",
+   "tag": null
+  },
+  {
    "id": "915cdccff4938b10",
    "k": "usa",
    "titel": "„Über das ganze Land verteilt“ – Trump warnt vor Kubas Raketen und Drohnen",
@@ -150,6 +161,38 @@
    "link": "https://www.welt.de/politik/ausland/article6b31a101a11b8fcd3184b1af/kuba-ueber-das-ganze-land-verteilt-trump-warnt-vor-raketen-und-drohnen-des-inselstaats.html",
    "quelle": "Welt",
    "zeit": "2026-12-27T23:58:11+00:00",
+   "tag": null
+  },
+  {
+   "id": "c0455fd725adb2f8",
+   "k": "finanzen",
+   "titel": "Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions - WSJ",
+   "t": "Ölpreise geben im dünnen Feiertagshandel nach, könnten aber durch Spannungen im Nahen Osten gestützt werden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEE3NjAya25PcGZPVXBxelAyTkgyTDE5cHVyV2Zic0hkeERlc0JxSUxnaHAwNlgwZEI5V0UtSHpLaUc4TktJMVNpem82cXpDYWtKZzR2ZzdzUHNrVjNmTUtkTUM3U0QwNHY5SW00QlFFZkE2YWxCMDNVWEZEeWhvSnhIdEw5NFY0TTZOWHdMWHJJN0MxaHB0ZW83aE5Kb1JJLVN6ekpSQi1HQmNEOTBJak9YOG84OU9SYjdFWkhQVl9DaWtVMzFnWmhvQTVhQUk?oc=5",
+   "quelle": "WSJ",
+   "zeit": "2026-12-27T23:55:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "38fb6be31862b503",
+   "k": "trading",
+   "titel": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com",
+   "t": "Asiatische Aktienmärkte starten zurückhaltend, Bitcoin legt zu.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+   "quelle": "Bloomberg.com",
+   "zeit": "2026-12-27T23:28:53+00:00",
    "tag": null
   },
   {
@@ -710,6 +753,22 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82M3dWNmpFVEMzeHV1QU9fOGozdWpNTUZ5ZzRHeVNpNzdjU1Vqb3M1TW8zMkd4ZnVleVNHVFF1dnNGY3dkMDdMdjdqbjFPY3RTcXBlM0F4WWdzMEViN3FqMQ?oc=5",
    "quelle": "재경일보",
    "zeit": "2026-12-27T19:42:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "5acdbfa6fde6ba92",
+   "k": "finanzen",
+   "titel": "Gold, silver to remain volatile amid thin holiday trade; investors eye Fed minutes: Analysts - The Economic Times",
+   "t": "Gold und Silber dürften im dünnen Feiertagshandel volatil bleiben. Anleger warten auf die Fed-Protokolle.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQNzBFQUV4XzNoT0p3bHZ1WVZoNVZNVFU0XzBpN2xWMWlTOW80d09ZOVEwXzZxN2Z6VGJlZFNqYURkT3NzNUs2LVZueVlPbmxCa1JzanFyT2ZXNy1DTWphSVlZRUdpNm5xdnA4aUVuekhha3FZTWdxZDREZ2Y4UGotbVhYazhTT2pzMndDSjZwMHdTb25yRFdwQUVrQWpWdldQZDFDYVBxa0tiQmVxU3lESjlKdEtvWjZNaG1hUlFILVJYMjlOVGtHT2FrTzc0dEVGemQ5SzlkTElnZkNoMWtwSFRjekVPRnZVNElzT3hSa2NnR3NUelV4YzJXVDJYMzZhVEhVZzF5ekJ3SlhOLXdwWEgwM3RESXkxanlIQjR1NUhKcldC0gGqAkFVX3lxTE5lM083ZzhrYTktR1RJNDJKNlk1TndEOENqWVlrWTZzUFBQc0dTM2RJN1pjZXF6aU83cDFiQWdSQ3l1X2VXc1kwX216anJNeHN6N1VCX29mZFhFd0xxSGxLVmhRc0N5MFhmVlBacTdsS3RkZ0hROXZvYmdLbzM0OWdGNkNmenpYazJvRUJIRGlsaHBkSEhBRUl0empJNGgyc3pUVHRMNTg2VHBQNzVraEsxVFc4SzV1aE5SaDVlZTg4aTFOTV8tNlhxemQ0Tmg5djRvMXdtSHk3Y0VaZWlGMm5Wd0NCMjViUTVvV3FWQkd1MUd4czBxa3V5RlI4SlFvMTRQcHU5cE1TdnBJRHNfX0ZTLVNZYTVBb01wV2xKYktHakdNYkFNcnhiNXc?oc=5",
+   "quelle": "The Economic Times",
+   "zeit": "2026-12-27T19:35:36+00:00",
    "tag": null
   },
   {
@@ -6480,70 +6539,6 @@
    "quelle": "DD News",
    "zeit": "2026-12-26T19:23:40+00:00",
    "tag": null
-  },
-  {
-   "id": "f933005af93f1834",
-   "k": "finanzen",
-   "titel": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q - DD News",
-   "t": "Asiatische Börsen verzeichneten eine Erholungsrally. Die Schlagzeile nennt zudem eine Zinserhöhung der Fed und eine Nvidia-Quartalsmeldung (10-Q); beides ist aus dem Vorspann nicht eindeutig belegt.",
-   "e": "Die Angabe zur Fed-Zinserhöhung widerspricht älteren Berichten über eine höhere Zinsprojektion, daher ist eine Bestätigung abzuwarten.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRHVoU1MwYTFnNy1kTlJQN3pVeU9Db1lCZE5mRkQ4UlFYWjlZaHRBQlZMcHVCcEtpNExqNmFNM0FnOGc0VVo2WndTYW5RTFc1NFltM01JTmkySEVQZkRhdUpfc3Zwck9IQjl4YjNlMkc0eVdFdWtWZl96dUNncEZoME9JYUVoX0x6S2psV0VDYWNiZw?oc=5",
-   "quelle": "DD News",
-   "zeit": "2026-12-26T19:20:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "f28693dc7b7f987a",
-   "k": "trading",
-   "titel": "S&P 500 2027 Prognosen: 7.700 bis 9.000 nach 7.431 Schluss - FinanceFeeds",
-   "t": "Prognosen für den S&P 500 im Jahr 2027 liegen zwischen 7.700 und 9.000 Punkten. Der letzte Schlusskurs lag bei 7.431 Punkten.",
-   "e": "",
-   "tk": "SPX",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQjllTWpKUnBLamJldVRlV3JMVjh1SEJ1MlZYYVY1WHMzYzVKMEExSlhKaWhYSl9yaXJYYm1qOTRZbzdzYWZtNzhtbnROTUxGdjRSOHZHNUdLZjVSbksxLXRmYnJCN2pTQVRrTm93bVhCN3VwTk83WEJsYzdBeW5UcWF3eDFocmJxLXFNag?oc=5",
-   "quelle": "FinanceFeeds",
-   "zeit": "2026-12-26T19:20:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "b53e1fa3fa034339",
-   "k": "trading",
-   "titel": "MSTR Aktie: Strategy's 855.000 BTC 22 Mrd. unter Kosten - FinanceFeeds",
-   "t": "Strategy hält laut Meldung 855.000 Bitcoin, deren Wert rund 22 Milliarden Dollar unter den Anschaffungskosten liegt.",
-   "e": "",
-   "tk": "MSTR, BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY1RxQTdLVi1nS0VUTk9KQTNXYWprLUVuT2hRR3ZkUl85S3lvQ2FPemhWZkxWdDFyckJMWnNFUXY4TTY1aUllRmxFN1d1bWlUd1Q0OThKS3EtLTFUb0h0ZFo3OWtHQm5tOFhSQ1BZT2N3eVJqVGhHaXE5bmlUU2Ixaw?oc=5",
-   "quelle": "FinanceFeeds",
-   "zeit": "2026-12-26T19:20:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "582f109f833e720f",
-   "k": "deutschland",
-   "titel": "Verhaltensforschung: Der Mensch ist netter, als man denkt",
-   "t": "Laut einem FAZ-Bericht zeichnen aktuelle Studien ein optimistischeres Bild menschlichen Verhaltens. Die Deutschen beurteilen ihre Mitmenschen dagegen besonders skeptisch.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/inland/forschung-kooperation-liegt-in-der-natur-des-menschen-accg-201759505.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-26T19:15:22+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6693,9 +6688,8 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
@@ -6704,15 +6698,13 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 29
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6726,14 +6718,13 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 24
+    "n": 22
    },
    {
     "name": "Google News Fed",
@@ -6741,7 +6732,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
