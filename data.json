@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-28T16:31:59.767026+00:00",
+ "aktualisiert": "2026-12-28T16:46:08.377168+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "132,28 €",
-   "delta": 0.7924371101082572
+   "wert": "132,22 €",
+   "delta": 0.7505291569705363
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,15 €",
-   "delta": -0.07696157412923066
+   "wert": "44,13 €",
+   "delta": -0.11091435646898296
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.266 $",
-   "delta": -3.1857733769534353
+   "wert": "48.392 $",
+   "delta": -3.008260207629423
   },
   {
    "name": "Ethereum",
-   "wert": "1.534 $",
-   "delta": -3.80752884778656
+   "wert": "1.539 $",
+   "delta": -3.501879841460881
   },
   {
    "name": "Gold",
-   "wert": "3.606 $",
-   "delta": -1.1078496095872192
+   "wert": "3.598 $",
+   "delta": -1.3436792669528241
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -50,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.396",
-   "delta": -0.46427802395038187
+   "wert": "7.397",
+   "delta": -0.4564728099828219
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.765",
-   "delta": -0.8509389273679946
+   "wert": "27.776",
+   "delta": -0.8137293058340878
   },
   {
    "name": "DAX",
-   "wert": "26.463",
-   "delta": 0.5987726748911681
+   "wert": "26.442",
+   "delta": 0.518789763683003
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "16,23",
-   "delta": 9.514172295618973
+   "wert": "16,15",
+   "delta": 8.974361218376226
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.266 $",
-   "delta": -3.1857733769534353
+   "wert": "48.392 $",
+   "delta": -3.008260207629423
   },
   {
    "name": "Ethereum",
-   "wert": "1.534 $",
-   "delta": -3.80752884778656
+   "wert": "1.539 $",
+   "delta": -3.501879841460881
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -3.2768335396826256
+   "delta": -3.0991779897377283
   },
   {
    "name": "Rohöl WTI",
-   "wert": "79,67 $",
-   "delta": -1.556901396792898
+   "wert": "79,64 $",
+   "delta": -1.5939704686906864
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,102 @@
  },
  "items": [
   {
+   "id": "ffec09cd930dd2bf",
+   "k": "deutschland",
+   "titel": "Zweitwohnungssteuer erhöhen, Rekordniveau bei Grunderwerbsteuer – neue Details über Pläne in Berlin",
+   "t": "Die designierte Regierung in Berlin plant laut einem Bericht eine Zweitwohnungssteuer von 25 Prozent der Nettokaltmiete. Auch bei der Grunderwerbsteuer ist ein Rekordniveau im Gespräch.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/article6b3285d75a25007e0a36ebce/rot-gruen-rote-regierung-zweitwohnungssteuer-erhoehen-rekordniveau-bei-grunderwerbsteuer-neue-details-ueber-plaene-in-berlin.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-28T16:38:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "74b866ba96975e90",
+   "k": "finanzen",
+   "titel": "Cybersicherheit: Karten und Online-Zugänge teils gesperrt: Hackerangriffe auf Finanzfirmen sorgen weiter für Störungen",
+   "t": "Mehrere Banken und Finanzdienstleister waren über die Weihnachtsfeiertage Ziel von Cyberangriffen. Karten und Online-Zugänge waren teils gesperrt, in einigen Fällen dauern die Störungen an.",
+   "e": "Cyberangriffe auf Finanzdienstleister können Zahlungsverkehr und Kundenzugang unterbrechen und sind damit ein operatives Risiko für die Branche.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-hackerangriffe-auf-finanzfirmen-sorgen-weiter-fuer-stoerungen/100280638.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T16:35:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "26e1be0854e80c5c",
+   "k": "welt",
+   "titel": "Putin telefoniert mit Stubb – und räumt „technischen Fehler“ bei russischer Rakete ein",
+   "t": "Putin räumt im Telefonat mit dem finnischen Präsidenten Stubb einen „technischen Fehler“ ein. Die abgeschossene Rakete im finnischen Luftraum war laut Bericht russisch.",
+   "e": "Das Eingeständnis eines Fehlers durch Moskau ist ein neuer Schritt in einem sensiblen Vorfall an der NATO-Ostflanke.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b32895dd4ca574e749cc8bd/russland-putin-telefoniert-mit-finnlands-praesident-stubb-und-raeumt-technischen-fehler-bei-russischer-rakete-ein.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-28T16:35:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "61078f5c16ae5872",
+   "k": "deutschland",
+   "titel": "Sanierung: Die Deutsche Bahn steckt mehr als 20 Milliarden Euro in die Schienen – und warnt",
+   "t": "Die Deutsche Bahn investiert so viel wie nie in das Schienennetz, mehr als 20 Milliarden Euro. Die Bauarbeiten belasten laut Bahn die Pünktlichkeit.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutsche-bahn-mehr-als-20-milliarden-euro-fliessen-in-das-schienennetz-201809561.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-28T16:33:37+00:00",
+   "tag": null
+  },
+  {
+   "id": "9ffe27d7044573b1",
+   "k": "usa",
+   "titel": "Militärschlag: Nach US-Angriff: Trump kündigt Gespräche mit Kuba an",
+   "t": "Nach dem US-Angriff auf kubanische Militäreinrichtungen kündigt Trump Gespräche mit Kuba an. Havanna spricht von einem Völkerrechtsverstoß, Trump warnt vor einem Gegenschlag.",
+   "e": "Die Ankündigung von Gesprächen ist eine neue Entwicklung nach dem Angriff und offen, ob die Lage eskaliert oder sich entspannt.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/militaerschlag-nach-us-angriff-trump-kuendigt-gespraeche-mit-kuba-an/100280556.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T16:33:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "ee6d13f03eb200b5",
+   "k": "trading",
+   "titel": "Kryptomarkt 28. Dezember 2026: Bitcoin-Kurs aktuell: Mt. Gox und Fed-Protokoll im Fokus - Finanzen.net",
+   "t": "Der Bitcoin-Kurs wird im Zusammenhang mit Mt. Gox und dem Fed-Protokoll beobachtet. Die Meldung gibt einen Überblick über den Kryptomarkt zum Jahresende.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUldPcjZqM1ZkRF9zTng4dFB2eGE1ai1ra0MyUGxxQmZpdVdNRkprdDdidi15MHczc3hmU1hlQUs3NHkzRjlpMlhMNGhmdDVnb0lGQnhwc2hmMXRpaFdEUnRTZHNRMm9SRm4wQ0ZKZkxsOHFMRWk2T1N2Y0VyZlR2TlY0UWVmNHNiaHRob3FaaFl4WnpLNHhyS2xYUmpUeUQycGJNaW83WFU3QW5vNVFYV2d0NDJRc2pSeTcxbkFlbk13bzRSczlCT2owVjVGQk9U?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T16:30:00+00:00",
+   "tag": null
+  },
+  {
    "id": "73fb243d86703d66",
    "k": "trading",
    "titel": "Die «Lex Nvidia» eröffnet im Konflikt zwischen den USA und China eine neue Front",
@@ -161,6 +262,22 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVkFpR1JlRC1fQjRIaU9pcGdTdXpQSHRQYkZ4a2s4U09leTZnTkRGSlNHVXNTT2laX3BUYnYxME1lbWt3NU96VEY0UmtQNjFEMEJweWQwd1YtYmJkRnNKSS1CUXdUdzBpVWF6WjJZQVBKSUpZa19QR2ZxNU1vd1F1UEphU1pMclBHNGxMSkx6YUJsMkg1SnI5QTJJWnE0bl9QbWs1aHZxZVktWFlpLW1Oai10ZkVJM1FrZmc?oc=5",
    "quelle": "n-tv.de",
    "zeit": "2026-12-28T16:24:48+00:00",
+   "tag": null
+  },
+  {
+   "id": "422692a254e4ba88",
+   "k": "trading",
+   "titel": "Die wichtigsten Kryptos: Bitcoin, Dogecoin, Ethereum am Montagnachmittag - Finanzen.net",
+   "t": "Bitcoin, Dogecoin und Ethereum werden am Montagnachmittag im Marktüberblick genannt. Die Meldung enthält keine klare Ursache für Kursbewegungen.",
+   "e": "",
+   "tk": "BTC,DOGE,ETH",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWkxHLU5SdjR4c0tBbHpaelpaTmpQU3ZVVkQ0bXhnOFhSbjE3WlBMT3FGRGJqLWRyVVFJQ1E3eXZJNmFTQTdkRTZBdlZfaGdIQnB0V1o2Y0VMSXBkbDc2cld0QVVLYU1ZMHEtbnBQQ19kamRpa1F2enVTM2d0RkM1eXlBa1EyVTY5aFYxbWRQX2JmX3NoRTI1T19BdjlZalEyb1dBcGlMUQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T16:23:14+00:00",
    "tag": null
   },
   {
@@ -465,6 +582,38 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1JELWVORzNCWVpTNERWQjJFdG41dWw4aFg3eGhDdnR6U0Nzcld5VkNLdVFlQVBpU2lCTS1qVFV3d1hDRDR4TFlmTE03aFNrWjQ3VXVabmJPMzU3TmxpMk5ZOEVfaGlkTFdiZ2djWHZfWHNXTGhYVXUtYlNkSFFtYmZkWXNfdzQ4Sk50ZTJNdlhDLW10d0JwWFRrdkRqS1lIdTZVZFh5Rkxfd1pUOUtZ?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-28T15:44:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "c27df5c684f87491",
+   "k": "trading",
+   "titel": "Galaxy Digital Aktie: 445 Millionen Dollar Altschulden bezahlt – reicht die Kasse für Helios? - AktienCheck.de",
+   "t": "Galaxy Digital hat nach Angaben der Meldung 445 Millionen Dollar an Altschulden bezahlt. Es wird gefragt, ob die Liquidität für das Projekt Helios ausreicht.",
+   "e": "",
+   "tk": "GLXY",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMDJFalNuMHBtOXQ2SE82MnJkVnRFNVJmWlpQZjVibFBsS3ZxNjh2SnZBSVVTWU1QR2NuRmxrYTlOTWpsUlMzLWMtOWFISF9idko4cEl3cjV4NC1CWF9JZ2I5czZLbHJaSUxfUlhQT0hnZ19qN0g3OWx1YkFZRDVzLW1LakRmSmNRakNUeUt3b1MtZThMU1hZUWJCckNUTnhxNFBYNjZ5SDdkcDA?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-28T15:44:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "cafec618f7d92d91",
+   "k": "trading",
+   "titel": "Riot Platforms Aktie: 573-Millionen-Kredit läuft am 31. Dezember aus – wer löst die Brücke ab? - AktienCheck.de",
+   "t": "Ein 573-Millionen-Dollar-Kredit von Riot Platforms läuft am 31. Dezember aus. Die Meldung thematisiert, wie die Finanzierung abgelöst werden soll.",
+   "e": "",
+   "tk": "RIOT",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEh2eE1yNHg0UUdaSG5ZZWc3QV9kdjFiZ05mamM0YXMwUnZZT2xHSE9LcEkwbExQZ3ZNbElmaUFVckdxdHNPOEFYUmpieHdJOS05LWRib21kbWZxcjNPMjkxWG40Nm4xalpUQWdCNHQ1UkFLa0dzdGZ5UVVCdnJLeEJuNXZPZjdwX2doanVBNGFMR2ZTVzZtbldGU3NIQzZXSUpPQjBrSnE0d3BpZ1E?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-28T15:44:40+00:00",
    "tag": null
   },
   {
@@ -815,6 +964,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGJMdnlyRFQ2bUpuT0h3Z040NUFnS3FZX3FnRTBMd241RExCb245cWNIWVRwY0ZJM0FoVWthYkJ6M2FqbXBDbWMzWUNWV2h1UEYwem5ldlNnUzFBMUdFcWtFMW56OWVHc091VkxrdUQwWDBrV2xWOXNiVzlJdVJxNDFYV2ppaTNhT3RHUUVIWVJzTG9YZ0I4b1FxVkE?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T15:08:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "556a31e3f49211ec",
+   "k": "trading",
+   "titel": "Plug Power Aktie News: Plug Power am Nachmittag mit negativen Vorzeichen - Finanzen.net",
+   "t": "Die Plug-Power-Aktie notiert am Nachmittag im Minus. Eine konkrete Ursache nennt die Meldung nicht.",
+   "e": "",
+   "tk": "PLUG",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTzd2VXJRZzBraXZvYTNYcmJ3ZTNIbXA1bk44NzMzWlBRRjFYSjhYdHhGdjZ1aFJYXzRBNzRjY2NsRjBuNDFZZzBzYklGVHVCUndiemVDZlYzYjY4dUxtSWd2THNOazVqOUhmUEh4QU82NWpxb0F6S29ad25UTU5TUHd5VXZfWXUwNWFZTERNSVZDYWxzelE?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-28T15:08:32+00:00",
    "tag": null
@@ -3299,6 +3464,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVVZVUUhINXRpSktjS0tYeVNqZnh1WGJwREkxS0hKcEkxMDV6ajRralVldXdwaXQ3aDB4dEFCZnJoT1U1aWF1XzNsZnBCdE81RDVDWXJSTVdkWlNxM0wweHlJWDhBcGE2OHdsbGRsMV9HZkR6eG1wRU9ucmMzM2plZzdTb2J0T3duSWhUbDF3dzZndXdDdmFHbEZLTEgzXzV0Zi00?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T11:04:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "643593b4c8e038b8",
+   "k": "trading",
+   "titel": "Home Depot Aktie News: Home Depot am Mittag nahe Vortagesniveau - Finanzen.net",
+   "t": "Die Home-Depot-Aktie notiert am Mittag nahe dem Vortagesniveau. Eine konkrete Ursache nennt die Meldung nicht.",
+   "e": "",
+   "tk": "HD",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQajhlUkJGTnNibFU5RC1vbjFHYk1LcVlZUVdOSWZkT0NJUThMRFpYQXZKY1RTSy1CVUd2aVctVUNYN1BEd3hvY21uYU1lVE1xNUdlanB2VjBYOGlSX2YzN2l1WG1QbXN1ZDlNa21ZZ29fY3k5MkUxNFdUNGViY3NzMGZhcWQ2MjhXRS1kX2hzT3F2eGhzWGc?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-28T11:04:38+00:00",
    "tag": null
@@ -6380,182 +6561,6 @@
    "quelle": "Tagesschau",
    "zeit": "2026-12-28T05:29:22+00:00",
    "tag": null
-  },
-  {
-   "id": "99da0b6290b57ad0",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen - Mehrfamilienhaus in Leverkusen eingestürzt – elf Vermisste - SRF",
-   "t": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen werden nun elf Menschen vermisst, zuvor waren es zehn.",
-   "e": "Die Zahl der Vermissten ist gegenüber den ersten Meldungen gestiegen.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT09MSXVzYlVEWVJpaWFiQ0l5XzhpUXhrLTZtZ3h5VlFGVzdDczhpRzF0VmNYaUVoSTFCanBySWtHZlZMQllBSFppS3VUNzVQWXVwUlFmT0ZQNFRNeVUtSXZFRlZSclZhX3NIc3ZCY3hFME0wbC0tYi1nTGwwWXlZay1oT0p1bWlxSHFqUTdOX2hLYVJKXzN4YVBmZGJNeXpuNEFBckNhRVg1bVdueDl3ZzdVeld1UQ?oc=5",
-   "quelle": "SRF",
-   "zeit": "2026-12-28T05:23:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "d4e571c8024b9ff9",
-   "k": "finanzen",
-   "titel": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down - myMotherLode.com",
-   "t": "Asiatische Aktien und US-Futures geben nach, während die Ölpreise zum Jahresende steigen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbXV6Y3gzSFNmTnZYSG9rVHVDUnFfUmxFV1VpNERiUUVYMHdXRWhSUE9QTlpNZGxEakw1WEQ1YzRMY3BvVEl5OHJqUjlHVUJuOFZiTXRCS0pDRXl6VkdWVzdCaW1yTHc4dkkzdlNHMkgxZVJJTHVjdXF1U25qSnZjb2VDNlMwUk1TR2lNM3pLRG9HcUI0WXZXZ25qdWtsekY4WVVRWGF3V1lWeldtNG9zR295Sk5UOFlYVnhaYWs4SU9DOVAyS3hURTVKVTE4UTdubjRucWpB0gHbAUFVX3lxTE9pTjhqazdOd2tYaWhZVGtqd3dkWGxGTk01WFFPR0kzRVhwc1lJbWE5Vml5ZVJyYnVXVUdvcmhpSnIwYWFkQ3phYjBBS2xLeUVjazBWVXdxWGNzOElPMURpRXE3cHJhc3RQVDRTZk0wSnVBSUhOQk5KVHR2NHNIUFR6ejNBb0dPS3BQZGphOFFsY0lwNlNfQUJaU0c1dENJZVk2Q183ODJNMTkzYmVTUFJOX0Nac0xhRkt2OTlDSXl1emZXd3BlcTczV0kzeEJIa01hbWo2V1NwS3poRQ?oc=5",
-   "quelle": "myMotherLode.com",
-   "zeit": "2026-12-28T05:18:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "59893c9a89196e2f",
-   "k": "trading",
-   "titel": "Krypto Airdrops KW 53/2026: StandX, Extended, Variational - CryptoTicker.io",
-   "t": "Wöchentlicher Überblick über Krypto-Airdrops der Kalenderwoche 53/2026, unter anderem zu StandX, Extended und Variational.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVjQ5ajhZTFIwSTNnQmxoUTAyZVd1Ykh2S010dC0wTmtNTldNUG9WQzdTeWdnVFhGdVgwUmFjaFRxUGliWXNCT01qUzZYQUxIMkhuVzJua0d0ZmF0NUY5R01Dc1o0QXhsbUUzRzVsX1U0cWgyNVMyaTBxaFFPd3R4WkRiekg2QkNVajhF?oc=5",
-   "quelle": "CryptoTicker.io",
-   "zeit": "2026-12-28T05:17:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "c10dfee6306199e6",
-   "k": "deutschland",
-   "titel": "Steigender Mindestlohn: Minijob: Diese Änderungen kommen 2027",
-   "t": "Ab Januar 2027 dürfen Minijobber monatlich 633 Euro verdienen. Die jährliche Verdienstgrenze ändert sich entsprechend.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/steigender-mindestlohn-minijob-diese-aenderungen-kommen-2027/100263626.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T05:12:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "cb977d8a41715712",
-   "k": "trading",
-   "titel": "Bitcoin-Mining-Schwierigkeit steuert auf ersten Jahresrückgang seit dem Start 2009 zu - CoinDesk",
-   "t": "Die Mining-Schwierigkeit des Bitcoin-Netzwerks steuert auf den ersten Jahresrückgang seit dem Start 2009 zu.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNHRWdTQ4OHFnSTNaamFoY1lqYkRNRXYxaVBYSmtPbTUwT1pKY0ZROFg4M3JKZUFRR3lxWjIyQkVLS1ZYcHI5a0NsQko4dUdGVE9xRmVTcnIwUXJWZV9WY2FuM2lXVXViUm5rWjVXbUFSQVNzVk9Vd01zSUI3cGFqWnpjY2dxRFl3WVdyQXpoV0NWbHJndWpuN2FhUHptU2dHWkVPTkRWSTBrZFVuNE01Z2RONmQ2VVRGZXBLbjJUbFEySUM5aFRaZA?oc=5",
-   "quelle": "CoinDesk",
-   "zeit": "2026-12-28T05:11:54+00:00",
-   "tag": null
-  },
-  {
-   "id": "010b477d260cc6b7",
-   "k": "deutschland",
-   "titel": "Die bisher detaillierteste Deutschland-Karte – Ist Ihre Gemeinde eine Gewinner-Region?",
-   "t": "Das Bundesinstitut für Bauforschung hat Daten zu Einwohnern, Arbeitsmarkt und Wirtschaft in über 4600 Gemeinden in interaktiven Karten veröffentlicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/finanzen/plus6a670ced36ccf40cc9c50edf/detaillierte-deutschland-karte-ist-ihre-gemeinde-eine-gewinner-region.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-28T05:06:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a7415b4cfd305665",
-   "k": "welt",
-   "titel": "Ermittlungen bestätigen russischen Marschflugkörper in Finnland",
-   "t": "Ermittlungen bestätigen, dass der in Finnland gefundene Flugkörper ein russischer Marschflugkörper ist.",
-   "e": "Ein russischer Flugkörper auf finnischem Staatsgebiet betrifft ein Nato-Mitglied direkt und berührt die Spannungen zwischen Russland und dem Westen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1707456.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-28T05:02:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "75bc6ab699d164de",
-   "k": "nrw",
-   "titel": "Drogenkriminalität in NRW: Harte Drogen in NRW auf dem Vormarsch - Kölnische Rundschau",
-   "t": "Laut Bericht gewinnen harte Drogen in Nordrhein-Westfalen an Bedeutung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSkhudlZza256UF9RUnRISnQxaUJValhxRWxrTXVmYUJjVUh6SW9UMy1sdk5ITDZVWGhybHNRVU13UzRMc0M0VHI5clByY1NOSWhYQll2YmR5Wm4zSURjX3E0R0JncDBrQ21JeHlidzFoYjZkaXl4WVZSRFFlY2RCVGVWUENxU2NCUVoyZlYxUWVPdWpHV3RhMDVnanlaT2ZqU0hlZ0czX1g?oc=5",
-   "quelle": "Kölnische Rundschau",
-   "zeit": "2026-12-28T05:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "989c286e6e90f248",
-   "k": "welt",
-   "titel": "Kasachstan und USA unterzeichnen Abkommen zu kleinen modularen Reaktoren, Gebührenerlass für Staatsluftfahrzeuge und ein KI-Rechenzentrum mit 100 MW - Avi-Go",
-   "t": "Kasachstan und die USA haben Abkommen zu kleinen modularen Reaktoren, einem Gebührenerlass für Staatsluftfahrzeuge und einem KI-Rechenzentrum mit 100 MW unterzeichnet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15dEZTSVVjOXNVZUF4TlFNRmtrOFZKTWpyS3lSRVRwa0swVmx1LWlEb2FMTGw4VVhZX05fTTVvN2tYR3Z2TWF1Z2RRSFh6S2wxYXc1SGNqNkl2YmVzTnpEMkFfcjRhSE1rWXN3RlljYl81QjFjZzJVZU53RFJrZw?oc=5",
-   "quelle": "Avi-Go",
-   "zeit": "2026-12-28T05:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "39633916737a2542",
-   "k": "welt",
-   "titel": "Israel dementiert Beteiligung nach Explosionen in Beirut",
-   "t": "Israel weist nach Explosionen in Beirut eine Beteiligung zurück. Die Ursache der Explosionen ist laut Meldung noch nicht geklärt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/video/video-1707462.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-28T04:59:16+00:00",
-   "tag": null
-  },
-  {
-   "id": "b3af50c5244dadad",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Wohnhaus in Leverkusen eingestürzt - Evakuierungen laufen - inSüdthüringen",
-   "t": "Nordrhein-Westfalen: Wohnhaus in Leverkusen eingestürzt - Evakuierungen laufen inSüdthüringen",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS0pOWEtWWFdzRDgzcXV1RFYxU29YaXRxV21WdDFnbmxaUjJLS3czRXc5eW1KZGhpZGw0WEh3a0dNUmlfUlpKd1RlTjNjNU9HVFYxTVVRaEdIclVOVS1yY28zTk5peU50ei1qaHJUdVNlWFd6ZFJTM2laaFA5NE92bm8yVGUtZGMydjJVamZUaXp3RzRXb0czUGE5NG81bTJrQjJ0d3Bfd0E2ckJEeDdFYTJyT1QtSzAxbTlyRjQ5QjFTVzctWXhwQUd4NVlJTlQyWUlQSFB1TUZxbUZ5aWlDOGE4amZ3LW5KanZ3T0VB?oc=5",
-   "quelle": "inSüdthüringen",
-   "zeit": "2026-12-28T04:55:33+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6563,12 +6568,12 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 38
+    "n": 37
    },
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 9
+    "n": 8
    },
    {
     "name": "Tagesschau Ausland",
@@ -6588,7 +6593,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "FAZ",
@@ -6705,9 +6710,8 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
@@ -6722,7 +6726,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 39
+    "n": 37
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6750,9 +6754,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
