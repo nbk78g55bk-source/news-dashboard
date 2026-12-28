@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T20:31:18.938390+00:00",
+ "aktualisiert": "2026-12-28T20:46:03.564123+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.716 $",
-   "delta": -3.0550052547825484
+   "wert": "48.580 $",
+   "delta": -2.710380596879312
   },
   {
    "name": "Ethereum",
-   "wert": "1.555 $",
-   "delta": -3.309396150941102
+   "wert": "1.552 $",
+   "delta": -2.907315837596709
   },
   {
    "name": "Gold",
-   "wert": "3.604 $",
-   "delta": -1.157209305314899
+   "wert": "3.605 $",
+   "delta": -1.1544670999967033
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.419",
-   "delta": -0.16619959398220807
+   "wert": "7.413",
+   "delta": -0.2408874172925235
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.894",
-   "delta": -0.38985743765238556
+   "wert": "27.868",
+   "delta": -0.48231370551556907
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "15,55",
-   "delta": 4.92577813905577
+   "wert": "15,54",
+   "delta": 4.858301754400407
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.716 $",
-   "delta": -3.0550052547825484
+   "wert": "48.580 $",
+   "delta": -2.710380596879312
   },
   {
    "name": "Ethereum",
-   "wert": "1.555 $",
-   "delta": -3.309396150941102
+   "wert": "1.552 $",
+   "delta": -2.907315837596709
   },
   {
    "name": "Solana",
-   "wert": "60 $",
-   "delta": -2.4970262932340352
+   "wert": "59 $",
+   "delta": -2.361285237574144
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,33 $",
-   "delta": -0.7413818150417195
+   "wert": "80,26 $",
+   "delta": -0.8278763161365332
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,54 @@
  },
  "items": [
   {
+   "id": "1c4815cc7ae56899",
+   "k": "welt",
+   "titel": "1912 geboren: Älteste Französin mit 114 Jahren gestorben",
+   "t": "Madeleine Dellamonica, die älteste bekannte Französin, ist im Alter von 114 Jahren gestorben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/gesellschaft/menschen/madeleine-dellamonica-aelteste-franzoesin-mit-114-jahren-gestorben-201811216.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-28T20:38:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "41fc0359f9fa0a17",
+   "k": "deutschland",
+   "titel": "Sparprogramme: Jetzt müssen die Manager um ihren Job fürchten",
+   "t": "Viele deutsche Konzerne bauen die über Jahrzehnte gewachsenen Hierarchiestufen ab, weil sie sich diese nicht mehr leisten wollen. Dadurch geraten Manager um ihre Posten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jetzt-muessen-die-manager-um-ihren-job-fuerchten-201796246.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-28T20:32:19+00:00",
+   "tag": null
+  },
+  {
+   "id": "62d26e105e59d272",
+   "k": "welt",
+   "titel": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+   "t": "China hat einen Gesetzentwurf mit 81 Artikeln vorgelegt, der Sicherheitspflichten für die Entwicklung und den Einsatz von KI festlegt. Offen bleibt, wie weit die Verantwortung der Entwickler reicht, wenn Modelle im Ausland heruntergeladen und verändert werden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-28T20:29:52+00:00",
+   "tag": null
+  },
+  {
    "id": "3714a5363198b053",
    "k": "usa",
    "titel": "Diese Waffen wollte Trump in Kuba zerstören",
@@ -150,7 +198,8 @@
    "link": "https://www.welt.de/politik/ausland/plus6b32b7542fe7910fa7981875/us-militaerschlag-diese-waffen-wollte-trump-in-kuba-zerstoeren.html",
    "quelle": "Welt",
    "zeit": "2026-12-28T20:11:13+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "ffe619cd4b05103f",
@@ -3040,6 +3089,22 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLW1lYkNrc2hMMTVURnAwX04teWtfeUZ5VFdXcnJBd3JTZWhmb28zLTdxZ3VfM3ltelpZWER0ajdkb2VLUmVsNnJuTUNUaHg0QU5BcVpIMDRCTVdZaUZoYi1VNzBPS3pmZ1BXbzB2NkE1NS1wT3RWcTdRY00wOWViR29VV05peGxYVnhkNEl5YjJkdFJ0a24zQWJIOUdhXzh4cjRkcy1seGJadw?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-28T14:28:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "505f92efa5675009",
+   "k": "trading",
+   "titel": "Is the Options Market Predicting a Spike in CNH Industrial Stock? - Nasdaq",
+   "t": "Ein Nasdaq-Beitrag betrachtet Optionsmarkt-Daten zu CNH Industrial und fragt, ob sie einen Kursanstieg andeuten.",
+   "e": "",
+   "tk": "CNH",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3pNS0V2blpNT0pwaTVYSWlZelZlNlp4SFhJNWlrRndhNkVoY0luNExpSFpLZGEzNDAybTNwX3NpQUhST1ZPNWpVQjBIQlNFMDAwT3RqMFdmUmxia0RPTGo5UVMyUnNHQ0xUOUZVQ0h1Ykxac0ltbjlKTGtQMGlGYl9jZlp0eVdZUEsybA?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-28T14:24:00+00:00",
    "tag": null
   },
   {
@@ -6496,70 +6561,6 @@
    "quelle": "IDNFinancials",
    "zeit": "2026-12-28T08:30:00+00:00",
    "tag": null
-  },
-  {
-   "id": "55acb357afad053c",
-   "k": "trading",
-   "titel": "Rheinmetall Aktie News: Rheinmetall am Montagvormittag höher - finanzen.ch",
-   "t": "Die Rheinmetall-Aktie notiert am Montagvormittag höher.",
-   "e": "",
-   "tk": "RHM",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNE5QN0FwQ3I2ekRpQTFUSWpkTFRoVGRoZGl5dl9TTXRTYkg5SG1pcnBtMUs3WE5OLW5jSEpELXA0MkZLNkZqVUJNYnBTRlVJN0E3T1NRaTlsSEk3UVQ0bGc2bWZzNVg1WWdwTE1UN19Hc3V5eWdzaGg0c0JKSnE0cVV2dm1XVXRJRzRKRXp1bjdwWkVlZ3V4M2N2bw?oc=5",
-   "quelle": "finanzen.ch",
-   "zeit": "2026-12-28T08:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "956511084364d0a2",
-   "k": "trading",
-   "titel": "Home Depot Aktie News: Home Depot präsentiert sich am Montagvormittag fester - finanzen.ch",
-   "t": "Die Home-Depot-Aktie präsentiert sich am Montagvormittag fester.",
-   "e": "",
-   "tk": "HD",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjdoUkUwTGRuMnpEOUxkdWp5eWNFNXlOWkRfT3hqWjNuWlJiX3dnOVNuNFZfYkdlYnRRNERRQVp5X2xvSVhNUUZTcVBhclkwaEZVUjlzQ3NCMlRqNUhrMVhrNFF4M3hNYXRoQW9DeW9OazJ0WWhsZW05X3d3QUJNRVZYMHd0cTFxcURSeDVSTGpBaVQ0MHpXelBR?oc=5",
-   "quelle": "finanzen.ch",
-   "zeit": "2026-12-28T08:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c268fbff5a81c02c",
-   "k": "trading",
-   "titel": "ASML and STMicro fall 2% at Europe's open as Nasdaq futures slide 1.2% - MLQ.ai",
-   "t": "ASML und STMicro fallen zu Handelsbeginn in Europa um rund 2 Prozent, während Nasdaq-Futures um 1,2 Prozent nachgeben.",
-   "e": "",
-   "tk": "ASML, STM",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbU1iS3dYQnQ4ZGJHWDBOOVRvcFhEbGc0WjlfSnZVckgyZ3FvUHZLMV9kenNxZFJUbEJKYnAtQkxVUlpWdmFVVEJIY1VWSXd4eWtnMEcyTVE3UVFveUNQbUJwV1Z4eGZwbDEyejdlX1dTZFV5UjVGTnUzZDhCZm8yZ0dNUnVGc0h4QjNiekRhNjI?oc=5",
-   "quelle": "MLQ.ai",
-   "zeit": "2026-12-28T08:28:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "f8fc12d52728f27d",
-   "k": "usa",
-   "titel": "\"Not China, Russia\": Trump names America's 'biggest and most dangerous enemy' in new rant - AOL.com",
-   "t": "Trump nennt laut Bericht Russland den größten und gefährlichsten Feind der USA.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtQnZWMTdEcklWb2RqV1l1NDg1WXoza1JJVTYtdmFZRFpaQVAzQ2Z5dk5lam1KaV9yMjdTU1RKcWRaeV9pNWRPRS04WHRxcUIwX253VGtrUmwtVExEWTVWUmJOY3VvR3NoSFlNYnd0QXNIbGxEdG4zOTFDYkI?oc=5",
-   "quelle": "AOL.com",
-   "zeit": "2026-12-28T08:26:59+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6597,7 +6598,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 34
+    "n": 32
    },
    {
     "name": "FAZ Finanzen",
@@ -6668,7 +6669,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 8
+    "n": 9
    },
    {
     "name": "The Block",
