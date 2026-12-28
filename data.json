@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T06:31:45.248552+00:00",
+ "aktualisiert": "2026-12-28T06:46:09.904448+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.388 $",
-   "delta": -1.7040308334002205
+   "wert": "48.209 $",
+   "delta": -2.2502533584511464
   },
   {
    "name": "Ethereum",
-   "wert": "1.555 $",
-   "delta": -1.3798142685669244
+   "wert": "1.546 $",
+   "delta": -2.205179990862839
   },
   {
    "name": "Gold",
-   "wert": "3.620 $",
-   "delta": -0.7349096863113913
+   "wert": "3.619 $",
+   "delta": -0.7678161501298519
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.388 $",
-   "delta": -1.7040308334002205
+   "wert": "48.209 $",
+   "delta": -2.2502533584511464
   },
   {
    "name": "Ethereum",
-   "wert": "1.555 $",
-   "delta": -1.3798142685669244
+   "wert": "1.546 $",
+   "delta": -2.205179990862839
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -1.2061701316946698
+   "delta": -1.9583914261805648
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,19 $",
-   "delta": 0.3212649126946632
+   "wert": "81,14 $",
+   "delta": 0.25948312619836766
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "e20ce47d41f6fd45",
+   "k": "nrw",
+   "titel": "News, Nordrhein-Westfalen, Regional: Feuerwehr löscht Brand in Paderborner Gartenstadt - tixio - Nachrichten",
+   "t": "In der Paderborner Gartenstadt hat die Feuerwehr einen Brand gelöscht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS29UMUJROTFRN1NyVkkzMkRnTWQ2TFdsWVg2YllEYzNuYzBySU9Sb3RmcnFwNjlhdVZKT0hwNHBSTW5veE1JOTRwSWQ4QVRIMDZSOUpwa1hXbDVUVnB2ejBqWUVYMzRvT0I3YkFmOFNja2tORng2ZWpKWlpFdU8xSFFCd2VabmtYN2lRZA?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2026-12-28T06:33:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "9d78a8323d278ab2",
+   "k": "deutschland",
+   "titel": "Rüstung: Quantum Sytems baut die Führung um",
+   "t": "Das Rüstungsunternehmen Quantum Systems baut kurz vor dem Jahreswechsel seine Führung um und sammelt neues Kapital ein.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/quantum-systems-mitgruender-florian-seibel-verlaesst-die-unternehmensfuehrung-accg-201807381.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-28T06:30:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "e321cb4ee3a24b69",
+   "k": "deutschland",
+   "titel": "Kraftstoff: Benzinpreisdeckel könnte bei bis zu 2,38 Euro liegen",
+   "t": "Der geplante Benzinpreisdeckel könnte bei bis zu 2,38 Euro liegen. Der Tankstellenverband warnt vor steigenden Preisen und möglichen Versorgungsengpässen im Südwesten Deutschlands.",
+   "e": "Ein Preisdeckel soll Autofahrer vor hohen Kosten schützen, könnte nach Verbandsangaben aber gerade Lieferprobleme auslösen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/kraftstoff-benzinpreisdeckel-koennte-bei-bis-zu-238-euro-liegen/100280544.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T06:28:59+00:00",
+   "tag": null
+  },
   {
    "id": "0c7adc9410cfc6b7",
    "k": "trading",
@@ -5479,7 +5532,8 @@
    "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/goldpreis-nach-den-kursverlusten-kann-sich-gold-2027-erholen/100273677.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-27T09:55:56+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "3afb3882d01aaa3a",
@@ -6489,54 +6543,6 @@
    "quelle": "Hürriyet Daily News",
    "zeit": "2026-12-27T06:37:16+00:00",
    "tag": null
-  },
-  {
-   "id": "d3b26495e5109293",
-   "k": "trading",
-   "titel": "Bitcoin-Kurs: Adam Back schlägt freiwilligen Wechsel von secp256k1 vor - AD HOC NEWS",
-   "t": "Adam Back schlägt einen freiwilligen Wechsel der kryptografischen Kurve secp256k1 im Bitcoin-Netzwerk vor.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUV9sZFNoUndoWGNWc3JYWXpyMzBBallGRTIwdDUxbTh1Nk5HUnNZdDZxM2hIdldaWVVLc3JhdlVMemdLX3pXMXBRc2xfa1Y0aXV1c1dqOC1HS19tRDZYQzJiaU81MTFGXzQyMGlMejJRYU53YUc4eEhrMHQ5Z0YtZ0RIR1JGZGtmcmtyRXkzQURKcjlnMGF6S1RsUzg2bnlibWdJemtWM0JUdTNqUjliWGxBMTdwMFdhWnpiY0JHQWVNa0dCWU1PeUNZQUQ?oc=5",
-   "quelle": "AD HOC NEWS",
-   "zeit": "2026-12-27T06:32:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "8d0c798984f39af4",
-   "k": "trading",
-   "titel": "Ethereum-Kurs: EIP-8483-Änderungen für Hegotá-Devnet-2 zusammengeführt - AD HOC NEWS",
-   "t": "Änderungen am Vorschlag EIP-8483 wurden für das Ethereum-Testnetz Hegotá-Devnet-2 zusammengeführt.",
-   "e": "",
-   "tk": "ETH",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc3hIVGxUSDVaYU1hTmRFWnNIR2MtQUF3UUlNNWdjN2JHQlhRZC1tQkZIc3FFcjd2czM1b3E2a1Vma2VUeklTSVdrdEtteEJsWU1KR2x4c3RGMjdyLVdRUUFpdHQ3OWh0YjNtX3hhdVlkQnZ3OUVpbkFzLVd4S3VoRUVVZ3h3UmVMaHlzQ083MVpSZ2FHaThpRm9iLTNEVHpILTlUNzcwY1NfUGdmVEc5M3hqbWhxNlpBT0MyMEtOM0piT0lncWhHa0ZlTkpfdw?oc=5",
-   "quelle": "AD HOC NEWS",
-   "zeit": "2026-12-27T06:31:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "81d6c06b2a31d003",
-   "k": "deutschland",
-   "titel": "Dann wird es in Deutschland nur noch eine politische Richtung geben",
-   "t": "Ein Beitrag beschreibt mögliche Folgen eines AfD-Verbots für die politische Landschaft in Deutschland.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/harald-martenstein/plus6b2ba458a11b8fcd31846c78/afd-verbot-dann-wird-es-in-deutschland-nur-noch-eine-politische-richtung-geben.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-27T06:30:48+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6569,7 +6575,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "FAZ",
@@ -6726,14 +6732,11 @@
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
