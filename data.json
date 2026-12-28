@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-28T15:16:23.562772+00:00",
+ "aktualisiert": "2026-12-28T15:31:46.707426+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "132,19 €",
-   "delta": 0.7238604595192655
+   "wert": "132,49 €",
+   "delta": 0.9486394808942533
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,12 €",
-   "delta": -0.12902250705018048
+   "wert": "44,23 €",
+   "delta": 0.11543752579596944
   },
   {
    "name": "Deka S&P 500",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.581 $",
-   "delta": -2.4707391475249088
+   "wert": "48.671 $",
+   "delta": -2.513991556194157
   },
   {
    "name": "Ethereum",
-   "wert": "1.540 $",
-   "delta": -3.3399990756941986
+   "wert": "1.543 $",
+   "delta": -3.321899148664467
   },
   {
    "name": "Gold",
-   "wert": "3.605 $",
-   "delta": -1.1462404840420826
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
+   "wert": "3.607 $",
+   "delta": -1.0886541723597931
   },
   {
    "name": "Fed Funds",
@@ -55,23 +50,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.407",
-   "delta": -0.3276867795180216
+   "wert": "7.404",
+   "delta": -0.36361767829973246
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.854",
-   "delta": -0.5337858249771621
+   "wert": "27.820",
+   "delta": -0.6557062566864391
   },
   {
    "name": "DAX",
-   "wert": "26.402",
-   "delta": 0.36809952602658846
+   "wert": "26.452",
+   "delta": 0.5552078382730308
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "16,70",
-   "delta": 12.685562374420002
+   "wert": "16,14",
+   "delta": 8.906884833720907
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.581 $",
-   "delta": -2.4707391475249088
+   "wert": "48.671 $",
+   "delta": -2.513991556194157
   },
   {
    "name": "Ethereum",
-   "wert": "1.540 $",
-   "delta": -3.3399990756941986
+   "wert": "1.543 $",
+   "delta": -3.321899148664467
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -2.410534353229628
+   "delta": -2.6142444848280015
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,14 $",
-   "delta": -0.9761526037276647
+   "wert": "79,73 $",
+   "delta": -1.4827632529973322
   },
   {
    "name": "EUR/USD",
@@ -137,6 +132,54 @@
  },
  "items": [
   {
+   "id": "cf0ea6160218c026",
+   "k": "trading",
+   "titel": "Übernahme: Commerzbank-Aufsichtsräte wehren sich gegen Abwahl bei Unicredit-Hauptversammlung",
+   "t": "Der Aufsichtsrat der Commerzbank wehrt sich gegen seine geplante Abwahl auf der Unicredit-Hauptversammlung. Hintergrund ist der Machtkampf um den Einfluss der italienischen Großbank.",
+   "e": "Der Konflikt um Einfluss und Kontrolle bei der Commerzbank ist ein zentraler Punkt der laufenden Übernahmesituation, deren weiterer Verlauf den Kurs beeinflussen kann.",
+   "tk": "CBK",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahme-commerzbank-aufsichtsraete-wehren-sich-gegen-abwahl/100280677.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T15:21:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "c6bdd838b7637359",
+   "k": "usa",
+   "titel": "Cubans must be able to ‘choose their own leaders,’ Rubio says after US strikes",
+   "t": "Außenminister Marco Rubio sagt nach den US-Angriffen, Kubaner müssten ihre Führung selbst wählen können. Er fordert einen Regimewechsel, der laut ihm von den Kubanern selbst getragen werden soll.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/28/us-news/cubans-must-be-able-to-choose-their-own-leaders-rubio-says-after-us-strikes/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-28T15:20:08+00:00",
+   "tag": null
+  },
+  {
+   "id": "5db12a3e27a4969e",
+   "k": "finanzen",
+   "titel": "IW-Erhebung: Investitionen könnten 2027 noch tiefer sinken",
+   "t": "Eine Verbandsumfrage des IW zeigt laut Meldung zunächst zuversichtliche Erwartungen, die sich bei genauerem Blick aber auf Beschäftigung und Investitionen als schwach erweisen. Für 2027 wird ein weiterer Rückgang der Investitionen möglich gehalten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutsche-wirtschaft-2027-investitionen-koennten-noch-weiter-sinken-201809432.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-28T15:13:32+00:00",
+   "tag": null
+  },
+  {
    "id": "afdf62104d87fde1",
    "k": "trading",
    "titel": "Eagle Nuclear Energy Aktie: Kurssturz frisst Übernahmeprämie - AktienCheck.de",
@@ -150,6 +193,38 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZW9jNEdBQjU5Y2hQWncta2hfb0RyRFROUnpVMXBNck5DemFNRTF3T3JwVm84Z3lobngxcVFzU1ZMMDFXOVVyWWdKd2NUc0FLb0JVcWI1YkdWWVBrZFpOMXNIdkpoa01tUHUwc0N2VUZISkhOQ01kVGwtQ3BIYkZmSFRQbDhYMEFzTGpfSmh5V0NGQQ?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-28T15:12:48+00:00",
+   "tag": null
+  },
+  {
+   "id": "af4556e078d754aa",
+   "k": "trading",
+   "titel": "Porsche vz Aktie News: Porsche vz fällt am Montagnachmittag - Finanzen.net",
+   "t": "Die Porsche-Vorzugsaktie verliert am Montagnachmittag an Wert.",
+   "e": "",
+   "tk": "P911",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzUxeGh5RW94aTFyTDAtTklTbEtQdzBUa1RzRmJxejNnOE1TNWtyYmRFdGxkcTZnX1Z1YnZNaXJzS2hJb2ZmdV94MVZ4MFlLeUxtU1pKbkVKMHlXdW01R3dGSG5zaWw1UmktLUdNZ29aeGNFU2JiYTBBUzNpM3F3NkRyTnhmb1BKZTMzeTcxOTVPZllDRl9EaUYyZmJDbGVI?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T15:11:15+00:00",
+   "tag": null
+  },
+  {
+   "id": "2b3dfe9bf74f17f4",
+   "k": "usa",
+   "titel": "ASRA NOMANI: Minutes after US strikes on Havana, DSA, Singham-funded network activate 'Hands Off Cuba' protest",
+   "t": "Nach den US-Luftangriffen auf den Hafen von Havanna haben Gruppen wie die DSA Proteste unter dem Motto „Hands Off Cuba“ in mehreren Städten mobilisiert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/us-strikes-havana-dsa-singham-funded-network-activate-hands-off-cuba-protest",
+   "quelle": "Fox News Politik",
+   "zeit": "2026-12-28T15:09:48+00:00",
    "tag": null
   },
   {
@@ -180,6 +255,71 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVBqT0tTV05KSUVjNHlBaWtIaEdzcWhEOU1ZNERpbEdzRElfakJJaHNqaGNhRk95MHBDYzB5aHh2ZzY5NjVVVG8yRVUwSlNQWmJoaVZEdlk1c1RxanAtdTRnWFVjVmNtY3J5aTZvTVdBQlBVTDlHdXc1cDBScTIzTFNVZVA5dV82VTZRdnBrSG1pcEowcXhqY2kxSQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T15:08:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "333541d91bf6e086",
+   "k": "trading",
+   "titel": "GE Aerospace (ex General Electric) Aktie News: GE Aerospace (ex General Electric) tendiert am Montagnachmittag tiefer - Finanzen.net",
+   "t": "GE Aerospace tendiert am Montagnachmittag im Handel tiefer.",
+   "e": "",
+   "tk": "GE",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVnQzQVF5ZW04N29KWW9tcU1QRHZnSUtaYmk0bFVnS3oyMHVGTEVva1BMaDVHVjlNOWI4TWZVcUZYZzVRQWE4ejJnY0xUMHg3aWx4WWt2ekNBcVRLZE9aMmgzakg2dXZ0Q19HX1Y5R1JHM0UweDJqWC1EU3YyT3g0N0dmbl9tSnQybVJsRGl4eHdPQUtoUUVFRg?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T15:08:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "6e8e0c8d55040fb6",
+   "k": "trading",
+   "titel": "BigBearai Aktie News: BigBearai verliert am Nachmittag - Finanzen.net",
+   "t": "Die BigBearai-Aktie verliert am Nachmittag an Wert.",
+   "e": "",
+   "tk": "BBAI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTRZRW5fOFJ5Q3JVOGRuMTVuNEJEd1hhdmd6MzhKVE1ybzAwREkzcDY3SHJIeERRR0s1UTNPeXpwbHJoOTdHTzRaY3JwQ0tJMHJsTmxGYkg5NERlcXVJWHlDT3gwa2JBSkJoVHZnU1lwUjFuX1F1RWVlOFdmY185WDByZXBYUDlVWmxTb0pOdE9Za3VGd1E?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T15:08:32+00:00",
+   "tag": null,
+   "auch": []
+  },
+  {
+   "id": "ceaf243291bfee6c",
+   "k": "trading",
+   "titel": "Super Micro Computer Aktie News: Anleger schicken Super Micro Computer am Montagnachmittag ins Minus - Finanzen.net",
+   "t": "Super Micro Computer rutscht am Montagnachmittag ins Minus.",
+   "e": "",
+   "tk": "SMCI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdm9vNThSYWY1Ri1nMmFwQzVZeERHRXZxWFBsSV93cVpyRk5JanYxTjJzX09aNFhDcXBOZjR1RDMxSTlpeGRCYjBDQVRJYWtIb05WZjYyWmlvc0VjT25GLUtna3dOREVTSEgwU0NzREY4a0Z1QVZCMV9RV1owdEhzTWNwUmdrd3dqbk5wMzdEdDlZVnoxSUxF?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T15:08:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "e1e73eb7d6302ccd",
+   "k": "trading",
+   "titel": "Hims Hers Health Aktie News: Hims Hers Health am Montagnachmittag mit Abschlägen - Finanzen.net",
+   "t": "Hims & Hers Health notiert am Montagnachmittag mit Abschlägen.",
+   "e": "",
+   "tk": "HIMS",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGJMdnlyRFQ2bUpuT0h3Z040NUFnS3FZX3FnRTBMd241RExCb245cWNIWVRwY0ZJM0FoVWthYkJ6M2FqbXBDbWMzWUNWV2h1UEYwem5ldlNnUzFBMUdFcWtFMW56OWVHc091VkxrdUQwWDBrV2xWOXNiVzlJdVJxNDFYV2ppaTNhT3RHUUVIWVJzTG9YZ0I4b1FxVkE?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-28T15:08:32+00:00",
    "tag": null
@@ -260,6 +400,38 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTERTaEFGRjVaS0F3SFVFRkVDNnk0eHo4RlBvTGJwSTM2LUxyM1BQOGwxSGkydEhOeVRaUm42TGNwRE16ZmI2RE5fZThpejdTTUNHLW9ua2wzSzBzR2tjcmpQcDZzQzNjSHBvb3JPY29sZ2Z0YU1uMXZqWFJaamk4b2lfd2lFN1ZjZ0g3aktZcDdGa2JuMVRfSHNrR0pZYkduN0stcWs3ZklDS21BWk9PeHlkOHpzUQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T15:08:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "268682447c5022a1",
+   "k": "trading",
+   "titel": "Hannover Rück Aktie News: Hannover Rück am Nachmittag fester - Finanzen.net",
+   "t": "Die Hannover-Rück-Aktie liegt am Nachmittag im Plus.",
+   "e": "",
+   "tk": "HNR1",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0h4QUZMNFFTTHQtQmQyOTk4RU5OcUdUOW05ZjAyUV90dm50THRHbTRfY0liSUJ1UTJHY2g5aVlMbk1rdW16RHlJQ01yXzNiRzBRZndwWGpEbXYyUFhlckNqTHJMWnVxbTI1WVhIb2c0eEVlVVhMQ1VOTTk3RFAtOWstUUVlaVJ2MzhERVlKYnVqeWFsLTNaZDAyUQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T15:08:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "31beed9d34a51ddc",
+   "k": "trading",
+   "titel": "Siemens Energy Aktie News: Anleger greifen bei Siemens Energy am Nachmittag zu - Finanzen.net",
+   "t": "Bei Siemens Energy greifen Anleger am Nachmittag zu, der Kurs steigt.",
+   "e": "",
+   "tk": "ENR",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOczQyZGk4RUZJNnVJeXU1akJrY2dXQUtfZk16N0pVREVUZEhuX2JHRHRaY2M2MEJ5Vmw4VFlnNmNLTEh4eHduUzdHeVFzNDZTeTFqNm9sRjlwTU1rdXBIOWFmdVYwSTluTV9YNDJkX3paMmlJckJyR3g3OUN5Um9nSVowa0Q2N1J2Szl2R2FaNkQ4RGkzUzBZaGVTNA?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-28T15:08:31+00:00",
    "tag": null
@@ -777,6 +949,22 @@
    "tag": null
   },
   {
+   "id": "b70c76a23bb68bac",
+   "k": "usa",
+   "titel": "Trump nennt Kuba „Basis ausländischer Mächte“ – und warnt Regime vor Vergeltung",
+   "t": "Trump bezeichnet Kuba als Basis ausländischer Mächte und warnt die Regierung in Havanna vor Vergeltung. Kuba reagiert mit diplomatischen Gegenmaßnahmen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b3218065a25007e0a36deae/kuba-trump-bezeichnet-kuba-als-basis-auslaendischer-maechte-und-warnt-regime-vor-vergeltung.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-28T14:15:00+00:00",
+   "tag": null
+  },
+  {
    "id": "ad4eee8c9a6a12a8",
    "k": "finanzen",
    "titel": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
@@ -1193,22 +1381,6 @@
    "tag": null
   },
   {
-   "id": "be38514a77989c2b",
-   "k": "trading",
-   "titel": "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc. - Nasdaq",
-   "t": "SIMPPLE kündigt den Start der KI-Plattform-Entwicklung über die US-Tochter VectNex an.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZzl4UjdUSjVnYmgwTkJKb2gweW9wSlNvb1dzQnRVbEFDVWw2VVgwU1NmV2tScmVQU3VMUHd3UWRMWE5vUjh1WldaTUtjQkFzaXhMVFBEYmd6cTI3MjMwT21RQ1lzRUxLVDNrS3NqOXNwYy1uLTdYbGVjQzFBM1FsYVU0UlkwQnhZY2JZN21fRC1jbkl4QW95RVVZbF83aVQtSWV0UkhfSjhhcjY3MzJXWXA3WVFNdUhpU0hnNg?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-28T13:19:00+00:00",
-   "tag": null
-  },
-  {
    "id": "3ea02e1d77fefb7d",
    "k": "nrw",
    "titel": "Nordrhein-Westfalen: Bewaffneter Raub: Überfall auf Ehepaar und Juweliergeschäft in Geldern - tagesschau.de",
@@ -1221,6 +1393,22 @@
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSWZQVFNsbmVsakthN3FzLXUtWGFpRGZFbzlkQjhZdDNyVzF3eXloVVFsT1BxTmhmTE9XZUtTLThURGVOUGl1dmRFcVRNZ0JnVG8yWjU2VG5lVktqNkYzOWRZWnNqdEJ5SnhNVEg3bjFpeGxwSVNxSU52aWRidUJPT1pwLV9zWlJ1cURSUmQ4QkxIYmpxb1djZjllRGdZSlZRNHczSFZOVU9TTkdKNUIzOF92UVRpLVlFQ082aUtGb1hhUFh0aWFJWlptXzVYYjE1RXpwYTlkTmMwN1labkE?oc=5",
    "quelle": "tagesschau.de",
+   "zeit": "2026-12-28T13:19:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "be38514a77989c2b",
+   "k": "trading",
+   "titel": "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc. - Nasdaq",
+   "t": "SIMPPLE kündigt den Start der KI-Plattform-Entwicklung über die US-Tochter VectNex an.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZzl4UjdUSjVnYmgwTkJKb2gweW9wSlNvb1dzQnRVbEFDVWw2VVgwU1NmV2tScmVQU3VMUHd3UWRMWE5vUjh1WldaTUtjQkFzaXhMVFBEYmd6cTI3MjMwT21RQ1lzRUxLVDNrS3NqOXNwYy1uLTdYbGVjQzFBM1FsYVU0UlkwQnhZY2JZN21fRC1jbkl4QW95RVVZbF83aVQtSWV0UkhfSjhhcjY3MzJXWXA3WVFNdUhpU0hnNg?oc=5",
+   "quelle": "Nasdaq",
    "zeit": "2026-12-28T13:19:00+00:00",
    "tag": null
   },
@@ -4129,7 +4317,8 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVJsaG5YMmRIVEh3TVhJZ1BpeEFsYmxwRDJGLURRQm9ZYW5LZC0tNWd5R1oxMk9HV2hJb2pKQUV0bFRjQnVLaUt1Y3BJVDJXdmY3RDUwbUZGR0pIWHVKQ2d0QjI5RC1tZzZzVEo5bUxZMC1KZkw0YWtPaFBFSGVTVHp2eDFWc1JmbW9iUUxPb01GQ3RIRTM0NHJn?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-28T08:22:40+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "6b15f7ebaa4430b2",
@@ -4145,7 +4334,8 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZS1oQXhycE9SZGNlM3ZTLTFSSjdMNTB1endDREdqU0RZb0NpTGwtbXpYZGZmM0Q3dXNWR0hoWERHcTF2dXl3QzVNa0dVbkhpSEFoODBoNjNjM3hwa1MtXzFvdnllOURSX2NUaDMxT1FVcDFKZTgxelRVZ3ppTm1hRWFkN0ZWdnVxajNndjhlZVUwRlNa?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-28T08:22:40+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "85cd6a3ba55cd39a",
@@ -6368,201 +6558,6 @@
    "quelle": "Facebook",
    "zeit": "2026-12-28T03:10:40+00:00",
    "tag": null
-  },
-  {
-   "id": "3241778f7916b62b",
-   "k": "trading",
-   "titel": "S&P 500 futures fall 0.33% and Bitcoin retreats 1.10% - portalcripto.com.br",
-   "t": "Die S&P-500-Futures verlieren 0,33 Prozent, Bitcoin gibt 1,10 Prozent nach.",
-   "e": "",
-   "tk": "SPX,BTC",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWd4WklTOGZYNTJOMUdHMHA3UUdqTXN1QUIwS19EemIzNXpFRzBncE9uckJCbmdyQTVjdlhqdU9mZ1ZZaUJFREZvZ2dhbXNXN1Y5cWVQWXhsRi1aVk9ZVTVGc2Z0RDgyTWZUTzdNWVUxOWt6bnFZNl9PNk54OXFIRmlmYkJxRHpQMnIzVw?oc=5",
-   "quelle": "portalcripto.com.br",
-   "zeit": "2026-12-28T03:08:37+00:00",
-   "tag": null
-  },
-  {
-   "id": "e90a2c58bd679500",
-   "k": "deutschland",
-   "titel": "Kommende Landtagswahlen: Wie die Bürgerinnen und Bürger wählen würden - RND.de",
-   "t": "Ein Bericht des RND zeigt, wie die Bürgerinnen und Bürger laut aktueller Umfrage bei kommenden Landtagswahlen wählen würden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObkxVRUpvTjFuTXh5bWZXdGFQYTNNa0lzUnBpaUN5ZzRZcjdrV213UVYzMjVzZEtwZEtBNHp0QTlYM0hSWXFsalNlNmY0b3d5ZzEwRnlxalZwWXFUYkM1bXFKeEMzV0ZHUUtGWWpNNTRzZVUyc1p6amNvcGkwRzZxaVpJdUlZV2s0NnVwMDFneG15MVNVMkZnbHhCLTl2TkVzcXlqQ25zWHdjb0g2bVllSUNWRjZuYnRzT3hIbUVJc0ZGczRBbEZaSUxPOGQwS1VNSUFMRDUwYzJRNlkzS1Q5c0JYal9sRUdBdklV?oc=5",
-   "quelle": "RND.de",
-   "zeit": "2026-12-28T03:08:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "5bcd0329a747e11a",
-   "k": "welt",
-   "titel": "Quantentechnologie: Deutschlands Quantenfirmen ringen um Wettbewerbsfähigkeit",
-   "t": "Deutsche Quantentechnologie-Unternehmen erhalten so viel Kapital wie nie zuvor, es gibt Börsengänge, der internationale Wettbewerb bleibt aber hart.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/start-ups/quantentechnologie-deutschlands-quantenfirmen-ringen-um-wettbewerbsfaehigkeit/100273860.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T03:08:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "41c3af1daed9d04b",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Großbaustelle Bahn: 2027 drohen lange Sperrungen in NRW - n-tv.de",
-   "t": "Für 2027 drohen in Nordrhein-Westfalen lange Streckensperrungen wegen Großbaustellen der Bahn.",
-   "e": "Die Sperrungen würden Pendler und Güterverkehr im Land über längere Zeiträume treffen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSlRiWFRrNGcwVy0wNjZnM3FNN0NSUVA3a1lQSllHU0tSUHhzOEhHdFA0WXkzbGdTeFJHZ3pxTmxIUjE0dlR6bnctT0lHOUNFaExWbTRfOENEY3dtU3pVY25aQTl1cWgySDNwSkFjTkE3WkJ1OGd6U1RkMHJMcHZtOXVWOFpQYWNDWmI3ekk3ZGMtZHRhT0JudFpKVVRFVnVXOGk2QXhzSk5HeXA5ZlBNZnozMW5KdGZ0LXBrMzM5dw?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-28T03:04:36+00:00",
-   "tag": null,
-   "auch": [
-    "Netz Trends"
-   ]
-  },
-  {
-   "id": "bd55d8332628e71b",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Polizei nutzt Taser in NRW weniger - n-tv.de",
-   "t": "Die Polizei in Nordrhein-Westfalen setzt Taser seltener ein als zuvor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVDl6VThtZGZ2N3lTZUt5MGNPRV9kWnNlbHM2eTNDVkd6eW5LTGN0WkV6ZEVRUkZwZWVPb29SOGpEQnd3YWtXZTVTejlzU1Q0WmR4cnJnbk9OYTJtNHM2WVNtNTJlMVFzcE9ROHdPMEh4eDdJbFl3d3NlX2g3d3BtWVlpaWh6WGVzX3pqRDFnY3NTeHkwdkFVeFRJMlAxUzgzNVlv?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-28T03:04:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "6ca3efd8292b6387",
-   "k": "usa",
-   "titel": "Eine Gruppe US-amerikanischer Abgeordneter äußert sich kritisch zur Kuba-Politik des Weißen Hauses. - Vietnam.vn",
-   "t": "Eine Gruppe US-amerikanischer Abgeordneter äußert sich kritisch zur Kuba-Politik des Weißen Hauses.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMDBCTlh0MjAzX2t4V2J1Y2haOUw5MFROMzIwU05VcUItTVFOY0FFTWYydzBBV0tyYTVqTmNtVUY4aHliUi1PRE1WbHB4Y1BIYWFIdVZBakRjUEFqaTJDa1B4anIwS2FmMTFsSGpNQlRtaV9hUUN2T3R6SnNLMkkyc0x5cmdjaVZIYVJYaTRWNlVnZlBMMWdN?oc=5",
-   "quelle": "Vietnam.vn",
-   "zeit": "2026-12-28T03:03:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "da9c475259396dc8",
-   "k": "deutschland",
-   "titel": "Nahles sieht Erfolge beim Jobturbo – Zahl der Geflüchteten in Grundsicherung sinkt",
-   "t": "Die Arbeitsagentur-Chefin Andrea Nahles sieht im Jobturbo einen Erfolg, weil rund 80.000 weniger Geflüchtete als vor einem Jahr Grundsicherung beziehen. Gleichzeitig steigen die Ausgaben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/article6b313ff65a25007e0a36d455/buergergeld-reform-nahles-sieht-erfolge-beim-jobturbo-zahl-der-gefluechteten-in-grundsicherung-sinkt.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-28T03:01:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "dd6b8eea2432335d",
-   "k": "deutschland",
-   "titel": "Lauterbach sieht Deutschland bei neuer Pandemie vor einem großen Vertrauensproblem",
-   "t": "Ex-Gesundheitsminister Karl Lauterbach warnt, dass Deutschland bei einer neuen Pandemie vor allem wegen schwindenden Vertrauens in die Politik vor großen Problemen stünde.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/gesundheit/article6b3150725a25007e0a36d566/corona-aufarbeitung-lauterbach-sieht-deutschland-bei-neuer-pandemie-vor-einem-grossen-vertrauensproblem.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-28T03:01:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "29e96ec939619ade",
-   "k": "deutschland",
-   "titel": "Waffenlieferungen: Deutsche Rüstungsexporte erreichen Rekordwert",
-   "t": "Die deutschen Rüstungsexporte haben einen Rekordwert erreicht, vor allem wegen Waffenlieferungen in die Ukraine. Heikel sind Genehmigungen für ein anderes Land unter den zehn wichtigsten Empfängern.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/waffenlieferungen-deutsche-ruestungsexporte-erreichen-rekordwert/100280498.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T03:00:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "305852e4b624b48a",
-   "k": "welt",
-   "titel": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
-   "t": "China testet laut Bericht Roboter in verschiedenen Einsatzbereichen und baut dabei seine Expertise für den Einsatz auf dem Gefechtsfeld aus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?mod=rss_worldnews",
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-28T03:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "2815470f905f5857",
-   "k": "deutschland",
-   "titel": "Klima: Umwelt, Gesundheit, Wirtschaft – Klimawandel kostet Deutschland in diesem Jahr 20 Milliarden Euro",
-   "t": "Laut Berechnungen des Handelsblatt Research Institute kosten Hitze, Dürre, Niedrigwasser, Waldbrände und Energiepreise Deutschland in diesem Jahr rund 20 Milliarden Euro.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/energie/klima-klimawandel-kostet-deutschland-in-diesem-jahr-20-milliarden-euro/100271028.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T03:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "53cc7b91d206140e",
-   "k": "trading",
-   "titel": "Wurde Lido gehackt? Was das für dein stETH heißt - CryptoTicker.io",
-   "t": "Es wird gefragt, ob der Liquid-Staking-Anbieter Lido gehackt wurde und welche Folgen dies für Halter von stETH hätte. Belegte Details nennt die Meldung nicht.",
-   "e": "",
-   "tk": "stETH, LDO",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kdEFyQ0ptS25UdUhsY3lLM1ZFbGEyN0phbWtnVTFybXlYa2dGWWVmbzVRdW42bEtEOV9icmZjUVJkUUcxb3lDM1hiblFBQTNPYzVLNnhQMjNEaGtJbkxwQ2xGaUZPdw?oc=5",
-   "quelle": "CryptoTicker.io",
-   "zeit": "2026-12-28T02:53:15+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6585,7 +6580,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 11
+    "n": 10
    },
    {
     "name": "Welt",
@@ -6625,7 +6620,7 @@
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 7
+    "n": 8
    },
    {
     "name": "CNBC Finance",
@@ -6640,7 +6635,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 21
+    "n": 22
    },
    {
     "name": "WSJ USA",
@@ -6727,8 +6722,9 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 37
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6737,27 +6733,31 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 32
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
