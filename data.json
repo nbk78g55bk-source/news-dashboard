@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-27T23:45:54.588967+00:00",
+ "aktualisiert": "2026-12-28T00:01:39.663516+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.150 $",
-   "delta": -0.2744452804927184
+   "wert": "49.233 $",
+   "delta": -0.14231094248760656
   },
   {
    "name": "Ethereum",
-   "wert": "1.574 $",
-   "delta": -0.2683710789877743
+   "wert": "1.577 $",
+   "delta": -0.036559593324285135
   },
   {
    "name": "Gold",
-   "wert": "3.637 $",
-   "delta": -0.2687347822166064
+   "wert": "3.640 $",
+   "delta": -0.18098421203406323
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.150 $",
-   "delta": -0.2744452804927184
+   "wert": "49.233 $",
+   "delta": -0.14231094248760656
   },
   {
    "name": "Ethereum",
-   "wert": "1.574 $",
-   "delta": -0.2683710789877743
+   "wert": "1.577 $",
+   "delta": -0.036559593324285135
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -0.5941269250325139
+   "delta": -0.23531514420566674
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,45 $",
-   "delta": -0.5931055274505881
+   "wert": "80,33 $",
+   "delta": -0.7413818150417195
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "915cdccff4938b10",
+   "k": "usa",
+   "titel": "„Über das ganze Land verteilt“ – Trump warnt vor Kubas Raketen und Drohnen",
+   "t": "Trump warnt in einem Interview mit Fox News vor Raketen und Drohnen auf Kuba und spricht von einer Chance, die Insel zu „befreien“. Havanna kündigt Widerstand gegen jeden Angriff an.",
+   "e": "Die neuen Aussagen verschärfen den bereits laufenden Konflikt um mögliche US-Militäraktionen gegen Kuba.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b31a101a11b8fcd3184b1af/kuba-ueber-das-ganze-land-verteilt-trump-warnt-vor-raketen-und-drohnen-des-inselstaats.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-27T23:58:11+00:00",
+   "tag": null
+  },
   {
    "id": "8610d0529bdcbdba",
    "k": "usa",
@@ -6528,22 +6544,6 @@
    "quelle": "FAZ",
    "zeit": "2026-12-26T19:15:22+00:00",
    "tag": null
-  },
-  {
-   "id": "57c30a8d9021a988",
-   "k": "finanzen",
-   "titel": "Sugar Prices Consolidate in Thin Holiday Trade - Nasdaq",
-   "t": "Die Zuckerpreise bewegen sich im dünnen Handel rund um die Feiertage seitwärts.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMHN6WnREVzU0NFp0YUx0dXFrQ3pTMW1BUUJCNjJSQzhqTklrRHR4NEd6Q3pJWk9NTE9FT0FxZGpoT2hLNDFGMGhTN3BBZlVCWUVKZzJDSDNuTGxCRG5YWmtVcWZDeVNzYjFhU1JTWGp5aUJ4WDhhZUJhRmcyMHk0Tw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-26T19:13:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6601,7 +6601,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 8
+    "n": 9
    },
    {
     "name": "CNBC Politik",
@@ -6693,8 +6693,9 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
@@ -6703,13 +6704,15 @@
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 28
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6723,13 +6726,14 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 23
+    "n": 24
    },
    {
     "name": "Google News Fed",
