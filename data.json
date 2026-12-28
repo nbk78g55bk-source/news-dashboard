@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-28T12:31:48.712667+00:00",
+ "aktualisiert": "2026-12-28T12:46:29.542239+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "132,04 €",
-   "delta": 0.6095660418709681
+   "wert": "132,01 €",
+   "delta": 0.5867071583413042
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,85 €",
-   "delta": -0.7446996268108963
+   "wert": "43,86 €",
+   "delta": -0.7175374009390945
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,28 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "229,90 €",
-   "delta": 0.10886397133036407
+   "wert": "230,10 €",
+   "delta": 0.19595302219710398
   },
   {
    "name": "Bitcoin",
-   "wert": "48.136 $",
-   "delta": -3.18111840549122
+   "wert": "48.313 $",
+   "delta": -2.9633520293180355
   },
   {
    "name": "Ethereum",
-   "wert": "1.530 $",
-   "delta": -3.836182543961491
+   "wert": "1.535 $",
+   "delta": -3.569465843020832
   },
   {
    "name": "Gold",
    "wert": "3.606 $",
-   "delta": -1.1105918149054261
+   "delta": -1.1188184308600357
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "26.324",
-   "delta": 0.07036846111108108
+   "wert": "26.353",
+   "delta": 0.18091518439686816
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,26",
-   "delta": 16.464239915119137
+   "wert": "17,27",
+   "delta": 16.53171629977446
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.136 $",
-   "delta": -3.18111840549122
+   "wert": "48.313 $",
+   "delta": -2.9633520293180355
   },
   {
    "name": "Ethereum",
-   "wert": "1.530 $",
-   "delta": -3.836182543961491
+   "wert": "1.535 $",
+   "delta": -3.569465843020832
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -2.9301552774874016
+   "delta": -2.6576506325845215
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,07 $",
-   "delta": 0.17298862510353175
+   "wert": "80,86 $",
+   "delta": -0.0864948781809205
   },
   {
    "name": "EUR/USD",
@@ -132,6 +137,54 @@
  },
  "items": [
   {
+   "id": "1aaae5cc4f09ab29",
+   "k": "trading",
+   "titel": "Gerichtsurteil: Ex-Vorstandschef von Fresenius erringt Etappensieg im Streit um Millionen-Boni",
+   "t": "Im Streit um Boni hat der frühere Fresenius-Vorstandschef Stephan Sturm ein erstes Urteil gewonnen. Fresenius behält die Prämien weiter ein und geht in Berufung.",
+   "e": "",
+   "tk": "FRE",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/fresenius-ex-vorstandschef-erringt-etappensieg-im-streit-um-millionen-boni/100280600.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T12:34:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "02e9d6c904455046",
+   "k": "usa",
+   "titel": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
+   "t": "Trump hat ein Gesetz zur Begrenzung fortschrittlicher Halbleiterexporte nach China kritisiert. Laut Bericht steigt damit das Risiko für die Beziehungen zu China und Taiwan.",
+   "e": "Die Chip-Exportregeln betreffen Halbleiterwerte direkt, weshalb der Streit auch für Anleger mit Chipaktien relevant ist.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-28T12:33:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "76d104d43a73c3b2",
+   "k": "trading",
+   "titel": "US-Angriffe auf Kuba lösen Bitcoin-Verkäufe aus – Kurs fällt um 4% - IDNFinancials",
+   "t": "Bitcoin fiel nach Berichten über US-Angriffe auf Kuba um rund 4 Prozent.",
+   "e": "Krypto reagiert derzeit deutlich auf geopolitische Nachrichten; ob der Rückgang anhält, hängt von der weiteren Entwicklung ab.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUFRWRjRsLTNFNlgxelNydE9kWDYyMXdzRkxfaWVJbmZMMlhYTTg0Sk1kaWRGenJSMU0wbkQxdmtvRjBORVZnQ3BNNnh4dVNZZ0FHNHNya3BjcnFwcVh6emhZWEtpQTgwYndqTFlITDNnUWJ4WlliczR4X3BlVDBkNXRBa1NhWkJCOUpTcDdXel9IQ0dmaVR5Rk9YUHVlNnM3OHpmZm1KbGxWMC1adWhJb2lGandvV05Da2dnOUtwZjJFcTVURDEwNmNkTQ?oc=5",
+   "quelle": "IDNFinancials",
+   "zeit": "2026-12-28T12:30:00+00:00",
+   "tag": null
+  },
+  {
    "id": "c98dfcf26517396b",
    "k": "finanzen",
    "titel": "Arbeitsmarkt: Kosten für Arbeitslosigkeit 2025 stark gestiegen",
@@ -145,6 +198,22 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/arbeitsmarkt-kosten-fuer-arbeitslosigkeit-2025-stark-gestiegen/100280631.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-28T12:28:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "e1cc3f5ff9aefc79",
+   "k": "finanzen",
+   "titel": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
+   "t": "Der Tagesschau-Beitrag ordnet ein, wie der US-Angriff auf Kuba die Finanzmärkte beeinflusst. Laut Bericht bleibt der DAX recht robust, Kryptowährungen geraten unter Druck.",
+   "e": "Die Reaktion zeigt, dass Krypto derzeit stärker auf geopolitische Schocks reagiert als die großen Aktienindizes.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-28T12:23:34+00:00",
    "tag": null
   },
   {
@@ -6494,70 +6563,6 @@
    "auch": [
     "CEO Economy"
    ]
-  },
-  {
-   "id": "b7bf17edcfc45577",
-   "k": "trading",
-   "titel": "Cyberangriff: Vodafone vor Weihnachten von Cyberangriff getroffen",
-   "t": "Vodafone ist Ziel eines Cyberangriffs geworden. Unbefugte verschafften sich Zugriff auf Kundeninformationen, der Konzern hat betroffene Kunden informiert.",
-   "e": "",
-   "tk": "VOD",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/cyberangriff-vodafone-vor-weihnachten-von-cyberangriff-getroffen/100280458.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-27T16:50:29+00:00",
-   "tag": null
-  },
-  {
-   "id": "98ca0b95818eeb2f",
-   "k": "welt",
-   "titel": "Weihnachten: Warum der Papst vor den Gefahren der KI warnt",
-   "t": "Der Papst hat an den Weihnachtstagen zur Einhaltung des humanitären Völkerrechts in der Ukraine, im Sudan und im Gazastreifen aufgerufen. Die Adressaten nennt er nicht namentlich.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ausland/weihnachten-papst-warnt-vor-den-gefahren-von-ki-accg-201807365.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-27T16:43:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "fe1a7af1dca04cd6",
-   "k": "finanzen",
-   "titel": "IMF asks policymakers to exercise caution amid global challenges - Kuwait Times",
-   "t": "Der Internationale Währungsfonds ruft die Politik angesichts globaler Herausforderungen zur Vorsicht auf.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1RfMDZxVHFoeGxaWjZhVDNuNzF1OGt0cmV1VGxreFFDZ2dDVE1MVkQ2SHdDWGVRWDQtWGg0LUk3QlVUUkxkcy1BT3JoN21yOFBCa3ktU3loQzBNUnFaUzZvZWVJVkF0enFEdVVzV0F5STRLa1J5TEZZbnNUUEYzZzF4YlJhYTMzaEk2dnN5eUJLejlnZlM1aENIU3JGaG80MzRUcE9fa3czMTctalRtWExB0gG2AUFVX3lxTFBHcXhZU0FfbHMzc1RYUFRFZ1RPeE5WX1Y4bzNaOTN3ODgzYVBrdkVrSHZ4Q2xjN1Npd043U280UkViSzBUQk9IdVFRVWIxR0w3WV9rWklZbDNPSjV6bTRCUFhTNGIwNzVZQ1h5VEhUU3U1WWlxeURWTTRRSzJwclNYcnU1V1lFRmhNelhLSDYySlFNSFJmRS1Ddmx4eDY2d045Mk05cVhqTHRRRFV6TDVRY2NCcDlB?oc=5",
-   "quelle": "Kuwait Times",
-   "zeit": "2026-12-27T16:42:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "5d40c10e36bf493b",
-   "k": "deutschland",
-   "titel": "Dachdecker-Verbandschef fordert Abschaffung der abschlagsfreien Rente nach 45 Beitragsjahren",
-   "t": "Der Präsident des Dachdecker-Verbands fordert, die abschlagsfreie Rente nach 45 Beitragsjahren abzuschaffen. Damit unterstützt er Vorschläge der Rentenkommission.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/article6b313dfd5a25007e0a36d3c8/rentenreform-dachdecker-verbandschef-fordert-abschaffung-der-abschlagsfreien-rente-nach-45-beitragsjahren.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-27T16:41:45+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6590,7 +6595,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "FAZ",
@@ -6635,7 +6640,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "WSJ USA",
@@ -6713,7 +6718,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 4
+    "n": 5
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6727,13 +6732,15 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 10
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6743,7 +6750,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 33
+    "n": 32
    },
    {
     "name": "Google News Fed",
@@ -6751,9 +6758,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
