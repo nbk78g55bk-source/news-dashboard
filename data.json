@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T17:16:12.103612+00:00",
+ "aktualisiert": "2026-12-28T17:31:15.128355+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.604 $",
-   "delta": -2.5684926580101384
+   "wert": "48.596 $",
+   "delta": -2.5750362092486982
   },
   {
    "name": "Ethereum",
    "wert": "1.545 $",
-   "delta": -3.0882150471430223
+   "delta": -3.2319823380862034
   },
   {
    "name": "Gold",
-   "wert": "3.603 $",
-   "delta": -1.1901157691333597
+   "wert": "3.602 $",
+   "delta": -1.2147956169971996
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.407",
-   "delta": -0.3245916084619105
+   "wert": "7.405",
+   "delta": -0.34746895974615555
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.817",
-   "delta": -0.6656300127557913
+   "wert": "27.799",
+   "delta": -0.7299576636494387
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "15,99",
-   "delta": 7.894739063890777
+   "wert": "15,94",
+   "delta": 7.557357140614074
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.604 $",
-   "delta": -2.5684926580101384
+   "wert": "48.596 $",
+   "delta": -2.5750362092486982
   },
   {
    "name": "Ethereum",
    "wert": "1.545 $",
-   "delta": -3.0882150471430223
+   "delta": -3.2319823380862034
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -2.3298456755779546
+   "delta": -2.3323865401538395
   },
   {
    "name": "Rohöl WTI",
-   "wert": "79,49 $",
-   "delta": -1.779315828179595
+   "wert": "79,52 $",
+   "delta": -1.7422467562818067
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,102 @@
   ]
  },
  "items": [
+  {
+   "id": "8b0d6454b0688af9",
+   "k": "welt",
+   "titel": "Auswärtiges Amt spricht Reisewarnung aus",
+   "t": "Nach den US-Angriffen auf Kuba hat das Auswärtige Amt eine Reisewarnung ausgesprochen. Deutschen vor Ort wird geraten, sich an einen sicheren Ort zu begeben und sich in die Krisenvorsorgeliste einzutragen.",
+   "e": "Eine Reisewarnung des Auswärtigen Amts ist ein formaler Schritt der Bundesregierung und zeigt, dass die Lage in Kuba als ernst eingeschätzt wird.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/video6b32998ad4ca574e749cc9f4/nach-us-angriff-auf-kuba-auswaertiges-amt-spricht-reisewarnung-aus.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-28T17:25:39+00:00",
+   "tag": null
+  },
+  {
+   "id": "5a013e6e33a07d70",
+   "k": "usa",
+   "titel": "Trump warns US ‘may go all the way,’ vows Cuba ‘will be free’",
+   "t": "Präsident Trump sagt, die USA seien bereit, im Fall Kuba \"all the way\" zu gehen, und kündigt an, Kuba werde frei sein.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/28/us-news/trump-warns-us-may-go-all-the-way-vows-cuba-will-be-free/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-28T17:25:05+00:00",
+   "tag": null
+  },
+  {
+   "id": "040f2fcad5653f4e",
+   "k": "trading",
+   "titel": "Kommentar: Der Bitcoin steckt in einer existenziellen Krise",
+   "t": "Ein Handelsblatt-Kommentar beschreibt ein schwaches Jahr für Bitcoin mit starken Verwerfungen und stellt die Frage, ob sich der Markt erholen kann.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-bitcoin-steckt-in-einer-existenziellen-krise/100280566.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T17:22:46+00:00",
+   "tag": null
+  },
+  {
+   "id": "7899b003ebf85f02",
+   "k": "welt",
+   "titel": "Kommission soll sich mit Krawallen in Israel befassen",
+   "t": "Nach Protesten gegen die Regierung in Israel, die zuletzt in Gewalt umschlugen, will der Premierminister reagieren. Eine Kommission soll die Ausschreitungen untersuchen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-28T17:22:16+00:00",
+   "tag": null
+  },
+  {
+   "id": "798ae8cc7767b718",
+   "k": "finanzen",
+   "titel": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
+   "t": "Der DAX ist trotz des US-Angriffs auf Kuba und neuer Spannungen im Chipstreit mit China gestiegen und hat den höchsten Stand seit Mitte November erreicht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
+   "quelle": "Tagesschau Wirtschaft",
+   "zeit": "2026-12-28T17:15:45+00:00",
+   "tag": null
+  },
+  {
+   "id": "ab431b2931f2ec85",
+   "k": "deutschland",
+   "titel": "„Mein Ziel ist, dass die Linke gar nicht in den Landtag kommt“, sagt Ministerpräsident Lies",
+   "t": "Ministerpräsident Olaf Lies setzt laut einer aktuellen Umfrage, die Rot-Grün in Niedersachsen ohne Mehrheit sieht, auf ein Zweierbündnis und will die Linke aus dem Landtag halten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/article6b328f8c5a25007e0a36ecb8/niedersachsen-mein-ziel-ist-dass-die-linke-gar-nicht-in-den-landtag-kommt-sagt-ministerpraesident-lies.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-28T17:15:28+00:00",
+   "tag": null
+  },
   {
    "id": "6faff667bbd0714c",
    "k": "nrw",
@@ -601,6 +697,22 @@
    "tag": null
   },
   {
+   "id": "9daad26119836057",
+   "k": "finanzen",
+   "titel": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Daily Inter Lake",
+   "t": "In einer verkürzten Börsenwoche stehen die Protokolle der Federal Reserve im Fokus, die Einblicke in den Kampf gegen die Inflation geben.",
+   "e": "Die Fed-Protokolle zeigen die Einschätzung der Notenbank zur Inflation und können Erwartungen zu Zinsschritten beeinflussen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT19jRnl6MlJCdERPdU9ZZWNCQ2lJd1BZV1l2WjFMbHZJSHFQWTlDZEpYbEZZbm9vMWhRX3BlczdwQlFWbGtuYUtQQy02Ri0tOTRaQ3FSemJlczBWbnAyaHREdVRTV1FqNXNyeTJlaGZYUXl0ZXcxbVBhZEphZUZMb0dQVmlkS2VSbXZ5UTMxaV9jdWVDWVZrUWJrRERQYmxXQW02MDY1NjJCSFJReGVOdnh5b3Q0ZHFrckVBN3ZJNDNvTHpJNVQ2dUpOTTBhM2dJc3paa2E4M3I?oc=5",
+   "quelle": "Daily Inter Lake",
+   "zeit": "2026-12-28T16:00:00+00:00",
+   "tag": null
+  },
+  {
    "id": "6991229587dea587",
    "k": "nrw",
    "titel": "Größte Photovoltaikanlage über landwirtschaftlicher Fläche in NRW steht in Liesborn - Die Glocke",
@@ -676,6 +788,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQnZTdHF5S3YtMnZWNXJyYl9HYkFTUlh2MHdFMExoX2JSZ1RPeVB4cUtDSEtCQngzdXk4dzl3RFVyanVSYnVmY1lHTHNhek5WejM0SS1HTml0Q0hwYUN5WC1NUnBidlpiMUhmNHFiOFlQZElZSjJYLXgtUktfeHp6cTJfcjhVMFFFRDRjSnB2aXh3NnRSdkFXTWdEWTZNV1JiWnFzTHJLb25WemFETjhIMmN0b0FkVGMxV1E?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-28T15:48:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "2200b1fb991397e1",
+   "k": "trading",
+   "titel": "Dror Ortho-Design, Inc. Announces CFO Resignation and Appointment - Nasdaq",
+   "t": "Dror Ortho-Design hat den Rücktritt des Finanzvorstands (CFO) und die Ernennung eines Nachfolgers bekanntgegeben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMUZhQ1JaRmhRRTJuVkl0ekU0UkRBbDRIbXZwZi1hMjh1NzZPcGVUNU10QVNiVndpRnB4bFQyVXE5SzVrWGJBaXVOVUpmdm9YWXgtNVlQd0VUdWVTd1ltNmdTbzNVOVJXemRSaGRnRGlRcHc4XzQwWUZ4T08tbG40UUJmYWxCZ1dKUDdzTF9oZDYtSl9PbUFlYTNUUQ?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-28T15:48:00+00:00",
    "tag": null
@@ -6433,134 +6561,6 @@
    "quelle": "aktien.news",
    "zeit": "2026-12-28T06:06:40+00:00",
    "tag": null
-  },
-  {
-   "id": "a48162ddd539bc6a",
-   "k": "trading",
-   "titel": "Metaplanet Aktie: Verkauf statt 100.000 Bitcoin – was steckt dahinter? - AktienCheck.de",
-   "t": "Metaplanet soll laut Bericht statt eines geplanten Kaufs von 100.000 Bitcoin einen Verkauf in Erwägung gezogen haben; Hintergründe sind in der Überschrift nicht genannt.",
-   "e": "Bitcoin-Bestände bei Unternehmen wie Metaplanet beeinflussen den Aktienkurs, daher ist die Meldung für Trader relevant.",
-   "tk": "3350.T, BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcndNbHN4NE82NnI4X0NBd1lHRUpsYUdWeVk4V2FsVm1BSFVHSXJuM2VQRDBBN08wT1hOY2VXSjNsODFDVXlRbmswREdJdnFXT18yLUlDUVluczhDOWNRUGlhUXFabjktdXdMNkk3NTExSnpZSWd4cGQybVdHS3VtMWpSQ3QxajkyRlZVZmRQLU1HSmNpUHc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-28T06:02:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "be35e91c46ee1fb3",
-   "k": "trading",
-   "titel": "Ethereum Kurs: Dreimal an 1.600 Dollar gescheitert – was bremst Ether? - AktienCheck.de",
-   "t": "Ether ist laut Bericht dreimal an der Marke von 1.600 Dollar gescheitert; die Gründe für die Schwäche werden untersucht.",
-   "e": "",
-   "tk": "ETH",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQjFiZ3U4MTFvdENHX2FhZE8tWENpWjZDaXYxMG1SSXZ6bEJsUjN0aUw3enJROWw0TDJIZlNUTDdFVWlPUDVBdy1HSzBpUFptQnFqTnl6c1BzUVNPMUJoVTFvU2ljdW94MXlyQTZhWklVOFhYQVA3c0V2NTRnLTNXZkxkWEoyU2d1T0RPWWh3?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-28T06:02:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "f553efd5eb4b993f",
-   "k": "trading",
-   "titel": "MARA Aktie: Mining wird leichter – rettet das die Bitcoin-Miner? - AktienCheck.de",
-   "t": "Laut Bericht wird das Mining von Bitcoin leichter; es wird gefragt, ob dies die Bitcoin-Miner stützt.",
-   "e": "",
-   "tk": "MARA",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0xjdnM0V3BkcDFmaS0zMWZURy05QklZNk5zeVBFZGRJbkc3MWF5bzhjVG1mVjdRN1RmOGlCV0N1MGRIZkw0RUkyRkdaWFpxNEs1cXRhbGR0OWw0QjlYbXduYWFRTWxENUxELVdsNlljYldMRVRsd3NpYlpJOGpZX3dZcmRjeTN0X29oZkQ4ZUFZUHkxSE12U1R0OU51TWFq?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-28T06:02:54+00:00",
-   "tag": null
-  },
-  {
-   "id": "b8dce4c32c167153",
-   "k": "trading",
-   "titel": "Strategy Aktie: Mehr Rückkauf als Bitcoin – wohin fließt das Geld? - AktienCheck.de",
-   "t": "Strategy hat laut Bericht mehr Geld für Aktienrückkäufe ausgegeben als für den Kauf von Bitcoin.",
-   "e": "Strategy gilt als großer Bitcoin-Halter, daher sind Kapitalmaßnahmen für Anleger relevant.",
-   "tk": "MSTR",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM0FuOXhTUk5DdkdZVUZVVDgtYlR3N3BFNnVqWUw4c25hRG5aNERIUm1sd1BqcXVLQXJrTHNJakdCcHd5b2lNdERNOHhzYjV5RDdfUm1tQ3VUa01jVEtoRElGeFFvUWlTZnpmN1Nhc2VNNnRmYVZfT3J3VG5LdXY0VnpJTV9wX09qOXg0SVQ5eEtBaUtObEdXUW5tQlV3TmtUQ2c?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-28T06:02:53+00:00",
-   "tag": null
-  },
-  {
-   "id": "13c53c99cde8b34e",
-   "k": "trading",
-   "titel": "Eli-Lilly-Aktie: Über 18 Milliarden Dollar in Lebanon – die Wette auf die nächste Medizin - AktienCheck.de",
-   "t": "Eli Lilly investiert nach Unternehmensangaben mehr als 18 Milliarden Dollar in Lebanon im US-Bundesstaat Indiana.",
-   "e": "",
-   "tk": "LLY",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaU5iQU8yMUVoSXBRc0E2TjdRUUY0RmhTZnp2VVpULVZuaEVma1Yya2JHNWZfbzdqc0pDenhwRUZGMElqZXpkMFVxaWpmWkQwUnhlcDF0ODAwQzdWMm4zZjE0NUJvNnVKM0tJZXR6bmZuYWFDbi1kV2Y2dDNOajVxbzM0OGFtX3gzRV83Vjh2aTI2X0JSa2hUSEpJTGs5eFhLenA0MlpiYVM5ZVpVQ3RhSw?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-28T06:02:44+00:00",
-   "tag": null
-  },
-  {
-   "id": "6960ba0e0937dbd8",
-   "k": "finanzen",
-   "titel": "PROGNOSEN/Konjunkturdaten USA, Fed-Termine 28. Dezember bis 3. Januar (53. KW) - MarketScreener Schweiz",
-   "t": "Übersicht der Konjunkturdaten-Prognosen für die USA und der Fed-Termine vom 28. Dezember bis 3. Januar.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdno5ZXRnTnFwYkxJQndiYktZdEp4MVdzUUxoeGlPelk3N01vcC1KWWJrUEE1UzlWSUpfVFhEUUdPSHJaTkVqOWhjUjZVcnVRYVpxRnNoQmRkenRQdnlTd3hreEhWYWd5OEFWc01yS1ZYQ2RjQV9vQ1hyaXN3M2pRbjFKTGpvdjdxQW9Yb3VNSC1MNXhUN3NJUUU1V1kxZ01DMXh2N3o0cVgyMlhDZjh1QmFnQllFdHp4aUREYkVvaGx5dGtyZVBkcWt1czVjS2I2aWM3Qw?oc=5",
-   "quelle": "MarketScreener Schweiz",
-   "zeit": "2026-12-28T06:02:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "5681174e5da7c758",
-   "k": "welt",
-   "titel": "Fake Science - Wie gefälschte Forschung in KI-Chatbots landet",
-   "t": "Eine NDR-Recherche zeigt, wie gefälschte Forschung mit einem nicht existierenden Institut und erfundenen Wissenschaftlern in KI-Chatbots landet und dort verbreitet wird.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/investigativ/ndr/fake-science-ki-chatbots-100.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-28T06:01:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "5abde78ceaa6ed7c",
-   "k": "finanzen",
-   "titel": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
-   "t": "Vermögende Großanleger setzen für 2027 bei KI-Investments selektiver, während Private Credit die Meinungen spaltet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-28T06:00:01+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6578,12 +6578,12 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 10
+    "n": 11
    },
    {
     "name": "Welt",
@@ -6643,7 +6643,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 14
+    "n": 13
    },
    {
     "name": "Fox News Politik",
@@ -6705,18 +6705,20 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 5
+    "n": 4
    },
    {
     "name": "Google News Nasdaq Futures",
