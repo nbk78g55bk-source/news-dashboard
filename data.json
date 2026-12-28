@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-28T13:16:48.399936+00:00",
+ "aktualisiert": "2026-12-28T13:31:32.218417+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
    "wert": "132,06 €",
-   "delta": 0.6209954836358111
+   "delta": 0.628615111479025
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "43,91 €",
-   "delta": -0.6088884974519204
+   "wert": "43,95 €",
+   "delta": -0.5296653386591799
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.309 $",
-   "delta": -3.050574314067986
+   "wert": "48.510 $",
+   "delta": -2.587316564053581
   },
   {
    "name": "Ethereum",
-   "wert": "1.536 $",
-   "delta": -3.5730976153804455
+   "wert": "1.539 $",
+   "delta": -3.4346223523688746
   },
   {
    "name": "Gold",
-   "wert": "3.605 $",
-   "delta": -1.1407560734056799
+   "wert": "3.600 $",
+   "delta": -1.272381928679489
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -60,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "26.349",
-   "delta": 0.16612746934936418
+   "wert": "26.362",
+   "delta": 0.21330370167316204
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,11",
-   "delta": 15.452094145289008
+   "wert": "17,08",
+   "delta": 15.249664991322964
   },
   {
    "name": "US 10J Rendite",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.309 $",
-   "delta": -3.050574314067986
+   "wert": "48.510 $",
+   "delta": -2.587316564053581
   },
   {
    "name": "Ethereum",
-   "wert": "1.536 $",
-   "delta": -3.5730976153804455
+   "wert": "1.539 $",
+   "delta": -3.4346223523688746
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -2.622220254831961
+   "delta": -2.506381668371049
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,00 $",
-   "delta": 0.08649412400871803
+   "wert": "81,04 $",
+   "delta": 0.13591955320577664
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,54 @@
   ]
  },
  "items": [
+  {
+   "id": "6a8aec169b6541a1",
+   "k": "finanzen",
+   "titel": "Industrie: Finanzinvestor steigt beim deutschen Hidden Champion Kaefer aus",
+   "t": "Der Finanzinvestor Apollo zieht sich beim Industriedienstleister Kaefer zurück; die Familie Koch übernimmt die Mehrheit, Apollo behält 25 Prozent.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/industrie-finanzinvestor-steigt-beim-deutschen-hidden-champion-kaefer-aus/100280593.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T13:26:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "1aa0e676c7d2a4f1",
+   "k": "deutschland",
+   "titel": "„Was will man erwarten, wenn der Verteidigungsminister die Nationalhymne auf der Straße singt?“",
+   "t": "Nach der Wahl von Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt kommentiert Harald Schmidt die Proteste im Landtag.",
+   "e": "Die Landtagsentwicklung in Sachsen-Anhalt wird bundesweit aufmerksam verfolgt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/article6b3251155a25007e0a36e5d5/harald-schmidt-was-will-man-erwarten-wenn-der-verteidigungsminister-die-nationalhymne-auf-der-strasse-singt.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-28T13:24:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "65a241263af36ea8",
+   "k": "finanzen",
+   "titel": "Bitcoin Kurs: Fed-Protokoll am Mittwoch um 20 Uhr – wie viel Zinserhöhung steckt schon im Preis? - AktienCheck.de",
+   "t": "Das Protokoll der US-Notenbank Fed soll am Mittwoch um 20 Uhr veröffentlicht werden. Der Artikel fragt, wie viel mögliche Zinserhöhung der Bitcoin-Kurs bereits einpreist.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbzhEQjRXM3oxUk9PWklhSXJjWFp5SmpsOWxwN2gwaTM2aV9qZWIxUWh0a3U2ZWtMbjRCQnFhTkk3RGI3OXhNX3RQQWxfd3daRHJWU2NiTVQzeWhsRVpwVG1PX1JtWHVSanJIeEZnV3pjdm5tSy1MXzJwbVppSlN1M2VQU0JESzNsc1F3THRHMWVxWHZfWEo2OFVuMkdJY3QxY0tNMzhPMTZRaFE?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-28T13:19:48+00:00",
+   "tag": null
+  },
   {
    "id": "1c52a726984cff1b",
    "k": "nrw",
@@ -193,6 +246,22 @@
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUmpCM0JRcGJfZFZXNDZ2eU82eW9USGFYYlpJUTFmOFdkYk43SmRPbkl1WGd1T1B2c3JOSEJBcHNRNG1oMEpmZWZLZjNPUVFnbkxZSUZPcnYyRHprWmVqTDl4U2FmUzJ1aW1OOHJwSGlNdkZOWlRIWnVmNFctQzRRUE54UTlrT1owVXFpZmdsVW5IMW1Dd081M3RYZzZLNndMT1lFcVJhMEVTUDNaR2ZrV2tYVFZLYTJQV0dycHNDUWdVS2stYmVoZk1OQl9vbnl2WEpNU0syZw?oc=5",
    "quelle": "Ikz-online",
    "zeit": "2026-12-28T13:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "cd1175a92c43a652",
+   "k": "finanzen",
+   "titel": "Jahreswechsel: Benzinpreis könnte um 20 Cent je Liter steigen",
+   "t": "Zum Jahreswechsel endet der Tankrabatt, ab dem 6. Januar gilt der Spritpreisdeckel. Der Artikel rechnet mit einem Anstieg der Benzinpreise um bis zu 20 Cent je Liter.",
+   "e": "Spritpreise beeinflussen Inflation und Kaufkraft der privaten Haushalte direkt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/finanzen/finanzmarkt/tankrabatt-endet-benzinpreis-koennte-um-20-cent-je-liter-steigen-accg-201809401.html",
+   "quelle": "FAZ Finanzen",
+   "zeit": "2026-12-28T12:59:51+00:00",
    "tag": null
   },
   {
@@ -6493,70 +6562,6 @@
    "quelle": "The Ritz Herald",
    "zeit": "2026-12-27T19:00:25+00:00",
    "tag": null
-  },
-  {
-   "id": "7d6759f269e3c192",
-   "k": "trading",
-   "titel": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-   "t": "Bitcoin- und Ethereum-ETFs verzeichneten über die Weihnachtsfeiertage moderate Zuflüsse von rund 282 Millionen US-Dollar. Der Zcash-ETF von Grayscale schnitt in der letzten Handelswoche am besten ab.",
-   "e": "",
-   "tk": "BTC, ETH",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-   "quelle": "The Block",
-   "zeit": "2026-12-27T18:59:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "19c5d6dd2e8dbc0a",
-   "k": "finanzen",
-   "titel": "Neuer EZB-Präsident de Cos erwartet Feuertaufe bei Schulden und Inflation - aktien.news",
-   "t": "Der neue EZB-Präsident de Cos rechnet mit einer schwierigen Phase bei Staatsschulden und Inflation.",
-   "e": "Der Amtsantritt an der Spitze der EZB fällt in eine Zeit, in der Schuldenlast und Preisstabilität die Geldpolitik vor Herausforderungen stellen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR3kyZTYycXF0aGJkQnlPYzRYRnM1eV8wT3N0WHNaM3RfVk9rdE5fNUFZMGZaTGhlRXFXNTMxeEpTUlhtQVl3bjNDeEdTY1JFR1A0V21YOVprTG9NRndrbjRpMTlhLVZLRmFwUjBRS2hlODk4WDVGd0QySDJXcmRPanpmTWYzSnY2UlJIX3htMFpMUG9kZmgyZk03WTFGUQ?oc=5",
-   "quelle": "aktien.news",
-   "zeit": "2026-12-27T18:50:40+00:00",
-   "tag": null
-  },
-  {
-   "id": "a055b1b86f098117",
-   "k": "welt",
-   "titel": "„Konstruktives Engagement“: OSZE einigt sich in letzter Minute auf Vorsitz",
-   "t": "Die OSZE hat sich in letzter Minute auf einen Vorsitz für die kommenden vier Jahre geeinigt. Die Organisation gilt seit dem Ukrainekrieg oft als handlungsunfähig.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ausland/osze-einigung-diese-vier-laender-uebernehmen-den-vorsitz-accg-201808142.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-27T18:46:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "7fcc0b70dc416be7",
-   "k": "nrw",
-   "titel": "Gelsenkirchen: Massenschlägerei bei Großhochzeit – 2 Syrer festgenommen - BILD",
-   "t": "In Gelsenkirchen kam es bei einer Großhochzeit zu einer Massenschlägerei. Zwei Syrer wurden festgenommen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTlJFeGdEWlVmdEYxczZqUC04UXlZeUpzMXN2MXEwRzFNYjVfOEMybEdJU0g4TmxQSFNpb2NGSDZEb3NMNWpHVnBWNzdIR19ZbnE5XzhMWlJMRi1pNXB3cERwX2FQM3MxTXJvWG1mVHlhN1NjMEtONXQ2SkNxdFVaQXJmblpfRTNQbXJ1VUNtdWhhZlBKdG9GVS10RThHZ3hIYlk1eldwWnRnLVhZSHJfMjhHMW1UTXVDSzVuM001ZzdNaEdlbW12YS1ybkx3aTZxQ1N6REl1bFhVUGNJ?oc=5",
-   "quelle": "BILD",
-   "zeit": "2026-12-27T18:38:48+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6614,7 +6619,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 15
+    "n": 17
    },
    {
     "name": "CNBC Politik",
@@ -6712,7 +6717,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 5
+    "n": 4
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6722,7 +6727,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 38
+    "n": 37
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6742,7 +6747,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 30
+    "n": 32
    },
    {
     "name": "Google News Fed",
@@ -6750,9 +6755,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
