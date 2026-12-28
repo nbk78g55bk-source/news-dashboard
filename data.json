@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T00:16:21.726626+00:00",
+ "aktualisiert": "2026-12-28T00:31:15.262075+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.046 $",
-   "delta": -0.6643767864987582
+   "wert": "49.191 $",
+   "delta": -0.40147162746360654
   },
   {
    "name": "Ethereum",
-   "wert": "1.573 $",
-   "delta": -0.4218765460712548
+   "wert": "1.577 $",
+   "delta": -0.2126478731222362
   },
   {
    "name": "Gold",
-   "wert": "3.634 $",
-   "delta": -0.34277432580813727
+   "wert": "3.637 $",
+   "delta": -0.2577659609437899
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.046 $",
-   "delta": -0.6643767864987582
+   "wert": "49.191 $",
+   "delta": -0.40147162746360654
   },
   {
    "name": "Ethereum",
-   "wert": "1.573 $",
-   "delta": -0.4218765460712548
+   "wert": "1.577 $",
+   "delta": -0.2126478731222362
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -0.7651425470825992
+   "delta": -0.4895419106115078
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,23 $",
-   "delta": -0.8649453880343216
+   "wert": "80,17 $",
+   "delta": -0.9390835318298874
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,22 @@
   ]
  },
  "items": [
+  {
+   "id": "6bea268dfa6bba03",
+   "k": "trading",
+   "titel": "US Stock Futures Fall as Trump Backs AI Chip Export Curbs Bill; Nasdaq 100 Futures Down 0.4% - bloomingbit",
+   "t": "US-Aktienfutures geben nach, nachdem Trump einen Gesetzentwurf zu Exportbeschränkungen für KI-Chips unterstützt. Nasdaq-100-Futures verlieren 0,4 Prozent.",
+   "e": "",
+   "tk": "NQ",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YYkhRWk0zZFdaN0ZxMk42ekY1MThKSTFMb21wQkN0MGdUTHBSdmt2b2pWandTWURHX0FiYVlQdWFQWDF5X3F1OWlVaVUxVTlrTkNxXw?oc=5",
+   "quelle": "bloomingbit",
+   "zeit": "2026-12-28T00:19:04+00:00",
+   "tag": null
+  },
   {
    "id": "ecd8e0c1eac47b0a",
    "k": "welt",
@@ -6523,22 +6544,6 @@
    "quelle": "DD News",
    "zeit": "2026-12-26T19:29:25+00:00",
    "tag": null
-  },
-  {
-   "id": "ac5beeb95fcbb18a",
-   "k": "finanzen",
-   "titel": "Asia shares build a bounce, Nvidia in focus - DD News",
-   "t": "Asiatische Aktienmärkte erholen sich, Nvidia steht im Fokus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IRDJUMDdiMy1oSG1pZjhXWVJUYVNIczMyWDlxWmlKZjhUMEpLeXNuMGxWbFhHYnZFbGxpbElKeVk3Vno1UDN0YnBkRFRjN2N0Tl9QOUpVSDNoUmV3N0x0UWx2SlZzREVVZ0RTV3hTcHNtWWVSa21V?oc=5",
-   "quelle": "DD News",
-   "zeit": "2026-12-26T19:23:40+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6704,7 +6709,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6713,13 +6718,15 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
@@ -6728,13 +6735,12 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
