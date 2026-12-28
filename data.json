@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T05:46:07.361050+00:00",
+ "aktualisiert": "2026-12-28T06:01:48.652255+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,23 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.318 $",
-   "delta": -1.8452950324558859
+   "wert": "48.339 $",
+   "delta": -1.7847011050288055
   },
   {
    "name": "Ethereum",
    "wert": "1.555 $",
-   "delta": -1.449598285552936
+   "delta": -1.4303895453623163
   },
   {
    "name": "Gold",
-   "wert": "3.611 $",
-   "delta": -0.9871925755862265
-  },
-  {
-   "name": "EZB Zins",
-   "wert": "2,75 %",
-   "delta": null
+   "wert": "3.618 $",
+   "delta": -0.7815271767208753
   },
   {
    "name": "Fed Funds",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.318 $",
-   "delta": -1.8452950324558859
+   "wert": "48.339 $",
+   "delta": -1.7847011050288055
   },
   {
    "name": "Ethereum",
    "wert": "1.555 $",
-   "delta": -1.449598285552936
+   "delta": -1.4303895453623163
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -1.421811360218625
+   "delta": -1.4658227370379406
   },
   {
    "name": "Rohöl WTI",
-   "wert": "81,02 $",
-   "delta": 0.11120683860723624
+   "wert": "81,04 $",
+   "delta": 0.13591955320577664
   },
   {
    "name": "EUR/USD",
@@ -106,36 +101,68 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 19,
-  "stand": "2026-12-27T18:01:19.574500+00:00",
+  "slot": 7,
+  "stand": "2026-12-28T06:01:48.652216+00:00",
   "punkte": [
    {
     "k": "finanzen",
-    "t": "Die US-Notenbank Fed hat die Leitzinsen angehoben, sieht laut Meldungen weitere Zinserhöhungen kommen und bezeichnet die Inflation als zu hoch. Der Fed Funds Satz liegt laut Marktdaten bei 4,14 %."
+    "t": "Die US-Notenbank Fed hat die Leitzinsen angehoben und begründet dies mit anhaltend hoher Inflation. Die Fed Funds liegen laut Marktdaten bei 4,14 %. Händler sehen laut einer Auswertung 85 % Wahrscheinlichkeit für eine weitere Zinserhöhung im Januar."
    },
    {
     "k": "finanzen",
-    "t": "Marktdaten: Deka DAX 229,65 €, iShares MSCI World 131,24 €, Deka S&P 500 142,72 €. Bitcoin kostet 50.168 $, Gold 3.652 $, der EZB-Leitzins liegt bei 2,75 %."
-   },
-   {
-    "k": "finanzen",
-    "t": "Laut einem Bericht hat der Euro trotz dreier EZB-Zinserhöhungen im laufenden Jahr fast 9 % gegenüber dem US-Dollar verloren und nähert sich der Parität. Die Ölpreise steigen und die Anleiherenditen klettern, nachdem die Waffenruhe zwischen den USA und dem Iran ausgelaufen ist."
-   },
-   {
-    "k": "deutschland",
-    "t": "Jeder vierte Industriebetrieb in Deutschland streicht laut einer Konjunkturumfrage Stellen, als Hauptbelastungen nennen die Firmen hohe Energiekosten und Bürokratie. Kartellamtspräsident Mundt erwartet zum 1. Januar einen sehr starken Preisanstieg bei Kraftstoffen und räumt ein, dass die Behörde nur eingeschränkt eingreifen kann."
+    "t": "Marktdaten: Deka DAX 229,65 €, Deka S&P 500 142,72 €, Deka Nasdaq-100 183,70 €, iShares MSCI World 131,24 €. Bitcoin notiert bei 48.339 $, Gold bei 3.618 $. Die Fed hat überraschend ihre Reserve-Käufe ausgesetzt, an den Märkten wird eine Pause mindestens bis Oktober erwartet."
    },
    {
     "k": "nrw",
-    "t": "Nach der Explosion in Jülich an Heiligabend wird ein 18-Jähriger vermisst. Beim Abriss wurde ein zündfähiges Gefäß mit einer explosionsfähigen Substanz gefunden."
+    "t": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen werden nun elf Menschen vermisst, zuvor waren es zehn."
    },
    {
     "k": "usa",
-    "t": "Die USA verlegen laut Berichten Tankflugzeuge und ein Kriegsschiff in die Nähe Kubas und erhöhen den Druck auf die Regierung in Havanna. Ob ein Militäreinsatz geplant ist, ist offen, eine offizielle Bestätigung liegt nicht vor."
+    "t": "Die US-Luftwaffe verlegt Tankflugzeuge nach Florida und in die Nähe Kubas, ein Kriegsschiff ist ebenfalls beteiligt. Ob ein Militäreinsatz geplant ist, bleibt laut Berichten offen, US-Demokraten warnen vor einer Eskalation."
+   },
+   {
+    "k": "welt",
+    "t": "Bei einem Rap-Konzert in der kamerunischen Hauptstadt ist es nach unterschätztem Andrang zu einer Massenpanik gekommen, mehr als 20 Menschen starben. Die Zahl der Toten und Verletzten könnte noch steigen."
+   },
+   {
+    "k": "deutschland",
+    "t": "Wirtschaftsministerin Reiche sagt, der Kompromiss bei der EEG-Reform verteuere das Vorhaben um rund 20 Milliarden Euro gegenüber dem Regierungsentwurf. Dadurch sei der Spielraum für eine Senkung der Stromsteuer kleiner."
    }
   ]
  },
  "items": [
+  {
+   "id": "eebb29119343d33d",
+   "k": "deutschland",
+   "titel": "Jetzt beginnt die nächste Verkaufswelle im deutschen Mittelstand",
+   "t": "Laut Welt stehen in den kommenden Jahren Hunderttausende deutsche Mittelstandsunternehmen ohne Nachfolger da. Der Verkauf an einen kapitalstarken Investor sei für viele oft die einzige Überlebenschance.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/plus6aedf803320931eb80f5c96b/firmenkaeufe-der-grosse-kampf-um-deutschlands-hidden-champions.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-28T05:52:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "0b22686bc7604817",
+   "k": "finanzen",
+   "titel": "Leitzins erhöht - Trump nennt Notenbank Fed „gefährlichsten Feind“ - Kronen Zeitung",
+   "t": "Die Kronen Zeitung meldet eine Erhöhung des Leitzinses. Aus der Überschrift geht nicht hervor, welche Notenbank gemeint ist. Trump bezeichnet die Fed als 'gefährlichsten Feind'.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE41dTJNUlNSUTNZYmVpWTkxN0UtQTFYZTVNU3pxbzJUc2hNRHN4aVVvMmlLRC11WUZuOTlJeDhCY09SUQ?oc=5",
+   "quelle": "Kronen Zeitung",
+   "zeit": "2026-12-28T05:50:00+00:00",
+   "tag": null
+  },
   {
    "id": "dabffdcc7ac912a6",
    "k": "welt",
@@ -6510,38 +6537,6 @@
    "quelle": "اسلام تايمز",
    "zeit": "2026-12-27T04:57:39+00:00",
    "tag": null
-  },
-  {
-   "id": "d89fa35f29eb865a",
-   "k": "welt",
-   "titel": "VIDEO - Der Brand in Crans-Montana: Was die Aufnahmen aus der Unglücksnacht zeigen",
-   "t": "In der Neujahrsnacht filmten Gäste in der Bar „Le Constellation“ in Crans-Montana die Party. Kurz darauf zeigen ihre Handyaufnahmen den Beginn des Brands. Eine Videorekonstruktion wertet die Aufnahmen aus.",
-   "e": "Die Auswertung der Videos kann helfen, den zeitlichen Ablauf des Unglücks nachzuvollziehen.",
-   "tk": "",
-   "p": false,
-   "s": 8,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/video/der-brand-in-crans-montana-was-die-aufnahmen-aus-der-ungluecksnacht-zeigen-ld.10095503",
-   "quelle": "NZZ",
-   "zeit": "2026-12-27T04:55:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "898778718d111747",
-   "k": "deutschland",
-   "titel": "„Fußball gehört uns allen“ – Linke fordert ein Bundesliga-Spiel pro Woche im Free-TV",
-   "t": "Die Linke fordert, dass pro Woche ein Bundesliga-Spiel im Free-TV läuft, weil Fans für Live-Übertragungen immer mehr zahlen müssen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/sport/article6b309534a11b8fcd3184a227/fraktionschef-pellmann-fussball-gehoert-uns-allen-linke-fordert-ein-bundesliga-spiel-pro-woche-im-free-tv.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-27T04:42:26+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6574,7 +6569,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "FAZ",
@@ -6599,7 +6594,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 14
+    "n": 13
    },
    {
     "name": "CNBC Politik",
@@ -6707,7 +6702,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 30
+    "n": 31
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6726,8 +6721,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 31
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
@@ -6735,7 +6731,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
+  ],
   "briefing": null
  }
 }
