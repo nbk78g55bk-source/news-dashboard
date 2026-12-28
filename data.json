@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T19:31:33.623478+00:00",
+ "aktualisiert": "2026-12-28T19:46:15.823081+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.501 $",
-   "delta": -3.361799444505957
+   "wert": "48.511 $",
+   "delta": -3.2773854002888845
   },
   {
    "name": "Ethereum",
-   "wert": "1.545 $",
-   "delta": -3.949343769250066
+   "wert": "1.547 $",
+   "delta": -3.7667121886625536
   },
   {
    "name": "Gold",
-   "wert": "3.605 $",
-   "delta": -1.1325294574510592
+   "wert": "3.601 $",
+   "delta": -1.2449598754974422
   },
   {
    "name": "EZB Zins",
@@ -56,12 +56,12 @@
   {
    "name": "S&P 500",
    "wert": "7.419",
-   "delta": -0.16296985027149935
+   "delta": -0.16364271354455395
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.888",
-   "delta": -0.4114440175153833
+   "wert": "27.891",
+   "delta": -0.40175594618894195
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "15,75",
-   "delta": 6.275305832162581
+   "wert": "15,61",
+   "delta": 5.330636446987791
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.501 $",
-   "delta": -3.361799444505957
+   "wert": "48.511 $",
+   "delta": -3.2773854002888845
   },
   {
    "name": "Ethereum",
-   "wert": "1.545 $",
-   "delta": -3.949343769250066
+   "wert": "1.547 $",
+   "delta": -3.7667121886625536
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -3.4825299246282566
+   "delta": -3.1760134490512
   },
   {
    "name": "Rohöl WTI",
-   "wert": "79,90 $",
-   "delta": -1.2727051789099053
+   "wert": "79,98 $",
+   "delta": -1.1738543205158214
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,118 @@
  },
  "items": [
   {
+   "id": "0a970fe9676ab847",
+   "k": "trading",
+   "titel": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+   "t": "Das Ethereum-Layer-2-Netzwerk HPP stellt sein Mainnet im Februar ein und wechselt zu Base. Das Projekt verlagert seine Ressourcen in die Anwendungsentwicklung.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-28T19:40:06+00:00",
+   "tag": null
+  },
+  {
+   "id": "264d5135ec271cac",
+   "k": "trading",
+   "titel": "Nike unter Druck: Erbitterter Kampf um Amerikas Basketballnachwuchs",
+   "t": "Nike hat Basketballstar Kevin Durant den Sponsorenvertrag gekündigt, nachdem er in eine Nachwuchsliga investiert hat, die mit Nike konkurriert. Der Konzern steht laut FAZ finanziell unter Druck.",
+   "e": "Ein gekündigter Großvertrag mit einem prominenten Athleten und zusätzlicher Wettbewerbsdruck können die Position eines Sportartikelkonzerns im Markt belasten.",
+   "tk": "NKE",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/sport/mehr-sport/basketball-in-usa-nba-star-kevin-durant-geht-juristisch-gegen-nike-vor-201807013.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-28T19:37:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "e9c612492d8fafb5",
+   "k": "welt",
+   "titel": "Nordirland: Rückt die Einheit Irlands näher?",
+   "t": "Donald Trump hat sich für ein vereinigtes Irland ausgesprochen. Dublin gerät dadurch unter Druck, London reagiert mit Abwehr.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/donald-trump-und-die-irische-einheit-rueckt-das-referendum-naeher-201809563.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-28T19:33:37+00:00",
+   "tag": null
+  },
+  {
+   "id": "1761f280bd0b6e19",
+   "k": "trading",
+   "titel": "Super Micro Computer Aktie News: Super Micro Computer fällt am Abend - Finanzen.net",
+   "t": "Die Aktie von Super Micro Computer hat am Abend im Handel nachgegeben.",
+   "e": "",
+   "tk": "SMCI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVVpXbjNITHVUWFU2eHZweFVuTXhsZEVreGhNQXhjcU5DQUpweDdjVFVISGRuSk44alkzSU9iOTNHRk5nRUQzQk1uMS1xVEJQM1hIT2ZkOHhfZjJoeTZKaGtDOFZsMzJ6OXRGSEN0eVZkUnloTGd4M3VwUVBFdHpkejg0dlR2VkZ5SzY5NWZFQ3owZzlBc3hF?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T19:30:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "543aadec4f6d7d64",
+   "k": "trading",
+   "titel": "Arm Aktie News: Arm am Montagabend nahezu unverändert - Finanzen.net",
+   "t": "Die Aktie von Arm lag am Montagabend nahezu unverändert.",
+   "e": "",
+   "tk": "ARM",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3J2ZkczNERfNll2VE95Q00tb0Ria2JzWVJfdHh4V3FTWVIzMEp5Tkl0dXBqcXYwMzVqd2Y5WHN2RGRtUkpwY3pyYnFDRGRFUFVLQ19OajFOZHFqSTBMY2w0a3hYTTFHb3RLek43X2ViTTAtbHlCZWNzNlVGcy15d2U3LVNlb0tNNERvcEcwMGxpYXNRODE0TA?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T19:23:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "b8fb82a91d93dc0f",
+   "k": "trading",
+   "titel": "WW International Aktie News: WW International gewinnt am Montagabend an Fahrt - Finanzen.net",
+   "t": "Die Aktie von WW International hat am Montagabend zugelegt.",
+   "e": "",
+   "tk": "WW",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYlp6ZFIzZ29jSkp0b2RhQmR4bWUyLTBTUkRIV1RuZi02ZEdVZmZVX2tlTjdnVmF5aGpSaGFTSF9tZGxkejgzX1BDZlczWFF2SVJ4bzl3VzRucTJJQ0ZQTk82TjNyQTFTa3FhWTh2U2tqcTFSc1pqQ2FGM2tiWS0zeXI5YmwtMDA2QTNjWVd6R2xmUEJTaWhydVo2Zkc1dw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T19:23:28+00:00",
+   "tag": null
+  },
+  {
+   "id": "142e42a963f83a7c",
+   "k": "trading",
+   "titel": "BigBearai Aktie News: BigBearai am Abend mit roter Tendenz - Finanzen.net",
+   "t": "Die Aktie von BigBearai notierte am Abend mit roter Tendenz.",
+   "e": "",
+   "tk": "BBAI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSm50bTZiTktEeEtJNlAtaEx4QWJyd0RKZjRRMzlDTk1VMGRURnBSbEs2QnRxOGd1WW8wZE1WVXBET2l2cV92YkU4V3JXSFBPNk85MndkRHVjS2s1SXpPR1FHeUVIX21WYnlZR1hBX1Q1Qy13WHJQSlUyWU1LaE5TVVBrX2t5cUJETEVROTRvcHJYV1lJNEE?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T19:23:28+00:00",
+   "tag": null
+  },
+  {
    "id": "c9098b944862fffe",
    "k": "trading",
    "titel": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Montagabend mit roten Vorzeichen - Finanzen.net",
@@ -148,6 +260,54 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUlwSmVQNXFTaXVDbVU3TjVDOHpzUEpxbE5BcUZtWXhsQ0FjWWJrVzZpV0VjWmlPWXp0MnBjb1BjUE5oMXl2Xzlib2xvd3RmcVptemc2MHJYdEFQWXhMRzVaQ2dUYkF4NGZDVlpWVHBiQXowcmtKY1Q0WmRHNTZfcFBuODFtS3MyWUNPMW9BelpwSDFLdE1lZnFUaVdwY0U3OW1BOXpmX2lwdHBOUkVhampkaWUyUQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T19:23:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "20eecb14ad505103",
+   "k": "trading",
+   "titel": "T-Mobile US Aktie News: Anleger schicken T-Mobile US am Abend auf rotes Terrain - Finanzen.net",
+   "t": "Die Aktie von T-Mobile US ist am Abend ins Minus gerutscht.",
+   "e": "",
+   "tk": "TMUS",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0gwVjg3NmJZWi1pRXRIOWFSTWhzTjlzclJSVkE1c001eHlnWlVGQzNma3dMRzZhNGNCTVdOckNic2pIUnVhelR1RnRRV1lsaEs0UEhhUXZkeHlFeDFKNGliSjMtR054VXhlemV4Xzlaa1ZvdUtFbGFkR1NPYlJHZ1ZPZXFXS050Q2NGTngxcXVPdnltNFlj?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T19:23:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "73c5cf959eda65fb",
+   "k": "trading",
+   "titel": "GE Aerospace (ex General Electric) Aktie News: GE Aerospace (ex General Electric) am Montagabend mit stabiler Tendenz - Finanzen.net",
+   "t": "Die Aktie von GE Aerospace notierte am Montagabend mit stabiler Tendenz.",
+   "e": "",
+   "tk": "GE",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWTRZVkhFV3BHN1Ezb1FfaHkzTVgxX0VFNGpoMkRVMjJnYVVCajV1R2xwRzVsSEpHN1YyeXg4Y2Q4WUVnZnFqVzVfd3N3b2l5QXY0V1oxS2lJc2w4TGpXNjBmUGRkWVdYa2V5Y3U2Wlc1ci1UMHV3MlhRcEVqc3FJUHBwMDA0MWY2UWw0QXlSVjVvejJ3cmFVcQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T19:23:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "76655dc74c3dc511",
+   "k": "trading",
+   "titel": "Trump Media Technology Aktie News: Trump Media Technology am Montagabend auf Verkaufszetteln der Anleger - Finanzen.net",
+   "t": "Die Aktie von Trump Media Technology stand am Montagabend unter Verkaufsdruck.",
+   "e": "",
+   "tk": "DJT",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSm1maHNWVGVaWXA5dG5jUzZ4YVVXWVVYZEhmWXNmZHg3ODlfeWpvVUVsckNtWEl3WUtpazA4enp2MG4tYWhSaDBUdjFqUnkyekp4RXdYOVF5YkNSUFpzWHpFLWg3RVZjeWEyNWo4Y0xoelA0SkdEWkk2a01MYnFzTVUyQ0daOXcwdFBzVFROd0xvc1RRTWU4SElZdGJUUGFXWmpzZTJB?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-28T19:23:27+00:00",
    "tag": null
@@ -246,6 +406,22 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZGltN3JEU0RFaktwX21aMUFtUlNNTUJWWkFMUWN5UkRrZGhOUkNXUzZsX1RmWmsybFJhXzFEd3FOVS1heFR3MnJxSnliVm1HVnNvOWppVHc5TWJQYnpKZW52d1RudW56bjUxTkgwRDlsb3dSNjNvcW0tbzdzbXh3UC1pa0Z6RklQRjB0czJ6d3pKVm1EQ0c0M2JDb21HV0lzNG5ybmtzcw?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-28T19:17:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "08a02b8bd985b4a8",
+   "k": "usa",
+   "titel": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "t": "Medicare-Advantage-Pläne streichen Leistungen für Drogerie-Artikel wie Verbandsmaterial und Vitamine. Am stärksten betroffen sind Erste-Hilfe- und Sicherheitsprodukte, danach Brillen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-28T19:15:00+00:00",
    "tag": null
   },
   {
@@ -1943,7 +2119,8 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVBqT0tTV05KSUVjNHlBaWtIaEdzcWhEOU1ZNERpbEdzRElfakJJaHNqaGNhRk95MHBDYzB5aHh2ZzY5NjVVVG8yRVUwSlNQWmJoaVZEdlk1c1RxanAtdTRnWFVjVmNtY3J5aTZvTVdBQlBVTDlHdXc1cDBScTIzTFNVZVA5dV82VTZRdnBrSG1pcEowcXhqY2kxSQ?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-28T15:08:32+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "333541d91bf6e086",
@@ -1991,7 +2168,8 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGJMdnlyRFQ2bUpuT0h3Z040NUFnS3FZX3FnRTBMd241RExCb245cWNIWVRwY0ZJM0FoVWthYkJ6M2FqbXBDbWMzWUNWV2h1UEYwem5ldlNnUzFBMUdFcWtFMW56OWVHc091VkxrdUQwWDBrV2xWOXNiVzlJdVJxNDFYV2ppaTNhT3RHUUVIWVJzTG9YZ0I4b1FxVkE?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-28T15:08:32+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "556a31e3f49211ec",
@@ -6381,189 +6559,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-28T08:22:40+00:00",
    "tag": null
-  },
-  {
-   "id": "b7fe3ba6767afc9d",
-   "k": "trading",
-   "titel": "Deutsche Bank Aktie News: Deutsche Bank gewinnt am Montagvormittag an Fahrt - Finanzen.net",
-   "t": "Die Deutsche-Bank-Aktie legt am Montagvormittag zu.",
-   "e": "",
-   "tk": "DBK",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjFOcGUzOG51a0oyRXNKU25RU3ItcEJUek9aNzFEdHRMR1NCZkc5VEdOa3BTYVV4YjkyS2RVcXRnMGU2aElyb2RNMndCT05qYjlpcGttT2hBekIzY2gwVjFVNFc4c3duNXRCX0U2TzNnYTRycnZ0bjVTa1FYMmVGX1E0Z2k4UGlRWFlNV2tMQXdORkFGNThMT0NR?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-28T08:22:39+00:00",
-   "tag": null,
-   "auch": [
-    "finanzen.ch"
-   ]
-  },
-  {
-   "id": "15b478417bf9a785",
-   "k": "trading",
-   "titel": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz am Montagvormittag mit Kurseinbußen - Finanzen.net",
-   "t": "Die vorzugsweise ausgegebene Volkswagen-Aktie verliert am Montagvormittag an Wert.",
-   "e": "",
-   "tk": "VOW3",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOHJRRDcwWC04QmFTWEJkRmthWE9tbnhITlhmSWI3bFJtQkU0TXk5LVZHMVNVdEQ2ZnFWX1Z1cUpkWWc5TC1vTmV4SG1KRi1vRklOcHhqNkhTRVZYQV9iXzktMTlCaUZab3loWlZqZU5SQlR5V21POExybndOMXpESmRVcWhUZzRoMURva19hRzJ2d0RsbUQ3TUxB?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-28T08:22:39+00:00",
-   "tag": null,
-   "auch": [
-    "finanzen.ch"
-   ]
-  },
-  {
-   "id": "0f0850808e263769",
-   "k": "nrw",
-   "titel": "Windwarnung für den Hochsauerlandkreis, den Märkischen Kreis und weitere Gebiete - tixio - Nachrichten",
-   "t": "Für den Hochsauerlandkreis, den Märkischen Kreis und weitere Gebiete gilt eine Windwarnung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR1dIOWQ1SkNfbUZjWDlHSEVseXNJVmF4NWJVVVdrYzFPSTRnelRjS2VlXzM5Z2dBX0xWYW8wOFVkbnFDNl9SMko5ZEo2YVdRdlFZRXRsV0dSeWNQYXdqNUZhVGw2cWJFYU0xczIyXzc1aU83MjE1VDl6R2lMNF9FMnI5Y3NvWVFweC04YnhtWWRUMXRDYTF0eGVuUVFLNUNXY2lNaFllQl84dWNzZ3FkVzg1NTRvdw?oc=5",
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-12-28T08:19:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "f37056bb92ac9d4d",
-   "k": "trading",
-   "titel": "Commerzbank Aktienanalyse: UniCredit über 50 Prozent, Aktie 16 Prozent unter dem Umtauschwert – was bleibt für Aktionäre? - AktienCheck.de",
-   "t": "UniCredit hält laut Meldung über 50 Prozent an der Commerzbank. Die Commerzbank-Aktie notiert 16 Prozent unter dem Umtauschwert.",
-   "e": "Liegt der Aktienkurs unter dem Umtauschwert, ist das für Aktionäre ein zentraler Vergleichspunkt.",
-   "tk": "CBK",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa2dXVnhkNWp6STZ4UlNmSENHbHhvNnZOaTg0TUpGcTNZRURrOGhqZkc4ZUtNbWVjVzIyeUQzdkJORExsWmRhMUQxVFlkODdPY1lTemU4akdSVjdLUWU3dlFlbG54LTV2OVVtYzRObkpndS1tOVd4YkREVm1TUFVkN2dIYmRWMVBuNHVNTmdySTlrdDg0YzlRR1UweHdDQ1dHNTRJ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-28T08:15:50+00:00",
-   "tag": null
-  },
-  {
-   "id": "2f29e375b291c5c8",
-   "k": "trading",
-   "titel": "Axon Aktienanalyse: Prognose gekappt, Aktie trotzdem 45 Prozent im Monatsplus – trägt die Erholung? - AktienCheck.de",
-   "t": "Axon hat seine Prognose gekappt, die Aktie verbucht dennoch ein Monatsplus von 45 Prozent.",
-   "e": "",
-   "tk": "AXON",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclgtcjN3RGxuZmdSYjJhVkVaV0NqOGJwZHJneE1aRVNNTUluakpsUDlUbGRBejJ5SVptaTd4SmNjX0NEd0M0LUpyS3ZkVTktRlZlUkVmRno0bXhMTHZqSTBQVFVYUy0tdENLZG50YzRRSHZ6N0FMOUtqNWZKNkNnMm81Z05YX05IdEVlZmQ4MUhFVnNVZUVlNzdR?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-28T08:15:49+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "5d9187e007d5ff1e",
-   "k": "finanzen",
-   "titel": "US-Realzins: 2,87 Prozent und Fed-Protokoll am 30. Dezember – wie lange trägt der S&P 500 die Zinslast? - AktienCheck.de",
-   "t": "Der US-Realzins liegt laut Bericht bei 2,87 Prozent. Das Protokoll der Fed-Sitzung wird am 30. Dezember veröffentlicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNlNlWFNVX3I3bzZMV24tdmVjdFNfX0VlcVN0VS16NGJ2eEFFWi0yOVlDY0pVeVlfVXNJeEhodU1kTG1WeUVndjZjWDZTTXlOc2xaR1N4UHcwQ05UNkhxWTY0M3ZaSnI3eUp3QVhsRmI5U1l2elRsemNxakIxd053eXpmOHhxRDVILUVEMU9UV3l2UUY5c2hPOUpsZ0dqdnp6Y05WckJxaWhVRVV0eGZOLQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-28T08:12:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "f75b901bd630b09e",
-   "k": "nrw",
-   "titel": "News, Nordrhein-Westfalen, Regional: Zwei 17-Jährige bei Motorradunfall in Velbert schwer verletzt - tixio - Nachrichten",
-   "t": "In Velbert wurden bei einem Motorradunfall zwei 17-Jährige schwer verletzt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaXZ6eThpNFpTby1Ka0FXQ095YTdJZ2J4MGg3ZnhmYXptUHVnY3pyWVZsSjkxeGJWT2tqdUZXN1ZHVnczUGQ0VjJ0SHFZdW9Ea0ZZeWtEV3JoR0NtSHJpYkQxTG9HamN3X3VlQ1VuQlA3dFhaU2tzNlI5cjNjRmx5SFJJaW1ORVMxS1J3UTc0UnRFZi1wb2N0LVN4ZXA?oc=5",
-   "quelle": "tixio - Nachrichten",
-   "zeit": "2026-12-28T08:07:48+00:00",
-   "tag": null
-  },
-  {
-   "id": "8de867a78876899e",
-   "k": "trading",
-   "titel": "ParaZero Aktie: Bundesland bestellt, Verwässerung droht - AktienCheck.de",
-   "t": "Die ParaZero-Aktie profitiert von einem Auftrag eines Bundeslandes, gleichzeitig droht laut Bericht eine Verwässerung der Aktionäre.",
-   "e": "",
-   "tk": "PRZO",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeU5SRmt6V2NYSHJObjNSaTN2bEliM1o1U0EwXzlTbUdNRHEydTk0Wm9wekYteW5oQXA4RXhmTjdDRF9tSnVmWURhaklPS05mZVotRnVkNjFvc3VZUWlXN19zalhZS21BeTBNSHE1QTYxY2NfeVZ4dWc2dmNCMlRSd0g5VTZYQzZ6RlVsQS1FMGo?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-28T08:06:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "af58138b3a30ed2f",
-   "k": "finanzen",
-   "titel": "Öl-, Bitcoin- und Goldmärkte reagieren: US-Präsident Trump greift Kuba an - Yahoo! Finanzen Deutschland",
-   "t": "Öl-, Bitcoin- und Goldmärkte reagieren auf den US-Angriff auf Kuba, den Präsident Trump bestätigt hat.",
-   "e": "Militärische Konflikte wirken über Rohstoffpreise und Anlageströme in Krypto und Gold auf die Märkte.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0JjdlYzRXJkYldEdk01MzN2LVpDY1lEQkZSM1Y0MzkwelkyaHpWbXNOT3ZXV0tIdjhtVURJbG0yUkM5VWxIWXZsZm1hRWU5RXZLU2NXMWlENC1lQXJYT29qcTBBbUhWZ0dTOWZfRjI5ck5Lcjl4QmY3TzJwOXpLWUhQSk55eEVLMlZlS1lTQUYtWVJuWWhOUjJabU1DTDB2Z2c?oc=5",
-   "quelle": "Yahoo! Finanzen Deutschland",
-   "zeit": "2026-12-28T08:02:57+00:00",
-   "tag": null
-  },
-  {
-   "id": "82f12c7d76b6176c",
-   "k": "deutschland",
-   "titel": "Primärarztmodell: Immer zuerst zum Hausarzt – ist das wirklich sinnvoll?",
-   "t": "Ein Primärarztmodell könnte den Hausarzt zum verbindlichen Lotsen im Gesundheitssystem machen. Zwei Studien kommen zu gegensätzlichen Einschätzungen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/kein-facharzt-ohne-ueberweisung-wie-sinnvoll-ist-ein-primaerarztsystem-accg-201804628.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-28T07:59:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "e11f89c7522a700b",
-   "k": "welt",
-   "titel": "„Der Krieg gegen die Zivilbevölkerung geht weiter“",
-   "t": "Die angekündigte Waffenruhe über den Jahreswechsel wird den Krieg nach Einschätzung von General a. D. Reinhard Wolski kaum stoppen. Er ist Vorsitzender der Berliner Sicherheitskonferenz.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/video6b320d56d4ca574e749cbacc/ukraine-der-krieg-gegen-die-zivilbevoelkerung-geht-weiter.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-28T07:59:08+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6651,7 +6646,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 25
+    "n": 24
    },
    {
     "name": "New York Post Politik",
@@ -6667,7 +6662,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "Decrypt",
@@ -6719,7 +6714,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 3
+    "n": 4
    },
    {
     "name": "Google News Nasdaq Futures",
