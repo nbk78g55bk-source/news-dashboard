@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-29T20:31:02.788590+00:00",
+ "aktualisiert": "2026-12-29T20:46:16.190672+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.904 $",
-   "delta": -1.6076448052583039
+   "wert": "47.915 $",
+   "delta": -1.3699077566507456
   },
   {
    "name": "Ethereum",
-   "wert": "1.532 $",
-   "delta": -1.4740526895236061
+   "wert": "1.533 $",
+   "delta": -1.228866458797465
   },
   {
    "name": "Gold",
-   "wert": "3.555 $",
-   "delta": -1.3377396228209992
+   "wert": "3.554 $",
+   "delta": -1.3488411739619344
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.395",
-   "delta": -0.3247110332853298
+   "wert": "7.392",
+   "delta": -0.35989111791187023
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.752",
-   "delta": -0.6199647194866209
+   "wert": "27.742",
+   "delta": -0.6525094648254903
   },
   {
    "name": "DAX",
@@ -70,8 +70,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "15,57",
-   "delta": 0.9073214002287333
+   "wert": "15,51",
+   "delta": 0.5184685239272735
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.904 $",
-   "delta": -1.6076448052583039
+   "wert": "47.915 $",
+   "delta": -1.3699077566507456
   },
   {
    "name": "Ethereum",
-   "wert": "1.532 $",
-   "delta": -1.4740526895236061
+   "wert": "1.533 $",
+   "delta": -1.228866458797465
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -0.895351218774028
+   "delta": -0.5076232867333058
   },
   {
    "name": "Rohöl WTI",
-   "wert": "78,81 $",
-   "delta": -1.3518580521961754
+   "wert": "78,76 $",
+   "delta": -1.4144441085010784
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,70 @@
   ]
  },
  "items": [
+  {
+   "id": "535aae2f0527215d",
+   "k": "trading",
+   "titel": "Ethereum to pause attester slashing amid AI security concerns",
+   "t": "Ethereum setzt ein für den 7. Januar geplantes Upgrade so um, dass das Attester-Slashing pausiert wird, um Validatoren vor massenhaften Strafen zu schützen. Hintergrund sind KI-Sicherheitsbedenken und der Übergang zu quantenresistenten Signaturen.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-29T20:35:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "d87922309aa67150",
+   "k": "welt",
+   "titel": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+   "t": "Zwei Astronauten haben an der ISS eine ausgefallene Kühlpumpe repariert. Der Kühlkreislauf war kurz vor Weihnachten ausgefallen; für die Reparatur waren drei Außeneinsätze nötig.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-29T20:35:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "d1f2126eb58d22f5",
+   "k": "trading",
+   "titel": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+   "t": "Ein Hacker hat über die Weihnachtsfeiertage Softwarecode von zwei KI-Modellen von Google (Gemini) gestohlen, wie Google bestätigt. Ob auch die Gewichte erbeutet wurden, die eine Nachbildung ermöglichen würden, ist offen; das FBI ermittelt.",
+   "e": "Der Diebstahl von KI-Modellcode bei einem großen Konzern ist ein Sicherheitsvorfall; Auswirkungen auf den Aktienkurs sind bisher nicht belegt.",
+   "tk": "GOOGL",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-29T20:34:57+00:00",
+   "tag": null
+  },
+  {
+   "id": "bf04983526d4203d",
+   "k": "finanzen",
+   "titel": "Is the Federal Reserve launching a CBDC or digital dollar? FedNow cross-border payments begin January 4. W - The Economic Times",
+   "t": "Die US-Notenbank Fed startet am 4. Januar grenzüberschreitende Zahlungen über FedNow. Ob sie zugleich einen digitalen Dollar (CBDC) einführt, wird im Artikel nur gefragt, nicht belegt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPd1lZY2JXNnNqZ09pbDVHdzdEVlpJb1JidUVqZkpTSS15UWlxcXRDTFRvYndFSDVZYll6YWJSczM5MGJFb055OXZMcUtVeUJfTnFlTE8xalpiSXE0OUdzZFJxRF9Ydnd6TXhqeUNNU0xMWGtmSnJRTDRCX056SUdFSFJZUDBlRWNpUkNsdnZBNkhKS2F1dTF6cWVBdjBYX2p1OXZ1U0p6TENTLUZVbElUQm40NmFnUmVDUk03b2JSVGJlemQyZ2VITmRuNkZwYVhETHd6NVBJWVJiM2dwang5b1VKVldTNjZYV3R0TTFFTWE2UFlKRnVMUUYxaXhPa19WYTEzYzY0aXVwQURZVlJiZ2l3T3VRX2pPYjFXYnZpeTFZQlJZOE5keUpWY0RaY05FV3Vvc0pB0gG7AkFVX3lxTE9EV2Nya2VsTG56Y2o4a2ItZTZMd0FnWmF2WmVBb1ZEcFV6ekZrcGFlUWtYOURFbzlMQjlKc2dpNmgwc3NTVnVlWnRYZkZ6Z0JReFZURU43RnRSUnNnclgwcnR6U1NHYmhIdUR4cVQ3dGFob21CSHluSmZCSGRqV0RmbW9MZlZ0NWhfcVNsRlpGX2pQbmZ6N29BTkFaSktaeEV3a2h3U251Qmk2c0xYaS1FMmpDUFVwc09kdlFJcDJMY2N6OXA2aFpJSi0wWDQzSHg4eFZTN1ZNRzc5akx6WTVEc0EyRi1ZaFhHZzFheC01Z3FLMWtMdmFYMGFGX052SGVqT3FJTGc4VDhoUkZKOXJuN1ltVGhtRXdRNVV1Y1JBbzY4ellwaGhDNTFtZGlXbW9OVjlwN1pLUHZhMA?oc=5",
+   "quelle": "The Economic Times",
+   "zeit": "2026-12-29T20:34:49+00:00",
+   "tag": null
+  },
   {
    "id": "4fe45aa32afca2f8",
    "k": "welt",
@@ -468,6 +532,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjRweENUYXNUTV9iTXBPUzZvaGFlbF9hU3pJMzZIeDVMa3VDWUE5aUlsdlF3QlpUVU5tT0JrYUNlSXJPdHhqSHhEbzd3cEpRZUZBS1Bpc3huRXdYOW8ySDFoRGk2X1pLaXpidHA2c1h0bHh2bGdpemJvZ2ZncVBES3ZBWjZPcVhPWDYwLVJ6M2p6SVZ6dlFB?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-29T19:23:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "5ed124d43fb0c6f1",
+   "k": "trading",
+   "titel": "BigBearai Aktie News: BigBearai am Dienstagabend fester - Finanzen.net",
+   "t": "Die BigBearai-Aktie ist am Dienstagabend etwas fester tendiert. Einen konkreten Auslöser nennt die Meldung nicht.",
+   "e": "",
+   "tk": "BBAI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaDk5MjdPTEVwRTF5RUMxRnd3a3ZJeXJDb3p6V1N5OW1HSWpUSy1zZDJZdFlvUXEwZVJtcG9RMGt2VmI2QjBibW1sM1FrOVpyNlNUTHZIalhHaHpJWU1fUlRPZ0FoQVFqQjl5b1ZzUmN1aEljMXptQkVvVW1KMThORlFmMEd5ZTdtdnU1SENXV2xHR3NaVUE?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-29T19:23:30+00:00",
    "tag": null
@@ -3175,6 +3255,22 @@
    "tag": null
   },
   {
+   "id": "270d9a71121d02ea",
+   "k": "trading",
+   "titel": "Can TXCP's Expanding IB Franchise Drive Revenue Diversification? - Nasdaq",
+   "t": "Ein Analysebeitrag fragt, ob der Ausbau des IB-Geschäfts von TXCP die Umsatzbasis diversifizieren kann. Ein konkretes Ereignis wird nicht berichtet.",
+   "e": "",
+   "tk": "TXCP",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOXzQ3akM4eDlNXzlBZzNjd1JmSjU2al9Vd0l3RVZlWXVZWU9xbzRmaWpJVlZjR1ExUjJxVDdzQ05CaVZhczluVzFGZS1Ia2dZdTYwVENId0VydFE5bkEzM1RYa3NMdlUzUXpqbXB5Y1hLUlZ5UkhLdjE5VXk2amh1Qkw5MW1iYndNNUE5UW1HTGE1RE5XV2VJR3Rn?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-29T14:07:00+00:00",
+   "tag": null
+  },
+  {
    "id": "5bf25dd97fab3d03",
    "k": "welt",
    "titel": "Tankrabatt: Warschau verlängert seine Spritpreisbremse nur zur Hälfte",
@@ -3508,6 +3604,22 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMi1YNUNPRkxrUzZla0Ryc25uX1UzR2VlcElWemNOLXlnOWFrOUloLXZmUjkxSXZGdXl6UzJYWUE0WDR2bkRVRWl4S0FHd055RDFOanNoSXlEc0YzS043bEh5UnZPa250YzA0dkVObUk5ZEVsSDlEZTN5TkZ3bWVkY3EyY2taME9GMEVEWFQyVDl4ZHpQdVl5SU56Q0dOSU5HYlozdzlFc1RHZ3ZxTDRiRWdn?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-29T13:39:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "32c0036f7b41ff70",
+   "k": "trading",
+   "titel": "Can Apple Sustain Its Gross Margin Expansion Amid Rising Memory Costs? - Nasdaq",
+   "t": "Ein Analysebeitrag fragt, ob Apple seine Bruttomarge trotz steigender Speicherkosten weiter ausbauen kann. Ein konkretes Ereignis wird nicht genannt.",
+   "e": "",
+   "tk": "AAPL",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVU9YaDhWMGYtWUVXLTRJTHR0NUhTRFRuR21YczBCbVgtZVN2bzBFd2ZVdURZczlpR3BucndncjlySTBFWVNacnRnOUdxT3R3TmZpMlpfa2g0MlN3bVZaS0tIY0JpVkYzZ0s3eU5nd05GelZrbXl1WlJBYm9kdGI1YjVXaERGTy10MXBWbjRRT0ZRV3JRd1NERVhjcS1oQWVyMllN?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-29T13:38:00+00:00",
    "tag": null
   },
   {
@@ -6449,118 +6561,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-29T08:59:27+00:00",
    "tag": null
-  },
-  {
-   "id": "df28bc8a106f4a3a",
-   "k": "welt",
-   "titel": "Geburtenrückgang: China altert weiter, doch Xi kann keine Geburten erzwingen",
-   "t": "Chinas Bevölkerung schrumpft deutlich, die Reformen der Regierung zeigen bisher kaum Wirkung. Peking setzt nun verstärkt auf Technologie.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/china-wie-peking-mit-robotern-auf-den-demografischen-wandel-reagiert/100271161.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T08:59:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "ce5a23626148e46a",
-   "k": "finanzen",
-   "titel": "Spannungen um Kuba, steigende Ölpreise und Zinssorgen vor Fed-Protokoll: Was die Märkte bewegt - Investing.com Deutsch",
-   "t": "Die Spannungen um Kuba und steigende Ölpreise sowie Zinssorgen belasten die Märkte vor der Veröffentlichung des Fed-Protokolls.",
-   "e": "Das Fed-Protokoll gibt Hinweise auf den künftigen Zinskurs der US-Notenbank und ist deshalb für Anleihen, Devisen und Aktien relevant.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcXk3SDBjX2VNaERkcFY5QUYtcXQwYUZmc0lmLTR2aEtrT2lPd015M2k5T1FBUTF0c083ZVVtSTQ2MTQ2RmpnMVFYODd2N2VXSTh3NUtUalNlaEVEZ3h1UDBxTE1LYk9ROEVlV0h1MFhfUVh3cXhhcGpIaUtEamRCZHZZLWRKV2EzQ1FNSDc1akZsTGc1cUVlaVl3N2pURjFaNnh4MjVOUG5aMEgwclI2UTNIZHI3Wl95WWhPQWRSbjMwcVNVRE00UEc0TTFHUW1pSndPU3lSOTE1QQ?oc=5",
-   "quelle": "Investing.com Deutsch",
-   "zeit": "2026-12-29T08:58:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "dc066ea68f6d4e72",
-   "k": "welt",
-   "titel": "Golden Visa: Griechenland lockt Immobilienkäufer aus der Türkei mit Reisefreiheit im Schengenraum",
-   "t": "Wohlhabende Türken investieren verstärkt in griechische Immobilien, um sich über Golden-Visa-Regeln einen Zugang nach Europa zu sichern. Der Boom wirft in Griechenland Chancen- und Sorgenfragen auf.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/international/migration-wie-griechenland-mit-golden-visa-tuerkische-investoren-anlockt/100277182.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T08:58:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "b0ffcb479d12b84a",
-   "k": "nrw",
-   "titel": "Zugausfälle: Bahnstrecke zwischen Letmathe und Iserlohn gesperrt - Ikz-online",
-   "t": "Die Bahnstrecke zwischen Letmathe und Iserlohn ist gesperrt, es kommt zu Zugausfällen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMmg4VjdEY3lqeGRfbmRRY2NVbXRORXhvZTFaZnB3TTYtdUdVN0htdVdvVmFGNEJLWmhkOF9ZSDhSV2lZbTNCXzdtdE93SFAzdlRiZEQ5UFVJVUJ5ZE1HZmU4NHllNllPc0gwT2lhaHd3THppUWF0SlVxVktNamFCT1dGSER5UHA5MVZDSXMtVGRmdmtoOXM0ek1qN1BiMjh1U2RYUmxHcXhDQkhLd3ZmalhuT0tZSWV4S1NNZnByWW9KWjFIc1YwN2ZyQlN4Q3lFcDBzVmxEc1dkdUFySVBvVFlPSW51WEZ0?oc=5",
-   "quelle": "Ikz-online",
-   "zeit": "2026-12-29T08:56:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "db3a9fecc1c3a55d",
-   "k": "trading",
-   "titel": "Autobauer: Michael Leiters steht bei Porsche vor dem härtesten Jahr seiner Sanierung",
-   "t": "Porsche-Chef Michael Leiters steht vor dem bisher härtesten Sanierungsjahr, mit geplanten Einsparungen für 2027. Die Marge dürfte laut Bericht weiter sinken.",
-   "e": "",
-   "tk": "P911",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/porsche-warum-2027-fuer-michael-leiters-zum-entscheidenden-jahr-wird/100272969.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T08:55:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "bf765557a4d40730",
-   "k": "nrw",
-   "titel": "Kik schließt 150 Geschäfte in Deutschland: Diese Filialen in NRW sind betroffen - Ruhr Nachrichten",
-   "t": "Die Textilkette Kik schließt 150 Filialen in Deutschland, auch einige Geschäfte in Nordrhein-Westfalen sind betroffen.",
-   "e": "Die Schließungen betreffen den Handel in NRW direkt und zeigen den Druck auf den Textil-Discount.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNX0NPbExGV1RMRG8wenpoOTJnNXFCR3RnSlBuWm40Y1VCRDRQcWZ6eW9meFgwT1RuekppRmNuSTdyakdieEhadnhIOHVhSGpCeVYzOFhYeGNjSjI0V3NHUXhIa0tGZERjaEdtclRqcThQU19RY1FHcG00Y29Xei1FUlo0RVE5TjlGcFhsT29JNEltXzhNV0kxajBTMlMwVTY3cF82N0RxbHN1TW5KbXItdzgxTnRXRzd6c0Q0VHBwQTQ4RGNyMTNhNFFXeF9neUx2ZDRNd0ZZU0lGQzNiSlY1Ty02QVBlamlpMUt3aTlTLW5Udw?oc=5",
-   "quelle": "Ruhr Nachrichten",
-   "zeit": "2026-12-29T08:54:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "51ed0531a531b7f2",
-   "k": "finanzen",
-   "titel": "Euro erreicht im Vorfeld der Fed-Protokolle erneut ein 21-Monats-Tief gegenüber dem US-Dollar - TradingView",
-   "t": "Der Euro hat vor den Fed-Protokollen erneut ein 21-Monats-Tief gegenüber dem US-Dollar erreicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55LTZuOVdLRGhXTzVRaUlIS0RqUVV6NjRFUi1CNjNqdjloRzJkY1lXQXJvZXJsOWs4LVlnVnlOUWV5VzRheW5JazgtbV94OTVVZG40bUlobjM4YkhtcDVWemI1bUNDYlFj?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-29T08:48:38+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6669,7 +6669,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 15
+    "n": 16
    },
    {
     "name": "The Block",
@@ -6746,7 +6746,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 36
+    "n": 35
    },
    {
     "name": "Google News Fed",
