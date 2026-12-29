@@ -1,45 +1,45 @@
 {
- "aktualisiert": "2026-12-29T07:46:08.044201+00:00",
+ "aktualisiert": "2026-12-29T08:01:25.710477+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
    "wert": "132,32 €",
-   "delta": 0.8267254354027198
+   "delta": 1.573599078534249
   },
   {
    "name": "iShares MSCI EM",
    "wert": "44,18 €",
-   "delta": -1.934159143957004e-06
+   "delta": 0.3292900984809499
   },
   {
    "name": "Deka S&P 500",
    "wert": "144,01 €",
-   "delta": 0.9073702131590311
+   "delta": 1.633735428098415
   },
   {
    "name": "Deka Nasdaq-100",
    "wert": "184,58 €",
-   "delta": 0.47904358539851977
+   "delta": 1.6857622606409883
   },
   {
    "name": "Deka DAX",
    "wert": "230,95 €",
-   "delta": 0.5660814883807985
+   "delta": 1.9646799116997737
   },
   {
    "name": "Bitcoin",
-   "wert": "48.584 $",
-   "delta": 1.6510058493185868
+   "wert": "48.473 $",
+   "delta": 1.0962680631470931
   },
   {
    "name": "Ethereum",
-   "wert": "1.560 $",
-   "delta": 2.316135107689447
+   "wert": "1.555 $",
+   "delta": 1.6134228868029108
   },
   {
    "name": "Gold",
-   "wert": "3.628 $",
-   "delta": 0.7049457871090459
+   "wert": "3.630 $",
+   "delta": 0.7576781550284517
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.584 $",
-   "delta": 1.6510058493185868
+   "wert": "48.473 $",
+   "delta": 1.0962680631470931
   },
   {
    "name": "Ethereum",
-   "wert": "1.560 $",
-   "delta": 2.316135107689447
+   "wert": "1.555 $",
+   "delta": 1.6134228868029108
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 2.602805297416238
+   "delta": 2.0639493286753106
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,50 $",
-   "delta": 0.7635506509098944
+   "wert": "80,34 $",
+   "delta": 0.5632752707341648
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,86 @@
  },
  "items": [
   {
+   "id": "632b984a2c04c601",
+   "k": "deutschland",
+   "titel": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
+   "t": "Das BSW schickt Harald Kujat, den ehemaligen Generalinspekteur der Bundeswehr, als eigenen Kandidaten für die Bundespräsidentenwahl im Februar ins Rennen. Ihm werden geringe Chancen eingeräumt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
+   "quelle": "Tagesschau Inland",
+   "zeit": "2026-12-29T07:58:31+00:00",
+   "tag": null
+  },
+  {
+   "id": "488e8fb4b89ff199",
+   "k": "finanzen",
+   "titel": "Branchenausblick: Unternehmen gehen optimistischer in das neue Jahr",
+   "t": "Eine breite Umfrage des Instituts der deutschen Wirtschaft zeigt eine bessere Stimmung in der Wirtschaft. Immer mehr Branchen rechnen mit höherer Produktion.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/branchen-2027-warum-deutsche-unternehmen-optimistischer-in-das-neue-jahr-gehen/100267369.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T07:53:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "390659b9e14dbf6b",
+   "k": "finanzen",
+   "titel": "Aktienmärkte: Warum EZB und FED vor Kursverlusten im neuen Jahr warnen",
+   "t": "EZB und Fed warnen vor möglichen Kursverlusten an Aktien- und Anleihemärkten im neuen Jahr. Mehrere Faktoren sprechen laut Bericht für eine Neubewertung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/aktienmaerkte-warum-ezb-und-fed-vor-kursverlusten-im-neuen-jahr-warnen/100277646.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T07:50:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "bf205f7b5b3f8347",
+   "k": "welt",
+   "titel": "Die nächste Seeblockade? „Es braucht nicht viel, um Schifffahrt empfindlich zu treffen“",
+   "t": "Nach dem Schwarzen Meer und der Straße von Hormus rückt die Karibik in den Fokus internationaler Spannungen. Ein Sicherheitsexperte erläutert, wie Kuba den Seehandel stören könnte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/plus6b3265f0d4ca574e749cc568/nach-angriff-auf-havanna-die-naechste-seeblockade-es-braucht-nicht-viel-um-schifffahrt-empfindlich-zu-treffen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-29T07:46:56+00:00",
+   "tag": null
+  },
+  {
+   "id": "fe7094ba5fec78b5",
+   "k": "deutschland",
+   "titel": "Lohnuntergrenze: Mindestlohn steigt - Minister erwartet Impulse",
+   "t": "Ab Neujahr steigt der Mindestlohn um 70 Cent pro Stunde. Der Arbeitsminister erwartet Auswirkungen, die über den Geldbeutel der Beschäftigten hinausgehen.",
+   "e": "Die Erhöhung betrifft alle Beschäftigten, die zum Mindestlohn arbeiten, und kann Effekte auf Löhne und Konsum haben.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/lohnuntergrenze-mindestlohn-steigt-minister-erwartet-impulse/100280788.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T07:42:09+00:00",
+   "tag": null
+  },
+  {
    "id": "665b11e1fdb90e6f",
    "k": "trading",
    "titel": "Deutsche Telekom-Aktie: Chartanalyse zeigt GD 50 nach unten gekreuzt - Finanzen.net",
@@ -150,6 +230,22 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSlRLclVDVjd1bktRVzVlcFRvS0xvb1ZYTW5Oa0Vvc2R1R3lWN3A0RjE5MzdyMEFYVUsxQ2cxN0xzcThLQWZIMjROWVhlTU5ZMHBxR1VBampPRGhHZmdka05Nak1PVENHSVNIOVpLb2JqWmJCQ1hPbHYwdW1jeXZPckJnQk9DbWZSdGRESVBQQ2J1MmN6UjhLQnJtT18?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-29T07:37:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "37c57ae2bf2289ca",
+   "k": "trading",
+   "titel": "Krypto-Sanktionen: EU verbietet Geschäfte mit KuCoin-Betreiber und Kirgisistans Krypto-Branche ab 7. Januar – was bedeutet das für Coinbase Aktie und Krypto-Börsen? - AktienCheck.de",
+   "t": "Die EU verbietet ab dem 7. Januar Geschäfte mit dem Betreiber der Krypto-Börse KuCoin und mit der Krypto-Branche Kirgisistans.",
+   "e": "Die Maßnahme verschärft die regulatorischen Vorgaben für Krypto-Plattformen in der EU.",
+   "tk": "COIN",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY2J2bC05M2tnY3gxY2pRUHdLb1diUDhTMEpKbGRkaHRkeVdpUzl3bHo0SFF2RFZxZ2VsTUFoVFFnUV9SZFc3S21BckFVVWMxb2hSY1ZyU1lpNVBoQTJNSTlwZGRvQ3Jjb0V0eGwwVElXOTRMbFpxSjFCdkExbV96UXpZbjF1WFE0Sm9Pd0tHYkJSRjItV1MyN3dKakpmLTk5bTYyUTMzTUZPQzJ5YWhySg?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-29T07:33:25+00:00",
    "tag": null
   },
   {
@@ -6456,102 +6552,6 @@
    "quelle": "Ikz-online",
    "zeit": "2026-12-28T13:59:00+00:00",
    "tag": null
-  },
-  {
-   "id": "6fa1d6f183e510f1",
-   "k": "trading",
-   "titel": "Rafael Holdings Announces FDA Acceptance for Filing and Granted Priority Review of New Drug Application for Remibetadex for the Treatment of Niemann-Pick Disease Type C - Nasdaq",
-   "t": "Die FDA hat den Antrag von Rafael Holdings auf Zulassung des Wirkstoffs Remibetadex zur Behandlung der Niemann-Pick-Krankheit Typ C zur Prüfung angenommen und ein beschleunigtes Prüfverfahren gewährt.",
-   "e": "",
-   "tk": "RFL",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2RfU1B2Q0J0d0ZOLWQ1YjVlM2dXQ01oZUpUYTZlajAzd1RxZkU5TEdCR0dVZW05MjBfY3oyMVlEWmRtNzFBZ3lYYmxodVFLTE5WRkpsSm9rR3gzMEVBRmpxeFhNQkJuV2x1RTBvaW5PY0dUOVA0S0UtRV9QZFdmd3I0emsyUmxscnBuZ0JEZGRGOE9jak9Fa0tMNzdyakQtVC1HY1BWdWNZUTFpRDQxUFlrRU1uYkE?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-28T13:59:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "50dd02f1f471c0d3",
-   "k": "trading",
-   "titel": "Sociedad Química y Minera de Chile S.A. Announces Credit Rating Update by Moody's - Nasdaq",
-   "t": "Moody's hat die Bonitätsbewertung der Sociedad Química y Minera de Chile aktualisiert.",
-   "e": "",
-   "tk": "SQM",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGVQWXJ3c1hKTE9FVGJRbnV2cll1bmZLVmtLUVA2aVRLaFlDUFVqRWgwSUpMcGhsZ0pXSjFxcHFCdU8tUGp6d1VJTjNmQkxJal9mREQwRUJRMDNpeWJrOFJTb3pBVm5wY1ZPWTE5R3Q1WG5XdjRnM0dYS1RGR2tXQmlEMmM1cFY4OC0wN2taNlA5WVE5ZUNVU21Pb21mNk1USFpaY2RoYjNUSU0?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-28T13:59:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5b93f27baae98033",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Pyrotechnik aus Containern gestohlen - n-tv.de",
-   "t": "In Nordrhein-Westfalen wurde Pyrotechnik aus Containern gestohlen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWnI1U3NxZkR5aXJ3aXhBYkVHNVVVR0dOVFFDdWQ1UlY4amZxcnJnbEtqUzdwbjVocElQVkRwVGxmTVEwYUF0c3RydWI5X1VzT3FXalpCWldsUWpjUmRmWlJFa1VBaVhFRk1vWmJ6cDZTeF8wdHVLOVNZQVJCZW5sMEhRUk5JTUdnUS00ZW5NOVZ6S1lYb3ZhMlBQc2duTWtVby1feEJn?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2026-12-28T13:58:07+00:00",
-   "tag": null
-  },
-  {
-   "id": "76e5e4f7d4e44274",
-   "k": "finanzen",
-   "titel": "Künstliche Intelligenz: Trotz hoher Ausgaben kaum Gewinne? Warum KI-Effekte oft verpuffen",
-   "t": "Eine Analyse beschreibt, dass Unternehmen trotz hoher KI-Ausgaben oft wenig Produktivitätsgewinn erzielen, weil Rollen und Aufgaben selten angepasst werden. Siemens, BMW und MSG wollen dies ändern.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/unternehmen/management/deutschland-warum-unternehmen-das-potenzial-von-ki-oft-nicht-ausschoepfen/100273703.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T13:56:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "bff23f397ca3f37d",
-   "k": "nrw",
-   "titel": "Lotto in NRW 2026: 40 neue Millionäre - einer knackt den Eurojackpot mit 120 Millionen Euro. - WDR",
-   "t": "Im Jahr 2026 gab es in NRW 40 neue Lotto-Millionäre. Ein Gewinner knackte den Eurojackpot mit 120 Millionen Euro.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ranE0NzlRa3h6MXh4dVQyYUtKQ2F3ZGMxU1JIYkc4Y3BVQmJETkZ1cHhoVjJub1BTdXNwVXdhZkxrMld4VXVjMjNoSGoyZ1U2cUVaMWVSRUhJelA1R213MEgzT0tKbTV1SW1TT2ljODNUVDBhb0tr?oc=5",
-   "quelle": "WDR",
-   "zeit": "2026-12-28T13:54:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "70dc779c72389141",
-   "k": "trading",
-   "titel": "Disney Aktie: Avengers fallen um 68 %, der Kurs hält - AktienCheck.de",
-   "t": "Laut Überschrift von AktienCheck.de sind die Avengers-Titel um 68 Prozent gefallen, der Disney-Kurs hält sich dennoch.",
-   "e": "",
-   "tk": "DIS",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3VCclFuREdUMEV6VTdNYXpVdDZQdFNuMlJWTjF4ODVpbnVESUszQUQzcGZnc3V1anRXSU1Kbm1aVnE5RTRweE8waG1oT293X0RDMzczRklLZWRSYXlUTU53b29yZEZPQkVDVlVrQmtwUnkwaXdwQm5DdVV2ZXpLVUx4QjZWelk?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-28T13:49:32+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6564,7 +6564,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 9
+    "n": 10
    },
    {
     "name": "Tagesschau Ausland",
@@ -6589,7 +6589,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 35
+    "n": 34
    },
    {
     "name": "FAZ Finanzen",
@@ -6717,7 +6717,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 38
+    "n": 39
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6726,8 +6726,9 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6736,13 +6737,15 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 26
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
