@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-29T03:01:40.380444+00:00",
+ "aktualisiert": "2026-12-29T03:16:01.877390+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.822 $",
-   "delta": 0.6325275233731716
+   "wert": "48.827 $",
+   "delta": 0.6590539987629205
   },
   {
    "name": "Ethereum",
-   "wert": "1.572 $",
-   "delta": 0.8475363884248287
+   "wert": "1.575 $",
+   "delta": 1.0010466308221353
   },
   {
    "name": "Gold",
-   "wert": "3.620 $",
-   "delta": 0.47458860093487765
+   "wert": "3.622 $",
+   "delta": 0.5273209688542613
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.822 $",
-   "delta": 0.6325275233731716
+   "wert": "48.827 $",
+   "delta": 0.6590539987629205
   },
   {
    "name": "Ethereum",
-   "wert": "1.572 $",
-   "delta": 0.8475363884248287
+   "wert": "1.575 $",
+   "delta": 1.0010466308221353
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 1.4011106383890235
+   "delta": 1.4669829719360323
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,79 $",
-   "delta": 1.1265497774783917
+   "wert": "80,76 $",
+   "delta": 1.08899814369543
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,134 @@
   ]
  },
  "items": [
+  {
+   "id": "596d5668e780f387",
+   "k": "welt",
+   "titel": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
+   "t": "Laut UNICEF werden im kommenden Jahr mehr als 200 Millionen Kinder und Jugendliche auf humanitäre Hilfe angewiesen sein. Besonders in Konfliktgebieten sei die Lage dramatisch.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
+   "quelle": "Tagesschau Ausland",
+   "zeit": "2026-12-29T03:12:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "0b8e315751602c2c",
+   "k": "deutschland",
+   "titel": "Wissenschaftskrimi: Malaria im Gepäck – Was droht im nächsten Jahr?",
+   "t": "Drei Menschen starben im vergangenen Sommer in Frankfurt an sogenannter Flughafen-Malaria. Ein Epidemiologe skizziert Szenarien für 2027.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/technik/forschung-innovation/wissenschaftskrimi-malaria-im-gepaeck-was-droht-im-naechsten-jahr/100280726.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T03:00:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "cd12e69f887a1eca",
+   "k": "deutschland",
+   "titel": "Energie: Batteriespeicher können neue Gaskraftwerke nur schwer ersetzen",
+   "t": "Batteriespeicher als Reservekapazität wachsen stark. Eine neue Studie untersucht, ob sie bei langen Dunkelflauten neue Gaskraftwerke ersetzen können.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/energie-batteriespeicher-koennen-neue-gaskraftwerke-nur-schwer-ersetzen/100279348.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T03:00:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "a8513eac2ba1251d",
+   "k": "usa",
+   "titel": "„ein freies kuba“: 32 amerikanische Bomben auf Kuba – und jetzt?",
+   "t": "Die USA haben nach Angaben aus Washington 32 Bomben auf Kuba abgeworfen. Trump begründet den Angriff mit einem gefährlichen Drohnenarsenal, Fachleute stellen diese Bedrohung in Frage.",
+   "e": "Die Begründung des Angriffs ist umstritten, und Trump vermeidet das Wort Regimewechsel.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/was-trump-mit-dem-angriff-auf-kuba-erreichen-will-accg-201811245.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-29T03:00:17+00:00",
+   "tag": null
+  },
+  {
+   "id": "7940984c04bdaec7",
+   "k": "deutschland",
+   "titel": "Ausbildung: Wohnheimbau für Azubis soll Ausbildungsmarkt stabilisieren",
+   "t": "Auf dem Lehrstellenmarkt gibt es regional ein Missverhältnis zwischen Ausbildungsplätzen und Bewerbern. Wohnheimbau für Azubis soll dies ausgleichen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/ausbildung-wohnheimbau-fuer-azubis-soll-ausbildungsmarkt-stabilisieren/100280727.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T03:00:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "24ff3c32a335680f",
+   "k": "deutschland",
+   "titel": "Doppel-Interview: „Der Spritpreisdeckel wird höhere Preise nicht ausgleichen“",
+   "t": "Die Fraktionsvizes Armand Zorn und Sepp Müller äußern sich zum neuen Spritpreisdeckel und dessen Wirkung auf höhere Preise.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/benzin-und-diesel-spritpreisdeckel-wird-hoehere-preise-nicht-ausgleichen/100278999.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T03:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "86c06703714b532a",
+   "k": "nrw",
+   "titel": "Unglück in Leverkusen: Nach Hauseinsturz: Retter suchen weiter nach Verschütteten",
+   "t": "Nach dem Einsturz eines vierstöckigen Wohnhauses in Leverkusen werden zehn Menschen vermisst. Zwei Tote wurden aus den Trümmern geborgen, die Suche läuft weiter.",
+   "e": "Die Rettungsarbeiten dauern an, daher kann sich die Zahl der Opfer noch ändern.",
+   "tk": "",
+   "p": false,
+   "s": 8,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-retter-suchen-weiter-nach-verschuetteten-accg-201808580.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-29T02:59:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "5a747591d877704c",
+   "k": "welt",
+   "titel": "Luftfahrt: Vier Stunden warten bei der Einreise – neues Pass-Chaos droht",
+   "t": "Nach dem neuen EU-Einreisesystem für Nicht-EU-Bürger laufen Ausnahmen aus, am System wurde laut Bericht nichts verbessert. Lange Wartezeiten bei der Einreise drohen erneut.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/luftfahrt-vier-stunden-warten-bei-der-einreise-neues-pass-chaos-droht/100272938.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T02:56:39+00:00",
+   "tag": null
+  },
   {
    "id": "434849207edf2f92",
    "k": "deutschland",
@@ -1220,6 +1353,22 @@
    "tag": null
   },
   {
+   "id": "4def89ac30e8033a",
+   "k": "trading",
+   "titel": "Alphabet faces U.S. inflation risk as traders watch Federal Reserve signals on future interest rates - Traders Union",
+   "t": "Alphabet steht laut Traders Union unter dem Risiko einer US-Inflation, während Anleger auf Signale der Federal Reserve zu künftigen Zinsen achten.",
+   "e": "",
+   "tk": "GOOGL",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNWp1RG1FU2N4Sld2VnNLa0Z4YkdoSkRqOEdjVWVGcWhrc2EyUF8wN1lPQkcxZ1VmaFpmbXVfX3Y3MUNCYnRmMU9hTk9sQjFmbWJCQ0FISjljVmotYkYxM0RqR2tVY01wckNoNktfRklSdHBqSEN2TWtEUDFKVFNKLW1wZy1TOXFUZ2Z6dU53?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-28T20:58:37+00:00",
+   "tag": null
+  },
+  {
    "id": "a75c9faf2a80b666",
    "k": "trading",
    "titel": "Northern Dynasty Announces Director Resignation - Nasdaq",
@@ -1728,6 +1877,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbGRxSU9WOGk4V0l4Ul9uS2F0WHBScXBHQl9zOHRwWmIzZi13UXk1ckoxVnUtMEhBSlB6MncxeldNNExtenU4NWlUekpfdmZEMFNKdHhHV2FRZWd2SVgzUnM1dTR0R0lDTmU0eFk0RTVDWURiTWRWNmNzMHZSaU81dXB2eDk4U0RvY2NHY3FDdGxMc2M4WU04cTAtRHc?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T19:23:27+00:00",
+   "tag": null
+  },
+  {
+   "id": "b6cfc50e048758be",
+   "k": "trading",
+   "titel": "American Express Aktie News: American Express tendiert am Abend seitwärts - Finanzen.net",
+   "t": "Die Aktie von American Express tendierte am Abend seitwärts.",
+   "e": "",
+   "tk": "AXP",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaHY1SjNERTM5TW5fejdRbnprYTFNZUpYVkwyUzlkeEt0YWZPMzNkdW4zb2p2Q09DOTRBUkwtV1BFRER5ZFFPZjcyRC14OGhPdDAwdFNSSi1JeFVwUEtBM3A1Q01pQlpla3JSSjBaaHVScjBLMlpHYW01N1BvVXZ4ektkaUxOS1YyTkNzRWFBVDRoVURLbkwwSGthOWkxUQ?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-28T19:23:27+00:00",
    "tag": null
@@ -6386,170 +6551,6 @@
    "quelle": "TradingView",
    "zeit": "2026-12-28T11:06:23+00:00",
    "tag": null
-  },
-  {
-   "id": "f9ab1c90af3a2edc",
-   "k": "welt",
-   "titel": "Trump will einen Sieg gegen Kuba verkünden können – „selbst, wenn es keinen Sieg gibt“",
-   "t": "Nach dem nächtlichen US-Angriff auf den Hafen von Havanna ist unklar, wie es weitergeht; US-Beamte hatten zuvor Sorgen über die Zeit nach einem Angriff geäußert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/ausland/plus6b321c56a11b8fcd3184b816/angriff-auf-havanna-trump-will-einen-sieg-gegen-kuba-verkuenden-koennen-selbst-wenn-es-keinen-sieg-gibt.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-28T11:05:55+00:00",
-   "tag": null
-  },
-  {
-   "id": "5443cc1f17eee5e7",
-   "k": "trading",
-   "titel": "Porsche vz Aktie News: Anleger trennen sich am Montagmittag vermehrt von Porsche vz - Finanzen.net",
-   "t": "Anleger verkaufen am Montagmittag vermehrt Porsche-Vorzugsaktien. Die Meldung nennt keinen konkreten Ausloeser.",
-   "e": "",
-   "tk": "P911",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMWJXOThpZHNUTE9ueUJ1UTIyUjROYkFiN0ZBSlpPejhRTjk2dGxFa0Z6SUxINXBkTHFzQjh4NERqaWJ1ZF9JaTR0cVlSUFlNSzFSMlFaWHM5VlVXZWhvVTkxYmw1bll3ZG1IQ0M4YXp0bVc4dU50RnV4YVBVM1VjRFJPMmZ4MlNaTjRic1pMTVZ5RXpROG9sWEJWdi02V1I2?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-28T11:04:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "e025c4f8bded7cbf",
-   "k": "trading",
-   "titel": "Steyr Motors Aktie News: Steyr Motors am Mittag freundlich - Finanzen.net",
-   "t": "Die Steyr-Motors-Aktie notiert am Mittag im Plus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUlVRMHJRWHUyR1BrOWRKelctVjdjVG1COHZobmlIWnNKaDVEZlBRa3laRUc4XzZaQnIzOUtkU1hkTDJ3Q1cwbEI1Rjd6a2pyQnpLYWExeWF0WnZBX3BNSngzdzZtSkNjQjBxRmFsZWNRYnpiTlN2cEprOHNfNlJsZ0VndEF4dlMtdDBvWDM0S05hZ3VlR1dXUQ?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-28T11:04:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "6779bfe5b8480611",
-   "k": "trading",
-   "titel": "Münchener Rückversicherungs-Gesellschaft Aktie News: Münchener Rückversicherungs-Gesellschaft am Montagmittag freundlich - Finanzen.net",
-   "t": "Die Münchener-Rück-Aktie notiert am Montagmittag im Plus.",
-   "e": "",
-   "tk": "MUV2",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeURNRVNXR2g0cGI1SkdwOXVGdTJaS2M2UFJYQUFFS3JNRlJoOWkyczEwLVJZVVdMeWpWUk9IVVVMSFFaMW5MdE1lWmNpeVY1bGp0ZGh1dXhFVm1CTzZQNUI1NGlJd0RJTWdiYlpVWGFFZ0lIRDZQdkFQZF82RDRic3pldUlsVVBQSUxzZXJiYjVvSTJn?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-28T11:04:38+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "b80923b6222ad4a6",
-   "k": "trading",
-   "titel": "Daimler Truck Aktie News: Daimler Truck verzeichnet am Mittag Verluste - Finanzen.net",
-   "t": "Die Daimler-Truck-Aktie notiert am Mittag im Minus.",
-   "e": "",
-   "tk": "DTG",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3JLSkV2OGNyZVA2cVFXSkpuSk1yTThyTVRIN3ZWaTA0UzFYZlpwUFpYQ01VZ1pLd2pCU1ppSm9FQjhhT0pzY2M3eEhGWE9SNUlFMnBjZWh1R19Udm1TdHZWQnhSdGM5YUdQMDNuaWswZk1ULWVuU09oQ2lCNDZOSENxanZnNUw0cm5nbF9OSzhvXzBpdk9zd29B?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-28T11:04:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "2465f2d725d2711e",
-   "k": "trading",
-   "titel": "Hannover Rück Aktie News: Hannover Rück gewinnt am Mittag - Finanzen.net",
-   "t": "Hannover Rück legt am Mittag im Handel zu. Die Meldung nennt keinen konkreten Auslöser.",
-   "e": "",
-   "tk": "HNR1",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXlTTWppMndCZWxyZ0Rlc1VvakdhNGtGeENiOTgyYThXOFhJRnU2azNNTVBWNUpzZWt2NG53WmJjazgxTkpVZGo1RkRyaWp4UFdOTzl4ZHZENXRISWlNU1NQOWVEcmNJeHU3MDNMV1VKYTdXM19zWWFJbFR4Nlh4TnRiVVVFbk54WjFGdGstbkllb19qYW5leVhsNA?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-28T11:04:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "5c59aa4a73db0c63",
-   "k": "trading",
-   "titel": "Deutsche Börse Aktie News: Deutsche Börse am Montagmittag mit Abschlägen - Finanzen.net",
-   "t": "Die Aktie der Deutschen Börse verliert am Montagmittag im Handel.",
-   "e": "",
-   "tk": "DB1",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmN0eW5XRmtkemR1SkZTV0ZmR2ZyUmdVTVZKZXZQNkFQY2ZMY1hRVF95Um1lcG05akhjOGlqTS1uWTQybGFvcVhHM3Y2azNNUERNV0NCSTZlb1VEajIzNXlKeFU1clZxV1J6QXhONnBISVhGWmd1c3o5NzlnUHY2T2dTOEpGMkNBSmFJR2ZaTUNQbXVIVFd0MGpxQlI?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-28T11:04:38+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "73ba3a72446ac952",
-   "k": "trading",
-   "titel": "Fresenius Medical Care (FMC) St Aktie News: Fresenius Medical Care (FMC) St zieht am Mittag an - Finanzen.net",
-   "t": "Die Aktie von Fresenius Medical Care zieht am Mittag an. Die Meldung nennt keinen konkreten Auslöser.",
-   "e": "",
-   "tk": "FME",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMVluYmU2Yi1FZ0hOb2phWTVBRm54YTlpM3FRRW8yM2lHczR5Xy1LR0NGQ1lERThiWGoyNU95WXhUWWd2ZlhDNE82SWNLWWc4TTRkblZNVWlTcnFtRjJLSlR4WFNWb2dLX2NySm9JXzIzaFJTb3NFekx4ekoxRUV5aWRNRzJCSFhOR0gySDE3eHRId1RNLVcwTTV4amdKWjFSNzNsbUlR?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-28T11:04:38+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "2bdb12cbca9d7b07",
-   "k": "trading",
-   "titel": "Siemens Healthineers Aktie News: Anleger schicken Siemens Healthineers am Mittag ins Plus - Finanzen.net",
-   "t": "Siemens Healthineers legt am Mittag zu.",
-   "e": "",
-   "tk": "SHL",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVVZVUUhINXRpSktjS0tYeVNqZnh1WGJwREkxS0hKcEkxMDV6ajRralVldXdwaXQ3aDB4dEFCZnJoT1U1aWF1XzNsZnBCdE81RDVDWXJSTVdkWlNxM0wweHlJWDhBcGE2OHdsbGRsMV9HZkR6eG1wRU9ucmMzM2plZzdTb2J0T3duSWhUbDF3dzZndXdDdmFHbEZLTEgzXzV0Zi00?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-28T11:04:38+00:00",
-   "tag": null
-  },
-  {
-   "id": "643593b4c8e038b8",
-   "k": "trading",
-   "titel": "Home Depot Aktie News: Home Depot am Mittag nahe Vortagesniveau - Finanzen.net",
-   "t": "Die Home-Depot-Aktie notiert am Mittag nahe dem Vortagesniveau. Eine konkrete Ursache nennt die Meldung nicht.",
-   "e": "",
-   "tk": "HD",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQajhlUkJGTnNibFU5RC1vbjFHYk1LcVlZUVdOSWZkT0NJUThMRFpYQXZKY1RTSy1CVUd2aVctVUNYN1BEd3hvY21uYU1lVE1xNUdlanB2VjBYOGlSX2YzN2l1WG1QbXN1ZDlNa21ZZ29fY3k5MkUxNFdUNGViY3NzMGZhcWQ2MjhXRS1kX2hzT3F2eGhzWGc?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-28T11:04:38+00:00",
-   "tag": null,
-   "auch": []
   }
  ],
  "status": {
@@ -6557,7 +6558,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 39
+    "n": 38
    },
    {
     "name": "Tagesschau Inland",
@@ -6567,7 +6568,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6735,7 +6736,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 29
+    "n": 27
    },
    {
     "name": "Google News Fed",
@@ -6743,9 +6744,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
