@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-29T18:16:09.222286+00:00",
+ "aktualisiert": "2026-12-29T18:31:16.061366+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.931 $",
-   "delta": -1.193874568033521
+   "wert": "47.824 $",
+   "delta": -1.5066059429773475
   },
   {
    "name": "Ethereum",
-   "wert": "1.532 $",
-   "delta": -0.6103682073333099
+   "wert": "1.531 $",
+   "delta": -0.8288187912685998
   },
   {
    "name": "Gold",
-   "wert": "3.562 $",
-   "delta": -1.135136314499141
+   "wert": "3.564 $",
+   "delta": -1.0990562732911324
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.389",
-   "delta": -0.4066631078176508
+   "wert": "7.384",
+   "delta": -0.475810170704305
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.795",
-   "delta": -0.46534853058360914
+   "wert": "27.758",
+   "delta": -0.597912503179765
   },
   {
    "name": "DAX",
@@ -70,33 +70,33 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "15,74",
-   "delta": 2.009071216416203
+   "wert": "15,79",
+   "delta": 2.3331152800007526
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,06 %",
+   "wert": "5,07 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "47.931 $",
-   "delta": -1.193874568033521
+   "wert": "47.824 $",
+   "delta": -1.5066059429773475
   },
   {
    "name": "Ethereum",
-   "wert": "1.532 $",
-   "delta": -0.6103682073333099
+   "wert": "1.531 $",
+   "delta": -0.8288187912685998
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -0.16048437292872578
+   "delta": -0.5797327726059555
   },
   {
    "name": "Rohöl WTI",
-   "wert": "79,22 $",
-   "delta": -0.8386523904958865
+   "wert": "79,16 $",
+   "delta": -0.9137556580617878
   },
   {
    "name": "EUR/USD",
@@ -137,6 +137,70 @@
  },
  "items": [
   {
+   "id": "cabdd8e3b669cf90",
+   "k": "deutschland",
+   "titel": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
+   "t": "Über 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen, so viele wie nie. Der Beitrag fragt, was bei der Rente schiefläuft.",
+   "e": "Ein Höchststand bei der Altersarmut betrifft ein zentrales Thema der deutschen Sozialpolitik und der Rentendebatte.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-29T18:25:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "01df09ca5bde3c94",
+   "k": "finanzen",
+   "titel": "Italiens Haushalt: Ein Puzzle ohne klares Bild",
+   "t": "Italien hat seinen Staatshaushalt verabschiedet. Kritiker bemängeln, dass er ohne klare Linie bleibt und wenig gegen ungerechte Steuern unternimmt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/italiens-staatshaushalt-ein-puzzle-ohne-klare-richtung-201812499.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-29T18:22:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "88ae6a77c00eb4e3",
+   "k": "deutschland",
+   "titel": "Unbekannte stehlen Gedenktafel für zerstörte Synagoge in Cottbus",
+   "t": "In Cottbus wurde eine Gedenktafel für die 1938 zerstörte Synagoge gestohlen. Der Diebstahl geschah über die Weihnachtsfeiertage.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/regional/brandenburg/cottbus-synagoge-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-29T18:18:50+00:00",
+   "tag": null
+  },
+  {
+   "id": "bfd9393e50fcdbb2",
+   "k": "usa",
+   "titel": "Most Democrats avoid Trump impeachment talk over Cuba — eye push to restrict war powers",
+   "t": "Bei einer Notfallschaltung der Demokraten im Repräsentantenhaus wurde ein Amtsenthebungsverfahren gegen Trump wegen Kuba nicht besprochen. Stattdessen wollen sie die Kriegsvollmachten des Präsidenten einschränken.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/29/us-news/most-democrats-avoid-trump-impeachment-talk-over-cuba-eye-push-to-restrict-war-powers/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-29T18:18:03+00:00",
+   "tag": null
+  },
+  {
    "id": "7097b3c988464d91",
    "k": "usa",
    "titel": "Ihr Büro musste weichen: Trumps Ballsaal sorgt für Ärger mit Melania - BILD",
@@ -150,6 +214,22 @@
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcjRVMVdvSXpWcEZmZzNfVFY2X2M5Nm9qS1FkWjN2emdjcGlDMXVRYUQ0MmxmWmhiN3Y0SkNsMW9FSlROOTNrUDdGbW9NWndWcXBYeENKMUJkWEplVGt5WWt6U3lPYzFGUGI0LXpGZ2dvSWc4SS1zSkg2RnBEZ250cUd5V1dqTS1LdnVDYkQzNk5nOU1IY0F5eTRCN2Q5TUVCVExsR0d4YzBISFAzVG95THMtY0xnaWg0aGd0ZV9RVjdOM3E4Ti1CSndpSVVhU2FiOFBoQ0FUaDV3SGt6VmI0ZllQdU1mdw?oc=5",
    "quelle": "BILD",
    "zeit": "2026-12-29T18:11:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "449e26958e2eb705",
+   "k": "nrw",
+   "titel": "Umfrage: CDU in NRW nur noch fünf Punkte vor AfD – Wüsts Koalition erreicht hauchdünne Mehrheit - WELT",
+   "t": "Laut einer Umfrage liegt die CDU in NRW nur noch fünf Punkte vor der AfD. Die Koalition von Ministerpräsident Wüst käme knapp auf eine Mehrheit.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOHBoVHVfeUF4UVRuZmFOZkxwUDZpS0pBMEJjMW1tVWlzRENuRktoV2ttaUY2N3ZYbmNBR2hFRlBjWnZBbG1VUGV4UlliYVp2c29jTHcyak5VUFlVT19lT2dhSlBVRVpsOHpOY3ctQmcwWWJkSE13VUVfZklkSUZEd25KM2UzOEhnUkRqd2NVSFU5UXptQ2pwWG1UdDJsSkdnM2h6dU9uc3VxTlNPYVFIdzBndDV2UUFYVVI5a1hsN2dhT3ItNndiVjNFUkMzOHdPVFVZVTI5TmQxTmVXc3BMa1h0dkVUSFZLQ2stZWwwX2Nmdw?oc=5",
+   "quelle": "WELT",
+   "zeit": "2026-12-29T18:05:13+00:00",
    "tag": null
   },
   {
@@ -358,6 +438,22 @@
    "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
    "quelle": "Decrypt",
    "zeit": "2026-12-29T17:30:20+00:00",
+   "tag": null
+  },
+  {
+   "id": "debd2a108b276056",
+   "k": "trading",
+   "titel": "ArcelorMittal S.A. Announces Share Transactions by Lumen Investments S.à r.l. - Nasdaq",
+   "t": "ArcelorMittal meldet Aktientransaktionen der Lumen Investments S.à r.l.",
+   "e": "",
+   "tk": "MT",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXladklFT3hNUmdWUnVyZzNuZjkyY0pkMllLSEtsOURnMEc5OW9iZWdBYmp1Rk1rckFZZ0RPV0FTc1dpTWpwM1NWVXN4MUs1V19kdE9EOHAzMlEyTGJ5YXhJeU0wcHlxWFVMNEc1WTBfeHhfbkVyTVJqN0YxZjhCdXFqTldBQXBuSFhoWTl3X1hST3d1MGhuMEZFekxNT25SOFJaWGZn?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-29T17:29:00+00:00",
    "tag": null
   },
   {
@@ -726,6 +822,22 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONmdTQWFRYVk4enN1d1R6QWROdHh1MlFlVk8zSFZ6Qjk0NU5fckVDRWhJbVVoT0Raem9ULXNCRUNCWXRma3U1QXJFbmQ3bjR5ekFsNXlUN2Y2NWJfM1R6U0xnWXhCcWg2ZG9QOHI1OXR4WWQ5ODRHdnliZTVzUkhTQmZITHp1ZzNKXzZIVldJenVBQTQ?oc=5",
    "quelle": "Yahoo! Finanzen Deutschland",
    "zeit": "2026-12-29T17:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "e01d38e0de7029e0",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Feuerwerksunfall in Unna: Böller explodiert in der Hand von Jugendlichem - tagesschau.de",
+   "t": "In Unna ist ein Böller in der Hand eines Jugendlichen explodiert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVzdRaG1MVERSX21CTEpqSTRlUEdXbC1Xak80YWFYVVVhOVBXVV9YNllQMjlfYkhjMUxlN1FQQjRZaUk2clRKWVgtRjRySzBsUnQtSmMxQ1JZazZyOWY1RVZYSldzOXZlS1JwSnJyNk1rTXdCUS1UdHJfcmwtczVRMjV1MkpVZlhpdnBPZkx1LWJpeWVPMHkwQUVCRXZNaVFxREQ5alBkbWUtODJ0WFBIanFodVBfdU9vM2hPU2NXY1lYX3R6cmswNEdPLTR2cGUzajRKX0NadG5uLXoxejZv?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-29T16:58:24+00:00",
    "tag": null
   },
   {
@@ -1727,6 +1839,22 @@
    "zeit": "2026-12-29T15:08:34+00:00",
    "tag": null,
    "auch": []
+  },
+  {
+   "id": "79f534b71a82016e",
+   "k": "trading",
+   "titel": "American Express Aktie News: American Express präsentiert sich am Nachmittag fester - Finanzen.net",
+   "t": "American Express zeigt sich am Nachmittag etwas fester.",
+   "e": "",
+   "tk": "AXP",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNUtPXzJsMGZIcUdLMlctMFNZZDU2amk0ZTdyLU9jZjdNNnZBYkZqU3hsQWt6WVI4Yl9uc3NZUWJjOG9OWXF4X3lsUWlNNmRuZklucGNnV3hfbHNoTXRIb1dXQzRQamdqQTUwaTZDRElYbUhDeUczRnUyWWJrZUNWQ2lBNjRzMWxnWm9yMERyTWQ3aXl5ZWppenJ2TC1PUQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-29T15:08:34+00:00",
+   "tag": null
   },
   {
    "id": "ac3a1eb5d2f95f11",
@@ -6430,134 +6558,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-29T07:37:25+00:00",
    "tag": null
-  },
-  {
-   "id": "fcd8065e612178af",
-   "k": "trading",
-   "titel": "Krypto-Aktien Jahresbilanz 2026: Riot und Hut 8 im Plus, Strategy und Coinbase fast 60 Prozent im Minus – was trennt Gewinner von Verlierern? - AktienCheck.de",
-   "t": "Die Jahresbilanz zeigt, dass Riot und Hut 8 im Plus liegen, während Strategy und Coinbase fast 60 Prozent verloren haben.",
-   "e": "",
-   "tk": "RIOT, MSTR, COIN",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTZob2JOX010OC1Jakc5ZTZHY2dCZkhWSEl4MmtxdksxLW1MemNHdVVjN1NIYUpxaFhuRC1Mb0sxYWZjVTlBQW1qbHNtaWhoX3J0cDIwckJCcVdrLXFnWjZtaEQtUlR4Tjk2cDVFOC1NWVhtSXRuWUJ6UlpiU0VwUXoxcW5tVHZaOFQ3LTJxSDY0T3hKUFV1ZGh3SVFqTW5LVzVpR2IwWlJPRmNt?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-29T07:33:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "24d87b627f4541e7",
-   "k": "trading",
-   "titel": "Bitdeer Aktie: Plus 11 Prozent im Monat, obwohl der Bitcoin Kurs fällt – trägt jetzt die KI-Cloud statt das Mining? - AktienCheck.de",
-   "t": "Die Bitdeer-Aktie hat im Monatsverlauf rund 11 Prozent zugelegt, obwohl der Bitcoin-Kurs fiel. Als Treiber wird die KI-Cloud genannt, nicht mehr das Mining.",
-   "e": "",
-   "tk": "BTDR",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMTRNTWdsblNhSTFsOXgxTTA1ZFB0Q2FpTURnaWFWV3FWWGxoTWxwcDVuck9aalV5MF9LWjVoeDVSaERMSjMtejQtenhWZVNRWUE4cDAtdl85MjhNM0R6SGJzS0xLd1ZWRHV4WF9sV3FaQ25mX0Nrc0NuYkZ1bXVWUVNzZFVOMXNjbUpmUTBaUG9lY2pXN2F3czhLM1dyX3p0eHFR?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-29T07:33:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "1c2f37c345fb3446",
-   "k": "trading",
-   "titel": "Dogecoin Kurs: 0,047 Dollar, fast 60 Prozent Jahresminus – wer trägt den Meme-Coin ohne Bitcoin-Rückenwind? - AktienCheck.de",
-   "t": "Dogecoin notiert bei 0,047 US-Dollar und liegt im Jahresverlauf fast 60 Prozent im Minus, ohne Rückenwind durch Bitcoin.",
-   "e": "",
-   "tk": "DOGE",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQWJNT0hLaTdhWUF3eFlEbnVGTWFWZVk4ZmJNN2p2WGp6X0tMeDJybVpIWkJocGFmeWF3UzlMV25mUnhMRWFHdVJMaFFsYy1WN2FfYjRoVkNYUGlmckRvSml6alBTcnRvWndsRHBBSHVOMUljVVlSa2Q2UVp3TVdkV1lFaU5vVWVWVzZ4N1JxamlqWklsanp5amswMEJlQ1F3SW5SdllyaHg?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-29T07:33:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "37c57ae2bf2289ca",
-   "k": "trading",
-   "titel": "Krypto-Sanktionen: EU verbietet Geschäfte mit KuCoin-Betreiber und Kirgisistans Krypto-Branche ab 7. Januar – was bedeutet das für Coinbase Aktie und Krypto-Börsen? - AktienCheck.de",
-   "t": "Die EU verbietet ab dem 7. Januar Geschäfte mit dem Betreiber der Krypto-Börse KuCoin und mit der Krypto-Branche Kirgisistans.",
-   "e": "Die Maßnahme verschärft die regulatorischen Vorgaben für Krypto-Plattformen in der EU.",
-   "tk": "COIN",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY2J2bC05M2tnY3gxY2pRUHdLb1diUDhTMEpKbGRkaHRkeVdpUzl3bHo0SFF2RFZxZ2VsTUFoVFFnUV9SZFc3S21BckFVVWMxb2hSY1ZyU1lpNVBoQTJNSTlwZGRvQ3Jjb0V0eGwwVElXOTRMbFpxSjFCdkExbV96UXpZbjF1WFE0Sm9Pd0tHYkJSRjItV1MyN3dKakpmLTk5bTYyUTMzTUZPQzJ5YWhySg?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-29T07:33:25+00:00",
-   "tag": null
-  },
-  {
-   "id": "3f3d0d8edd3f18df",
-   "k": "trading",
-   "titel": "Krypto-Markt dreht ins Plus – nur XRP schwächelt - BTC-ECHO",
-   "t": "Der Krypto-Markt hat ins Plus gedreht, während XRP schwächelt.",
-   "e": "",
-   "tk": "XRP",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb2lRMi1PSlU0QzkyTkJOT3dGaVRCVDRVdmk1UTFwaE4zVWp1MXJINjI4V19GWURPTUxsbVhkZjkwRGR4OElKREV5QjZ3MEtnMkVHVnhYT0RrN194MXJnZWFCTVJQMTNsZmNoY2thSEVlVGZsLTdkcW1NbTM1eTNJZEVTT0xTN28?oc=5",
-   "quelle": "BTC-ECHO",
-   "zeit": "2026-12-29T07:20:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "2ed752a3bce85c79",
-   "k": "deutschland",
-   "titel": "Verteidigung: Wehrbeauftragter warnt: Bundeswehr muss schneller wachsen",
-   "t": "Der Wehrbeauftragte fordert, dass die Bundeswehr schneller wächst und sofort einsatzfähig sein muss.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/verteidigung-wehrbeauftragter-warnt-bundeswehr-muss-schneller-wachsen/100280783.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T07:19:10+00:00",
-   "tag": null
-  },
-  {
-   "id": "ca710f3c465c647d",
-   "k": "finanzen",
-   "titel": "Immobilien: Zinsen rauf, Preise runter – das Eigenheim wird erschwinglicher",
-   "t": "Laut Erschwinglichkeitsindex von Interhyp und IW ist das Eigenheim trotz steigender Zinsen durch gesunkene Preise erschwinglicher. Die Unterschiede zwischen den Regionen sind erheblich.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-zinsen-rauf-preise-runter-das-eigenheim-wird-erschwinglicher/100279792.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T07:17:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "2f868a96a2a28858",
-   "k": "finanzen",
-   "titel": "Das historische Strompreis-Paradoxon liefert den Deutschen jetzt die teure Rechnung",
-   "t": "Der Strompreis an der Börse lag 2026 an 244 Tagen über 100 Euro je Megawattstunde. In der gesamten Zehnerjahre-Dekade war dies nur einmal der Fall, so eine WELT-Auswertung.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/wirtschaft/plus6b3289f2d4ca574e749cc8d2/das-historische-strompreis-paradoxon-liefert-den-deutschen-jetzt-die-teure-rechnung.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-29T07:17:06+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6580,7 +6580,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "Welt",
@@ -6590,7 +6590,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "FAZ",
@@ -6707,8 +6707,9 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
@@ -6743,7 +6744,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 35
+    "n": 36
    },
    {
     "name": "Google News Fed",
