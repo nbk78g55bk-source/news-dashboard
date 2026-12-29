@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-29T03:16:01.877390+00:00",
+ "aktualisiert": "2026-12-29T03:31:13.608350+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.827 $",
-   "delta": 0.6590539987629205
+   "wert": "48.927 $",
+   "delta": 0.8596358902839696
   },
   {
    "name": "Ethereum",
-   "wert": "1.575 $",
-   "delta": 1.0010466308221353
+   "wert": "1.577 $",
+   "delta": 1.1463865072917836
   },
   {
    "name": "Gold",
-   "wert": "3.622 $",
-   "delta": 0.5273209688542613
+   "wert": "3.620 $",
+   "delta": 0.46626243757919017
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.827 $",
-   "delta": 0.6590539987629205
+   "wert": "48.927 $",
+   "delta": 0.8596358902839696
   },
   {
    "name": "Ethereum",
-   "wert": "1.575 $",
-   "delta": 1.0010466308221353
+   "wert": "1.577 $",
+   "delta": 1.1463865072917836
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 1.4669829719360323
+   "delta": 1.462162582251853
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,76 $",
-   "delta": 1.08899814369543
+   "wert": "80,83 $",
+   "delta": 1.1766186225222963
   },
   {
    "name": "EUR/USD",
@@ -150,6 +150,22 @@
    "link": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
    "quelle": "Tagesschau Ausland",
    "zeit": "2026-12-29T03:12:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "006896cc6d41f565",
+   "k": "finanzen",
+   "titel": "Goldman Sachs forecasts another Federal Reserve rate hike in January, followed by a cut in November, contradicting bond market bets for 2027. - 富途牛牛",
+   "t": "Goldman Sachs erwartet laut Meldung eine weitere Zinserhöhung der Fed im Januar und danach eine Senkung im November. Das widerspricht den Wetten des Anleihemarkts für 2027.",
+   "e": "Die Bank-Prognose weicht von den Markterwartungen für 2027 ab, was für Zinsfantasien bei Anleihen und Aktien relevant ist.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzBxd1FlNFoxSTRVV0JKdGlyUXJlZjdoN3lxM1N4NzhoNXBqd2lpdEJSMHQ1aGJYSmpldGotWDJOSU9XUWk3enNwRmgzS0ktaFllVFg0a1M5MU4xenY3N2NPeERuWnowektlakZxaDhJWEMwTXROTG1qdENCRnVzWmhHNWQ2Y0xiNGpLdXpZaUlCeE1acXUxQ0tEWWVVTV9tOHdSTmltTUt5S2ZaN3ZSMQ?oc=5",
+   "quelle": "富途牛牛",
+   "zeit": "2026-12-29T03:12:08+00:00",
    "tag": null
   },
   {
@@ -6535,22 +6551,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-28T11:13:17+00:00",
    "tag": null
-  },
-  {
-   "id": "7ec849dc4aa4b659",
-   "k": "finanzen",
-   "titel": "Gold steuert angesichts hawkischer Fed-Aussichten und eines starken US-Dollars auf ein düsteres Ende des Jahres 2026 zu - TradingView",
-   "t": "Gold gerät laut Analyse unter Druck, weil die Fed hawkisch ausgerichtet ist und der US-Dollar stark ist.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pQ2diaktQVkdqWDl0Vjcwc25HWkhtY3JVT091ZmtiZXlZOFZmd0ZOYUVTN1NYZXJBdDdxMGYtMUIzeTM2MlBZUG1RNnN2ZU84TjdaUXdndUxkc05zRkMwN01wbktSVi02?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-28T11:06:23+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6700,13 +6700,14 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 5
+    "n": 4
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6725,8 +6726,9 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6736,7 +6738,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Google News Fed",
