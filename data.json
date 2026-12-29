@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-29T14:16:07.172877+00:00",
+ "aktualisiert": "2026-12-29T14:31:05.601050+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "132,62 €",
-   "delta": 0.22671684011084103
+   "wert": "132,56 €",
+   "delta": 0.18137393334056728
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,62 €",
-   "delta": 1.005000423097302
+   "wert": "44,60 €",
+   "delta": 0.9642570842896214
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "231,10 €",
-   "delta": 0.06495044543837203
+   "wert": "231,05 €",
+   "delta": 0.04330073742335738
   },
   {
    "name": "Bitcoin",
-   "wert": "48.274 $",
-   "delta": -0.620736327356833
+   "wert": "48.334 $",
+   "delta": -0.37359083012581884
   },
   {
    "name": "Ethereum",
-   "wert": "1.547 $",
-   "delta": 0.3257202418302583
+   "wert": "1.551 $",
+   "delta": 0.7041149643697797
   },
   {
    "name": "Gold",
-   "wert": "3.604 $",
-   "delta": 0.03330194308315271
+   "wert": "3.601 $",
+   "delta": -0.0555104660442618
   },
   {
    "name": "EZB Zins",
@@ -55,23 +55,23 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.419",
-   "delta": -0.16095126045229113
+   "wert": "7.412",
+   "delta": -0.09705140518482258
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.925",
-   "delta": -0.281660285746832
+   "wert": "27.879",
+   "delta": -0.1617133619506328
   },
   {
    "name": "DAX",
-   "wert": "26.470",
-   "delta": 0.05738107288102423
+   "wert": "26.467",
+   "delta": 0.04528486878121463
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "15,73",
-   "delta": 1.9442624036992928
+   "wert": "15,68",
+   "delta": 1.620218340114743
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.274 $",
-   "delta": -0.620736327356833
+   "wert": "48.334 $",
+   "delta": -0.37359083012581884
   },
   {
    "name": "Ethereum",
-   "wert": "1.547 $",
-   "delta": 0.3257202418302583
+   "wert": "1.551 $",
+   "delta": 0.7041149643697797
   },
   {
    "name": "Solana",
-   "wert": "59 $",
-   "delta": 0.5808053372322104
+   "wert": "60 $",
+   "delta": 1.0597781347423205
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,07 $",
-   "delta": 0.22531056668761984
+   "wert": "79,88 $",
+   "delta": -0.012516447271038178
   },
   {
    "name": "EUR/USD",
@@ -132,6 +132,102 @@
   ]
  },
  "items": [
+  {
+   "id": "79830d51e5c06961",
+   "k": "deutschland",
+   "titel": "Förderbank: Mehr Fördermittel aus eigener Kraft – KfW entlastet Bund",
+   "t": "Die KfW mobilisiert laut Bericht Milliardenmittel aus eigener Kraft und entlastet damit den Bundeshaushalt. Die ursprünglich geplante Umleitung der KfW-Gewinne in den Bund hätte eine Gesetzesänderung erfordert.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/foerderbank-mehr-foerdermittel-aus-eigener-kraft-kfw-entlastet-bund/100280890.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T14:25:21+00:00",
+   "tag": null
+  },
+  {
+   "id": "0f346798e5cdb97c",
+   "k": "welt",
+   "titel": "Lawrow wirft Selenskyj vor, in Zusammenstoß zwischen Russland und Nato „seine Rettung“ zu sehen",
+   "t": "Außenminister Lawrow warnt vor einem direkten militärischen Zusammenstoß zwischen Russland und der Nato und wirft Selenskyj vor, in einer Eskalation seine Rettung zu sehen. Moskau verschärft den Ton gegenüber dem Westen.",
+   "e": "Die Rhetorik zwischen Moskau und der Nato verschärft sich deutlich, was das Eskalationsrisiko im Ukraine-Krieg erhöht.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/article6b33b668a11b8fcd3184dacc/ukraine-lawrow-wirft-selenskyj-vor-in-zusammenstoss-zwischen-russland-und-nato-seine-rettung-zu-sehen.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-29T14:23:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "78f52882a24a86f8",
+   "k": "welt",
+   "titel": "Porträt: Miguel Díaz-Canel, der starke Mann Kubas – oder ein ohnmächtiger Präsident?",
+   "t": "Ein Porträt des kubanischen Präsidenten Díaz-Canel, der seit acht Jahren regiert. Beobachter zweifeln an seiner tatsächlichen Macht, und die US-Regierung verhandelt lieber mit der Castro-Familie.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/miguel-diaz-canel-starker-mann-kubas-oder-ein-ohnmaechtiger-praesident/100280806.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T14:20:22+00:00",
+   "tag": null
+  },
+  {
+   "id": "90bb04e388da5c6f",
+   "k": "finanzen",
+   "titel": "Oil Futures Little Changed As Market Weighs Iran, Cuba Events",
+   "t": "Ölfutures bewegten sich kaum, während der Markt die US-Angriffe auf eine kubanische Militäranlage und die iranische Ablehnung direkter Gespräche mit den USA verarbeitete.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-29T14:17:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "2760455af84eef82",
+   "k": "deutschland",
+   "titel": "Woidke zweifelt: Wie geht es weiter mit der MPK-Ost?",
+   "t": "Brandenburgs Ministerpräsident Woidke zweifelt an der Zukunft der MPK-Ost, der Konferenz der ostdeutschen Länder, nachdem in Sachsen-Anhalt eine Regierung unter Beteiligung der AfD entstanden ist.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/dietmar-woidke-stellt-mpk-ost-wegen-afd-chef-siegmund-in-frage-accg-201812253.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-29T14:16:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "235f3ec597b2a944",
+   "k": "trading",
+   "titel": "Konsumgüter: Warum Unilever, Beiersdorf und Coty die Kauflaune vergangen ist",
+   "t": "Die Zahl der Übernahmen in der Konsumgüterbranche ist 2026 um ein Viertel gesunken. Unilever, Beiersdorf und Coty treten als Käufer weniger auf.",
+   "e": "",
+   "tk": "ULVR,BEI,COTY",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/konsumgueter-warum-unilever-beiersdorf-und-coty-die-kauflaune-vergangen-ist/100273829.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T14:14:18+00:00",
+   "tag": null
+  },
   {
    "id": "12da62f16353bcc3",
    "k": "trading",
@@ -242,6 +338,22 @@
    "link": "https://www.handelsblatt.com/politik/international/tankrabatt-warschau-verlaengert-seine-spritpreisbremse-nur-zur-haelfte/100280882.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-29T14:06:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "ddbbca8608113b26",
+   "k": "nrw",
+   "titel": "Restaurant „Angolo“ in Letmathe geschlossen: So geht es weiter - Ikz-online",
+   "t": "Das Restaurant „Angolo“ in Letmathe ist geschlossen. Die Betreiber haben laut Bericht angekündigt, wie es weitergeht.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPazlZVGMtc1lPOU9zeTBjT2xmQWhnVDdLUm9tUkJOcXZqZVlrMUVRNFJySlVFa21La0swNW4xTUtZRUpCaTJsLXgyUkRzODBQSmRKQ3NQelllc2Q5M0pBcVpGcG03dndsald2Yk03R2R4V2FHVENrSkQyUzlDNjNjT003UHpWekVoejZ3S25INnYtdE9URzc0NEFPVlAtaW5zc0lYM2tZdlBDdWFxQ182RUUwcF9zWjBJMjVrdUJXb1drZw?oc=5",
+   "quelle": "Ikz-online",
+   "zeit": "2026-12-29T14:00:00+00:00",
    "tag": null
   },
   {
@@ -6439,118 +6551,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-28T22:39:00+00:00",
    "tag": null
-  },
-  {
-   "id": "2a70c9c5f02d0957",
-   "k": "trading",
-   "titel": "Devon Energy Corporation Reports Departure of Director - Nasdaq",
-   "t": "Devon Energy meldet das Ausscheiden eines Aufsichtsratsmitglieds.",
-   "e": "",
-   "tk": "DVN",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQenpnNElxcFhueWZGQVZlZ3pVa3pfSXI1eng3M0xyMG8tRUtsSmtKQU51LU1tRnQtbGcxenlmdjFEM2JDUmU1bnZSWEdlSzNkeFZOQzRmM1dINGotNUR6bUlPa19rMFlvSGQ4a2c5VkoyeE01ZUhTdm04R25nS01xY005NUEybExnTlRR?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-28T22:39:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "14358a175262ea95",
-   "k": "usa",
-   "titel": "Trump claims Cuba funds left-wing agitators in US — and State Department report backs it up",
-   "t": "Trump wirft dem kubanischen Regime vor, linke Gruppen in den USA zu finanzieren. Laut einem Bericht des US-Außenministeriums gebe es dafür Belege. Trump äußerte sich am Montag gegenüber Reportern.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/28/us-news/trump-claims-cuba-funds-left-wing-agitators-in-us-and-state-dept-backs-it-up/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-28T22:37:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "595214aa7bd3b324",
-   "k": "nrw",
-   "titel": "30 Zentimeter Neuschnee: Eisfront hüllt Aachen und NRW ein – DWD warnt vor Sturm - t-online – Aachen",
-   "t": "Eine Eisfront bringt starken Schneefall nach Aachen und in weite Teile NRWs. Der Deutsche Wetterdienst warnt vor Sturm.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNelF2VTgwZGRjdTBTeUFsaTh5UjliT0pzVERodFZLbXNpcmhCVnNGOE5aU3hvYjVtOEZHdkRuR01heElTMVNtbEpNNVZZOF9uTG9ISzZiSnJQWExFVk5lT2cwdDdRLXJHVzZheTVWNUF5TW5nSEY4ZlpjLS1aYzNiVWhzVU80elFPby1CcmhNdnFzMWM0Y2pzTlVhQlYyZkhlRy0wemtQSVR4YV9YR1otVEk0amdlRlpKeERRUTJMUWFVZk41YXJpSlZvNA?oc=5",
-   "quelle": "t-online – Aachen",
-   "zeit": "2026-12-28T22:37:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "25c3bd7b586f2693",
-   "k": "trading",
-   "titel": "BioAtla, Inc. Issues Promissory Notes of $500,000 and $250,000 to Related Party Inversagen AI LLC - Nasdaq",
-   "t": "BioAtla begibt Schuldscheine über 500.000 und 250.000 Dollar an die nahestehende Inversagen AI LLC.",
-   "e": "",
-   "tk": "BCAB",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWTRZU3o5SUJwRkR5eFVJSTVWdmdIdnZhdnJhNjJLU09Sck9mbHJjeUVCM294N2dhdXFCT1RRZTd6MEo0amN6QUtGOThlcjloaFMwODk3ZVM5M2dXMmhIUEdjam9wX0o0RkFYeWFuSWw4WEhHZkpGZjFqcGJlQ3VGS2JzSDl6dUpUcVBiRkJxQU5DMnEwbEFqdGFFR29BQzQyREw3b2g4TkE4TG90NWx4Z1c0bE9JN1pj?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-28T22:28:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "dbf3a51b446749db",
-   "k": "trading",
-   "titel": "AquaBounty Technologies, Inc. Enters into Settlement Agreement with JobsOhio - Nasdaq",
-   "t": "AquaBounty Technologies hat eine Vergleichsvereinbarung mit JobsOhio geschlossen.",
-   "e": "",
-   "tk": "AQB",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa0F2bFF0M3FlR09nUW5IR2RuOGVtUmhnSV80cGhtcUJ1VmtlQlhUTjlqV255WVNWZHZaYXRwcmhGbDhoSVZWSjlyelZNSmJaSzB1RFBMRmM2LW8yT1FDaUhFczhEaHB3Q1FLZjk5Y0VleWE3YTh2N0x4UmhHS3RVTURrcnpJdW9RcDFLWHJwMmlucWE5bWVyN0l3WnY?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-28T22:28:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "291432cc4b67ee26",
-   "k": "finanzen",
-   "titel": "Fünf Lehren aus dem Börsenjahr 2026 - The Market – Analysen und Hintergründe aus der Wirtschaft",
-   "t": "Ein Rückblick auf das Börsenjahr 2026 zieht fünf Lehren aus den Marktentwicklungen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0xFbG92RTF6UEYtZHV1elJiOVdvSUJpYjNxUGxjcmt2QUlKUGpyTFc1cWtKUWVDdWxJdWdKNDZKOHZBS0E2M1FMVTZ2R21iMXFvSHdsNy05Uzd1UFJJZzlfMllPcXBuMHYwQlZGMkVJMG9URkdtSEQyd3d4OVRKZ3ZHaVI3ZGFvT3Zidg?oc=5",
-   "quelle": "The Market – Analysen und Hintergründe aus der Wirtschaft",
-   "zeit": "2026-12-28T22:15:46+00:00",
-   "tag": null
-  },
-  {
-   "id": "586e6b05ca49a43e",
-   "k": "welt",
-   "titel": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-   "t": "Google will verhindern, dass Gemini Nutzern beim Brechen von Verschlüsselung hilft. Entwickler und Studierende sollen weiterhin Unterstützung erhalten. Belege für die Trennung solcher Anfragen nannte Google nicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
-   "quelle": "Decrypt",
-   "zeit": "2026-12-28T22:12:01+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6628,7 +6628,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 23
+    "n": 24
    },
    {
     "name": "WSJ USA",
@@ -6736,7 +6736,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 33
+    "n": 34
    },
    {
     "name": "Google News Fed",
