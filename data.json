@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-29T06:31:36.019932+00:00",
+ "aktualisiert": "2026-12-29T06:46:02.541407+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.930 $",
-   "delta": 1.1487604953250128
+   "wert": "48.967 $",
+   "delta": 1.5518831349202693
   },
   {
    "name": "Ethereum",
    "wert": "1.573 $",
-   "delta": 1.1527689491201383
+   "delta": 1.7310612511870476
   },
   {
    "name": "Gold",
-   "wert": "3.630 $",
-   "delta": 0.7521273794579786
+   "wert": "3.629 $",
+   "delta": 0.7299242771761305
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -75,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.930 $",
-   "delta": 1.1487604953250128
+   "wert": "48.967 $",
+   "delta": 1.5518831349202693
   },
   {
    "name": "Ethereum",
    "wert": "1.573 $",
-   "delta": 1.1527689491201383
+   "delta": 1.7310612511870476
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 1.6469335619350858
+   "delta": 2.0679179260894105
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,72 $",
-   "delta": 1.038929298651503
+   "wert": "80,53 $",
+   "delta": 0.801102284692834
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,70 @@
   ]
  },
  "items": [
+  {
+   "id": "882c42d8050fd309",
+   "k": "trading",
+   "titel": "Scherbaums Börse: Garmin und die Rendite am Handgelenk",
+   "t": "Die Garmin-Aktie hat sich in den vergangenen zehn Jahren laut Bericht fast versiebenfacht. Die Mehrheit der Analysten rät trotzdem nur zum Abwarten.",
+   "e": "",
+   "tk": "GRMN",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/premium/meine-finanzen/aktien/garmin-aktie-siebenfache-rendite-in-zehn-jahren-aber-analysten-raten-zum-abwarten-accg-201808969.html",
+   "quelle": "FAZ Finanzen",
+   "zeit": "2026-12-29T06:37:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "78e12bd9d2f6e1f4",
+   "k": "deutschland",
+   "titel": "In welchen Ländern privates Böllern an Silvester verboten ist",
+   "t": "Überblick, in welchen Ländern privates Böllern an Silvester verboten ist. In Deutschland wird weiter über ein Böllerverbot gestritten, Polizei, Ärzte und Rettungsdienste fordern es bisher ohne Erfolg.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html",
+   "quelle": "Tagesschau Ausland",
+   "zeit": "2026-12-29T06:36:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "f10d30583e5a68db",
+   "k": "finanzen",
+   "titel": "Marktbericht: Deutsche Aktien weiter gefragt",
+   "t": "Deutsche Aktien bleiben laut Marktbericht gefragt. Der US-Angriff auf Kuba hat die Jahresendrally gedämpft, das Bild an den Finanzmärkten ist gemischt, für den DAX wird weiter Aufwärtspotenzial gesehen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
+   "quelle": "Tagesschau Wirtschaft",
+   "zeit": "2026-12-29T06:35:07+00:00",
+   "tag": null
+  },
+  {
+   "id": "e6b0361636200aec",
+   "k": "trading",
+   "titel": "Halbleiter: Von schwarzer Liste der USA gestrichen – Chinas Chipriese CXMT erzielt Teilerfolg",
+   "t": "Das Pentagon hat die Chip-Tochter CXMT von der schwarzen Liste der USA gestrichen. CXMT, Hersteller von DRAM-Chips, war zeitweise das wertvollste Unternehmen in China.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/cxmt-von-us-liste-gestrichen-chinas-chipriese-erzielt-teilerfolg/100280778.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T06:35:04+00:00",
+   "tag": null
+  },
   {
    "id": "a31d7b6fd25eff8b",
    "k": "deutschland",
@@ -2594,6 +2663,22 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WV1pnVkZZSjlOR0FPbUxkZWJxa0pDdmI3clZmeDNLTWNFRHlCM1B1eTBNNWdBN3UwV2RwMWJXV0FOTkppMjZrcUc3QTFnZVZPSWhKbDJVOUtFbVB1VUJIcHpIVjkyQnlSal9DMWducFBrZjNIdnc?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-28T20:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "aa3bac3888eeca0b",
+   "k": "trading",
+   "titel": "Ulta Beauty Aktie News: Ulta Beauty fällt am Abend - Finanzen.net",
+   "t": "Die Ulta-Beauty-Aktie hat am Abend nachgegeben. Gründe nennt die Meldung nicht.",
+   "e": "",
+   "tk": "ULTA",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTk5GcjY4UVowTWhGZlF2Szd0Ym91XzVsOUdOZ0tRUDR2VUliNmwyNDVTVVhCN3pBY1prbmJpb29XSzZjWGdTR1RaTXNlenRONC1HcXh3U2QxZWV6clFPNXQ4ZDBrYmljUGJ2LWNGVFRSOS02Z2tJRnFMNEdzYWtVenFjYUZMNWRRSXl3cjdaSW1pTFprMG9v?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-28T19:52:30+00:00",
    "tag": null
   },
   {
@@ -6467,86 +6552,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-28T13:19:00+00:00",
    "tag": null
-  },
-  {
-   "id": "a6a3b52dfd563fa4",
-   "k": "trading",
-   "titel": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Temper Risk Appetite - Yahoo Finance",
-   "t": "S&P-500-Futures geben nach, weil steigende Renditen die Risikobereitschaft dämpfen.",
-   "e": "",
-   "tk": "SPX",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMm02UHBDMmwyTTJTQVR3dWU5WkZYMXVCOTBVUFgxNHZVX2JxU3RRTTdjd083ZTA1UmhRb1hWUXhoWl9xRmtCNVJHaHkzNkU0MGdZVHQtdjNkMmVzQTFEdzVTQ1FmNG9ETnc5SFJ6ZXhYZGp1N1NxdWdRVUN6eDdxQnBSNzBmemg0ZktDcS1keVRjUQ?oc=5",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-28T13:07:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "3b2d6e8d0d46a4b7",
-   "k": "trading",
-   "titel": "3M Rides on Robust Transportation and Electronics Unit: Will it Sustain? - Nasdaq",
-   "t": "Eine Analyse fragt, ob das Transport- und Elektronikgeschäft von 3M seine starke Entwicklung halten kann.",
-   "e": "",
-   "tk": "MMM",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ2hDODU0YlJwb1NxZHpDMldZd0ZCcVkyWVdkZ1hnemt4ZVMzUGc5Y3hQMWtXajVlbF9VeThDQ1RERlp3eVVNdW9BcFBZbi1mcW1EOTJzQVFBRjIyaFlKVExWWHR3eW40Qk5sQS1URU83b1pySkJfWVFfQTRXSHNoWW0yMmtQelBxSHZ6UFBaU1JTQjRfVWVKcVVkVm1DcVZG?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-28T13:06:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "1c52a726984cff1b",
-   "k": "nrw",
-   "titel": "Explosion in Jülich – LKA-Entschärfer identifiziert Substanz als „zündfähiges Selbstlaborat“",
-   "t": "Nach der Explosion eines Hauses an Heiligabend in Jülich wird ein 18-Jähriger vermisst. Bei der Suche fand die Polizei ein verdächtiges Gefäß mit einer selbst hergestellten Substanz.",
-   "e": "Ein Toter und ein vermisster Jugendlicher nach einer Explosion in NRW, ein Zusammenhang mit einer Straftat wird ermittelt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/article6b325454c4219ced89dc7b6a/nrw-explosion-in-juelich-lka-entschaerfer-identifiziert-substanz-als-zuendfaehiges-selbstlaborat.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-28T13:05:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "17f0b4229494a9d6",
-   "k": "trading",
-   "titel": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-   "t": "Südkorea plant ab der zweiten Jahreshälfte 2027 Prüfungen auf Quantenrisiken für neue Krypto-Listings. Börsen sollen unter anderem prüfen, wie Projekte private Schlüssel schützen und ob sie auf post-quantensichere Kryptografie umstellen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-28T13:02:24+00:00",
-   "tag": null
-  },
-  {
-   "id": "86312a0b55aceff5",
-   "k": "usa",
-   "titel": "Key 2026 White House moments: staff shakeups, foreign policy reset and crushing midterms mark whirlwind year",
-   "t": "Rückblick auf die US-Politik 2026: Personalwechsel im Weißen Haus, eine neue außenpolitische Linie, die Entlassung von Kristi Noem beim DHS und hohe Verluste der Republikaner bei den Midterms.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/key-2026-white-house-moments-staff-shakeups-foreign-policy-reset-crushing-midterms-mark-whirlwind-year",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-28T13:00:12+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6559,7 +6564,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 9
+    "n": 10
    },
    {
     "name": "Tagesschau Ausland",
@@ -6569,7 +6574,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 12
+    "n": 13
    },
    {
     "name": "Welt",
@@ -6589,7 +6594,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 8
+    "n": 9
    },
    {
     "name": "NZZ",
@@ -6712,7 +6717,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 38
+    "n": 39
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6732,7 +6737,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "Google News Fed",
@@ -6740,9 +6745,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
