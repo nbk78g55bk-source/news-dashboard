@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-29T04:46:21.219403+00:00",
+ "aktualisiert": "2026-12-29T05:01:17.960962+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.170 $",
-   "delta": 1.741714753884881
+   "wert": "49.205 $",
+   "delta": 1.869835650315154
   },
   {
    "name": "Ethereum",
-   "wert": "1.581 $",
-   "delta": 1.556838050834515
+   "wert": "1.582 $",
+   "delta": 1.5806055831353045
   },
   {
    "name": "Gold",
-   "wert": "3.622 $",
-   "delta": 0.5384225199951853
+   "wert": "3.617 $",
+   "delta": -0.8199180511757276
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.170 $",
-   "delta": 1.741714753884881
+   "wert": "49.205 $",
+   "delta": 1.869835650315154
   },
   {
    "name": "Ethereum",
-   "wert": "1.581 $",
-   "delta": 1.556838050834515
+   "wert": "1.582 $",
+   "delta": 1.5806055831353045
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 1.7837163748989244
+   "delta": 1.649283958569817
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,94 $",
-   "delta": 1.3143079463931118
+   "wert": "80,85 $",
+   "delta": -0.0988512354801907
   },
   {
    "name": "EUR/USD",
@@ -6585,7 +6585,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 19
+    "n": 20
    },
    {
     "name": "FAZ",
@@ -6723,7 +6723,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 10
+    "n": 11
    },
    {
     "name": "Google News NRW",
@@ -6732,13 +6732,14 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Google News Fed",
