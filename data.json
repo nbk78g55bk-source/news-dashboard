@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-29T15:46:10.702971+00:00",
+ "aktualisiert": "2026-12-29T16:01:21.910121+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "132,43 €",
-   "delta": 0.0793523931074791
+   "wert": "132,48 €",
+   "delta": 0.11713814874934059
   },
   {
    "name": "iShares MSCI EM",
    "wert": "44,52 €",
-   "delta": 0.7718579843644102
+   "delta": 0.7831755784776462
   },
   {
    "name": "Deka S&P 500",
@@ -18,8 +18,8 @@
   },
   {
    "name": "Deka Nasdaq-100",
-   "wert": "184,70 €",
-   "delta": 0.06501146806527913
+   "wert": "185,44 €",
+   "delta": 0.4659216385383136
   },
   {
    "name": "Deka DAX",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.217 $",
-   "delta": -0.855885035791558
+   "wert": "48.248 $",
+   "delta": -0.4542270708921088
   },
   {
    "name": "Ethereum",
    "wert": "1.544 $",
-   "delta": 0.21068027619712865
+   "delta": 0.3347918377124998
   },
   {
    "name": "Gold",
-   "wert": "3.575 $",
-   "delta": -0.7826620657747863
+   "wert": "3.573 $",
+   "delta": -0.835394433694181
   },
   {
    "name": "EZB Zins",
@@ -55,48 +55,48 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.402",
-   "delta": -0.2292799991259753
+   "wert": "7.396",
+   "delta": -0.3092102297142518
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.911",
-   "delta": -0.04927857218345322
+   "wert": "27.887",
+   "delta": -0.1338848830742867
   },
   {
    "name": "DAX",
-   "wert": "26.521",
-   "delta": 0.25069353465125843
+   "wert": "26.534",
+   "delta": 0.30138418995706573
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "15,60",
-   "delta": 1.1017478383794632
+   "wert": "15,59",
+   "delta": 1.0369390256625532
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,06 %",
+   "wert": "5,07 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "48.217 $",
-   "delta": -0.855885035791558
+   "wert": "48.248 $",
+   "delta": -0.4542270708921088
   },
   {
    "name": "Ethereum",
    "wert": "1.544 $",
-   "delta": 0.21068027619712865
+   "delta": 0.3347918377124998
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 0.9099691357849176
+   "delta": 1.326826447771816
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,03 $",
-   "delta": 0.175241721643693
+   "wert": "80,07 $",
+   "delta": 0.22531056668761984
   },
   {
    "name": "EUR/USD",
@@ -132,6 +132,70 @@
   ]
  },
  "items": [
+  {
+   "id": "60364d5d4ac6805b",
+   "k": "welt",
+   "titel": "Steigende Strompreise: Industrie will Besitzer von Solaranlagen zur Kasse bitten",
+   "t": "In der Schweiz ist Strom für die Industrie teurer als in jedem anderen Land Kontinentaleuropas. Wirtschaftsverbände fordern deshalb einen Systemwechsel bei den Netzkosten, unter anderem eine Beteiligung von Besitzern von Solaranlagen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/schweiz/steigende-strompreise-industrie-will-besitzer-von-solaranlagen-zur-kasse-bitten-ld.10099629",
+   "quelle": "NZZ",
+   "zeit": "2026-12-29T15:59:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "166301a53c1b1f94",
+   "k": "welt",
+   "titel": "Einst riskierte Moskau einen Atomkrieg – heute steht Kuba allein da",
+   "t": "Moskau und Peking verurteilen den US-Angriff auf Kuba scharf. Konkrete Unterstützung für Havanna bleibt jedoch aus.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/ausland/plus6b337d4ba4f50cb842f6bafb/angriff-auf-havanna-einst-riskierte-moskau-einen-atomkrieg-heute-steht-kuba-allein-da.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-29T15:54:54+00:00",
+   "tag": null
+  },
+  {
+   "id": "c667e3a2543767da",
+   "k": "usa",
+   "titel": "+++ Newsblog USA +++: UN-Sicherheitsrat berät in Sondersitzung über US-Angriff auf Kuba",
+   "t": "Der UN-Sicherheitsrat berät in einer Sondersitzung über den US-Angriff auf Kuba. Laut Bericht wurde Putin von Trump vorab nicht über den Angriff informiert; in Deutschland fordern die Grünen eine klare Position von Kanzler Merz.",
+   "e": "Die Sondersitzung und die fehlende Vorabinformation Moskaus verschärfen die diplomatische Lage um den Kuba-Konflikt.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/usa-un-sicherheitsrat-kommt-zu-sondersitzung-zusammen/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T15:52:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "afacc1815a6d0894",
+   "k": "finanzen",
+   "titel": "Der Börsen-Tag: Anleger ziehen Erwartungen an Fed-Zinserhöhungen vor - n-tv.de",
+   "t": "Anleger ziehen ihre Erwartungen an Zinserhöhungen der Fed vor und preisen sie früher ein.",
+   "e": "Die frühere Einpreisung von Fed-Zinsschritten beeinflusst Kurse, Anleihenrenditen und Dollar bereits vor offiziellen Entscheidungen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY3JNU295eEd6SC02OXlYeWg0blVrY1doMUozX3JCVzRMNTlyeDMySU10Y0h2cmZxbUZaUl9XV1E3Y3p4Zm1DTzIwOTNjVFRzX3J1ZDRWV0lEeGdvVU93TTM4emlSLXhoZzM3b2VPT0xvd3hUZmFLTFZXb21UVDRlZW9JYWZfMmIyS3BaeTZ6LTctOHVyUkxIU1dNVERzbGxRT1FiWUlJOGJCbk95WGNfbkVBNFFzSEk?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-29T15:45:37+00:00",
+   "tag": null
+  },
   {
    "id": "62300d447d8fe2fc",
    "k": "finanzen",
@@ -485,6 +549,22 @@
    "zeit": "2026-12-29T15:08:35+00:00",
    "tag": null,
    "auch": []
+  },
+  {
+   "id": "4760948cad0600cd",
+   "k": "trading",
+   "titel": "Under Armour Aktie News: Under Armour springt am Nachmittag hoch - Finanzen.net",
+   "t": "Die Under-Armour-Aktie legt am Nachmittag deutlich zu. Die Meldung nennt keinen konkreten Auslöser.",
+   "e": "",
+   "tk": "UA",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZjFzeGE2b1ZGSEtVb2VPTThHMDBTUXRvVVpLa3FzWEJiT0UxUnVXQVpYOVYxSEpHVjRySUpBUVJoZ1ZYX2lZandpNDc3R0VZeGxxSUh0TTJ6MnBWRjNEZGt5T09fQXVMZFhObXVDT1pWU1VJNUtVc1Jjcm53allPVkNYZnA5LWotVFhKSWc1cDBWZ0V0aFJibw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-29T15:08:35+00:00",
+   "tag": null
   },
   {
    "id": "2e539d28581d8de6",
@@ -1159,6 +1239,22 @@
    "link": "https://www.handelsblatt.com/politik/international/tankrabatt-warschau-verlaengert-seine-spritpreisbremse-nur-zur-haelfte/100280882.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-29T14:06:42+00:00",
+   "tag": null
+  },
+  {
+   "id": "b0888dff3a5add56",
+   "k": "finanzen",
+   "titel": "Kanadischer Dollar gibt angesichts fallender Ölpreise und der Divergenz zwischen der Geldpolitik der Fed und der BoC nach - TradingView",
+   "t": "Der kanadische Dollar gibt nach, belastet durch fallende Ölpreise und die unterschiedliche Geldpolitik von Fed und Bank of Canada.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05VjMtSWgxdFc1b2xGNnB6YnlWX1ZsN01HNWpFd3dyUXZxNnZhSjJLZVpaTTJvSnc5cm1DOWpOYTU0MDFmRGdYZGxoODJ4cG5fMDdDUDRwX3VwWWhHTVpVc1NCcVdfSXFjVUE?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-29T14:03:43+00:00",
    "tag": null
   },
   {
@@ -2778,6 +2874,22 @@
    "link": "https://www.handelsblatt.com/politik/international/kuba-gefahr-fuer-die-usa-so-stark-ist-das-kubanische-militaer/100280655.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-29T11:30:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "858b36f9fcd3f2e7",
+   "k": "trading",
+   "titel": "Rheinmetall-Aktie in der Chartanalyse: Candlestick inverted Hammer - Finanzen.net",
+   "t": "Eine Chartanalyse der Rheinmetall-Aktie beschreibt ein Candlestick-Muster namens inverted Hammer. Fundamentale Nachrichten nennt die Meldung nicht.",
+   "e": "",
+   "tk": "RHM",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNzFPcVRCZWlZU20wdFBMZC1UUlZRc1VpZlVqZGNQTldBQlZoSVNaa01GaG15ZVRWY2FSUm5rQzlCYjlGVDhrOWVMaWlzWm4za0pWZ1lpR3lwV3dSaDdaM2dhWHJ3eEx3ZzZnYVZNRHl4S21TaWlFeVp6UHRMd19WRDJuNjJmOVNuZTZNYXdLbDA2TzhmTHM0?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-29T11:26:15+00:00",
    "tag": null
   },
   {
@@ -6445,119 +6557,6 @@
    "quelle": "Vietnam.vn",
    "zeit": "2026-12-29T04:02:41+00:00",
    "tag": null
-  },
-  {
-   "id": "f168e232102e9714",
-   "k": "finanzen",
-   "titel": "Neuseeländischer Dollar gibt angesichts des Öl-Schocks und der Vorsicht der Fed nach - TradingView",
-   "t": "Der neuseeländische Dollar gibt nach, belastet durch den Ölpreisschock und die vorsichtige Haltung der US-Notenbank Fed.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90d3hmWnBwMV85N0NyeGkzc3U0VDRsVHRHWmF0X1c3Z2g2akN1cUU1R0prYVhTeUYwNllhREpqZGZWSG1vcFB5OC1jVlJXUGV2UlNkbHRsamx5RGhEdlJTQkhiSnVyM1pV?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-29T04:02:00+00:00",
-   "tag": null,
-   "auch": []
-  },
-  {
-   "id": "ba42a9ce15de4897",
-   "k": "finanzen",
-   "titel": "Immobilienmarkt: Trotz hoher Zinsen: Wohnungskauf vielerorts günstiger",
-   "t": "Trotz hoher Zinsen ist der Kauf von Eigentumswohnungen in vielen Regionen günstiger als vor einem Jahr, vor allem in Metropolen und im Osten Deutschlands.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/immobilienmarkt-trotz-hoher-zinsen-wohnungskauf-vielerorts-guenstiger/100280743.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T04:00:34+00:00",
-   "tag": null
-  },
-  {
-   "id": "391c7b98116f9cfe",
-   "k": "deutschland",
-   "titel": "Vor der Bundespräsidentenwahl: Hoffmann sieht Söder weiter als möglichen Kanzlerkandidaten",
-   "t": "Vor der Bundespräsidentenwahl sieht CSU-Politiker Hoffmann Markus Söder weiterhin als möglichen Kanzlerkandidaten. Die CSU wird voraussichtlich erstmals eine Bundespräsidentin stellen, nämlich Ilse Aigner.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/vor-der-bundespraesidentenwahl-hoffmann-sieht-soeder-weiter-als-moeglichen-kanzlerkandidaten/100280744.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T04:00:22+00:00",
-   "tag": null
-  },
-  {
-   "id": "2f8d6cdbe07966f6",
-   "k": "deutschland",
-   "titel": "Versorgung: Praxistest für das Sparpaket - Werden Termine knapper?",
-   "t": "Ab 2027 greift eine strengere Ausgabenbremse in der gesetzlichen Krankenversicherung. Es wird geprüft, ob sie sich auf Wartezeiten bei Behandlungen auswirkt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/versorgung-praxistest-fuer-das-sparpaket-werden-termine-knapper/100280745.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T04:00:20+00:00",
-   "tag": null
-  },
-  {
-   "id": "c1a840c46f27f695",
-   "k": "welt",
-   "titel": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "t": "Trump erklärt, die USA hätten die 'totale Kontrolle' über die Straße von Hormus. Iran stellt laut Meldung die Ernsthaftigkeit der US-Gesprächsbereitschaft infrage. Seit dem 14. Dezember wurden in und um die Meerenge Dutzende Schiffe angegriffen.",
-   "e": "Die Lage in der Straße von Hormus wirkt sich auf Ölpreise und die Risikostimmung an den Märkten aus.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-29T03:59:33+00:00",
-   "tag": null
-  },
-  {
-   "id": "0837c78a6ec2ebe6",
-   "k": "usa",
-   "titel": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
-   "t": "Neue US-Gesetzgebung verschärft die Exportkontrollen für Chips nach China. Der Schritt folgt auf eine sechsmonatige Verlängerung des Handelswaffenstillstands zwischen Washington und Peking.",
-   "e": "Der Handelswaffenstillstand zwischen den USA und China wird durch die verschärften Chip-Exportregeln auf die Probe gestellt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-29T03:55:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "7645d3b515f39bd3",
-   "k": "deutschland",
-   "titel": "Orte der Begegnung: Bier und Gemeinschaft – Grüne werben für Kneipenhilfe",
-   "t": "Die Grünen wollen Dorfkneipen und andere Treffpunkte finanziell unterstützen. Offen ist, wie viel Geld dafür fließen soll.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/orte-der-begegnung-bier-und-gemeinschaft-gruene-werben-fuer-kneipenhilfe/100280738.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T03:55:05+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6590,7 +6589,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 19
+    "n": 18
    },
    {
     "name": "FAZ",
@@ -6645,7 +6644,7 @@
    {
     "name": "Fox News Politik",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "New York Post Politik",
@@ -6712,23 +6711,26 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 3
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "Google News NRW",
@@ -6743,7 +6745,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 34
+    "n": 33
    },
    {
     "name": "Google News Fed",
