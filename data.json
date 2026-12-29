@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-29T00:16:23.672769+00:00",
+ "aktualisiert": "2026-12-29T00:31:25.220756+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -29,17 +29,22 @@
   {
    "name": "Bitcoin",
    "wert": "48.962 $",
-   "delta": -0.16826671397126478
+   "delta": -0.41742656130498645
   },
   {
    "name": "Ethereum",
-   "wert": "1.573 $",
-   "delta": -0.031426044608712844
+   "wert": "1.572 $",
+   "delta": -0.22960595879533202
   },
   {
    "name": "Gold",
-   "wert": "3.619 $",
-   "delta": -0.7541051235388285
+   "wert": "3.617 $",
+   "delta": -0.8089492299029222
+  },
+  {
+   "name": "EZB Zins",
+   "wert": "2,75 %",
+   "delta": null
   },
   {
    "name": "Fed Funds",
@@ -76,22 +81,22 @@
   {
    "name": "Bitcoin",
    "wert": "48.962 $",
-   "delta": -0.16826671397126478
+   "delta": -0.41742656130498645
   },
   {
    "name": "Ethereum",
-   "wert": "1.573 $",
-   "delta": -0.031426044608712844
+   "wert": "1.572 $",
+   "delta": -0.22960595879533202
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 0.68767608563908
+   "delta": 0.20887687278919992
   },
   {
    "name": "Rohöl WTI",
-   "wert": "80,12 $",
-   "delta": -1.0008653183261829
+   "wert": "80,07 $",
+   "delta": -1.0626471048225006
   },
   {
    "name": "EUR/USD",
@@ -131,6 +136,38 @@
   ]
  },
  "items": [
+  {
+   "id": "e628589146d045a0",
+   "k": "trading",
+   "titel": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+   "t": "Der Iran-Krieg hat die Krypto-Branche in Dubai belastet, doch die Börsenzuflüsse haben sich laut CNBC innerhalb weniger Wochen erholt. Ölpreise und US-Sanktionen könnten die Lage 2027 prägen.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-29T00:21:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "a3f599294fda487d",
+   "k": "trading",
+   "titel": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+   "t": "Ein Aave-Vorschlag sieht vor, gehebelte ETH-Positionen im Umfang von 477 Mio. Dollar schneller abzubauen. Knapp zwei Drittel der Kredite sind durch rsETH von Kelp DAO besichert, dem Token im Zentrum des Exploits vom April mit 292 Mio. Dollar.",
+   "e": "",
+   "tk": "AAVE,ETH",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-29T00:20:45+00:00",
+   "tag": null
+  },
   {
    "id": "88d062e1639164fd",
    "k": "welt",
@@ -3571,22 +3608,6 @@
    "tag": null
   },
   {
-   "id": "60e2d05b5745d0a4",
-   "k": "trading",
-   "titel": "IM Cannabis Announces Space Defense Innovations Signs Letter of Intent for Industrial and Commercial Cooperation in Electronic Fuzes in Poland - Nasdaq",
-   "t": "IM Cannabis meldet eine Absichtserklärung mit Space Defense Innovations zur industriellen Zusammenarbeit bei elektronischen Zündern in Polen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFNkRWZzX3NIT3lNTzNmVkNPWDNvTVJ6bURMRVd5UDVDeldqMUNzXzRPVXBzblp2OUNkMTdvY1pCTUU2TElfRkRFZnF2UV9Hd3BuR1h5MzBPUmsydnZtTi1DcFVFVnVZc205YWY0c252ZVM3VkFhbzVDQUtqOEJXUWdwYWQ1Q2x2emdDbDR3UWtMb1dRdlk0TVBJUlIxRGEzZXVrQ2t1ZEp6TDliejZRaHZqNWI?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-28T15:08:00+00:00",
-   "tag": null
-  },
-  {
    "id": "7d02206fdf6ec714",
    "k": "trading",
    "titel": "IRSA Inversiones y Representaciones Sociedad Anónima Repurchases 77,007 Common Shares - Nasdaq",
@@ -3598,6 +3619,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHZkejYzTkMzXzBiTlVMaXR4bl9QRjBlOEJtYUFENmIzTVJVYW5TSm54Y2liQlRnbnNxUTRmZjkybTJnN0hFNm5LWUhzQ1JuT1lJR05CV01nOVVaMl9qcVBKZkZjdVlmcHd0ZDlPMi1vM0t2cGNFdkJqd3pweUp3dU9vckgyZlpMTVpvUHhxNWJUdE1uSmtNN3B5NjlUQWlYSUFsbXM2Nl9kVGxRQzkxaFdXU2hwZTQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-28T15:08:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "60e2d05b5745d0a4",
+   "k": "trading",
+   "titel": "IM Cannabis Announces Space Defense Innovations Signs Letter of Intent for Industrial and Commercial Cooperation in Electronic Fuzes in Poland - Nasdaq",
+   "t": "IM Cannabis meldet eine Absichtserklärung mit Space Defense Innovations zur industriellen Zusammenarbeit bei elektronischen Zündern in Polen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 2,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFNkRWZzX3NIT3lNTzNmVkNPWDNvTVJ6bURMRVd5UDVDeldqMUNzXzRPVXBzblp2OUNkMTdvY1pCTUU2TElfRkRFZnF2UV9Hd3BuR1h5MzBPUmsydnZtTi1DcFVFVnVZc205YWY0c252ZVM3VkFhbzVDQUtqOEJXUWdwYWQ1Q2x2emdDbDR3UWtMb1dRdlk0TVBJUlIxRGEzZXVrQ2t1ZEp6TDliejZRaHZqNWI?oc=5",
    "quelle": "Nasdaq",
    "zeit": "2026-12-28T15:08:00+00:00",
    "tag": null
@@ -6522,38 +6559,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-28T10:09:55+00:00",
    "tag": null
-  },
-  {
-   "id": "84c9593a3d8b7762",
-   "k": "deutschland",
-   "titel": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
-   "t": "Die Bundesagentur für Arbeit rechnet für 2027 mit einem angespannten Arbeitsmarkt und rund drei Millionen Arbeitssuchenden. Ursachen seien der Stellenabbau in der Industrie und zu wenige Ausbildungsplätze.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html",
-   "quelle": "Tagesschau Wirtschaft",
-   "zeit": "2026-12-28T10:09:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "52fe42db1982f8f1",
-   "k": "nrw",
-   "titel": "POL-MK: Seniorin überfallen / Einbrüche an Feiertagen / Festnahme nach Spendendiebstahl - Presseportal",
-   "t": "Eine Seniorin wurde überfallen, zudem meldet die Polizei im Märkischen Kreis Einbrüche an den Feiertagen und die Festnahme nach einem Spendendiebstahl.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mRjEtT2YteVBYWVdZY3BSclhwT2ZuX3FtZ2hneFM4V0YzeWdXZ0pfOEEyMmoxTzdiZ0ctTnhyNlI2eHM1dGtXSlAyYXRVMmFDYlNHbWxJMUlOVVVVMXp4X05YQVE?oc=5",
-   "quelle": "Presseportal",
-   "zeit": "2026-12-28T10:07:19+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6611,7 +6616,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 19
+    "n": 21
    },
    {
     "name": "CNBC Politik",
@@ -6657,7 +6662,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "Decrypt",
@@ -6708,8 +6713,9 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 5
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6719,7 +6725,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 38
+    "n": 37
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6738,8 +6744,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 27
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
@@ -6747,9 +6754,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "EZB Zins: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=15) / HT"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
