@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-30T12:46:05.314008+00:00",
+ "aktualisiert": "2026-12-30T13:01:35.723397+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "133,27 €",
-   "delta": 0.45981932839707085
+   "wert": "133,34 €",
+   "delta": 0.5088167641016161
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,97 €",
-   "delta": 0.698655292991579
+   "wert": "44,98 €",
+   "delta": 0.7255267792046549
   },
   {
    "name": "Deka S&P 500",
@@ -28,18 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.683 $",
-   "delta": 0.8539927944507952
+   "wert": "48.651 $",
+   "delta": 0.6675728102845762
   },
   {
    "name": "Ethereum",
-   "wert": "1.578 $",
-   "delta": 2.070284588962109
-  },
-  {
-   "name": "Gold",
-   "wert": "3.539 $",
-   "delta": -0.6958069556036284
+   "wert": "1.577 $",
+   "delta": 1.8574308318075063
   },
   {
    "name": "EZB Zins",
@@ -65,13 +60,13 @@
   },
   {
    "name": "DAX",
-   "wert": "26.548",
-   "delta": 0.20517895509122308
+   "wert": "26.561",
+   "delta": 0.2542850790254514
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "15,59",
-   "delta": 0.25723349694213304
+   "wert": "15,54",
+   "delta": -0.06430990747396947
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +75,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.683 $",
-   "delta": 0.8539927944507952
+   "wert": "48.651 $",
+   "delta": 0.6675728102845762
   },
   {
    "name": "Ethereum",
-   "wert": "1.578 $",
-   "delta": 2.070284588962109
+   "wert": "1.577 $",
+   "delta": 1.8574308318075063
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 1.52962639146317
+   "delta": 1.2324330584787113
   },
   {
    "name": "Rohöl WTI",
-   "wert": "76,73 $",
-   "delta": -2.787280244101953
+   "wert": "76,78 $",
+   "delta": -2.723932974614207
   },
   {
    "name": "EUR/USD",
@@ -132,6 +127,118 @@
   ]
  },
  "items": [
+  {
+   "id": "d34896c69fce61be",
+   "k": "deutschland",
+   "titel": "Energie: Hunderttausende Solaranlagen verlieren ihre Förderung – was jetzt zu tun ist",
+   "t": "Ende 2026 fallen die ältesten teuren Solaranlagen nach 20 Jahren aus der EEG-Förderung. Für den Bundeshaushalt bedeutet das eine Entlastung im Milliardenbereich.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/unternehmen/energie/energie-viele-solaranlagen-verlieren-die-foerderung-was-jetzt-zu-tun-ist/100280657.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T12:55:47+00:00",
+   "tag": null
+  },
+  {
+   "id": "9d463f76d8a9aa4b",
+   "k": "finanzen",
+   "titel": "Kommt jetzt der Preisschock an den deutschen Zapfsäulen? Verbände raten zum Tanken, bevor es zu spät sei",
+   "t": "Trotz eines neuen Spritpreisdeckels könnten Benzin- und Dieselpreise zum Jahreswechsel steigen. Verbände raten zum Tanken, Wirtschaftsministerin Reiche dämpft die Erwartungen.",
+   "e": "Spritpreise wirken direkt auf die Verbraucher und über Transportkosten auf die Inflation.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/wirtschaft/kommt-jetzt-der-preisschock-an-den-deutschen-zapfsaeulen-verbaende-raten-zum-tanken-bevor-es-zu-spaet-sei-ld.10104336",
+   "quelle": "NZZ",
+   "zeit": "2026-12-30T12:53:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "801dee44f2d7a6c8",
+   "k": "trading",
+   "titel": "US Futures Steady After Two Days of Losses Spurred ‘Death Cross’ - Bloomberg.com",
+   "t": "US-Futures stabilisieren sich nach zwei Verlusttagen, die einen 'Death Cross' ausgelöst haben. Ein Death Cross entsteht, wenn ein kurzer gleitender Durchschnitt unter einen langen fällt.",
+   "e": "",
+   "tk": "ES",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0l1U0dsTjBQWjlqUVdRWWF4aHpXQ0FvNDNfMy1Za1lDeWhPczlNQU1yeENMYXZHR1ZxMURWcGkzU3JscmlTYW9LeXNQZUxtbWUtMVd1Z3ozNTdtUGpSRlFweVFVaU9yN05fb21waXFwWHpHNzBGMnM3T0lwX2h2Qk1mRnNXcTQ2bXB3SDJjRlZPX2JkZmI5SXo3bS1hc24xQjBLZ0lrZE5TY2pjN0JxVXJKWQ?oc=5",
+   "quelle": "Bloomberg.com",
+   "zeit": "2026-12-30T12:48:36+00:00",
+   "tag": null
+  },
+  {
+   "id": "9893ebb15562b689",
+   "k": "welt",
+   "titel": "Richtungsweisender Entscheid im Fall Raiffeisen: Das Bundesgericht weist die Beschwerde von Pierin Vincenz und seinen Mitangeklagten ab",
+   "t": "Das Schweizer Bundesgericht hat die Beschwerde von Pierin Vincenz und Mitangeklagten im Fall Raiffeisen abgewiesen. Die Zürcher Staatsanwälte müssen nicht in den Ausstand, wurden aber für mangelnde Transparenz gerügt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.nzz.ch/wirtschaft/richtungsweisender-entscheid-im-fall-raiffeisen-das-bundesgericht-weist-die-beschwerde-von-pierin-vincenz-und-seinen-mitangeklagten-ab-ld.10104418",
+   "quelle": "NZZ",
+   "zeit": "2026-12-30T12:46:33+00:00",
+   "tag": null
+  },
+  {
+   "id": "f3323fb300fa5ac3",
+   "k": "nrw",
+   "titel": "Hintergründe der Tat unklar: Mann stirbt bei Mechernich - Zweiter Verdächtiger in U-Haft - STERN.de",
+   "t": "Bei Mechernich ist ein Mann gestorben, die Hintergründe der Tat sind unklar. Ein zweiter Verdächtiger sitzt in Untersuchungshaft.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLTdqVlAyRTVxb21fUEZUclI0TUxvUno4aFFicmh0d3h3NG1JZGpVYkk4OTVRUVlNTTFCODJydko4V3FpRWUwMURWTENoX0g0OFMwS0lMdFhGeFFYTC1vSndxVXJJYm8tZzVKVFpiZ0Z5Z3pRZEkzal9iZDBJLTk5YXVuWkRYZm9BZUQxLU91ZE9hbXlGUC1WVGw3RU5oMkUwZUlmam1acEVibDJkNVBzOUlhaXV0U3NZTTl0V2o4WVhjZ1dBWFEyVG5mNmk5QnhXYmg3dkZqQUxkZ2JXLVBaM1BYR2xTNTAzZVNONDBpT0YtQU5TNGZxYUowMA?oc=5",
+   "quelle": "STERN.de",
+   "zeit": "2026-12-30T12:44:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "4f996cf2d3263b4a",
+   "k": "nrw",
+   "titel": "Selbst gebaut: Zoll beschlagnahmt 150 Kilo Feuerwerkskörper",
+   "t": "Der Zoll hat in einem Paket aus Tschechien 150 Kilo selbst gebaute Feuerwerkskörper gefunden und ein illegales Lager im Rhein-Sieg-Kreis aufgespürt. Gegen einen 51-Jährigen wird ermittelt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/rhein-main/frankfurt/zu-gefaehrlich-zum-abtransport-150-kilo-illegales-feuerwerk-beschlagnahmt-accg-201814996.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-30T12:33:35+00:00",
+   "tag": null
+  },
+  {
+   "id": "26ad563bdeb40939",
+   "k": "nrw",
+   "titel": "Deutscher Wetterdienst: Das Jahr 2026 war in NRW so warm und sonnig wie selten - Westdeutsche Zeitung",
+   "t": "Der Deutsche Wetterdienst meldet, dass das Jahr 2026 in NRW so warm und sonnig war wie selten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT3AwVW1XM1p3SDhlTUlKQkI5ZGpoRWt2RkRKRkxXS2VSRHlJU0prRjg2N1djRXlrWC1pNGp3aVFOTWlZVXVmbkxIbUJkY0ZQSm40X3RnVEN1SUZHVFdaT1FBd3g0NTJhYjVsMHVMbi04VDBYNWlJR1BVajZ1WDRMT3lBWmZvSk5BaFVERy11bUxzZVN5?oc=5",
+   "quelle": "Westdeutsche Zeitung",
+   "zeit": "2026-12-30T12:33:00+00:00",
+   "tag": null
+  },
   {
    "id": "b11bd587cf303ac3",
    "k": "welt",
@@ -6437,118 +6544,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-29T19:28:02+00:00",
    "tag": null
-  },
-  {
-   "id": "cd910aad8b31d318",
-   "k": "trading",
-   "titel": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-   "t": "CNBC-Newsletter zu neuen Prognosen für Speicherchip-Preise und deren Auswirkungen auf Micron.",
-   "e": "",
-   "tk": "MU",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-29T19:27:36+00:00",
-   "tag": null
-  },
-  {
-   "id": "08252fbe2cc1ae2a",
-   "k": "trading",
-   "titel": "CleanSpark Aktie: 32 Prozent des Streubesitzes leerverkauft, 585 Megawatt in Texas ohne Mieter – wer behält bei dem KI-Umbau recht? - AktienCheck.de",
-   "t": "Laut AktienCheck.de sind 32 Prozent des Streubesitzes leerverkauft, zudem stehen 585 Megawatt in Texas ohne Mieter bereit.",
-   "e": "",
-   "tk": "CLSK",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGVaOUZJRHRnZ1Q4Mko0bUJRcUtsNXR0eFNqTk9sNUp2RkZ0SExUQWpCVS1aVGxXVGxmZkkwTmQwX2psSWx6SWQ5SjkyLU02ZUd1R0NYWDBvNXFQVEJ0WUtvZEFoa3FjWU01OFdPaTU0NkJMV0lnYWI5TkpFaHhVSmw5ZWVNLVpZWnBTMjdhWFdzZ1B6eEpVVVg5WHBEdUxPdzRXTldKaXVMaTFi?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-29T19:24:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "e23237302ef7cdee",
-   "k": "trading",
-   "titel": "Robinhood Aktie: 9 Milliarden Dollar Netto-Einlagen im November, Krypto-Handel nur 14,9 Milliarden – wird Bitcoin zur Nebensache? - AktienCheck.de",
-   "t": "Robinhood verzeichnete im November 9 Mrd. Dollar Netto-Einlagen, das Krypto-Handelsvolumen lag bei 14,9 Mrd. Dollar.",
-   "e": "",
-   "tk": "HOOD",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTVtVER5emx5SmNaMGk5SEFWdVNsaFg1YWlWS3V3T0VmQ2YweVFzWTB6UzBzRUI0YWlYMVFxNHp2ZDNSRWUtNTRZTjF4LXZLWkMtbWlKQmFuS1Z2eFJPNEx1T2E0WF9FQW83aG5JTnpNWjJVVFVfaC1aUEVWS1FOdmdxMW00aGNuRjFEbWF5QnAzczViV3hRY25OOFk5cTl2YjN4UExNVkdaWEk?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-29T19:24:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "c037e766bfcd1a6b",
-   "k": "trading",
-   "titel": "Kryptomarkt Jahresbilanz 2026: Marktwert fällt auf 1,81 Billionen Dollar, tokenisierte Werte wachsen um 89 Prozent – wer trägt die Krypto-Aktien 2027? - AktienCheck.de",
-   "t": "Der Kryptomarkt-Gesamtwert sinkt 2026 auf 1,81 Billionen Dollar, tokenisierte Werte wachsen um 89 Prozent.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzA3QjVqWjhadk5mMno2ek1yWTlxVkJyZ1MwRnVuVWpYMFhJZUhmR0dQcTZxeGFEYlZuTXZrN1VHWC1ZRHVmbS1VeHE5WjJHUUlPYTQ5Q0NDM2h1Z0RhbGw3d2ptWDFQNUk5Wm1vcFFNZmpDR3VrYklZa1lSYUtaZnNyejJ0bldZVWttN2ptcjc1U0s1THY4alQ1eHlmNmhBZ3pSSG5kYTRIMms1VDdV?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-29T19:24:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "3ac6c7d1d9aa8c50",
-   "k": "trading",
-   "titel": "Hyperliquid Kurs: HYPE mit plus 146 Prozent bester Wert der Top 20, doch das Angebot schrumpft laut zwei Quellen um 26 und um 1,3 Prozent – welche Zahl stimmt? - AktienCheck.de",
-   "t": "HYPE ist mit plus 146 Prozent der beste Wert unter den Top 20. Laut zwei Quellen schrumpft das Angebot um 26 bzw. 1,3 Prozent; welche Zahl stimmt, bleibt offen.",
-   "e": "Starke Kursbewegung bei einem Coin mit widersprechenden Angebotsdaten, daher ist die Datenlage unsicher.",
-   "tk": "HYPE",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0hNbjRWQ09WWDJzT1htTmJ3OGctNGlFUnBwYjYzZzBreHdkTmpMekxrODBKMmVtZ3ZDWTdMWWlHN2o3bVhOTFZiOXk1VHpjNUFiOUdNZnhsSFYxSnJOQVJtSG9KN2swLVJpZUtkaGxILW01MWdWelIzZTdPQjdTWGd2RzFHMmdqOTNiYVN2N1N4WTBYbFUzVUR5WnZUNXlmNEVEdUdlclE3MXFzQWxV?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-29T19:24:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "c70e7c7890bae28f",
-   "k": "trading",
-   "titel": "Metaplanet Aktie: Bitcoin-Kreditkarte mit Nudge angekündigt, Vorregistrierung läuft – kann Alltagsgeschäft den Bitcoin-Tresor stützen? - AktienCheck.de",
-   "t": "Metaplanet hat eine Bitcoin-Kreditkarte angekuendigt, die Vorregistrierung laeuft.",
-   "e": "",
-   "tk": "3350",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWlluUkZDSk01YXppQXNhaS1wRlFjTVdJblFMcUR0TTB5T0ZBT2tPQnVxQ1NzOExaTWVWalYzcUdIM0VPcmVJU0laV216aVFFNU5sTk8wVzNJeDhWZ284TmhnTlZBQ3R0WnBSYUJYTWZJWUV2N3Jzb0laZkhGNGVLTWYwTWYxNU5iVEtScWItcXJSbFp5NHJLRG1GakFmQ2JDYl9hd2gzNnVoTk5O?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-29T19:23:59+00:00",
-   "tag": null
-  },
-  {
-   "id": "edbd4d0960b97ce3",
-   "k": "trading",
-   "titel": "SoundHound AI Aktie News: SoundHound AI zieht am Dienstagabend an - Finanzen.net",
-   "t": "Die Aktie von SoundHound AI hat am Dienstagabend zugelegt, wie Finanzen.net berichtet. Konkrete Auslöser nennt die Meldung nicht.",
-   "e": "",
-   "tk": "SOUN",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2s2X2ttSGVPbUFhdWZybURHajRMc2FWMm5qY3hSRFo2RGFTOGJOalNncTNYNnFNM0JoSS1ETktqWXBtTmstQ0xZd3J2WFRMS3hSRmxEOXk0Zkx4dmh5UEI5VnhKaVVKaTR6OG1HMldNM1FYUEFzNGFLVDdLdU1zV1p6Z09RZF92eWdfVXMyR2ZmMzM3eWc?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-29T19:23:30+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6571,7 +6566,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Welt",
@@ -6581,7 +6576,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "FAZ",
@@ -6591,7 +6586,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 11
+    "n": 9
    },
    {
     "name": "NZZ",
@@ -6606,7 +6601,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 29
+    "n": 28
    },
    {
     "name": "CNBC Politik",
@@ -6626,7 +6621,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 24
+    "n": 23
    },
    {
     "name": "WSJ USA",
@@ -6714,12 +6709,13 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 39
+    "n": 36
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 22
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -6734,7 +6730,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 27
+    "n": 26
    },
    {
     "name": "Google News Fed",
@@ -6742,7 +6738,9 @@
     "n": 40
    }
   ],
-  "markt": [],
+  "markt": [
+   "Gold: 'close'"
+  ],
   "briefing": null
  }
 }
