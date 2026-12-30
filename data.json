@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-30T18:01:25.926733+00:00",
+ "aktualisiert": "2026-12-30T18:16:04.379370+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.377 $",
-   "delta": 0.732651385346907
+   "wert": "48.185 $",
+   "delta": 0.6067694690040004
   },
   {
    "name": "Ethereum",
-   "wert": "1.557 $",
-   "delta": 1.5466263143515073
+   "wert": "1.550 $",
+   "delta": 1.267120038381739
   },
   {
    "name": "EZB Zins",
@@ -50,13 +50,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.336",
-   "delta": -0.7779898707429012
+   "wert": "7.325",
+   "delta": -0.9246071259053523
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.546",
-   "delta": -0.754050544389917
+   "wert": "27.482",
+   "delta": -0.9852060882049152
   },
   {
    "name": "DAX",
@@ -65,8 +65,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "16,55",
-   "delta": 6.430866861731399
+   "wert": "16,68",
+   "delta": 7.26687971321327
   },
   {
    "name": "US 10J Rendite",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.377 $",
-   "delta": 0.732651385346907
+   "wert": "48.185 $",
+   "delta": 0.6067694690040004
   },
   {
    "name": "Ethereum",
-   "wert": "1.557 $",
-   "delta": 1.5466263143515073
+   "wert": "1.550 $",
+   "delta": 1.267120038381739
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -0.395476720522154
+   "delta": -0.7336376693673009
   },
   {
    "name": "EUR/USD",
@@ -127,6 +127,70 @@
  },
  "items": [
   {
+   "id": "26ecd6dae7018bd6",
+   "k": "welt",
+   "titel": "Six Decades After Cuban Missile Crisis, Rising Tension Returns to Guantanamo Bay",
+   "t": "Auf dem US-Marinestützpunkt Guantanamo Bay steigen die Spannungen wieder, sechs Jahrzehnte nach der Kubakrise von 1962.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-30T18:14:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "2ca9f4dee723f5f5",
+   "k": "deutschland",
+   "titel": "OVG-Urteil: Kontrollen an Grenze zu Luxemburg 2025 waren rechtmäßig",
+   "t": "Das Oberverwaltungsgericht hat entschieden, dass die Grenzkontrollen an der Grenze zu Luxemburg im Jahr 2025 rechtmäßig waren. In erster Instanz hatte ein Jura-Professor, der dagegen geklagt hatte, recht bekommen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/grenzkontrollen-ovg-urteil-schengen-luxemburg-100.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-30T18:01:48+00:00",
+   "tag": null
+  },
+  {
+   "id": "e175e7ce8f632221",
+   "k": "trading",
+   "titel": "Bitcoin-Kurs: Warum ein starkes Jahresauftakt ein wichtiges Signal ist - BTC-ECHO",
+   "t": "Ein BTC-ECHO-Beitrag ordnet einen starken Jahresauftakt beim Bitcoin-Kurs als wichtiges Signal ein.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWXotMEZVUnZXTVlkd0xqN2pXWEtIMFNQZVJ5Q1FianBSWVM5UG1jNmhsTGhyRG12V1Q3dU15Z0pFLW8yWDVLTXlndnBuM09wQVNPa2Utb1ZaS0FDTl9Qa0JtMFVWWDVKcTUzcGkxbVBrdTBCMVBBendXeGdkRGRUVXZmMUxIMjNxUXZULVRwMzM0b25laEVGSg?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-30T18:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "6bbfedf377e2de6a",
+   "k": "finanzen",
+   "titel": "Dow, S&P 500, Nasdaq: US-Börsen notieren im Minus – Cybersicherheit-Aktien gefragt",
+   "t": "Die US-Börsen notieren kurz vor Jahresende im Minus. Im Fokus stehen Fed-Protokolle, KI-Regulierung und die Lage um Kuba, Cybersicherheitswerte sind gefragt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-rutschen-ins-minus/100281136.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T17:53:36+00:00",
+   "tag": null
+  },
+  {
    "id": "0f044ebf21f83909",
    "k": "usa",
    "titel": "Illegal migrants wait out Trump’s presidency by flooding obscure court with just 19 judges and 325,000 cases",
@@ -140,6 +204,22 @@
    "link": "https://nypost.com/2026/12/30/us-news/illegal-migrants-could-wait-out-trumps-presidency-as-immigration-appeals-backlog-explodes/",
    "quelle": "New York Post Politik",
    "zeit": "2026-12-30T17:49:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "f07590e064d8aa49",
+   "k": "trading",
+   "titel": "Stocks Turn Lower Amid Chipmaker Weakness - Nasdaq",
+   "t": "US-Aktien drehen im Handel ins Minus, belastet durch Schwäche bei Chipwerten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10ektFdDRHQmRRZ0ZwUWZtU3JfZERmeFFOc0RkOXhOdEhWUHhzMmEzTFRUeUZFb09DbjR3MkM1V3hJRE44blhrN2d6SnJQRlRGdlJqVlY3bnBDRlJwZlRuSERVOEtmU1dlRmFzN1RvejFiUWFMY1A2VXdrNzAwZw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-30T17:49:00+00:00",
    "tag": null
   },
   {
@@ -172,6 +252,22 @@
    "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
    "quelle": "Decrypt",
    "zeit": "2026-12-30T17:46:32+00:00",
+   "tag": null
+  },
+  {
+   "id": "2fce91f0be8b8aa1",
+   "k": "usa",
+   "titel": "Konflikt mit den USA: Kubas Präsident: US-Angriff wird uns nicht spalten",
+   "t": "Nach einem Angriff auf eine Militäranlage in Havanna warnt Kubas Präsident Díaz-Canel vor weiteren Gefahren. Laut Washington laufen zugleich Gespräche, Putin telefoniert dazu mit Trump.",
+   "e": "Die Eskalation zwischen den USA und Kuba betrifft neben der Sicherheitslage auch die internationale Diplomatie, da Russland in die Gespräche eingebunden ist.",
+   "tk": "",
+   "p": false,
+   "s": 8,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/konflikt-mit-den-usa-kubas-praesident-us-angriff-wird-uns-nicht-spalten/100280586.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T17:46:31+00:00",
    "tag": null
   },
   {
@@ -940,7 +1036,10 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORW41alNqWVItSkM0ZkRGM1F1a1ZUNEJCM3B6enhvanVOQ3VIemtEYzBWMGllVTZkUmJJQ3drLUctR29GSUlJMlpyY3RhbS1rM2lLN0lnam5qZG5IdnZXQi0wU0E3MTl1UVhkTV9pMnd1MC1BeGNiRnJ6c1RidUNCbTk2MUV5UW9tS1VSY1BBU1pYc0Y4OTlYWGd1QnV0dzY3enpGVW92TUxDUjg?oc=5",
    "quelle": "MarketScreener Deutschland",
    "zeit": "2026-12-30T16:11:48+00:00",
-   "tag": null
+   "tag": null,
+   "auch": [
+    "TradingView"
+   ]
   },
   {
    "id": "c080a19b0bb075f2",
@@ -4389,6 +4488,22 @@
    "tag": null
   },
   {
+   "id": "66c1527331a0eeb0",
+   "k": "finanzen",
+   "titel": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - Yahoo Finance",
+   "t": "Laut Yahoo Finance rechnen Fed-Mitglieder und Investoren im Polymarket-Markt mit einer bestimmten Anzahl von Zinserhöhungen im Jahr 2027. Es handelt sich um Erwartungen, nicht um feste Entscheidungen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMWFtb0w2LVVDRkVXQ01FdTUzOVNZQXNIZzAtcFVndElFM1lneE5GZWtiQ0h2bVhzeWlQdVNPVFpmS2xIeWY5UGU5UWtsZ2x1OFUwTUNCZXdLN0dKd3RqdmVmaXd4UHpvZmw5bE40RHJlMEttOVA5bGpQVVBYSmJMbVNTVmNvR2lOQnhhcVJULTNyNVhNQnc?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-30T09:26:01+00:00",
+   "tag": null
+  },
+  {
    "id": "b4dc72a7b8e44567",
    "k": "welt",
    "titel": "Exportkontrollen für KI-Chips: China warnt die USA nach Trumps überraschendem Kurswechsel - Frankfurter Rundschau",
@@ -6427,118 +6542,6 @@
    "quelle": "News.de",
    "zeit": "2026-12-30T05:01:02+00:00",
    "tag": null
-  },
-  {
-   "id": "99e11e73d23968b8",
-   "k": "nrw",
-   "titel": "Mittelalterlicher Fund aus Paderborn: 800 Jahre im Klo: Warum das Notizbuch weiter im Wasser liegt - tagesschau.de",
-   "t": "Ein mittelalterliches Notizbuch wurde in Paderborn nach rund 800 Jahren in einem Klo gefunden und liegt weiter im Wasser.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVlBkUUhiZk53TXlIcDJoUndkalR2Wm1VRXFyTzd1U2Jfdm43b2lQcmxsVDVwcWI4bHZySFltUkJadHp4cWItUXlDbjAyWUo1MHotSDVQeXR5WTN2MjZvekE3ZTlIUU55OS0xT2RPejFYT2l2Vm9iTkI1QjN5RzYwSWxBUW8ySTd5anRURWRuZDI1d3ZiQzRGR3p0NVhRMVFHaW9fQXQyU3AySDBxYUE3RXBjT2JQLUp4VWo4dGNhZFRaY25CelE3dDZibzNNekpaZ29CY2JrMEFTV01GaGtJanF0dV9WazdHODZFZkJEaXZMdVotRHNWWlBkZUFIM2c?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-30T05:01:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5fbda4cd0f1fe22c",
-   "k": "nrw",
-   "titel": "Fassungslosigkeit in der Iserlohner Fußballszene Andreas Friedbergs Tod reißt große Lücke - Ruhr Nachrichten",
-   "t": "Der Tod von Andreas Friedberg hat in der Iserlohner Fußballszene große Bestürzung ausgelöst.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY0RPck1wbDRHQV9XZHIzam8tWXNna3pvQ0tMb0sxcnpUWHNLa1dYTlRvcmxQRUNtRzd1WWdrbGFpRVgxTGJfMjhmUW5RWkNGMG5SRTJpYWx4Zl9PbENZSUprQ1ZfeWFCRHg2S2dHbmpaM1BKOTRJQ3FuN0tqMzd4aTlwYm5Xbk9pUGJJWU5Lem9ZVFh5Y1A3cTE1anBFa202VnpaRExUVnU2b0YtcHFnUjRHUDZnYmw2a1dDaHppRjNjaW1KM0dVMUFIWDVrR19JalNxSw?oc=5",
-   "quelle": "Ruhr Nachrichten",
-   "zeit": "2026-12-30T05:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "700981d87ef8d5c0",
-   "k": "welt",
-   "titel": "Israelis told Trump that Iran sent drones to Cuba — and they could be used to target Mar-a-Lago",
-   "t": "US-Präsident Trump hat am Dienstag gesagt, dass Iran möglicherweise Teile des offensiven Waffenarsenals Kubas geliefert hat. Zuvor berichtete die Presse, israelische Geheimdienste hätten ihn im Vorjahr auf Teheran hingewiesen.",
-   "e": "Die Meldung betrifft die aktuelle Krise zwischen den USA und Kuba; belegt sind bisher vor allem die Aussagen Trumps und ein Medienbericht.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/29/us-news/israelis-told-trump-that-iran-sent-drones-to-cuba-and-they-could-be-used-to-target-mar-a-lago/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-30T04:53:18+00:00",
-   "tag": null
-  },
-  {
-   "id": "52dba4d729e10453",
-   "k": "nrw",
-   "titel": "NRW-Check im Dezember 2026: Das treibt die Menschen der AfD in die Arme - RP Online",
-   "t": "Ein NRW-Check zeigt, welche Faktoren Menschen in Nordrhein-Westfalen im Dezember 2026 zur AfD treiben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYm42eGVpZEFnaHEtODlfeG1XY001cjVXQndiTlBBLTNjTzUwRlFkNUlsUXB3a0c1YkxsOGw0XzVmM2VmQXdlOWdlaWszMVdOTVZWVTU1WjZ3WlV5eDMzeWlFNzMxUUszWHJPZndqejk3ZXdqTHhOaTU2ZzZGVER0YUNPOWNCMDd2Z1N2T0hwc1RONjRCbWs1VjNMTDJSWUgwVUdmZ3NOYjJUeXo5Q3c?oc=5",
-   "quelle": "RP Online",
-   "zeit": "2026-12-30T04:47:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "505c5ab44cb02b48",
-   "k": "deutschland",
-   "titel": "Silvesterfeuerwerk: Dicke Luft zu Neujahr: Böllern sorgt für Feinstaub-Rekorde",
-   "t": "Böller und Raketen haben die Feinstaubwerte in der Silvesternacht auf Jahreshöchststände getrieben.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/silvesterfeuerwerk-dicke-luft-zu-neujahr-boellern-sorgt-fuer-feinstaub-rekorde/100281007.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-30T04:46:44+00:00",
-   "tag": null
-  },
-  {
-   "id": "bbd0c0cb73b30c93",
-   "k": "welt",
-   "titel": "Klima-Jahresbilanz: WWA-Bilanz 2026: Folgen des Klimawandels immer sichtbarer",
-   "t": "Klimaforscher berichten, dass die Folgen der Erderwärmung deutlicher werden und die 1,5-Grad-Schwelle überschritten wurde.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/klima-jahresbilanz-wwa-bilanz-2026-folgen-des-klimawandels-immer-sichtbarer/100281008.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-30T04:45:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "505ab0ff9e4b0deb",
-   "k": "nrw",
-   "titel": "Düsseldorf und Köln: Jugend protestiert zu Silvester in NRW gegen Sozialkürzungen - RP Online",
-   "t": "Zu Silvester protestieren Jugendliche in Düsseldorf und Köln gegen Sozialkürzungen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMU14ZTY4MS02aUxGckhxWXdfRU1BVUYxbjZhS2JkQ1VkTlBJUDdlRXpBUzVDRXViWWQxR2s0MXczNEpieFktaVltc1BHVEpWMjVRVDJISi1acWtmaFhRcnJyaS1ybU9hcW9MMnRTdVMzUTltSTNydWhIVE5KbmVpZmtRUjJiSlJXT1Bnc0dRYnItSGJjVWNpYjdsNTZ0bmdKQldKM2kyQ2lyVTJibEc3cmNaSV9MTWs?oc=5",
-   "quelle": "RP Online",
-   "zeit": "2026-12-30T04:35:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6546,12 +6549,12 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 38
+    "n": 39
    },
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "Tagesschau Ausland",
@@ -6616,7 +6619,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "WSJ USA",
@@ -6688,9 +6691,8 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
@@ -6704,9 +6706,8 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 35
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6715,20 +6716,18 @@
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 23
+    "n": 24
    },
    {
     "name": "Google News Fed",
