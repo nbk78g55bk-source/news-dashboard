@@ -1,15 +1,15 @@
 {
- "aktualisiert": "2026-12-30T10:46:02.065983+00:00",
+ "aktualisiert": "2026-12-30T11:01:31.332836+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
-   "wert": "133,14 €",
-   "delta": 0.36182445698793586
+   "wert": "133,16 €",
+   "delta": 0.3731315575351557
   },
   {
    "name": "iShares MSCI EM",
-   "wert": "44,82 €",
-   "delta": 0.36500100584586637
+   "wert": "44,81 €",
+   "delta": 0.3538045532570866
   },
   {
    "name": "Deka S&P 500",
@@ -23,23 +23,23 @@
   },
   {
    "name": "Deka DAX",
-   "wert": "232,35 €",
-   "delta": 0.45395457604349154
+   "wert": "232,00 €",
+   "delta": 0.30263594423107776
   },
   {
    "name": "Bitcoin",
-   "wert": "48.600 $",
-   "delta": 0.5650583265765403
+   "wert": "48.769 $",
+   "delta": 1.0774767946226442
   },
   {
    "name": "Ethereum",
-   "wert": "1.573 $",
-   "delta": 1.4275687172126343
+   "wert": "1.579 $",
+   "delta": 2.0633239484651535
   },
   {
    "name": "Gold",
-   "wert": "3.559 $",
-   "delta": -0.14869960284165096
+   "wert": "3.557 $",
+   "delta": -0.20200749875179946
   },
   {
    "name": "EZB Zins",
@@ -65,13 +65,13 @@
   },
   {
    "name": "DAX",
-   "wert": "26.591",
-   "delta": 0.3663874526492972
+   "wert": "26.578",
+   "delta": 0.31724358380813555
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "15,71",
-   "delta": 1.0289376675407969
+   "wert": "15,70",
+   "delta": 0.9646289866575675
   },
   {
    "name": "US 10J Rendite",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.600 $",
-   "delta": 0.5650583265765403
+   "wert": "48.769 $",
+   "delta": 1.0774767946226442
   },
   {
    "name": "Ethereum",
-   "wert": "1.573 $",
-   "delta": 1.4275687172126343
+   "wert": "1.579 $",
+   "delta": 2.0633239484651535
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 1.1354441215767075
+   "delta": 1.7301571705484822
   },
   {
    "name": "Rohöl WTI",
-   "wert": "77,32 $",
-   "delta": -2.0397824641465445
+   "wert": "77,27 $",
+   "delta": -2.1031297336342902
   },
   {
    "name": "EUR/USD",
@@ -106,36 +106,96 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 7,
-  "stand": "2026-12-30T06:01:25.148093+00:00",
+  "slot": 12,
+  "stand": "2026-12-30T11:01:31.332816+00:00",
   "punkte": [
    {
-    "k": "finanzen",
-    "t": "Deka DAX 231,30 €, Deka S&P 500 144,34 € und iShares MSCI World 132,66 € sind die zuletzt gelieferten ETF-Kurse. Die EZB liegt beim Zins bei 2,75 %, die Fed Funds bei 4,14 %."
-   },
-   {
     "k": "usa",
-    "t": "UN-Generalsekretär Guterres verurteilt die US-Angriffe auf Kuba als Verstoß gegen das Völkerrecht. US-Botschafter Waltz verteidigt das Vorgehen im UN-Sicherheitsrat, wo auch China und Russland scharfe Kritik üben."
+    "t": "Nach dem US-Angriff auf militärische Anlagen in Kuba sagt Präsident Trump, Gespräche liefen und der Druck bleibe bestehen. UN-Generalsekretär Guterres verurteilt die Angriffe als Verstoß gegen das Völkerrecht, US-Botschafter Waltz verteidigt sie im Sicherheitsrat."
    },
    {
     "k": "finanzen",
-    "t": "Coinbase bestätigt einen Verlust von 87,5 Millionen US-Dollar durch einen Exploit am Weihnachtstag, betrügerische Einzahlungen wurden nach Unternehmensangaben innerhalb von acht Minuten erkannt. Bitcoin notiert laut Marktdaten bei 48.626 $."
+    "t": "Laut Meldung preisen die Märkte eine Zinserhöhung der Fed im Januar mit rund 85 Prozent ein; das letzte Protokoll der Fed-Sitzung des Jahres wird um 3 Uhr nachts veröffentlicht. Zinsstand: Fed Funds 4,14 %, EZB Zins 2,75 %."
    },
    {
-    "k": "welt",
-    "t": "Die Zahl der Angriffe auf Seeleute hat im Monat den höchsten Stand seit März erreicht, Iran verschärft nach Angaben der Meldung seine Angriffe auf Schiffe. Ziel sei es, den Ölfluss durch die Straße von Hormus einzuschränken."
+    "k": "finanzen",
+    "t": "Zu den Märkten: Deka DAX 232,00 €, Deka S&P 500 144,72 €, Deka Nasdaq-100 186,22 €, iShares MSCI World 133,16 €, Bitcoin 48.769 $, Gold 3.557 $."
+   },
+   {
+    "k": "finanzen",
+    "t": "Krypto-Hackverluste erreichten 2026 laut DefiLlama einen Rekord von 9 Milliarden US-Dollar. Bei Coinbase wurden durch einen Exploit am Weihnachtstag 87,5 Millionen US-Dollar verloren, und im Bittensor-Netzwerk steht nach einem mutmaßlichen Exploit die Blockproduktion."
    },
    {
     "k": "deutschland",
-    "t": "Der Wirtschaftsweise Achim Truger hält Steuererhöhungen für kaum vermeidbar, weil ab 2028 Haushaltslücken erwartet werden."
-   },
-   {
-    "k": "nrw",
-    "t": "Nach dem Hauseinsturz in Leverkusen haben Rettungskräfte ein fünftes Todesopfer geborgen. Polizei und Staatsanwaltschaft ermitteln gegen einen Hausbewohner."
+    "t": "Die Bundesanwaltschaft ermittelt gegen zwei Männer, die im Auftrag Russlands einen Brandanschlag auf ein Rüstungsunternehmen in Südbaden geplant haben sollen. Das Unternehmen stellt Bauteile für Drohnen her."
    }
   ]
  },
  "items": [
+  {
+   "id": "d345896b31eacf1f",
+   "k": "welt",
+   "titel": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
+   "t": "Die Türkei gibt das russische Raketenabwehrsystem S-400 ab. Der Schritt folgt auf jahrelange Spannungen mit Washington.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
+   "quelle": "WSJ Welt",
+   "zeit": "2026-12-30T10:56:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "c479d00651805e5a",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: 12-Jähriger durch Böller schwerst verletzt: Not-OP - n-tv.de",
+   "t": "Ein 12-Jähriger wurde durch einen Böller schwer verletzt und musste notoperiert werden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWDdGSzdzZmVxSzNIWExidFFmc3puUm1UcDJVbEx5TWN4ZFJoWU9td2tJMkJxV21UY3F0ck5adVc5UnhjMVNfa0tuM3E2VFBLZGxoZjdWR3h5ZTF4X1Y5WG45RTlNWHNxRWttUy05NHlPVkVtOFBudmZXLVl5cDhVdEktbHlmRHVsZkE1UU1tbWNBSDAySXVuMmhPMmdxT2FadkVfOGRST3ZDLTd3WG9jSm4tMXBQSHoxM3c?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-30T10:51:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "b7e8236e6ef730ea",
+   "k": "deutschland",
+   "titel": "Rüstungsfirma: Anschlagsplan in Südbaden? Ermittler sehen Russland dahinter",
+   "t": "Die Bundesanwaltschaft übernimmt die Ermittlungen zu einem vereitelten Brandanschlag auf ein südbadisches Unternehmen, das Bauteile für Drohnen herstellt. Die Ermittler sehen Russland dahinter.",
+   "e": "Neu ist die mutmaßliche russische Urheberschaft; der Fall betrifft Sicherheit und Rüstungsindustrie in Deutschland.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-anschlagsplan-in-suedbaden-ermittler-sehen-russland-dahinter/100281059.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T10:47:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "d20df6c137a5d52d",
+   "k": "trading",
+   "titel": "Palantir Aktie: Cathie Wood verkauft für 4 Mio. Dollar - AktienCheck.de",
+   "t": "Cathie Wood verkauft Palantir-Aktien im Wert von rund 4 Millionen Dollar.",
+   "e": "",
+   "tk": "PLTR",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSWhQV0phY1NTRzl4ZjdnOFFKcTV4Y2psRlVrZUtDeTdPNUNGakgzcVhzQzh3cjhucGJ4YkNxbElBMGsxNEpROF84ekwxV1N2NHc3UVNwVFotZFRubmtjUEQ2TWpfRnVwZ1VTejUyVDlGeXVOWUNUcGFzLTY2SDQxUkxoLXoyUQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-30T10:46:37+00:00",
+   "tag": null
+  },
   {
    "id": "27ba5a86031bd3c9",
    "k": "nrw",
@@ -1254,6 +1314,22 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOWdTVFpOTWFFanV6V3BDN3hjM0ttS0NOTXVTMldUekhLQ0hvaW44SXdZTmN4cFVhOUM2azdpbzNLTHltLVhWQVZ1dE5VRWNJSkhheWtVOUloWVQ0aVlwVWVHdmNqTXM3enEtamVURXhxeUpyN0ZvNGphOUs4bGkza3U0MGlwOS1pYmJsRkQ0RmxaekdnWjA5VHlvRnc4QQ?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-30T08:22:40+00:00",
+   "tag": null
+  },
+  {
+   "id": "a9dbf96a519d420c",
+   "k": "trading",
+   "titel": "Hochtief Aktie: Kurs bleibt 35% unter dem Rekordhoch - AktienCheck.de",
+   "t": "Die Hochtief-Aktie notiert weiterhin rund 35 Prozent unter ihrem Rekordhoch.",
+   "e": "",
+   "tk": "HOT",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZjRmMUJYQkhhZ1k5WXNDdDFjMFRINVc2UTVZNWVvN1lnc2NobTR1dExSNGRlalVCS2NBTWhjVGdmWVlrMjhONE5pSWRhLVptalZSWjZHVTNMeE5Gb1htaVlvNGJKb09fc1prNjBIa29rb0NKd2RXcU5mVVllV0dEM19kRGhfZnhuYTNzeDEyM2F4eXBVcHc?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-30T08:22:10+00:00",
    "tag": null
   },
   {
@@ -6468,86 +6544,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-29T17:08:00+00:00",
    "tag": null
-  },
-  {
-   "id": "975b73e110c1cf07",
-   "k": "finanzen",
-   "titel": "Gold slips with stronger US dollar and Federal Reserve policy in focus - Traders Union",
-   "t": "Gold gibt nach, belastet durch einen stärkeren US-Dollar und den Fokus auf die Geldpolitik der Fed.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnhWZnF5RTMxMl9Lc29HcGc1aVpHekhFYjJVZlJHclNxVTVXZTlBazU5YWx2dEQtOEItc25oNU93MEZmNkNsY2w4WUlVZEV3Rjkyb2ZlcjV2c282WmlaeDU1VEg5TlRWaFJHVDlYN3dFSDJMVmR4TjBKMEdFVnRKSWxSRFNpU2c?oc=5",
-   "quelle": "Traders Union",
-   "zeit": "2026-12-29T17:07:45+00:00",
-   "tag": null
-  },
-  {
-   "id": "84a86d1e2881cd96",
-   "k": "welt",
-   "titel": "Wer hat in Kuba das Sagen? Ein Blick auf das Führungspersonal der Insel",
-   "t": "Ein Überblick zeigt, dass Raúl Castro und seine Familie die Politik Kubas bis heute prägen, und loyale Militärs an den Schaltstellen der Macht sitzen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/international/wer-hat-in-kuba-das-sagen-ein-blick-auf-das-fuehrungspersonal-der-insel-ld.10103726",
-   "quelle": "NZZ",
-   "zeit": "2026-12-29T17:05:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "217dfd12994c5851",
-   "k": "finanzen",
-   "titel": "Dax aktuell: Dax sieben Tage in Folge im Plus – Längste Serie seit einem Jahr",
-   "t": "Der Dax steigt den siebten Handelstag in Folge und hat damit die längste Gewinnserie seit einem Jahr. Viele Marktakteure haben ihre Bücher für das Jahr bereits geschlossen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-sieben-tage-in-folge-im-plus-laengste-serie-seit-einem-jahr/100280791.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T17:02:03+00:00",
-   "tag": null
-  },
-  {
-   "id": "01121c4228d581fa",
-   "k": "deutschland",
-   "titel": "Deep Read: Der Mann, der die AfD groß gemacht hat",
-   "t": "AfD-Mitgründer Alexander Gauland zieht sich zurück. Kommentatoren sehen ihn je nach Blickwinkel als Architekten des Aufstiegs der Partei oder als Mann, der radikale Kräfte gewähren ließ.",
-   "e": "Der Rückzug eines Mitgründers fällt in eine Phase, in der die AfD in NRW laut Umfragen zulegt und die Partei ihren Kurs nach rechts diskutiert.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/afd-der-mann-der-die-partei-gross-gemacht-hat/100275315.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T17:02:01+00:00",
-   "tag": null
-  },
-  {
-   "id": "879fc157acd9b7e7",
-   "k": "finanzen",
-   "titel": "Stocks Pressured by Chipmaker Weakness and Rising Bond Yields - Nasdaq",
-   "t": "US-Aktien geben unter Druck durch Schwäche bei Chipwerten und steigende Anleiherenditen nach.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2JqU0g2Nnl4aFlEVjFQUWRSbng1TWROR3dnRDd3NWNVYWJPMVZGbVpBekdNeTNiSVJzNEFjQloybWJ2OTVhc2NlUlV2SFE4UWwwX1BnNGdLVVpxekNoVzJmV3NpUGlZSEM5UmZwQzdBa0JpNEctbWcydW56bUF5YWhlc1pHdlVDZmxZcThnOERhckg0?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-29T17:02:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6580,7 +6576,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "FAZ",
@@ -6605,12 +6601,12 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 30
+    "n": 29
    },
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "CNBC Finance",
@@ -6625,7 +6621,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 24
+    "n": 25
    },
    {
     "name": "WSJ USA",
@@ -6718,7 +6714,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 23
+    "n": 22
    },
    {
     "name": "Google News NRW",
@@ -6738,8 +6734,9 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [],
