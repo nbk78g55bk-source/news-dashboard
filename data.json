@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-30T14:16:07.231879+00:00",
+ "aktualisiert": "2026-12-30T14:31:17.625120+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.787 $",
-   "delta": 1.089489838519515
+   "wert": "48.931 $",
+   "delta": 1.205792664369259
   },
   {
    "name": "Ethereum",
-   "wert": "1.580 $",
-   "delta": 2.167998584482206
+   "wert": "1.588 $",
+   "delta": 2.389129983855512
   },
   {
    "name": "Gold",
-   "wert": "3.556 $",
-   "delta": -0.2300642860729174
+   "wert": "3.557 $",
+   "delta": -0.19078478382333897
   },
   {
    "name": "EZB Zins",
@@ -55,13 +55,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.393",
-   "delta": -0.3446598935333389
+   "wert": "7.398",
+   "delta": 0.06789971762055647
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.756",
-   "delta": -0.6047022079731734
+   "wert": "27.859",
+   "delta": 0.3731493325500823
   },
   {
    "name": "DAX",
@@ -70,28 +70,33 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "15,59",
-   "delta": 0.25723349694213304
+   "wert": "15,58",
+   "delta": 0.19292481605892586
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,07 %",
+   "wert": "5,08 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "48.787 $",
-   "delta": 1.089489838519515
+   "wert": "48.931 $",
+   "delta": 1.205792664369259
   },
   {
    "name": "Ethereum",
-   "wert": "1.580 $",
-   "delta": 2.167998584482206
+   "wert": "1.588 $",
+   "delta": 2.389129983855512
   },
   {
    "name": "Solana",
-   "wert": "60 $",
-   "delta": 1.671506532523256
+   "wert": "61 $",
+   "delta": 1.5990268102644871
+  },
+  {
+   "name": "Rohöl WTI",
+   "wert": "77,24 $",
+   "delta": -2.141138095326933
   },
   {
    "name": "EUR/USD",
@@ -128,6 +133,70 @@
  },
  "items": [
   {
+   "id": "d21e994f70800a8a",
+   "k": "welt",
+   "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+   "t": "Die Ukraine und Russland haben einen weiteren Austausch von Kriegsgefangenen begonnen. Bis zum 1. Januar sollen 1.400 Gefangene freikommen. Schon Anfang des Monats gab es einen Austausch.",
+   "e": "Die Vereinbarung läuft ueber mehrere Wellen, bisher ist unklar, ob sie eine dauerhaft stabile Vereinbarung ist.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+   "quelle": "Tagesschau Ausland",
+   "zeit": "2026-12-30T14:29:43+00:00",
+   "tag": null
+  },
+  {
+   "id": "33b6375a8c533b6f",
+   "k": "trading",
+   "titel": "Bitcoin aus der PlayStation? Satoshi ist wohl reicher als gedacht - BTC-ECHO",
+   "t": "Laut Bericht könnte der Bitcoin-Gründer Satoshi Nakamoto mehr Bitcoin besitzen als bisher angenommen. Die Angabe beruht auf Schätzungen und ist nicht belegt.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjkzVVhhTU45eEswaF91MnY2VkE5QTdxODVkSHN3SE9zNDlfMGVRYXdKSk0tb0lfVl9yS1RPWGZNOHFJd0ZpRmd2U0RwZlNMQmcxYVl1amtCbHlyYl9hWDNuLXh4M21LbnpUZHhmTWFLVmY4aUlyTVl6eG9CcHNVM0NDY3IxTm5scDVsU0RIMXprQQ?oc=5",
+   "quelle": "BTC-ECHO",
+   "zeit": "2026-12-30T14:19:51+00:00",
+   "tag": null
+  },
+  {
+   "id": "e5915a6d705f55ac",
+   "k": "deutschland",
+   "titel": "Nach AfD-Interviews: „heute-show“-Reporter Köster bekommt Morddrohungen",
+   "t": "Der Reporter der ZDF-„heute-show“, Fabian Köster, berichtet nach Interviews mit AfD-Politikern von Morddrohungen in den Kommentaren auf der Plattform X.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/zdf-heute-show-reporter-fabian-koester-erhaelt-morddrohungen-accg-201816077.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-30T14:19:30+00:00",
+   "tag": null
+  },
+  {
+   "id": "f5b7aad0b3d0f132",
+   "k": "deutschland",
+   "titel": "Verteidigung: Bundesregierung reserviert Flächen für das geplante Wachstum der Bundeswehr",
+   "t": "Die Bundesregierung gibt 115 ehemalige militärische Liegenschaften nicht wie geplant für die zivile Nutzung frei. Was die Bundeswehr dort konkret plant, steht noch nicht fest.",
+   "e": "Die Flächen sollen Raum für das geplante Wachstum der Bundeswehr schaffen, das Konzept ist aber noch offen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bundesregierung-reserviert-flaechen-fuer-militaerische-nutzung/100281097.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T14:11:34+00:00",
+   "tag": null
+  },
+  {
    "id": "06519a471ef7c8ac",
    "k": "finanzen",
    "titel": "Our top 10 things to watch in the stock market Wednesday",
@@ -141,6 +210,22 @@
    "link": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
    "quelle": "CNBC",
    "zeit": "2026-12-30T14:11:04+00:00",
+   "tag": null
+  },
+  {
+   "id": "3a9406e53e654fc3",
+   "k": "finanzen",
+   "titel": "Euro weitet Verluste aus, da Märkte mehr Zinserhöhungen der Fed als der EZB erwarten - TradingView",
+   "t": "Der Euro hat seine Verluste ausgeweitet, weil Märkte mehr Zinserhöhungen der Fed als der EZB erwarten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aT2ViMlZVMjRlTmYxd2tGVkh5V28wS0hHUlhaY1RrQ2pmclVGOEpja1JPMWRrcjBDcHJBalBNZEpmamRpMHB1ejZQVlAzd2d1YVd2V0VBc2JObVY1MEd3WFF0aTlRbmlz?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-30T14:10:16+00:00",
    "tag": null
   },
   {
@@ -608,6 +693,22 @@
    "tag": null
   },
   {
+   "id": "092f2e7b9a15c072",
+   "k": "trading",
+   "titel": "Quartalszahlen USA: Enerpac wächst jetzt auf Pump - AktienCheck.de",
+   "t": "Der US-Konzern Enerpac hat Quartalszahlen vorgelegt. Laut Überschrift wächst das Unternehmen dabei mit fremdfinanziertem Kapital.",
+   "e": "",
+   "tk": "EPAC",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DRW90Q1RqNmRvdUpqRWNWbkJSWUJjU2NZUU8wRGtCblkxdjV4a29MeEE1MG9KOXRmanl5MTROMEg3NnQ1SGNpeWZGT2VadG9NbGNYOEtEYno3MHJlT1dqZW9JZWFUVG8xMXg0YVZPdDluLXhj?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-30T12:55:41+00:00",
+   "tag": null
+  },
+  {
    "id": "9d463f76d8a9aa4b",
    "k": "finanzen",
    "titel": "Kommt jetzt der Preisschock an den deutschen Zapfsäulen? Verbände raten zum Tanken, bevor es zu spät sei",
@@ -653,6 +754,22 @@
    "link": "https://www.nzz.ch/wirtschaft/richtungsweisender-entscheid-im-fall-raiffeisen-das-bundesgericht-weist-die-beschwerde-von-pierin-vincenz-und-seinen-mitangeklagten-ab-ld.10104418",
    "quelle": "NZZ",
    "zeit": "2026-12-30T12:46:33+00:00",
+   "tag": null
+  },
+  {
+   "id": "73ba8edf86e7f9c9",
+   "k": "finanzen",
+   "titel": "Gold Hits One-Month Low on Strong Dollar, Fed Rate Hike Fears - Rediff Money",
+   "t": "Gold fiel auf ein Einmonatstief, belastet durch den starken Dollar und Sorgen vor Zinserhöhungen der Fed.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTzQ4cmFGRXZIMVAzMFJfT2JWZ3NCOVRNaEZnSWUwak9pbHl4T05NWnpNdDdLTGdfUDVKcGRyeThQZFhndVFvNXIwMWwwdXVrVGNhRzdDUnhXX0xrMGZVQTVxLVFpbFEyeDFldkZzTFJQVmk3MXBUSlpjNy1ZRFBZYVA0ZUMtWlhIMVVSY21iNXAteW5RTm4zU3BUYnp3eUhyYkRCd2J5R0VsSk5YLUpXcVln0gG3AUFVX3lxTE5tMmF5MlJKMkJyUXNLcHNIbjFoWkMxU3poaElZbWh4eGdScmVoTHVyR0RXV0JiOHJna0d6ZG9WcWx4XzNhR2JlOHRfWlhxZjdiZEtNbnhSdWJyZFRYZGdFNFZGZ1ctZTZsaEU5Zi1wSlc0VnV5Y1UyVnJCVlc3LWFsWlZHVGNsZVhxajZ3MEFZSzIzWU0xbktOcDR5ckZUYmVPQk9HNFJUc0RPOXpqd0ZZakJxVVFmZw?oc=5",
+   "quelle": "Rediff Money",
+   "zeit": "2026-12-30T12:45:00+00:00",
    "tag": null
   },
   {
@@ -1566,6 +1683,22 @@
    "x": "",
    "r": "",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTmhiU0dMV1FNZlUzVDhLcUU2SE8xUEIyeV9EcE9zWVUzS0hBUU5LN1BXZE8ySGZpeGctV296bHJmeFJCNmszdDFWZWxuWUhvZjFZaWN0VlZkb0pmeEZBbzVSRkR2OFEyWU00VjBqcnpoZHBWNkVKem1nSVFqVFZmSXJkelZzNV9NOTR6ME1UX3JpYlhRMTQ4MWdhdmZPQQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-30T11:04:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "f556348469e14d14",
+   "k": "trading",
+   "titel": "Bijou Brigitte Aktie News: Bijou Brigitte am Mittwochmittag mit positiven Vorzeichen - Finanzen.net",
+   "t": "Die Bijou-Brigitte-Aktie notierte am Mittwochmittag mit positiven Vorzeichen.",
+   "e": "",
+   "tk": "BJB",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUVFMTNmVkM3VzJhNnN6Umd5MUxoTk8zLU40LXFUUGhkeURnWGRoQzB4aUlSY0JpbkE4S2R5VlNrbHBTOXd2ZEg0eV9naURVQmNmUGs0N3h5RUVUVmI3NjRaUVV1eDczSExBSXFFd3NMa2FsWEx6WnoxT2xmS0RMbXVmNnFXOHZXUTJNbHZhR3I5V0ZOeUpoaUJJcw?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-30T11:04:38+00:00",
    "tag": null
@@ -6414,134 +6547,6 @@
    "quelle": "Nasdaq",
    "zeit": "2026-12-29T22:09:00+00:00",
    "tag": null
-  },
-  {
-   "id": "dd465a9f299553d7",
-   "k": "trading",
-   "titel": "Solana lender Save to shut down after exploit, citing AI security risks",
-   "t": "Die Solana-Lending-Plattform Save stellt den Betrieb ein, nachdem ein Exploit mit rund 10.000 Dollar drei ihrer Kreditpools betroffen hat. Als Grund nennt das Projekt KI-bezogene Sicherheitsrisiken.",
-   "e": "",
-   "tk": "SOL",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-29T21:59:45+00:00",
-   "tag": null
-  },
-  {
-   "id": "374f396f1683c387",
-   "k": "trading",
-   "titel": "Merrill Lynch & Co., Inc. Files Amendment No. 1 to Section 382 Rights Agreement - Nasdaq",
-   "t": "Merrill Lynch & Co. hat eine Änderung (Amendment Nr. 1) zur Section-382-Rights-Agreement eingereicht.",
-   "e": "",
-   "tk": "BAC",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNmZULVRQTHpGSVhQZVc2Z3paYS0wdXh0VG9TQnlOMmFZcEd5VFFZeFJvVUYtbGdNNjRVMnFhN2VmTzUydXBMdDFBczR4SjNwUzRzWmtjanRsOTYtVTNsTjBNcU11bzBibE5kSk1fMU5Ic0IwQUdkVjdYRjRMbklVMFlMZ1pGNzhRbmdoaEMtT0plcDR2N2JzYmk5TnZOTFhFQVNFVQ?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-29T21:58:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "cffecc337ce5cdac",
-   "k": "finanzen",
-   "titel": "Nat-Gas Prices Rebound Ahead of Expiration of Jan Nymex Contract - Nasdaq",
-   "t": "Erdgaspreise erholen sich vor dem Auslaufen des Januar-Kontrakts an der Nymex.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLWtMd3FEeUpEWHlVVW15c3ZCZWYwSDBIZ1A5dWpPNnBjYVNiR3Rta2FVNzlLaEI5TnNGMHo3SVIzLUlMTlFIOVFoQzczaXZUU0hyVnRSemp4RG45RGhaQkxUTzAzYS1lalM5UmU1Xy03SDBzVUNBckVxemI0RDgtT3FJQktabkdFaDJYWG1vMmNvT0xI?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-29T21:55:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "7a78a2aa9813f6b7",
-   "k": "trading",
-   "titel": "Skandal bei Gucci: „Diese Kunden sind Verrückte“",
-   "t": "Kering-Chef Luca de Meo hat sich abfällig über die „Very Important Clients“ von Gucci geäußert. Die Aussagen belasten nach Berichten die ohnehin schwache Luxusmarke.",
-   "e": "",
-   "tk": "KER",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/gesellschaft/menschen/skandal-bei-gucci-luca-de-meo-macht-sich-ueber-kunden-lustig-201813970.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-29T21:54:30+00:00",
-   "tag": null
-  },
-  {
-   "id": "ebc0d037f43fe8e9",
-   "k": "finanzen",
-   "titel": "Dow Jones morgen: Zweimal abgeprallt, jetzt die Fed - AktienCheck.de",
-   "t": "Der Dow Jones hat zweimal an einer Marke abgeprallt, der Markt wartet nun auf die Entscheidung der Fed. Die Vorschau beschreibt die Lage vor dem Termin.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sN3BRSTJYM3ZkcU5hVm9LTjRhc1ZuLVZHZUdWSFhQaXJOcnZoRjdJa2M3M0JIMDM1RDR5dkFZcS0wT0VOMVBWRWV0YWxtZ2diRWlwNnJUaWFfTktQQ09Mc3JpRlZQaE1pb1lDZm13cWUtNTFaQXc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-29T21:47:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "d3d68ee36936f302",
-   "k": "trading",
-   "titel": "Krypto-Regulierung Asien: Indien bremst, Vietnam startet den Countdown, Südkorea lockert – wer öffnet den Markt für Bitcoin? - AktienCheck.de",
-   "t": "In mehreren asiatischen Ländern gehen die Krypto-Regeln unterschiedliche Wege: Indien bremst, Vietnam bereitet den Start vor, Südkorea lockert. Der Bericht beschreibt den Stand der Regulierung.",
-   "e": "",
-   "tk": "BTC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPalhTNHpqZ0NXVmhxdjZMS21wdmdMNnZBZUd3V21yei1PYVBSbFQ3Nkg2VTRCeUNTanJFT3hiQVZtdFRtU0dGdEVRNTVQMHFLSnA2dW1VQTVXYWVyZjBiLXByRDZNLWNnNnE1RkNyRTdwNDFfcTdFcnctZXZyRHNKWkNHVTBxMUFBWDZ4eWkyZDQwcXFjdEMtVVRrWlNhdlM3enhNRGxRTDhPQQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-29T21:46:52+00:00",
-   "tag": null
-  },
-  {
-   "id": "ac1f17c02c9855e3",
-   "k": "trading",
-   "titel": "Hut 8 Aktie: 7,2 Milliarden Dollar KI-Pachtvertrag, Kurs bei 58,62 Dollar – wie viel Bitcoin steckt noch im Geschäft? - AktienCheck.de",
-   "t": "Hut 8 hat einen KI-Pachtvertrag mit einem Volumen von 7,2 Milliarden Dollar abgeschlossen. Der Kurs lag laut Meldung bei 58,62 Dollar.",
-   "e": "Der Vertrag verschiebt den Schwerpunkt des Unternehmens von Bitcoin-Mining hin zu KI-Rechenzentren, dessen Umfang im Verhältnis zur Marktkapitalisierung entscheidend ist.",
-   "tk": "HUT",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWp5OE85UTZLcUxBYTVOUlRrNjhqTWtFSWY5ZXUtam5yenV5S3V5Z1VJV1BNTkl4YVA4NVJJeF9mcmxTM2o2R1BqdWtBekdHZ1Zway1PMlFUZUlvSzFDZUpwQ1VLdWlGYlhCejdVYUhDX1Z6cllGSVNYWkNuUkI1NzFHSkliSV92Z3E5bHczMFVuQkFoUFJnLTV1UTB0d2pMWW5n?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-29T21:46:51+00:00",
-   "tag": null
-  },
-  {
-   "id": "6f76ecdc263e7f30",
-   "k": "trading",
-   "titel": "Bitcoin Kurs: Kasachstan füllt die Krypto-Reserve mit eigenem Mining, 10 Prozent der Ausbeute gehen an den Staat – wird der Staat zum Bitcoin-Halter? - AktienCheck.de",
-   "t": "Kasachstan baut seine Krypto-Reserve mit eigenem Mining auf. Zehn Prozent der Ausbeute gehen an den Staat.",
-   "e": "Ein Staat als dauerhafter Bitcoin-Halter wäre ein neuer Akteur auf der Angebotsseite, dessen Umfang noch offen ist.",
-   "tk": "BTC",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1lVbGM1R2hValMxdHlLdlFrUC1PdkdiNUdDNmh6NHBCMklkSjBqTWhRdjBlcXZvRXNUNUs3dHZKTEFrUzZYR0NIME55UW9La1hXb2NmODcxR2hrUWhaRzQ1TEQ5WDE5NXhiQ01rb0FNcDFGcXNscEoxNEx2bWdTWmtQQWxlbUVlVU1Idm1NYW9hczgtVl9RVzM5ZFpVVmItTktfR0tvRWVIbTQ4bHc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-29T21:46:50+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6599,12 +6604,12 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 28
+    "n": 27
    },
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "CNBC Finance",
@@ -6707,12 +6712,13 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 36
+    "n": 37
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 24
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -6726,8 +6732,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 20
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
@@ -6735,9 +6742,7 @@
     "n": 40
    }
   ],
-  "markt": [
-   "Rohöl WTI: 'close'"
-  ],
+  "markt": [],
   "briefing": null
  }
 }
