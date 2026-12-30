@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-30T17:46:10.646871+00:00",
+ "aktualisiert": "2026-12-30T18:01:25.926733+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.548 $",
-   "delta": 1.0648188172185897
+   "wert": "48.377 $",
+   "delta": 0.732651385346907
   },
   {
    "name": "Ethereum",
-   "wert": "1.564 $",
-   "delta": 1.8040496737296976
+   "wert": "1.557 $",
+   "delta": 1.5466263143515073
   },
   {
    "name": "EZB Zins",
@@ -50,13 +50,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.340",
-   "delta": -0.7278099799077786
+   "wert": "7.336",
+   "delta": -0.7779898707429012
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.577",
-   "delta": -0.6439545156503912
+   "wert": "27.546",
+   "delta": -0.754050544389917
   },
   {
    "name": "DAX",
@@ -65,8 +65,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "16,39",
-   "delta": 5.401927967599862
+   "wert": "16,55",
+   "delta": 6.430866861731399
   },
   {
    "name": "US 10J Rendite",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.548 $",
-   "delta": 1.0648188172185897
+   "wert": "48.377 $",
+   "delta": 0.732651385346907
   },
   {
    "name": "Ethereum",
-   "wert": "1.564 $",
-   "delta": 1.8040496737296976
+   "wert": "1.557 $",
+   "delta": 1.5466263143515073
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -0.1855600605358102
+   "delta": -0.395476720522154
   },
   {
    "name": "EUR/USD",
@@ -96,32 +96,84 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 12,
-  "stand": "2026-12-30T11:01:31.332816+00:00",
+  "slot": 19,
+  "stand": "2026-12-30T18:01:25.926715+00:00",
   "punkte": [
    {
-    "k": "usa",
-    "t": "Nach dem US-Angriff auf militärische Anlagen in Kuba sagt Präsident Trump, Gespräche liefen und der Druck bleibe bestehen. UN-Generalsekretär Guterres verurteilt die Angriffe als Verstoß gegen das Völkerrecht, US-Botschafter Waltz verteidigt sie im Sicherheitsrat."
-   },
-   {
-    "k": "finanzen",
-    "t": "Laut Meldung preisen die Märkte eine Zinserhöhung der Fed im Januar mit rund 85 Prozent ein; das letzte Protokoll der Fed-Sitzung des Jahres wird um 3 Uhr nachts veröffentlicht. Zinsstand: Fed Funds 4,14 %, EZB Zins 2,75 %."
-   },
-   {
-    "k": "finanzen",
-    "t": "Zu den Märkten: Deka DAX 232,00 €, Deka S&P 500 144,72 €, Deka Nasdaq-100 186,22 €, iShares MSCI World 133,16 €, Bitcoin 48.769 $, Gold 3.557 $."
-   },
-   {
-    "k": "finanzen",
-    "t": "Krypto-Hackverluste erreichten 2026 laut DefiLlama einen Rekord von 9 Milliarden US-Dollar. Bei Coinbase wurden durch einen Exploit am Weihnachtstag 87,5 Millionen US-Dollar verloren, und im Bittensor-Netzwerk steht nach einem mutmaßlichen Exploit die Blockproduktion."
+    "k": "nrw",
+    "t": "In Leverkusen sind nach dem Hauseinsturz acht Menschen ums Leben gekommen, der Feuerwehreinsatz nach rund 50 Stunden ist beendet. Die Staatsanwaltschaft prüft ein Verfahren wegen achtfachen Mordes gegen einen Hausbewohner, dessen Wohnungstür in den Trümmern gefunden wurde."
    },
    {
     "k": "deutschland",
-    "t": "Die Bundesanwaltschaft ermittelt gegen zwei Männer, die im Auftrag Russlands einen Brandanschlag auf ein Rüstungsunternehmen in Südbaden geplant haben sollen. Das Unternehmen stellt Bauteile für Drohnen her."
+    "t": "Nach einer Amoktat an einer Schule in Mühlhausen, bei der ein 17-Jähriger mehrere Menschen verletzt hat, ermitteln die Behörden gegen eine 14-Jährige, die den Täter laut Ermittlungen angestiftet haben soll."
+   },
+   {
+    "k": "finanzen",
+    "t": "Laut AktienCheck erhöhen Fed, EZB und Bank of Japan ihre Leitzinsen. Der Leitzins der Fed liegt bei 4,14 %, der EZB-Zins bei 2,75 %, und die Märkte preisen eine Fed-Zinserhöhung im Januar mit rund 85 Prozent ein. Der Deka DAX 232,10 € und der iShares MSCI World 133,38 € zeigen die Kursniveaus der ETFs."
+   },
+   {
+    "k": "finanzen",
+    "t": "Bitcoin notiert laut Marktdaten bei 48.377 $, Ethereum bei 1.557 $. Krypto-Hacks erreichten 2026 laut DefiLlama einen Rekordverlust von 9 Milliarden US-Dollar, und Coinbase bestätigte einen Verlust von 87,5 Millionen Dollar durch einen Solana-Fehler."
+   },
+   {
+    "k": "deutschland",
+    "t": "Die Bundesanwaltschaft ermittelt gegen zwei Männer, denen vorgeworfen wird, im Auftrag Russlands einen Brandanschlag auf ein Rüstungsunternehmen in Südbaden geplant zu haben."
+   },
+   {
+    "k": "usa",
+    "t": "Nach einem US-Angriff auf militärische Anlagen in Kuba sagt Präsident Trump, Gespräche laufen, der Druck bleibe bestehen. Laut WirtschaftsWoche zeigt er sich zuversichtlich über den Verlauf der Aktion."
    }
   ]
  },
  "items": [
+  {
+   "id": "0f044ebf21f83909",
+   "k": "usa",
+   "titel": "Illegal migrants wait out Trump’s presidency by flooding obscure court with just 19 judges and 325,000 cases",
+   "t": "Die Zahl der Fälle beim Board of Immigration Appeals ist von unter 139.000 im Jahr 2024 auf über 325.750 im Jahr 2026 gestiegen. Das Gremium hat dafür nur 19 Richter, wie die New York Post berichtet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/30/us-news/illegal-migrants-could-wait-out-trumps-presidency-as-immigration-appeals-backlog-explodes/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-30T17:49:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "1c2ffbebfaa225fe",
+   "k": "usa",
+   "titel": "Trump admin orders dying coal plants to help shore up electrical grid — and consumers could pay the price",
+   "t": "Die US-Regierung hat ein Kohlekraftwerk in Minnesota, das zum Jahresende 2025 abgeschaltet werden sollte, bis Ende März weiterlaufen lassen, um die Stromversorgung im Winter zu sichern. Die Kosten könnten an die Verbraucher weitergegeben werden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/30/us-news/energy-department-wont-let-dying-coal-plants-close-and-customers-could-foot-the-bill/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-30T17:47:58+00:00",
+   "tag": null
+  },
+  {
+   "id": "89850f3e96b2bf7e",
+   "k": "trading",
+   "titel": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+   "t": "Die SpaceX-Aktie hat nachgegeben, nachdem bekannt wurde, dass Ingenieure des Unternehmens Claude von Anthropic zum Training von Grok genutzt haben sollen. SpaceX hatte den Zugang der Mitarbeiter zu Claude im November gesperrt, nachdem Anthropic sich beschwert hatte; auch bei Tesla war der Zugang kurzzeitig gesperrt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+   "quelle": "Decrypt",
+   "zeit": "2026-12-30T17:46:32+00:00",
+   "tag": null
+  },
   {
    "id": "5ef03437ad979971",
    "k": "deutschland",
@@ -6487,54 +6539,6 @@
    "quelle": "RP Online",
    "zeit": "2026-12-30T04:35:00+00:00",
    "tag": null
-  },
-  {
-   "id": "33c4701cf9d03c02",
-   "k": "deutschland",
-   "titel": "Bundesverfassungsgericht: Asylverfahren am Flughafen - Worüber Karlsruhe entscheidet",
-   "t": "Das Bundesverfassungsgericht befasst sich mit der Klage zweier somalischer Asylbewerberinnen, die am Frankfurter Flughafen im beschleunigten EU-Grenzverfahren abgelehnt wurden.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundesverfassungsgericht-asylverfahren-am-flughafen-worueber-karlsruhe-entscheidet/100281003.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-30T04:30:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "b19edb79cae8ba2c",
-   "k": "usa",
-   "titel": "Trump sagt mehrmals, Taiwan gehöre zu China – vollziehen die USA einen Kurswechsel?",
-   "t": "Trump hat mehrfach erklärt, Taiwan gehöre zu China. Die US-Politik hatte bisher offen gelassen, wem die Insel gehört. Ob sich die US-Haltung damit verschiebt, ist noch unklar.",
-   "e": "Eine Änderung der US-Position zu Taiwan wäre für das Verhältnis zu China und die gesamte Region von großer Bedeutung.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/international/vollzieht-trump-in-der-taiwan-politik-einen-kurswechsel-ld.10102649",
-   "quelle": "NZZ",
-   "zeit": "2026-12-30T04:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "fba03c1f14be56eb",
-   "k": "welt",
-   "titel": "Die EU belohnt Ungarns Reformen mit Milliarden – doch an der rechtswidrigen Asylpolitik hält Magyar fest",
-   "t": "Die EU hat eingefrorene Milliarden an Ungarn freigegeben, nachdem Ministerpräsident Magyar Reformen umgesetzt hat. Die Asylpolitik bleibt laut NZZ rechtswidrig, Orbáns tägliche Geldstrafe ist Teil des Streits.",
-   "e": "Die Freigabe betrifft große Summen aus EU-Mitteln und ist ein zentrales Wahlversprechen der neuen ungarischen Regierung.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/international/ungarn-eu-gibt-milliarden-frei-magyar-haelt-an-orbans-asylpolitik-fest-ld.10103051",
-   "quelle": "NZZ",
-   "zeit": "2026-12-30T04:30:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6684,13 +6688,14 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 5
+    "n": 4
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6699,8 +6704,9 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 36
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6709,18 +6715,20 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 24
+    "n": 23
    },
    {
     "name": "Google News Fed",
