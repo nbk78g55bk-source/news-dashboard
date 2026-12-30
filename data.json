@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-30T01:16:03.242459+00:00",
+ "aktualisiert": "2026-12-30T01:31:01.995171+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,18 +28,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.002 $",
-   "delta": -2.2081032447777664
+   "wert": "48.140 $",
+   "delta": -1.723586041660967
   },
   {
    "name": "Ethereum",
-   "wert": "1.535 $",
-   "delta": -2.7210042458515225
+   "wert": "1.541 $",
+   "delta": -2.1191484031632464
   },
   {
    "name": "Gold",
-   "wert": "3.546 $",
-   "delta": -1.5736475845656406
+   "wert": "3.550 $",
+   "delta": -1.4626320731564002
   },
   {
    "name": "EZB Zins",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "48.002 $",
-   "delta": -2.2081032447777664
+   "wert": "48.140 $",
+   "delta": -1.723586041660967
   },
   {
    "name": "Ethereum",
-   "wert": "1.535 $",
-   "delta": -2.7210042458515225
+   "wert": "1.541 $",
+   "delta": -2.1191484031632464
   },
   {
    "name": "Solana",
-   "wert": "59 $",
-   "delta": -1.2510861720519568
+   "wert": "60 $",
+   "delta": -0.6903708105457002
   },
   {
    "name": "Rohöl WTI",
-   "wert": "78,47 $",
-   "delta": -1.7774432350695868
+   "wert": "78,39 $",
+   "delta": -1.8775809251574405
   },
   {
    "name": "EUR/USD",
@@ -6740,8 +6740,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 33
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
