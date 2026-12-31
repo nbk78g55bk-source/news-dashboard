@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T20:45:56.053881+00:00",
+ "aktualisiert": "2026-12-31T21:01:18.165700+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.216 $",
-   "delta": 1.926021610109489
+   "wert": "49.204 $",
+   "delta": 1.991899989216724
   },
   {
    "name": "Ethereum",
    "wert": "1.585 $",
-   "delta": 1.5143757727687346
+   "delta": 1.756983500584008
   },
   {
    "name": "EZB Zins",
@@ -50,13 +50,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.257",
-   "delta": -1.0128970843346519
+   "wert": "7.265",
+   "delta": -0.9015956201582354
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.231",
-   "delta": -1.177835496559032
+   "wert": "27.264",
+   "delta": -1.0554047943005296
   },
   {
    "name": "DAX",
@@ -65,8 +65,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,97",
-   "delta": 6.837100630445625
+   "wert": "17,91",
+   "delta": 6.480382431345655
   },
   {
    "name": "US 10J Rendite",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.216 $",
-   "delta": 1.926021610109489
+   "wert": "49.204 $",
+   "delta": 1.991899989216724
   },
   {
    "name": "Ethereum",
    "wert": "1.585 $",
-   "delta": 1.5143757727687346
+   "delta": 1.756983500584008
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 0.7178856462077267
+   "delta": 1.1598447718631424
   },
   {
    "name": "EUR/USD",
@@ -122,6 +122,22 @@
   ]
  },
  "items": [
+  {
+   "id": "f934f7f9ef03d59e",
+   "k": "trading",
+   "titel": "Nasdaq 100 and S&P500: Futures Break Support as Stock Market Selloff Deepens - FXEmpire",
+   "t": "Die Futures auf Nasdaq 100 und S&P 500 haben laut FXEmpire wichtige Unterstützungen unterschritten, der Ausverkauf am Aktienmarkt vertieft sich.",
+   "e": "Das Unterschreiten technischer Unterstützungen wird oft als Warnsignal für den Gesamtmarkt gesehen; die Meldung nennt keinen konkreten Auslöser.",
+   "tk": "NQ, ES",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUTZWcnlOelBRQnEyYmNYZzZHaFEzYXRIYWlmb0VJajhlMXJTQjQxanRwZHdPc3h1djVidjdzR0txSDk5dDJCZV9VOFBzbUswYWtMcUZERXYxNnQ5TGFyRF9BczV0ck1maUJsYmRCd3E1eGsyX3FXUGJ3TmpTelM4ZlVEX1Z4VEtXVWlrcS1TY3JQcndLU00wcERVdnNMTWpLNHNxZkxHbU8yNV9hOXhxYXdkaXl6SjJ5Nlhfc0M4OE9TWDQ?oc=5",
+   "quelle": "FXEmpire",
+   "zeit": "2026-12-31T20:47:10+00:00",
+   "tag": null
+  },
   {
    "id": "02f2f3cc44695d26",
    "k": "trading",
@@ -6522,22 +6538,6 @@
    "quelle": "Investing.com Deutsch",
    "zeit": "2026-12-31T02:05:00+00:00",
    "tag": null
-  },
-  {
-   "id": "fb00b897852c398f",
-   "k": "finanzen",
-   "titel": "Japanischer Yen legt trotz hawkischer Fed-Protokolle bei dünnem Handel zu - TradingView",
-   "t": "Der japanische Yen legt trotz hawkischer Fed-Protokolle zu, bei dünnem Handel, so TradingView.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyOGZnU0t3ZkxWUzFIRWNmV285bnV0M1dnQzhOcmRfVVlRWnVjaXFiSnRmMkU0RkwweTdYckNZOF85OU9LQldnQlhWNHhxS0hxMTJOYjFPNzR5YTZNREMzajBPOXdnbUlldGc?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-31T01:45:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6651,7 +6651,7 @@
    {
     "name": "The Block",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "Yahoo Finance",
@@ -6722,8 +6722,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 20
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
