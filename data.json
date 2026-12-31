@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T17:01:35.502972+00:00",
+ "aktualisiert": "2026-12-31T17:16:04.337605+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.066 $",
-   "delta": 0.9228235131039092
+   "wert": "49.074 $",
+   "delta": 0.838662992737948
   },
   {
    "name": "Ethereum",
-   "wert": "1.585 $",
-   "delta": 1.0814090459577275
+   "wert": "1.583 $",
+   "delta": 0.8923872711768628
   },
   {
    "name": "EZB Zins",
@@ -50,13 +50,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.242",
-   "delta": -1.2225421216375376
+   "wert": "7.235",
+   "delta": -1.3157025383440324
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.128",
-   "delta": -1.5515401908046345
+   "wert": "27.106",
+   "delta": -1.6315070073882998
   },
   {
    "name": "DAX",
@@ -65,8 +65,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "18,61",
-   "delta": 10.64209475417881
+   "wert": "18,51",
+   "delta": 10.047564422345513
   },
   {
    "name": "US 10J Rendite",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.066 $",
-   "delta": 0.9228235131039092
+   "wert": "49.074 $",
+   "delta": 0.838662992737948
   },
   {
    "name": "Ethereum",
-   "wert": "1.585 $",
-   "delta": 1.0814090459577275
+   "wert": "1.583 $",
+   "delta": 0.8923872711768628
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -0.20769166209402443
+   "delta": -0.39522451505889944
   },
   {
    "name": "EUR/USD",
@@ -127,6 +127,118 @@
  },
  "items": [
   {
+   "id": "44c44ce1ecae9136",
+   "k": "finanzen",
+   "titel": "Stocks Retreat as Crude Prices and Bond Yields Jump - Nasdaq",
+   "t": "Die US-Aktienmärkte geben nach, während Rohölpreise und Anleiherenditen steigen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNUFQaWpHZHg1SEIwRUtIQXo3aFZhcmgwc2Zxcm9TQ2ZRMzFXSDdGY2V3czZyV3l4d1BrZFRyV1dmN3FRVUt6XzFwUjZyQmhsNkY2dVRGOUVwQ3kwYnhSRW9aMUhrWngtRXZ4NDF2bjFmbmh4ZUFNaDFrX2FEYkVCN3pSVnJZdEk?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-31T17:04:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "25281f2ca52e769c",
+   "k": "nrw",
+   "titel": "News, Nordrhein-Westfalen, Regional: Tatverdächtiger nach versuchtem Tötungsdelikt in Bielefeld festgenommen - tixio - Nachrichten",
+   "t": "In Bielefeld wurde ein Tatverdächtiger nach einem versuchten Tötungsdelikt festgenommen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDNXZVE0MjhESDVnZ2swVFNJTHBvcUZBaUp6dzFyUXRFUnBuREkzdldzak96UEYyZF9FcVJiOEpzS0g0Ty05Rjl2N0FVc3BTdGwzcUkyN3pBQnhxNHVSSzZzcG1wUjE0TG4tQl84U0lWMWRsTVlQOUJnU0pBWTlPU1BhX3hFVHRFZk13eGQ1MUhiUnFzTHc0VHN5c01qbGtvT2ZmSml5b05QUFk?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2026-12-31T17:02:24+00:00",
+   "tag": null
+  },
+  {
+   "id": "700f4eb8cec4456b",
+   "k": "trading",
+   "titel": "Bayer-Aktie: Das sind die Expertenmeinungen des Monats Dezember - Finanzen.net",
+   "t": "Die Analystenmeinungen zur Bayer-Aktie im Dezember werden zusammengefasst.",
+   "e": "",
+   "tk": "BAYN",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVzhsbWdOLTFoWHpWckluckZ4LVY5QjVCMk1NMGp1TU1rcXYzNktZRVM4ZGRxdzRNczlENHNTMXVxZHAxLVhQT1VWb2xvaURPck80dEdrdC1YVlduZ0E2UU5DajI0bXh0Tm5NQ3JjOHM2Nk95UHBJMUhRZEhfNklKVm1SbHpCM3VuR21Mcl81c0UwQ1laV1NiS0lYWTRMZXp0LVlnZEZGMlFGZTB0a0lTa2ZWZw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-31T17:00:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "fbd78bcaf78a4141",
+   "k": "trading",
+   "titel": "Was Analysten von der AstraZeneca-Aktie erwarten - Finanzen.net",
+   "t": "Analysten geben Einschätzungen zur AstraZeneca-Aktie ab.",
+   "e": "",
+   "tk": "AZN",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORmYtVExsRWRnTEo2cEphRWd3dTVsVlBYc2Y2SkFRZ2ZXbklIdDRuR0xMaU1udEJVVE5VU0twZW1KaTZFaTc3ZE95Q2RCazhoWTJVNmlTUExZVEJrdGVreUNUV2xEYjVIbkNCY3RIYWVDZzAzMjV3Y1piX3pzQmpiVEFqZFYtZlF6ZktQckxiaVJzSE45LWZnTUdCekdKU0lG?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-31T17:00:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "da28e15e85094739",
+   "k": "trading",
+   "titel": "Volkswagen (VW) vz-Aktie: Einschätzungen und Kursziele der Analysten im Dezember - Finanzen.net",
+   "t": "Analysten bewerten die VW-Vorzugsaktie im Dezember mit Einschätzungen und Kurszielen.",
+   "e": "",
+   "tk": "VOW3",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTXhveDhmWldFRDBBbmRFMkVoallydzFXbTc1VXNiemJQWk5ZaEFhdGxrRU9tRDRCWnFwUVRzeGNFU1lranRpLW9oOHNaa1V4dDdfOHZoOGFZMjNuaDQ3dFJucWhoRzV4b1hVMkFEWm9obnJvQzVoTEhfSm9vZWtTMGotU3BZeEhTbF9Nd3ZIcmpZMmdNQm1SR0NFejl0U05waEwyYm9CQ2hZTENDZV9EaWJkSi1HaWNIdFhZbThDOF9NWlpKalJfOQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-31T17:00:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "7a63c3c9504f58a9",
+   "k": "trading",
+   "titel": "So schätzen Analysten die arGEN-X-Aktie ein - Finanzen.net",
+   "t": "Analysten schätzen die argenx-Aktie ein.",
+   "e": "",
+   "tk": "ARGX",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2E4dDJQZ0FmWEw0VlF3dlNEN3FYV3lzeVVXUXpFRllVelJtSkNLX3JoNnhybmttbmxuT1Zvd0JLZWl6bkxzZ0sySzl5LWFoTml4eW9tMnByVXBFVTMySDhfV1pZRlpfZklvUHhDQld6Z3BkRzkzYU9KUWtxRHdLclVseXRtLXVoRy1NcWNMOTdIOGlNTE05akxWZw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-31T17:00:38+00:00",
+   "tag": null
+  },
+  {
+   "id": "b4ce0ab6fcf3503d",
+   "k": "trading",
+   "titel": "Wie Experten die Inditex-Aktie im Dezember einstuften - Finanzen.net",
+   "t": "Die Einstufungen von Experten zur Inditex-Aktie im Dezember werden zusammengefasst.",
+   "e": "",
+   "tk": "ITX",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONkl4OWVTM3NfbGc5bzBMaE90WkZyZ09ZRC02N1h4Rmt6NWdFZy05Z2NRWGdmSmRLQ1JEd1dhWURwdGwtQXV3dUQwOE1NMzBBVTNUYWx1Zkp0WUpWTC12dFNqdnlKd28zVzVhNjREZ09SZ3hZbVlJbXQzUkpGMU9OQ0FfNWF5NFRBSjZFUDExUUphV2dJdDNxRzA4RTUtV2Y0MEZveTAxSQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-31T17:00:38+00:00",
+   "tag": null
+  },
+  {
    "id": "f3eec80745b112c1",
    "k": "trading",
    "titel": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
@@ -140,6 +252,22 @@
    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
    "quelle": "The Block",
    "zeit": "2026-12-31T17:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "b7b3b8e03aa87744",
+   "k": "trading",
+   "titel": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+   "t": "Der Ethereum-Forscher Justin Drake warnt, dass Pools mit der BN254-Kurve innerhalb von Tagen oder Wochen geleert werden könnten, nennt aber keinen überprüfbaren Beleg. Er spricht von rund 500 Millionen Dollar, die gefährdet seien.",
+   "e": "",
+   "tk": "ETH",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2026-12-31T16:59:29+00:00",
    "tag": null
   },
   {
@@ -303,6 +431,22 @@
    "tag": null
   },
   {
+   "id": "8b856014a6627cf4",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Hausexplosion an Heiligabend: Jülich gedenkt 18-Jährigem bei Gottesdienst - tagesschau.de",
+   "t": "In Jülich wurde bei einem Gottesdienst eines 18-Jährigen gedacht, der bei einer Hausexplosion an Heiligabend ums Leben kam.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOGxMR3RLNmtIWC1LbWFIMUYtRkRmWWJvcXhnMFVCT2NzcmFJUElXNmxHXzlKYmxGRmZjZkdhX2hvU0FGYXQxc1ZBNDRuaF9zdVljZEJhbGtZT3FmQktDOWVXSE1RbU13TkdZcUo1R2VjOG1WMnk5d2lHNndWTmpYbTA5Z29wV0ZVRGJJT09RTDhkbFNCTVFMSnlpb3dodEtCQVc5V3VGRUJ0b1pUel9fNmhOR19PWTEwUlFwcFpxeFBHY2lKa1B3M0VkTXp0c2tZVFBhblFhZEgwR0tkVlUtX2xB?oc=5",
+   "quelle": "tagesschau.de",
+   "zeit": "2026-12-31T16:32:33+00:00",
+   "tag": null
+  },
+  {
    "id": "5e532c2d2c86e6db",
    "k": "finanzen",
    "titel": "Das Börsenjahr: Überraschender Gewinn mit Amerika",
@@ -348,6 +492,22 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRU9uZTBSUU1ldVB6eG5KQWkwSHJJeXVZVFg1N0t6YWUtcjNXbHh6d0swcm1TWHRySzN2dl84b2NSdnhGOTlKOEQzVnVseUxfT0RuMVJ6ZzAteGN0MzhRbUVoOTMtNGpTZmRYSjFSTTJXN29Ec2lvMUdqZkFNY0tvNTU3VzBFSGIxbjFzNndmTXlLbk42RnhNZ3MtVWhOMi1heW5kdjJxdnJyMlhIRW0zTXlkQWc?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2026-12-31T16:23:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "2e6c663bfe7f2107",
+   "k": "usa",
+   "titel": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+   "t": "Neue Arbeitspflichten für den Medicaid-Bezug in den USA gelten ab dem 1. Januar, viele Bundesstaaten sind laut Bericht nicht vorbereitet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+   "quelle": "CNBC",
+   "zeit": "2026-12-31T16:20:58+00:00",
    "tag": null
   },
   {
@@ -1924,7 +2084,8 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWXM1QXgyRTN1Q1kza0taeFM2MFh4R193VDFmV1RUQnVTTDVhblV5aWNnSTY5OWNfLUNRRHlBS3VvdlI4NE40ZjJ1X05oTVBVZk9ibVhxM25FQ1Y5RGxFdlpyOGdXMi1BNmNQNFhheVRwM2wwRFk4em1lQjJfUVIyTzFfMlc?oc=5",
    "quelle": "tixio - Nachrichten",
    "zeit": "2026-12-31T12:11:15+00:00",
-   "tag": null
+   "tag": null,
+   "auch": []
   },
   {
    "id": "7e28e6e1a82be440",
@@ -6380,167 +6541,6 @@
    "quelle": "NZZ",
    "zeit": "2026-12-30T19:40:41+00:00",
    "tag": null
-  },
-  {
-   "id": "b9d36340f6584c8b",
-   "k": "usa",
-   "titel": "California blasted over dangerous immigration laws in bombshell DOJ lawsuit",
-   "t": "President Trump sued California, Gavin Newsom and Attorney General Rob Bonta over six laws restricting federal immigration agents, alleging they violate the Constitution.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/30/us-news/doj-sues-california-over-six-laws-restricting-immigration-agents/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-30T19:38:21+00:00",
-   "tag": null
-  },
-  {
-   "id": "5aafcc1267101ba5",
-   "k": "trading",
-   "titel": "Micron Technology Aktie News: Micron Technology am Mittwochabend mit negativen Vorzeichen - Finanzen.net",
-   "t": "Micron Technology notierte am Mittwochabend im Minus.",
-   "e": "",
-   "tk": "MU",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGswdG9YMm0tWDdUdWY2ajQ3aVFFRzdJWEk0SldfZHVCWVE0R2N1UmcwVGc2TGRmdXdlZzNQdkNXa1pKXzhnX0ludHVLSUN4YVFJcGdmSFl3enZTV3ZJQ21hYjRWaG1mM0FsTUlzTllGM1lIT2FPMC00YmMxZ0JJSC1GWTBNelNKOHhUbVdTSFNxMDBGNmNfR09pdjhQVkE?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-30T19:34:19+00:00",
-   "tag": null
-  },
-  {
-   "id": "79d3a3e15f61a697",
-   "k": "finanzen",
-   "titel": "Abendüberblick: Cybersecurity-Aktien steigen, Fed-Protokoll deutet auf Zinserhöhungen 2027 hin - TradingView",
-   "t": "Cybersecurity-Aktien steigen, das Fed-Protokoll deutet auf mögliche Zinserhöhungen 2027 hin.",
-   "e": "Hinweise im Fed-Protokoll auf höhere Zinsen 2027 sind für Zinserwartungen und Bewertungen relevant.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DY0w2SFFFcXFoY3d3Mngyem1GLXN5OTRJZGUyWlg0YXlwcHlFRzZpekpsNzF4ZG9SUThjWERMSHkzYWxteHpCZWtlOVhQMk94NGRxa0laSEhoeHJudWtadzBfVUtsQQ?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-30T19:32:32+00:00",
-   "tag": null
-  },
-  {
-   "id": "a80c86a8f85ebdca",
-   "k": "trading",
-   "titel": "Kuba-Sorgen lassen Renditen steigen: Bitcoin und Gold fallen, ZEC springt um 7 % nach oben - CoinDesk",
-   "t": "Wegen Sorgen um Kuba sind die Renditen gestiegen, Bitcoin und Gold gaben nach. Zcash (ZEC) legte dagegen rund 7 Prozent zu.",
-   "e": "",
-   "tk": "BTC,ZEC",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRVdvdDZ6U3NvcFY1c0k3RFZOc1FzYk01OEdORE41QjUweTFtNE1PNVIySkJfQnJqemhndTZBcDgwNjFTcjY1SkNwTmpvRk5hbUxlaVR4Ykl0d3RtajVmWEpMX3lDUzAwd2NYYmlwX2VxS3hJajZXZTNlTlNEVl9VX0cwSEgxZEM5NVNxSmtoTXg3TlVGZEtGc2VyWTBVVDlrOWY0aEdfcm11WHI1LUNZTXJSVlYweF9xWXdTeDZyTTJoQQ?oc=5",
-   "quelle": "CoinDesk",
-   "zeit": "2026-12-30T19:32:18+00:00",
-   "tag": null
-  },
-  {
-   "id": "853cb5c54ac8b037",
-   "k": "trading",
-   "titel": "NASDAQ-Wert Anthropic-Aktie im Fokus: Claude Mythos treibt laut EZB Cyberangriffe auf Banken - Finanzen.net",
-   "t": "Laut EZB treibt das KI-Modell Claude Mythos Cyberangriffe auf Banken; die Meldung trägt den Aktienbezug Anthropic.",
-   "e": "Anthropic ist laut Meldung kein klassisch börsennotierter Wert; ob es einen handelbaren Aktienbezug gibt, bleibt unklar.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdTY3QVV2X3o0c1Z6TWYwSVZZQkdfeWhXU0ZwMU95ZEQwRW1NSFRqZ196ekYtd0ZkRFJ0Zmk1RUhYMVdIbzl5cHlHU2RkWnhOS3A1ZXNubkRNSWRmcHBhSlhYWllFeFp4azMyMEt2cGdqdVRIcHgySEhua2RRREhsRVFSelRPaDJXbkVISUFDN3JNNE9seXB3Vk1fVzBHTFNCRjg0NHdSb0t0THp4dWpxYWRJTy1DZ3B5WncxMHVaeWVtYUotLTVKaVcwRjdsTGVONkF5TGFlUHg2R2RnTWdHVHRn?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-30T19:31:58+00:00",
-   "tag": null
-  },
-  {
-   "id": "64c2db3db15e7e9e",
-   "k": "trading",
-   "titel": "ETH Kurs nahe 1.580 USD vor Ethereums Attester-Slashing-Pause am 7. Januar - FinanceFeeds",
-   "t": "Ether notiert nahe 1.580 US-Dollar vor einer Pause beim Attester-Slashing am 7. Januar im Ethereum-Netzwerk.",
-   "e": "",
-   "tk": "ETH",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPak9VVXRYejlheUQ4dTQ1NXpoOXpHRTdXZGtHMTVtRGV1cTN5ZEtHSzVybllWWjBFWURFTFVYZmJlU0RyRVdVVjZqNmlsNkFUYmxlQy1mbk1MZHUyM0ZuZXQ0eFhtd2U3NXd4ZVJQMjA4T2kwbWJFU1NabFNuRHB4LQ?oc=5",
-   "quelle": "FinanceFeeds",
-   "zeit": "2026-12-30T19:30:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "7f15ab8ba5ed40f5",
-   "k": "nrw",
-   "titel": "„Der Winter kehrt zurück“: Skigebiete in NRW wappnen sich für bis zu 20 Zentimeter Neuschnee - SauerlandKurier",
-   "t": "Skigebiete in NRW rüsten sich für bis zu 20 Zentimeter Neuschnee.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY29SRWNVdFl0N1huUU5zZmtwaVVOT1hNNHk1ZElIalllWERZaUJlRUF5Rk1sWklPak1FYXY3bjBGQWY0SlhmeHB6NER0d0VHYnpMVlAxeUo3RC03VmVMMHdVTDd4T2RMcUY5X2JaYmRDQ0xuOXI4NXBod2tnUFpVUlFpdEpXVV9RWF8takpocEh3SklhYlhneEFjbFc5MVZVelIzQnY0RGNCMmp5ZFdtcFNBcHpiREs3MFotOVpEdy1VU283ckNrNFR0dXdNOHIwekxiYVdxOWNkQi1lZUp3Smd3MmpmcXV1VElJdGU1eDg?oc=5",
-   "quelle": "SauerlandKurier",
-   "zeit": "2026-12-30T19:30:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "45539015e193b42d",
-   "k": "welt",
-   "titel": "Russland greift die Ukraine unvermindert weiter an",
-   "t": "Russland greift die Ukraine weiterhin an. Details zu Zielen und Schäden nennt die Kurzmeldung nicht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708912.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-30T19:26:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "811d1ba53c3eff21",
-   "k": "trading",
-   "titel": "T-Mobile US Aktie News: T-Mobile US wird am Abend ausgebremst - Finanzen.net",
-   "t": "Die Aktie von T-Mobile US liegt am Abend im Minus. Ein konkreter Auslöser geht aus der Kurzmeldung nicht hervor.",
-   "e": "",
-   "tk": "TMUS",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb29oVXR0LUJYR0FEY2tZd1BXRWpyaGdUZlZZV3FLTTV1SnpqSnFxS3JqRnRuVkI1XzVvZWFERllIdHdrVVlnNDdER2ZMTnhQLTNENGFveWxTcWRpT3FhcVVqWUEwSUtjNWNvOXhLbi00M05USGFOalJWVUpDMWFkUjhUc2dFUVU4ZTdFQnJuOWJGVmd0Tkpj?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-30T19:23:27+00:00",
-   "tag": null
-  },
-  {
-   "id": "f9402d3f4bce2d81",
-   "k": "trading",
-   "titel": "Plug Power Aktie News: Plug Power am Abend mit roter Tendenz - Finanzen.net",
-   "t": "Die Plug-Power-Aktie notiert am Abend im Minus.",
-   "e": "",
-   "tk": "PLUG",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcWhlTHNoSHI3ck4yMjBSdko1cmhNU3VGN2hxcDVnV2dMS2JpYWNiMkZlb3pUMUloY3k3cWdUUndjOUptYy1ydFYwNXhVUUhnYi1oaEQ0NFJMbUd5NG52QkttTGRPOVJOZHVOQnFRNjNBcllVWGJsRkNlRi14aDNiTWtxY0treHUtU19rZGtLQmhtQTNpOHc?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-30T19:23:27+00:00",
-   "tag": null,
-   "auch": []
   }
  ],
  "status": {
@@ -6548,7 +6548,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 37
+    "n": 39
    },
    {
     "name": "Tagesschau Inland",
@@ -6725,9 +6725,8 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 21
    },
    {
     "name": "Google News Fed",
