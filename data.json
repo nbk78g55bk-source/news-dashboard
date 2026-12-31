@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T20:01:21.473005+00:00",
+ "aktualisiert": "2026-12-31T20:15:49.053668+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.280 $",
-   "delta": 1.8904338414924362
+   "wert": "49.212 $",
+   "delta": 1.714616037284263
   },
   {
    "name": "Ethereum",
-   "wert": "1.590 $",
-   "delta": 1.9448018800553986
+   "wert": "1.587 $",
+   "delta": 1.6487170542499956
   },
   {
    "name": "EZB Zins",
@@ -50,13 +50,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.253",
-   "delta": -1.067047429038126
+   "wert": "7.258",
+   "delta": -1.0010303841099577
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.210",
-   "delta": -1.2542821038353913
+   "wert": "27.247",
+   "delta": -1.1186996092783175
   },
   {
    "name": "DAX",
@@ -65,8 +65,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "18,43",
-   "delta": 9.571940156878856
+   "wert": "18,13",
+   "delta": 7.788349161378938
   },
   {
    "name": "US 10J Rendite",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.280 $",
-   "delta": 1.8904338414924362
+   "wert": "49.212 $",
+   "delta": 1.714616037284263
   },
   {
    "name": "Ethereum",
-   "wert": "1.590 $",
-   "delta": 1.9448018800553986
+   "wert": "1.587 $",
+   "delta": 1.6487170542499956
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": 1.0748599134528594
+   "delta": 0.9133181521567573
   },
   {
    "name": "EUR/USD",
@@ -413,6 +413,22 @@
    "tag": null
   },
   {
+   "id": "15d83ce7e3488797",
+   "k": "trading",
+   "titel": "Trump Media Technology Aktie News: Trump Media Technology zündet am Abend Kursrakete - Finanzen.net",
+   "t": "Die Aktie von Trump Media Technology steigt am Abend deutlich. Das genaue Ausmaß und ein konkreter Auslöser gehen aus der Meldung nicht hervor.",
+   "e": "",
+   "tk": "DJT",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTXhxRG1ldm9MNWtvbERCTzlSaTh5dWlmTHpZZjR1TENGUlVHR2lzOW5CMTVPQWlUUHdXV3NEcklibjBlUEFjUkdPM21ycnRXaDVUME5JM1JvOHlaZVdpMzdZXzJnTk1yY0ZpNFpRMHBsZ2dhOG5TY3l6QXhDbkNJajZQZU5Ea3NPU3kxMlg5OVB1dWo2WHRPSk45cGdNY1B5MVZDSVN3?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-31T19:23:25+00:00",
+   "tag": null
+  },
+  {
    "id": "58aaf31c1f90d1b7",
    "k": "trading",
    "titel": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Abend mit Kursabschlägen - Finanzen.net",
@@ -476,22 +492,6 @@
    "zeit": "2026-12-31T19:23:25+00:00",
    "tag": null,
    "auch": []
-  },
-  {
-   "id": "15d83ce7e3488797",
-   "k": "trading",
-   "titel": "Trump Media Technology Aktie News: Trump Media Technology zündet am Abend Kursrakete - Finanzen.net",
-   "t": "Die Aktie von Trump Media Technology steigt am Abend deutlich. Das genaue Ausmaß und ein konkreter Auslöser gehen aus der Meldung nicht hervor.",
-   "e": "",
-   "tk": "DJT",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTXhxRG1ldm9MNWtvbERCTzlSaTh5dWlmTHpZZjR1TENGUlVHR2lzOW5CMTVPQWlUUHdXV3NEcklibjBlUEFjUkdPM21ycnRXaDVUME5JM1JvOHlaZVdpMzdZXzJnTk1yY0ZpNFpRMHBsZ2dhOG5TY3l6QXhDbkNJajZQZU5Ea3NPU3kxMlg5OVB1dWo2WHRPSk45cGdNY1B5MVZDSVN3?oc=5",
-   "quelle": "Finanzen.net",
-   "zeit": "2026-12-31T19:23:25+00:00",
-   "tag": null
   },
   {
    "id": "b68b44ed08bd2142",
@@ -6648,12 +6648,12 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "The Block",
     "ok": true,
-    "n": 16
+    "n": 17
    },
    {
     "name": "Yahoo Finance",
@@ -6695,7 +6695,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6705,7 +6705,7 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 38
+    "n": 37
    },
    {
     "name": "Google News Märkischer Kreis",
