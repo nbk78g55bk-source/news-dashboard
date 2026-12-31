@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T00:46:01.747969+00:00",
+ "aktualisiert": "2026-12-31T01:01:10.058306+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.869 $",
-   "delta": 5.664631476596884
+   "wert": "50.985 $",
+   "delta": 5.898920310741673
   },
   {
    "name": "Ethereum",
-   "wert": "1.623 $",
-   "delta": 5.2819397522813345
+   "wert": "1.635 $",
+   "delta": 6.188265606690524
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.869 $",
-   "delta": 5.664631476596884
+   "wert": "50.985 $",
+   "delta": 5.898920310741673
   },
   {
    "name": "Ethereum",
-   "wert": "1.623 $",
-   "delta": 5.2819397522813345
+   "wert": "1.635 $",
+   "delta": 6.188265606690524
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 2.8826174226548273
+   "delta": 3.3229127516840338
   },
   {
    "name": "EUR/USD",
@@ -6629,7 +6629,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 13
+    "n": 12
    },
    {
     "name": "Fox News Politik",
@@ -6702,7 +6702,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 4
+    "n": 2
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6721,13 +6721,15 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
@@ -6736,8 +6738,9 @@
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [
