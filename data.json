@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T00:31:19.275425+00:00",
+ "aktualisiert": "2026-12-31T00:46:01.747969+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.679 $",
-   "delta": 5.457892629783498
+   "wert": "50.869 $",
+   "delta": 5.664631476596884
   },
   {
    "name": "Ethereum",
-   "wert": "1.615 $",
-   "delta": 4.884865579006272
+   "wert": "1.623 $",
+   "delta": 5.2819397522813345
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.679 $",
-   "delta": 5.457892629783498
+   "wert": "50.869 $",
+   "delta": 5.664631476596884
   },
   {
    "name": "Ethereum",
-   "wert": "1.615 $",
-   "delta": 4.884865579006272
+   "wert": "1.623 $",
+   "delta": 5.2819397522813345
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 2.549806351596125
+   "delta": 2.8826174226548273
   },
   {
    "name": "EUR/USD",
@@ -126,6 +126,22 @@
   ]
  },
  "items": [
+  {
+   "id": "79129f64dbdaaf84",
+   "k": "usa",
+   "titel": "Hochul, Mamdani shelling out $1.9M on initiative to defend illegal migrants detained by ICE",
+   "t": "New York City und der Bundesstaat New York finanzieren gemeinsam eine Initiative mit insgesamt rund 1,9 Millionen Dollar, die Migranten verteidigen soll, die von ICE festgehalten werden. Die Stadt zahlt 900.000 Dollar über zwei Jahre, der Staat 1 Million Dollar im ersten Jahr.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/30/us-news/hochul-mamdani-funding-1-9m-on-initiative-to-defend-illegal-migrants-detained-by-ice/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-31T00:37:11+00:00",
+   "tag": null
+  },
   {
    "id": "668d999a3a9da1a3",
    "k": "finanzen",
@@ -6531,22 +6547,6 @@
    "quelle": "WSJ Welt",
    "zeit": "2026-12-30T09:29:00+00:00",
    "tag": null
-  },
-  {
-   "id": "1b5c8164b0f46fc0",
-   "k": "finanzen",
-   "titel": "Schwäche zum US-Dollar: Der Euro ist der große Verlierer",
-   "t": "Der Euro hat 2026 gegenüber dem US-Dollar den stärksten Absturz seit 2015 erlebt; für das kommende Jahr werden neue Risiken genannt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/finanzen/finanzmarkt/euro-mit-staerkstem-sturz-seit-2015-warum-der-dollar-2026-so-stark-wurde-accg-201812053.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-30T09:28:44+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6736,9 +6736,8 @@
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
+    "ok": true,
+    "n": 40
    }
   ],
   "markt": [
