@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-30T23:45:58.329639+00:00",
+ "aktualisiert": "2026-12-31T00:01:20.783341+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.739 $",
-   "delta": 3.5309376737353424
+   "wert": "49.951 $",
+   "delta": 3.9734296704415204
   },
   {
    "name": "Ethereum",
-   "wert": "1.586 $",
-   "delta": 3.2291667826446586
+   "wert": "1.595 $",
+   "delta": 3.83157599731617
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.739 $",
-   "delta": 3.5309376737353424
+   "wert": "49.951 $",
+   "delta": 3.9734296704415204
   },
   {
    "name": "Ethereum",
-   "wert": "1.586 $",
-   "delta": 3.2291667826446586
+   "wert": "1.595 $",
+   "delta": 3.83157599731617
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": 1.3168717862012835
+   "delta": 1.760402523979092
   },
   {
    "name": "EUR/USD",
@@ -126,6 +126,22 @@
   ]
  },
  "items": [
+  {
+   "id": "ccb83335275a753a",
+   "k": "trading",
+   "titel": "Stocks Settle Lower as AI Worries Dampen Market Sentiment - Nasdaq",
+   "t": "US-Aktien haben niedriger geschlossen. Als Grund werden Sorgen rund um KI genannt, die die Marktstimmung belasten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbV9Ed0lqZTU0WnJhNXNiLTZxZ19SeFF4NVNfeDhvNmh2WU5rYzk0YllCcHBJLTBTZ0lpeTQ2ZjBpSURWc1BxV2NMTU9ycm51S1FOd05sam96bUVBdWZTRWZTZE5NSzZ5emFSV1YzbDR0RXUxYmNBekZ6S21xbHVVS004OFZ6WDJhdnlwTU1Mcw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-30T23:54:00+00:00",
+   "tag": null
+  },
   {
    "id": "781ca0ac48e84440",
    "k": "usa",
@@ -6527,22 +6543,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-30T09:21:56+00:00",
    "tag": null
-  },
-  {
-   "id": "2991adc69fc11a73",
-   "k": "welt",
-   "titel": "1,5-Grad-Ziel verstrichen: 2026 ist unter den Top 10 wärmsten Jahren",
-   "t": "Laut FAZ zählt 2026 zu den zehn wärmsten Jahren, der Sommer war der zweitwärmste überhaupt. Das 1,5-Grad-Ziel gilt damit als verstrichen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/gesellschaft/klimarueckblick-2026-zweitheissester-sommer-und-16-300-hitzetote-in-deutschland-accg-201814713.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-30T09:18:18+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6620,7 +6620,7 @@
    {
     "name": "WSJ Welt",
     "ok": true,
-    "n": 22
+    "n": 21
    },
    {
     "name": "WSJ USA",
@@ -6687,18 +6687,21 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 3
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6717,8 +6720,9 @@
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6727,8 +6731,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 23
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
