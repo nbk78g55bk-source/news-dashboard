@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T23:16:41.582545+00:00",
+ "aktualisiert": "2026-12-31T23:31:40.111195+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.248 $",
-   "delta": -1.0455038864413595
+   "wert": "49.192 $",
+   "delta": -1.1366877107436855
   },
   {
    "name": "Ethereum",
-   "wert": "1.596 $",
-   "delta": 0.8499915111578379
+   "wert": "1.595 $",
+   "delta": 0.8245610469561435
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.248 $",
-   "delta": -1.0455038864413595
+   "wert": "49.192 $",
+   "delta": -1.1366877107436855
   },
   {
    "name": "Ethereum",
-   "wert": "1.596 $",
-   "delta": 0.8499915111578379
+   "wert": "1.595 $",
+   "delta": 0.8245610469561435
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -0.5177867786474487
+   "delta": -0.5339325027641184
   },
   {
    "name": "EUR/USD",
@@ -3848,6 +3848,22 @@
    "tag": null
   },
   {
+   "id": "761ffdefd433763e",
+   "k": "trading",
+   "titel": "Can ADI Sustain Free Cash Flow Growth Despite Rising Capex? - Nasdaq",
+   "t": "Analyse zur Entwicklung des Free Cash Flows bei Analog Devices trotz steigender Investitionsausgaben (Capex).",
+   "e": "",
+   "tk": "ADI",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDZYb0VtWkFONGlqV2tldHRQSXJYVEpHelJyQVA0Zzk5OUppd3JjdDAyY2U3Q3cwNXM2T0x4TTZYODFzY0VUYlV5NFFJbGxKTU1CczE0VmJHR0Z6YW9VMzdkQlJjZllkOVB6OUM0bGREWXBxWVF0VTBoWDAxazE5MFFXeU00N1VGckNXVF90RUpNbDZV?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-31T12:40:00+00:00",
+   "tag": null
+  },
+  {
    "id": "566239930ca110db",
    "k": "welt",
    "titel": "England: Sie hielten 84 Hunde in ihrem Haus – Ehepaar zu Bewährungsstrafen verurteilt",
@@ -6523,22 +6539,6 @@
    "quelle": "Welt",
    "zeit": "2026-12-31T04:54:08+00:00",
    "tag": null
-  },
-  {
-   "id": "4f8d0756c3f2da36",
-   "k": "trading",
-   "titel": "AMD Premarket and After-Hours: Why AMD Stock Moves When the Market Is Closed - MEXC",
-   "t": "Ein Artikel erklärt, warum sich die AMD-Aktie außerhalb der regulären Handelszeiten bewegt.",
-   "e": "",
-   "tk": "AMD",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaSWVUUXFFcHM0QTVnWW1nTWViWUpEckxIYkZndWVNWUU4eVpicmNfbmhlQjBTamNLaUxzdFpyMWNyaW55ckxXOGlGWnZ1aE1NNUJKX3FiSExmVDc1R0lvc25nbHU1Y1JKYnlSMzR2RURhRVl5M1B3?oc=5",
-   "quelle": "MEXC",
-   "zeit": "2026-12-31T04:33:53+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6689,20 +6689,19 @@
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 7
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6727,7 +6726,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 21
+    "n": 22
    },
    {
     "name": "Google News Fed",
