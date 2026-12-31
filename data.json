@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T02:01:12.594660+00:00",
+ "aktualisiert": "2026-12-31T02:16:01.017686+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.853 $",
-   "delta": 5.590119382496141
+   "wert": "50.803 $",
+   "delta": 5.443680086750061
   },
   {
    "name": "Ethereum",
-   "wert": "1.641 $",
-   "delta": 6.544547597028381
+   "wert": "1.642 $",
+   "delta": 6.5670876596966465
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.853 $",
-   "delta": 5.590119382496141
+   "wert": "50.803 $",
+   "delta": 5.443680086750061
   },
   {
    "name": "Ethereum",
-   "wert": "1.641 $",
-   "delta": 6.544547597028381
+   "wert": "1.642 $",
+   "delta": 6.5670876596966465
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 2.603393098559053
+   "delta": 2.964963193841651
   },
   {
    "name": "EUR/USD",
@@ -348,6 +348,22 @@
    "link": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0?mod=rss_worldnews",
    "quelle": "WSJ Welt",
    "zeit": "2026-12-31T00:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "dff2777c61f40771",
+   "k": "nrw",
+   "titel": "Heimkosten für Pflegebedürftige: NRW-Gesundheitsminister fordert Wohngeld für Pflegeheimbewohner - DIE ZEIT",
+   "t": "NRW-Gesundheitsminister fordert Wohngeld für Pflegeheimbewohner als Antwort auf die Heimkosten für Pflegebedürftige.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYzlrY2R5Zzd4REhqemtWMlhPTXhneTFCZjF2Q1VXSWtwVWw5NEkxdGJKdjJMZjRlZEwzUjJqTVdVLThFWC1qQTM4RVB2WE1SZGNVRzlFN3o4UG96Q0g1YzFpaG5qcU9EZ3RWYXh6WFMwZF9kYWtMMHYxdWFmWGRYSWc1bDRhb3lHM2ZhMzkzMXh4WmF1aTZqT1d5alVpbzh2REFQN2Jpa2FSQWl1?oc=5",
+   "quelle": "DIE ZEIT",
+   "zeit": "2026-12-30T23:54:22+00:00",
    "tag": null
   },
   {
@@ -6533,22 +6549,6 @@
    "quelle": "FAZ",
    "zeit": "2026-12-30T09:48:55+00:00",
    "tag": null
-  },
-  {
-   "id": "372692daba09bec5",
-   "k": "trading",
-   "titel": "Algorand Kurs: 6 Millionen quantensichere Transaktionen, ALGO +52 Prozent im Monat – kann Sicherheit allein einen Kurs tragen? - AktienCheck.de",
-   "t": "ALGO ist im Monatsverlauf laut Bericht um rund 52 Prozent gestiegen. Als Begründung nennt der Artikel sechs Millionen quantensichere Transaktionen im Netzwerk.",
-   "e": "",
-   "tk": "ALGO",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUG1tMWxXWWp2UXJiT29NRk5BWWhDRElENUFxdGh5N24zWFVFNUhPLTUzb1hHUmFpVWZwR2sza1VBQ1R1d2tzOE9mcFcySThMb1dsY2tsRWRMY1pySm51ZVNXUDRCVHRzMkh0RHZvNWJ1TEktRmZjNmx1YnZ3V0FkOUZNX2dzUGxLdGN4bWRLV3duRThfLVZKTEZ0MzFNdHZ3QVZsclZPaE8xcUl6Q3c?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-30T09:46:13+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6718,9 +6718,8 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 23
    },
    {
     "name": "Google News NRW",
@@ -6735,7 +6734,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 22
+    "n": 23
    },
    {
     "name": "Google News Fed",
