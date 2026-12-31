@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T10:46:14.176892+00:00",
+ "aktualisiert": "2026-12-31T11:01:40.154307+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.930 $",
-   "delta": 4.589120582593887
+   "wert": "50.859 $",
+   "delta": 4.174057127651636
   },
   {
    "name": "Ethereum",
-   "wert": "1.633 $",
-   "delta": 3.6812136056606324
+   "wert": "1.632 $",
+   "delta": 3.28004611105909
   },
   {
    "name": "EZB Zins",
@@ -65,8 +65,8 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "17,69",
-   "delta": 5.172415701312372
+   "wert": "17,65",
+   "delta": 4.9346035685790435
   },
   {
    "name": "US 10J Rendite",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.930 $",
-   "delta": 4.589120582593887
+   "wert": "50.859 $",
+   "delta": 4.174057127651636
   },
   {
    "name": "Ethereum",
-   "wert": "1.633 $",
-   "delta": 3.6812136056606324
+   "wert": "1.632 $",
+   "delta": 3.28004611105909
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 0.850204724418009
+   "delta": 0.4218162037345237
   },
   {
    "name": "EUR/USD",
@@ -96,36 +96,52 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 7,
-  "stand": "2026-12-31T06:01:29.827565+00:00",
+  "slot": 12,
+  "stand": "2026-12-31T11:01:40.154285+00:00",
   "punkte": [
    {
-    "k": "nrw",
-    "t": "In Leverkusen sind nach dem Hauseinsturz die Rettungsarbeiten nach rund 50 Stunden beendet, acht Tote wurden geborgen. Die Staatsanwaltschaft prüft ein Verfahren wegen achtfachen Mordes gegen eine Person; es verdichten sich Hinweise auf einen 56-jährigen Hausbewohner."
-   },
-   {
-    "k": "deutschland",
-    "t": "In Mühlhausen hat ein 17-Jähriger bei einer Amoktat an einer Schule mehrere Menschen verletzt. Ermittler nehmen auch eine 14-Jährige ins Visier, die den Täter laut Ermittlungen angestiftet haben soll."
-   },
-   {
-    "k": "finanzen",
-    "t": "Laut Protokoll der Fed-Sitzung vom 8./9. Dezember sehen Notenbanker weitere Zinserhöhungen voraus, einige sind offen für größere Schritte. Die Fed Funds liegen laut Marktdaten bei 4,14 %, der EZB-Zins bei 2,75 %."
-   },
-   {
-    "k": "finanzen",
-    "t": "Zuletzt notierten Deka DAX 232,10 €, iShares MSCI World 133,38 €, Deka S&P 500 145,26 € und Deka Nasdaq-100 186,76 €; Bitcoin kostete 51.353 $, Ethereum 1.652 $. Die Daten enthalten keine Tagesveränderungen."
-   },
-   {
     "k": "usa",
-    "t": "Nach einem US-Angriff auf eine Militäranlage in Havanna warnt Kubas Präsident vor weiteren Gefahren, während Washington laut Meldungen Gespräche meldet. Kubas stellvertretender Außenminister sagt dagegen, es gebe keinen formellen Dialog mit Washington."
+    "t": "US-Streitkräfte haben Militäreinrichtungen in Havanna angegriffen, Kubas Präsident Díaz-Canel erklärt: „Keine Kapitulation“. Trump spricht von „äußerst guten Gesprächen“, Kubas stellvertretender Außenminister sagt dagegen, es gebe keinen formellen Dialog mit Washington."
+   },
+   {
+    "k": "finanzen",
+    "t": "Der Ölpreis steigt, nachdem Berichte über neue mögliche US-Angriffe auf den Iran kursieren und sieben Tanker in der Straße von Hormus nach Minentreffern in Brand stehen sollen. Die Rendite zehnjähriger US-Staatsanleihen steigt laut Meldung über 5,1 Prozent."
+   },
+   {
+    "k": "finanzen",
+    "t": "Deka DAX 232,10 €, iShares MSCI World 133,38 €, Deka S&P 500 145,26 € und Bitcoin 50.859 $. Der EZB-Zins liegt bei 2,75 %, der Fed Funds Rate bei 4,14 %. Im Fed-Protokoll halten nahezu alle Notenbanker weitere Zinsschritte für wahrscheinlich."
    },
    {
     "k": "deutschland",
-    "t": "Die Bundesanwaltschaft ermittelt wegen eines geplanten Anschlags auf ein Rüstungsunternehmen in Südbaden und vermutet Russland dahinter. Auch die Bundesregierung hat sich dazu geäußert."
+    "t": "Nach der Amoktat an einer Schule in Mühlhausen ermitteln die Behörden auch gegen eine 14-Jährige, die den 17-jährigen Täter laut Ermittlungen angestiftet haben soll. Bei der Tat wurden mehrere Menschen verletzt."
+   },
+   {
+    "k": "nrw",
+    "t": "Nach dem Hauseinsturz in Leverkusen sind die Rettungsarbeiten nach rund 50 Stunden beendet, acht Tote wurden geborgen. Die Staatsanwaltschaft prüft, ob ein Verfahren wegen achtfachen Mordes eingeleitet wird."
+   },
+   {
+    "k": "finanzen",
+    "t": "Bei der EZB scheidet Isabel Schnabel am 3. Januar aus dem Direktorium aus, Christine Lagarde folgt am 7. Februar. Ein größerer Führungswechsel steht damit an."
    }
   ]
  },
  "items": [
+  {
+   "id": "dae09d9fc4a5e1f4",
+   "k": "usa",
+   "titel": "Jugendschutz: Niederlage für Google und Meta in Kalifornien",
+   "t": "Ein Richter in Kalifornien hat Anträge von Google, Meta und TikTok abgewiesen. Das Gesetz gegen Social-Media-Sucht bei Minderjährigen gilt damit ab Freitag; die Konzerne gehen in Berufung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/jugendschutz-niederlage-fuer-google-und-meta-in-kalifornien/100281252.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-31T10:46:51+00:00",
+   "tag": null
+  },
   {
    "id": "f45853449a27b50a",
    "k": "deutschland",
@@ -140,6 +156,22 @@
    "link": "https://www.welt.de/politik/deutschland/video6b362badb4dce2e65c89e05b/wolfgang-kubicki-kritisiert-friedrich-merz-und-sieht-bundesregierung-auf-der-intensivstation.html",
    "quelle": "Welt",
    "zeit": "2026-12-31T10:39:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "6ff3cb21da71dfd6",
+   "k": "nrw",
+   "titel": "Polizei erhöht die Zahl ihrer Einsatzkräfte an Silvester - Aachener Zeitung",
+   "t": "Die Polizei stockt die Zahl ihrer Einsatzkräfte für die Silvesternacht auf.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb201VTNBcTRjdnBwaXZRaVhTcDBfekVIbDlFLWYwVkZrdUtTb2JEYnRvekhqUzN5eTdPMXNCR015NXJjQW5rdVBCaEQ1WVRSd3Z6UmFTeFdqUmxYVmlwZUhkV09qLXh6Q1Y4bEk3RmtEaEE2TjdIQUJrWC1RdU50LTE4RHNqeVhNc05uRVZyUUtVa0NXT0t4Zk40eUpXVENxZDR3X2YwRy1TQUZqS0JnRU0wVW1jX1k?oc=5",
+   "quelle": "Aachener Zeitung",
+   "zeit": "2026-12-31T10:37:32+00:00",
    "tag": null
   },
   {
@@ -332,6 +364,22 @@
    "link": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html",
    "quelle": "Tagesschau Ausland",
    "zeit": "2026-12-31T09:58:44+00:00",
+   "tag": null
+  },
+  {
+   "id": "5a530a9b1a572be0",
+   "k": "finanzen",
+   "titel": "Fed-Protokolle deuten auf stärkere Nutzung automatischer Repo-Geschäfte hin - aktien.news",
+   "t": "Protokolle der Fed deuten auf eine stärkere Nutzung automatischer Repo-Geschäfte hin.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnZOQVdXbHZfbXQ2RDR2ckdDMlVWYnBxOHp5aGx4Y09aV0lMcFhOU1JmdF9VMWNmTHB0M1hxRHFIckhmRXJyRE9NZnpSUld2QU41MHUtRWFNcDVoU21fTmV2YjBiZ1JWYjFhTzREeUliT1Y3Q2VRWU1xbk9keExPOEdSWE5VWm9majBNMHNvQXdrRTRpOVN6UkJFUEFQdnhj?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-31T09:58:39+00:00",
    "tag": null
   },
   {
@@ -604,6 +652,22 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTQxZmFzYnplSWhMbGR4NVZLS3pKRGdoUjlLVEpxMENJT1gtX29SeVVuMkI1WG5tTWdXU2p3R25pOU5WYW1nRmF4RVpWY0U4T3Fvb1RSWEc0LXpSQWdUV1oxY0g5Q1BJVmNhTHN6NWRvU18wWE9rWU1nT09uOUFDeHNiOE4?oc=5",
    "quelle": "Finanz und Wirtschaft",
    "zeit": "2026-12-31T09:06:09+00:00",
+   "tag": null
+  },
+  {
+   "id": "ed8f07f46f24ad7b",
+   "k": "welt",
+   "titel": "USA greifen Militäreinrichtungen in Havanna an – Díaz-Canel: „Keine Kapitulation“ - 재경일보",
+   "t": "Laut Meldung haben die USA Militäreinrichtungen in Havanna angegriffen. Präsident Díaz-Canel erklärt: „Keine Kapitulation“.",
+   "e": "Ein Angriff auf Ziele in Kuba wäre eine deutliche Eskalation, nachdem zuletzt noch von Gesprächen die Rede war.",
+   "tk": "",
+   "p": false,
+   "s": 8,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JS2NNd2VFeFFTVjY5MUktU2lBZHFORHFqVkhDdGdkSzNzZVNOVHpCWWRSZS1ZQVpfLWl6RGZLREtaSGNZV2xTWEpKSjdwSEZVdDZERURMdWxJUlJqVEpDUQ?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-31T09:05:13+00:00",
    "tag": null
   },
   {
@@ -3533,6 +3597,22 @@
    "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "quelle": "Cointelegraph",
    "zeit": "2026-12-30T20:04:25+00:00",
+   "tag": null
+  },
+  {
+   "id": "3fd380805d58649c",
+   "k": "trading",
+   "titel": "IonQ Aktie News: IonQ steigt am Abend stark - Finanzen.net",
+   "t": "Die IonQ-Aktie legt am Abend deutlich zu. Die Meldung nennt keinen konkreten Auslöser.",
+   "e": "",
+   "tk": "IONQ",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcnBXZW1uMDJLLUJ4ZER6S0VJN19oSGtKSkxWMkFGSTY5MzhOUXJMbjJLRU1FX1dTNlpOSzdrMlNZMDJxWldqTnVEZk5tQVMzazAtMDl6eG5OZWpVcjAzRGt2YzB0OXBfdTc5OXBMdzBWcE5GRXFldHRUdUhtc1RDbkw5enphMDhvZXY0WjVR?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-30T20:02:57+00:00",
    "tag": null
   },
   {
@@ -6466,86 +6546,6 @@
    "quelle": "taz.de",
    "zeit": "2026-12-30T14:46:29+00:00",
    "tag": null
-  },
-  {
-   "id": "bd824ff89bbb8080",
-   "k": "finanzen",
-   "titel": "Dow Jones startet kaum verändert – KI-Sorgen und Fed-Protokoll belasten Aktien - Invezz",
-   "t": "Der Dow Jones startet kaum verändert; KI-Sorgen und das Fed-Protokoll belasten die Aktien.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTFhOVUlJSkFicUVLWWk2UjlNQWI4YVB5YmY3OTdrMDVLdnhyVVVpUWhGbnZxaXlHTUNodFVDQ0FXemcwVjRsb0JYZl9oWFJQMm53R2djMjhGcTlWWnJLbE9ac2QtZndobDRPUzdqVF9wSVdrcUthbGgwNVRxeWdWQi1SR0YzTjFrVk5mWVVJRklEcEdtU0t2VExHWllVcEsteGl6SGdlc0J2aDd5S2RmNjlLYXVDUQ?oc=5",
-   "quelle": "Invezz",
-   "zeit": "2026-12-30T14:46:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "a1addab6e67b3c3b",
-   "k": "finanzen",
-   "titel": "Restaurant bankruptcies hit record high in 2026",
-   "t": "Die Zahl der Restaurant-Insolvenzen hat 2026 mit mindestens 790 Anträgen einen Rekordstand erreicht, laut BankruptcyData.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-30T14:42:56+00:00",
-   "tag": null
-  },
-  {
-   "id": "c0d9ef8342743ae8",
-   "k": "finanzen",
-   "titel": "TSX eröffnet unverändert: Technologiewerte gleichen Verluste im Energiesektor aus; Fed-Protokoll im Fokus - MarketScreener Deutschland",
-   "t": "Der kanadische TSX eröffnet unverändert; Technologiewerte gleichen Verluste im Energiesektor aus, das Fed-Protokoll steht im Fokus.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYVZiYi1STGp2OW5vMHk1M1pvb0NwbFEyZXZoV1FRNUlDYmJhRDVaMk91dmlucG5ST3BILVU2dnhoTjJITnE2bEpTUkhNMUxmVlRPeFp5b2FKMGF1cjR3Mkl4SWNsWVc0MzVRQW9MTy02UTBhTW9vQ3QtWWlLV0J5T2ZyQ2gzWlhIeHJ6bHNHdUV5b0FHOVNNYWRRamQyT05lYm5oMjNkX0VEVExyeVJOSEhYNXFzdTUzRmY4U1NhTUJ4Q2ZUdjlGelFPZEkwN0Y1bXRBUVh3REUwQm9mR2lkY283WHlaT1dFb3dDX0tBdVBaOTJmZUpadw?oc=5",
-   "quelle": "MarketScreener Deutschland",
-   "zeit": "2026-12-30T14:37:13+00:00",
-   "tag": null
-  },
-  {
-   "id": "d21e994f70800a8a",
-   "k": "welt",
-   "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-   "t": "Die Ukraine und Russland haben einen weiteren Austausch von Kriegsgefangenen begonnen. Bis zum 1. Januar sollen 1.400 Gefangene freikommen. Schon Anfang des Monats gab es einen Austausch.",
-   "e": "Die Vereinbarung läuft ueber mehrere Wellen, bisher ist unklar, ob sie eine dauerhaft stabile Vereinbarung ist.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
-   "quelle": "Tagesschau Ausland",
-   "zeit": "2026-12-30T14:29:43+00:00",
-   "tag": null
-  },
-  {
-   "id": "56583da837345a17",
-   "k": "deutschland",
-   "titel": "„Das Einzige, was diese Chaoten verstehen“ – Polizeigewerkschafter fordert härtere Strafen",
-   "t": "Der Vorsitzende der Polizeigewerkschaft, Heiko Teggatz, fordert härtere Strafen. Tausende Polizisten in Berlin bereiten sich auf eine möglicherweise gewalttätige Silvesternacht vor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/politik/deutschland/video6b3512b35a25007e0a371965/silvesternacht-das-einzige-was-diese-chaoten-verstehen-polizeigewerkschafter-fordert-haertere-strafen.html",
-   "quelle": "Welt",
-   "zeit": "2026-12-30T14:28:09+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6715,8 +6715,9 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 13
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
@@ -6731,7 +6732,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 26
+    "n": 27
    },
    {
     "name": "Google News Fed",
