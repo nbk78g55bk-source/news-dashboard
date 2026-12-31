@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T06:46:04.518471+00:00",
+ "aktualisiert": "2026-12-31T07:01:18.941081+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "51.131 $",
-   "delta": 5.231599836593137
+   "wert": "50.948 $",
+   "delta": 4.851982532052245
   },
   {
    "name": "Ethereum",
-   "wert": "1.647 $",
-   "delta": 4.858138564147637
+   "wert": "1.642 $",
+   "delta": 4.591602914315629
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "51.131 $",
-   "delta": 5.231599836593137
+   "wert": "50.948 $",
+   "delta": 4.851982532052245
   },
   {
    "name": "Ethereum",
-   "wert": "1.647 $",
-   "delta": 4.858138564147637
+   "wert": "1.642 $",
+   "delta": 4.591602914315629
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 2.2280837613209927
+   "delta": 1.7505162270129444
   },
   {
    "name": "EUR/USD",
@@ -126,6 +126,22 @@
   ]
  },
  "items": [
+  {
+   "id": "7696e84803aa57e1",
+   "k": "deutschland",
+   "titel": "Wahljahr 2027: Dem Kanzler bleiben vier Monate",
+   "t": "Nach den schlechten Ergebnissen der CDU bei den Wahlen im Osten muss Kanzler Merz bis zur Entscheidung in Nordrhein-Westfalen seine Lage und die der Partei stabilisieren.",
+   "e": "Die NRW-Wahl 2027 gilt als Bewährungsprobe für Merz und die CDU nach den Niederlagen im Osten.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/inland/friedrich-merz-und-die-cdu-vier-monate-bis-zur-bewaehrungsprobe-in-nrw-201812371.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-31T06:57:33+00:00",
+   "tag": null
+  },
   {
    "id": "9f137b4b0114918d",
    "k": "welt",
@@ -6532,22 +6548,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-30T11:39:25+00:00",
    "tag": null
-  },
-  {
-   "id": "ccf071c892e040b1",
-   "k": "finanzen",
-   "titel": "Streamingdienste: Das Milliardenbieten um den Live-Sport",
-   "t": "Der Wettbewerb um Sportrechte wird härter. DAZN soll laut Bericht Optionen wie einen Verkauf oder einen Börsengang prüfen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/netflix-apple-rtl-dazn-milliardenbieten-um-live-sport-201811848.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-30T11:38:43+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6585,12 +6585,12 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 37
+    "n": 34
    },
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 11
+    "n": 9
    },
    {
     "name": "NZZ",
@@ -6692,8 +6692,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6718,7 +6719,7 @@
    {
     "name": "Google News Märkischer Kreis",
     "ok": true,
-    "n": 22
+    "n": 20
    },
    {
     "name": "Google News NRW",
