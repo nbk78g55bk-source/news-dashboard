@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T01:45:52.571834+00:00",
+ "aktualisiert": "2026-12-31T02:01:12.594660+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.753 $",
-   "delta": 5.184999197853433
+   "wert": "50.853 $",
+   "delta": 5.590119382496141
   },
   {
    "name": "Ethereum",
-   "wert": "1.634 $",
-   "delta": 5.938316237600983
+   "wert": "1.641 $",
+   "delta": 6.544547597028381
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "50.753 $",
-   "delta": 5.184999197853433
+   "wert": "50.853 $",
+   "delta": 5.590119382496141
   },
   {
    "name": "Ethereum",
-   "wert": "1.634 $",
-   "delta": 5.938316237600983
+   "wert": "1.641 $",
+   "delta": 6.544547597028381
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 2.3637443743617443
+   "delta": 2.603393098559053
   },
   {
    "name": "EUR/USD",
@@ -140,6 +140,22 @@
    "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
    "quelle": "CNBC",
    "zeit": "2026-12-31T01:38:29+00:00",
+   "tag": null
+  },
+  {
+   "id": "397b619e9c3e66e5",
+   "k": "finanzen",
+   "titel": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WCTI",
+   "t": "Das Protokoll der Dezember-Sitzung der US-Notenbank Fed deutet darauf hin, dass im Jahr 2027 weitere Zinserhöhungen nötig sein könnten, um die hartnäckige Inflation zu bekämpfen.",
+   "e": "Die Aussicht auf länger hohe oder weiter steigende US-Zinsen stützt den Dollar und belastet Gold und Anleihen, wie die Marktreaktionen der letzten Tage zeigen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYlh1M2ZSaExub3U3X1VqRW5YN21CTWtOZWhMTURIWmNqLU9XbTlxOEZUVzMtX2dlQTRtRVBFZGZ2S24yUjljb3FuSm1xRk5BcGhGX05CRl9USExheVN5UFlLZ3hGSHVSZDdfWE1VNFNxRzF6Vk1mejBQbDEtb2lrNldVTUhNUGdDbi1kb2R3ZjIxTDlISFNnNTJnWlI2dDNsVHNPVTJPS2ZOTUNia3lQQ1hhRlZCMmtvdEE?oc=5",
+   "quelle": "WCTI",
+   "zeit": "2026-12-31T01:34:46+00:00",
    "tag": null
   },
   {
@@ -6533,22 +6549,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-30T09:46:13+00:00",
    "tag": null
-  },
-  {
-   "id": "f539e4d9d0d335f1",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Deutscher Eishockey trauert: DEG-Legende Otto Schneitberger gestorben - tagesschau.de",
-   "t": "Die Eishockey-Legende Otto Schneitberger ist gestorben; er war eine prägende Figur der DEG.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaXBEdXpudWlVYUUweWtZa29RSWQ1eUkzb1lrYmhrTmhoQWlvV0xURlA3UjVzekpLc0xBZ3VQQ0Z5VHJ5d1hWZURlQ3c4WUtBVWNWeEdWaWg2dTNwcEdPdEVpTHRLOVAxYjhnWnJ6UW9YQTI3VGRFd1Z4YkZ3b0F4a0ZDbC01WHpoM2tKX3B6WmkyN0x4d2tEdE4tZzZVZGdKcGt4VGhQekpNSElyM09wUFA2dkNWb2t5LTJic3JKRnB2c09kbUxqTmRRZTEzb1VpX2h3LVRyWS1rUQ?oc=5",
-   "quelle": "tagesschau.de",
-   "zeit": "2026-12-30T09:44:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6566,7 +6566,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6631,7 +6631,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 12
+    "n": 11
    },
    {
     "name": "Fox News Politik",
@@ -6714,12 +6714,13 @@
    {
     "name": "Google News Iserlohn",
     "ok": true,
-    "n": 40
+    "n": 39
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 23
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
