@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T17:16:04.337605+00:00",
+ "aktualisiert": "2026-12-31T17:31:16.649079+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.074 $",
-   "delta": 0.838662992737948
+   "wert": "49.187 $",
+   "delta": 1.1379387234913845
   },
   {
    "name": "Ethereum",
-   "wert": "1.583 $",
-   "delta": 0.8923872711768628
+   "wert": "1.584 $",
+   "delta": 1.0629892016323603
   },
   {
    "name": "EZB Zins",
@@ -50,13 +50,13 @@
  "trading_markt": [
   {
    "name": "S&P 500",
-   "wert": "7.235",
-   "delta": -1.3157025383440324
+   "wert": "7.236",
+   "delta": -1.3026082484409285
   },
   {
    "name": "Nasdaq-100",
-   "wert": "27.106",
-   "delta": -1.6315070073882998
+   "wert": "27.112",
+   "delta": -1.6087526647525219
   },
   {
    "name": "DAX",
@@ -65,28 +65,28 @@
   },
   {
    "name": "VIX (Angstbarometer)",
-   "wert": "18,51",
-   "delta": 10.047564422345513
+   "wert": "18,76",
+   "delta": 11.533890251928792
   },
   {
    "name": "US 10J Rendite",
-   "wert": "5,18 %",
+   "wert": "5,19 %",
    "delta": null
   },
   {
    "name": "Bitcoin",
-   "wert": "49.074 $",
-   "delta": 0.838662992737948
+   "wert": "49.187 $",
+   "delta": 1.1379387234913845
   },
   {
    "name": "Ethereum",
-   "wert": "1.583 $",
-   "delta": 0.8923872711768628
+   "wert": "1.584 $",
+   "delta": 1.0629892016323603
   },
   {
    "name": "Solana",
    "wert": "59 $",
-   "delta": -0.39522451505889944
+   "delta": 0.028869049676060438
   },
   {
    "name": "EUR/USD",
@@ -126,6 +126,134 @@
   ]
  },
  "items": [
+  {
+   "id": "92c467e7fa9878a0",
+   "k": "usa",
+   "titel": "Trump signs bill banning Chinese vehicles from US for at least 15 years — handing American companies a win",
+   "t": "Präsident Trump hat ein Gesetz unterzeichnet, das chinesische Fahrzeuge für mindestens 15 Jahre von den US-Straßen verbannt.",
+   "e": "Die Regelung schützt US-Hersteller vor chinesischer Konkurrenz und ist ein Signal im Handelsstreit mit China.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/31/us-news/trump-signs-bill-banning-chinese-vehicles-from-us-for-at-least-15-years/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-31T17:28:26+00:00",
+   "tag": null
+  },
+  {
+   "id": "3aea55c0c7e48ffb",
+   "k": "trading",
+   "titel": "Krypto-Aktien zur Mittagszeit in New York: Strategy-Plus schrumpft von 7 auf 3 Prozent, neun von 13 im Minus – wer folgt dem Bitcoin Kurs? - AktienCheck.de",
+   "t": "Am Mittag in New York lagen neun von 13 Krypto-Aktien im Minus. Strategy legte nur noch um 3 Prozent zu, nachdem das Plus zuvor bei 7 Prozent lag.",
+   "e": "",
+   "tk": "MSTR",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWEpKT1M2WExHUXJJS05LenZfekYzdHhBQ3ZMeE5DaTFFcHNWdUV0TTZEVjl4YVl6bkdVTkhNQTB2Nl9Jak84b2lxZzVsUDNrMlhOZnVwa20zWWR0VUhsSDY3VE5WMU5mUmUxLXFLZDRacFNnZElWVm4tQm45RXZ6cnNiN1kwZGIzMFFmTUctUC04RDNIYjE5dmU4ZWJ6dWd6d2pLaXBMbWVvUmhKTWxMbw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-31T17:21:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "0d927e8a7390d344",
+   "k": "trading",
+   "titel": "Bitcoin Kurs: Rückfall auf 49.000 Dollar, Jahresende genau am Realized Price von 49.500 – wer sitzt jetzt im Verlust? - AktienCheck.de",
+   "t": "Bitcoin ist auf 49.000 US-Dollar zurückgefallen. Der Jahresschluss lag nahe am Realized Price von 49.500 Dollar.",
+   "e": "",
+   "tk": "BTC",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZkRxX1F0ZmRKSmdWWHQ5UEEySUsyM0VsOE11NDJ1RV82S3QwcTMxandHd2tvc0hpN2VMUXp0aE1IRjRhcHpGU0ZsblpEU1p3SjhybkVMUlROQkgxbzhXc09zUXlSeW9BNE44TEt3X0FfSVRqYy1XeUZtTk5rb09VOGhXeFMxWHFxYUlTSzJwWlVrNDhqQ0FKdElmaEx4RmlPc0VzQjhJWDU?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-31T17:21:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "35fddc1bf1f9109b",
+   "k": "trading",
+   "titel": "Chainlink Kurs: Minus 36 Prozent ist der kleinste Jahresverlust der acht großen Coins, doch seit Oktober halbiert – trägt der Vorsprung bis 2027? - AktienCheck.de",
+   "t": "Chainlink hat im Jahresverlauf rund 36 Prozent verloren und ist damit der Coin mit dem kleinsten Verlust unter den acht großen Coins. Seit Oktober hat sich der Kurs halbiert.",
+   "e": "",
+   "tk": "LINK",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUXJfN24tamhGc1FWdjR1MFdYbGJXWTdMTFBmajRPam9LRWM5VENRbldtT3lKbDlybS02UG8wRmF5MlJrR182VTEyNmFyanlIbnhCbHlfZWVJTmZTOFRmcTFPM1N3elk4UEhwQVZILTB0OXNlSnRKcWtHNGtkLUVfVWREenJiVThBNGljaFNkYWtpRFFGYjNhZDRmR0oxSDR4MFU3UGxjSTFLVkhDTGFV?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-31T17:21:10+00:00",
+   "tag": null
+  },
+  {
+   "id": "ef9ac3b6489f0d51",
+   "k": "deutschland",
+   "titel": "„Was unser Land zusammenhält“ – Philipp Lahm hält Vortrag auf CDU-Klausur",
+   "t": "Philipp Lahm spricht auf der CDU-Klausur am 8. und 9. Januar in Osnabrück, Annegret Kramp-Karrenbauer ist ebenfalls zu Gast.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/politik/deutschland/article6b368b7ea11b8fcd318507fd/fussballweltmeister-was-unser-land-zusammenhaelt-philipp-lahm-haelt-vortrag-auf-cdu-klausur.html",
+   "quelle": "Welt",
+   "zeit": "2026-12-31T17:16:49+00:00",
+   "tag": null
+  },
+  {
+   "id": "d95b883e0fd33486",
+   "k": "usa",
+   "titel": "A 1998 Program Let Cops Moonlight as Security. A Mass Shooting Is Testing It.",
+   "t": "Eine Klage wirft der NYPD vor, in einem Bürohochhaus an der Park Avenue nicht für die Sicherheit gesorgt zu haben. Das Programm von 1998 erlaubt Polizisten Nebenjobs als Sicherheitskräfte.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/us-news/a-1998-program-let-cops-moonlight-as-security-a-mass-shooting-is-testing-it-5f59b5a8?mod=rss_usnews",
+   "quelle": "WSJ USA",
+   "zeit": "2026-12-31T17:16:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "1b5c07cf9023a654",
+   "k": "welt",
+   "titel": "Waffenruhe zwischen Russland und Ukraine weitgehend eingehalten - weiterer Austausch von Kriegsgefangenen",
+   "t": "Die Waffenruhe zwischen Russland und der Ukraine wird weitgehend eingehalten. Es gab einen weiteren Austausch von Kriegsgefangenen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.tagesschau.de/video/video-1709112.html",
+   "quelle": "Tagesschau",
+   "zeit": "2026-12-31T17:12:52+00:00",
+   "tag": null
+  },
+  {
+   "id": "9dcdb7e27b772d2c",
+   "k": "nrw",
+   "titel": "Korruption im Justizvollzug: NRW plant Mitarbeiterkontrollen - rechtsanwalt.com",
+   "t": "Die Landesregierung in Nordrhein-Westfalen plant Kontrollen von Mitarbeitern im Justizvollzug, um Korruption zu verhindern.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03aVRiLUFHTkI3VWlWbjhxOUp5cmdIRVg1eS1xdzRjVDFwTGRvWHBEcXhaVjlFM083Q3RWQV9xRGozei1UYTd5UUJkZHJyaUJubVZBSU1sTG5iMm1hdDE5Nk50V21Vb3VORU9JX3JRdlk?oc=5",
+   "quelle": "rechtsanwalt.com",
+   "zeit": "2026-12-31T17:12:38+00:00",
+   "tag": null
+  },
   {
    "id": "44c44ce1ecae9136",
    "k": "finanzen",
@@ -252,6 +380,22 @@
    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
    "quelle": "The Block",
    "zeit": "2026-12-31T17:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "f1245c53149e448a",
+   "k": "welt",
+   "titel": "Westsahara: 30 Jahre UN-Einsatz und keine Lösung",
+   "t": "Die letzten Soldaten der UN-Mission Minurso haben sich aus der Westsahara zurückgezogen. Der Konflikt zwischen Marokko und der Polisario-Front bleibt ungelöst.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/westsahara-neue-kriegsgefahr-nach-ende-der-un-mission-201784246.html",
+   "quelle": "FAZ",
+   "zeit": "2026-12-31T16:59:34+00:00",
    "tag": null
   },
   {
@@ -2771,6 +2915,22 @@
    "x": "",
    "r": "",
    "link": "https://www.handelsblatt.com/politik/international/ukraine-us-vermittler-streben-offenbar-neue-ukraine-gespraeche-an/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-31T10:35:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "70bb95611ad551e0",
+   "k": "welt",
+   "titel": "+++ Ukraine-Krieg +++: Berichte über Verstöße gegen Neujahrs-Waffenruhe im Ukraine-Krieg",
+   "t": "Es gibt Berichte über Verstöße gegen die Neujahrs-Waffenruhe. US-Vermittler streben laut Berichten neue Gespräche an. Der ukrainische Armeechef sagt, die Ukraine habe 2026 mehr Land zurückerobert als in den Vorjahren.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-berichte-ueber-verstoesse-gegen-neujahrs-waffenruhe-im-ukraine-krieg/27982126.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-31T10:35:00+00:00",
    "tag": null
@@ -6381,166 +6541,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-30T20:02:57+00:00",
    "tag": null
-  },
-  {
-   "id": "3a62b4c98bd589e6",
-   "k": "welt",
-   "titel": "Netanyahu denies warning Trump about Cuba’s drone program, claims Israel didn’t know of threat",
-   "t": "Netanjahu bestreitet, Trump vor einem kubanischen Drohnenprogramm gewarnt zu haben, nachdem ein Bericht über israelische Geheimdienstinformationen erschienen war.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/30/world-news/netanyahu-denies-warning-trump-about-cubas-drone-program-claims-israel-didnt-know-of-threat/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-30T20:00:54+00:00",
-   "tag": null
-  },
-  {
-   "id": "14f72d9d7cc81614",
-   "k": "finanzen",
-   "titel": "Hog Losses Extend to Wednesday - Nasdaq",
-   "t": "Die Schweinepreise geben am Mittwoch weiter nach.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qUGRXVFMzM0xtTHBaR0VCczktLTdHOEozcndBdGFid21jdDhuLURTMVV6akI1UEJqZHpEQzBucFVram5GbFRGb1RWbG9iQUFmX0FLUFBsUEJBWEhPMmh1aEVNOTMtYmtnYWUw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-30T19:58:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "973ed0ad91e41f2c",
-   "k": "finanzen",
-   "titel": "Fed worries businesses are getting comfortable raising prices - Axios",
-   "t": "Laut Fed-Protokoll sorgt sich die Notenbank, dass Unternehmen sich zunehmend an Preiserhöhungen gewöhnen.",
-   "e": "Das könnte die Inflation verfestigen und weitere Zinsschritte der Fed begründen.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuUVFoM1hVSFRFeFJ6cjVndVpvNXl5Q19UOXdRRGtFQVQtTUxwUGFPMHJrekdXOS14RmxiajZTQWRoUDA2OUgycjNZdlhkSFZzbFpuTGtjWTRxWVZZZ1h0MjdrMjV4Vnd3SE8xMzZtQWVGZzA?oc=5",
-   "quelle": "Axios",
-   "zeit": "2026-12-30T19:51:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "e547619a69586143",
-   "k": "finanzen",
-   "titel": "Britisches Pfund testet 1,2700, da die Bären nach dem Fed-Protokoll an Momentum gewinnen - TradingView",
-   "t": "Das britische Pfund nähert sich der Marke von 1,2700 Dollar, nachdem das Fed-Protokoll den Dollar gestützt hat.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWDh1eUJGcmxUZGZScGdfUGpPOE83OVZaM0xSdEZTelh3R2lLRkFvaW00M0Zydk4zOGRhemdyYW5hVFVmMzRCb082b3BPZHdXUmRpN1EwaHhDQmg0TndnVExTVDg2VUdiU2c?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-30T19:49:23+00:00",
-   "tag": null
-  },
-  {
-   "id": "ba768e69fb8119ac",
-   "k": "finanzen",
-   "titel": "Prediction market traders are split on rate outlook for 2027",
-   "t": "Teilnehmer von Prognosemärkten sind sich uneinig über den Zinspfad für 2027. Ähnlich hohe Wahrscheinlichkeiten entfallen auf Zinserhöhungen um 25, 50 oder 75 Basispunkte.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-30T19:47:49+00:00",
-   "tag": null
-  },
-  {
-   "id": "f8124a54441c63e4",
-   "k": "nrw",
-   "titel": "tagesschau 20:00 Uhr",
-   "t": "Nach einem Hauseinsturz in Leverkusen haben Rettungskräfte insgesamt acht Tote geborgen.",
-   "e": "Ein Einsturz mit acht Todesopfern ist ein schweres Unglück für Nordrhein-Westfalen.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708922.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-30T19:46:04+00:00",
-   "tag": null
-  },
-  {
-   "id": "ba4bf42cb096dcc7",
-   "k": "trading",
-   "titel": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-   "t": "Elon Musk weist einen Artikel der New York Times zurück, der die SpaceX-Aktie unter Druck setzt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-30T19:43:26+00:00",
-   "tag": null
-  },
-  {
-   "id": "9ace6cf541b8c5a4",
-   "k": "welt",
-   "titel": "Streit um Thronfolge: Protestzug für eine Prinzessin",
-   "t": "In Japan demonstrieren Menschen für die Tochter des Kaisers Naruhito als künftige Thronfolgerin. Die konservativen Eliten verfolgen laut Bericht andere Pläne.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ausland/prinzessin-aiko-und-der-kampf-um-den-japanischen-kaiserthron-201785265.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-30T19:43:02+00:00",
-   "tag": null
-  },
-  {
-   "id": "a5e0d2129132f27f",
-   "k": "nrw",
-   "titel": "Wust von Vorschriften: „Wer baut überhaupt noch ein neues Pflegeheim bei den hohen Baukosten?“",
-   "t": "Der Kölner Diakonie-Chef Uwe Ufer sieht in den Bauvorschriften einen Grund für die hohen Pflegekosten. NRW-Bauministerin Scharrenbach stimmt ihm zu, ohne bisher ein klares Gegenmittel zu nennen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/uwe-ufer-wie-bauvorschriften-pflegeheime-in-deutschland-verteuern-201802578.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-30T19:42:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "3da991573f5b8238",
-   "k": "welt",
-   "titel": "Weltliterarische Vermessungen des schrecklichen 20. Jahrhunderts – der grosse serbische Schriftsteller Bora Ćosić ist gestorben",
-   "t": "Der serbische Schriftsteller Bora Ćosić ist gestorben. Mit dem Roman «Die Rolle meiner Familie in der Weltrevolution» wurde er noch unter dem Tito-Regime zum Kultautor.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/feuilleton/weltliterarische-vermessungen-des-schrecklichen-20-jahrhunderts-der-grosse-serbische-schriftsteller-bora-osi-ist-gestorben-ld.10006973",
-   "quelle": "NZZ",
-   "zeit": "2026-12-30T19:40:41+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6623,7 +6623,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 9
+    "n": 10
    },
    {
     "name": "Fox News Politik",
@@ -6649,7 +6649,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 14
+    "n": 13
    },
    {
     "name": "The Block",
@@ -6696,7 +6696,7 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 7
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
