@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T01:15:59.453545+00:00",
+ "aktualisiert": "2026-12-31T01:31:11.524210+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "51.369 $",
-   "delta": 6.987078450760803
+   "wert": "51.412 $",
+   "delta": 6.719684407829349
   },
   {
    "name": "Ethereum",
-   "wert": "1.646 $",
-   "delta": 7.19692846793234
+   "wert": "1.652 $",
+   "delta": 7.161191686501704
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "51.369 $",
-   "delta": 6.987078450760803
+   "wert": "51.412 $",
+   "delta": 6.719684407829349
   },
   {
    "name": "Ethereum",
-   "wert": "1.646 $",
-   "delta": 7.19692846793234
+   "wert": "1.652 $",
+   "delta": 7.161191686501704
   },
   {
    "name": "Solana",
    "wert": "62 $",
-   "delta": 3.9142573668722216
+   "delta": 3.6137635113205655
   },
   {
    "name": "EUR/USD",
@@ -126,6 +126,22 @@
   ]
  },
  "items": [
+  {
+   "id": "9bee860c2cc4f914",
+   "k": "usa",
+   "titel": "Trump holds Cabinet meeting at Mar-a-Lago weighing Iran strike",
+   "t": "Trump hat am Mittwochabend in Mar-a-Lago in Palm Beach (Florida) eine Kabinettsrunde mit seinem nationalen Sicherheitsteam abgehalten. Thema war ein mögliches militärisches Vorgehen gegen den Iran.",
+   "e": "Ein mögliches militärisches Vorgehen gegen den Iran ist ein geopolitisches Risiko, das Ölpreis und Märkte kurzfristig beeinflussen kann.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2026/12/30/us-news/trump-holds-cabinet-meeting-at-mar-a-lago-weighing-iran-strike/",
+   "quelle": "New York Post Politik",
+   "zeit": "2026-12-31T01:24:43+00:00",
+   "tag": null
+  },
   {
    "id": "099f19d8a9dca3a8",
    "k": "finanzen",
@@ -6533,22 +6549,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-30T09:40:39+00:00",
    "tag": null
-  },
-  {
-   "id": "21da970891fdf6f8",
-   "k": "finanzen",
-   "titel": "MilliardärsRangliste: Elon Musk ist 330 Milliarden Dollar reicher – Jensen Huang 40 Milliarden Dollar ärmer",
-   "t": "Die jährliche Milliardärsrangliste zeigt Elon Musk mit einem Vermögenszuwachs von 330 Milliarden Dollar, während Jensen Huang rund 40 Milliarden Dollar verlor. Amerikanische Tech-Unternehmer führen die Liste an.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/elon-musk-fast-billionaer-wer-gewann-und-verlor-im-superreichen-ranking-accg-201814658.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-30T09:32:17+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6733,8 +6733,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 23
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
