@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-01T17:45:52.206164+00:00",
+ "aktualisiert": "2027-01-01T18:01:32.083983+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.229 $",
-   "delta": 0.08559063374722964
+   "wert": "49.149 $",
+   "delta": 0.1530464769551353
   },
   {
    "name": "Ethereum",
-   "wert": "1.621 $",
-   "delta": 2.4206423103292884
+   "wert": "1.619 $",
+   "delta": 2.4089145450125162
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.229 $",
-   "delta": 0.08559063374722964
+   "wert": "49.149 $",
+   "delta": 0.1530464769551353
   },
   {
    "name": "Ethereum",
-   "wert": "1.621 $",
-   "delta": 2.4206423103292884
+   "wert": "1.619 $",
+   "delta": 2.4089145450125162
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 2.9159418651538775
+   "delta": 2.8103125723285105
   },
   {
    "name": "EUR/USD",
@@ -96,36 +96,52 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 12,
-  "stand": "2027-01-01T11:01:27.874777+00:00",
+  "slot": 19,
+  "stand": "2027-01-01T18:01:32.083965+00:00",
   "punkte": [
    {
-    "k": "finanzen",
-    "t": "Die Rendite zehnjähriger US-Staatsanleihen steuert nach der Wende der Fed auf einen ersten Jahresschluss über 5 % seit 2001 zu. Das Fed-Protokoll deutet auf weitere Zinserhöhungen hin, der Leitzins liegt laut Marktdaten bei 4,14 % (Fed Funds), der EZB-Zins bei 2,75 %."
-   },
-   {
-    "k": "finanzen",
-    "t": "Laut Marktdaten notieren Deka DAX bei 232,10 €, Deka S&P 500 bei 145,26 € und Deka Nasdaq-100 bei 186,76 €. Bitcoin steht laut Marktdaten bei 49.521 $, eine Meldung berichtet von einem Anstieg über 50.000 US-Dollar nach Zwangsauflösungen."
-   },
-   {
-    "k": "deutschland",
-    "t": "Zum Jahresbeginn sind die Spritpreise laut ADAC am Morgen um knapp 17 Cent gestiegen, nachdem der Tankrabatt ausgelaufen ist."
+    "k": "welt",
+    "t": "Nach US-Angriffen auf ein kubanisches Drohnenprogramm bezieht das kubanische Militär Stellung in Havanna. Präsident Trump schließt Bodentruppen in Kuba nicht aus und hält sich alle Optionen offen."
    },
    {
     "k": "usa",
-    "t": "Die USA erhöhen die Zölle auf Autos und Autoteile aus Kanada von 25 auf 35 Prozent. Kanada hält das für ungerechtfertigt und kündigt Gegenmaßnahmen an."
+    "t": "Die USA erhöhen die Zölle auf kanadische Autos von 25 auf 35 Prozent. Kanada hält das für ungerechtfertigt und kündigt Gegenmaßnahmen an."
    },
    {
-    "k": "welt",
-    "t": "Beim Brand in der Bar Le Constellation in Crans-Montana im Wallis sind in der Neujahrsnacht 41 Menschen gestorben. Der Feuerwehrkommandant der Gemeinde ist zurückgetreten, die Ermittlungen laufen."
+    "k": "finanzen",
+    "t": "US-Index-Futures geben nach, weil der Iran-Konflikt den Ölpreis Richtung 100 Dollar treibt. Zuletzt notierten Deka DAX 232,10 €, Deka S&P 500 145,26 € und Deka Nasdaq-100 186,76 €, Bitcoin lag bei 49.149 $."
+   },
+   {
+    "k": "finanzen",
+    "t": "Das Protokoll der US-Notenbank Fed deutet auf weitere Zinserhöhungen bis 2027 hin, da die Inflationsfortschritte stocken. Der Fed Funds Satz liegt bei 4,14 %, der EZB-Zins bei 2,75 %."
+   },
+   {
+    "k": "deutschland",
+    "t": "Seit Neujahr gilt ein Mindestlohn von 14,60 Euro je Stunde, 70 Cent mehr als bisher. Betroffen sind vor allem bestimmte Branchen."
    },
    {
     "k": "nrw",
-    "t": "Unbekannte haben Brandsätze in einen Polizeihof in Nordrhein-Westfalen geworfen, der Staatsschutz ermittelt. Im Märkischen Kreis wurde ein 13-Jähriger von einer Rakete getroffen."
+    "t": "In der Silvesternacht wurden in NRW Barrikaden angezündet und Rettungskräfte mit Raketen beschossen. 23 Polizisten wurden verletzt."
    }
   ]
  },
  "items": [
+  {
+   "id": "f5e51e8e7e8b3c91",
+   "k": "trading",
+   "titel": "Hackerangriff: Möglicher KI-GAU bei Google",
+   "t": "Bei Google wurden zu Weihnachten zwei KI-Modelle gehackt. Was dabei erbeutet wurde, verrät der Konzern nicht.",
+   "e": "",
+   "tk": "GOOGL",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/ki-hack-bei-google-koennte-ein-gau-sein-201819718.html",
+   "quelle": "FAZ",
+   "zeit": "2027-01-01T17:45:51+00:00",
+   "tag": null
+  },
   {
    "id": "85ed187cbd2d1b43",
    "k": "nrw",
@@ -271,6 +287,22 @@
    "tag": null
   },
   {
+   "id": "a93b2fdeb437ad05",
+   "k": "nrw",
+   "titel": "News, Nordrhein-Westfalen, Regional: 84-jährige Fußgängerin erliegt Verletzungen nach Verkehrsunfall in Euskirchen - tixio - Nachrichten",
+   "t": "Eine 84-jährige Fußgängerin ist in Euskirchen nach einem Verkehrsunfall an ihren Verletzungen gestorben.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOE1jSVFpYldvaDlnd3NGemt6bWt2cURWMERuNTRLVjRLMEFkbjBxM3UtdzZPLXdOV0dMekk3Sk84N2lLcHZ6WWpLSDEybTNOSldIdGM5Ym5sd1dBWHpaWXU4MzNfaVdtQ29kZE11dGJ4X3BKRGFwM3A2UjUtMjg3ZjFSLTV6ZFlfYWVIWFhtSllIbnhEdXJkc2lIT1hXVXgzY1czM3ZIWDRLVFIyQTk3NWxTLUY?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2027-01-01T16:57:29+00:00",
+   "tag": null
+  },
+  {
    "id": "2378ee8c9dfcc87d",
    "k": "welt",
    "titel": "Sturm in Frankreich: 400 000 Haushalte ohne Strom",
@@ -316,6 +348,22 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVlZxNU9yUUxOSXduMmF2Vm1ISlhnaWx2eFBfMDgxbUxSSXFSaFp3N1NrZHBzT2ppdVNBbjZyaWlUTlhtWnpmRW8tNEIyQnJDeFlfWmpqTWVGUmcyRm53RHpZRDJGcjZBUzd1THhBd0thYVBqQkltR3V3eTRwbTRkVUxCV3d6bVpDTGdzMy05SDlmaVBJOVRqYjdn?oc=5",
    "quelle": "Finanzen.net",
    "zeit": "2027-01-01T16:23:14+00:00",
+   "tag": null
+  },
+  {
+   "id": "37b3fb82df0c91a6",
+   "k": "usa",
+   "titel": "+++ Newsblog USA +++: US-Geheimdienste sahen vor Kuba-Angriff keine unmittelbare Bedrohung",
+   "t": "Laut Handelsblatt-Newsblog sahen US-Geheimdienste vor dem Kuba-Angriff keine unmittelbare Bedrohung. Trump halte sich zu Kuba alle Optionen offen.",
+   "e": "Die Aussagen stellen die Begründung des Kuba-Vorgehens infrage und verweisen auf die Drohnen-Berichte, die Kuba laut CIA nicht bis in die USA gebracht hat.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/politik/international/usa-us-geheimdienste-sahen-vor-kuba-angriff-keine-unmittelbare-bedrohung/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-01T16:19:00+00:00",
    "tag": null
   },
   {
@@ -557,6 +605,22 @@
    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQOGwySlhSMUxQTHdBcmVpSkpoeWk3TDJpQTA4UDhIalNCUkdwT2Y2clBvYjBIdnRhaU94Z3Jkb09Ya2ZvS3d0LVZVLUd5S3FtNktxM21GR3pHRTBEWGFxdElYSndzN2ZZRmFoNWhvd3dUd3hwcFJTYW5iTHlncjVwalRBWnRjZnlfYXNGbXhxaFRzZzU0eDhDVlJWclRHcU1lYzhPTl82b0t2aHJoZ2hWOXZhRHFqWElsVUtHSTF3aVM4Ujg3SHM1dE1kTDM2SE9CdVgtelNManBia3pERTREaWFSc0F2aThXdVBPYjNTZHd1ZHRnb1IzVmlWblZrTzBRZE9sNVB0Y1JTc200aHpOSzNkaDZOdC1xcmxTYTNXZmphLVc0LURaTTBR?oc=5",
    "quelle": "News.de",
    "zeit": "2027-01-01T15:38:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "d71dd35630a29e2d",
+   "k": "trading",
+   "titel": "Luxusaktien 2027: Welche europäischen Werte UBS favorisiert und welche Marken im Sektor zurückfallen könnten - Finanzen.net",
+   "t": "UBS nennt europäische Luxusaktien, die sie 2027 favorisiert, und Marken, die im Sektor zurückfallen könnten.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSnRMMVh6YkFId25WbDJKbXVKUExTem5Mb2FkTkI1X2RFb3R3amt4eTcyei1wTEt1Vkt4V2o2WGo2Ukwta20zdTRPdDU5YkRkSVpVbE1fVDdaTDlaTmhvMzRMei1rSE9zTG1DVHVtc2M5aFVRam80N1VJc3BhSlVhYlFYTE42TTZoQWdUMHRob0ZRdVpxRlUzdmF4bXZWRnJfOVRnVTlRanY5ZW5wQzVBbXAwQmZVU1p0ZVMxMkhManZPZHZNU3RhVGh2SnRJTzRFRFBOMktNTnlrNkxr?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2027-01-01T15:36:11+00:00",
    "tag": null
   },
   {
@@ -2468,6 +2532,22 @@
    "tag": null
   },
   {
+   "id": "765b4b6a2dd3f703",
+   "k": "trading",
+   "titel": "How Are Dow, S&P 500, Nasdaq Futures Trading After Last Week’s AI Bloodbath? - Stocktwits",
+   "t": "Die Futures von Dow, S&P 500 und Nasdaq werden nach dem schwachen Vorwochen-Ausverkauf im KI-Umfeld gehandelt.",
+   "e": "Die Stimmung im Vorbörsenhandel nach der KI-getriebenen Verkaufswelle ist für den Wochenstart der Indizes relevant.",
+   "tk": "SPX, NDX",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVFY2TDhFNEpkSVE0dFJqRGV0M2EyOVY0WnRwVU1aNndQZzJ4aGdaQVk0ZUN2N0dDM2JlY0w2cEJfZ2hEVTAwWksxYk5tUFhyRzFzRWJUZGtYTjRUTjQ0VWFvSkhvWUstQnVzRkQxZXNBTWpzTy1BS25Gd1BJc2liLTBaMHU0OE8tZlluOERaNWFJamNHbDJ6YmlhV1d0MHQyV3U5dVlWNFloYXRvWUowLWQ2Q2VzYk01dzY1V055blV6X3JhSGRuNGxQVDEtREpnaTRvUmlSYjNhWndabGY2d09URjV6OGpHcllfUW5hbE00NWVR?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2027-01-01T09:42:55+00:00",
+   "tag": null
+  },
+  {
    "id": "9c97aab107a29169",
    "k": "finanzen",
    "titel": "Neue Krise zum Jubiläum – Warum der Euro jetzt in ein Schicksalsjahr geht",
@@ -4105,6 +4185,22 @@
    "tag": null
   },
   {
+   "id": "91089b6ec962ad6d",
+   "k": "finanzen",
+   "titel": "Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls - NewsBreak: Local News & Alerts",
+   "t": "Das Protokoll der Federal Reserve deutet auf weitere Zinserhöhungen im Jahr 2027 hin, da die Inflationsfortschritte stocken.",
+   "e": "Die Aussagen sind für Zinsen, Dollar und Gold relevant, weil sie zeigen, dass die Fed trotz stockender Inflationsfortschritte eine restriktive Linie erwägt.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYmhkbzdYY1JzSWU3SExZYzZpOWFwTHdDYUpFNjE0X2ZVYTdpLURTT0xRZ2dVMW56Mkx4eUljZk1fRXdpVFFqMmpkTHV0U3NMQ1NQZkVQY3lYWnNkX2xselNzZ3J1Sy12cFhmVFY1UDNQa1lfWWh4WVlDSW92NWJlXzJIVk5xSDhOYWV3blVaRm5ZaGppR25TNk9Hb1BNckIzU19IWHNxaFJQU3I0VFhiaDJvUjg3QU9wNXprWW52LXlOMGRSRXpPWTJQZGM3cEhCX2NOMFFFRQ?oc=5",
+   "quelle": "NewsBreak: Local News & Alerts",
+   "zeit": "2027-01-01T04:49:09+00:00",
+   "tag": null
+  },
+  {
    "id": "c86e5af1316ce3b3",
    "k": "nrw",
    "titel": "Nordrhein-Westfalen: Einsatzreiche Silvesternacht für Bonner Polizei - n-tv.de",
@@ -4278,6 +4374,22 @@
    "link": "https://www.handelsblatt.com/technik/it-internet/software-sicherheit-jeder-fuenfte-windows-pc-laeuft-mit-veralteter-version/100281333.html",
    "quelle": "Handelsblatt",
    "zeit": "2027-01-01T04:00:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "bca1a9771e659838",
+   "k": "trading",
+   "titel": "ORCL Eyes 52-Week Low After Sharp Slide: Retail Traders Say Stock Is 'Ridiculously Undervalued' - Stocktwits",
+   "t": "Die Oracle-Aktie nähert sich nach starkem Kursrückgang ihrem 52-Wochen-Tief. Kleinanleger halten den Titel für stark unterbewertet.",
+   "e": "Der Kursrückgang betrifft einen großen Technologiewert und fällt in eine Phase schwacher KI-Werte.",
+   "tk": "ORCL",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNXVicnFVZ3d4b0JNQ0RjVEY5OFZGZVNmaUczVXZLY2hLc3VaWDZFdTFxaWlpQWpWVDI3QkQ5anJMc19FVm9VSWRRUUR2bUk5NDVKVEZIRVh6SjRIckVwSm1OalFPMk1pbTh1VVFJdkxiTm5MTFhodlBJZ3ZVaG5VdjlNNWJlRHE4VkRvd0F2ZHVDaG1JNnVnaE9SZE5ZeUZvTE5kS0t1RFF3QjhfMm5xeTVLTDA0RDlPNnR0eXJuM0xUTVZpeFpJZmtRY19hUnl2aFRQb3Zub2RZOU1jS3B0TEpFeGhtbUJWLVA2VA?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2027-01-01T03:54:41+00:00",
    "tag": null
   },
   {
@@ -6427,118 +6539,6 @@
    "quelle": "New York Post Politik",
    "zeit": "2026-12-31T19:12:38+00:00",
    "tag": null
-  },
-  {
-   "id": "f593627ad69df981",
-   "k": "finanzen",
-   "titel": "Ökonom Hans-Werner Sinn kritisiert EZB-Politik - Mittelstand Nachrichten",
-   "t": "Der Ökonom Hans-Werner Sinn kritisiert die Geldpolitik der EZB.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFhQWFVHMXlkcV9CdU1GOFZqOVdoVkpwLWlQRlcwaWlCX2otMGwxOHFBdFRDVS04QW9Tcm1PZ0ZjMkJBNTJnRUpjT05Pb015ZHUwdU9jVWNaV0JPYkkxa3gycm9rWkV6NGJQNGJlbmUyNXlLMXZsVUc2ZkxCLVplbnJKUVozbGNTMWQ4X3oweG5UbmM5cjZhX0tyR0JMdEs5bjBhRElOWDYzZUo4ZWVJ?oc=5",
-   "quelle": "Mittelstand Nachrichten",
-   "zeit": "2026-12-31T19:11:28+00:00",
-   "tag": null
-  },
-  {
-   "id": "ba92b980d6583083",
-   "k": "usa",
-   "titel": "Trump officially ends bank transfers to Somalia over fraud concerns: ‘Turning off the hose’",
-   "t": "Trump hat Banküberweisungen nach Somalia offiziell beendet und begründet dies mit Betrugsvorwürfen.",
-   "e": "Die Maßnahme begründet Trump mit Betrug und möglichen Zahlungen an islamistische Gruppen wie al-Shabaab.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://nypost.com/2026/12/31/us-news/trump-officially-ends-bank-transfers-to-somalia-over-fraud-concerns-turning-off-the-hose/",
-   "quelle": "New York Post Politik",
-   "zeit": "2026-12-31T19:10:06+00:00",
-   "tag": null
-  },
-  {
-   "id": "780f3bd12c3a1b37",
-   "k": "welt",
-   "titel": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
-   "t": "Zwischen Russland und der Ukraine gibt es Berichte über Verstöße gegen die Waffenruhe, während der Gefangenenaustausch weitergeht.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html",
-   "quelle": "Tagesschau",
-   "zeit": "2026-12-31T19:09:53+00:00",
-   "tag": null
-  },
-  {
-   "id": "5c6872d6fe01afc6",
-   "k": "nrw",
-   "titel": "POL-K: 261231-1-K/LEV Schwere Verkehrsunfälle in Köln und Leverkusen - VU-Team an beiden Unfallorten im Einsatz - Presseportal",
-   "t": "Die Polizei Köln meldet schwere Verkehrsunfälle in Köln und Leverkusen; das Verkehrsunfall-Team ist an beiden Unfallorten im Einsatz.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 2,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNR0ZGQXo1RmR0bEZ3a0szZ0hfMGNZcHNmd1AyTVpaRVZkR21zWFIwazdJNHU3YXJ2X0NUbWMxUVhDLTZMbWh2bzVQci1PR1VrNzN1ZmtEc1hZYUhpVGM3a3d3aFA?oc=5",
-   "quelle": "Presseportal",
-   "zeit": "2026-12-31T19:03:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "1c793ec068a4175e",
-   "k": "usa",
-   "titel": "The politicians who lost their careers to scandal in 2026",
-   "t": "Rückblick: Mehrere US-Politiker verloren 2026 ihre Posten wegen Skandalen, darunter Graham Platner, der seine Senatskampagne im Juli nach Vorwürfen sexueller Übergriffe beendete, die er bestreitet.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/politicians-lost-careers-scandal-2026",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-31T19:00:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "2d2654d993565391",
-   "k": "finanzen",
-   "titel": "Sugar Prices Rebound as Crude Oil Surges - Nasdaq",
-   "t": "Zuckerpreise erholen sich, während der Rohölpreis deutlich steigt.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1OVd4ejJHZkdWR3FuNDZkd1hrX29XMEZ5aHd6QzY2ODRvZzBYNWdxNWRjT3Z3ek5HQzNmVEVCa3oxSnpqU3QyU2gzYUNHeWhuVzd3alJnOFN6c1h5R3R4RXhtbkJTUGx5YXp5dTJ1M3htblZwUGpNUw?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-31T19:00:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "5e93d3978117b9b5",
-   "k": "finanzen",
-   "titel": "Dollar Strength and Easing Supply Concerns Undercut Cocoa Prices - Nasdaq",
-   "t": "Ein starker Dollar und entspannte Angebotssorgen drücken die Kakaopreise.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 3,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTnc3Ni12SVBKRW1uSDlkSDFkMF9nNVhlenlPbFA5eUZhMjgycndXUEVzaFZxV19iTUFnRXpJRUVaeW42OUtpTUUyRHdvazRlUFlPRUtQOWlmQlFYamhNSDMzRTh1bkRxNk1oaVl2RTNNOU9jSDBEZXZMemszOWh4RGpqYXA1WEhBYVFmTlFYWGx5Yi1nZnczRUMtbjY?oc=5",
-   "quelle": "Nasdaq",
-   "zeit": "2026-12-31T18:54:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6647,7 +6647,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 8
+    "n": 7
    },
    {
     "name": "The Block",
@@ -6729,7 +6729,7 @@
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 30
+    "n": 31
    }
   ],
   "markt": [
