@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-01T00:46:00.534497+00:00",
+ "aktualisiert": "2027-01-01T01:01:09.594136+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.200 $",
-   "delta": -3.305849681122308
+   "wert": "49.182 $",
+   "delta": -4.052606557778446
   },
   {
    "name": "Ethereum",
-   "wert": "1.596 $",
-   "delta": -1.6613668689716987
+   "wert": "1.592 $",
+   "delta": -2.7834487324760877
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.200 $",
-   "delta": -3.305849681122308
+   "wert": "49.182 $",
+   "delta": -4.052606557778446
   },
   {
    "name": "Ethereum",
-   "wert": "1.596 $",
-   "delta": -1.6613668689716987
+   "wert": "1.592 $",
+   "delta": -2.7834487324760877
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.19133424048891
+   "delta": -2.786799929111692
   },
   {
    "name": "EUR/USD",
@@ -122,6 +122,22 @@
   ]
  },
  "items": [
+  {
+   "id": "99c7b1b5f306d989",
+   "k": "deutschland",
+   "titel": "12 Cent in einer Stunde – Spritpreise an Tankstellen steigen zum Jahreswechsel",
+   "t": "Kurz nach Mitternacht sind die Preise für Diesel und Benzin an deutschen Tankstellen deutlich gestiegen. Der Tankrabatt ist zum Jahreswechsel ausgelaufen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/wirtschaft/article6b36f7495a25007e0a3732eb/diesel-und-benzin-12-cent-in-einer-stunde-spritpreise-an-tankstellen-steigen-zum-jahreswechsel.html",
+   "quelle": "Welt",
+   "zeit": "2027-01-01T00:55:16+00:00",
+   "tag": null
+  },
   {
    "id": "37c66593151ccb72",
    "k": "finanzen",
@@ -6523,22 +6539,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-31T06:02:31+00:00",
    "tag": null
-  },
-  {
-   "id": "29790c7d947fb28b",
-   "k": "trading",
-   "titel": "Apple-Aktie: 26 % Plus, aber Speicher drückt die Marge – wer zahlt die Rechnung? - AktienCheck.de",
-   "t": "Die Apple-Aktie hat laut Meldung um 26 Prozent zugelegt, Speicherkosten belasten jedoch die Marge.",
-   "e": "",
-   "tk": "AAPL",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQckU5TTQ3Ymt3Uk1pU0FFdnFPUVNCd1NIZ3RYNG9fbklCSDZBM2tCeXNNanlhYS1WVk5sY2d1Y0ZJcThFNXFXMEw2Y29kTF9GU3JiaWttTThhOTlveUxEZ2t2bFJCS3RmbEJyWVBuSVpTb0JuczBiUnM0Rkl6T0h4bjN4am90ejJkWXM5OVRVNXhseGplZXVvSXRsTVh5WVoyaE8tczZ2UUk?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-31T06:02:24+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6571,7 +6571,7 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 29
+    "n": 30
    },
    {
     "name": "FAZ",
@@ -6683,38 +6683,44 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 7
-   },
-   {
-    "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
-   },
-   {
-    "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 37
-   },
-   {
-    "name": "Google News Märkischer Kreis",
-    "ok": true,
     "n": 8
    },
    {
+    "name": "Google News Nasdaq Futures",
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+   },
+   {
+    "name": "Google News Iserlohn",
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+   },
+   {
+    "name": "Google News Märkischer Kreis",
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+   },
+   {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
    },
    {
     "name": "Google News Zinsen",
@@ -6724,7 +6730,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Google News Fed",
