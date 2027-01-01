@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-01T04:01:07.154607+00:00",
+ "aktualisiert": "2027-01-01T04:17:17.607303+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.175 $",
-   "delta": -3.7545046874832115
+   "wert": "49.180 $",
+   "delta": -3.962892375646867
   },
   {
    "name": "Ethereum",
    "wert": "1.591 $",
-   "delta": -3.184922342403676
+   "delta": -3.3814888279606334
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.175 $",
-   "delta": -3.7545046874832115
+   "wert": "49.180 $",
+   "delta": -3.962892375646867
   },
   {
    "name": "Ethereum",
    "wert": "1.591 $",
-   "delta": -3.184922342403676
+   "delta": -3.3814888279606334
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.0026450790975305
+   "delta": -2.155206822386846
   },
   {
    "name": "EUR/USD",
@@ -122,6 +122,38 @@
   ]
  },
  "items": [
+  {
+   "id": "1a507db52f5e1a63",
+   "k": "deutschland",
+   "titel": "Software-Sicherheit: Jeder fünfte Windows-PC läuft mit veralteter Version",
+   "t": "Laut Bericht laufen in Deutschland Millionen Windows-PCs noch mit Windows 10 oder älteren Versionen. Nutzer sollen ihren Update-Status prüfen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://www.handelsblatt.com/technik/it-internet/software-sicherheit-jeder-fuenfte-windows-pc-laeuft-mit-veralteter-version/100281333.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-01T04:00:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "41e38ed8ef548c8c",
+   "k": "usa",
+   "titel": "California Supreme Court blocks Newsom's death row clemency push",
+   "t": "Der Oberste Gerichtshof Kaliforniens hat es abgelehnt, für 382 Todeskandidaten Begnadigungen zu empfehlen. Gouverneur Gavin Newsom kann den Todestrakt damit nicht wie geplant leeren.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
+   "quelle": "Fox News Politik",
+   "zeit": "2027-01-01T03:54:38+00:00",
+   "tag": null
+  },
   {
    "id": "2cf842dd13159ea3",
    "k": "nrw",
@@ -6507,39 +6539,6 @@
    "quelle": "Fox News Politik",
    "zeit": "2026-12-31T07:54:49+00:00",
    "tag": null
-  },
-  {
-   "id": "c29a57f01c6576fd",
-   "k": "finanzen",
-   "titel": "Fed-Protokoll zeigt stockende Inflationsfortschritte und ebnet Weg für Zinserhöhungen - aktien.news",
-   "t": "Das Protokoll der US-Notenbank Fed zeigt stockende Fortschritte bei der Inflationsbekämpfung. Zinserhöhungen werden darin als mögliche Option besprochen.",
-   "e": "Wenn die Inflation nur langsam sinkt, rückt eine Straffung der Geldpolitik in den Blick, was Aktien und Krypto belasten kann.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanFJSHZ4S25vb0xFNVVUbmZPM0oxUXBpNVpmMFpHVGtHQmZiX1JYcVJkYzZKMU8ya2J1X2ZXT2x1UmFKV1hGUE53X3hWUjJvbzQxMzBqTEVENXdKSENIYkgzSVctaWFzcDR5cVUwbWV2YURveWdQWkxBUm91WUZOazNnMmcxRU1kTjNrWC1rMU9tZWJsX05pWm82TDVFbFVzWnhqTjZoUXcyRG9GNlE?oc=5",
-   "quelle": "aktien.news",
-   "zeit": "2026-12-31T07:50:11+00:00",
-   "tag": null
-  },
-  {
-   "id": "b2148287a72642d6",
-   "k": "welt",
-   "titel": "Liveblog Nahost: Iran: Sieben Tanker in Straße von Hormus nach Minentreffern in Brand",
-   "t": "Nach Minentreffern sollen sieben Tanker in der Straße von Hormus in Brand stehen. Laut US-Medien erwägt Trump neue Angriffe gegen Iran. Israelische Soldaten sind laut Staatsmedien in eine Ortschaft in Südsyrien vorgerückt.",
-   "e": "Die Straße von Hormus ist eine zentrale Route für Öltransporte, deshalb wirken Vorfälle dort schnell auf den Ölpreis.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-iran-sieben-tanker-in-strasse-von-hormus-nach-minentreffern-in-brand-faz-200583539.html",
-   "quelle": "FAZ",
-   "zeit": "2026-12-31T07:49:22+00:00",
-   "tag": null,
-   "auch": []
   }
  ],
  "status": {
@@ -6547,7 +6546,7 @@
    {
     "name": "Tagesschau",
     "ok": true,
-    "n": 38
+    "n": 36
    },
    {
     "name": "Tagesschau Inland",
@@ -6562,7 +6561,7 @@
    {
     "name": "Tagesschau Wirtschaft",
     "ok": true,
-    "n": 13
+    "n": 12
    },
    {
     "name": "Welt",
@@ -6684,55 +6683,63 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 7
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 36
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
     "ok": false,
     "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
     "ok": false,
     "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 13
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [
