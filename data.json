@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-01T00:01:39.427514+00:00",
+ "aktualisiert": "2027-01-01T00:15:53.660067+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.333 $",
-   "delta": -1.2955850052439184
+   "wert": "49.376 $",
+   "delta": -1.117308727228568
   },
   {
    "name": "Ethereum",
-   "wert": "1.598 $",
-   "delta": 0.053068319775472134
+   "wert": "1.602 $",
+   "delta": 0.3794191859890412
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.333 $",
-   "delta": -1.2955850052439184
+   "wert": "49.376 $",
+   "delta": -1.117308727228568
   },
   {
    "name": "Ethereum",
-   "wert": "1.598 $",
-   "delta": 0.053068319775472134
+   "wert": "1.602 $",
+   "delta": 0.3794191859890412
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -1.113600311720945
+   "delta": -0.5722324172193028
   },
   {
    "name": "EUR/USD",
@@ -136,6 +136,22 @@
    "link": "https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60?mod=rss_worldnews",
    "quelle": "WSJ Welt",
    "zeit": "2027-01-01T00:00:00+00:00",
+   "tag": null
+  },
+  {
+   "id": "2f7af3ca1af68b09",
+   "k": "nrw",
+   "titel": "News, Nordrhein-Westfalen, Regional: Tödlicher Verkehrsunfall auf der A44 bei Titz - tixio - Nachrichten",
+   "t": "Auf der A44 bei Titz ist ein Verkehrsunfall mit einem Todesopfer gemeldet worden.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYml2TDZMUXpURmh2eHZ0V2tlMTR6dF9VZWtrVk5fRXFZNXpndk1aV0FKQS1RYjVIbE1yYnNXdGdCSWpSWXQyWjlWVml2REp0UEU4WDhvRmt5cHM4UG1HdzhyV3NMbkxTSy1HakJoZXpjcUFnUjg0elB5eWxFTkFHcmJDSkdubG8?oc=5",
+   "quelle": "tixio - Nachrichten",
+   "zeit": "2026-12-31T23:45:07+00:00",
    "tag": null
   },
   {
@@ -6523,22 +6539,6 @@
    "quelle": "sharedeals.de",
    "zeit": "2026-12-31T05:41:03+00:00",
    "tag": null
-  },
-  {
-   "id": "1dd87d29f052265c",
-   "k": "welt",
-   "titel": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "t": "Laut Pentagon hat China Szenarien geübt, um US-Streitkräfte aus einem Taiwan-Konflikt herauszuhalten. Zugleich habe Peking seine Optionen für Angriff, Blockade oder Einnahme der Insel erweitert.",
-   "e": "Die militärische Planung für Taiwan ist ein zentraler Konfliktpunkt im Verhältnis zwischen den USA und China.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "quelle": "CNBC",
-   "zeit": "2026-12-31T05:39:43+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6581,7 +6581,7 @@
    {
     "name": "FAZ Finanzen",
     "ok": true,
-    "n": 13
+    "n": 12
    },
    {
     "name": "NZZ",
@@ -6646,9 +6646,8 @@
    },
    {
     "name": "Decrypt",
-    "ok": false,
-    "n": 0,
-    "fehler": "HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=20)"
+    "ok": true,
+    "n": 9
    },
    {
     "name": "The Block",
@@ -6695,13 +6694,12 @@
    {
     "name": "Google News Premarket Movers",
     "ok": true,
-    "n": 8
+    "n": 6
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
@@ -6710,15 +6708,13 @@
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 8
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
@@ -6728,7 +6724,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 16
+    "n": 18
    },
    {
     "name": "Google News Fed",
