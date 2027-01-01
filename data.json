@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-01T04:17:17.607303+00:00",
+ "aktualisiert": "2027-01-01T04:31:03.272758+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.180 $",
-   "delta": -3.962892375646867
+   "wert": "49.189 $",
+   "delta": -3.682824445281673
   },
   {
    "name": "Ethereum",
    "wert": "1.591 $",
-   "delta": -3.3814888279606334
+   "delta": -3.1216901903075867
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.180 $",
-   "delta": -3.962892375646867
+   "wert": "49.189 $",
+   "delta": -3.682824445281673
   },
   {
    "name": "Ethereum",
    "wert": "1.591 $",
-   "delta": -3.3814888279606334
+   "delta": -3.1216901903075867
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.155206822386846
+   "delta": -1.993433151432344
   },
   {
    "name": "EUR/USD",
@@ -122,6 +122,22 @@
   ]
  },
  "items": [
+  {
+   "id": "9acaa73cfce88b65",
+   "k": "nrw",
+   "titel": "Nordrhein-Westfalen: Wenn der letzte Gasthof schließt - n-tv.de",
+   "t": "Bericht über die Schließung eines Gasthofs in Nordrhein-Westfalen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeGIxeDRMZWFGeWNjb0FmOXpEWUlvN1RLenhEZEJQcWpfZi1RdkhlZlBmZm5heXVwSHAyMlQ5ZzRabGxDWV84bXpTdTlCeE5seXpIVHY4ZFd3Q2xQaTRkLVRLcFFBTjVRWW4xRkMzU1ptc1oyUkNuQWl5VHlpVjBHdElMTm1jeGtCZXU2eWRHaWZKOTJVbUVsaEVGUW5Bb0xqUUE?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2027-01-01T04:16:32+00:00",
+   "tag": null
+  },
   {
    "id": "1a507db52f5e1a63",
    "k": "deutschland",
@@ -6523,22 +6539,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-31T07:58:55+00:00",
    "tag": null
-  },
-  {
-   "id": "b5e31fd396c55c96",
-   "k": "usa",
-   "titel": "Massachusetts lawmakers advance bill to shield records days before transparency mandate takes effect",
-   "t": "Abgeordnete in Massachusetts bringen einen Gesetzentwurf voran, der die Legislative von der Pflicht zur Offenlegung von Akten ausnimmt. Das Vorhaben greift damit einer Volksabstimmung vor, die 86 Prozent der Wähler unterstützt hatten.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/massachusetts-lawmakers-advance-bill-shield-records-days-transparency-mandate-takes-effect",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-31T07:54:49+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6683,63 +6683,53 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
+    "ok": true,
+    "n": 7
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
+    "ok": true,
+    "n": 37
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
+    "ok": true,
+    "n": 8
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
+    "ok": true,
+    "n": 13
    },
    {
     "name": "Google News Fed",
-    "ok": false,
-    "n": 0,
-    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
+    "ok": true,
+    "n": 40
    }
   ],
   "markt": [
