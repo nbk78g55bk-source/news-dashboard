@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-01T17:01:14.072830+00:00",
+ "aktualisiert": "2027-01-01T17:15:53.244815+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.062 $",
-   "delta": -0.10333740972492775
+   "wert": "49.249 $",
+   "delta": 0.3807183447201682
   },
   {
    "name": "Ethereum",
-   "wert": "1.614 $",
-   "delta": 1.766234138109465
+   "wert": "1.625 $",
+   "delta": 2.6343578532592415
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.062 $",
-   "delta": -0.10333740972492775
+   "wert": "49.249 $",
+   "delta": 0.3807183447201682
   },
   {
    "name": "Ethereum",
-   "wert": "1.614 $",
-   "delta": 1.766234138109465
+   "wert": "1.625 $",
+   "delta": 2.6343578532592415
   },
   {
    "name": "Solana",
    "wert": "61 $",
-   "delta": 2.271005554436771
+   "delta": 3.334398509975329
   },
   {
    "name": "EUR/USD",
@@ -126,6 +126,22 @@
   ]
  },
  "items": [
+  {
+   "id": "a908a29f8d4a95a2",
+   "k": "deutschland",
+   "titel": "Hyperloop bekommt Teststrecke: Mit 1000 Stundenkilometern durch Deutschland",
+   "t": "Die Bundesregierung lässt den Hyperloop auf einer Teststrecke erproben. Laut Überschrift sind Geschwindigkeiten von bis zu 1000 Stundenkilometern im Gespräch.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/wirtschaft/hyperloop-in-deutschland-bundesregierung-plant-teststrecke-fuer-1000-km-h-accg-201677937.html",
+   "quelle": "FAZ",
+   "zeit": "2027-01-01T17:02:58+00:00",
+   "tag": null
+  },
   {
    "id": "2378ee8c9dfcc87d",
    "k": "welt",
@@ -6527,22 +6543,6 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-31T18:11:13+00:00",
    "tag": null
-  },
-  {
-   "id": "bb4b1f558f094f47",
-   "k": "usa",
-   "titel": "Treasury touts Trump Accounts’ ‘groundbreaking’ success with $15B contributed to US children",
-   "t": "Das US-Finanzministerium meldet, dass über 35 Millionen Trump Accounts mit mehr als 15 Milliarden Dollar gefüllt wurden. Das Geld wird für Kinder unter 18 Jahren in den S&P 500 investiert.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.foxnews.com/politics/treasury-touts-trump-accounts-groundbreaking-success-15b-contributed-us-children",
-   "quelle": "Fox News Politik",
-   "zeit": "2026-12-31T18:11:01+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6560,7 +6560,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 21
+    "n": 20
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6580,7 +6580,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 32
+    "n": 31
    },
    {
     "name": "FAZ Finanzen",
@@ -6651,7 +6651,7 @@
    {
     "name": "Decrypt",
     "ok": true,
-    "n": 9
+    "n": 8
    },
    {
     "name": "The Block",
@@ -6697,9 +6697,8 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
+    "ok": true,
+    "n": 8
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6708,21 +6707,18 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
+    "ok": true,
+    "n": 10
    },
    {
     "name": "Google News NRW",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl=D"
+    "ok": true,
+    "n": 40
    },
    {
     "name": "Google News Zinsen",
@@ -6731,14 +6727,13 @@
    },
    {
     "name": "Google News USA",
-    "ok": false,
-    "n": 0,
-    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
+    "ok": true,
+    "n": 20
    },
    {
     "name": "Google News Fed",
     "ok": true,
-    "n": 32
+    "n": 28
    }
   ],
   "markt": [
