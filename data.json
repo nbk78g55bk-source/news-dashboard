@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-01T23:31:06.201967+00:00",
+ "aktualisiert": "2027-01-01T23:47:26.427174+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.176 $",
-   "delta": -4.086469880434808
+   "wert": "47.292 $",
+   "delta": -3.9349332930084726
   },
   {
    "name": "Ethereum",
-   "wert": "1.548 $",
-   "delta": -2.960312258604475
+   "wert": "1.549 $",
+   "delta": -2.9025274642022696
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.176 $",
-   "delta": -4.086469880434808
+   "wert": "47.292 $",
+   "delta": -3.9349332930084726
   },
   {
    "name": "Ethereum",
-   "wert": "1.548 $",
-   "delta": -2.960312258604475
+   "wert": "1.549 $",
+   "delta": -2.9025274642022696
   },
   {
    "name": "Solana",
-   "wert": "58 $",
-   "delta": -1.9254940514405918
+   "wert": "59 $",
+   "delta": -1.7320992868185792
   },
   {
    "name": "EUR/USD",
@@ -126,6 +126,22 @@
   ]
  },
  "items": [
+  {
+   "id": "01749c5a483cc03b",
+   "k": "welt",
+   "titel": "Trump confirms US strikes on Iran, warns regime’s energy infrastructure could be ‘obliterated’",
+   "t": "US-Präsident Trump hat bestätigt, dass die USA am Freitag einen großangelegten Militärangriff auf Iran gestartet haben. Er warnte, die Energieinfrastruktur des Regimes könnte \"obliteriert\" werden.",
+   "e": "Eine Bedrohung der iranischen Energieinfrastruktur berührt den Ölmarkt, was über Energiepreise auch Inflation und Zinserwartungen beeinflussen kann.",
+   "tk": "",
+   "p": false,
+   "s": 7,
+   "x": "",
+   "r": "",
+   "link": "https://nypost.com/2027/01/01/us-news/trump-confirms-us-strikes-on-iran-issues-threat-to-islamic-republic/",
+   "quelle": "New York Post Politik",
+   "zeit": "2027-01-01T23:34:21+00:00",
+   "tag": null
+  },
   {
    "id": "3f259c81e78931d9",
    "k": "trading",
@@ -6524,22 +6540,6 @@
    "quelle": "IDNFinancials",
    "zeit": "2027-01-01T01:00:00+00:00",
    "tag": null
-  },
-  {
-   "id": "57b79ce45f06a009",
-   "k": "finanzen",
-   "titel": "25 Jahre Euro-Bargeld – Diese neuen Scheine sollen kommen - agrarheute.com",
-   "t": "Zum 25-jährigen Bestehen des Euro-Bargelds werden neue Banknoten-Entwürfe vorgestellt, die künftig in Umlauf kommen sollen.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZlRrZ2VKRXhZQ0dQREM3Nl84cm5FZmxrUWNJVUd1bWw4X3F0R2t1SmtpeVFONXIwN2R5aXVuZDNYeWZMLWFSVll2ZjVuSTVtTTdTeTVrMHZNNVlnREtLNm5GcDdVSldTYlZldWxuYzRabUFudmxCZUE0WXhuRGFISEFtWEtXNE5seXFEVmdqeDUtVDN2NDZlRjBPaU5HVHJBX0cwdA?oc=5",
-   "quelle": "agrarheute.com",
-   "zeit": "2027-01-01T01:00:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6557,7 +6557,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 20
+    "n": 21
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6597,12 +6597,12 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 20
+    "n": 19
    },
    {
     "name": "CNBC Politik",
     "ok": true,
-    "n": 5
+    "n": 6
    },
    {
     "name": "CNBC Finance",
@@ -6684,53 +6684,63 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 12
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 37
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 11
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 22
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [
