@@ -1,8 +1,5 @@
 {
  "seen": {
-  "d554852470901602": 1798163133.2581387,
-  "1d4c2cd4cbaa3a42": 1798163133.2581387,
-  "7d903d450743e0d7": 1798163133.2581387,
   "184fd44b5933f830": 1798164052.1320374,
   "cfba41fe14650883": 1798164052.1320374,
   "ebf8ce899edb453f": 1798164052.1320374,
@@ -8229,7 +8226,11 @@
   "248ce94c3f3f4128": 1798767038.9288204,
   "c9a7a7f3b42c4fbe": 1798767038.9288204,
   "9ba255df70cac90f": 1798767931.984546,
-  "b03814788d5aca15": 1798767931.984546
+  "b03814788d5aca15": 1798767931.984546,
+  "a38cfb8a513c60a5": 1798768846.362185,
+  "fdaaa4f68cd9f06a": 1798768846.362185,
+  "e0b1bcd454a32881": 1798768846.362185,
+  "78dd9c77660777c6": 1798768846.362185
  },
  "push": {
   "datum": "2027-01-01",
@@ -8239,34 +8240,6 @@
  },
  "briefing_slot": "2026-12-31-19",
  "archiv": {
-  "d8b5f6115846ed1c": {
-   "id": "d8b5f6115846ed1c",
-   "k": "finanzen",
-   "titel": "Trump: Niedrigste Zinsen der Welt würden US-Schulden schnell senken - Cryptopolitan",
-   "t": "US-Präsident Trump sagt, die weltweit niedrigsten Zinsen würden die US-Schulden schnell senken.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 4,
-   "quelle": "Cryptopolitan",
-   "zeit": "2026-12-25T01:51:44+00:00",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VR1UyX1hGVnE4S21OQjBiZEhXdFRQcm1vODhWTVUxNXFqR0xlZGNXejF0WGQ4czc4RjZWejNsUmxCWlZlTC1vYTJHTWpoWVhieEdxTUdFSDFjRndVcHk4a1JxRmRENm5uU2FkSVZjUUR1a0h1MFRoV1FVbDY?oc=5"
-  },
-  "cfba41fe14650883": {
-   "id": "cfba41fe14650883",
-   "k": "trading",
-   "titel": "6 of the biggest crypto security questions this year",
-   "t": "Laut Cointelegraph wurden in diesem Jahr über 9 Milliarden Dollar an Krypto gestohlen. Sicherheitsexperten beantworten dazu Fragen von Haltern für 2027.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 3,
-   "quelle": "Cointelegraph",
-   "zeit": "2026-12-25T01:49:00+00:00",
-   "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
   "4dd00076692cf906": {
    "id": "4dd00076692cf906",
    "k": "usa",
@@ -8280,34 +8253,6 @@
    "quelle": "FAZ",
    "zeit": "2026-12-25T02:04:00+00:00",
    "link": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-nbc-trumps-will-in-kommenden-wochen-ueber-militaereinsatz-in-kuba-entscheiden-faz-19444916.html"
-  },
-  "21bb99e036dbade4": {
-   "id": "21bb99e036dbade4",
-   "k": "trading",
-   "titel": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
-   "t": "Singapur und Hongkong treiben laut The Block die Tokenisierung realer Vermögenswerte in Asien voran und bauen die dazugehörige Infrastruktur aus.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 4,
-   "quelle": "The Block",
-   "zeit": "2026-12-25T02:01:02+00:00",
-   "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761"
-  },
-  "ad8887f94e6a6bbd": {
-   "id": "ad8887f94e6a6bbd",
-   "k": "welt",
-   "titel": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
-   "t": "Laut Wall Street Journal geht Iran im Inneren mit öffentlichen Hinrichtungen, Drohungen und erzwungenen Geständnissen gegen Opposition vor, während das Land im Ausland gegen die USA kämpft.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 5,
-   "quelle": "WSJ Welt",
-   "zeit": "2026-12-25T02:00:00+00:00",
-   "link": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886?mod=rss_worldnews"
   },
   "3db8d5d122aa006d": {
    "id": "3db8d5d122aa006d",
@@ -9708,20 +9653,6 @@
    "quelle": "Finanzen.net",
    "zeit": "2026-12-25T07:32:25+00:00",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQUgxOEs1NGF5aWVYU1ZpVl9VRThkY01PLXhFZWpxQVpRNENnNmRXblRISHMyTTBIaENTTnJYaWFudWNCVmg1U0kxUGJscjhzdndSQlhkSkxiYmwyd2kweFV3QmRjU05wZTZBdlZoQng3VmxLOExuVldsSGdFb3lRaVVmbXI5M1dYaUZDWTJjcFd3UzRfcTMxaA?oc=5"
-  },
-  "7c3220d643f95569": {
-   "id": "7c3220d643f95569",
-   "k": "finanzen",
-   "titel": "Der Euro steht vor seiner größten Abwertung seit mehr als einem Jahrzehnt. - Vietnam.vn",
-   "t": "Der Euro steht laut Vietnam.vn vor seiner größten Abwertung seit mehr als einem Jahrzehnt.",
-   "e": "",
-   "tk": "",
-   "x": "",
-   "r": "",
-   "s": 5,
-   "quelle": "Vietnam.vn",
-   "zeit": "2026-12-25T02:00:01+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1JrbGxVS2lQeENET01LdTNKLTctcG9KZGpsVjhZWGNWVjlJcnQ1Y2hmbl95alVIcDlGcWdDT3AtLW9IRVlFcHd4eWVXSUEzZXJwalNheWNjUHFQS21hNVJmMDN5NllDUzlGZGk1TmdmcmN6UGRvVTJSWkJiaEhGdVVpNzg2SE02?oc=5"
   },
   "e5a7e736dff208d3": {
    "id": "e5a7e736dff208d3",
@@ -58078,6 +58009,48 @@
    "quelle": "n-tv.de",
    "zeit": "2027-01-01T01:37:59+00:00",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGdCdmp1b1FyT1VFSGhOak1hdncxdU9xeDgzeEhIQktuM0J4aXIwYlBFei1Yd3FIekNfZ0lpc1RRWE1SWlVoU3hPWmxJOERfTF9rdlNZblpNLW9NdUZuRlY4ZHBINWc5cmQ0dE03OGVBblVVMGw3UzBwekdfdmZJY0NLekRCXzN5NURJcUZTMmRwSTBlZkhnWi1VYmdIN0VUeFB0d2k1Q2VzVS1vTkF5OXJmMEhhSGM?oc=5"
+  },
+  "fdaaa4f68cd9f06a": {
+   "id": "fdaaa4f68cd9f06a",
+   "k": "finanzen",
+   "titel": "South Korea’s Exports Hit Record in 2026 on Chip Boom",
+   "t": "Südkoreas Exporte haben 2026 laut Bericht einen Rekordwert erreicht, getragen vom Boom bei Chips.",
+   "e": "",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 5,
+   "quelle": "WSJ Welt",
+   "zeit": "2027-01-01T01:55:00+00:00",
+   "link": "https://www.wsj.com/economy/trade/south-koreas-exports-hit-record-in-2026-on-chip-boom-30e92ca0?mod=rss_worldnews"
+  },
+  "e0b1bcd454a32881": {
+   "id": "e0b1bcd454a32881",
+   "k": "usa",
+   "titel": "California Gov. Gavin Newsom opts state into Trump's federal scholarship tax credit program",
+   "t": "Der Gouverneur Kaliforniens, Gavin Newsom, hat den Bundesstaat für 2027 am Steuergutschrift-Programm für Schul-Stipendien von Präsident Trump beteiligt. Newsom betont, es handle sich nicht um einen Gutschein.",
+   "e": "",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 4,
+   "quelle": "Fox News Politik",
+   "zeit": "2027-01-01T01:50:40+00:00",
+   "link": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program"
+  },
+  "78dd9c77660777c6": {
+   "id": "78dd9c77660777c6",
+   "k": "finanzen",
+   "titel": "Protokoll der Fed deutet auf fortgesetzte Zinserhöhungen bis 2027 hin - IDNFinancials",
+   "t": "Das Protokoll der Fed deutet darauf hin, dass weitere Zinserhöhungen bis 2027 in Betracht gezogen werden.",
+   "e": "Steigende Leitzinsen in den USA verteuern Kredite und setzen Aktien und Anleihen unter Druck, weil Anleger höhere Renditen vergleichen.",
+   "tk": "",
+   "x": "",
+   "r": "",
+   "s": 7,
+   "quelle": "IDNFinancials",
+   "zeit": "2027-01-01T01:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGczQnhzOTBpZHM2cU01eWJ2VjhIZ0JhVmtWYjRkenYwdk1OWko2ckMyY0ZIU1dPTVdLcGRJM3ZiZWFhOEhZUnNrTEJUVjlBZHBwMWUyTjJTY1l5MUlYeDJqSl9oakU1SlcxVGRKNE90emg5cWRXSGhONU1kdHFCLVpQTmkzcEVYS1Ztd0Jsd0pZa09QdWlqSWp4TDA5b2thUUp1RUJwYTAtX01DcHplUENWUVVYTXg5eEE?oc=5"
   }
  }
 }
