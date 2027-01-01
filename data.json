@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-01T04:45:53.247815+00:00",
+ "aktualisiert": "2027-01-01T05:01:22.610076+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.107 $",
-   "delta": -4.03457993910488
+   "wert": "49.112 $",
+   "delta": -4.260526380602612
   },
   {
    "name": "Ethereum",
-   "wert": "1.588 $",
-   "delta": -3.3898271508406594
+   "wert": "1.589 $",
+   "delta": -3.5147931841002698
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "49.107 $",
-   "delta": -4.03457993910488
+   "wert": "49.112 $",
+   "delta": -4.260526380602612
   },
   {
    "name": "Ethereum",
-   "wert": "1.588 $",
-   "delta": -3.3898271508406594
+   "wert": "1.589 $",
+   "delta": -3.5147931841002698
   },
   {
    "name": "Solana",
    "wert": "60 $",
-   "delta": -2.117994345279643
+   "delta": -2.3519014704635675
   },
   {
    "name": "EUR/USD",
@@ -312,6 +312,22 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYVlqTVo3ZmV1dzRUTzZ2bHoxNHhNNDhmY3VoSjhfaXp5Q0pZS3NXRnM5Y3BuOFh0bnV4emd0UTBiTTl1SUNzb1EwZE1KcUVtNU5NdTZ1d3BhckVMRmJybUVPcTVjLUR1elhPTk95bVFtdWxBTzVXYXpiVFYwQmJ6eENBSnJXQlBuYm81TjdhVVV6aE1k?oc=5",
    "quelle": "tixio - Nachrichten",
    "zeit": "2027-01-01T03:26:34+00:00",
+   "tag": null
+  },
+  {
+   "id": "8972f47fb1330162",
+   "k": "nrw",
+   "titel": "Brand: Feuerwehr holt Menschen aus brennendem Haus in Remscheid - General-Anzeiger Bonn",
+   "t": "In Remscheid hat die Feuerwehr Menschen aus einem brennenden Haus gerettet.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHc0ZkM2WEpibTFGT0N5NVJMYUhpMVNja3ZCYjhNdmwtS2xHVkxYX2RncmhEM095U2VNNXBTck1DM01mWXdSZ19sOEpsNEZjUnk0N203NzdmMGZ5T0dXaTQ5M1BZOENlVC1ZaUZhNFNCMVo2bHFEYTRGM0xWcmdfY1AybjNaTVBoZzdQWkRMeThfcnlOdkJZZw?oc=5",
+   "quelle": "General-Anzeiger Bonn",
+   "zeit": "2027-01-01T03:15:00+00:00",
    "tag": null
   },
   {
@@ -6523,22 +6539,6 @@
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-31T08:13:31+00:00",
    "tag": null
-  },
-  {
-   "id": "143768800fa265cb",
-   "k": "trading",
-   "titel": "Nvidia-Aktie vor unbequemer Realität im Fed-Protokoll - TradingView",
-   "t": "Im Protokoll der Fed-Sitzung werden Themen genannt, die für Nvidia relevant sein können. Die Aktie wird vor diesem Hintergrund beobachtet.",
-   "e": "",
-   "tk": "NVDA",
-   "p": false,
-   "s": 5,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EMUoyWVo3N0hfQzd3ZDdncUVYWWNIV1kwUGZKNDVqTjhuX3Nwa3JycndxbjNGR19FQUlPRGUwNWFhSEJNd0lBNWljWHhBSTFOMkNJSk5PRTI1c2RLZzBPU1hCMHVMQQ?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-31T08:13:03+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6596,7 +6596,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 30
+    "n": 29
    },
    {
     "name": "CNBC Politik",
@@ -6630,8 +6630,9 @@
    },
    {
     "name": "New York Post Politik",
-    "ok": true,
-    "n": 20
+    "ok": false,
+    "n": 0,
+    "fehler": "403 Client Error: Forbidden for url: https://nypost.com/politics/feed/"
    },
    {
     "name": "CoinDesk",
@@ -6683,8 +6684,9 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
@@ -6693,8 +6695,9 @@
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 4
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6703,8 +6706,9 @@
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 37
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE:d"
    },
    {
     "name": "Google News Märkischer Kreis",
@@ -6724,7 +6728,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 13
+    "n": 12
    },
    {
     "name": "Google News Fed",
