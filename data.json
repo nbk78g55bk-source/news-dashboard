@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-02T10:45:57.872706+00:00",
+ "aktualisiert": "2027-01-02T11:01:26.154435+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.131 $",
-   "delta": -4.734544505356705
+   "wert": "47.143 $",
+   "delta": -4.846961657487343
   },
   {
    "name": "Ethereum",
-   "wert": "1.526 $",
-   "delta": -5.481280362978367
+   "wert": "1.525 $",
+   "delta": -5.761371920165636
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.131 $",
-   "delta": -4.734544505356705
+   "wert": "47.143 $",
+   "delta": -4.846961657487343
   },
   {
    "name": "Ethereum",
-   "wert": "1.526 $",
-   "delta": -5.481280362978367
+   "wert": "1.525 $",
+   "delta": -5.761371920165636
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": -5.180161802141141
+   "delta": -5.4249243987962075
   },
   {
    "name": "EUR/USD",
@@ -96,32 +96,68 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 7,
-  "stand": "2027-01-02T06:02:29.899090+00:00",
+  "slot": 12,
+  "stand": "2027-01-02T11:01:26.154412+00:00",
   "punkte": [
    {
     "k": "welt",
-    "t": "Die USA und Israel haben den Iran erneut massiv angegriffen, nach Berichten offenbar mit dem Ziel, den obersten Führer Modschtaba Chamenei zu treffen. Trump sagt, Chamenei sei möglicherweise tot, eine Bestätigung liegt nicht vor. Iran beschießt daraufhin Tel Aviv und Jerusalem."
-   },
-   {
-    "k": "usa",
-    "t": "Nach US-Angriffen stehen kubanische Soldaten in Havannas Straßen, und Präsident Díaz-Canel fordert einen Dialog mit den USA. Trump schließt Bodentruppen in Kuba nicht aus und hält sich alle Optionen offen."
+    "t": "USA und Israel haben den Iran erneut angegriffen, laut Welt sind dabei mindestens 20 Menschen getötet worden. Iran beschießt daraufhin Tel Aviv und Jerusalem, und Trump sagt, der oberste Führer Chamenei sei möglicherweise tot; eine Bestätigung liegt nicht vor."
    },
    {
     "k": "finanzen",
-    "t": "Die Leitzinsen liegen laut Marktdaten bei EZB Zins 2,75 % und Fed Funds 4,14 %. Eine Meldung nennt eine Fed-Zinsanhebung um 25 Basispunkte im Dezember 2026, und das Fed-Protokoll zeigt eine Neigung zu weiteren Erhöhungen und größere Inflationssorgen."
+    "t": "Die US-Notenbank Fed hat erstmals seit 2023 wieder die Leitzinsen angehoben, der Fed Funds liegt nun bei 4,14 %. Laut Meldungen sind die Rohöl-Futures nach den neuen Angriffen um mehr als 8 % gestiegen."
    },
    {
     "k": "finanzen",
-    "t": "Die Marktdaten zeigen Deka DAX 232,10 €, Deka S&P 500 145,26 €, Deka Nasdaq-100 186,76 € und iShares MSCI World 133,38 €. Die Futures auf S&P 500 und Nasdaq geben nach schwächer als erwarteten Alphabet-Zahlen nach, die erneut Sorgen über KI-Ausgaben auslösen. Bitcoin notiert bei 46.831 $, Ethereum bei 1.526 $."
+    "t": "Nach der Fed-Zinserhöhung ist der Bitcoin laut Meldung auf 47.650 $ gefallen, den niedrigsten Stand seit 2024; zuletzt notierte er bei 47.143 $, Ethereum bei 1.525 $. Die EZB-Zinsen liegen unverändert bei 2,75 %."
+   },
+   {
+    "k": "finanzen",
+    "t": "Bei den ETFs notieren der Deka DAX bei 232,10 € und der iShares MSCI World bei 133,38 €. Die Nvidia-Aktie liegt laut Überschrift trotz verdoppeltem Umsatz 27,7 % im Minus."
+   },
+   {
+    "k": "deutschland",
+    "t": "Die Bundesregierung hat wegen der Eskalation im Nahen Osten ihr Sicherheitskabinett einberufen."
    },
    {
     "k": "usa",
-    "t": "Ein neues Gesetz sperrt laut FAZ Automarken wie BYD bis 2042 vom US-Markt aus. Zugleich verschärft Trump den Handelskonflikt mit Kanada."
+    "t": "Der US-Geheimdienstdirektor Jay Clayton und CIA-Chef John Ratcliffe bestätigen, dass Iran Attentatspläne gegen Trump, seine Familie und hochrangige US-Beamte vorangetrieben hat. Laut New York Post soll Trump weitere Luftangriffe genehmigen, die Demokraten wollen seine Möglichkeiten dafür einschränken."
    }
   ]
  },
  "items": [
+  {
+   "id": "effa25a1ce4fc63f",
+   "k": "usa",
+   "titel": "US-Politik aktuell: Donald Trump unter Druck – brisante Insider-Infos zu Iran-Angriff aufgetaucht - News.de",
+   "t": "Laut Bericht sind neue Insider-Informationen zum Iran-Angriff aufgetaucht, die Trump unter Druck setzen.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSm53azRkbHoyQ2VBMVJ0NHE2VEY0NjJxMzg3OGRDMGJHbmpzSHQwcHRISFM0NzJURkt4NjQweGZlRjNoVkZpYzBLanRvV09objM4ZHBBV0RDUFFBOWhoU0ZYQVZQM1RXZEJDRk9KT3RUTkk3YUptcVdnUWxtaXc2aXBmVDF0TDJoejRUX0NPUVZRSVI1SGpXcjdoaXhlUV91Y0puQl9QRkx3TDJOeWlKYkd1bHlJUW1Xcjk3M1BVS0ZlcnhIRmtTdGRYRG1iU1Rpcnk5cXkwT1NQY0tGZF9Jdw?oc=5",
+   "quelle": "News.de",
+   "zeit": "2027-01-02T10:57:02+00:00",
+   "tag": null
+  },
+  {
+   "id": "e95edb9ba6af0837",
+   "k": "deutschland",
+   "titel": "48-Jähriger tot – vier deutsch-irakische, deutsch-libanesische und griechische Jugendliche gefasst",
+   "t": "Nach dem tödlichen Angriff in der Nürnberger Silvesternacht hat die Polizei vier Jugendliche festgenommen, gegen zwei wurde Haftantrag gestellt. Das Motiv ist unklar.",
+   "e": "Ein Todesopfer und mehrere Festnahmen nach einem Silvester-Angriff werfen Fragen zur öffentlichen Sicherheit auf; die Hintergründe sind laut Meldung noch offen.",
+   "tk": "",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://www.welt.de/vermischtes/article6b37ebcb5a25007e0a37431f/nuernberg-48-jaehriger-tot-vier-deutsch-irakische-deutsch-libanesische-und-griechische-jugendliche-gefasst.html",
+   "quelle": "Welt",
+   "zeit": "2027-01-02T10:46:00+00:00",
+   "tag": null
+  },
   {
    "id": "807f316b30959dd8",
    "k": "trading",
@@ -555,6 +591,22 @@
    "tag": null
   },
   {
+   "id": "c291292fa9f5d2fd",
+   "k": "finanzen",
+   "titel": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+   "t": "Die US-Notenbank Fed hat erstmals seit 2023 wieder die Leitzinsen angehoben.",
+   "e": "Erste Zinserhöhung seit 2023 setzt Anleihen und Aktienmärkte weltweit unter Neubewertungsdruck; die Meldung nennt keine Höhe der Anhebung.",
+   "tk": "",
+   "p": false,
+   "s": 9,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
+   "quelle": "ABC News - Breaking News, Latest News and Videos",
+   "zeit": "2027-01-02T09:42:43+00:00",
+   "tag": null
+  },
+  {
    "id": "8fbe90a3df4ae6d4",
    "k": "usa",
    "titel": "Handelsstreit: US-Chipgesetz gegen China tritt in Kraft",
@@ -920,6 +972,22 @@
    "link": "https://www.welt.de/politik/deutschland/plus6b3393b5a4f50cb842f6be8e/beamtenstaat-unser-staat-braucht-eine-ambitionierte-schlankheitskur.html",
    "quelle": "Welt",
    "zeit": "2027-01-02T08:13:01+00:00",
+   "tag": null
+  },
+  {
+   "id": "0eec5e4ce16f6779",
+   "k": "finanzen",
+   "titel": "Dow Jones Forecast: DJIA edges higher, tech rebounds - Forex.com",
+   "t": "Kurzer Marktausblick: Der Dow Jones legt leicht zu, Technologiewerte erholen sich.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 3,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUXd0OXIydlN0V05mYTVralIwemZGVUtBSFRVaFJZR1J4NHZkZjFSSjNXSUdLb0hXWFdkMkNUanVucFJsS2dxYnpPRHJESFBzN3lFRzllR1hrY1hFODBqVzNmU3RDUVBlb19vaTd1Y21wbUhZZ0dYLW9rMzlwaFFzTU1TekNwRzdNeXFYMkpOcEpwSnpNVE9yb19OLU1TUQ?oc=5",
+   "quelle": "Forex.com",
+   "zeit": "2027-01-02T08:11:44+00:00",
    "tag": null
   },
   {
@@ -6471,70 +6539,6 @@
    "quelle": "FAZ",
    "zeit": "2027-01-01T10:32:53+00:00",
    "tag": null
-  },
-  {
-   "id": "6504d7853aae4174",
-   "k": "finanzen",
-   "titel": "Stocks slump, dollar jumps as inflation boosts US rate hike bets - AFP.com",
-   "t": "Aktien fallen und der Dollar steigt, nachdem Inflationsdaten die Wetten auf US-Zinserhöhungen verstärkt haben.",
-   "e": "Höhere Inflation erhöht die Erwartung weiterer Zinsschritte der Fed, was Aktienkurse tendenziell belastet.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5UG5aVlJLMmEtNGRNSXFKSVh2R29ZQkxtUGpnM2hhczFFdklNdmRKTVl4SzRHb0lPaDhYMUF2ZXRadGYxYk9aZ0xpbw?oc=5",
-   "quelle": "AFP.com",
-   "zeit": "2027-01-01T10:32:17+00:00",
-   "tag": null
-  },
-  {
-   "id": "50b614175957f5d7",
-   "k": "finanzen",
-   "titel": "Donald Trump erhöht Autozölle auf 35 Prozent – Kanada spricht von Wortbruch - Spiegel",
-   "t": "Die USA erhöhen den Zollsatz auf Autoimporte aus Kanada von 25 auf 35 Prozent. Kanada wirft der US-Regierung Wortbruch vor.",
-   "e": "Die Zölle treffen den Handel zwischen den Nachbarn und berühren damit Autoproduktion und Lieferketten.",
-   "tk": "",
-   "p": false,
-   "s": 7,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUlg3RXRRb0VCajdKNWRFNG5LNzNsVnpkekRLMU1ZeUZqcEZYVWFFYWQzRm1uZThfNVFEenVxUGlDaHBodlF6eElVVjVrbmV6UE45NFk1VFcxTTB3OVJmWFkzamdNSHlpb3kwQW1hVk0taUlZMnZ3cERfYkdJRjhVbU9CZVg4M04tNHNfeHNoai1XSjBVdDVrUlp5M0JHYmhBT01yV3FGUmdBZ0lLZXN3QjVMcHNWNFZtTkk0STFuVHY5QzI1bzN2STVKbEhnUUdWZlJheVptSzZLYWJTVlFKYlBNZVo5eXFiS1FR?oc=5",
-   "quelle": "Spiegel",
-   "zeit": "2027-01-01T10:29:00+00:00",
-   "tag": null
-  },
-  {
-   "id": "6d093b3d17037035",
-   "k": "finanzen",
-   "titel": "Indische Aktien beenden die Woche kaum verändert - Ölpreise und Fed belasten die Risikobereitschaft - MarketScreener Schweiz",
-   "t": "Indische Aktien schlossen die Woche nahezu unverändert. Steigende Ölpreise und die Fed belasteten die Risikobereitschaft.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZERyWUpWYm1PZzRuRU5SNGM2bHU4ZjlCcHNGUkxaQnk3VGJCbi1CcTRCMXZWRHlfLVhSNVU4bWEzNk54QnlNU0stSHJyOVBIYlIzODlZSWVrOVlrSDNlajl1b0RvVDcyWUs2VFFkRW9oUHY5bEx2YXdPVkxRcDJXUEMzdTRYREctU3NVWGZZXzAtYV9UQlQwb201X3hEckhLWUo4VXdSenFDdXJOa3RrMllSQU1uT1hlWDI0d3NFSU9ET3RwbEFfRHNTb19qYWNaRWstTHBidXFaTTNJUUNBS0gzb2p2eGxYMV81bDZSWEswWlBOaEVLOQ?oc=5",
-   "quelle": "MarketScreener Schweiz",
-   "zeit": "2027-01-01T10:28:31+00:00",
-   "tag": null
-  },
-  {
-   "id": "d486ced75605b166",
-   "k": "welt",
-   "titel": "Das Zürcher Silvesterfeuerwerk ist auch von weitem gut zu sehen – doch der Anlass wird von Jugendkrawallen überschattet",
-   "t": "Das Silvesterfeuerwerk in Zürich war bei klarer Luft gut zu sehen, der Abend wurde aber von Jugendkrawallen überschattet. Die Polizei setzte im Kreis 4 einen Wasserwerfer ein und nahm mehrere Personen fest.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://www.nzz.ch/zuerich/silvester-in-zuerich-jahreswechsel-von-krawallen-ueberschattet-ld.10105187",
-   "quelle": "NZZ",
-   "zeit": "2027-01-01T10:25:26+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6552,7 +6556,7 @@
    {
     "name": "Tagesschau Ausland",
     "ok": true,
-    "n": 17
+    "n": 18
    },
    {
     "name": "Tagesschau Wirtschaft",
@@ -6720,7 +6724,7 @@
    {
     "name": "Google News USA",
     "ok": true,
-    "n": 23
+    "n": 24
    },
    {
     "name": "Google News Fed",
