@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-02T07:46:18.995625+00:00",
+ "aktualisiert": "2027-01-02T08:01:10.146456+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.822 $",
-   "delta": -5.036963132443488
+   "wert": "46.744 $",
+   "delta": -5.321806523861793
   },
   {
    "name": "Ethereum",
-   "wert": "1.524 $",
-   "delta": -4.558741567240055
+   "wert": "1.521 $",
+   "delta": -4.856290276861619
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.822 $",
-   "delta": -5.036963132443488
+   "wert": "46.744 $",
+   "delta": -5.321806523861793
   },
   {
    "name": "Ethereum",
-   "wert": "1.524 $",
-   "delta": -4.558741567240055
+   "wert": "1.521 $",
+   "delta": -4.856290276861619
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -4.488756494080733
+   "delta": -4.816028203875722
   },
   {
    "name": "EUR/USD",
@@ -168,6 +168,22 @@
    "link": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-gruenen-fraktionsvorsitzende-droege-wirft-merz-gestuemper-im-kanzleramt-vor-faz-110093143.html",
    "quelle": "FAZ",
    "zeit": "2027-01-02T07:31:12+00:00",
+   "tag": null
+  },
+  {
+   "id": "b56771119c13bb07",
+   "k": "welt",
+   "titel": "China proposes AI law requiring companies to keep systems under control",
+   "t": "China legt einen Gesetzentwurf für Künstliche Intelligenz vor. Unternehmen sollen ihre KI-Systeme unter Kontrolle halten. Der Entwurf verbindet Sicherheitspflichten mit der Förderung der KI-Entwicklung.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "quelle": "Cointelegraph",
+   "zeit": "2027-01-02T07:31:00+00:00",
    "tag": null
   },
   {
@@ -6520,22 +6536,6 @@
    "quelle": "Welt",
    "zeit": "2027-01-01T07:48:22+00:00",
    "tag": null
-  },
-  {
-   "id": "facac72b4270f864",
-   "k": "nrw",
-   "titel": "Nordrhein-Westfalen: Vermummte zünden Sperrmüll an und bewerfen haltende Autos - n-tv.de",
-   "t": "In Nordrhein-Westfalen zünden Vermummte Sperrmüll an und bewerfen haltende Autos.",
-   "e": "",
-   "tk": "",
-   "p": false,
-   "s": 4,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWUM4U3BEWWNFeDFRYTBEQUdZT3lVSVlob2Z3OVlRRmlyNXJVVDlJUHFOVV9XaHR0NmlyTmxFOWpPeXJMZHdReGd2LWFyXzU3dEc1cDc4S194T3ZjTWxrR0RlZlZ0M3pSOGxlUnJBWW12bDQydlN3ekx6bkFsWFNoVVdWcHJpNTU4eklfa25LeDhveXN4bFE1NXF1UFUwczIwUDBHM0doZkRkV1Zzakw1WXhWVE1zaWFRMW9WYzdDWDd0WkUt?oc=5",
-   "quelle": "n-tv.de",
-   "zeit": "2027-01-01T07:47:33+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6548,7 +6548,7 @@
    {
     "name": "Tagesschau Inland",
     "ok": true,
-    "n": 10
+    "n": 9
    },
    {
     "name": "Tagesschau Ausland",
@@ -6573,7 +6573,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 29
+    "n": 30
    },
    {
     "name": "FAZ Finanzen",
@@ -6639,7 +6639,7 @@
    {
     "name": "Cointelegraph",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Decrypt",
@@ -6680,18 +6680,21 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Quart"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 11
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
@@ -6720,8 +6723,9 @@
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 23
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
