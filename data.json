@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-02T04:45:46.784203+00:00",
+ "aktualisiert": "2027-01-02T05:02:15.094329+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.042 $",
-   "delta": -4.201757499628135
+   "wert": "46.936 $",
+   "delta": -4.406845671414474
   },
   {
    "name": "Ethereum",
-   "wert": "1.535 $",
-   "delta": -3.3045415031962553
+   "wert": "1.530 $",
+   "delta": -3.638225018806302
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.042 $",
-   "delta": -4.201757499628135
+   "wert": "46.936 $",
+   "delta": -4.406845671414474
   },
   {
    "name": "Ethereum",
-   "wert": "1.535 $",
-   "delta": -3.3045415031962553
+   "wert": "1.530 $",
+   "delta": -3.638225018806302
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": -3.4487147707964954
+   "delta": -3.6940736579494162
   },
   {
    "name": "EUR/USD",
@@ -126,6 +126,22 @@
   ]
  },
  "items": [
+  {
+   "id": "13186968a8c9fca5",
+   "k": "welt",
+   "titel": "Wetterchaos: Überschwemmungen und Schlammlawinen in Kalifornien",
+   "t": "Vom Wetterphänomen El Niño verstärkte Winterstürme haben an der US-Westküste Überschwemmungen und Schlammlawinen ausgelöst. Die Sturzfluten gelten als lebensbedrohlich.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 5,
+   "x": "",
+   "r": "",
+   "link": "https://www.faz.net/aktuell/politik/ausland/ueberschwemmungen-und-schlammlawinen-in-kalifornien-accg-201820526.html",
+   "quelle": "FAZ",
+   "zeit": "2027-01-02T04:44:27+00:00",
+   "tag": null
+  },
   {
    "id": "7aa7f6efa709c4a1",
    "k": "trading",
@@ -6528,22 +6544,6 @@
    "quelle": "CryptoTicker.io",
    "zeit": "2027-01-01T06:06:08+00:00",
    "tag": null
-  },
-  {
-   "id": "7b56acba98e8067b",
-   "k": "finanzen",
-   "titel": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times",
-   "t": "Laut The Economic Times gelten Zinserhöhungen der US-Notenbank Fed Anfang 2027 als wahrscheinlicher, weil der Ölpreisanstieg die Inflationssorgen verstärkt.",
-   "e": "Ein Ölpreisschub kann die Inflation anheizen und damit die Zinspolitik der Fed beeinflussen, was auch Zinsen und Aktienmärkte weltweit berührt.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5",
-   "quelle": "The Economic Times",
-   "zeit": "2027-01-01T06:05:36+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6581,7 +6581,7 @@
    {
     "name": "FAZ",
     "ok": true,
-    "n": 30
+    "n": 31
    },
    {
     "name": "FAZ Finanzen",
@@ -6688,53 +6688,63 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 12
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+when"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 32
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 10
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&hl"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 29
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [
