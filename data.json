@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-02T01:15:58.973093+00:00",
+ "aktualisiert": "2027-01-02T01:32:20.196278+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.969 $",
-   "delta": -4.553130494872266
+   "wert": "47.089 $",
+   "delta": -4.1619625469456
   },
   {
    "name": "Ethereum",
-   "wert": "1.542 $",
-   "delta": -3.2133310341181174
+   "wert": "1.546 $",
+   "delta": -2.661962033886602
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.969 $",
-   "delta": -4.553130494872266
+   "wert": "47.089 $",
+   "delta": -4.1619625469456
   },
   {
    "name": "Ethereum",
-   "wert": "1.542 $",
-   "delta": -3.2133310341181174
+   "wert": "1.546 $",
+   "delta": -2.661962033886602
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": -3.2766642098077394
+   "delta": -2.4748941501380526
   },
   {
    "name": "EUR/USD",
@@ -126,6 +126,22 @@
   ]
  },
  "items": [
+  {
+   "id": "f438d19aa1492135",
+   "k": "usa",
+   "titel": "JetBlue Flight Makes Emergency Landing After Malfunction in Fort Lauderdale",
+   "t": "Ein JetBlue-Flug 1784 von Cartagena (Kolumbien) musste nach einer Fahrwerksstörung in Fort Lauderdale (Florida) notlanden. Fünf Menschen wurden verletzt.",
+   "e": "",
+   "tk": "",
+   "p": false,
+   "s": 4,
+   "x": "",
+   "r": "",
+   "link": "https://www.wsj.com/business/airlines/jetblue-flight-makes-emergency-landing-after-malfunction-in-fort-lauderdale-1cd249c6?mod=rss_usnews",
+   "quelle": "WSJ USA",
+   "zeit": "2027-01-02T01:19:00+00:00",
+   "tag": null
+  },
   {
    "id": "c786d2e54d8910f3",
    "k": "usa",
@@ -6525,22 +6541,6 @@
    "quelle": "富途牛牛",
    "zeit": "2027-01-01T03:59:07+00:00",
    "tag": null
-  },
-  {
-   "id": "bca1a9771e659838",
-   "k": "trading",
-   "titel": "ORCL Eyes 52-Week Low After Sharp Slide: Retail Traders Say Stock Is 'Ridiculously Undervalued' - Stocktwits",
-   "t": "Die Oracle-Aktie nähert sich nach starkem Kursrückgang ihrem 52-Wochen-Tief. Kleinanleger halten den Titel für stark unterbewertet.",
-   "e": "Der Kursrückgang betrifft einen großen Technologiewert und fällt in eine Phase schwacher KI-Werte.",
-   "tk": "ORCL",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNXVicnFVZ3d4b0JNQ0RjVEY5OFZGZVNmaUczVXZLY2hLc3VaWDZFdTFxaWlpQWpWVDI3QkQ5anJMc19FVm9VSWRRUUR2bUk5NDVKVEZIRVh6SjRIckVwSm1OalFPMk1pbTh1VVFJdkxiTm5MTFhodlBJZ3ZVaG5VdjlNNWJlRHE4VkRvd0F2ZHVDaG1JNnVnaE9SZE5ZeUZvTE5kS0t1RFF3QjhfMm5xeTVLTDA0RDlPNnR0eXJuM0xUTVZpeFpJZmtRY19hUnl2aFRQb3Zub2RZOU1jS3B0TEpFeGhtbUJWLVA2VA?oc=5",
-   "quelle": "Stocktwits",
-   "zeit": "2027-01-01T03:54:41+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6623,7 +6623,7 @@
    {
     "name": "WSJ USA",
     "ok": true,
-    "n": 13
+    "n": 14
    },
    {
     "name": "Fox News Politik",
@@ -6685,53 +6685,63 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+w"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 12
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 35
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 11
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 33
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [
