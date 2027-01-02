@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-02T02:15:59.523070+00:00",
+ "aktualisiert": "2027-01-02T02:31:17.506430+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.204 $",
-   "delta": -4.061552839678831
+   "wert": "47.216 $",
+   "delta": -4.005405470620078
   },
   {
    "name": "Ethereum",
-   "wert": "1.547 $",
-   "delta": -2.6691059331534257
+   "wert": "1.545 $",
+   "delta": -2.7641003405508386
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "47.204 $",
-   "delta": -4.061552839678831
+   "wert": "47.216 $",
+   "delta": -4.005405470620078
   },
   {
    "name": "Ethereum",
-   "wert": "1.547 $",
-   "delta": -2.6691059331534257
+   "wert": "1.545 $",
+   "delta": -2.7641003405508386
   },
   {
    "name": "Solana",
    "wert": "58 $",
-   "delta": -2.5897209315411165
+   "delta": -2.8396376208879004
   },
   {
    "name": "EUR/USD",
@@ -126,6 +126,22 @@
   ]
  },
  "items": [
+  {
+   "id": "4266c0d5ccf599b6",
+   "k": "trading",
+   "titel": "Bitcoin-Kurs heute: Iran-Sorgen drücken BTC unter $47.000 - Around Prague",
+   "t": "Bitcoin fiel laut Bericht unter 47.000 US-Dollar. Als Grund werden Sorgen wegen der neuen Angriffe auf den Iran genannt.",
+   "e": "Die Kursmarke 47.000 Dollar liegt im Zusammenhang mit der aktuellen geopolitischen Eskalation, die auch Ölpreis und Risikostimmung belastet.",
+   "tk": "BTC",
+   "p": false,
+   "s": 6,
+   "x": "",
+   "r": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS1c5cU52cFJyTTBKNGNlUktlclExTHR0SG5ZVzJTdmVaQWtTVFU0cEtiM1V3d2xhLXJRQ3RMNkJiX3NsWjdwdnR1cWkyUVl3dl9yS0s5QTIyREFpbVpDaDhKTWJTdXNhOHNnekhudzlKdGR5NW92Y2hXNXhLSllPT1J6UTVNZk1CTV9xQ1U3VzJmMVB6bkcwXzliV2NzQV9Lc2lIWWpydFQ2aV9KTVhV?oc=5",
+   "quelle": "Around Prague",
+   "zeit": "2027-01-02T02:14:17+00:00",
+   "tag": null
+  },
   {
    "id": "f438d19aa1492135",
    "k": "usa",
@@ -6526,22 +6542,6 @@
    "quelle": "n-tv.de",
    "zeit": "2027-01-01T04:41:13+00:00",
    "tag": null
-  },
-  {
-   "id": "1b7d5840da950ae9",
-   "k": "deutschland",
-   "titel": "Zweijähriger durch Böller verletzt – Über 200 Festnahmen in Berlin – Brennende Barrikaden in Leipzig",
-   "t": "Ein zweijähriges Kind wurde durch einen Böller verletzt. In Berlin gab es über 200 Festnahmen, in Leipzig brannten Barrikaden, und in Erfurt warf ein Unbekannter einen Böller auf eine Menschengruppe.",
-   "e": "Die Vorfälle zeigen die Bandbreite der Silvesterkrawalle in mehreren Großstädten.",
-   "tk": "",
-   "p": false,
-   "s": 6,
-   "x": "",
-   "r": "",
-   "link": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-zweijaehriger-durch-boeller-verletzt-ueber-200-festnahmen-in-berlin-brennende-barrikaden-in-leipzig.html",
-   "quelle": "Welt",
-   "zeit": "2027-01-01T04:39:00+00:00",
-   "tag": null
   }
  ],
  "status": {
@@ -6721,18 +6721,21 @@
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+wh"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 37
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d&h"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-US"
    }
   ],
   "markt": [
