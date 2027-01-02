@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-02T05:45:50.094708+00:00",
+ "aktualisiert": "2027-01-02T06:02:29.899114+00:00",
  "markt": [
   {
    "name": "iShares MSCI World",
@@ -28,13 +28,13 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.898 $",
-   "delta": -4.475112429958744
+   "wert": "46.831 $",
+   "delta": -4.725922034009483
   },
   {
    "name": "Ethereum",
-   "wert": "1.525 $",
-   "delta": -4.19188870587465
+   "wert": "1.526 $",
+   "delta": -4.2191903444997
   },
   {
    "name": "EZB Zins",
@@ -75,18 +75,18 @@
   },
   {
    "name": "Bitcoin",
-   "wert": "46.898 $",
-   "delta": -4.475112429958744
+   "wert": "46.831 $",
+   "delta": -4.725922034009483
   },
   {
    "name": "Ethereum",
-   "wert": "1.525 $",
-   "delta": -4.19188870587465
+   "wert": "1.526 $",
+   "delta": -4.2191903444997
   },
   {
    "name": "Solana",
    "wert": "57 $",
-   "delta": -4.162892053512274
+   "delta": -4.164217777275657
   },
   {
    "name": "EUR/USD",
@@ -96,32 +96,28 @@
  ],
  "basiszins_seit": "01.07.2026",
  "briefing": {
-  "slot": 19,
-  "stand": "2027-01-01T18:01:32.083965+00:00",
+  "slot": 7,
+  "stand": "2027-01-02T06:02:29.899090+00:00",
   "punkte": [
    {
     "k": "welt",
-    "t": "Nach US-Angriffen auf ein kubanisches Drohnenprogramm bezieht das kubanische Militär Stellung in Havanna. Präsident Trump schließt Bodentruppen in Kuba nicht aus und hält sich alle Optionen offen."
+    "t": "Die USA und Israel haben den Iran erneut massiv angegriffen, nach Berichten offenbar mit dem Ziel, den obersten Führer Modschtaba Chamenei zu treffen. Trump sagt, Chamenei sei möglicherweise tot, eine Bestätigung liegt nicht vor. Iran beschießt daraufhin Tel Aviv und Jerusalem."
    },
    {
     "k": "usa",
-    "t": "Die USA erhöhen die Zölle auf kanadische Autos von 25 auf 35 Prozent. Kanada hält das für ungerechtfertigt und kündigt Gegenmaßnahmen an."
+    "t": "Nach US-Angriffen stehen kubanische Soldaten in Havannas Straßen, und Präsident Díaz-Canel fordert einen Dialog mit den USA. Trump schließt Bodentruppen in Kuba nicht aus und hält sich alle Optionen offen."
    },
    {
     "k": "finanzen",
-    "t": "US-Index-Futures geben nach, weil der Iran-Konflikt den Ölpreis Richtung 100 Dollar treibt. Zuletzt notierten Deka DAX 232,10 €, Deka S&P 500 145,26 € und Deka Nasdaq-100 186,76 €, Bitcoin lag bei 49.149 $."
+    "t": "Die Leitzinsen liegen laut Marktdaten bei EZB Zins 2,75 % und Fed Funds 4,14 %. Eine Meldung nennt eine Fed-Zinsanhebung um 25 Basispunkte im Dezember 2026, und das Fed-Protokoll zeigt eine Neigung zu weiteren Erhöhungen und größere Inflationssorgen."
    },
    {
     "k": "finanzen",
-    "t": "Das Protokoll der US-Notenbank Fed deutet auf weitere Zinserhöhungen bis 2027 hin, da die Inflationsfortschritte stocken. Der Fed Funds Satz liegt bei 4,14 %, der EZB-Zins bei 2,75 %."
+    "t": "Die Marktdaten zeigen Deka DAX 232,10 €, Deka S&P 500 145,26 €, Deka Nasdaq-100 186,76 € und iShares MSCI World 133,38 €. Die Futures auf S&P 500 und Nasdaq geben nach schwächer als erwarteten Alphabet-Zahlen nach, die erneut Sorgen über KI-Ausgaben auslösen. Bitcoin notiert bei 46.831 $, Ethereum bei 1.526 $."
    },
    {
-    "k": "deutschland",
-    "t": "Seit Neujahr gilt ein Mindestlohn von 14,60 Euro je Stunde, 70 Cent mehr als bisher. Betroffen sind vor allem bestimmte Branchen."
-   },
-   {
-    "k": "nrw",
-    "t": "In der Silvesternacht wurden in NRW Barrikaden angezündet und Rettungskräfte mit Raketen beschossen. 23 Polizisten wurden verletzt."
+    "k": "usa",
+    "t": "Ein neues Gesetz sperrt laut FAZ Automarken wie BYD bis 2042 vom US-Markt aus. Zugleich verschärft Trump den Handelskonflikt mit Kanada."
    }
   ]
  },
@@ -6571,12 +6567,12 @@
    {
     "name": "Welt Wirtschaft",
     "ok": true,
-    "n": 17
+    "n": 15
    },
    {
     "name": "FAZ",
     "ok": true,
-    "n": 31
+    "n": 32
    },
    {
     "name": "FAZ Finanzen",
@@ -6596,7 +6592,7 @@
    {
     "name": "CNBC",
     "ok": true,
-    "n": 17
+    "n": 16
    },
    {
     "name": "CNBC Politik",
@@ -6683,53 +6679,63 @@
    },
    {
     "name": "Google News Aktien Kurssprung",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Aktie+Kurssprung+OR+Kurssturz+OR+Qua"
    },
    {
     "name": "Google News Krypto Kurs",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Bitcoin+OR+Ethereum+OR+Krypto+Kurs+whe"
    },
    {
     "name": "Google News Premarket Movers",
-    "ok": true,
-    "n": 10
+    "ok": false,
+    "n": 0,
+    "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stocks+premarket+movers+OR+earnings+re"
    },
    {
     "name": "Google News Nasdaq Futures",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nasdaq+OR+%22S%26P+500%22+futures+wh"
    },
    {
     "name": "Google News Iserlohn",
-    "ok": true,
-    "n": 33
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Iserlohn+when:2d&hl=de&gl=DE&ceid=DE"
    },
    {
     "name": "Google News Märkischer Kreis",
-    "ok": true,
-    "n": 10
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22M%C3%A4rkischer+Kreis%22+when:2d&"
    },
    {
     "name": "Google News NRW",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Nordrhein-Westfalen+when:1d&hl=de&gl"
    },
    {
     "name": "Google News Zinsen",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EZB+OR+Fed+OR+Leitzins+OR+Basiszins+"
    },
    {
     "name": "Google News USA",
-    "ok": true,
-    "n": 28
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=USA+Politik+Wei%C3%9Fes+Haus+when:1d"
    },
    {
     "name": "Google News Fed",
-    "ok": true,
-    "n": 40
+    "ok": false,
+    "n": 0,
+    "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Federal+Reserve%22+when:1d&hl=en-"
    }
   ],
   "markt": [
